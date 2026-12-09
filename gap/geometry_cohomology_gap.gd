@@ -147,3 +147,79 @@ DeclareGlobalFunction( "OrbitalRank" );
 ##  </#GAPDoc>
 ##
 DeclareGlobalFunction( "ColoredBettiNumbers" );
+
+#############################################################################
+##
+##  <#GAPDoc Label="TwistPair">
+##  <ManSection>
+##  <Func Name="TwistPair" Arg="E, N"/>
+##  <Returns>the twist pair and the split flag of the extension
+##  <M>1 \to N \to E \to Q \to 1</M>.</Returns>
+##  <Description>
+##  The action defect is <M>I_\alpha = \log_2 |\alpha(Q)|</M>, where
+##  <M>\alpha(Q) \le \Aut(N)</M> is the image of the conjugation action.
+##  For non-abelian <M>N</M> the outer action defect
+##  <M>I_\alpha^{\mathrm{out}}</M> is also returned. The cocycle defect
+##  <M>I_c</M> is the logarithm of the minimum number of distinct cocycle
+##  values over normalized sections. The split flag is true exactly when
+##  <M>I_c = 0</M>.
+##  </Description>
+##  </ManSection>
+##  </#GAPDoc>
+##
+DeclareGlobalFunction( "TwistPair" );
+
+#############################################################################
+##
+##  <#GAPDoc Label="OrbitalComplex">
+##  <ManSection>
+##  <Func Name="OrbitalComplex" Arg="G, X"/>
+##  <Returns>the orbitals, color sets, and colored Betti number of the
+##  canonical Fisher-colored orbital complex.</Returns>
+##  <Description>
+##  For each orbital, the color set is the set of centralizer sizes of the
+##  transporters. The function uses the conjugacy classes of <A>G</A> and is
+##  intended for groups where the class computation is feasible.
+##  </Description>
+##  </ManSection>
+##  </#GAPDoc>
+##
+DeclareGlobalFunction( "OrbitalComplex" );
+
+#############################################################################
+##
+##  <#GAPDoc Label="ColoredSchreierBarcode">
+##  <ManSection>
+##  <Func Name="ColoredSchreierBarcode" Arg="G, X, gens, theta"/>
+##  <Returns>the lower-star barcode of the Fisher-weighted colored Schreier
+##  graph.</Returns>
+##  <Description>
+##  The function builds the symmetrized Laplacian
+##  <M>L(\theta) = I - \frac12 \sum_i \theta_i (A_{s_i}+A_{s_i}^T)</M>,
+##  computes the Gibbs state <M>\rho = e^{-L}/\operatorname{tr} e^{-L}</M>,
+##  and runs Kruskal's algorithm on the colored edges with weights
+##  <M>\max(p_u,p_v)</M>. The bars are born at the cycle-closing edge weights
+##  and are infinite. The function is intended for small vertex sets.
+##  </Description>
+##  </ManSection>
+##  </#GAPDoc>
+##
+DeclareGlobalFunction( "ColoredSchreierBarcode" );
+
+#############################################################################
+##
+##  <#GAPDoc Label="ResidualLoss">
+##  <ManSection>
+##  <Func Name="ResidualLoss" Arg="pi, g"/>
+##  <Returns>the defect before and after the projection, the transport
+##  number, and the loss in bits.</Returns>
+##  <Description>
+##  The argument <A>pi</A> is a surjection <M>G_m \to G_n</M> and <A>g</A>
+##  is an element of the source. The function computes
+##  <M>D_m(g)</M>, <M>D_n(\pi(g))</M>, and
+##  <M>r_{m,n}(g) = |[g]_{G_m} \cap gK|</M>, where <M>K = \ker\pi</M>.
+##  </Description>
+##  </ManSection>
+##  </#GAPDoc>
+##
+DeclareGlobalFunction( "ResidualLoss" );

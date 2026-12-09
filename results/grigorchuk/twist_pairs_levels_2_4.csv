@@ -1,0 +1,4 @@
+n,order,kernelOrder,quotientOrder,Ialpha,IalphaOut,Ic,split,note
+2,8,4,2,1.0,1.0,0.0,true,enumerated sections
+3,128,16,8,3.0,3.0,0.0,true,split certificate via ComplementClassesRepresentatives
+4,4096,32,128,7.0,7.0,,false,Ic out of reach of section enumeration (32^127 sections)

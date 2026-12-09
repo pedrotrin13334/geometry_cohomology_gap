@@ -11,23 +11,32 @@
 ##  CentralizerSpectrum( G )
 ##
 InstallGlobalFunction( CentralizerSpectrum, function( G )
-    local classes, pairs, sizes, spectrum, c;
+    local classes, acc, c, d, key, spec;
 
     if not IsFinite( G ) then
         Error( "CentralizerSpectrum: G must be finite" );
     fi;
 
     classes := ConjugacyClasses( G );
-    pairs := List( classes, c -> [ Size( G ) / Size( c ), Size( c ) ] );
-    sizes := Set( List( pairs, p -> p[ 1 ] ) );
-    spectrum := List( sizes,
-        c -> [ c, Sum( Filtered( pairs, p -> p[ 1 ] = c ), p -> p[ 2 ] ) ] );
-    Sort( spectrum );
+    acc := NewDictionary( [], true );
+    for c in classes do
+        d := Size( G ) / Size( c );
+        key := String( d );
+        if LookupDictionary( acc, key ) = fail then
+            AddDictionary( acc, key, Size( c ) );
+        else
+            AddDictionary( acc, key, LookupDictionary( acc, key ) + Size( c ) );
+        fi;
+    od;
+
+    spec := List( Set( List( classes, c -> Size( G ) / Size( c ) ) ),
+        d -> [ d, LookupDictionary( acc, String( d ) ) ] );
+    Sort( spec );
 
     return rec(
         order      := Size( G ),
         classCount := Length( classes ),
-        spectrum   := spectrum
+        spectrum   := spec
     );
 end );
 
@@ -213,5 +222,326 @@ InstallGlobalFunction( ColoredBettiNumbers, function( G, X, gens )
         coloredEdgeCount := Length( colored ),
         components       := c,
         b1               := Length( colored ) - Length( X ) + c
+    );
+end );
+
+#############################################################################
+##
+##  TwistPair( E, N )
+##
+InstallGlobalFunction( TwistPair, function( E, N )
+    local pi, Q, eltsN, posN, perms, q, r, perm, aimg, inn, alpha, alphaOut,
+          profile, minDistinct, ic, split, sectionCount, i;
+
+    if not IsFinite( E ) then
+        Error( "TwistPair: E must be finite" );
+    fi;
+    if not IsNormal( E, N ) then
+        Error( "TwistPair: N must be normal in E" );
+    fi;
+
+    eltsN := Elements( N );
+    posN := NewDictionary( eltsN, true );
+    for i in [ 1 .. Length( eltsN ) ] do
+        AddDictionary( posN, eltsN[ i ], i );
+    od;
+
+    pi := NaturalHomomorphismByNormalSubgroup( E, N );
+    Q := Image( pi );
+    perms := [];
+    for q in GeneratorsOfGroup( Q ) do
+        r := PreImagesRepresentative( pi, q );
+        perm := PermList( List( eltsN,
+            n -> LookupDictionary( posN, r * n * r^-1 ) ) );
+        Add( perms, perm );
+    od;
+    aimg := Group( perms );
+    inn := Group( List( GeneratorsOfGroup( N ),
+        n -> PermList( List( eltsN,
+            x -> LookupDictionary( posN, n * x * n^-1 ) ) ) ) );
+
+    alpha := Log( 1.0 * Size( aimg ) ) / Log( 2.0 );
+    alphaOut := Log( 1.0 * Size( aimg ) / Size( Intersection( aimg, inn ) ) ) / Log( 2.0 );
+
+    sectionCount := Size( N )^( Size( Q ) - 1 );
+    if sectionCount <= 1000000 then
+        profile := ExtensionProfile( E, N );
+        minDistinct := profile.minDistinct;
+        ic := Log( 1.0 * minDistinct ) / Log( 2.0 );
+        split := ( minDistinct = 1 );
+    else
+        profile := fail;
+        minDistinct := fail;
+        ic := fail;
+        split := Length( ComplementClassesRepresentatives( E, N ) ) > 0;
+        if split then
+            ic := 0.0;
+        fi;
+    fi;
+
+    return rec(
+        Ialpha        := alpha,
+        IalphaOut     := alphaOut,
+        Ic            := ic,
+        split         := split,
+        minDistinct   := minDistinct,
+        profile       := profile
+    );
+end );
+
+#############################################################################
+##
+##  OrbitalComplex( G, X )
+##
+InstallGlobalFunction( OrbitalComplex, function( G, X )
+    local n, posX, orbs, pairToOrb, i, j, p, key, classes, reps, sizes,
+          orbData, colorsByOrb, rep, seenOrb, orbIndex, u, v, edgeCount, Ecol,
+          c, uidx, vidx, orbU, orbV, edgeColors;
+
+    if not IsFinite( G ) then
+        Error( "OrbitalComplex: G must be finite" );
+    fi;
+
+    n := Length( X );
+    posX := NewDictionary( X, true );
+    for i in [ 1 .. n ] do
+        AddDictionary( posX, X[ i ], i );
+    od;
+
+    orbs := OrbitsDomain( G, Tuples( X, 2 ), OnPairs );
+    pairToOrb := NewDictionary( [], true );
+    for i in [ 1 .. Length( orbs ) ] do
+        for p in orbs[ i ] do
+            uidx := LookupDictionary( posX, p[ 1 ] );
+            vidx := LookupDictionary( posX, p[ 2 ] );
+            key := ( uidx - 1 ) * n + vidx;
+            AddDictionary( pairToOrb, key, i );
+        od;
+    od;
+
+    classes := ConjugacyClasses( G );
+    reps := List( classes, Representative );
+    sizes := List( classes, Size );
+
+    colorsByOrb := List( orbs, i -> [] );
+    for i in [ 1 .. Length( classes ) ] do
+        rep := reps[ i ];
+        c := Size( G ) / sizes[ i ];
+        seenOrb := NewDictionary( [], true );
+        for u in X do
+            v := u^rep;
+            key := ( LookupDictionary( posX, u ) - 1 ) * n
+                   + LookupDictionary( posX, v );
+            orbIndex := LookupDictionary( pairToOrb, key );
+            if LookupDictionary( seenOrb, orbIndex ) = fail then
+                AddDictionary( seenOrb, orbIndex, true );
+                AddSet( colorsByOrb[ orbIndex ], c );
+            fi;
+        od;
+    od;
+
+    orbData := List( [ 1 .. Length( orbs ) ],
+        i -> rec( orbital := orbs[ i ], size := Length( orbs[ i ] ),
+                  colors := colorsByOrb[ i ] ) );
+
+    edgeCount := 0;
+    Ecol := 0;
+    for i in [ 1 .. n ] do
+        for j in [ i + 1 .. n ] do
+            orbU := LookupDictionary( pairToOrb, ( i - 1 ) * n + j );
+            orbV := LookupDictionary( pairToOrb, ( j - 1 ) * n + i );
+            edgeColors := Union( orbData[ orbU ].colors, orbData[ orbV ].colors );
+            if Length( edgeColors ) > 0 then
+                edgeCount := edgeCount + 1;
+                Ecol := Ecol + Length( edgeColors );
+            fi;
+        od;
+    od;
+
+    c := Length( Orbits( G, X ) );
+
+    return rec(
+        orbitals         := orbData,
+        edgeCount        := edgeCount,
+        coloredEdgeCount := Ecol,
+        components       := c,
+        b1               := Ecol - n + c
+    );
+end );
+
+#############################################################################
+##
+##  ColoredSchreierBarcode( G, X, gens, theta )
+##
+InstallGlobalFunction( ColoredSchreierBarcode, function( G, X, gens, theta )
+    local n, posX, i, k, s, v, w, j, A, B, L, MatExp, rho, tr, p,
+          colored, seen, key, e, parent, rank, find, union, births, total,
+          entropy, edge;
+
+    n := Length( X );
+    if n > 64 then
+        Error( "ColoredSchreierBarcode: vertex set too large for the GAP matrix exponential" );
+    fi;
+    if Length( gens ) <> Length( theta ) then
+        Error( "ColoredSchreierBarcode: theta and gens have different lengths" );
+    fi;
+    if Sum( theta ) < 1.0 - 1.0e-9 or Sum( theta ) > 1.0 + 1.0e-9
+       or not ForAll( theta, t -> t > 0.0 ) then
+        Error( "ColoredSchreierBarcode: theta must lie in the open simplex" );
+    fi;
+
+    posX := NewDictionary( X, true );
+    for i in [ 1 .. n ] do
+        AddDictionary( posX, X[ i ], i );
+    od;
+
+    A := List( gens, s -> NullMat( n, n, 0 ) );
+    for k in [ 1 .. Length( gens ) ] do
+        for i in [ 1 .. n ] do
+            v := X[ i ];
+            w := v^gens[ k ];
+            j := LookupDictionary( posX, w );
+            A[ k ][ j ][ i ] := 1;
+        od;
+    od;
+
+    B := List( A, a -> a + TransposedMat( a ) );
+    L := IdentityMat( n, 0.0 );
+    for k in [ 1 .. Length( gens ) ] do
+        L := L - 0.5 * theta[ k ] * B[ k ];
+    od;
+
+    MatExp := function( M, terms )
+        local norm, s, Ms, S, P, fact, t;
+        norm := Maximum( List( [ 1 .. n ],
+            i -> Sum( List( [ 1 .. n ], j -> M[ i ][ j ] * M[ i ][ j ] ) ) ) );
+        s := 0;
+        if norm > 1.0 then
+            s := Int( Ceil( 0.5 * Log( norm ) / Log( 2.0 ) ) );
+        fi;
+        Ms := M / ( 2.0^s );
+        S := IdentityMat( n, 0.0 );
+        P := IdentityMat( n, 0.0 );
+        fact := 1.0;
+        for t in [ 1 .. terms ] do
+            P := P * Ms;
+            fact := fact * t;
+            S := S + P / fact;
+        od;
+        for t in [ 1 .. s ] do
+            S := S * S;
+        od;
+        return S;
+    end;
+
+    rho := MatExp( -L, 20 );
+    tr := Sum( DiagonalOfMat( rho ) );
+    p := DiagonalOfMat( rho ) / tr;
+
+    colored := [];
+    seen := NewDictionary( [], true );
+    for k in [ 1 .. Length( gens ) ] do
+        for i in [ 1 .. n ] do
+            v := X[ i ];
+            w := v^gens[ k ];
+            j := LookupDictionary( posX, w );
+            if i <> j then
+                e := [ Minimum( i, j ), Maximum( i, j ) ];
+                key := Concatenation( String( e ), ":", String( k ) );
+                if LookupDictionary( seen, key ) = fail then
+                    AddDictionary( seen, key, true );
+                    Add( colored, [ e[ 1 ], e[ 2 ],
+                        Maximum( p[ e[ 1 ] ], p[ e[ 2 ] ] ) ] );
+                fi;
+            fi;
+        od;
+    od;
+
+    Sort( colored, function( a, b ) return a[ 3 ] < b[ 3 ]; end );
+
+    parent := [ 1 .. n ];
+    rank := List( [ 1 .. n ], i -> 0 );
+    find := function( x )
+        while parent[ x ] <> x do
+            x := parent[ x ];
+        od;
+        return x;
+    end;
+    union := function( a, b )
+        local ra, rb;
+        ra := find( a );
+        rb := find( b );
+        if ra = rb then
+            return false;
+        fi;
+        if rank[ ra ] < rank[ rb ] then
+            parent[ ra ] := rb;
+        elif rank[ ra ] > rank[ rb ] then
+            parent[ rb ] := ra;
+        else
+            parent[ rb ] := ra;
+            rank[ ra ] := rank[ ra ] + 1;
+        fi;
+        return true;
+    end;
+
+    births := [];
+    for edge in colored do
+        if not union( edge[ 1 ], edge[ 2 ] ) then
+            Add( births, edge[ 3 ] );
+        fi;
+    od;
+
+    total := Sum( List( births, b -> 1.0 - b ) );
+    if total = 0.0 then
+        entropy := 0.0;
+    else
+        entropy := -Sum( List( births,
+            b -> ( 1.0 - b ) / total * Log( ( 1.0 - b ) / total ) / Log( 2.0 ) ) );
+    fi;
+
+    return rec(
+        vertexCount      := n,
+        coloredEdgeCount := Length( colored ),
+        births           := births,
+        totalPersistence := total,
+        entropy          := entropy
+    );
+end );
+
+#############################################################################
+##
+##  ResidualLoss( pi, g )
+##
+InstallGlobalFunction( ResidualLoss, function( pi, g )
+    local Gm, Gn, K, C, coset, r, Dm, Dn, loss, classSize, imageG;
+
+    Gm := Source( pi );
+    Gn := Range( pi );
+    if not IsFinite( Gm ) then
+        Error( "ResidualLoss: the source must be finite" );
+    fi;
+    if Size( Gm ) > 100000 then
+        Error( "ResidualLoss: source too large for the GAP enumerator" );
+    fi;
+
+    K := Kernel( pi );
+    C := ConjugacyClass( Gm, g );
+    coset := RightCoset( K, g );
+    r := Length( Intersection( Elements( C ), Elements( coset ) ) );
+
+    classSize := Size( Gm ) / Size( Centralizer( Gm, g ) );
+    imageG := Image( pi, g );
+    Dm := Log( 1.0 * classSize ) / Log( 2.0 );
+    Dn := Log( 1.0 * Size( Gn ) / Size( Centralizer( Gn, imageG ) ) ) / Log( 2.0 );
+    loss := Log( 1.0 * r ) / Log( 2.0 );
+
+    return rec(
+        Dm            := Dm,
+        Dn            := Dn,
+        r             := r,
+        loss          := loss,
+        identityHolds := ( Dm - loss - Dn ) > -1.0e-9
+                          and ( Dm - loss - Dn ) < 1.0e-9
     );
 end );

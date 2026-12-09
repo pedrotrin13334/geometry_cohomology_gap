@@ -7,6 +7,11 @@
   classes, centralizer size, multiplicity.
 - `grigorchuk/orbitals.csv`: orbital ranks of the level actions on
   `X^n` for `n = 2..9`.
+- `grigorchuk/twist_pairs_levels_2_4.csv`: twist pairs of the level
+  extensions `1 -> N -> G_n -> G_{n-1} -> 1`. Levels 2 and 3 split. Level 4
+  does not split and has faithful action defect `I_alpha = 7`. Its cocycle
+  defect is not evaluated, since `32^127` normalized sections are out of
+  reach of enumeration.
 - `raw/`: raw GAP outputs. The level-6 spectrum took about 111 seconds and
   produced 61,216 conjugacy classes and 37 distinct centralizer sizes.
 
