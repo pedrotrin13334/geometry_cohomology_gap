@@ -1,0 +1,29 @@
+candidates: 2186
+
+two-level transport invariants:
+  (S0,S1)=(0, 26) n=  486  W1sum=    56.0  masssum min/max 0.551440329/0.551440329  C1sum min/max 11178/11178
+  (S0,S1)=(8, 18) n= 1458  W1sum=    56.0  masssum min/max 0.551440329/0.551440329  C1sum min/max 11178/11178
+  (S0,S1)=(40, 2) n=  242  W1sum=    88.0  masssum min/max 1.001371742/1.001371742  C1sum min/max 14418/14418
+  total W1sum = (array([56., 88.]), array([1944,  242]))
+
+spectrum of the Hellinger Gram matrix:
+  rank>1e-09: 3  participation 1.528  top energies [0.7791 0.2175 0.0033]
+  correlations of the top kernel coordinates with transport data:
+  PC1: S0=-0.860  a0=-0.860  mass0=-0.935  C10=-0.939  S1=+0.806  a1=+0.806  mass1=+0.918  C11=+0.923
+  PC2: S0=+0.498  a0=+0.498  mass0=+0.342  C10=+0.330  S1=-0.492  a1=-0.492  mass1=-0.200  C11=-0.175
+  PC3: S0=-0.109  a0=-0.109  mass0=-0.096  C10=-0.095  S1=+0.329  a1=+0.329  mass1=+0.342  C11=+0.342
+
+linear reconstruction of S0 from the child cloud: R^2 1.000000  (dim 6)
+
+kernel ridge regression of S1 from the child cloud:
+   hellinger: best lambda 1e-06  LOO R^2 1.0000
+   hellinger: best lambda 1e-06  5-fold test R^2 1.0000
+      linear: best lambda 1e-05  LOO R^2 0.9504
+      linear: best lambda 0.1  5-fold test R^2 0.9476
+  quadratic regression on shell masses: train R^2 1.0000  (dim 11)
+
+kernel ridge regression, LOO R^2 (Hellinger):
+   mass1: lambda 1e-05  R^2 1.0000
+     C11: lambda 1e-05  R^2 1.0000
+      S0: lambda 1e-05  R^2 1.0000
+   mass0: lambda 1e-05  R^2 1.0000

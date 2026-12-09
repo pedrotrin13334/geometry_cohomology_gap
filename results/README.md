@@ -84,8 +84,26 @@
   at `s=13`. A beam of three group paths ties Fisher through `s=7`,
   wins at `s=8` to `11`, and loses at `s=13` to `16`, so the split
   delay is bounded by about four levels. The greedy Fisher tower
-  remains the best long-run tower. Module lifts of dimension 2 and 3
-  are worse. All scripts and outputs are included.
+  remains the best long-run tower. Two exhaustive forced-jump probes
+  show that all optimal children at the base have next-level splitting
+  2 and all optimal children at the order-729 group have 26, so the
+  jump is a property of the group geometry. The full trade-off map at
+  that level has `(S0,S1) = (0,26), (8,18), (40,2)`, so the two-level
+  sum is at least 26. The split can be moved between levels but not
+  reduced, which is a two-level conservation law. The lift is an exact
+  Wasserstein transport, with the class increment equal to the
+  transport cost, and the two-level conservation extends to three
+  budgets: total W1 56, moved mass 0.551440 and centralizer load 11178.
+  Every class-optimal two-step lift lands on the same final cloud. The
+  2186 candidates at the critical group collapse to four
+  non-isomorphic child clouds, and the number of distinct clouds among
+  the minimum-split ties stays at 1 or 2 along all computed paths, so
+  the tower admits a finite-state cloud automaton description. The
+  optimal transports, the moment recursions and the four-state kernel
+  geometry are documented in the directory README. Module lifts of
+  dimension 2 and 3 are worse. The directory README includes a full
+  reproduction guide with the scanner build, the validation scripts,
+  the landscape, every tower and every probe.
 - `benchmarks.csv`: wall time, CPU time, and peak RSS for the large
   calculations.
 - `raw/`: raw GAP outputs. The level-6 spectrum took about 111 seconds and

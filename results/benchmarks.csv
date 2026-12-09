@@ -1,11 +1,19 @@
 date,computation,input,implementation,wall_s,cpu_s,maxrss_kb,notes
 2026-12-08,Grigorchuk level-6 centralizer spectrum,G6 order 2^42; 61216 classes,pure GAP,,111,,CPU time from the earlier run; wall and RSS were not recorded
-2026-12-08,Grigorchuk level-3 section profile,268435456 sections; order 128; kernel order 16,C kernel,79.12,77.72,142976,full enumeration; minDistinct=1; 16 minimizers; profile [[128,64]]
+2026-12-08,Grigorchuk level-3 section profile,268435456 sections; order 128; kernel order 16,C kernel,79.12,77.72,142976,"full enumeration; minDistinct=1; 16 minimizers; profile [[128,64]]"
 2026-12-08,Grigorchuk level-3 section profile bound,1000000 sections; order 128; kernel order 16,C kernel,1.71,0.311,142848,incomplete prefix; minimum in prefix is 4
 2026-12-08,Grigorchuk level-10 Schreier barcode,1024 vertices; 4 generators; transitive action,C kernel,1.58,0.136,167808,births=511; uniform Gibbs weights
 2026-12-08,Grigorchuk level-5 action on points and 2-subsets,528 vertices; 6 orbits,C kernel,1.45,0.054,149692,births=368; non-transitive action
-2026-12-08,Q8-kernel extension profile,SmallGroup(64,31); 2097152 sections,C kernel,2.38,0.418,142848,nonsplit; minDistinct=2; 528 minimizers; wall includes the D8 run
-2026-12-08,D8-kernel extension profile,SmallGroup(64,97); 2097152 sections,C kernel,2.38,0.425,142848,nonsplit; minDistinct=2; 1040 minimizers; wall includes the Q8 run
+2026-12-08,Q8-kernel extension profile,"SmallGroup(64,31); 2097152 sections",C kernel,2.38,0.418,142848,nonsplit; minDistinct=2; 528 minimizers; wall includes the D8 run
+2026-12-08,D8-kernel extension profile,"SmallGroup(64,97); 2097152 sections",C kernel,2.38,0.425,142848,nonsplit; minDistinct=2; 1040 minimizers; wall includes the Q8 run
 2026-12-08,Grigorchuk level-5 twist pair,G5 order 2^22; kernel order 1024; quotient order 4096,pure GAP,1.49,0.068,143104,Ialpha=12; nonsplit; Ic out of reach
 2026-12-08,Nottingham quotient class number,order exponent 14; order 3^14,C enumerator,296.9,235.0,,classes=441; abundance=24; wall includes the t=14 run
 2026-12-09,Exhaustive 4-state binary automaton screen,1048576 machines; 882345 growing,8 GAP shards,1274.5,1274.5,,max level-3 order 128; no candidate below eta3=0.5
+2026-12-09,Cloud transport tower verification,"15 lifts to order 3^19; base SmallGroup(81,12)",pure GAP,514.8,,,sum of per-level stepms; k=4779 at 3^19 density 0.406; W1=dk on all lifts
+2026-12-09,Two-level trade-off map,order-729 group; 2186 cocycles; 729 child cohomology scans,pure GAP with C scanner,190.0,,,"three profiles (0,26) 486; (8,18) 1458; (40,2) 242"
+2026-12-09,Candidate cloud and next-level profile,order-729 group; 2186 cocycles,pure GAP with C scanner,257.23,,,four cloud states; conservation mass 0.551440 and C1 load 11178 on the class-optimal set; kernel R^2 1.0 Hellinger and 0.948 linear
+2026-12-09,Group invariant probe across cloud states,order-729 group; 2 codes per cloud state,pure GAP,1.81,,,four non-isomorphic child groups; center orders 27 3 3 9; same final cloud for the class-optimal states
+2026-12-09,Cloud state counts Gupta-Sidki path,all min-split ties; levels s=4 to 14,pure GAP,33.22,,,counts 1 except s=12 (2)
+2026-12-09,Cloud state counts base 12 path,all min-split ties; levels s=4 to 14,pure GAP,67.47,,,counts 1 except s=12 and s=14 (2)
+2026-12-09,Cloud state counts base 9 path,all min-split ties; levels s=4 to 12,pure GAP,12.76,,,counts 1 except s=8 (2)
+2026-12-09,Cloud state counts base 297 path,all min-split ties; levels s=6 to 12,pure GAP,57.47,,,counts 1 except s=7 (2)

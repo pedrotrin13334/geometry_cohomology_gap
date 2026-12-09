@@ -1,0 +1,18 @@
+Q := CyclicGroup(3);;
+Mod := GModuleByMats(List(Pcgs(Q), x -> IdentityMat(1, GF(3))), GF(3));;
+C := CollectorSQ(Q, Mod, false);;
+Print("collector fields ", RecNames(C), "\n");
+r := CollectedWordSQ(C, [1,1], [1,1]);;
+Print("x*x word ", r.word, " tail ", r.tail, "\n");
+r2 := CollectedWordSQ(C, [1,1], [1,2]);;
+Print("x*x^2 word ", r2.word, " tail ", r2.tail, "\n");
+Q2 := AbelianGroup([3,3]);;
+Mod2 := GModuleByMats(List(Pcgs(Q2), x -> IdentityMat(1, GF(3))), GF(3));;
+C2 := CollectorSQ(Q2, Mod2, false);;
+r3 := CollectedWordSQ(C2, [1,1], [2,1]);;
+Print("a*b word ", r3.word, " tail ", r3.tail, "\n");
+r4 := CollectedWordSQ(C2, [2,1], [1,1]);;
+Print("b*a word ", r4.word, " tail ", r4.tail, "\n");
+cs2 := TwoCocycles(Q2, Mod2);;
+Print("cocycles ", cs2, "\n");
+QUIT;

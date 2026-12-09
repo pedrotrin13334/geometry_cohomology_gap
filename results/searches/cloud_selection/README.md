@@ -569,6 +569,371 @@ central C_p extension class, and the beam shows that delaying is also
 bounded. Both directions now point to the same conclusion for this
 family.
 
+### Forced jumps and the design conditions
+
+The design question is whether a chain can keep the splitting bounded
+by construction. Bounded splitting is enough: if S_n <= C for all n,
+then k_n = O(n) while the order is p^{s_0+n}, so eta -> 0. Two
+exhaustive probes measure the forced minimum.
+
+- From `SmallGroup(81,12)`, all 256 returned optimal lifts have
+  child minimum splitting exactly 2. There is no zero-splitting child
+  at all.
+- At the order-729 group of the Fisher path, all 256 returned optimal
+  lifts have child minimum splitting exactly 26. The jump from 2 to 26
+  is forced by the group geometry, not by the candidate sampling.
+
+The splitting set is the set of classes whose centralizer lies in the
+hyperplane q-perp of the commutator pairing. The probe says that for
+this group every achievable pairing puts exactly 26 classes into those
+hyperplanes. The cloud at that level cannot be lifted without moving
+that mass.
+
+A by-design subexponential group would need:
+
+1. no cyclic self-centralizer at any level,
+2. a pairing that avoids every centralizer hyperplane, or all but a
+   bounded number,
+3. a child whose own centralizer arrangement stays in the good
+   region.
+
+The probes show that condition 3 is the hard one. The child geometry
+is determined by the lift, and along the explored paths the forced
+minimum grows: 2 at order 243, 26 at order 729, then 96, 144, 530 and
+890.
+
+The full trade-off map over all 2186 cocycles at the order-729 level
+has exactly three values:
+
+| current split S0 | cocycles | next-level minimum S1 |
+|------------------|----------|------------------------|
+| 0 | 486 | 26 |
+| 8 | 1458 | 18 |
+| 40 | 242 | 2 |
+
+The two-level sum S0 + S1 is 26 for the first two rows and 42 for the
+third. The minimum over all cocycles is 26, achieved both by the
+class-minimal lift (0,26) and by the capacity-investing lift (8,18).
+The apparent reset (40,2) is worse over two levels, because it pays 40
+classes now to save 24 next.
+
+This is a two-level conservation law. The split cannot be reduced
+below 26 over two levels. It can only be moved between the current
+level and the next. The 0-to-8 exchange is exactly neutral: paying 8
+classes now saves 8 next, for the same total of 56 class increments
+over the two levels.
+
+The design question therefore has a precise answer at this group. A
+by-design construction would need a group where the minimum two-level
+sum is small and stays small. At the critical level of the Fisher
+path, the geometry fixes that sum at 26. The conservation is the
+mechanism behind the sawtooth, and it is stronger than the one-step
+analysis: it rules out any redistribution of the split between two
+consecutive levels as a way around the forced jump.
+
+The constructive program that remains is a search over group space,
+not lift space, for a family whose forced minimum splitting is
+uniformly bounded. The base scan and the exact minimum-S scanner are
+the tools. The probes show that the natural bases fail at the third or
+fourth level. Whether any finitely generated family in this class
+satisfies all three conditions is the remaining open question.
+
+## Transport geometry of the clouds
+
+The element cloud of G is the probability measure
+
+    P_G = sum over classes C of (1/|C|) delta_{c_C},
+
+equivalently P_G(c) = m_G(c)/|G| at each centralizer shell c. Its first
+moment is the class number,
+
+    sum_c c P_G(c) = sum_C 1 = k(G).
+
+The exact lift is a transport map. A class C of Q carries the mass
+1/c_C. If C is in S+ it moves to p c_C, otherwise it stays at c_C.
+Hence
+
+    P_E = (T_alpha)_# P_Q,     T_alpha(x) = p x on S+, x otherwise.
+
+The map is monotone and T(x) >= x, so P_E stochastically dominates P_Q
+and the Wasserstein-1 distance is the mean increment:
+
+    W1(P_Q, P_E) = k(E) - k(Q) = (p-1)(1+|S|).
+
+The class increment that the tower minimizes is therefore exactly the
+L1 transport cost of the cloud. The greedy minimum-|S| policy is the
+greedy Wasserstein policy, and the Fisher tie-break is the information
+geometric tie-break among the W1-minimal lifts.
+
+Every moment transforms by the same rule. For m >= 1,
+
+    M_m(E) = M_m(Q) + (p^m - 1) sum_{C in S+} c_C^{m-1}.
+
+The m-th moment sees the centralizer capacity sum K_{m-1} of the split
+set. The first two are
+
+    K_0 = 1 + |S|,              the class cost,
+    K_1 = sum_{C in S+} c_C,    the variance load,
+
+and the variance obeys
+
+    Var(E) = Var(Q) + (p^2 - 1) K_1 - (k(E)^2 - k(Q)^2).
+
+The moved Fisher mass is m_alpha = sum_{C in S+} 1/c_C. The mean
+transport distance per unit of moved mass is (p-1) K_0 / m_alpha, which
+is (p-1) times the harmonic mean of the split centralizers. The Fisher
+deficit satisfies 1 - BC = m_alpha - collision gain, where the collision
+gain is the affinity created when different parent shells land on the
+same child shell.
+
+A lift is therefore parametrized by the triple (K_0, m_alpha, K_1):
+class cost, information cost and variance load. The cohomological
+capacity is a fourth functional on the same splitting set. The
+algorithm controls the first, the Fisher tie-break controls the second
+up to the collision gain, and the third is induced.
+
+### Exact verification
+
+`cloud_transport.py` reconstructs the split classes from the parent and
+child clouds alone, by the descending mass recurrence
+
+    s_c = c P_E(p c) - (n_{p c} - s_{p c}) / p,
+
+where n_c = P_Q(c) c is the number of classes at shell c. It then
+checks the identities on every lift. On the base-12 Fisher tower all 15
+lifts pass exactly:
+
+- the reconstructed split counts are integers, error 0,
+- W1 = k(E) - k(Q) = (p-1)(1+|S|), error below 1e-15,
+- the second moment recursion holds, error below 1e-13,
+- the split count equals 1 + S, error 0.
+
+The independent Wasserstein column of `cloud_stats.py` also equals
+k(E) - k(Q) on all 15 levels. The data are in
+`tower_base12_fisher_transport.csv`. Selected rows, with the moved mass
+including the identity class:
+
+| order | k | S | 1+S | W1 | moved mass | K_1 | (1+S)/k | BC |
+|-------|---|----|-----|----|------------|-----|---------|----|
+| 81 | 33 | 0 | 1 | 2 | 0.01235 | 81 | 0.030 | 0.99365 |
+| 729 | 41 | 0 | 1 | 2 | 0.00137 | 729 | 0.024 | 0.99929 |
+| 2187 | 43 | 26 | 27 | 54 | 0.55007 | 10449 | 0.628 | 0.84856 |
+| 6561 | 97 | 96 | 97 | 194 | 1.00000 | 97281 | 1.000 | 0.68547 |
+| 59049 | 313 | 144 | 145 | 290 | 0.47691 | 844425 | 0.463 | 0.70974 |
+| 4782969 | 1209 | 8 | 9 | 18 | 0.00001 | 17537553 | 0.007 | 1.00000 |
+| 129140163 | 1395 | 1034 | 1035 | 2070 | 0.74293 | 1573255629 | 0.742 | 0.78702 |
+| 387420489 | 3465 | 656 | 657 | 1314 | 0.02624 | 3576066489 | 0.190 | 0.99825 |
+
+The profile shows the two regimes of the tower. Cloud-preserving lifts
+move a microscopic mass, as at order 4782969 where 9 split classes move
+one part in 10^5 of the elements and BC is 1 to five places. Splitting
+lifts move a macroscopic mass, as at order 6561 where every class
+splits, the moved mass is 1 and BC drops to 0.685. The class cost is
+large exactly when the moved mass is large, but the relation is not
+linear. The K_1 column shows why. At order 129140163 the split includes
+central classes, so 0.74 of the mass moves and K_1 is 1.6 billion. The
+variance load is carried by a few large centralizers.
+
+### Entropy and information
+
+The same data read as information geometry. The entropy of the element
+cloud is H = -sum_c P(c) log P(c), in nats. Along the base-12 tower the
+sequence of parent entropies is
+
+    0.349, 0.388, 0.388, 0.392, 1.016, 1.016, 1.004, 0.397, 0.653,
+    1.017, 0.922, 0.922, 0.947, 0.948, 1.006, 1.028.
+
+The cloud alternates between a concentrated state near H = 0.39 and a
+spread state near H = 1.0. The jumps coincide with the splitting lifts.
+
+| s | H parent | H child | JSD | TV | W1/|G| |
+|---|----------|---------|-----|----|--------|
+| 6 | 0.388 | 0.392 | 0.00050 | 0.0014 | 9.1e-4 |
+| 7 | 0.392 | 1.016 | 0.13307 | 0.4499 | 8.2e-3 |
+| 8 | 1.016 | 1.016 | 0.24004 | 0.4444 | 9.9e-3 |
+| 10 | 1.004 | 0.397 | 0.21414 | 0.4691 | 1.6e-3 |
+| 14 | 0.922 | 0.922 | 0.00000 | 0.0000 | 1.2e-6 |
+| 17 | 0.948 | 1.006 | 0.17362 | 0.4444 | 5.3e-6 |
+
+Raw Kullback-Leibler divergence is infinite on every splitting lift,
+because mass moves to shells that did not exist in the parent. The
+finite symmetrized divergence is the Jensen-Shannon divergence used in
+the table. On the Hellinger sphere, BC is the inner product of the
+square-root clouds and Fisher-Rao is 2 arccos BC. The W1/|G| column
+uses centralizer fractions c/|G|. It decays by orders of magnitude, but
+the JSD does not. The shape of the cloud does not converge to a fixed
+point. It oscillates between the two states. At s = 14 the two clouds
+coincide exactly in the absolute centralizer coordinate, with JSD = 0,
+TV = 0 and W1 = 18 = k(E) - k(Q).
+
+### The two-level conservation as a transport budget
+
+At the critical group of order 729, with k = 41 and D = 7, the full
+candidate set splits into exactly three two-level profiles:
+
+| S0 | S1 | cocycles | 1+S0 | 1+S1 | W1 budget | moved mass sum | C1 sum |
+|----|----|----------|------|------|-----------|----------------|--------|
+| 0 | 26 | 486 | 1 | 27 | 56 | 0.549611 | 11178 |
+| 8 | 18 | 1458 | 9 | 19 | 56 | 0.549611 | 11178 |
+| 40 | 2 | 242 | 41 | 3 | 88 | 0.999543 | 14418 |
+
+The moved mass is summed over the two levels and excludes the identity
+class, matching `mass_tradeoff.g`. Including both identity classes the
+common value is 0.551440. The C1 sum is the total centralizer load over
+the two splits.
+
+The endpoint is unique as well. Both class-optimal profiles produce the
+same cloud at order 6561,
+
+    27:2916, 81:2916, 243:648, 729:36, 2187:36, 6561:9,
+
+with k = 97. The 242 cocycles of the (40,2) profile produce a different
+cloud at the same order. The two-step composition is a monotone
+transport, so its W1 equals k(6561) - k(729) = 56, fixed by the endpoint
+mean. The moved mass and C1 sums are additional invariants of the
+factorization, not functions of the endpoint alone. The two-step
+class-optimal lift is therefore cloud-deterministic at the critical
+group. Every optimal two-level choice lands on the same cloud, and only
+the timing of the transport differs. The two class-optimal rows, 1944 of
+the 2186 cocycles, have the same total W1 budget 56 and the same total
+moved mass. Only the timing differs. The conservation law is therefore
+a transport statement: over two levels the split can be moved between
+the levels but neither the Wasserstein budget nor the Fisher mass can
+be reduced. The 486 cocycles with S0 = 0 spend nothing now and
+everything next. The 1458 cocycles with S0 = 8 split the budget
+differently. The 242 cocycles with S0 = 40 pay 88 over two levels, so
+they are not competitive.
+
+### Parametrized paths and the envelope
+
+A path of the tower is a sequence of split counts a_s = 1 + |S_s|. The
+class number is the exact cumulative transport,
+
+    k_s = k_0 + (p-1) sum_{t<s} a_t.
+
+A parametrized target path is a bound a_s <= A k_s^theta. If theta < 1,
+the class growth is subexponential in the level. If theta = 1 with
+A < 1, the density is rho = log(1 + (p-1) A) / log p. The observed
+paths give the empirical envelope. Pooled over the 76 lifts of all full
+tower runs:
+
+| theta | A_min |
+|-------|-------|
+| 0.60 | 25.8 |
+| 0.70 | 10.6 |
+| 0.80 | 4.64 |
+| 0.90 | 2.15 |
+| 0.95 | 1.47 |
+| 1.00 | 1.00 |
+
+The per-path log-log slopes of a against k lie between 0.90 and 1.36,
+so every computed path is in the linear transport regime. The best path
+has mean a/k = 0.245 and density 0.406. No computed path has theta < 1.
+The design target is therefore explicit: a path with a_s / k_s -> 0.
+The two-level conservation is the first obstruction. At k = 41 it
+forces 56 units of Wasserstein budget over two levels, hence k = 97 at
+the next level.
+
+### Kernel lift
+
+The square-root map Phi(P) = sqrt(P) sends clouds into the unit sphere
+of a Hilbert space, with inner product BC and chordal distance the
+Fisher-Rao distance. The lift acts on this feature space as a
+permutation when it is collision free. If no two parent shells land on
+the same child shell, sqrt(P_E) is the same permutation of sqrt(P_Q),
+and the transport is linear in the lifted space. Collisions, which are
+exactly the source of the collision gain in 1 - BC, are the only
+nonlinearity. The transport functionals are linear in P itself, that is
+in the degree-two Veronese feature of Phi. There are therefore two
+nested kernels on the same cloud family:
+
+    K_H(P,Q) = <sqrt(P), sqrt(Q)>     information kernel,
+    K_T(P,Q) = <P, Q>                 transport kernel.
+
+`candidate_clouds.g` computes the child cloud and the two-level
+transport profile for all 2186 cocycles of the critical group. The
+enumeration took 257 seconds. `kernel_geometry.py` builds the Gram
+matrices, the kernel PCA of the candidate clouds, and a kernel ridge
+regression of the next-level minimum split from the child cloud alone.
+
+The candidate set collapses to four cloud states:
+
+| S0 | cocycles | M0 | C1 first | next minimum S1 | child cloud |
+|----|----------|----|----------|-----------------|-------------|
+| 0 | 486 | 1 | 729 | 26 | 27:1944, 81:216, 729:24, 2187:3 |
+| 8 | 972 | 165 | 2349 | 18 | 27:1458, 81:702, 729:18, 2187:9 |
+| 8 | 486 | 73 | 1377 | 18 | 27:1944, 243:216, 729:24, 2187:3 |
+| 40 | 242 | 729 | 7857 | 2 | 81:1944, 243:216, 2187:27 |
+
+The S0=8 stratum has two geometric realizations with the same class
+cost. The first splits six classes at centralizer 27 and two central
+classes. The second splits all eight classes at centralizer 81. Both
+have next-level minimum 18 and both lie on the same two-level
+conservation level set, with total moved mass 0.551440 and total C1
+load 11178, yet their Fisher-Rao distance is 1.347. The same class
+cost can therefore be realized by two geometrically distinct transport
+plans.
+
+The four cloud states are four non-isomorphic child groups. The center
+orders are 27, 3, 3 and 9, the derived subgroup orders are 27, 81, 81
+and 81, and the abelian invariants are [3,3,9] and [3,3,3]. The two
+S0=8 realizations differ in the center, 3 against 9. The conservation
+therefore relates non-isomorphic groups: the three class-optimal child
+types all lead to the same final cloud.
+
+The four states sit on the Hellinger sphere with pairwise Fisher-Rao
+distances
+
+    0.570   (S0=0, S0=8 first realization)
+    0.896   (S0=0, S0=8 second realization)
+    2.531   (S0=0, S0=40)
+    1.347   (the two S0=8 realizations)
+    1.998   (S0=8 first, S0=40)
+    2.935   (S0=8 second, S0=40).
+
+The centered feature Gram matrix has rank 3, so the four clouds are
+affinely independent and span a tetrahedron. The full 2186-candidate
+geometry is a four-vertex simplex.
+
+The kernel results follow.
+
+- Linear reconstruction of S0 from the child cloud: R^2 = 1.000000.
+  The split count is an affine linear functional of the cloud, as the
+  transport recurrence predicts.
+- Kernel ridge regression of S1 from the cloud, Hellinger kernel:
+  leave-one-out and five-fold test R^2 both 1.0000. With the linear
+  transport kernel the five-fold test R^2 is 0.948. The information
+  kernel linearizes the next-level minimum on the four states, the
+  linear measure kernel does not.
+- The next-level minimum is constant on each cloud state (26, 18, 18,
+  2). At this group the lookahead is redundant. Reading the cloud and
+  the stratum gives the next minimum without a second cohomology scan.
+- Counting the distinct child clouds among all minimum-split ties
+  along the four computed paths gives only 1 or 2 at every level.
+  Base 12 has 1 at s = 4 to 11 and s = 13, and 2 at s = 12 and s = 14.
+  Gupta-Sidki has 1 everywhere except s = 12. Base 9 has 1 everywhere
+  except s = 8. Base 297 has 1 everywhere except s = 7, up to s = 12.
+  The cloud state space along the optimal path is a binary-branching
+  line, not a growing set. `cloud_tower_states.g` and its base
+  variants produce these counts.
+
+The perfect fit is interpolation on four points, not a general law. It
+shows that the information geometry of the current lift carries the
+next cohomological minimum at this group. The state count measurement
+answers the question of whether the number of cloud states stays small
+along a tower. It does. Along all four computed paths the number of
+distinct child clouds among the minimum-split ties is at most two, and
+the count is one at almost every level.
+
+The tower therefore admits a finite-state description on clouds, with a
+binary branch at rare levels. The clean setting for the self-similar
+action is now explicit. States are cloud states. Transitions are the
+minimum-split lifts. The fibre of a state, the hundreds of cocycles
+that produce the same cloud, supplies the action. The moments and the
+split count are linear coordinates on the state. The four-state
+computation at the critical group is the first transition table of this
+cloud automaton.
+
 ## Conclusion
 
 The central C_p construction is optimal at each level in the strong
@@ -602,3 +967,83 @@ separates class count from cloud movement, and the precise conditions
 that a successful custom construction must satisfy. The next decisive
 test is a longer tower, or a proof that the splitting fraction has a
 positive limit.
+
+## Reproduction
+
+Dependencies: GAP with the `geometry_cohomology_gap` package and the
+FR package visible, gcc, and python3.
+
+Build the scanner:
+
+    gcc -O3 -march=native -o scan_splitting scan_splitting.c
+
+Validation:
+
+    gap -q validate_collector.g    # collector scan vs ConjugacyLiftProfile
+    gap -q validate_c_scan.g       # C scanner vs GAP enumeration
+    gap -q validate_frattini.g     # generator-rank criterion
+    gap -q validate_tail_format.g  # collected-tail matrix format
+
+Landscape:
+
+    gap -q base_scan.g > base_scan.out
+
+Towers:
+
+    gap -q cloud_tower.g > tower_slow_greedy.out
+    gap -q cloud_tower_fast.g > tower_fast_fisher_rank.out
+    gap -q cloud_tower_capacity.g > tower_capacity_297_fixed.out
+    gap -q cloud_tower_capacity469.g > tower_capacity_469_fixed.out
+    gap -q cloud_tower_capacity12.g > tower_capacity_12_maxD.out
+    gap -q cloud_tower_floor12.g > tower_floor_12.out
+    gap -q cloud_tower_lookahead.g > tower_lookahead_stride_full.out
+    gap -q cloud_tower_beam.g > tower_beam_full.out
+
+Probes:
+
+    gap -q zero_probe.g            # all optimal children at base 81,12
+    gap -q zero_probe6.g           # all optimal children at the order-729 group
+    gap -q full_tradeoff_Q2.g      # all 2186 cocycles, (S0,S1) map
+
+Tables:
+
+    python3 parse_base_scan.py
+    python3 parse_tower.py tower_slow_greedy.out tower_slow_greedy.csv
+    python3 parse_fast.py tower_fast_fisher_rank.out tower_fast_fisher_rank.csv
+    python3 parse_lookahead.py tower_lookahead_stride_full.out
+    python3 make_csvs.py
+
+The archived `tower_capacity_297_oldscanner.out` is from the earlier
+two-argument scanner. Its later levels are contaminated by the scanner
+interface change and are kept only as a historical record. Rerunning
+the fixed `cloud_tower_capacity.g` produces valid data.
+
+Concurrency note: the tower scripts use fixed temporary file names for
+the scanner. Scripts that share a prefix must not run at the same time.
+The prefixes are visible in the script headers: `/tmp/scan_in_cap.txt`
+for the capacity family, `/tmp/la_` for the lookahead family, and
+`/tmp/be_` for the beam. The variants capacity12, capacity469 and
+lookahead469 use distinct prefixes.
+
+Data map:
+
+- `README.md`: this file, the results and the conditions.
+- `base_scan.g`, `base_scan.out`, `base_scan.csv`: the capacity
+  landscape of all groups of order 3^4 to 3^6.
+- `scan_splitting.c`: the excess-stratified C scanner.
+- `cloud_tower*.g`: the tower scripts (greedy, Fisher, capacity,
+  floor, lookahead, beam).
+- `validate_*.g`: the method validations.
+- `zero_probe*.g`, `full_tradeoff_Q2.g`: the forced-jump and trade-off
+  probes.
+- `tower_*.out`, `tower_*.csv`: every run and its table.
+- `gs3_full_spectra.*`: the full Gupta-Sidki spectra at levels 3 and 4.
+- `module_dim2_order81.*`, `module_dim3_order243.*`: the module lift
+  experiments.
+- `correction_small.*`, `joint_Sc.*`, `power_test.*`: the capacity
+  formula checks, the joint (S,c) frontier and the power-coordinate
+  classification.
+
+The narrative record is in `results/logbook.md` under
+"Reverse-engineering the lift recursion for class growth", and the
+index entry is in `results/README.md`.
