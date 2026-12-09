@@ -50,6 +50,19 @@
   surviving mainline settles at positive density. Shalev's coclass bound
   and the metabelian cube-root bound together rule out this finite
   coclass route to subexponential growth.
+- `searches/restricted_nottingham/`: the Nottingham subgroups with
+  degrees `1 mod k`, a structurally new infinite coclass family. The
+  `k = 2` class numbers match the full Nottingham class numbers at the
+  same orders, so the family does not improve the growth. The C
+  enumerator and the corrected data table are included.
+- `searches/vector_nottingham/`: the Nottingham group over `F_q` with a
+  field-arithmetic C enumerator. The densities are about `0.7` for
+  `q = 9` and `0.8` for `q = 27`, higher than the prime-field
+  Nottingham values. The larger kernel defeats the larger unit orbit.
+- `searches/ggs/`: the GGS scan data and the Gupta-Sidki level-4 test.
+  The standard Gupta-Sidki type has `eta3 = 0.321` at order `3^9` and
+  level-4 order `3^23`. The FR package group is a different
+  normalization, with level-4 class number `18091` and `eta4 = 0.434`.
 - `benchmarks.csv`: wall time, CPU time, and peak RSS for the large
   calculations.
 - `raw/`: raw GAP outputs. The level-6 spectrum took about 111 seconds and

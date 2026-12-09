@@ -174,17 +174,26 @@ found capable children immediately. The mainline cocycle is
     (2, 0, 0, 0, 1)
 
 in that basis. It gives a level-8 group with `k = 15649` and abundance
-`162`, and a level-9 group with `k = 78149` and abundance `813`. The
-abundance sequence along the mainline is
+`162`, a level-9 group with `k = 78149` and abundance `813`, and a
+level-10 group with `k = 78649` and abundance `818`. The abundance
+sequence along the mainline is
 
-    32, 162, 813
+    32, 162, 813, 818
 
-at levels 7, 8, 9. It grows by a factor of about five per level, and
-the density
+at levels 7, 8, 9, 10. The first jump is by a factor of five, and the
+second is nearly flat, an increase of less than one percent. The
+density
 
     log_5 k(G_n) / n
 
-is `0.716, 0.752, 0.781`, increasing toward one.
+is `0.715, 0.750, 0.778, 0.700`. It rises through level 9 and then
+falls at level 10.
+
+The level-10 value is a lower bound on the mainline: the systematic
+scan records the first capable child in each shard, and there may be a
+higher class number on the same level. Even so, the plateau is the
+first slow-growth signal in the maximal class towers and is the
+strongest subexponential candidate found so far.
 
 The coefficient pattern is structured, not random. The curves
 `(2,0,x,0,1)` give capable children with `k = 3649` and level-9 class

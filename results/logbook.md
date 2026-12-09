@@ -602,14 +602,21 @@ found capable children immediately. The mainline cocycle is
     (2, 0, 0, 0, 1)
 
 in that basis. It gives a level-8 group with `k = 15649` and abundance
-`162`, and a level-9 group with `k = 78149` and abundance `813`. The
-abundance sequence along the mainline is
+`162`, a level-9 group with `k = 78149` and abundance `813`, and a
+level-10 group with `k = 78649` and abundance `818`. The abundance
+sequence along the mainline is
 
-    32, 162, 813
+    32, 162, 813, 818
 
-at levels 7, 8, 9, growing by a factor of about five per level. The
-density `log_5 k(G_n)/n` is `0.716, 0.752, 0.781`, increasing toward
-one.
+at levels 7, 8, 9, 10. The first jump is by a factor of five. The
+second is nearly flat, an increase of less than one percent. The
+density `log_5 k(G_n)/n` is `0.715, 0.750, 0.778, 0.700`. It rises
+through level 9 and falls at level 10.
+
+The level-10 value is a lower bound on the mainline, because the
+systematic scan records the first capable child in each shard. Even so,
+the plateau is the first slow-growth signal in the maximal class towers
+and the strongest subexponential candidate found so far.
 
 The coefficient pattern is structured. The curves `(2,0,x,0,1)` give
 capable children with `k = 3649` and level-9 class numbers `3749` or
@@ -650,6 +657,75 @@ the non-metabelian ones. The computed coclass-two mainline has density
 near 0.6. Finite coclass does not give subexponential growth.
 
 Files: `results/searches/coclass2/README.md`.
+
+#### Restricted Nottingham groups: a new infinite coclass family
+
+The Nottingham group with degrees restricted to `i = 1 mod k` is closed
+under composition, because every increment `j-1` is divisible by `k`.
+The result is a new family of infinite coclass pro-p groups. At `k = 1`
+it is the full Nottingham group.
+
+The class numbers were computed with a C enumerator
+(`results/searches/restricted_nottingham/restricted_nottingham.c`) that
+restricts the coefficient space and uses the same truncated composition
+and inverse-generator formulas. The `k = 1` case reproduces the known
+Nottingham values `17` at order `3^4` and `41` at order `3^6`.
+
+For `k = 2` the allowed degrees are `3, 5, 7, ...`. The densities
+`log_3 k / m`, with `m` the number of allowed degrees, are
+
+```
+m:     3     4     5     6     7     8     9     10    11    12    13
+dens:  0.728 0.645 0.647 0.564 0.531 0.538 0.494 0.476 0.446 0.426 0.408
+```
+
+The class numbers match the full Nottingham class numbers at the same
+order exactly. At orders `3^12` and `3^13` both have class numbers
+`273` and `339`, and the abundances `0,0,1,1,2,5,6,9,11,14,18` for
+`m = 3..13` are the full Nottingham abundance sequence. The restricted
+subgroup is a different infinite coclass group with the same
+class-number growth, not an improvement. The densities are the full
+Nottingham densities, continuing to `0.369` at order `3^16` and still
+above `1/3`.
+
+The `k = 3` family has higher densities, about `0.70` to `0.92`. The
+`k = 4` and `k = 5` families reproduce the `k = 2` class-number
+sequence after the first levels.
+
+The conclusion is that the restricted Nottingham subgroups do not
+cross the cube-root barrier. The construction is recorded as a
+structural example of a new infinite coclass group, not as a route to
+subexponential class growth.
+
+Files: `results/searches/restricted_nottingham/README.md`.
+
+#### Vector-valued Nottingham groups and the GGS level-4 test
+
+The Nottingham group over `F_q`, `q = p^d`, has level kernel `F_q` and
+unit group `F_q^*` acting transitively on the nonzero scalars. This was
+tested as a representation-theoretic construction. The class numbers
+were computed with a field-arithmetic C enumerator
+(`results/searches/vector_nottingham/nottingham_fq.c`). The prime field
+case reproduces the known values `17` and `41`.
+
+For `q = 9` the densities `log_p k/(d(t-1))` are `0.763, 0.708, 0.718,
+0.711, 0.692` at orders `3^6` to `3^14`. For `q = 27` they are `0.802,
+0.847, 0.808` at orders `3^9` to `3^15`. The field construction is
+worse than the prime-field Nottingham, whose densities are near `0.5`.
+The larger kernel multiplies the class number faster than the larger
+unit group merges orbits. The construction does not force
+subexponential growth.
+
+The GGS scan contains a separate self-similar lead. The Gupta-Sidki
+type on the ternary tree has orders `3, 81, 19683, 3^23`, classes
+`3, 17, 99`, and per-level exponent `eta3 = 0.3208`, below `1/3`. The
+level-4 order is `3^23` and its class number is the decisive test. The
+FR package's built-in `GuptaSidkiGroup` is a different normalization,
+with level orders `3^7` and `3^19` and level-4 class number `18091`,
+giving `eta4 = 0.434`. It is not the standard Gupta-Sidki automaton.
+
+Files: `results/searches/vector_nottingham/README.md`,
+`results/searches/ggs/README.md`.
 
 #### Affine unitriangular and congruence groups
 
