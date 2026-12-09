@@ -1,0 +1,9 @@
+date,computation,input,implementation,wall_s,cpu_s,maxrss_kb,notes
+2026-12-08,Grigorchuk level-6 centralizer spectrum,G6 order 2^42; 61216 classes,pure GAP,,111,,CPU time from the earlier run; wall and RSS were not recorded
+2026-12-08,Grigorchuk level-3 section profile,268435456 sections; order 128; kernel order 16,C kernel,79.12,77.72,142976,full enumeration; minDistinct=1; 16 minimizers; profile [[128,64]]
+2026-12-08,Grigorchuk level-3 section profile bound,1000000 sections; order 128; kernel order 16,C kernel,1.71,0.311,142848,incomplete prefix; minimum in prefix is 4
+2026-12-08,Grigorchuk level-10 Schreier barcode,1024 vertices; 4 generators; transitive action,C kernel,1.58,0.136,167808,births=511; uniform Gibbs weights
+2026-12-08,Grigorchuk level-5 action on points and 2-subsets,528 vertices; 6 orbits,C kernel,1.45,0.054,149692,births=368; non-transitive action
+2026-12-08,Q8-kernel extension profile,SmallGroup(64,31); 2097152 sections,C kernel,2.38,0.418,142848,nonsplit; minDistinct=2; 528 minimizers; wall includes the D8 run
+2026-12-08,D8-kernel extension profile,SmallGroup(64,97); 2097152 sections,C kernel,2.38,0.425,142848,nonsplit; minDistinct=2; 1040 minimizers; wall includes the Q8 run
+2026-12-08,Grigorchuk level-5 twist pair,G5 order 2^22; kernel order 1024; quotient order 4096,pure GAP,1.49,0.068,143104,Ialpha=12; nonsplit; Ic out of reach

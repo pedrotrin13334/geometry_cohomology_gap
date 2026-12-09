@@ -376,17 +376,21 @@ end );
 InstallGlobalFunction( ColoredSchreierBarcode, function( G, X, gens, theta )
     local n, posX, i, k, s, v, w, j, A, B, L, MatExp, rho, tr, p,
           colored, seen, key, e, parent, rank, find, union, births, total,
-          entropy, edge;
+          entropy, edge, thetaF;
 
     n := Length( X );
     if n > 64 then
-        Error( "ColoredSchreierBarcode: vertex set too large for the GAP matrix exponential" );
+        if IsBound( _GibbsBarcodeC ) then
+            return GibbsBarcodeC( G, X, gens, theta );
+        fi;
+        Error( "ColoredSchreierBarcode: vertex set too large for the GAP matrix exponential; build the kernel extension" );
     fi;
     if Length( gens ) <> Length( theta ) then
         Error( "ColoredSchreierBarcode: theta and gens have different lengths" );
     fi;
-    if Sum( theta ) < 1.0 - 1.0e-9 or Sum( theta ) > 1.0 + 1.0e-9
-       or not ForAll( theta, t -> t > 0.0 ) then
+    thetaF := List( theta, t -> 1.0 * t );
+    if Sum( thetaF ) < 1.0 - 1.0e-9 or Sum( thetaF ) > 1.0 + 1.0e-9
+       or not ForAll( thetaF, t -> t > 0.0 ) then
         Error( "ColoredSchreierBarcode: theta must lie in the open simplex" );
     fi;
 
@@ -408,7 +412,7 @@ InstallGlobalFunction( ColoredSchreierBarcode, function( G, X, gens, theta )
     B := List( A, a -> a + TransposedMat( a ) );
     L := IdentityMat( n, 0.0 );
     for k in [ 1 .. Length( gens ) ] do
-        L := L - 0.5 * theta[ k ] * B[ k ];
+        L := L - 0.5 * thetaF[ k ] * B[ k ];
     od;
 
     MatExp := function( M, terms )
@@ -492,7 +496,7 @@ InstallGlobalFunction( ColoredSchreierBarcode, function( G, X, gens, theta )
         fi;
     od;
 
-    total := Sum( List( births, b -> 1.0 - b ) );
+    total := 0.0 + Sum( List( births, b -> 1.0 - b ) );
     if total = 0.0 then
         entropy := 0.0;
     else
@@ -649,5 +653,49 @@ InstallGlobalFunction( SectionProfileC, function( arg )
         sectionsEvaluated   := res.sectionsEvaluated,
         complete            := res.complete,
         cpuMilliseconds     := Runtime() - t0
+    );
+end );
+
+#############################################################################
+##
+##  GibbsBarcodeC( G, X, gens, theta )
+##
+InstallGlobalFunction( GibbsBarcodeC, function( G, X, gens, theta )
+    local n, posX, i, s, v, perms, thetaF, args, res;
+
+    if not IsBound( _GibbsBarcodeC ) then
+        Error( "GibbsBarcodeC: the kernel extension is not loaded" );
+    fi;
+    if Length( gens ) <> Length( theta ) then
+        Error( "GibbsBarcodeC: theta and gens have different lengths" );
+    fi;
+    thetaF := List( theta, t -> 1.0 * t );
+    if Sum( thetaF ) < 1.0 - 1.0e-9 or Sum( thetaF ) > 1.0 + 1.0e-9
+       or not ForAll( thetaF, t -> t > 0.0 ) then
+        Error( "GibbsBarcodeC: theta must lie in the open simplex" );
+    fi;
+
+    n := Length( X );
+    if n > 1024 then
+        Error( "GibbsBarcodeC: vertex set larger than 1024" );
+    fi;
+
+    posX := NewDictionary( X, true );
+    for i in [ 1 .. n ] do
+        AddDictionary( posX, X[ i ], i );
+    od;
+
+    perms := Concatenation( List( gens,
+        s -> List( X, v -> LookupDictionary( posX, v^s ) ) ) );
+
+    args := [ n, perms, thetaF, 20 ];
+    res := _GibbsBarcodeC( args );
+
+    return rec(
+        vertexCount      := res.vertexCount,
+        coloredEdgeCount := res.coloredEdgeCount,
+        births           := res.births,
+        totalPersistence := res.totalPersistence,
+        entropy          := res.entropy
     );
 end );

@@ -13,6 +13,12 @@
       <#Include Label="GrigorchukSpectrum">
       <#Include Label="OrbitalRank">
       <#Include Label="ColoredBettiNumbers">
+      <#Include Label="TwistPair">
+      <#Include Label="OrbitalComplex">
+      <#Include Label="ColoredSchreierBarcode">
+      <#Include Label="ResidualLoss">
+      <#Include Label="SectionProfileC">
+      <#Include Label="GibbsBarcodeC">
     </Section>
   </Chapter>
 </Book>

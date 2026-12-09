@@ -251,3 +251,23 @@ DeclareGlobalFunction( "ResidualLoss" );
 ##  </#GAPDoc>
 ##
 DeclareGlobalFunction( "SectionProfileC" );
+
+#############################################################################
+##
+##  <#GAPDoc Label="GibbsBarcodeC">
+##  <ManSection>
+##  <Func Name="GibbsBarcodeC" Arg="G, X, gens, theta"/>
+##  <Returns>the lower-star barcode of the Fisher-weighted colored Schreier
+##  graph, computed by the kernel extension.</Returns>
+##  <Description>
+##  The kernel computes <M>e^{-L}</M> for
+##  <M>L = I - \frac12 \sum_i \theta_i (A_{s_i}+A_{s_i}^T)</M> by scaling and
+##  squaring, with the Taylor Horner steps applied in <M>O(g n^2)</M>, and
+##  then runs Kruskal's algorithm on the colored edges. It supports up to
+##  1024 vertices, compared with 64 for the pure GAP implementation in
+##  <Ref Func="ColoredSchreierBarcode"/>.
+##  </Description>
+##  </ManSection>
+##  </#GAPDoc>
+##
+DeclareGlobalFunction( "GibbsBarcodeC" );

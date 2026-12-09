@@ -24,6 +24,8 @@ This package provides:
   colored Schreier data without materializing the flag complex.
 - `SectionProfileC(E, N)`: the C kernel for streaming section enumeration,
   with the pure-GAP `ExtensionProfile` as the reference implementation.
+- `GibbsBarcodeC(G, X, gens, theta)`: the C kernel for the Gibbs state and
+  barcode, with the pure-GAP `ColoredSchreierBarcode` as the reference.
 - `TwistPair(E, N)`, `OrbitalComplex(G, X)`, `ColoredSchreierBarcode(G, X,
   gens, theta)`, and `ResidualLoss(pi, g)`.
 
@@ -73,6 +75,7 @@ tables. See `results/README.md`.
 
 ## Status
 
-Version 0.1.0 is the first validated core. The C section enumerator is
-implemented and tested against `ExtensionProfile`; the Gibbs barcode kernel is
-planned.
+Version 0.1.0 is the first validated core. Both C kernels are implemented and
+tested against their pure-GAP reference implementations: the section
+enumerator against `ExtensionProfile`, and the Gibbs barcode against
+`ColoredSchreierBarcode`.

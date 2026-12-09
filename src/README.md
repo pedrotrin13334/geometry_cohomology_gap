@@ -27,11 +27,19 @@ The GAP entry point is `SectionProfileC(E, N[, limit])`. It builds the
 multiplication table of `E` on the GAP side and passes flat integer tables to
 the kernel `_SectionProfileC`.
 
-## Planned: gibbs_barcode.c
+## gibbs_barcode.c
 
-Dense scaling-and-squaring computation of the Gibbs state diagonal and
-Kruskal's algorithm on the colored Schreier edges, to move
-`ColoredSchreierBarcode` beyond the current 64-vertex limit.
+Computes the Gibbs state diagonal of
+
+```
+L = I - 1/2 sum_k theta_k (A_k + A_k^T)
+```
+
+by scaling and squaring, then runs Kruskal's algorithm on the colored
+Schreier edges. The Taylor Horner steps use the sparse structure of `L` and
+cost `O(g n^2)` each; only the scaling squarings are dense `n^3` products.
+The kernel supports up to 1024 vertices and is used automatically by
+`ColoredSchreierBarcode` when the vertex set has more than 64 points.
 
 ## Build
 

@@ -3,16 +3,21 @@ GAC ?= gac
 
 ARCH := $(shell $(GAP) -q -A -c 'Print(GAPInfo.Architecture,"\n");' < /dev/null 2>/dev/null)
 BINDIR := bin/$(ARCH)
-TARGET := $(BINDIR)/geometry_cohomology_gap.so
-SOURCES := src/section_profile.c
+SECTION_TARGET := $(BINDIR)/geometry_cohomology_gap.so
+BARCODE_TARGET := $(BINDIR)/gibbs_barcode.so
+TARGETS := $(SECTION_TARGET) $(BARCODE_TARGET)
 
-all: $(TARGET)
+all: $(TARGETS)
 
-$(TARGET): $(SOURCES)
+$(SECTION_TARGET): src/section_profile.c
 	mkdir -p $(BINDIR)
-	$(GAC) -d -o $(TARGET) $(SOURCES)
+	$(GAC) -d -o $@ src/section_profile.c
+
+$(BARCODE_TARGET): src/gibbs_barcode.c
+	mkdir -p $(BINDIR)
+	$(GAC) -d -o $@ src/gibbs_barcode.c
 
 clean:
-	rm -f $(TARGET)
+	rm -f $(TARGETS)
 
 .PHONY: all clean

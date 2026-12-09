@@ -45,4 +45,18 @@ if IsBound(_SectionProfileC) then
     fi;
 fi;
 
+if IsBound(_GibbsBarcodeC) then
+    C4p := CyclicGroup(IsPermGroup,4);;
+    a4 := GeneratorsOfGroup(C4p)[1];;
+    gb := GibbsBarcodeC(C4p,[1..4],[a4],[1.0]);;
+    if Length(gb.births) <> 1
+       or gb.totalPersistence < 0.749999 or gb.totalPersistence > 0.750001 then
+        Error("GibbsBarcodeC(C4) failed");
+    fi;
+    gd := GibbsBarcodeC(Group((1,2)),[1..4],[(1,2)],[1.0]);;
+    if Length(gd.births) <> 0 or gd.totalPersistence <> 0.0 then
+        Error("GibbsBarcodeC(disconnected) failed");
+    fi;
+fi;
+
 Print("core tests passed\n");

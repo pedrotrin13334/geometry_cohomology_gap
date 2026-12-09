@@ -1,0 +1,3 @@
+group_id,kernel_id,quotient_id,sections,minDistinct,Ic,minimizingSections,centralizerSize,multiplicity,complete,cpu_ms,wall_s,maxrss_kb
+31,[8,4],[8,1],2097152,2,1,528,64,64,true,418,2.38,142848
+97,[8,3],[8,2],2097152,2,1,1040,64,64,true,425,2.38,142848

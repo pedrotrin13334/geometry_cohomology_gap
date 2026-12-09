@@ -7,11 +7,31 @@
   classes, centralizer size, multiplicity.
 - `grigorchuk/orbitals.csv`: orbital ranks of the level actions on
   `X^n` for `n = 2..9`.
-- `grigorchuk/twist_pairs_levels_2_4.csv`: twist pairs of the level
-  extensions `1 -> N -> G_n -> G_{n-1} -> 1`. Levels 2 and 3 split. Level 4
-  does not split and has faithful action defect `I_alpha = 7`. Its cocycle
-  defect is not evaluated, since `32^127` normalized sections are out of
-  reach of enumeration.
+- `grigorchuk/twist_pairs_levels_2_5.csv`: twist pairs of the level
+  extensions `1 -> N -> G_n -> G_{n-1} -> 1`. Levels 2 and 3 split. Levels 4
+  and 5 do not split, with faithful action defects `I_alpha = 7` and
+  `I_alpha = 12`. Their cocycle defects are not evaluated, since the section
+  counts `32^127` and `1024^4095` are out of reach of enumeration.
+- `grigorchuk/section_profile_level3.csv`: the full section profile of the
+  level-3 extension, computed by the C kernel. All `268435456` normalized
+  sections were evaluated: the minimum is one distinct cocycle value,
+  attained by 16 sections, with profile `[[128,64]]`.
+- `grigorchuk/barcodes_levels_7_10.csv`: Gibbs barcodes of the transitive
+  level actions of degree `128` to `1024`. Since the action is transitive,
+  the Gibbs weights are uniform and the barcode is degenerate in weight; the
+  table benchmarks the kernel.
+- `grigorchuk/barcodes_pairs_levels_4_5.csv`: barcodes of the non-transitive
+  action on level points together with their 2-subsets. The level-5 case has
+  528 vertices, 6 orbits, and 368 bars.
+- `nonabelian_extensions/profiles_order64.csv`: exact profiles of two
+  non-split extensions of order 64 with non-abelian kernel and `2^21`
+  normalized sections. `SmallGroup(64,31)` has kernel `Q8` and quotient
+  `C8`. `SmallGroup(64,97)` has kernel `D8` and quotient `C4 x C2`. In both,
+  the minimum number of distinct cocycle values is 2, every value is
+  central, and the GAP reference refuses the instance by its section-count
+  guard.
+- `benchmarks.csv`: wall time, CPU time, and peak RSS for the large
+  calculations.
 - `raw/`: raw GAP outputs. The level-6 spectrum took about 111 seconds and
   produced 61,216 conjugacy classes and 37 distinct centralizer sizes.
 
@@ -22,7 +42,12 @@ From the package root:
 ```bash
 gap -q -A results/grigorchuk/export_spectra.g
 gap -q -A results/grigorchuk/export_orbitals.g
+gap -q -A results/grigorchuk/export_section_profile.g
+gap -q -A results/grigorchuk/export_barcodes.g
 ```
+
+The section-profile script requires the kernel extension. Build it first
+with `make`.
 
 The scripts assume the package is installed in `~/.gap/pkg` or otherwise
 visible to GAP.

@@ -1,0 +1,2 @@
+level,order,kernelOrder,quotientOrder,sections,minDistinct,minimizingSections,centralizerSize,multiplicity,complete,implementation,wall_s,cpu_s,maxrss_kb
+3,128,16,8,268435456,1,16,128,64,true,C kernel,79.12,77.72,142976
