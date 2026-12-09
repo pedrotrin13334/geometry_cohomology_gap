@@ -61,9 +61,23 @@ against the publisher record.
   DOI 10.1112/S002461070300454X (verify).
 - Known: linear growth is impossible, and many known pro-p groups have
   exponential growth. No example with polynomial or intermediate growth is
-  known.
+  known. Jaikin-Zapirain (Adv. Math. 2011) proves the super-logarithmic
+  bound `k(G) > C log log n / (log log log n) * log n` for nilpotent groups
+  of order `n`, and notes the bound `a(G) >= sqrt(m)/(3p^3) - 1` for the
+  abundance. Poland's theorem says abundance zero forces maximal class and
+  order at most `p^(p+2)`, so every infinite tower must have positive
+  abundance after level `p + 2`.
 - Finite object: class numbers k(G_n) of the level quotients, read from the
   centralizer spectrum. The package reaches orders 2^42 and 3^29.
+- Computed: the p = 3 maximal class main line has the exact class number
+  `k(G_n) = 3^(n-2) + 8` for `n = 3..12`, so its density tends to one.
+  The minimal class numbers at levels 3 to 7 are `11, 17, 19, 41, 107` and
+  the minimal groups do not form a coherent sequence. For p = 5 the
+  abundance-zero chain is coherent through level 7 with class numbers
+  `49, 53, 73, 77`, and level 8 forces abundance at least one. The
+  permutation-module lamplighter tower has density one, and the affine
+  unitriangular and congruence-subgroup towers have densities between
+  one third and one half. Every tested tower is exponential.
 - Why not cohomolo: class growth is a conjugacy invariant.
 - Fit: high for new data. The cube-root conjecture is a quantitative
   refinement for binary branch groups.

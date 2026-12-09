@@ -34,6 +34,16 @@
   the export script, and the reproduction instructions. The class numbers
   match Palfy's published abundance formula for order exponents up to 10 and
   extend it to exponent 14.
+- `searches/lamplighter/`: the exact class number formula for the
+  wreath products `C_p wr C_{p^n}`. The formula gives
+  `k(L_n) = sum phi(p^r) N_p(p^(n-r))`, reproduces the computed values
+  `13, 56, 4192`, and predicts `134224064` at level 5. The density tends to
+  one, so permutation-module designs have maximal class growth.
+- `searches/maximal_class/`: maximal class towers for `p = 3, 5, 7`, the
+  exact formula `k(G_n) = 3^(n-2) + 8` for the `p = 3` main line, the
+  abundance-zero chains and Poland's theorem, affine unitriangular
+  extensions, and congruence subgroups of `SL_2` and `SL_3`. All tested
+  towers have exponential class growth.
 - `benchmarks.csv`: wall time, CPU time, and peak RSS for the large
   calculations.
 - `raw/`: raw GAP outputs. The level-6 spectrum took about 111 seconds and

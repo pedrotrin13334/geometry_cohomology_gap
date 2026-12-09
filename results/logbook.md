@@ -457,3 +457,134 @@ orders `1,4,64,2048,2097152`, class numbers `1,4,25,86,1100`, exponents
 stabilizer has orders `1,16,512,524288`, class numbers `1,16,104,2168`,
 exponents `1,0.540,0.438`, and density `0.583`. Both are at or above the
 full tower. The subgroup route does not produce slower class growth.
+
+### Reverse-engineering the lift recursion for class growth
+
+Date: 2026-12-09.
+
+The design target is a pro-p tower whose class numbers grow
+subexponentially in the order exponent. The lift recursion
+
+    k(E) = sum over classes C of Q of (number of orbits on the fibre
+           over C under the preimage centralizer)
+
+is the control mechanism. At each level a class of Q either lifts to
+one class or splits into several classes. A tower with slow class growth
+must keep the number of splitting classes small at every level. The
+experiments below test the extremal families.
+
+#### Lamplighter exact formula
+
+For `L_n = C_p wr C_{p^n}`,
+
+    k(L_n) = sum_{r=0}^{n} phi(p^r) * N_p(p^{n-r}),
+    N_p(m) = (1/m) * sum_{d | m} phi(d) * p^(m/d).
+
+For `p = 2` this gives `k(L_2) = 13`, `k(L_3) = 56`, `k(L_4) = 4192`
+and predicts `k(L_5) = 134224064`. The first two values and the level-4
+value were verified by GAP class computations. The identity shift
+dominates, `N_p(p^n) ~ p^(p^n) / p^n`, so
+
+    log_p k(L_n) ~ p^n,    log_p |L_n| = p^n + n,
+
+and the density tends to 1. Permutation modules with a long cyclic
+action produce necklace orbits and are excluded.
+
+Files: `results/searches/lamplighter/README.md`.
+
+#### Maximal class main line for p = 3
+
+The coherent maximal class tower with pc presentation
+
+    F_1^3 = 1,
+    F_j^3 = F_{j+2}^2 F_{j+3}     (2 <= j <= n-3),
+    F_{n-2}^3 = F_n^2,
+    F_{n-1}^3 = F_n^3 = 1,
+    [F_j, F_1] = F_{j+1}          (2 <= j <= n-1),
+    [F_n, F_1] = 1,
+    [F_j, F_i] = 1                (2 <= i < j <= n)
+
+has class number
+
+    k(G_n) = 3^(n-2) + 8,   n >= 3.
+
+This was verified exactly for `n = 3, ..., 12` (order `3^12 = 531441`
+at the last level). The growth is asymptotically maximal,
+`k(G_n) ~ |G_n| / 9`. The main line is the unique infinite path in the
+maximal class tree for `p = 3`.
+
+#### SmallGroups trees and Poland's theorem
+
+All maximal class groups of order `3^n`, `n <= 7`, were classified from
+the SmallGroups library. The minimal class numbers at levels 3 to 7 are
+`11, 17, 19, 41, 107`. The minimal groups do not form a coherent
+sequence, the groups with `k = 19` at level 5 have no maximal class
+descendant at level 6, and the only infinite path is the main line with
+`11, 17, 35, 89, 251`.
+
+Poland's theorem says that abundance zero forces maximal class and
+order at most `p^(p+2)`. This explains the observed pattern. For
+`p = 5` the abundance-zero chain is coherent through level 7
+(class numbers `49, 53, 73, 77`), and level 8 forces abundance at least
+one, so `k >= 193`. For `p = 7` the chain is coherent through the
+computed levels 4 to 6 (`97, 103, 145`), and the Poland threshold is
+level 9. Along the `p = 3` main line the abundance after the threshold
+is `1, 4, 14, 44, 135, 408` for levels 6 to 11, which is exponential.
+
+The p = 5 tree also branches. At level 6 there are 39 maximal class
+groups with class numbers `73, 169, 649`, and all three values have
+children at level 7. The `a = 0` groups at level 7 (24 groups, `k = 77`)
+descend from the `a = 0` groups at level 6.
+
+Files: `results/searches/maximal_class/README.md`,
+`mainline3.g`, `smallgroups_stats.g`.
+
+#### Affine unitriangular and congruence groups
+
+The split affine group of `UT_d(F_p)` by its natural module is
+`UT_{d+1}(F_p)`. Its class numbers grow with density about one half:
+
+    p=2:  UT_3 2^3 k=5,  UT_4 2^6 k=16,  UT_5 2^10 k=61,
+          UT_6 2^15 k=275, UT_7 2^21 k=1430,
+    p=3:  UT_3 3^3 k=11, UT_4 3^6 k=57,  UT_5 3^10 k=361.
+
+Non-split affine extensions of `UT_3(F_p)` by its natural module were
+enumerated over the SmallGroups library. For `p = 2` there are 8
+extensions with class numbers `13` and `16`, minimum 13. For `p = 3`
+there are 8 extensions with class numbers `41` and `57`, minimum 41.
+The minima equal the global minima for these orders. The construction
+needs about `d` generators at dimension `d`, so it does not give a
+finitely generated pro-p tower.
+
+Sylow p-subgroups of `SL_2(Z/p^n)` have orders `3^4, 3^7, 3^10` and
+class numbers `17, 59, 185` for `p = 3`, and orders `5^4, 5^7` and
+class numbers `49, 269` for `p = 5`. The density approaches one third.
+For `SL_3` the values are `74` at order `2^11`, `446` at order `2^19`,
+and `523` at order `3^11`.
+
+Files: `results/searches/maximal_class/affine_search.g`,
+`ut_sl.g`.
+
+#### Design obstructions
+
+Two structural facts constrain any construction.
+
+1. Class two kernel obstruction. If `N` is central of order `p^d` and
+   the quotient is `Q`, the translations on a fibre lie in the image of
+   the commutator map from the centralizer, so every fibre has at least
+   `|N| / |Q|` orbits. A class two design with `|N|` much larger than
+   `|Q|` has exponentially many orbits on the generic fibre.
+
+2. Unipotent orbit counts. A cyclic unipotent group acting on
+   `F_p[x]/x^m` has unit orbits modulo the cyclic subgroup, which are
+   exponentially many. The full unitriangular group has only `m(p-1)+1`
+   orbits by the first nonzero coordinate. The good action needs a
+   large unipotent group, which costs generators.
+
+The set of designs tested, permutation modules, class two extensions,
+Nottingham unipotent modules with a degenerate cocycle, maximal class
+towers, and affine unitriangular towers, all have exponential class
+growth. The next candidate class would need a finitely generated tower
+whose level quotient has a large unipotent action and a cocycle that
+makes almost every nontrivial fibre transitive. No such construction is
+known at present.
