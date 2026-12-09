@@ -752,6 +752,23 @@ path: code 90 then code 27, forced 24, next minimal split 24. The early
 glue was already two-level exact-optimal. The decisive exact test is
 level 11, where the screened child becomes all-forced.
 
+**Level-11 exact test: the glue path is dead.** `glue_exact_level11.g`
+follows the screened path to the level-11 group (order 177147,
+`k=171`, spectrum [50,120], 54 minimal cocycles) and evaluates all 54.
+Every candidate gives the same child: order 531441, `k=273`, `H^2`
+dimension 3, 272 forced classes, next minimal split 272, child
+spectrum [272,0,0,0]. The minimum over all 54 is 272, not the 32
+needed to match the natural tower. The resulting value at `3^13` is
+`273 + 2(1+272) = 819`, against 339 for the natural Nottingham tower.
+The natural step from exponent 12 to 13 has abundance 18, so
+`339 = 273 + 66` with `66 = 2(1+32)`: it splits exactly 32 classes. No
+minimal lift over the glue group reaches that sector. The 273-class
+wall is not an artifact of the screened `D(E)` rule, because all 54
+minimal lifts hit it. The glue path is dead at level 11, and the
+natural `N_t` tower is the best continuation. The whole run took 169 s:
+the screened levels and the level-11 scan about 90 s, and the 54 exact
+candidates about 1.5 s each. The three-hour guard was not needed.
+
 **Exact rebuild of the cloud tower.** `cloud_exact_tower.g` applies the
 exact rule to the base-12 cloud tower from `SmallGroup(81,12)`, using
 the same candidate cocycles. It reproduces the recorded path exactly:
@@ -762,6 +779,38 @@ The recorded Fisher choices were therefore already exact two-level
 optimal at these levels. The early tower is not improvable by a better
 tie-break; its growth is intrinsic to the available extensions and
 their centralizer spectra.
+
+**Two-dimensional central kernel.** `scan_r2.c` and `r2_scan.g`
+enumerate all central extensions by `C_3^2` and compute the exact class
+number from the ranks: `k(E) = p^2 + sum_C p^(2-s_C)`, where `s_C` is
+the rank of the pairings of the class constraints with the two cocycle
+components. At `SmallGroup(729,34)` (k=41, D=5, spectrum [0,16,24]) the
+minimum is **81**, achieved at code 2322. It equals the lower bound
+`p^2 + 16*3 + 24 = 81`, because the 16 rank-1 classes force at least
+three classes each. The sequential two-step floor from the same base is
+49. The central larger kernel is therefore worse by 32: the identity
+contributes `p^2 = 9` central classes, while the sequential
+construction pays less on the identity because the intermediate central
+classes can fuse, and each class's rank is capped by its `d_C`. The
+central-kernel lever is closed. A lower curve would require a
+non-central or non-abelian kernel, where the identity preimage can be
+fused by conjugation, or a coherent tower along the absolute class
+number floor at each order.
+
+**Absolute-floor continuation.** The class-number floor over the known
+sector is 41 at order 729, 43 at 2187, 49 at 6561 and 99 at 19683. The
+49-class group on the group-34 path has minimum next split 24, giving
+99 at `3^9`; the 49-class group on the group-35 path has minimum 136,
+giving 321. The recorded glue path 41, 43, 49, 99, 153, 171, 273
+follows the floor from 729 through `3^12`. The D=6 and D=7 order-729
+scans have finished. At D=6 the best two-level sum is 10 at group 229
+(`S0=8`, next split 2), giving 65. Groups 218 and 221 have sums 66 and
+42, giving 129. At D=7 the best sum is 26 at groups 216 and 225,
+giving 97. Both are far above the 49-floor at `3^8`, so the floor is
+confined to the D≤5 sector. The floor at `3^9` is therefore 99, and
+the glue path is the floor path in the early range. The base-12 tower is at 291 and the natural Nottingham
+tower at 131 at `3^9`, both above the floor. The failure at `3^13` is
+the forced all-class split, not a floor issue.
 
 **Algebraic-topological framing.** The splitting condition is the
 vanishing of the restriction of the extension class to the centralizer,
@@ -784,11 +833,87 @@ fall from 0.4418 at n=20 to 0.3808 at n=28 and 0.3677 at n=29, close to
 the p=3 value 0.3569 at n=18. The values are in the Nottingham section
 and in `p2_abundance.csv`.
 
-**Running at the time of writing.** The extended tower is at level 20
-and the screened glue is past level 13. The exact cloud rebuild has
-finished: it reproduces the recorded base-12 path through level 8. All
-runs have wall-time guards and write their per-level output to
-`cloud_selection/`.
+**True Nottingham quotients and the minimal-flat deviations.** The
+split-target chain used earlier is not faithful. Matching class
+numbers along a chain of split targets does not identify the groups.
+The natural quotients were constructed independently as the left
+regular action of the substitutions `x -> x + a_2 x^2 + ... + a_t x^t`
+over F_3 (`cloud_selection/make_nott_perms.py`). The script writes the
+elementary generators as permutations of the `3^(t-1)` coefficient
+vectors, and GAP converts the permutation group to a pc group. The
+true N9 has k=131 and strata {2:288, 10:216, 26:198, 82:18}, while the
+reconstructed N9 had {2:216, 10:216, 26:126, 50:144, 82:18}. The true
+quotients N6 to N12 are recorded in
+`cloud_selection/true_quotients.csv` with their spectra, forced
+counts, minima and strata.
+
+The natural splits are 8, 26, 8, 26, 16, 26, 32 at N6 to N12, and the
+true minimum splits are 0, 2, 8, 2, 16, 2, 8. The natural tower is
+locally non-minimal at five of the seven levels, by a factor of four
+at N7, N9 and N12. The deviation experiments at the true quotients
+give the first exact improvements over the natural tower. At the true
+N9 the S=2 and S=10 lookaheads both die at 819
+(`[131,137,171,417,819]` and `[131,153,171,417,819]`). At the true N11
+the S=2 lookahead gives 225 at `3^12` and a child with next split 8,
+giving 243 at `3^13`, against 273 and 339 for the natural tower. At
+the true N12 the minimum split is 8, giving 291 at `3^13`. Two exact
+central C_p routes therefore beat the Nottingham value at `3^13`. The
+N11 lookahead over all 108 minimal lifts was still running at the
+checkpoint, with best code 11, child 225 and next split 8.
+
+The base-12 lookahead tower is a cautionary counterexample. Choosing
+the minimum next split among the top eight BC-tied cocycles improves
+the headline at `3^14` and `3^15` (1017 and 1179 against 1209 and
+1227), then loses at `3^16` (2241 against 1377) because the chosen
+1179-class group has minimum split 530. Myopic minimization can
+reverse itself, which is why the exact formulation is a dynamic
+program on the flat menus rather than a one-step lookahead.
+
+**Theory program: arrangements, split sequences and other spaces.**
+The one-step menu is exact linear algebra. For `V = H^2(Q,F_p)` and
+the split subspaces `W_C^perp`, the split set is constant on each flat
+of the subspace arrangement, and the number of cocycles realizing a
+flat follows from the Mobius function of the intersection lattice. The
+menu of split values, their multiplicities and the minimum flat is
+therefore a lattice invariant. The forced count gives the lower bound
+`|S| >= forced`, the spectrum gives the average `sum_C p^(-d_C)`, and
+the gap between the average and the minimum flat is the optimization
+gain. A tower is a path through these menus, and
+`k_n = k_0 + (p-1)(n + sum S_i)`. Palfy's abundance is a linear
+functional of the same path sum. The exact optimization is the value
+function `V(Q) = min_F [(p-1)(1+|S(F)|) + V(Q_F)]`. The transport
+identity gives the independent certificate
+`1 - BC = mass(S) - collision` and
+`|S| <= (diam/(p-1)) sqrt(1-BC)`.
+
+The map into the space of split sequences is the bridge to the wider
+families. Subexponential class growth is exactly a sublinear partial
+sum of the split sequence. The central C_p family has a small image,
+constrained by the flats of the Nottingham arrangements. The families
+with more free parameters are the module-valued kernels `F_p^r` with a
+prescribed Q-action, where the orbit structure of the module controls
+the fusion of the identity preimage; the weighted and vector-valued
+Nottingham groups, where the weight sequence changes the ramification
+splits; the affine unitriangular and congruence groups, where the
+unipotent orbit structure is the parameter; the automaton and
+wreath-recursion families, which parametrize self-similar groups
+directly; and the Lie, orbit-method and representation-zeta pictures,
+where the class numbers are orbit counts or zeta coefficients. The
+first concrete checks are the arrangement-lattice verification at
+729,34 and the true N9 to N12, the dynamic program over the flat
+menus, and the `F_p^2` unipotent-module scan at the true N11 and N12.
+
+**Running at the time of writing.** The extended C-scan tower has
+reached level 20 with `k=8721`. The true Nottingham quotient
+construction has reached N12 (`3^12`, `k=273`). The N11 minimal-flat
+lookahead is running. The base-12 lookahead tower is at level 16 with
+`k=2241`. The D=6 and D=7 floor scans have finished with best
+two-level values 65 and 97, so the 49-floor is confined to the D≤5
+sector. The false split-target chain completed on the reconstructed
+branch, but its continuation does not reproduce the natural values
+(the observed child had 771 classes), which is one more confirmation
+that the chain reconstruction does not follow the natural groups. All
+runs have wall-time guards and write their output to `cloud_selection/`.
 
 ### Exhaustive 4-state binary automaton screen
 

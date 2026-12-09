@@ -1,0 +1,398 @@
+#I  autpgrp package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  alnuth package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  crisp package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  ctbllib package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  factint package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  irredsol package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  laguna package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  packagemanager package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  polenta package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/kernels.gi:262
+        F := FieldByMatricesNC( mats );
+             ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/kernels.gi:265
+        rels := RelationLatticeOfTFUnits( F, mats );
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/kernels.gi:288
+            F := FieldByMatricesNC( mats );
+                 ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/kernels.gi:293
+            rels := RelationLatticeOfTFUnits( F, imats );
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/kernels.gi:338
+    F := FieldByMatricesNC( mats );
+         ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/kernels.gi:341
+    if not IsUnitOfNumberField( F, m ) then return false; fi;
+           ^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/kernels.gi:344
+    r := RelationLatticeOfUnits( F, Concatenation( [m], mats ) )[1];
+         ^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:94
+    K := FieldByMatricesNC( linG );
+         ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:99
+    L := FieldByMatrixBasisNC( baseL );
+         ^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:100
+    U := UnitGroup( L );
+         ^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:104
+    exp := IntersectionOfUnitSubgroups( K, linG, linU );
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:155
+    K := FieldByMatricesNC( linG );
+         ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:156
+    baseK := BasisVectors( MaximalOrderBasis( K ) );
+                           ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:165
+    L := FieldByMatrixBasisNC( baseL );
+         ^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:174
+    C := NormCosetsOfNumberField( L, b );
+         ^^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:176
+    C := Filtered( C, x -> IsUnitOfNumberField( K, x ) );
+                           ^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:180
+    U := GeneratorsOfGroup(UnitGroup(L));
+                           ^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:184
+    h := IntersectionOfTFUnitsByCosets( K, linG, C );
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/exam/generic.gi:175
+    F := FieldByMatricesNC([m]);
+         ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/exam/generic.gi:178
+    O := MaximalOrderBasis(F);
+         ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/exam/generic.gi:179
+    U := UnitGroup(F);
+         ^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:51
+    chars := TwoStepCentralizersByLcs(G); Add(chars, C);
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:52
+    bases := List( chars, x -> FrattiniQuotientBase( pcgs, x ) ) * One(f);
+                               ^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:55
+    S := StabilizingMatrixGroup( bases, r, p );
+         ^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:58
+    H := FrattiniQuotientPGroup( G );
+         ^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:59
+    kern := InitAgAutos( H, p );
+            ^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:63
+    A.glAutos := InitGlAutos( H, GeneratorsOfGroup(S) );
+                 ^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:68
+    A.one     := IdentityPGAutomorphism( H );
+                 ^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:76
+    TrySolvableSubgroup(A);
+    ^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:93
+        AddInfoCover( Q, P, M, U );
+        ^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:96
+        LinearActionAutGrp( A, P, M );
+        ^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:103
+        baseU := EcheloniseMat( baseU );
+                 ^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:104
+        PGOrbitStabilizer( A, baseU, baseN, false );
+        ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:111
+        A := InduceAutGroup( A, Q, P, M, U );
+             ^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:125
+    PGHybridOrbitStabilizer(A,A.glAutos,A.agAutos,Cimg,OnSubs,true);
+    ^^^^^^^^^^^^^^^^^^^^^^^
+#I  resclasses package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  sophus package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  tomlib package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/FR/gap/helpers\
+.gi:70
+        command := IO_FindExecutable(prog);
+                   ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/FR/gap/helpers\
+.gi:74
+            command := IO_FindExecutable(a[1]);
+                       ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/FR/gap/helpers\
+.gi:488
+                return ValueGlobal("JupyterRenderable")(rec(("image/svg+xml") \
+:=IO_PipeThrough("dot",["-Tsvg"],S)),rec());
+                                                                              \
+  ^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/FR/gap/mealy.g\
+i:1199
+        return ValueGlobal("JupyterRenderable")(rec(("image/svg+xml") :=IO_Pip\
+eThrough("dot",["-Tsvg"],MM2DOT@(M))),rec());
+                                                                        ^^^^^^\
+^^^^^^^^
+BASE SmallGroup(81,12)
+LEVEL s 4 order 81 k 33 forced 0
+PARENTCLOUD [ [ 27, 72 ], [ 81, 9 ] ]
+H2DIM 7 cands 2186 setupms 56
+TAILMS 59
+SCAN minS 0 nmin 1296 bestBC 0.9936454490646737 ms 202
+LOOK code 270 nextS 2 rank 3
+LOOK code 271 nextS 2 rank 3
+LOOK code 272 nextS 2 rank 3
+LOOK code 273 nextS 2 rank 3
+LOOK code 274 nextS 2 rank 3
+LOOK code 275 nextS 2 rank 3
+LOOK code 276 nextS 2 rank 3
+LOOK code 277 nextS 2 rank 3
+CHOSEN code 270 coeffs [ 0, 0, 0, 1, 0, 1, 0 ] rank 3 rankQ 3 tries 8 childorder 243
+CHILD k 35 S 0 Sdesc [  ]
+CHILDCLOUD [ [ 27, 216 ], [ 81, 24 ], [ 243, 3 ] ]
+BC 0.9936454490646737 HELLINGER2 0.006354550935326331 stepms 563
+LEVEL s 5 order 243 k 35 forced 0
+PARENTCLOUD [ [ 27, 216 ], [ 81, 24 ], [ 243, 3 ] ]
+H2DIM 6 cands 728 setupms 61
+TAILMS 66
+SCAN minS 2 nmin 162 bestBC 0.9876543209876543 ms 86
+LOOK code 261 nextS 0 rank 3
+LOOK code 262 nextS 8 rank 3
+LOOK code 263 nextS 8 rank 3
+LOOK code 264 nextS 0 rank 3
+LOOK code 265 nextS 40 rank 3
+LOOK code 266 nextS 40 rank 3
+LOOK code 267 nextS 0 rank 3
+LOOK code 268 nextS 40 rank 3
+CHOSEN code 261 coeffs [ 0, 0, 2, 0, 0, 1 ] rank 3 rankQ 3 tries 8 childorder 729
+CHILD k 41 S 2 Sdesc [ [ 1, 243 ], [ 1, 243 ] ]
+CHILDCLOUD [ [ 27, 648 ], [ 81, 72 ], [ 729, 9 ] ]
+BC 0.9876543209876543 HELLINGER2 0.01234567901234573 stepms 624
+LEVEL s 6 order 729 k 41 forced 0
+PARENTCLOUD [ [ 27, 648 ], [ 81, 72 ], [ 729, 9 ] ]
+H2DIM 7 cands 2186 setupms 77
+TAILMS 85
+SCAN minS 0 nmin 486 bestBC 0.9992939387849636 ms 155
+LOOK code 243 nextS 26 rank 3
+LOOK code 244 nextS 26 rank 3
+LOOK code 245 nextS 26 rank 3
+LOOK code 246 nextS 26 rank 3
+LOOK code 247 nextS 26 rank 3
+LOOK code 248 nextS 26 rank 3
+LOOK code 249 nextS 26 rank 3
+LOOK code 250 nextS 26 rank 3
+CHOSEN code 243 coeffs [ 0, 0, 0, 0, 0, 1, 0 ] rank 3 rankQ 3 tries 8 childorder 2187
+CHILD k 43 S 0 Sdesc [  ]
+CHILDCLOUD [ [ 27, 1944 ], [ 81, 216 ], [ 729, 24 ], [ 2187, 3 ] ]
+BC 0.9992939387849636 HELLINGER2 0.0007060612150363577 stepms 898
+LEVEL s 7 order 2187 k 43 forced 0
+PARENTCLOUD [ [ 27, 1944 ], [ 81, 216 ], [ 729, 24 ], [ 2187, 3 ] ]
+H2DIM 6 cands 728 setupms 99
+TAILMS 110
+SCAN minS 26 nmin 486 bestBC 0.8485557108294506 ms 216
+LOOK code 243 nextS 96 rank 3
+LOOK code 244 nextS 96 rank 3
+LOOK code 245 nextS 96 rank 3
+LOOK code 246 nextS 96 rank 3
+LOOK code 247 nextS 96 rank 3
+LOOK code 248 nextS 96 rank 3
+LOOK code 249 nextS 96 rank 3
+LOOK code 250 nextS 96 rank 3
+CHOSEN code 243 coeffs [ 0, 0, 0, 0, 0, 1 ] rank 3 rankQ 3 tries 8 childorder 6561
+CHILD k 97 S 26 Sdesc [ [ 1, 2187 ], [ 1, 2187 ], [ 3, 729 ], [ 3, 729 ], [ 3, 729 ], [ 3, 729 ], [ 27, 81 ], [ 27, 81 ], [ 27, 81 ], [ 27, 81 ], [ 27, 81 ], [ 27, 81 ], [ 27, 81 ], [ 27, 81 ], [ 81, 27 ], [ 81, 27 ], [ 81, 27 ], [ 81, 27 ], [ 81, 27 ], [ 81, 27 ], [ 81, 27 ], [ 81, 27 ], [ 81, 27 ], [ 81, 27 ], [ 81, 27 ], [ 81, 27 ] ]
+CHILDCLOUD [ [ 27, 2916 ], [ 81, 2916 ], [ 243, 648 ], [ 729, 36 ], [ 2187, 36 ], [ 6561, 9 ] ]
+BC 0.8485557108294506 HELLINGER2 0.1514442891705494 stepms 1749
+LEVEL s 8 order 6561 k 97 forced 0
+PARENTCLOUD [ [ 27, 2916 ], [ 81, 2916 ], [ 243, 648 ], [ 729, 36 ], [ 2187, 36 ], [ 6561, 9 ] ]
+H2DIM 5 cands 242 setupms 214
+TAILMS 252
+SCAN minS 96 nmin 243 bestBC 0.6854672530655301 ms 407
+LOOK code 1 nextS 10 rank 3
+LOOK code 2 nextS 10 rank 3
+LOOK code 3 nextS 10 rank 3
+LOOK code 4 nextS 26 rank 3
+LOOK code 5 nextS 26 rank 3
+LOOK code 6 nextS 10 rank 3
+LOOK code 7 nextS 26 rank 3
+CHOSEN code 1 coeffs [ 1, 0, 0, 0, 0 ] rank 3 rankQ 3 tries 8 childorder 19683
+CHILD k 291 S 96 Sdesc [ [ 1, 6561 ], [ 1, 6561 ], [ 1, 6561 ], [ 1, 6561 ], [ 1, 6561 ], [ 1, 6561 ], [ 1, 6561 ], [ 1, 6561 ], [ 9, 729 ], [ 9, 729 ], [ 9, 729 ], [ 3, 2187 ], [ 3, 2187 ], [ 3, 2187 ], [ 3, 2187 ], [ 3, 2187 ], [ 3, 2187 ], [ 9, 729 ], [ 3, 2187 ], [ 3, 2187 ], [ 3, 2187 ], [ 3, 2187 ], [ 3, 2187 ], [ 3, 2187 ], [ 27, 243 ], [ 27, 243 ], [ 27, 243 ], [ 27, 243 ], [ 27, 243 ], [ 27, 243 ], [ 27, 243 ], [ 27, 243 ], [ 27, 243 ], [ 27, 243 ], [ 27, 243 ], [ 27, 243 ], [ 27, 243 ], [ 27, 243 ], [ 27, 243 ], [ 27, 243 ], [ 27, 243 ], [ 27, 243 ], [ 27, 243 ], [ 27, 243 ], [ 27, 243 ], [ 27, 243 ], [ 27, 243 ], [ 27, 243 ], [ 243, 27 ], [ 243, 27 ], [ 243, 27 ], [ 243, 27 ], [ 243, 27 ], [ 243, 27 ], [ 243, 27 ], [ 243, 27 ], [ 243, 27 ], [ 81, 81 ], [ 81, 81 ], [ 81, 81 ], [ 81, 81 ], [ 81, 81 ], [ 81, 81 ], [ 81, 81 ], [ 81, 81 ], [ 81, 81 ], [ 81, 81 ], [ 81, 81 ], [ 81, 81 ], [ 81, 81 ], [ 81, 81 ], [ 81, 81 ], [ 81, 81 ], [ 81, 81 ], [ 81, 81 ], [ 243, 27 ], [ 243, 27 ], [ 243, 27 ], [ 81, 81 ], [ 81, 81 ], [ 81, 81 ], [ 81, 81 ], [ 81, 81 ], [ 81, 81 ], [ 81, 81 ], [ 81, 81 ], [ 81, 81 ], [ 81, 81 ], [ 81, 81 ], [ 81, 81 ], [ 81, 81 ], [ 81, 81 ], [ 81, 81 ], [ 81, 81 ], [ 81, 81 ], [ 81, 81 ] ]
+CHILDCLOUD [ [ 81, 8748 ], [ 243, 8748 ], [ 729, 1944 ], [ 2187, 108 ], [ 6561, 108 ], [ 19683, 27 ] ]
+BC 0.6854672530655301 HELLINGER2 0.3145327469344699 stepms 5563
+LEVEL s 9 order 19683 k 291 forced 0
+PARENTCLOUD [ [ 81, 8748 ], [ 243, 8748 ], [ 729, 1944 ], [ 2187, 108 ], [ 6561, 108 ], [ 19683, 27 ] ]
+H2DIM 7 cands 2186 setupms 873
+TAILMS 1052
+SCAN minS 10 nmin 1458 bestBC 0.9967694997586226 ms 2437
+LOOK code 81 nextS 144 rank 3
+LOOK code 82 nextS 144 rank 3
+LOOK code 83 nextS 144 rank 3
+LOOK code 84 nextS 144 rank 3
+LOOK code 85 nextS 144 rank 3
+LOOK code 86 nextS 144 rank 3
+LOOK code 87 nextS 144 rank 3
+LOOK code 88 nextS 144 rank 3
+CHOSEN code 81 coeffs [ 0, 0, 0, 0, 1, 0, 0 ] rank 3 rankQ 3 tries 8 childorder 59049
+CHILD k 313 S 10 Sdesc [ [ 1, 19683 ], [ 1, 19683 ], [ 9, 2187 ], [ 9, 2187 ], [ 243, 81 ], [ 243, 81 ], [ 243, 81 ], [ 243, 81 ], [ 243, 81 ], [ 243, 81 ] ]
+CHILDCLOUD [ [ 81, 21870 ], [ 243, 30618 ], [ 729, 5832 ], [ 2187, 270 ], [ 6561, 378 ], [ 19683, 72 ], [ 59049, 9 ] ]
+BC 0.9967694997586226 HELLINGER2 0.003230500241377388 stepms 10941
+LEVEL s 10 order 59049 k 313 forced 0
+PARENTCLOUD [ [ 81, 21870 ], [ 243, 30618 ], [ 729, 5832 ], [ 2187, 270 ], [ 6561, 378 ], [ 19683, 72 ], [ 59049, 9 ] ]
+H2DIM 6 cands 728 setupms 1140
+TAILMS 1435
+SCAN minS 144 nmin 486 bestBC 0.7097371009880551 ms 2235
+LOOK code 81 nextS 26 rank 3
+LOOK code 82 nextS 26 rank 3
+LOOK code 83 nextS 26 rank 3
+LOOK code 84 nextS 26 rank 3
+LOOK code 85 nextS 26 rank 3
+LOOK code 86 nextS 26 rank 3
+LOOK code 87 nextS 26 rank 3
+LOOK code 88 nextS 26 rank 3
+CHOSEN code 81 coeffs [ 0, 0, 0, 0, 1, 0 ] rank 3 rankQ 3 tries 8 childorder 177147
+CHILD k 603 S 144 Sdesc [ [ 1, 59049 ], [ 1, 59049 ], [ 3, 19683 ], [ 3, 19683 ], [ 1, 59049 ], [ 1, 59049 ], [ 1, 59049 ], [ 3, 19683 ], [ 3, 19683 ], [ 1, 59049 ], [ 1, 59049 ], [ 1, 59049 ], [ 3, 19683 ], [ 3, 19683 ], [ 27, 2187 ], [ 27, 2187 ], [ 27, 2187 ], [ 27, 2187 ], [ 27, 2187 ], [ 9, 6561 ], [ 9, 6561 ], [ 9, 6561 ], [ 27, 2187 ], [ 9, 6561 ], [ 9, 6561 ], [ 9, 6561 ], [ 27, 2187 ], [ 9, 6561 ], [ 9, 6561 ], [ 9, 6561 ], [ 9, 6561 ], [ 9, 6561 ], [ 9, 6561 ], [ 27, 2187 ], [ 27, 2187 ], [ 9, 6561 ], [ 9, 6561 ], [ 9, 6561 ], [ 27, 2187 ], [ 9, 6561 ], [ 9, 6561 ], [ 9, 6561 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 729, 81 ], [ 729, 81 ], [ 729, 81 ], [ 729, 81 ], [ 729, 81 ], [ 729, 81 ], [ 729, 81 ], [ 729, 81 ], [ 729, 81 ], [ 729, 81 ], [ 729, 81 ], [ 729, 81 ], [ 729, 81 ], [ 729, 81 ], [ 729, 81 ], [ 729, 81 ], [ 729, 81 ], [ 729, 81 ], [ 729, 81 ], [ 729, 81 ], [ 729, 81 ], [ 729, 81 ], [ 729, 81 ], [ 729, 81 ], [ 729, 81 ], [ 729, 81 ], [ 729, 81 ], [ 729, 81 ], [ 729, 81 ], [ 729, 81 ] ]
+CHILDCLOUD [ [ 243, 157464 ], [ 2187, 17496 ], [ 6561, 1458 ], [ 19683, 648 ], [ 59049, 54 ], [ 177147, 27 ] ]
+BC 0.7097371009880551 HELLINGER2 0.2902628990119449 stepms 21083
+LEVEL s 11 order 177147 k 603 forced 0
+PARENTCLOUD [ [ 243, 157464 ], [ 2187, 17496 ], [ 6561, 1458 ], [ 19683, 648 ], [ 59049, 54 ], [ 177147, 27 ] ]
+H2DIM 8 cands 6560 setupms 2189
+TAILMS 2999
+SCAN minS 26 nmin 4374 bestBC 0.9621192469421497 ms 12571
+LOOK code 81 nextS 152 rank 3
+LOOK code 82 nextS 152 rank 3
+LOOK code 83 nextS 152 rank 3
+LOOK code 84 nextS 152 rank 3
+LOOK code 85 nextS 152 rank 3
+LOOK code 86 nextS 152 rank 3
+LOOK code 87 nextS 152 rank 3
+LOOK code 88 nextS 152 rank 3
+CHOSEN code 81 coeffs [ 0, 0, 0, 0, 1, 0, 0, 0 ] rank 3 rankQ 3 tries 8 childorder 531441
+CHILD k 657 S 26 Sdesc [ [ 1, 177147 ], [ 1, 177147 ], [ 9, 19683 ], [ 9, 19683 ], [ 9, 19683 ], [ 9, 19683 ], [ 9, 19683 ], [ 9, 19683 ], [ 729, 243 ], [ 729, 243 ], [ 729, 243 ], [ 729, 243 ], [ 729, 243 ], [ 729, 243 ], [ 729, 243 ], [ 729, 243 ], [ 729, 243 ], [ 729, 243 ], [ 729, 243 ], [ 729, 243 ], [ 729, 243 ], [ 729, 243 ], [ 729, 243 ], [ 729, 243 ], [ 729, 243 ], [ 729, 243 ] ]
+CHILDCLOUD [ [ 243, 433026 ], [ 729, 39366 ], [ 2187, 52488 ], [ 6561, 4374 ], [ 19683, 1782 ], [ 59049, 324 ], [ 177147, 72 ], [ 531441, 9 ] ]
+BC 0.9621192469421497 HELLINGER2 0.03788075305785032 stepms 42067
+LEVEL s 12 order 531441 k 657 forced 0
+PARENTCLOUD [ [ 243, 433026 ], [ 729, 39366 ], [ 2187, 52488 ], [ 6561, 4374 ], [ 19683, 1782 ], [ 59049, 324 ], [ 177147, 72 ], [ 531441, 9 ] ]
+H2DIM 7 cands 2186 setupms 3212
+TAILMS 4830
+SCAN minS 152 nmin 486 bestBC 0.8940045274528894 ms 9887
+LOOK code 81 nextS 26 rank 3
+LOOK code 82 nextS 170 rank 3
+LOOK code 83 nextS 170 rank 3
+LOOK code 84 nextS 26 rank 3
+LOOK code 85 nextS 170 rank 3
+LOOK code 86 nextS 170 rank 3
+LOOK code 87 nextS 26 rank 3
+LOOK code 88 nextS 170 rank 3
+CHOSEN code 81 coeffs [ 0, 0, 0, 0, 1, 0, 0 ] rank 3 rankQ 3 tries 8 childorder 1594323
+CHILD k 963 S 152 Sdesc [ [ 1, 531441 ], [ 1, 531441 ], [ 3, 177147 ], [ 3, 177147 ], [ 9, 59049 ], [ 9, 59049 ], [ 9, 59049 ], [ 9, 59049 ], [ 9, 59049 ], [ 9, 59049 ], [ 1, 531441 ], [ 1, 531441 ], [ 1, 531441 ], [ 3, 177147 ], [ 3, 177147 ], [ 9, 59049 ], [ 9, 59049 ], [ 9, 59049 ], [ 9, 59049 ], [ 9, 59049 ], [ 9, 59049 ], [ 1, 531441 ], [ 1, 531441 ], [ 1, 531441 ], [ 3, 177147 ], [ 3, 177147 ], [ 9, 59049 ], [ 9, 59049 ], [ 9, 59049 ], [ 9, 59049 ], [ 9, 59049 ], [ 9, 59049 ], [ 81, 6561 ], [ 81, 6561 ], [ 81, 6561 ], [ 81, 6561 ], [ 81, 6561 ], [ 81, 6561 ], [ 27, 19683 ], [ 27, 19683 ], [ 27, 19683 ], [ 27, 19683 ], [ 27, 19683 ], [ 27, 19683 ], [ 81, 6561 ], [ 81, 6561 ], [ 81, 6561 ], [ 81, 6561 ], [ 81, 6561 ], [ 81, 6561 ], [ 27, 19683 ], [ 27, 19683 ], [ 27, 19683 ], [ 27, 19683 ], [ 27, 19683 ], [ 27, 19683 ], [ 81, 6561 ], [ 81, 6561 ], [ 81, 6561 ], [ 81, 6561 ], [ 81, 6561 ], [ 81, 6561 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ], [ 2187, 243 ] ]
+CHILDCLOUD [ [ 243, 708588 ], [ 729, 708588 ], [ 2187, 157464 ], [ 6561, 8748 ], [ 19683, 8748 ], [ 59049, 1458 ], [ 177147, 648 ], [ 531441, 54 ], [ 1594323, 27 ] ]
+BC 0.8940045274528894 HELLINGER2 0.1059954725471106 stepms 60471
+LEVEL s 13 order 1594323 k 963 forced 0
+PARENTCLOUD [ [ 243, 708588 ], [ 729, 708588 ], [ 2187, 157464 ], [ 6561, 8748 ], [ 19683, 8748 ], [ 59049, 1458 ], [ 177147, 648 ], [ 531441, 54 ], [ 1594323, 27 ] ]
+H2DIM 8 cands 6560 setupms 4828
+TAILMS 7470
+SCAN minS 26 nmin 486 bestBC 0.9999478344978423 ms 10278
+LOOK code 243 nextS 80 rank 3
+LOOK code 244 nextS 368 rank 3
+LOOK code 245 nextS 368 rank 3
+LOOK code 246 nextS 80 rank 3
+LOOK code 247 nextS 368 rank 3
+LOOK code 248 nextS 368 rank 3
+LOOK code 249 nextS 80 rank 3
+LOOK code 250 nextS 368 rank 3
+CHOSEN code 243 coeffs [ 0, 0, 0, 0, 0, 1, 0, 0 ] rank 3 rankQ 3 tries 8 childorder 4782969
+CHILD k 1017 S 26 Sdesc [ [ 1, 1594323 ], [ 1, 1594323 ], [ 9, 177147 ], [ 9, 177147 ], [ 9, 177147 ], [ 9, 177147 ], [ 1, 1594323 ], [ 1, 1594323 ], [ 1, 1594323 ], [ 9, 177147 ], [ 9, 177147 ], [ 9, 177147 ], [ 9, 177147 ], [ 1, 1594323 ], [ 1, 1594323 ], [ 1, 1594323 ], [ 9, 177147 ], [ 9, 177147 ], [ 9, 177147 ], [ 9, 177147 ], [ 243, 6561 ], [ 243, 6561 ], [ 243, 6561 ], [ 243, 6561 ], [ 243, 6561 ], [ 243, 6561 ] ]
+CHILDCLOUD [ [ 243, 2125764 ], [ 729, 2125764 ], [ 2187, 472392 ], [ 6561, 21870 ], [ 19683, 30618 ], [ 59049, 4374 ], [ 177147, 1620 ], [ 531441, 486 ], [ 1594323, 54 ], [ 4782969, 27 ] ]
+BC 0.9999478344978423 HELLINGER2 5.216550215769722e-05 stepms 79249
+LEVEL s 14 order 4782969 k 1017 forced 0
+PARENTCLOUD [ [ 243, 2125764 ], [ 729, 2125764 ], [ 2187, 472392 ], [ 6561, 21870 ], [ 19683, 30618 ], [ 59049, 4374 ], [ 177147, 1620 ], [ 531441, 486 ], [ 1594323, 54 ], [ 4782969, 27 ] ]
+H2DIM 8 cands 6560 setupms 5363
+TAILMS 9179
+SCAN minS 80 nmin 4374 bestBC 0.9931242397569514 ms 33645
+LOOK code 729 nextS 530 rank 3
+LOOK code 730 nextS 530 rank 3
+LOOK code 731 nextS 530 rank 3
+LOOK code 732 nextS 530 rank 3
+LOOK code 733 nextS 530 rank 3
+LOOK code 734 nextS 530 rank 3
+LOOK code 735 nextS 530 rank 3
+LOOK code 736 nextS 530 rank 3
+CHOSEN code 729 coeffs [ 0, 0, 0, 0, 0, 0, 1, 0 ] rank 3 rankQ 3 tries 8 childorder 14348907
+CHILD k 1179 S 80 Sdesc [ [ 1, 4782969 ], [ 1, 4782969 ], [ 1, 4782969 ], [ 1, 4782969 ], [ 1, 4782969 ], [ 1, 4782969 ], [ 1, 4782969 ], [ 1, 4782969 ], [ 81, 59049 ], [ 81, 59049 ], [ 81, 59049 ], [ 81, 59049 ], [ 81, 59049 ], [ 81, 59049 ], [ 81, 59049 ], [ 81, 59049 ], [ 81, 59049 ], [ 81, 59049 ], [ 81, 59049 ], [ 81, 59049 ], [ 81, 59049 ], [ 81, 59049 ], [ 81, 59049 ], [ 81, 59049 ], [ 81, 59049 ], [ 81, 59049 ], [ 6561, 729 ], [ 6561, 729 ], [ 6561, 729 ], [ 6561, 729 ], [ 6561, 729 ], [ 6561, 729 ], [ 6561, 729 ], [ 6561, 729 ], [ 6561, 729 ], [ 6561, 729 ], [ 6561, 729 ], [ 6561, 729 ], [ 6561, 729 ], [ 6561, 729 ], [ 6561, 729 ], [ 6561, 729 ], [ 6561, 729 ], [ 6561, 729 ], [ 6561, 729 ], [ 6561, 729 ], [ 6561, 729 ], [ 6561, 729 ], [ 6561, 729 ], [ 6561, 729 ], [ 6561, 729 ], [ 6561, 729 ], [ 6561, 729 ], [ 6561, 729 ], [ 6561, 729 ], [ 6561, 729 ], [ 6561, 729 ], [ 6561, 729 ], [ 6561, 729 ], [ 6561, 729 ], [ 6561, 729 ], [ 6561, 729 ], [ 6561, 729 ], [ 6561, 729 ], [ 6561, 729 ], [ 6561, 729 ], [ 6561, 729 ], [ 6561, 729 ], [ 6561, 729 ], [ 6561, 729 ], [ 6561, 729 ], [ 6561, 729 ], [ 6561, 729 ], [ 6561, 729 ], [ 6561, 729 ], [ 6561, 729 ], [ 6561, 729 ], [ 6561, 729 ], [ 6561, 729 ], [ 6561, 729 ] ]
+CHILDCLOUD [ [ 243, 6377292 ], [ 729, 5314410 ], [ 2187, 2480058 ], [ 6561, 65610 ], [ 19683, 91854 ], [ 59049, 8748 ], [ 177147, 9234 ], [ 531441, 1458 ], [ 1594323, 162 ], [ 4782969, 54 ], [ 14348907, 27 ] ]
+BC 0.9931242397569514 HELLINGER2 0.00687576024304859 stepms 140893
+LEVEL s 15 order 14348907 k 1179 forced 0
+PARENTCLOUD [ [ 243, 6377292 ], [ 729, 5314410 ], [ 2187, 2480058 ], [ 6561, 65610 ], [ 19683, 91854 ], [ 59049, 8748 ], [ 177147, 9234 ], [ 531441, 1458 ], [ 1594323, 162 ], [ 4782969, 54 ], [ 14348907, 27 ] ]
+H2DIM 7 cands 2186 setupms 7170
+TAILMS 13901
+SCAN minS 530 nmin 972 bestBC 0.7416910941831076 ms 23883
+LOOK code 81 nextS 224 rank 3
+LOOK code 82 nextS 440 rank 3
+LOOK code 83 nextS 440 rank 3
+LOOK code 84 nextS 224 rank 3
+LOOK code 85 nextS 440 rank 3
+LOOK code 86 nextS 440 rank 3
+LOOK code 87 nextS 224 rank 3
+LOOK code 88 nextS 440 rank 3
+CHOSEN code 81 coeffs [ 0, 0, 0, 0, 1, 0, 0 ] rank 3 rankQ 3 tries 8 childorder 43046721
+CHILD k 2241 S 530 Sdesc [ [ 1, 14348907 ], [ 1, 14348907 ], [ 3, 4782969 ], [ 3, 4782969 ], [ 1, 14348907 ], [ 1, 14348907 ], [ 1, 14348907 ], [ 3, 4782969 ], [ 3, 4782969 ], [ 1, 14348907 ], [ 1, 14348907 ], [ 1, 14348907 ], [ 3, 4782969 ], [ 3, 4782969 ], [ 27, 531441 ], [ 27, 531441 ], [ 27, 531441 ], [ 27, 531441 ], [ 27, 531441 ], [ 27, 531441 ], [ 81, 177147 ], [ 81, 177147 ], [ 81, 177147 ], [ 81, 177147 ], [ 81, 177147 ], [ 81, 177147 ], [ 81, 177147 ], [ 81, 177147 ], [ 81, 177147 ], [ 81, 177147 ], [ 1, 14348907 ], [ 1, 14348907 ], [ 1, 14348907 ], [ 3, 4782969 ], [ 3, 4782969 ], [ 1, 14348907 ], [ 1, 14348907 ], [ 1, 14348907 ], [ 3, 4782969 ], [ 3, 4782969 ], [ 1, 14348907 ], [ 1, 14348907 ], [ 1, 14348907 ], [ 3, 4782969 ], [ 3, 4782969 ], [ 27, 531441 ], [ 27, 531441 ], [ 27, 531441 ], [ 27, 531441 ], [ 27, 531441 ], [ 27, 531441 ], [ 81, 177147 ], [ 81, 177147 ], [ 81, 177147 ], [ 81, 177147 ], [ 81, 177147 ], [ 81, 177147 ], [ 81, 177147 ], [ 1, 14348907 ], [ 1, 14348907 ], [ 1, 14348907 ], [ 3, 4782969 ], [ 3, 4782969 ], [ 1, 14348907 ], [ 1, 14348907 ], [ 1, 14348907 ], [ 3, 4782969 ], [ 3, 4782969 ], [ 1, 14348907 ], [ 1, 14348907 ], [ 1, 14348907 ], [ 3, 4782969 ], [ 3, 4782969 ], [ 27, 531441 ], [ 27, 531441 ], [ 27, 531441 ], [ 27, 531441 ], [ 27, 531441 ], [ 27, 531441 ], [ 81, 177147 ], [ 81, 177147 ], [ 81, 177147 ], [ 81, 177147 ], [ 81, 177147 ], [ 81, 177147 ], [ 81, 177147 ], [ 729, 19683 ], [ 729, 19683 ], [ 729, 19683 ], [ 729, 19683 ], [ 729, 19683 ], [ 729, 19683 ], [ 729, 19683 ], [ 729, 19683 ], [ 729, 19683 ], [ 729, 19683 ], [ 729, 19683 ], [ 729, 19683 ], [ 729, 19683 ], [ 729, 19683 ], [ 729, 19683 ], [ 729, 19683 ], [ 729, 19683 ], [ 729, 19683 ], [ 2187, 6561 ], [ 2187, 6561 ], [ 2187, 6561 ], [ 2187, 6561 ], [ 2187, 6561 ], [ 2187, 6561 ], [ 2187, 6561 ], [ 2187, 6561 ], [ 2187, 6561 ], [ 2187, 6561 ], [ 2187, 6561 ], [ 2187, 6561 ], [ 243, 59049 ], [ 243, 59049 ], [ 243, 59049 ], [ 243, 59049 ], [ 243, 59049 ], [ 243, 59049 ], [ 243, 59049 ], [ 243, 59049 ], [ 243, 59049 ], [ 243, 59049 ], [ 243, 59049 ], [ 243, 59049 ], [ 243, 59049 ], [ 243, 59049 ], [ 243, 59049 ], [ 243, 59049 ], [ 243, 59049 ], [ 243, 59049 ], [ 2187, 6561 ], [ 2187, 6561 ], [ 2187, 6561 ], [ 2187, 6561 ], [ 2187, 6561 ], [ 2187, 6561 ], [ 729, 19683 ], [ 729, 19683 ], [ 729, 19683 ], [ 729, 19683 ], [ 729, 19683 ], [ 729, 19683 ], [ 729, 19683 ], [ 729, 19683 ], [ 729, 19683 ], [ 2187, 6561 ], [ 2187, 6561 ], [ 2187, 6561 ], [ 729, 19683 ], [ 729, 19683 ], [ 729, 19683 ], [ 729, 19683 ], [ 729, 19683 ], [ 729, 19683 ], [ 729, 19683 ], [ 729, 19683 ], [ 729, 19683 ], [ 243, 59049 ], [ 243, 59049 ], [ 243, 59049 ], [ 243, 59049 ], [ 243, 59049 ], [ 243, 59049 ], [ 243, 59049 ], [ 243, 59049 ], [ 243, 59049 ], [ 243, 59049 ], [ 243, 59049 ], [ 243, 59049 ], [ 243, 59049 ], [ 243, 59049 ], [ 243, 59049 ], [ 243, 59049 ], [ 243, 59049 ], [ 243, 59049 ], [ 2187, 6561 ], [ 2187, 6561 ], [ 2187, 6561 ], [ 729, 19683 ], [ 729, 19683 ], [ 729, 19683 ], [ 729, 19683 ], [ 729, 19683 ], [ 729, 19683 ], [ 729, 19683 ], [ 729, 19683 ], [ 729, 19683 ], [ 2187, 6561 ], [ 2187, 6561 ], [ 2187, 6561 ], [ 729, 19683 ], [ 729, 19683 ], [ 729, 19683 ], [ 729, 19683 ], [ 729, 19683 ], [ 729, 19683 ], [ 729, 19683 ], [ 729, 19683 ], [ 729, 19683 ], [ 2187, 6561 ], [ 2187, 6561 ], [ 2187, 6561 ], [ 6561, 2187 ], [ 6561, 2187 ], [ 6561, 2187 ], [ 6561, 2187 ], [ 6561, 2187 ], [ 6561, 2187 ], [ 6561, 2187 ], [ 6561, 2187 ], [ 6561, 2187 ], [ 6561, 2187 ], [ 6561, 2187 ], [ 6561, 2187 ], [ 6561, 2187 ], [ 6561, 2187 ], [ 6561, 2187 ], [ 6561, 2187 ], [ 6561, 2187 ], [ 6561, 2187 ], [ 6561, 2187 ], [ 6561, 2187 ], [ 6561, 2187 ], [ 6561, 2187 ], [ 6561, 2187 ], [ 6561, 2187 ], [ 6561, 2187 ], [ 6561, 2187 ], [ 6561, 2187 ], [ 6561, 2187 ], [ 6561, 2187 ], [ 6561, 2187 ], [ 6561, 2187 ], [ 6561, 2187 ], [ 6561, 2187 ], [ 6561, 2187 ], [ 6561, 2187 ], [ 6561, 2187 ], [ 6561, 2187 ], [ 6561, 2187 ], [ 6561, 2187 ], [ 6561, 2187 ], [ 6561, 2187 ], [ 6561, 2187 ], [ 6561, 2187 ], [ 6561, 2187 ], [ 6561, 2187 ], [ 6561, 2187 ], [ 6561, 2187 ], [ 6561, 2187 ], [ 6561, 2187 ], [ 6561, 2187 ], [ 6561, 2187 ], [ 6561, 2187 ], [ 6561, 2187 ], [ 6561, 2187 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 19683, 729 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ], [ 59049, 243 ] ]
+CHILDCLOUD [ [ 729, 25509168 ], [ 2187, 15943230 ], [ 6561, 1062882 ], [ 19683, 354294 ], [ 59049, 118098 ], [ 177147, 48114 ], [ 531441, 8748 ], [ 1594323, 1944 ], [ 14348907, 162 ], [ 43046721, 81 ] ]
+BC 0.7416910941831076 HELLINGER2 0.2583089058168924 stepms 458472
+LEVEL s 16 order 43046721 k 2241 forced 0
+PARENTCLOUD [ [ 729, 25509168 ], [ 2187, 15943230 ], [ 6561, 1062882 ], [ 19683, 354294 ], [ 59049, 118098 ], [ 177147, 48114 ], [ 531441, 8748 ], [ 1594323, 1944 ], [ 14348907, 162 ], [ 43046721, 81 ] ]
+H2DIM 8 cands 6560 setupms 22902
+TAILMS 55645
+SCAN minS 224 nmin 2916 bestBC 0.9981144086243331 ms 113890
+LOOK code 243 nextS 962 rank 3
+LOOK code 244 nextS 962 rank 3
+LOOK code 245 nextS 962 rank 3
+LOOK code 246 nextS 962 rank 3
+LOOK code 247 nextS 962 rank 3

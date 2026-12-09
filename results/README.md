@@ -147,7 +147,7 @@
   replaces the GAP cocycle scan with the C kernel `scan_splitting2`
   (single pass, bit-identical, 3.7 times faster) and lifts the base-12
   tower past level 18, reaching level 19 with `k=6507` and level 20
-  with `D=8`. It introduces the constraint spectrum
+  with `k=8721`. It introduces the constraint spectrum
   `d_C = rank(H^2(Q) -> F_p^{|C_Q(x)|})`. Classes with `d_C=0` are
   forced. The big base-12 split at level 18 is exactly the forced count
   1034 at level 17, and level 18 has 1252 forced classes. The
@@ -160,8 +160,19 @@
   reproduces the recorded choices at the base and level 7, and an exact
   rebuild of the base-12 tower reproduces 35, 41, 43, 97 with no
   improvement. The early towers were already exact two-level optimal.
-  The C scan's 256-code sample diverges from the full GAP path at level
-  19, giving 6507 against the headline 4779.
+  The level-11 exact test then closed the glue: all 54 minimal lifts
+  over the order-177147 group give a 273-class child with 272 forced
+  classes and next split 272, so the glue reaches 819 at `3^13` against
+  339 for the natural tower. The true Nottingham quotients N6 to N12
+  were then constructed independently as left regular substitution
+  groups (`make_nott_perms.py`). Their natural splits (8, 26, 8, 26,
+  16, 26, 32) are far from the true minimum splits (0, 2, 8, 2, 16, 2,
+  8). Two exact central C_p deviations beat the natural tower at
+  `3^13`: the true N11 minimal lift gives 225 and 243 at `3^12` and
+  `3^13`, and the true N12 minimum split 8 gives 291, against 339. The
+  data are in `searches/cloud_selection/true_quotients.csv`. The C
+  scan's 256-code sample diverges from the full GAP path at level 19,
+  giving 6507 against the headline 4779.
 - `benchmarks.csv`: wall time, CPU time, and peak RSS for the large
   calculations.
 - `raw/`: raw GAP outputs. The level-6 spectrum took about 111 seconds and

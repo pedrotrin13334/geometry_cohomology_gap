@@ -209,3 +209,5 @@ SCAN minS 458 ncands 256
 CHOSEN code 216 DE 8 forcedE 146 minS_E 96 childk 1737 childspec [ 146, 1108, 470, 12, 0, 0, 0, 0, 0 ]
 LEVEL s 14 order 4782969 k 1737 forced 146 spec [ 146, 1108, 470, 12, 0, 0, 0, 0, 0 ]
 SCAN minS 272 ncands 256
+CHOSEN code 3672 DE 8 forcedE 370 minS_E 458 childk 2283 childspec [ 370, 1530, 376, 6, 0, 0, 0, 0, 0 ]
+STOP EXP
