@@ -4,3 +4,7 @@ classes=963 time_s=2815 threads=8
 WALL 2814.97 s RSS 129664 KB
 === T=19
 p=3 t=19 order=387420489
+classes=1161 time_s=8075 threads=8
+WALL 8075.22 s RSS 386176 KB
+=== T=20
+p=3 t=20 order=1162261467

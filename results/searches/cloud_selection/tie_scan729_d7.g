@@ -1,7 +1,7 @@
 SetPrintFormattingStatus("*stdout*", false);;
 LoadPackage("geometry_cohomology_gap");;
 p := 3;;
-cbin := "/home/pedro/Documents/code/geometry_cohomology_gap/results/searches/cloud_selection/scan_splitting";;
+cbin := "/home/pedro/Documents/code/geometry_cohomology_gap/results/searches/cloud_selection/scan_splitting2";;
 binf := "/tmp/t9d7_in.txt";; boutf := "/tmp/t9d7_out.txt";;
 AddShell := function(spec,c,m) local i;
   for i in [1..Length(spec)] do if spec[i][1]=c then spec[i][2]:=spec[i][2]+m; return; fi; od;

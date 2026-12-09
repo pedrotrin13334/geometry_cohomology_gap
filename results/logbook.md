@@ -558,6 +558,35 @@ Files: `abundance.csv` now ends at exponent 17, `palfy_check.out`
 reproduces the full table and the status paragraph, and the benchmark
 row for 2815 seconds is in `results/benchmarks.csv`.
 
+### T=19 result and the oscillating density
+
+Date: 2026-12-09.
+
+The T=19 run (order `3^18 = 387420489`) finished with **1161 classes**
+in 8075 seconds on eight threads, RSS 386176 KB. The abundance is 68:
+`K = 8*9 + 1 + 16*68 = 73 + 1088 = 1161`. Palfy's continuation gives
+`A(18) = 25`, so the deviation is `d(18) = 43` and the increment is 9,
+down from 18 at `n=17`. The splitting count is `S_18 = 99`, and the
+extra split classes beyond the baseline 27 are 72, which is `8` times
+the increment 9. The identity extra `= 8 d'` continues to hold.
+
+The density `log K/(n log 3)` is 0.3691 at `n=16`, 0.3678 at `n=17`
+and 0.3569 at `n=18`. The last decrement is 0.0109, so the density is
+not monotonically flattening. The split counts oscillate (`S_17 = 153`,
+`S_18 = 99`), and the density follows them. The ratio `k/n^3` rises to
+0.199 at `n=18`.
+
+The absolute comparison with our tower is now decisive at this order.
+The natural Nottingham tower has 1161 classes at `3^18`, against 3465
+for the base-12 cloud tower. The natural tower is more than twice as
+slow in absolute class number at the largest computed order. A `T=20`
+run would take about nine hours with the current p=3 code, so the loop
+was stopped after T=19 and T=20 was not run.
+
+Files: `abundance.csv` ends at exponent 18, `palfy_check.out` reproduces
+the table and the status paragraph, and the benchmark row for 8075
+seconds is in `results/benchmarks.csv`.
+
 ### The p=2 level quotients as a cheap deviation probe
 
 Date: 2026-12-09.
@@ -620,6 +649,146 @@ validated full-set enumeration is the one to use.
 
 Files: `standalone/nottingham_gen.c` (arbitrary generator list) and
 `standalone/nottingham_omp23.c` (the `{2,3}` test).
+
+### C scan, spectrum, and the special lifting
+
+Date: 2026-12-09.
+
+**Fast enumerators.** `standalone/nottingham_p2.c` is a bitmask
+enumerator for `p=2`. A series becomes a 64-bit mask, multiplication is
+XOR of shifted masks, and the conjugation move is `y ^ y^i`. It
+reproduces every known p=2 class number through T=24 and is about 30
+times faster than the generic code: T=24 (order `2^23`) takes 16
+seconds on four threads against 489 seconds. `nottingham_p2b.c` is the
+same with a 64-bit visited bitset and has the same speed and lower
+memory. `standalone/nottingham_fast.c` is the p=3 version with
+precomputed inverse powers and binary exponentiation. Its move was
+checked exhaustively against the reference for every element at T=8
+and T=9, with zero mismatches, and it reproduces the class numbers 131,
+185, 219, 273. The original OpenMP loop had a race on the shared loop
+variables `i` and `k`, fixed with `private(i,k)`. The measured p=3
+speedup at T=14 is only 1.2 times, because the tail computation
+dominates there.
+
+**C scan in the tower.** `scan_splitting2.c` is a single-pass version
+of the splitting kernel: it stores the split count once per cocycle
+using a ternary odometer, instead of evaluating it three times. It is
+bit-identical to `scan_splitting` on a synthetic D=9, K=300 input and
+3.7 times faster (0.66 s to 0.18 s). `cloud_tower_base12_cscan.g`
+replaces the GAP `3^D` scan with this kernel and reproduces the
+recorded path exactly through level 11: 35, 41, 43, 97, 291, 313, 603.
+The dimension cap was raised to 13 and the tower was extended. It
+reached level 19 (order `3^19`) with `k=6507`, `S=1520`, and then level
+20 with `D=8` and 6560 cocycles. Caveat: this path diverges from the
+headline base-12 value 4779 at `3^19`. The reason is that the C kernel
+returns at most 256 minimal codes and the Fisher tie-break over the
+sample chose a different child at level 18. The headline value remains
+the full GAP scan path.
+
+**TwoCohomology feasibility.** The tower calls `TwoCocycles` and
+`TwoCohomology` at every level. The setup time is 11 s at `3^15`, 12 s
+at `3^17`, 39 s at `3^18` and 59 s at `3^19`, so the cohomology is
+feasible and needs no C kernel. The bottlenecks are the tail
+collector and the Bhattacharyya tie-break.
+
+**The constraint spectrum.** For each class C let `d_C` be the rank of
+the span of its centralizer constraint vectors in `H^2(Q)`. This is the
+rank of the restriction map on the cocycle basis. Classes with `d_C=0`
+are forced: they split under every cocycle, so the forced count is a
+hard lower bound on every lift's split count. `cloud_tower_base12_spec.g`
+prints the rank histogram at each level. Data:
+
+    s=5  [2,32]        minS 2
+    s=6  [0,24,16]     minS 0
+    s=7  [26,16]       minS 26
+    s=8  [96]          minS 96
+    s=9  [4,136,150]   minS 10
+    s=10 [144,168]     minS 144
+    s=12 [74,384,198]  minS 152
+    s=13 [104,552,306] minS 122
+    s=14 [0,74,792,342] minS 8
+    s=15 [68,816,342]  minS 74
+    s=16 [8,1008,360]  minS 8
+    s=17 [1034,360]    minS 1034
+    s=18 [1252,1720,492] minS 1520
+
+The key result is level 17: 1034 forced classes, and the big split into
+level 18 has `S=1034`. The jump from 1395 to 3465 classes is therefore
+forced by the centralizer spectrum of the level-17 group, not by a bad
+tie-break. No cocycle at that level can avoid it; the tower has to
+diverge earlier. The old `forced` counter in the tower script checked a
+narrower condition and read zero at all levels. The `d_C=0` count is the
+correct invariant.
+
+**The glue base.** The Nottingham quotient of order 729 is
+`SmallGroup(729,34)` (center 3, derived 81, exponent 9), one of our
+minimal-class bases. `spectrum_candidates.g` evaluated its minimal
+lifts. The base has `D=5`, minimum split 0, no forced classes, and 72
+minimal cocycles. Their children split into two types:
+
+- type A: `D(E)=5`, forced 0, spectrum [0,24,18], next minimal split 2,
+  next class number 49;
+- type B: `D(E)=4`, forced 18, spectrum [18,24,0], next minimal split
+  18, next class number 81.
+
+The immediate class number is 43 for both. The recorded BC glue reached
+49, so it chose a type A child. The cheap discriminator is the child's
+`H^2` dimension, computable with `TwoCohomology` alone.
+
+**Spectrum-guided glue.** `glue_spectrum_tower.g` screens candidates by
+`D(E)` and then by forced count and next minimal split. Its path is
+
+    41, 43, 49, 99, 153, 171, 273, 819
+
+at `3^6` to `3^13`, exactly the recorded group-34 path. At level 12
+with `k=273` the spectrum is [272,0,0]: every class is forced, so the
+full split to 819 is forced at that group. The avoidance has to happen
+at level 11 or earlier.
+
+**Exact two-level rule.** `glue_spectrum_exact.g` evaluates every
+minimal candidate's true next minimal split and chooses the minimum. At
+the base and at level 7 the exact optimum coincides with the recorded
+path: code 90 then code 27, forced 24, next minimal split 24. The early
+glue was already two-level exact-optimal. The decisive exact test is
+level 11, where the screened child becomes all-forced.
+
+**Exact rebuild of the cloud tower.** `cloud_exact_tower.g` applies the
+exact rule to the base-12 cloud tower from `SmallGroup(81,12)`, using
+the same candidate cocycles. It reproduces the recorded path exactly:
+35, 41, 43, 97 at levels 5 to 8. At level 6 (order 729, `k=41`) the
+exact evaluation of all 256 minimal candidates found no child with next
+split below 26, and at level 7 (order 2187, `k=43`) the minimum is 96.
+The recorded Fisher choices were therefore already exact two-level
+optimal at these levels. The early tower is not improvable by a better
+tie-break; its growth is intrinsic to the available extensions and
+their centralizer spectra.
+
+**Algebraic-topological framing.** The splitting condition is the
+vanishing of the restriction of the extension class to the centralizer,
+`alpha in W_C^perp`, where `W_C` is spanned by the centralizer
+constraints. The split set is the depth of the point `alpha` in the
+subspace arrangement, and the degree-2 Quillen stratification is the
+ambient structure. The natural Nottingham tower is a compatible
+sequence of classes tied to the ramification filtration (Camina,
+Klopsch, du Sautoy-Fesenko). The cloud-optimal choices are independent
+and can jump strata. References checked: Jaikin-Zapirain (J. London
+Math. Soc. 68 (2003), 699-711) for `r_n`, no linear growth, the
+Nottingham quotients not answering Pyber, and the absence of a known
+non-exponential pro-p group; Quillen stratification (Avrunin-Scott);
+alpha-regular classes and covering groups (Karpilovsky, Higgs,
+Haggarty-Humphreys). The open `r_n` question needs an all-quotient upper
+bound, while the level quotients give only a subsequence lower bound.
+
+**p=2 status.** The p=2 table now reaches exponent 29. The densities
+fall from 0.4418 at n=20 to 0.3808 at n=28 and 0.3677 at n=29, close to
+the p=3 value 0.3569 at n=18. The values are in the Nottingham section
+and in `p2_abundance.csv`.
+
+**Running at the time of writing.** The extended tower is at level 20
+and the screened glue is past level 13. The exact cloud rebuild has
+finished: it reproduces the recorded base-12 path through level 8. All
+runs have wall-time guards and write their per-level output to
+`cloud_selection/`.
 
 ### Exhaustive 4-state binary automaton screen
 

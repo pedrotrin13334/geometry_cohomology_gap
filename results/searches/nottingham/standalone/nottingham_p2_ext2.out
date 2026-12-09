@@ -1,0 +1,24 @@
+== T=25
+p=2 t=25 order=16777216
+classes=991 time_s=8 threads=8
+WALL 8.03 s RSS 3968 KB
+== T=26
+p=2 t=26 order=33554432
+classes=992 time_s=20 threads=8
+WALL 20.16 s RSS 6656 KB
+== T=27
+p=2 t=27 order=67108864
+classes=1432 time_s=56 threads=8
+WALL 55.50 s RSS 11776 KB
+== T=28
+p=2 t=28 order=134217728
+classes=1433 time_s=170 threads=8
+WALL 170.68 s RSS 22144 KB
+== T=29
+p=2 t=29 order=268435456
+classes=1621 time_s=303 threads=8
+WALL 302.44 s RSS 42496 KB
+== T=30
+p=2 t=30 order=536870912
+classes=1622 time_s=814 threads=8
+WALL 814.39 s RSS 83456 KB

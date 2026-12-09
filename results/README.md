@@ -35,22 +35,28 @@
   reproduction instructions. The enumerator reproduces Palfy's published
   abundance formula exactly on its whole proven range, `n <= 10` for
   `p=3` and `n <= 16` for `p=5`, including the new `p=5` value `n=11`
-  (413 classes, abundance 3). The `p=3` table extends to exponent 17
-  with 963 classes and abundance 56, giving abundances `0, 0, 0, 1, 1,
-  2, 5, 6, 9, 11, 14, 18, 24, 25, 37, 56`. The density is `0.3691` at
-  exponent 16 and `0.3678` at exponent 17, so it is flattening near
-  `0.37`. Beyond Palfy's range the deviation `d = a - A` is `1, 1, 4, 7,
-  7, 16, 34` at exponents 11 to 17, with increments `1, 0, 3, 3, 0, 9,
-  18`. The increments are `1/8` of the extra split classes. The T=18
-  value rejects the cubic prediction of 755 and the period-3 prediction
-  of 819. The exponential fit predicted 1123 and is closest but
-  overshoots. The flattening density favors `k ~ q^alpha` with `alpha`
-  near `0.37`, a polynomial growth in `q`, over the polylogarithmic
-  cubic fit. Both are subexponential. The caveat is that
+  (413 classes, abundance 3). The `p=3` table extends to exponent 18
+  with 1161 classes and abundance 68, giving abundances `0, 0, 0, 1, 1,
+  2, 5, 6, 9, 11, 14, 18, 24, 25, 37, 56, 68`. The density is `0.3691`
+  at exponent 16, `0.3678` at 17 and `0.3569` at 18, so it is not
+  monotonically flattening and no clean limit has emerged. Beyond
+  Palfy's range the deviation `d = a - A` is `1, 1, 4, 7, 7, 16, 34, 43`
+  at exponents 11 to 18, with increments `1, 0, 3, 3, 0, 9, 18, 9`.
+  The increments are `1/8` of the extra split classes. The T=18 value
+  rejected the cubic prediction of 755 and the period-3 prediction of
+  819. The T=19 value gives 1161, against 3465 for the base-12 cloud
+  tower at the same order, so the natural Nottingham tower is far ahead
+  in absolute class number. The density staying between `0.36` and
+  `0.45` over the computed range favors a positive limit over decay to
+  zero, but the split counts oscillate and the asymptotics remain open.
+  Both readings are subexponential. The caveat is that
   Jaikin-Zapirain's `r_n` is the maximum over all quotients of index
   `n`, and the level quotients are a subsequence, so the pro-p question
-  is not settled by this alone. The `T=19` and `T=20` runs test the
-  plateau. The `p=2` tower is a cheaper probe, extended to exponent 23.
+  is not settled by this alone. A `T=20` run would take about nine
+  hours with the current p=3 code and is postponed. The `p=2` tower is
+  a cheaper probe, extended to exponent 29. Its densities fall from
+  `0.4418` at exponent 20 to `0.3808` at 28 and `0.3677` at 29, close
+  to the p=3 value `0.3569`.
 - `searches/lamplighter/`: the exact class number formula for the
   wreath products `C_p wr C_{p^n}`. The formula gives
   `k(L_n) = sum phi(p^r) N_p(p^(n-r))`, reproduces the computed values
@@ -137,7 +143,25 @@
   in the directory README. Module lifts of
   dimension 2 and 3 are worse. The directory README includes a full
   reproduction guide with the scanner build, the validation scripts,
-  the landscape, every tower and every probe.
+  the landscape, every tower and every probe. The 2026-12-09 extension
+  replaces the GAP cocycle scan with the C kernel `scan_splitting2`
+  (single pass, bit-identical, 3.7 times faster) and lifts the base-12
+  tower past level 18, reaching level 19 with `k=6507` and level 20
+  with `D=8`. It introduces the constraint spectrum
+  `d_C = rank(H^2(Q) -> F_p^{|C_Q(x)|})`. Classes with `d_C=0` are
+  forced. The big base-12 split at level 18 is exactly the forced count
+  1034 at level 17, and level 18 has 1252 forced classes. The
+  Nottingham quotient of order 729 is `SmallGroup(729,34)`. Its 72
+  minimal lifts split into type A (`D(E)=5`, no forced classes, next
+  split 2, `k=49`) and type B (`D(E)=4`, 18 forced, next split 18,
+  `k=81`). The spectrum-guided glue reproduces the recorded group-34
+  path and reaches an all-forced level-12 group with spectrum
+  `[272,0,0]`. The exact two-level rule over all minimal candidates
+  reproduces the recorded choices at the base and level 7, and an exact
+  rebuild of the base-12 tower reproduces 35, 41, 43, 97 with no
+  improvement. The early towers were already exact two-level optimal.
+  The C scan's 256-code sample diverges from the full GAP path at level
+  19, giving 6507 against the headline 4779.
 - `benchmarks.csv`: wall time, CPU time, and peak RSS for the large
   calculations.
 - `raw/`: raw GAP outputs. The level-6 spectrum took about 111 seconds and

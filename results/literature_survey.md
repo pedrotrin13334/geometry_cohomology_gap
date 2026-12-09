@@ -82,35 +82,44 @@ against the publisher record.
   one third and one half. The central cloud towers have density 0.30 to
   0.58. These are exponential.
 - Extended Nottingham data: the level-quotient class numbers now reach
-  order exponent 17, with values `9, 11, 17, 35, 41, 59, 113, 131, 185,
-  219, 273, 339, 441, 459, 657, 963` and abundances `0, 0, 0, 1, 1, 2,
-  5, 6, 9, 11, 14, 18, 24, 25, 37, 56`. The density falls from `0.4459`
-  at exponent 11 to `0.3691` at exponent 16 and `0.3678` at exponent
-  17, so the last decrement is only `0.0013`. The ratio `k/n^3` falls to
-  `0.136` at exponent 15, then rises through `0.160` at 16 to `0.196` at
-  17, so the cubic fit is breaking down. For p = 5 the abundance is 0
+  order exponent 18, with values `9, 11, 17, 35, 41, 59, 113, 131, 185,
+  219, 273, 339, 441, 459, 657, 963, 1161` and abundances `0, 0, 0, 1, 1,
+  2, 5, 6, 9, 11, 14, 18, 24, 25, 37, 56, 68`. The density falls from
+  `0.4459` at exponent 11 to `0.3691` at 16, `0.3678` at 17 and `0.3569`
+  at 18, so the last decrement is `0.0109` and the density is not
+  monotonically flattening. The ratio `k/n^3` falls to `0.136` at
+  exponent 15, then rises through `0.160` at 16 and `0.196` at 17 to
+  `0.199` at 18. For p = 5 the abundance is 0
   through order `5^6`, then `1, 1, 2, 2, 3` at exponents 7 to 11, with
   class numbers `29, 49, 53, 73, 173, 193, 293, 313, 413` and density
   falling to `0.34`. On this range the abundance is
   `max(0, floor((n-5)/2))`, linear in the order exponent. The whole p = 5
   range is inside Palfy's proven range `t <= 3p+1 = 16`, so it validates
   the enumerator against the published formula rather than extending it.
-  The new values are the p = 3 ones beyond `t = 10`. Palfy's formula is
+  The new values are the p = 3 ones beyond `t = 10`. The p = 2 table
+  reaches exponent 29, with 1621 and 1622 classes at exponents 28 and
+  29 and densities `0.3808` and `0.3677`, close to the p = 3 value
+  `0.3569`. Both primes point to a common positive exponent near
+  `0.36` to `0.37`, that is, polynomial class growth in the group
+  order, rather than a density tending to zero. Palfy's formula is
   reproduced exactly on the whole proven range, `n <= 10` for p = 3 and
   `n <= 16` for p = 5. Beyond it the deviation `d = a - A` from the
-  continuation of Palfy's third branch is `0, 1, 1, 4, 7, 7, 16, 34` at
-  exponents 10 to 17, with increments `1, 0, 3, 3, 0, 9, 18`.
+  continuation of Palfy's third branch is `0, 1, 1, 4, 7, 7, 16, 34, 43`
+  at exponents 10 to 18, with increments `1, 0, 3, 3, 0, 9, 18, 9`.
   The deviation increments measure the split classes beyond Palfy's
   baseline exactly: the extra split count is `8` times the increment,
   confirmed in the ramification dumps at `t = 13, 14, 16` and by the
-  identity `S_17 = 153`. The period-3 pair pattern suggested by the
-  increments through 16 predicted 819 classes at exponent 17. The
-  computed value, 963, rejects that pattern and the cubic prediction of
-  755. The exponential fit predicted 1123 and is the closest, but it
-  overshoots by about 14 percent. The flattening density favors
-  `k ~ q^alpha` with `alpha` near `0.37`, a polynomial class growth in
-  `q`, over the polylogarithmic cubic fit. Both readings are
-  subexponential. The `T=19` and `T=20` runs test the plateau.
+  identities `S_17 = 153` and `S_18 = 99`. The period-3 pair pattern
+  suggested by the increments through 16 predicted 819 classes at
+  exponent 17. The computed value, 963, rejected that pattern and the
+  cubic prediction of 755. At exponent 18 the increment drops back to 9,
+  so the increments oscillate. The density staying between `0.36` and
+  `0.45` over the computed range is more consistent with a positive
+  limit than with decay to zero, but no clean limit has emerged. Both
+  readings are subexponential. A `T=20` run would take about nine hours
+  with the current code and is postponed. The natural tower is far ahead
+  of the base-12 cloud tower in absolute class numbers, 1161 against
+  3465 at `3^18`.
   Caveat: Jaikin-Zapirain's `r_n` is the maximum over all quotients of
   index `n`, and the level quotients are a subsequence, so this does not
   settle the pro-p question. It is the first tested family whose density

@@ -1542,6 +1542,60 @@ Data map:
   formula checks, the joint (S,c) frontier and the power-coordinate
   classification.
 
+## C scan, constraint spectrum and the exact lifting rule
+
+Date: 2026-12-09.
+
+- The GAP `3^D` cocycle scan was replaced by the C kernel. The
+  single-pass `scan_splitting2.c` is bit-identical to `scan_splitting`
+  on a synthetic D=9, K=300 input and 3.7 times faster. The script
+  `cloud_tower_base12_cscan.g` reproduces the recorded path exactly
+  through level 11 (35, 41, 43, 97, 291, 313, 603). The dimension cap
+  was raised to 13 and the tower was extended to level 19
+  (`k=6507`, `S=1520`) and is computing level 20 (`D=8`, 6560
+  cocycles). Caveat: the C kernel returns at most 256 minimal codes,
+  so the Fisher tie-break over the sample diverges from the full GAP
+  path at level 19, giving 6507 instead of the headline 4779. The
+  headline tower remains the full-scan path.
+- `TwoCocycles` and `TwoCohomology` are feasible at these orders: the
+  whole setup is 11 s at `3^15`, 12 s at `3^17`, 39 s at `3^18` and
+  59 s at `3^19`. No C kernel is needed for the cohomology.
+- Constraint spectrum: for each class C, `d_C` is the rank of its
+  centralizer constraint vectors in `H^2(Q)`. Classes with `d_C=0` are
+  forced and split under every cocycle. Along the base-12 tower the
+  spectrum at level 17 is `[1034, 360]`, and the split into level 18
+  is exactly 1034. The big jump from 1395 to 3465 is forced by the
+  centralizer spectrum, not by a tie-break. Level 18 has spectrum
+  `[1252, 1720, 492]`, so the next split is at least 1252.
+- The Nottingham quotient of order 729 is `SmallGroup(729,34)`. At
+  that glue base, `D=5`, the minimum split is 0 and there are 72
+  minimal lifts. Their children split into type A (`D(E)=5`, forced 0,
+  spectrum [0,24,18], next minimal split 2, next class number 49) and
+  type B (`D(E)=4`, forced 18, spectrum [18,24,0], next split 18, next
+  class number 81). The recorded path is type A. The child `H^2`
+  dimension is the cheap discriminator.
+- `glue_spectrum_tower.g` screens by `D(E)`, then by forced count and
+  next minimal split. It reproduces the recorded group-34 path,
+  41, 43, 49, 99, 153, 171, 273, 819. At level 12 (k=273) the spectrum
+  is `[272,0,0]`, so every class is forced and the full split to 819
+  is unavoidable at that group. Avoidance has to happen at level 11 or
+  earlier.
+- `glue_spectrum_exact.g` evaluates every minimal candidate by its true
+  next minimal split. At the base and level 7 it matches the recorded
+  choices (code 90 then code 27, forced 24, next split 24). The early
+  glue was already exact two-level optimal.
+- `cloud_exact_tower.g` applies the exact rule to the base-12 cloud
+  tower from `SmallGroup(81,12)`. It reproduces 35, 41, 43, 97 and
+  finds no improvement: at the order-729 group the exact minimum next
+  split over all 256 minimal candidates is 26, the recorded value, and
+  at the order-2187 group it is 96. The recorded Fisher path was
+  already exact two-level optimal at these levels.
+
+Files: `scan_splitting2.c`, `cloud_tower_base12_cscan.g`,
+`cloud_tower_base12_cscan_long.g`, `cloud_tower_base12_spec.g`,
+`spectrum_candidates.g`, `glue_spectrum_tower.g`,
+`glue_spectrum_exact.g`, `cloud_exact_tower.g`.
+
 The narrative record is in `results/logbook.md` under
 "Reverse-engineering the lift recursion for class growth", and the
 index entry is in `results/README.md`.

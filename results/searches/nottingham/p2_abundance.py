@@ -34,7 +34,7 @@ def parse(path):
     cur = None
     with open(path) as fh:
         for ln in fh:
-            m = re.match(r"== p=(\d+) T=(\d+)", ln.strip())
+            m = re.match(r"== (?:p=(\d+) )?T=(\d+)", ln.strip())
             if m:
                 cur = int(m.group(2))
                 continue
@@ -46,7 +46,7 @@ def parse(path):
 
 def main():
     classes = {}
-    for name in ("nottingham_p2_small.out", "nottingham_p2_ext.out"):
+    for name in ("nottingham_p2_small.out", "nottingham_p2_ext.out", "nottingham_p2_ext2.out"):
         path = os.path.join(STANDALONE, name)
         if os.path.exists(path):
             classes.update(parse(path))

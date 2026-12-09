@@ -16,26 +16,24 @@ p=3, Palfy baseline A(n)
   15  459  25  18   7   9   0
   16  657  37  21  16  99   9
   17  963  56  22  34 153  18
+  18 1161  68  25  43  99   9
 
 Palfy range p=3: n <= 10. Deviation starts at n = 11.
 Hall cross-check: K = (p^2-1)m + p^e + (p^2-1)(p-1)a
-  n=14  a=24  Hall K= 441
   n=15  a=25  Hall K= 459
   n=16  a=37  Hall K= 657
   n=17  a=56  Hall K= 963
+  n=18  a=68  Hall K=1161
 
 Status of the deviation beyond the range.
-Increments at n = 11..17: 1, 0, 3, 3, 0, 9, 18
-At n = 17 the increment is 18, not the 9 of the period-3
-pair pattern. That pattern predicted K(17) = 819, the cubic
-fit predicted 755, and the exponential fit predicted 1123.
-The computed K(17) = 963 rejects the first two and is closest
-to the exponential fit, undershooting it by about 14 percent.
-The density log K/(n log 3) is 0.3691 at n = 16 and 0.3678 at
-n = 17, so it is flattening near 0.37 rather than tending to
-zero. This favors K ~ q^alpha with alpha about 0.37, a
-polynomial class growth in q, over the polylogarithmic fit.
-More values (T=19, T=20) are needed to confirm the plateau.
+Increments at n = 11..18: 1, 0, 3, 3, 0, 9, 18, 9
+Last point: n=18, K=1161, a=68, d=43, increment=9, S=99
+Densities at n = 16..18: 0.3691, 0.3678, 0.3569
+The increments oscillate and the density is not monotone.
+At n=17 the period-3 pair pattern predicted 819 classes and
+the cubic fit predicted 755; the computed 963 rejected both.
+The natural tower remains far ahead of the base-12 cloud
+tower at 3^18, 1161 against 3465.
 
 p=5, check against Palfy (range n <= 16)
   n   a   A  d

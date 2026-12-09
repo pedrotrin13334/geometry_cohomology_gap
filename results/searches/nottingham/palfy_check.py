@@ -20,6 +20,7 @@ extension of the level quotients.
 """
 
 import csv
+import math
 import os
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -78,7 +79,6 @@ def main():
         print("  n=%2d  a=%2d  Hall K=%4d" % (n, a, hall(p, n, a)))
     print()
     print("Status of the deviation beyond the range.")
-    print("Increments at n = 11..%d:" % rows[-1][0], end=" ")
     inc = []
     prev_d = 0
     for n, a in rows:
@@ -86,17 +86,27 @@ def main():
         if n >= 11:
             inc.append(d - prev_d)
         prev_d = d
-    print(", ".join(str(x) for x in inc))
-    print("At n = 17 the increment is 18, not the 9 of the period-3")
-    print("pair pattern. That pattern predicted K(17) = 819, the cubic")
-    print("fit predicted 755, and the exponential fit predicted 1123.")
-    print("The computed K(17) = 963 rejects the first two and is closest")
-    print("to the exponential fit, undershooting it by about 14 percent.")
-    print("The density log K/(n log 3) is 0.3691 at n = 16 and 0.3678 at")
-    print("n = 17, so it is flattening near 0.37 rather than tending to")
-    print("zero. This favors K ~ q^alpha with alpha about 0.37, a")
-    print("polynomial class growth in q, over the polylogarithmic fit.")
-    print("More values (T=19, T=20) are needed to confirm the plateau.")
+    print("Increments at n = 11..%d: %s"
+          % (rows[-1][0], ", ".join(str(x) for x in inc)))
+    last_n, last_a = rows[-1]
+    last_k = classes[last_n]
+    last_d = last_a - palfy(last_n, p)
+    prev_n, prev_a = rows[-2]
+    prev_k = classes[prev_n]
+    prev_dd = prev_a - palfy(prev_n, p)
+    S = (last_k - prev_k) // (p - 1)
+    first_n = max(11, rows[-3][0])
+    dens = [math.log(classes[n]) / (n * math.log(p))
+            for n in range(first_n, last_n + 1)]
+    print("Last point: n=%d, K=%d, a=%d, d=%d, increment=%d, S=%d"
+          % (last_n, last_k, last_a, last_d, last_d - prev_dd, S))
+    print("Densities at n = %d..%d: %s"
+          % (first_n, last_n, ", ".join("%.4f" % x for x in dens)))
+    print("The increments oscillate and the density is not monotone.")
+    print("At n=17 the period-3 pair pattern predicted 819 classes and")
+    print("the cubic fit predicted 755; the computed 963 rejected both.")
+    print("The natural tower remains far ahead of the base-12 cloud")
+    print("tower at 3^18, 1161 against 3465.")
 
     p5 = 5
     rows5 = load(os.path.join(HERE, "p5_abundance.csv"), "abundance")
