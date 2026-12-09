@@ -436,3 +436,24 @@ residue selection: at each level the split classes are those whose
 ramification lies in the residue class `1-t mod 3`, and the number of such
 classes varies with the arithmetic of the level. The within-residue rate
 depends on the second break and higher coefficients.
+
+### Exhaustive 4-state binary automaton screen
+
+All `4^8 * 2^4 = 1,048,576` machines were screened in 1274 seconds on
+eight shards. 882,345 have growing level orders. The maximum level-3
+order is 128 and the maximum level-3 class number is 20. The best
+nontrivial pattern is the familiar `2, 8, 128` quotient with classes
+`2, 5, 20` and `eta3 = 0.5`. No 4-state machine produces a larger quotient,
+so the 4-state space is too small to test the growth question. The
+Grigorchuk group needs its fifth trivial state. Results are compressed in
+`results/searches/automata_4state/`.
+
+### Subgroups and stabilizers do not lower the exponent
+
+Subsets of the standard generators generate either the whole group or a
+finite subgroup. The level-1 stabilizer tower of the Grigorchuk group has
+orders `1,4,64,2048,2097152`, class numbers `1,4,25,86,1100`, exponents
+`1,0.661,0.356,0.368`, and density `0.481` at level 5. The level-2
+stabilizer has orders `1,16,512,524288`, class numbers `1,16,104,2168`,
+exponents `1,0.540,0.438`, and density `0.583`. Both are at or above the
+full tower. The subgroup route does not produce slower class growth.
