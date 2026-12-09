@@ -836,6 +836,14 @@ classes. The Fisher overlap satisfies `1 - BC =` the element mass of
 `S` plus collision terms, so the class cost is the cardinality of `S`
 and the Fisher deficit is its mass.
 
+**Headline.** The best tower, from `SmallGroup(81,12)`, is the slowest
+exponential found here: `k_n` is asymptotic to `k_0 |G_n|^0.30`, with
+exponents `0.456`, `0.497` and `0.578` for the alternatives. At order
+`3^6` it reaches `k = 41`, the absolute minimum class number among all
+504 groups of that order. The r-window minimum growth rises with the
+window length, so the exponential is robust. The construction gives a
+quantified slow exponential, not a subexponential group.
+
 The collected cocycle tails are linear in the cocycle vector, so the
 scan over all `p^D` cocycles is linear algebra over `F_p^D` with no
 class computation. The evaluator was checked against
@@ -1231,6 +1239,73 @@ through order `3^12`, by factors up to `4.3`, and is overtaken at
 comparison was conclusive. The two-level winner at `3^8` loses by
 `3^15`. The per-order minimum must be optimized over longer blocks,
 `r = 3` or `4`, not just two levels.
+
+The `r = 3` test is done. From the tower's second state, of order 2187
+with `k = 43` and `D = 4`, all 80 second-level choices were scanned and
+each child's true third-level minimum was computed. The minimum of
+`S1+S2` is `10`, achieved by 18 choices, equal to the tower's `2+8`.
+The alternatives with a smaller third split pay a much larger second
+split, `(34,0)` against `(2,8)`. The `r = 3` final class number is `67`,
+the tower value. The greedy path is `r = 3` optimal from this state.
+
+The `D = 5` sector is complete: 12 groups, 2904 cocycles, 455 seconds.
+The best endpoint is 49, at groups 34 and 35, both with profile
+`(0,2)`. Group 37 has the shared-endpoint tie `(0,18)` against
+`(8,10)` at endpoint 81. All other groups give 129 or 145. No group
+reaches 45 or 47. The two-level floor at `3^8` over the `k = 41` sector
+with `D <= 5` is therefore 49. The `D = 6` and `D = 7` sectors remain,
+but the floor of the two-level sum appears to be 2, which gives 49 for
+`k = 41` and at least 61 for the next class number 57.
+
+The second 49-endpoint base, group 34, follows a better path than 35:
+`99, 153, 171, 273, 819, 1737` at orders `3^9` to `3^14`, against
+`291, 313, 603, 657, 963, 1209` for base-12. It beats base-12 at
+`3^13`, `819` against `963`. At `3^14` it is at `1737`, already above
+base-12's final value `1395` at `3^17`. Since the class number is
+nondecreasing, it cannot win the long-run comparison. The 35 path is at
+`2313` by `3^14`. This is a pruning rule: a candidate is dead as soon
+as its class number exceeds the base's class number at the target
+order.
+
+The tie-breaking policy inside the minimum-split fibre decides the
+outcome. From the same base and the same two-level endpoint 49, modes 2
+(Fisher overlap) and 4 (minimum variance load) follow `369, 1107,
+2313` at orders `3^12` to `3^14`. Modes 1 (first code) and 5 (minimum
+moved mass) follow `321, 387, 585, 747, 801` at orders `3^12` to
+`3^16`. The first-code policy avoids the full split at `3^13`. At
+`3^16` it is at `801`, against `1377` for base-12, and its growth slope
+from the base is about `0.27`, below the base-12 value `0.30`. The
+cloud overlap does not distinguish the policies, because the fibre has
+a single cloud at those levels. This is the first path ahead of
+base-12 at a late level. At `3^17` it pays a full split, `801` to
+`2403`, all classes splitting, and ends at `2403` against `1395`. It
+loses at the target order. The sawtooth catches the path at the last
+level.
+
+#### The fibre-choice rule and full splits
+
+A full split is a lift with `k(E) = p k(Q)`, equivalently
+`S = k(Q)-1`. The sharp question is whether every fibre-choice rule
+hits one within a bounded number of levels. The offset experiment on
+`SmallGroup(729,35)` chooses the code at position `off mod n` in the
+minimum-split fibre, then applies the rank guard.
+
+- Offset 0 and mode 1: full split at `s = 16`, `801` to `2403`.
+- Offset 1: full split at `s = 10`, `89` to `267`.
+- Offset 2: full split at `s = 16`, `657` to `1971`.
+- Offsets 3 and 5: no full split to `s = 15`, but pruned because `1611`
+  at `s = 15` exceeds the target 1395.
+- Fisher and mode 4: full split at `s = 12`, `369` to `1107`, pruned at
+  `s = 14`.
+- Base-12 Fisher: full split at `s = 8`, `97` to `291`, and recovers to
+  the best final value 1395.
+
+Every policy that survived to `s = 16` hit a full split at the `s = 16`
+lift. The delay ranges from `s = 8` to `s = 16`, but no sampled rule
+avoided a full split through the target. The winning base-12 path had
+the earliest full split and recovered. A full split is not fatal by
+itself. The post-split recovery decides the outcome, so the negative
+proof must bound the recovery, not merely count full splits.
 
 A reproduction guide, with commands for the scanner, the validations,
 the landscape, every tower and every probe, is in

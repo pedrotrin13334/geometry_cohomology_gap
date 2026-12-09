@@ -76,7 +76,12 @@
   `D = dim H^2(Q,F_3)`, a C scanner for high-dimensional cohomology, and
   capacity-guided towers. The best tower starts at `SmallGroup(81,12)`
   with `k=33`, `D=7`, rank 3, and reaches density `0.388` at order
-  `3^17`, against `0.453` for the Gupta-Sidki path. Maximising child
+  `3^17`, against `0.453` for the Gupta-Sidki path. Its asymptotic
+  growth exponent is `0.30`, the slowest of all computed towers, and at
+  order `3^6` it reaches `k=41`, the absolute minimum class number
+  among all 504 groups of that order. The `r`-window minimum growth
+  rises with the window length, so the exponential is robust and
+  quantified, not borderline subexponential. Maximising child
   `H^2` alone is less reliable than the Fisher tie-break. A two-level
   lookahead that minimizes the next-level splitting set lowers the
   class numbers at `s=10,11,12` to `297, 523, 577`, against

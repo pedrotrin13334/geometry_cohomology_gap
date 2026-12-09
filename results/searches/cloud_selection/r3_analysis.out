@@ -1,0 +1,12 @@
+r=3 scan from the second state of the SmallGroup(729,35) tower
+second-level states: 80
+profiles (S1,S2): count
+   (2, 8) 18 sum 10
+   (2, 40) 36 sum 42
+   (34, 0) 6 sum 34
+   (34, 8) 12 sum 42
+   (42, 0) 2 sum 42
+   (42, 8) 6 sum 50
+minimum S1+S2: (10, 2, 8)
+three-level final k with S0=0: 67
+sum distribution: {10: 18, 34: 6, 42: 50, 50: 6}

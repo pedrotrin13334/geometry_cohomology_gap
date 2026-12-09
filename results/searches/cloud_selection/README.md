@@ -13,6 +13,25 @@ within the central C_p family. It also produced a clear negative
 conclusion. The optimal tower is exponential, with a stable per-level
 class factor near 1.45, and the cloud explains why.
 
+**Headline result.** The slowest exponential tower found here is the
+base-12 Fisher tower, with k_n asymptotic to k_0 |G_n|^0.30. That is
+the smallest growth exponent among all computed towers, whose exponents
+are 0.456, 0.497 and 0.578. At order 3^6 the tower reaches k = 41, the
+absolute minimum class number among all 504 groups of that order. The
+exponential is robust, not borderline. The minimum growth factor over
+any window of r levels increases with r, from 1.013 at r = 1 to 34 at
+r = 11, so no long window is flat. The construction therefore gives a
+quantified slow exponential, not a subexponential group.
+
+The strongest challenge came from the order-729 minimal-class base.
+`SmallGroup(729,35)` with a fibre offset reached k = 657 at order 3^16,
+against 1377 for base-12, then paid a full split at 3^17, all 656
+classes splitting, and ended at 1971 against 1395. The first-code rule
+from the same base reached 801 at 3^16 and 2403 at 3^17. Every sampled
+fibre-choice rule hit a full split by the target level. The sawtooth is
+robust: the best path dominated for ten levels and was erased at the
+last one.
+
 ## The exact lift calculus
 
 Let Q be a finite p-group and let alpha be a class in H^2(Q, F_p).
@@ -1186,6 +1205,86 @@ It dominates for six consecutive levels and then pays a forced full
 split. The class-number minimum at 3^8 over these bases is at most 49,
 not 97, so the base-12 path was far from optimal at that order. The
 long-run comparison at 3^15 still favours base-12, 1227 against 4347.
+
+The three-level landscape from the tower's second state confirms the
+path. The second state has order 2187, k = 43 and D = 4. All 80
+second-level choices were scanned, and each child at order 6561 was
+scanned for its true third-level minimum. The minimum of S1+S2 is 10,
+achieved by 18 of the 80 choices, and equal to the tower's 2+8. The
+alternatives with a smaller third split pay a much larger second split,
+(34,0) against (2,8). The final class number at order 3^9 is 67, the
+tower value. The greedy path is r=3 optimal from this state.
+
+The D=5 sector of the order-729 landscape is complete: 12 groups,
+2,904 cocycles, 455 seconds. The best endpoint remains 49, at groups 34
+and 35, both with profile (0,2). Group 37 has the shared-endpoint tie
+(0,18) against (8,10) at endpoint 81. All other groups give 129 or 145.
+No group reaches 45 or 47. The two-level floor at 3^8 over the k=41
+sector with D <= 5 is therefore 49. The D=6 and D=7 sectors remain, but
+the floor of the two-level sum appears to be 2, which gives 49 for
+k=41 and at least 61 for the next class number 57.
+
+The second 49-endpoint base, group 34, follows a better path than 35:
+
+    99, 153, 171, 273, 819, 1737
+
+at orders 3^9 to 3^14, against 291, 313, 603, 657, 963, 1209 for
+base-12. It beats base-12 at 3^13, 819 against 963. At 3^14 it is at
+1737, already above base-12's final value 1395 at 3^17. Since the class
+number is nondecreasing, it cannot win the long-run comparison. The
+same early-stopping argument applies to the 35 path, which is at 2313
+by 3^14. This is a useful pruning rule: a candidate is dead as soon as
+its class number at some level exceeds the base's class number at the
+target order.
+
+The tie-breaking policy inside the minimum-split fibre decides the
+outcome. From the same base and the same two-level endpoint 49, the
+four policies diverge.
+
+- Mode 2, Fisher overlap, and mode 4, minimum variance load, follow
+  369, 1107, 2313 at orders 3^12 to 3^14.
+- Mode 1, first code, and mode 5, minimum moved mass, follow
+  321, 387, 585, 747, 801 at orders 3^12 to 3^16.
+
+The first-code policy avoids the full split at 3^13. At 3^16 it is at
+801, against 1377 for base-12, and its growth slope from the base is
+about 0.27, below the base-12 value 0.30. The two policies choose
+different groups from the same minimum-split fibre. The cloud overlap
+does not distinguish them, because the fibre has a single cloud at
+those levels. At 3^17 the first-code path pays a full split, 801 to
+2403, all classes splitting. It ends at 2403 against 1395 and loses at
+the target order. The sawtooth catches the path at the last level.
+
+### The fibre-choice rule and full splits
+
+A full split is a lift with k(E) = p k(Q), equivalently S = k(Q)-1. The
+sharp question is whether every fibre-choice rule hits a full split
+within a bounded number of levels. The offset experiment samples the
+minimum-split fibre of `SmallGroup(729,35)` by choosing the code at
+position off mod n in the fibre list, then applying the rank guard.
+
+| policy | first full split | k at 3^15 | k at 3^16 | k at 3^17 | outcome |
+|--------|------------------|-----------|-----------|-----------|---------|
+| offset 0, mode 1 | s=16, 801 to 2403 | 747 | 801 | 2403 | loses |
+| offset 1 | s=10, 89 to 267 | 1323 | 2529 | | pruned |
+| offset 2 | s=16, 657 to 1971 | 603 | 657 | 1971 | loses |
+| offset 3 | none to s=15 | 1611 | | | pruned |
+| offset 5 | none to s=15 | 1611 | | | pruned |
+| Fisher, mode 2 | s=12, 369 to 1107 | | | | pruned at s=14 |
+| mode 4 | s=12, same | | | | pruned at s=14 |
+| base-12 Fisher | s=8, 97 to 291 | 1227 | 1377 | 1395 | best |
+
+The offsets 3 and 5 never hit a full split before being pruned by
+monotonicity, because 1611 at s=15 already exceeds the base target
+1395. Every policy that survived to s=16 hit a full split at the s=16
+lift. The delay is policy-dependent, from s=8 to s=16, but no sampled
+rule avoided a full split through the target.
+
+The winning base-12 path had the earliest full split, at s=8, and
+recovered. So a full split is not fatal by itself. The outcome is
+decided by the recovery after the split, not by the split count. The
+negative proof must bound the post-split recovery, not merely count
+full splits.
 
 ## Conclusion
 

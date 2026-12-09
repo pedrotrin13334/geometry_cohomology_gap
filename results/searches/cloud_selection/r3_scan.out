@@ -1,0 +1,266 @@
+#I  autpgrp package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  alnuth package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  crisp package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  ctbllib package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  factint package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  irredsol package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  laguna package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  packagemanager package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  polenta package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/kernels.gi:262
+        F := FieldByMatricesNC( mats );
+             ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/kernels.gi:265
+        rels := RelationLatticeOfTFUnits( F, mats );
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/kernels.gi:288
+            F := FieldByMatricesNC( mats );
+                 ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/kernels.gi:293
+            rels := RelationLatticeOfTFUnits( F, imats );
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/kernels.gi:338
+    F := FieldByMatricesNC( mats );
+         ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/kernels.gi:341
+    if not IsUnitOfNumberField( F, m ) then return false; fi;
+           ^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/kernels.gi:344
+    r := RelationLatticeOfUnits( F, Concatenation( [m], mats ) )[1];
+         ^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:94
+    K := FieldByMatricesNC( linG );
+         ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:99
+    L := FieldByMatrixBasisNC( baseL );
+         ^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:100
+    U := UnitGroup( L );
+         ^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:104
+    exp := IntersectionOfUnitSubgroups( K, linG, linU );
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:155
+    K := FieldByMatricesNC( linG );
+         ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:156
+    baseK := BasisVectors( MaximalOrderBasis( K ) );
+                           ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:165
+    L := FieldByMatrixBasisNC( baseL );
+         ^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:174
+    C := NormCosetsOfNumberField( L, b );
+         ^^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:176
+    C := Filtered( C, x -> IsUnitOfNumberField( K, x ) );
+                           ^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:180
+    U := GeneratorsOfGroup(UnitGroup(L));
+                           ^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:184
+    h := IntersectionOfTFUnitsByCosets( K, linG, C );
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/exam/generic.gi:175
+    F := FieldByMatricesNC([m]);
+         ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/exam/generic.gi:178
+    O := MaximalOrderBasis(F);
+         ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/exam/generic.gi:179
+    U := UnitGroup(F);
+         ^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:51
+    chars := TwoStepCentralizersByLcs(G); Add(chars, C);
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:52
+    bases := List( chars, x -> FrattiniQuotientBase( pcgs, x ) ) * One(f);
+                               ^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:55
+    S := StabilizingMatrixGroup( bases, r, p );
+         ^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:58
+    H := FrattiniQuotientPGroup( G );
+         ^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:59
+    kern := InitAgAutos( H, p );
+            ^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:63
+    A.glAutos := InitGlAutos( H, GeneratorsOfGroup(S) );
+                 ^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:68
+    A.one     := IdentityPGAutomorphism( H );
+                 ^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:76
+    TrySolvableSubgroup(A);
+    ^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:93
+        AddInfoCover( Q, P, M, U );
+        ^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:96
+        LinearActionAutGrp( A, P, M );
+        ^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:103
+        baseU := EcheloniseMat( baseU );
+                 ^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:104
+        PGOrbitStabilizer( A, baseU, baseN, false );
+        ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:111
+        A := InduceAutGroup( A, Q, P, M, U );
+             ^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:125
+    PGHybridOrbitStabilizer(A,A.glAutos,A.agAutos,Cimg,OnSubs,true);
+    ^^^^^^^^^^^^^^^^^^^^^^^
+#I  resclasses package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  sophus package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  tomlib package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/FR/gap/helpers\
+.gi:70
+        command := IO_FindExecutable(prog);
+                   ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/FR/gap/helpers\
+.gi:74
+            command := IO_FindExecutable(a[1]);
+                       ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/FR/gap/helpers\
+.gi:488
+                return ValueGlobal("JupyterRenderable")(rec(("image/svg+xml") \
+:=IO_PipeThrough("dot",["-Tsvg"],S)),rec());
+                                                                              \
+  ^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/FR/gap/mealy.g\
+i:1199
+        return ValueGlobal("JupyterRenderable")(rec(("image/svg+xml") :=IO_Pip\
+eThrough("dot",["-Tsvg"],MM2DOT@(M))),rec());
+                                                                        ^^^^^^\
+^^^^^^^^
+R3 BASE 2187 k 43 D 4
+R3ROW 1 S1 42 S2 0 sum 42 CLOUD [ [ 81, 5832 ], [ 243, 486 ], [ 729, 216 ], [ 2187, 18 ], [ 6561, 9 ] ]
+R3ROW 2 S1 42 S2 0 sum 42 CLOUD [ [ 81, 5832 ], [ 243, 486 ], [ 729, 216 ], [ 2187, 18 ], [ 6561, 9 ] ]
+R3ROW 3 S1 42 S2 8 sum 50 CLOUD [ [ 81, 5832 ], [ 243, 486 ], [ 729, 216 ], [ 2187, 18 ], [ 6561, 9 ] ]
+R3ROW 4 S1 42 S2 8 sum 50 CLOUD [ [ 81, 5832 ], [ 243, 486 ], [ 729, 216 ], [ 2187, 18 ], [ 6561, 9 ] ]
+R3ROW 5 S1 42 S2 8 sum 50 CLOUD [ [ 81, 5832 ], [ 243, 486 ], [ 729, 216 ], [ 2187, 18 ], [ 6561, 9 ] ]
+R3ROW 6 S1 42 S2 8 sum 50 CLOUD [ [ 81, 5832 ], [ 243, 486 ], [ 729, 216 ], [ 2187, 18 ], [ 6561, 9 ] ]
+R3ROW 7 S1 42 S2 8 sum 50 CLOUD [ [ 81, 5832 ], [ 243, 486 ], [ 729, 216 ], [ 2187, 18 ], [ 6561, 9 ] ]
+R3ROW 8 S1 42 S2 8 sum 50 CLOUD [ [ 81, 5832 ], [ 243, 486 ], [ 729, 216 ], [ 2187, 18 ], [ 6561, 9 ] ]
+R3ROW 9 S1 34 S2 0 sum 34 CLOUD [ [ 27, 1458 ], [ 81, 4374 ], [ 243, 540 ], [ 729, 162 ], [ 2187, 18 ], [ 6561, 9 ] ]
+R3ROW 10 S1 34 S2 0 sum 34 CLOUD [ [ 27, 1458 ], [ 81, 4374 ], [ 243, 540 ], [ 729, 162 ], [ 2187, 18 ], [ 6561, 9 ] ]
+R3ROW 11 S1 34 S2 0 sum 34 CLOUD [ [ 27, 1458 ], [ 81, 4374 ], [ 243, 540 ], [ 729, 162 ], [ 2187, 18 ], [ 6561, 9 ] ]
+R3ROW 12 S1 34 S2 8 sum 42 CLOUD [ [ 27, 1458 ], [ 81, 4374 ], [ 243, 540 ], [ 729, 162 ], [ 2187, 18 ], [ 6561, 9 ] ]
+R3ROW 13 S1 34 S2 8 sum 42 CLOUD [ [ 27, 1458 ], [ 81, 4374 ], [ 243, 540 ], [ 729, 162 ], [ 2187, 18 ], [ 6561, 9 ] ]
+R3ROW 14 S1 34 S2 8 sum 42 CLOUD [ [ 27, 1458 ], [ 81, 4374 ], [ 243, 540 ], [ 729, 162 ], [ 2187, 18 ], [ 6561, 9 ] ]
+R3ROW 15 S1 34 S2 8 sum 42 CLOUD [ [ 27, 1458 ], [ 81, 4374 ], [ 243, 540 ], [ 729, 162 ], [ 2187, 18 ], [ 6561, 9 ] ]
+R3ROW 16 S1 34 S2 8 sum 42 CLOUD [ [ 27, 1458 ], [ 81, 4374 ], [ 243, 540 ], [ 729, 162 ], [ 2187, 18 ], [ 6561, 9 ] ]
+R3ROW 17 S1 34 S2 8 sum 42 CLOUD [ [ 27, 1458 ], [ 81, 4374 ], [ 243, 540 ], [ 729, 162 ], [ 2187, 18 ], [ 6561, 9 ] ]
+R3ROW 18 S1 34 S2 0 sum 34 CLOUD [ [ 27, 1458 ], [ 81, 4374 ], [ 243, 540 ], [ 729, 162 ], [ 2187, 18 ], [ 6561, 9 ] ]
+R3ROW 19 S1 34 S2 0 sum 34 CLOUD [ [ 27, 1458 ], [ 81, 4374 ], [ 243, 540 ], [ 729, 162 ], [ 2187, 18 ], [ 6561, 9 ] ]
+R3ROW 20 S1 34 S2 0 sum 34 CLOUD [ [ 27, 1458 ], [ 81, 4374 ], [ 243, 540 ], [ 729, 162 ], [ 2187, 18 ], [ 6561, 9 ] ]
+R3ROW 21 S1 34 S2 8 sum 42 CLOUD [ [ 27, 1458 ], [ 81, 4374 ], [ 243, 540 ], [ 729, 162 ], [ 2187, 18 ], [ 6561, 9 ] ]
+R3ROW 22 S1 34 S2 8 sum 42 CLOUD [ [ 27, 1458 ], [ 81, 4374 ], [ 243, 540 ], [ 729, 162 ], [ 2187, 18 ], [ 6561, 9 ] ]
+R3ROW 23 S1 34 S2 8 sum 42 CLOUD [ [ 27, 1458 ], [ 81, 4374 ], [ 243, 540 ], [ 729, 162 ], [ 2187, 18 ], [ 6561, 9 ] ]
+R3ROW 24 S1 34 S2 8 sum 42 CLOUD [ [ 27, 1458 ], [ 81, 4374 ], [ 243, 540 ], [ 729, 162 ], [ 2187, 18 ], [ 6561, 9 ] ]
+R3ROW 25 S1 34 S2 8 sum 42 CLOUD [ [ 27, 1458 ], [ 81, 4374 ], [ 243, 540 ], [ 729, 162 ], [ 2187, 18 ], [ 6561, 9 ] ]
+R3ROW 26 S1 34 S2 8 sum 42 CLOUD [ [ 27, 1458 ], [ 81, 4374 ], [ 243, 540 ], [ 729, 162 ], [ 2187, 18 ], [ 6561, 9 ] ]
+R3ROW 27 S1 2 S2 8 sum 10 CLOUD [ [ 27, 5346 ], [ 81, 972 ], [ 243, 216 ], [ 729, 18 ], [ 2187, 6 ], [ 6561, 3 ] ]
+R3ROW 28 S1 2 S2 8 sum 10 CLOUD [ [ 27, 5346 ], [ 81, 972 ], [ 243, 216 ], [ 729, 18 ], [ 2187, 6 ], [ 6561, 3 ] ]
+R3ROW 29 S1 2 S2 8 sum 10 CLOUD [ [ 27, 5346 ], [ 81, 972 ], [ 243, 216 ], [ 729, 18 ], [ 2187, 6 ], [ 6561, 3 ] ]
+R3ROW 30 S1 2 S2 40 sum 42 CLOUD [ [ 27, 5346 ], [ 81, 972 ], [ 243, 216 ], [ 729, 18 ], [ 2187, 6 ], [ 6561, 3 ] ]
+R3ROW 31 S1 2 S2 40 sum 42 CLOUD [ [ 27, 5346 ], [ 81, 972 ], [ 243, 216 ], [ 729, 18 ], [ 2187, 6 ], [ 6561, 3 ] ]
+R3ROW 32 S1 2 S2 40 sum 42 CLOUD [ [ 27, 5346 ], [ 81, 972 ], [ 243, 216 ], [ 729, 18 ], [ 2187, 6 ], [ 6561, 3 ] ]
+R3ROW 33 S1 2 S2 40 sum 42 CLOUD [ [ 27, 5346 ], [ 81, 972 ], [ 243, 216 ], [ 729, 18 ], [ 2187, 6 ], [ 6561, 3 ] ]
+R3ROW 34 S1 2 S2 40 sum 42 CLOUD [ [ 27, 5346 ], [ 81, 972 ], [ 243, 216 ], [ 729, 18 ], [ 2187, 6 ], [ 6561, 3 ] ]
+R3ROW 35 S1 2 S2 40 sum 42 CLOUD [ [ 27, 5346 ], [ 81, 972 ], [ 243, 216 ], [ 729, 18 ], [ 2187, 6 ], [ 6561, 3 ] ]
+R3ROW 36 S1 2 S2 8 sum 10 CLOUD [ [ 27, 5346 ], [ 81, 972 ], [ 243, 216 ], [ 729, 18 ], [ 2187, 6 ], [ 6561, 3 ] ]
+R3ROW 37 S1 2 S2 8 sum 10 CLOUD [ [ 27, 5346 ], [ 81, 972 ], [ 243, 216 ], [ 729, 18 ], [ 2187, 6 ], [ 6561, 3 ] ]
+R3ROW 38 S1 2 S2 8 sum 10 CLOUD [ [ 27, 5346 ], [ 81, 972 ], [ 243, 216 ], [ 729, 18 ], [ 2187, 6 ], [ 6561, 3 ] ]
+R3ROW 39 S1 2 S2 40 sum 42 CLOUD [ [ 27, 5346 ], [ 81, 972 ], [ 243, 216 ], [ 729, 18 ], [ 2187, 6 ], [ 6561, 3 ] ]
+R3ROW 40 S1 2 S2 40 sum 42 CLOUD [ [ 27, 5346 ], [ 81, 972 ], [ 243, 216 ], [ 729, 18 ], [ 2187, 6 ], [ 6561, 3 ] ]
+R3ROW 41 S1 2 S2 40 sum 42 CLOUD [ [ 27, 5346 ], [ 81, 972 ], [ 243, 216 ], [ 729, 18 ], [ 2187, 6 ], [ 6561, 3 ] ]
+R3ROW 42 S1 2 S2 40 sum 42 CLOUD [ [ 27, 5346 ], [ 81, 972 ], [ 243, 216 ], [ 729, 18 ], [ 2187, 6 ], [ 6561, 3 ] ]
+R3ROW 43 S1 2 S2 40 sum 42 CLOUD [ [ 27, 5346 ], [ 81, 972 ], [ 243, 216 ], [ 729, 18 ], [ 2187, 6 ], [ 6561, 3 ] ]
+R3ROW 44 S1 2 S2 40 sum 42 CLOUD [ [ 27, 5346 ], [ 81, 972 ], [ 243, 216 ], [ 729, 18 ], [ 2187, 6 ], [ 6561, 3 ] ]
+R3ROW 45 S1 2 S2 8 sum 10 CLOUD [ [ 27, 5346 ], [ 81, 972 ], [ 243, 216 ], [ 729, 18 ], [ 2187, 6 ], [ 6561, 3 ] ]
+R3ROW 46 S1 2 S2 8 sum 10 CLOUD [ [ 27, 5346 ], [ 81, 972 ], [ 243, 216 ], [ 729, 18 ], [ 2187, 6 ], [ 6561, 3 ] ]
+R3ROW 47 S1 2 S2 8 sum 10 CLOUD [ [ 27, 5346 ], [ 81, 972 ], [ 243, 216 ], [ 729, 18 ], [ 2187, 6 ], [ 6561, 3 ] ]
+R3ROW 48 S1 2 S2 40 sum 42 CLOUD [ [ 27, 5346 ], [ 81, 972 ], [ 243, 216 ], [ 729, 18 ], [ 2187, 6 ], [ 6561, 3 ] ]
+R3ROW 49 S1 2 S2 40 sum 42 CLOUD [ [ 27, 5346 ], [ 81, 972 ], [ 243, 216 ], [ 729, 18 ], [ 2187, 6 ], [ 6561, 3 ] ]
+R3ROW 50 S1 2 S2 40 sum 42 CLOUD [ [ 27, 5346 ], [ 81, 972 ], [ 243, 216 ], [ 729, 18 ], [ 2187, 6 ], [ 6561, 3 ] ]
+R3ROW 51 S1 2 S2 40 sum 42 CLOUD [ [ 27, 5346 ], [ 81, 972 ], [ 243, 216 ], [ 729, 18 ], [ 2187, 6 ], [ 6561, 3 ] ]
+R3ROW 52 S1 2 S2 40 sum 42 CLOUD [ [ 27, 5346 ], [ 81, 972 ], [ 243, 216 ], [ 729, 18 ], [ 2187, 6 ], [ 6561, 3 ] ]
+R3ROW 53 S1 2 S2 40 sum 42 CLOUD [ [ 27, 5346 ], [ 81, 972 ], [ 243, 216 ], [ 729, 18 ], [ 2187, 6 ], [ 6561, 3 ] ]
+R3ROW 54 S1 2 S2 8 sum 10 CLOUD [ [ 27, 5346 ], [ 81, 972 ], [ 243, 216 ], [ 729, 18 ], [ 2187, 6 ], [ 6561, 3 ] ]
+R3ROW 55 S1 2 S2 8 sum 10 CLOUD [ [ 27, 5346 ], [ 81, 972 ], [ 243, 216 ], [ 729, 18 ], [ 2187, 6 ], [ 6561, 3 ] ]
+R3ROW 56 S1 2 S2 8 sum 10 CLOUD [ [ 27, 5346 ], [ 81, 972 ], [ 243, 216 ], [ 729, 18 ], [ 2187, 6 ], [ 6561, 3 ] ]
+R3ROW 57 S1 2 S2 40 sum 42 CLOUD [ [ 27, 5346 ], [ 81, 972 ], [ 243, 216 ], [ 729, 18 ], [ 2187, 6 ], [ 6561, 3 ] ]
+R3ROW 58 S1 2 S2 40 sum 42 CLOUD [ [ 27, 5346 ], [ 81, 972 ], [ 243, 216 ], [ 729, 18 ], [ 2187, 6 ], [ 6561, 3 ] ]
+R3ROW 59 S1 2 S2 40 sum 42 CLOUD [ [ 27, 5346 ], [ 81, 972 ], [ 243, 216 ], [ 729, 18 ], [ 2187, 6 ], [ 6561, 3 ] ]
+R3ROW 60 S1 2 S2 40 sum 42 CLOUD [ [ 27, 5346 ], [ 81, 972 ], [ 243, 216 ], [ 729, 18 ], [ 2187, 6 ], [ 6561, 3 ] ]
+R3ROW 61 S1 2 S2 40 sum 42 CLOUD [ [ 27, 5346 ], [ 81, 972 ], [ 243, 216 ], [ 729, 18 ], [ 2187, 6 ], [ 6561, 3 ] ]
+R3ROW 62 S1 2 S2 40 sum 42 CLOUD [ [ 27, 5346 ], [ 81, 972 ], [ 243, 216 ], [ 729, 18 ], [ 2187, 6 ], [ 6561, 3 ] ]
+R3ROW 63 S1 2 S2 8 sum 10 CLOUD [ [ 27, 5346 ], [ 81, 972 ], [ 243, 216 ], [ 729, 18 ], [ 2187, 6 ], [ 6561, 3 ] ]
+R3ROW 64 S1 2 S2 8 sum 10 CLOUD [ [ 27, 5346 ], [ 81, 972 ], [ 243, 216 ], [ 729, 18 ], [ 2187, 6 ], [ 6561, 3 ] ]
+R3ROW 65 S1 2 S2 8 sum 10 CLOUD [ [ 27, 5346 ], [ 81, 972 ], [ 243, 216 ], [ 729, 18 ], [ 2187, 6 ], [ 6561, 3 ] ]
+R3ROW 66 S1 2 S2 40 sum 42 CLOUD [ [ 27, 5346 ], [ 81, 972 ], [ 243, 216 ], [ 729, 18 ], [ 2187, 6 ], [ 6561, 3 ] ]
+R3ROW 67 S1 2 S2 40 sum 42 CLOUD [ [ 27, 5346 ], [ 81, 972 ], [ 243, 216 ], [ 729, 18 ], [ 2187, 6 ], [ 6561, 3 ] ]
+R3ROW 68 S1 2 S2 40 sum 42 CLOUD [ [ 27, 5346 ], [ 81, 972 ], [ 243, 216 ], [ 729, 18 ], [ 2187, 6 ], [ 6561, 3 ] ]
+R3ROW 69 S1 2 S2 40 sum 42 CLOUD [ [ 27, 5346 ], [ 81, 972 ], [ 243, 216 ], [ 729, 18 ], [ 2187, 6 ], [ 6561, 3 ] ]
+R3ROW 70 S1 2 S2 40 sum 42 CLOUD [ [ 27, 5346 ], [ 81, 972 ], [ 243, 216 ], [ 729, 18 ], [ 2187, 6 ], [ 6561, 3 ] ]
+R3ROW 71 S1 2 S2 40 sum 42 CLOUD [ [ 27, 5346 ], [ 81, 972 ], [ 243, 216 ], [ 729, 18 ], [ 2187, 6 ], [ 6561, 3 ] ]
+R3ROW 72 S1 2 S2 8 sum 10 CLOUD [ [ 27, 5346 ], [ 81, 972 ], [ 243, 216 ], [ 729, 18 ], [ 2187, 6 ], [ 6561, 3 ] ]
+R3ROW 73 S1 2 S2 8 sum 10 CLOUD [ [ 27, 5346 ], [ 81, 972 ], [ 243, 216 ], [ 729, 18 ], [ 2187, 6 ], [ 6561, 3 ] ]
+R3ROW 74 S1 2 S2 8 sum 10 CLOUD [ [ 27, 5346 ], [ 81, 972 ], [ 243, 216 ], [ 729, 18 ], [ 2187, 6 ], [ 6561, 3 ] ]
+R3ROW 75 S1 2 S2 40 sum 42 CLOUD [ [ 27, 5346 ], [ 81, 972 ], [ 243, 216 ], [ 729, 18 ], [ 2187, 6 ], [ 6561, 3 ] ]
+R3ROW 76 S1 2 S2 40 sum 42 CLOUD [ [ 27, 5346 ], [ 81, 972 ], [ 243, 216 ], [ 729, 18 ], [ 2187, 6 ], [ 6561, 3 ] ]
+R3ROW 77 S1 2 S2 40 sum 42 CLOUD [ [ 27, 5346 ], [ 81, 972 ], [ 243, 216 ], [ 729, 18 ], [ 2187, 6 ], [ 6561, 3 ] ]
+R3ROW 78 S1 2 S2 40 sum 42 CLOUD [ [ 27, 5346 ], [ 81, 972 ], [ 243, 216 ], [ 729, 18 ], [ 2187, 6 ], [ 6561, 3 ] ]
+R3ROW 79 S1 2 S2 40 sum 42 CLOUD [ [ 27, 5346 ], [ 81, 972 ], [ 243, 216 ], [ 729, 18 ], [ 2187, 6 ], [ 6561, 3 ] ]
+R3ROW 80 S1 2 S2 40 sum 42 CLOUD [ [ 27, 5346 ], [ 81, 972 ], [ 243, 216 ], [ 729, 18 ], [ 2187, 6 ], [ 6561, 3 ] ]
+WALL 14.87 s

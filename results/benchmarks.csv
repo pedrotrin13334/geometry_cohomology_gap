@@ -26,3 +26,7 @@ date,computation,input,implementation,wall_s,cpu_s,maxrss_kb,notes
 2026-12-09,Order-729 minimal-class D=4 sector,5 groups with k=41; 400 cocycles,pure GAP with C scanner,59.30,,,group 35 endpoint 49 at order 6561 against 97 for base 12; group 44 reproduces the Q2 conservation
 2026-12-09,Order-729 k=57 D=3 sector,20 groups with k=57; 520 cocycles,pure GAP with C scanner,126.40,,,best endpoints 81 at group 52 and 97 at groups 42 and 43; none beats 49
 2026-12-09,Tower from SmallGroup(729 35),9 lifts to order 3^15; stopped after comparison,pure GAP,45.3,,,sum of per-level stepms; k=4347 at 3^15 against 1227 for base 12; two-level endpoint 49 at 3^8 was a sawtooth mirage
+2026-12-09,Three-level scan from the 729 35 tower state,order-2187 state; 80 second-level choices; 80 third-level scans,pure GAP with C scanner,14.87,,,minimum S1+S2=10 equal to the greedy 2+8; r=3 final k=67; no compound improvement
+2026-12-09,Tower from SmallGroup(729 34),9 lifts to order 3^14,pure GAP,35.78,,,k=1737 at 3^14 above base-12 final 1395 at 3^17; beats base 12 at 3^13 with 819 against 963; pruned by monotonicity
+2026-12-09,Policy towers from SmallGroup(729 35) modes 1 4 5,8 lifts to order 3^14 each,pure GAP,43.17,,,longest of the three; mode 4 follows the Fisher path; modes 1 and 5 avoid the 3^13 split with k=585 at 3^14 against 1209 for base 12
+2026-12-09,Mode 1 tower from SmallGroup(729 35) long,11 lifts to order 3^17,pure GAP,53.5,,,sum of per-level stepms; k=801 at 3^16 against 1377 for base 12; full split at 3^17 gives 2403 against 1395; loses at the target order
