@@ -1173,21 +1173,64 @@ slightly smaller ratios, `1.229` at `SmallGroup(243,3)` and
 criterion. A tower from `SmallGroup(243,3)` reaches `k = 2331` at order
 `3^15` against `1227` for the base-12 tower, and `k = 3987` at `3^17`
 against `1395`. The run was stopped after `s = 17` once the comparison
-was conclusive. The absolute class number and the subsequent path
-dominate.
+was conclusive.
 
-The strong endpoint law fails at order 243. In the partial scan,
-`SmallGroup(243,2)` ties `(2,32)` with 162 codes against `(26,8)` with
-72 codes at sum `34`. `endpoint_probe.g` enumerates all optimal
-second-level lifts for all 242 codes of the group. The `(2,32)` profile
-is endpoint-unique, 0 of 162 codes have multiple endpoints. In the
-`(26,8)` profile, 8 of 72 codes have two distinct endpoints, and 64
-land on the common cloud. The `(98,8)` profile is endpoint-unique on
-its 8 codes. Endpoint uniqueness within a state therefore fails at
-order 243. A weaker common-endpoint statement survives: the tied
-profiles share the cloud reached by all 162 codes of `(2,32)` and 64
-of the 72 codes of `(26,8)`. The full order-243 scan will decide
-whether common sharing holds at every tie at that order.
+The correct local comparison is the absolute class number at a common
+target order. The order-81 landscape targets order 729, where the
+minimum is `k(F) = 41`. That minimum is achieved by `SmallGroup(81,12)`
+and by the `k = 17` groups 7, 8 and 9, which have a much larger split
+sum. The order-243 landscape targets order 2187. Among the completed
+groups the minimum is `k(F) = 43`, which matches the base-12 path at
+order 2187. Groups 3, 4, 56 and 58 reach 43, and groups 51, 52, 53 and
+59 reach 59. No completed order-243 base improves on the base-12
+absolute class number at the common order 2187, but several match it.
+Group 57, with `k = 35`, is the only remaining group that could go
+below 43, since its two-level final class number is `39 + 2S`. Shard 1
+was still running when this was written.
+
+Matching at one order does not determine the long run. The Gupta-Sidki
+base is one of the `k = 17` groups, so it also reaches 41 at order 729,
+yet its long-run density is `0.456` against `0.406` for base-12. The
+`SmallGroup(243,3)` tower matches base-12 through order 2187, both at
+`k = 43`, is better at orders 6561 and 19683 with `81` and `99` against
+`97` and `291`, and is worse from order 531441 onward with `801`
+against `657`. It ends at `3987` against `1395` at order `3^17`. Local
+two-level data is necessary but not sufficient.
+
+The full order-243 scan covers 59 groups and 21,904 cocycles, in three
+balanced shards with wall times 725, 692 and 1118 seconds. Five groups
+have a two-level minimum tie: 2, 11, 16, 40 and 60. The strong endpoint
+law, one endpoint for the whole tied set, holds at only group 11. The
+weak common-endpoint law holds at groups 2, 11 and 16, and fails at
+groups 40 and 60, whose tied profiles have different endpoints and
+different budget sums. Endpoint uniqueness within a state already fails
+at group 2, where 8 of the 72 codes of the `(26,8)` profile have two
+distinct endpoints, as `endpoint_probe.g` verifies over all 242 codes.
+The class-budget identity holds at all five ties. The order-243 minimum
+at order 2187 is `k(F) = 43`, achieved by groups 3, 4, 56, 57 and 58,
+matching the base-12 value 43. No order-243 base improves on it. Group
+21 has the smallest local ratio, 1.081, but its absolute endpoint is
+107, so the ratio is not a useful ranking.
+
+The next layer is order 729. The class numbers of its 504 groups are
+quantized, with values `41, 57, 73, 89, 105` and larger, and 41 groups
+have the minimum `k = 41`. The cheap sectors `D = 3` and `D = 4` were
+scanned completely. The `D = 4` sector gives the breakthrough.
+`SmallGroup(729,35)` has two-level minimum `2`, profile `(0,2)` on 36
+codes, and endpoint `k(F) = 49` at order 6561, against `97` for the
+base-12 path. Group 44 reproduces the Q2 conservation with tied
+profiles `(0,26)` and `(8,18)` and a shared endpoint at 97.
+
+The tower from `SmallGroup(729,35)` runs `41, 43, 49, 67, 185, 267,
+369, 1107` at orders `3^6` to `3^13`. The base-12 path at the same
+orders is `41, 43, 97, 291, 313, 603, 657, 963`. The new path is ahead
+through order `3^12`, by factors up to `4.3`, and is overtaken at
+`3^13` when it pays a full split, `369` to `1107` against `657` to
+`963`. It continues `2313` at `3^14` and `4347` at `3^15`, against
+`1209` and `1227`. The run was stopped after `s = 15` once the
+comparison was conclusive. The two-level winner at `3^8` loses by
+`3^15`. The per-order minimum must be optimized over longer blocks,
+`r = 3` or `4`, not just two levels.
 
 A reproduction guide, with commands for the scanner, the validations,
 the landscape, every tower and every probe, is in

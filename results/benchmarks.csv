@@ -21,3 +21,8 @@ date,computation,input,implementation,wall_s,cpu_s,maxrss_kb,notes
 2026-12-09,Order-81 two-level tie scan,14 groups of order 81; 3724 cocycles; exhaustive,pure GAP with C scanner,226.62,,,two minimum ties in groups 4 and 10; tied profiles share final cloud and both budget sums
 2026-12-09,Group-243 endpoint probe,SmallGroup(243 2); 242 codes; all optimal second lifts,pure GAP with C scanner,58.23,,,8 of 72 codes in state 26-8 have two endpoints; state 2-32 is endpoint-unique
 2026-12-09,Tower from SmallGroup(243 3),12 lifts to order 3^17; stopped after comparison,pure GAP,111.2,,,sum of per-level stepms; k=3987 at 3^17 against 1395 for base 12; local two-level ratio criterion falsified
+2026-12-09,Order-243 tie scan sharded,59 groups of order 243; 21904 cocycles; 3 shards,pure GAP with C scanner,1117.79,,,longest shard; other shard walls 725.19 and 692.34; merged in tie_analysis243.out
+2026-12-09,Order-729 minimal-class D=3 sector,8 groups with k=41; 208 cocycles,pure GAP with C scanner,46.34,,,endpoints 97 for groups 36 and 39 and 129 for the rest
+2026-12-09,Order-729 minimal-class D=4 sector,5 groups with k=41; 400 cocycles,pure GAP with C scanner,59.30,,,group 35 endpoint 49 at order 6561 against 97 for base 12; group 44 reproduces the Q2 conservation
+2026-12-09,Order-729 k=57 D=3 sector,20 groups with k=57; 520 cocycles,pure GAP with C scanner,126.40,,,best endpoints 81 at group 52 and 97 at groups 42 and 43; none beats 49
+2026-12-09,Tower from SmallGroup(729 35),9 lifts to order 3^15; stopped after comparison,pure GAP,45.3,,,sum of per-level stepms; k=4347 at 3^15 against 1227 for base 12; two-level endpoint 49 at 3^8 was a sawtooth mirage

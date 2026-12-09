@@ -1,0 +1,779 @@
+#I  autpgrp package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  alnuth package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  crisp package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  ctbllib package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  factint package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  irredsol package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  laguna package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  packagemanager package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  polenta package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/kernels.gi:262
+        F := FieldByMatricesNC( mats );
+             ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/kernels.gi:265
+        rels := RelationLatticeOfTFUnits( F, mats );
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/kernels.gi:288
+            F := FieldByMatricesNC( mats );
+                 ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/kernels.gi:293
+            rels := RelationLatticeOfTFUnits( F, imats );
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/kernels.gi:338
+    F := FieldByMatricesNC( mats );
+         ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/kernels.gi:341
+    if not IsUnitOfNumberField( F, m ) then return false; fi;
+           ^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/kernels.gi:344
+    r := RelationLatticeOfUnits( F, Concatenation( [m], mats ) )[1];
+         ^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:94
+    K := FieldByMatricesNC( linG );
+         ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:99
+    L := FieldByMatrixBasisNC( baseL );
+         ^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:100
+    U := UnitGroup( L );
+         ^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:104
+    exp := IntersectionOfUnitSubgroups( K, linG, linU );
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:155
+    K := FieldByMatricesNC( linG );
+         ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:156
+    baseK := BasisVectors( MaximalOrderBasis( K ) );
+                           ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:165
+    L := FieldByMatrixBasisNC( baseL );
+         ^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:174
+    C := NormCosetsOfNumberField( L, b );
+         ^^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:176
+    C := Filtered( C, x -> IsUnitOfNumberField( K, x ) );
+                           ^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:180
+    U := GeneratorsOfGroup(UnitGroup(L));
+                           ^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:184
+    h := IntersectionOfTFUnitsByCosets( K, linG, C );
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/exam/generic.gi:175
+    F := FieldByMatricesNC([m]);
+         ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/exam/generic.gi:178
+    O := MaximalOrderBasis(F);
+         ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/exam/generic.gi:179
+    U := UnitGroup(F);
+         ^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:51
+    chars := TwoStepCentralizersByLcs(G); Add(chars, C);
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:52
+    bases := List( chars, x -> FrattiniQuotientBase( pcgs, x ) ) * One(f);
+                               ^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:55
+    S := StabilizingMatrixGroup( bases, r, p );
+         ^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:58
+    H := FrattiniQuotientPGroup( G );
+         ^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:59
+    kern := InitAgAutos( H, p );
+            ^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:63
+    A.glAutos := InitGlAutos( H, GeneratorsOfGroup(S) );
+                 ^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:68
+    A.one     := IdentityPGAutomorphism( H );
+                 ^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:76
+    TrySolvableSubgroup(A);
+    ^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:93
+        AddInfoCover( Q, P, M, U );
+        ^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:96
+        LinearActionAutGrp( A, P, M );
+        ^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:103
+        baseU := EcheloniseMat( baseU );
+                 ^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:104
+        PGOrbitStabilizer( A, baseU, baseN, false );
+        ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:111
+        A := InduceAutGroup( A, Q, P, M, U );
+             ^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:125
+    PGHybridOrbitStabilizer(A,A.glAutos,A.agAutos,Cimg,OnSubs,true);
+    ^^^^^^^^^^^^^^^^^^^^^^^
+#I  resclasses package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  sophus package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  tomlib package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/FR/gap/helpers\
+.gi:70
+        command := IO_FindExecutable(prog);
+                   ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/FR/gap/helpers\
+.gi:74
+            command := IO_FindExecutable(a[1]);
+                       ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/FR/gap/helpers\
+.gi:488
+                return ValueGlobal("JupyterRenderable")(rec(("image/svg+xml") \
+:=IO_PipeThrough("dot",["-Tsvg"],S)),rec());
+                                                                              \
+  ^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/FR/gap/mealy.g\
+i:1199
+        return ValueGlobal("JupyterRenderable")(rec(("image/svg+xml") :=IO_Pip\
+eThrough("dot",["-Tsvg"],MM2DOT@(M))),rec());
+                                                                        ^^^^^^\
+^^^^^^^^
+GROUP 729 42 k 57 D 3
+ROW 42 1 S0 56 M0 729 C10 10449 S1 2 CODE2 27 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 42 2 S0 56 M0 729 C10 10449 S1 2 CODE2 27 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 42 3 S0 56 M0 729 C10 10449 S1 2 CODE2 27 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 42 4 S0 56 M0 729 C10 10449 S1 2 CODE2 27 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 42 5 S0 56 M0 729 C10 10449 S1 2 CODE2 30 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 42 6 S0 56 M0 729 C10 10449 S1 2 CODE2 27 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 42 7 S0 56 M0 729 C10 10449 S1 2 CODE2 30 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 42 8 S0 56 M0 729 C10 10449 S1 2 CODE2 27 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 42 9 S0 16 M0 225 C10 3321 S1 10 CODE2 9 M1 507 C11 7209 CLOUD [ [ 27, 972 ], [ 81, 972 ], [ 243, 198 ], [ 729, 36 ], [ 2187, 9 ] ] CLOUD2 [ [ 27, 1458 ], [ 81, 4374 ], [ 243, 540 ], [ 729, 162 ], [ 2187, 18 ], [ 6561, 9 ] ]
+ROW 42 10 S0 16 M0 225 C10 3321 S1 2 CODE2 27 M1 19 C11 2673 CLOUD [ [ 27, 972 ], [ 81, 972 ], [ 243, 198 ], [ 729, 36 ], [ 2187, 9 ] ] CLOUD2 [ [ 27, 2916 ], [ 81, 2916 ], [ 243, 540 ], [ 729, 162 ], [ 2187, 24 ], [ 6561, 3 ] ]
+ROW 42 11 S0 16 M0 225 C10 3321 S1 2 CODE2 36 M1 19 C11 2673 CLOUD [ [ 27, 972 ], [ 81, 972 ], [ 243, 198 ], [ 729, 36 ], [ 2187, 9 ] ] CLOUD2 [ [ 27, 2916 ], [ 81, 2916 ], [ 243, 540 ], [ 729, 162 ], [ 2187, 24 ], [ 6561, 3 ] ]
+ROW 42 12 S0 16 M0 225 C10 3321 S1 2 CODE2 27 M1 7 C11 3645 CLOUD [ [ 27, 972 ], [ 81, 972 ], [ 243, 198 ], [ 729, 36 ], [ 2187, 9 ] ] CLOUD2 [ [ 27, 2916 ], [ 81, 2916 ], [ 243, 594 ], [ 729, 90 ], [ 2187, 42 ], [ 6561, 3 ] ]
+ROW 42 13 S0 16 M0 225 C10 3321 S1 10 CODE2 36 M1 495 C11 8181 CLOUD [ [ 27, 972 ], [ 81, 972 ], [ 243, 198 ], [ 729, 36 ], [ 2187, 9 ] ] CLOUD2 [ [ 27, 1458 ], [ 81, 4374 ], [ 243, 594 ], [ 729, 90 ], [ 2187, 36 ], [ 6561, 9 ] ]
+ROW 42 14 S0 16 M0 225 C10 3321 S1 2 CODE2 9 M1 19 C11 2673 CLOUD [ [ 27, 972 ], [ 81, 972 ], [ 243, 198 ], [ 729, 36 ], [ 2187, 9 ] ] CLOUD2 [ [ 27, 2916 ], [ 81, 2916 ], [ 243, 540 ], [ 729, 162 ], [ 2187, 24 ], [ 6561, 3 ] ]
+ROW 42 15 S0 16 M0 225 C10 3321 S1 2 CODE2 36 M1 19 C11 2673 CLOUD [ [ 27, 972 ], [ 81, 972 ], [ 243, 198 ], [ 729, 36 ], [ 2187, 9 ] ] CLOUD2 [ [ 27, 2916 ], [ 81, 2916 ], [ 243, 540 ], [ 729, 162 ], [ 2187, 24 ], [ 6561, 3 ] ]
+ROW 42 16 S0 16 M0 225 C10 3321 S1 2 CODE2 27 M1 19 C11 2673 CLOUD [ [ 27, 972 ], [ 81, 972 ], [ 243, 198 ], [ 729, 36 ], [ 2187, 9 ] ] CLOUD2 [ [ 27, 2916 ], [ 81, 2916 ], [ 243, 540 ], [ 729, 162 ], [ 2187, 24 ], [ 6561, 3 ] ]
+ROW 42 17 S0 16 M0 225 C10 3321 S1 10 CODE2 27 M1 507 C11 7209 CLOUD [ [ 27, 972 ], [ 81, 972 ], [ 243, 198 ], [ 729, 36 ], [ 2187, 9 ] ] CLOUD2 [ [ 27, 1458 ], [ 81, 4374 ], [ 243, 540 ], [ 729, 162 ], [ 2187, 18 ], [ 6561, 9 ] ]
+ROW 42 18 S0 16 M0 225 C10 3321 S1 10 CODE2 9 M1 507 C11 7209 CLOUD [ [ 27, 972 ], [ 81, 972 ], [ 243, 198 ], [ 729, 36 ], [ 2187, 9 ] ] CLOUD2 [ [ 27, 1458 ], [ 81, 4374 ], [ 243, 540 ], [ 729, 162 ], [ 2187, 18 ], [ 6561, 9 ] ]
+ROW 42 19 S0 16 M0 225 C10 3321 S1 2 CODE2 36 M1 19 C11 2673 CLOUD [ [ 27, 972 ], [ 81, 972 ], [ 243, 198 ], [ 729, 36 ], [ 2187, 9 ] ] CLOUD2 [ [ 27, 2916 ], [ 81, 2916 ], [ 243, 540 ], [ 729, 162 ], [ 2187, 24 ], [ 6561, 3 ] ]
+ROW 42 20 S0 16 M0 225 C10 3321 S1 2 CODE2 27 M1 19 C11 2673 CLOUD [ [ 27, 972 ], [ 81, 972 ], [ 243, 198 ], [ 729, 36 ], [ 2187, 9 ] ] CLOUD2 [ [ 27, 2916 ], [ 81, 2916 ], [ 243, 540 ], [ 729, 162 ], [ 2187, 24 ], [ 6561, 3 ] ]
+ROW 42 21 S0 16 M0 225 C10 3321 S1 2 CODE2 36 M1 19 C11 2673 CLOUD [ [ 27, 972 ], [ 81, 972 ], [ 243, 198 ], [ 729, 36 ], [ 2187, 9 ] ] CLOUD2 [ [ 27, 2916 ], [ 81, 2916 ], [ 243, 540 ], [ 729, 162 ], [ 2187, 24 ], [ 6561, 3 ] ]
+ROW 42 22 S0 16 M0 225 C10 3321 S1 10 CODE2 27 M1 507 C11 7209 CLOUD [ [ 27, 972 ], [ 81, 972 ], [ 243, 198 ], [ 729, 36 ], [ 2187, 9 ] ] CLOUD2 [ [ 27, 1458 ], [ 81, 4374 ], [ 243, 540 ], [ 729, 162 ], [ 2187, 18 ], [ 6561, 9 ] ]
+ROW 42 23 S0 16 M0 225 C10 3321 S1 2 CODE2 27 M1 19 C11 2673 CLOUD [ [ 27, 972 ], [ 81, 972 ], [ 243, 198 ], [ 729, 36 ], [ 2187, 9 ] ] CLOUD2 [ [ 27, 2916 ], [ 81, 2916 ], [ 243, 540 ], [ 729, 162 ], [ 2187, 24 ], [ 6561, 3 ] ]
+ROW 42 24 S0 16 M0 225 C10 3321 S1 2 CODE2 27 M1 7 C11 3645 CLOUD [ [ 27, 972 ], [ 81, 972 ], [ 243, 198 ], [ 729, 36 ], [ 2187, 9 ] ] CLOUD2 [ [ 27, 2916 ], [ 81, 2916 ], [ 243, 594 ], [ 729, 90 ], [ 2187, 42 ], [ 6561, 3 ] ]
+ROW 42 25 S0 16 M0 225 C10 3321 S1 2 CODE2 9 M1 19 C11 2673 CLOUD [ [ 27, 972 ], [ 81, 972 ], [ 243, 198 ], [ 729, 36 ], [ 2187, 9 ] ] CLOUD2 [ [ 27, 2916 ], [ 81, 2916 ], [ 243, 540 ], [ 729, 162 ], [ 2187, 24 ], [ 6561, 3 ] ]
+ROW 42 26 S0 16 M0 225 C10 3321 S1 10 CODE2 36 M1 495 C11 8181 CLOUD [ [ 27, 972 ], [ 81, 972 ], [ 243, 198 ], [ 729, 36 ], [ 2187, 9 ] ] CLOUD2 [ [ 27, 1458 ], [ 81, 4374 ], [ 243, 594 ], [ 729, 90 ], [ 2187, 36 ], [ 6561, 9 ] ]
+DIST 42 [ [ [ 16, 2 ], 12 ], [ [ 16, 10 ], 6 ], [ [ 56, 2 ], 8 ] ]
+STRAT 42 S0 16 minS1 2 count 18
+STRAT 42 S0 56 minS1 2 count 8
+GROUP 729 43 k 57 D 3
+ROW 43 1 S0 56 M0 729 C10 10449 S1 2 CODE2 27 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 43 2 S0 56 M0 729 C10 10449 S1 2 CODE2 27 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 43 3 S0 56 M0 729 C10 10449 S1 2 CODE2 3 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 43 4 S0 56 M0 729 C10 10449 S1 2 CODE2 9 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 43 5 S0 56 M0 729 C10 10449 S1 2 CODE2 27 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 43 6 S0 56 M0 729 C10 10449 S1 2 CODE2 3 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 43 7 S0 56 M0 729 C10 10449 S1 2 CODE2 27 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 43 8 S0 56 M0 729 C10 10449 S1 2 CODE2 9 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 43 9 S0 16 M0 225 C10 3321 S1 10 CODE2 9 M1 507 C11 7209 CLOUD [ [ 27, 972 ], [ 81, 972 ], [ 243, 198 ], [ 729, 36 ], [ 2187, 9 ] ] CLOUD2 [ [ 27, 1458 ], [ 81, 4374 ], [ 243, 540 ], [ 729, 162 ], [ 2187, 18 ], [ 6561, 9 ] ]
+ROW 43 10 S0 16 M0 225 C10 3321 S1 2 CODE2 27 M1 19 C11 2673 CLOUD [ [ 27, 972 ], [ 81, 972 ], [ 243, 198 ], [ 729, 36 ], [ 2187, 9 ] ] CLOUD2 [ [ 27, 2916 ], [ 81, 2916 ], [ 243, 540 ], [ 729, 162 ], [ 2187, 24 ], [ 6561, 3 ] ]
+ROW 43 11 S0 16 M0 225 C10 3321 S1 2 CODE2 9 M1 19 C11 2673 CLOUD [ [ 27, 972 ], [ 81, 972 ], [ 243, 198 ], [ 729, 36 ], [ 2187, 9 ] ] CLOUD2 [ [ 27, 2916 ], [ 81, 2916 ], [ 243, 540 ], [ 729, 162 ], [ 2187, 24 ], [ 6561, 3 ] ]
+ROW 43 12 S0 16 M0 225 C10 3321 S1 2 CODE2 36 M1 19 C11 2673 CLOUD [ [ 27, 972 ], [ 81, 972 ], [ 243, 198 ], [ 729, 36 ], [ 2187, 9 ] ] CLOUD2 [ [ 27, 2916 ], [ 81, 2916 ], [ 243, 540 ], [ 729, 162 ], [ 2187, 24 ], [ 6561, 3 ] ]
+ROW 43 13 S0 16 M0 225 C10 3321 S1 2 CODE2 9 M1 19 C11 2673 CLOUD [ [ 27, 972 ], [ 81, 972 ], [ 243, 198 ], [ 729, 36 ], [ 2187, 9 ] ] CLOUD2 [ [ 27, 2916 ], [ 81, 2916 ], [ 243, 540 ], [ 729, 162 ], [ 2187, 24 ], [ 6561, 3 ] ]
+ROW 43 14 S0 16 M0 225 C10 3321 S1 10 CODE2 36 M1 495 C11 8181 CLOUD [ [ 27, 972 ], [ 81, 972 ], [ 243, 198 ], [ 729, 36 ], [ 2187, 9 ] ] CLOUD2 [ [ 27, 1458 ], [ 81, 4374 ], [ 243, 594 ], [ 729, 90 ], [ 2187, 36 ], [ 6561, 9 ] ]
+ROW 43 15 S0 16 M0 225 C10 3321 S1 2 CODE2 27 M1 19 C11 2673 CLOUD [ [ 27, 972 ], [ 81, 972 ], [ 243, 198 ], [ 729, 36 ], [ 2187, 9 ] ] CLOUD2 [ [ 27, 2916 ], [ 81, 2916 ], [ 243, 540 ], [ 729, 162 ], [ 2187, 24 ], [ 6561, 3 ] ]
+ROW 43 16 S0 16 M0 225 C10 3321 S1 10 CODE2 27 M1 507 C11 7209 CLOUD [ [ 27, 972 ], [ 81, 972 ], [ 243, 198 ], [ 729, 36 ], [ 2187, 9 ] ] CLOUD2 [ [ 27, 1458 ], [ 81, 4374 ], [ 243, 540 ], [ 729, 162 ], [ 2187, 18 ], [ 6561, 9 ] ]
+ROW 43 17 S0 16 M0 225 C10 3321 S1 2 CODE2 27 M1 7 C11 3645 CLOUD [ [ 27, 972 ], [ 81, 972 ], [ 243, 198 ], [ 729, 36 ], [ 2187, 9 ] ] CLOUD2 [ [ 27, 2916 ], [ 81, 2916 ], [ 243, 594 ], [ 729, 90 ], [ 2187, 42 ], [ 6561, 3 ] ]
+ROW 43 18 S0 16 M0 225 C10 3321 S1 10 CODE2 9 M1 507 C11 7209 CLOUD [ [ 27, 972 ], [ 81, 972 ], [ 243, 198 ], [ 729, 36 ], [ 2187, 9 ] ] CLOUD2 [ [ 27, 1458 ], [ 81, 4374 ], [ 243, 540 ], [ 729, 162 ], [ 2187, 18 ], [ 6561, 9 ] ]
+ROW 43 19 S0 16 M0 225 C10 3321 S1 2 CODE2 9 M1 19 C11 2673 CLOUD [ [ 27, 972 ], [ 81, 972 ], [ 243, 198 ], [ 729, 36 ], [ 2187, 9 ] ] CLOUD2 [ [ 27, 2916 ], [ 81, 2916 ], [ 243, 540 ], [ 729, 162 ], [ 2187, 24 ], [ 6561, 3 ] ]
+ROW 43 20 S0 16 M0 225 C10 3321 S1 2 CODE2 27 M1 19 C11 2673 CLOUD [ [ 27, 972 ], [ 81, 972 ], [ 243, 198 ], [ 729, 36 ], [ 2187, 9 ] ] CLOUD2 [ [ 27, 2916 ], [ 81, 2916 ], [ 243, 540 ], [ 729, 162 ], [ 2187, 24 ], [ 6561, 3 ] ]
+ROW 43 21 S0 16 M0 225 C10 3321 S1 2 CODE2 27 M1 19 C11 2673 CLOUD [ [ 27, 972 ], [ 81, 972 ], [ 243, 198 ], [ 729, 36 ], [ 2187, 9 ] ] CLOUD2 [ [ 27, 2916 ], [ 81, 2916 ], [ 243, 540 ], [ 729, 162 ], [ 2187, 24 ], [ 6561, 3 ] ]
+ROW 43 22 S0 16 M0 225 C10 3321 S1 2 CODE2 27 M1 7 C11 3645 CLOUD [ [ 27, 972 ], [ 81, 972 ], [ 243, 198 ], [ 729, 36 ], [ 2187, 9 ] ] CLOUD2 [ [ 27, 2916 ], [ 81, 2916 ], [ 243, 594 ], [ 729, 90 ], [ 2187, 42 ], [ 6561, 3 ] ]
+ROW 43 23 S0 16 M0 225 C10 3321 S1 10 CODE2 27 M1 507 C11 7209 CLOUD [ [ 27, 972 ], [ 81, 972 ], [ 243, 198 ], [ 729, 36 ], [ 2187, 9 ] ] CLOUD2 [ [ 27, 1458 ], [ 81, 4374 ], [ 243, 540 ], [ 729, 162 ], [ 2187, 18 ], [ 6561, 9 ] ]
+ROW 43 24 S0 16 M0 225 C10 3321 S1 2 CODE2 36 M1 19 C11 2673 CLOUD [ [ 27, 972 ], [ 81, 972 ], [ 243, 198 ], [ 729, 36 ], [ 2187, 9 ] ] CLOUD2 [ [ 27, 2916 ], [ 81, 2916 ], [ 243, 540 ], [ 729, 162 ], [ 2187, 24 ], [ 6561, 3 ] ]
+ROW 43 25 S0 16 M0 225 C10 3321 S1 10 CODE2 36 M1 495 C11 8181 CLOUD [ [ 27, 972 ], [ 81, 972 ], [ 243, 198 ], [ 729, 36 ], [ 2187, 9 ] ] CLOUD2 [ [ 27, 1458 ], [ 81, 4374 ], [ 243, 594 ], [ 729, 90 ], [ 2187, 36 ], [ 6561, 9 ] ]
+ROW 43 26 S0 16 M0 225 C10 3321 S1 2 CODE2 9 M1 19 C11 2673 CLOUD [ [ 27, 972 ], [ 81, 972 ], [ 243, 198 ], [ 729, 36 ], [ 2187, 9 ] ] CLOUD2 [ [ 27, 2916 ], [ 81, 2916 ], [ 243, 540 ], [ 729, 162 ], [ 2187, 24 ], [ 6561, 3 ] ]
+DIST 43 [ [ [ 16, 2 ], 12 ], [ [ 16, 10 ], 6 ], [ [ 56, 2 ], 8 ] ]
+STRAT 43 S0 16 minS1 2 count 18
+STRAT 43 S0 56 minS1 2 count 8
+GROUP 729 50 k 57 D 3
+ROW 50 1 S0 56 M0 729 C10 10449 S1 2 CODE2 9 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 50 2 S0 56 M0 729 C10 10449 S1 2 CODE2 9 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 50 3 S0 56 M0 729 C10 10449 S1 2 CODE2 9 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 50 4 S0 56 M0 729 C10 10449 S1 2 CODE2 27 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 50 5 S0 56 M0 729 C10 10449 S1 2 CODE2 27 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 50 6 S0 56 M0 729 C10 10449 S1 2 CODE2 9 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 50 7 S0 56 M0 729 C10 10449 S1 2 CODE2 27 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 50 8 S0 56 M0 729 C10 10449 S1 2 CODE2 27 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 50 9 S0 0 M0 1 C10 729 S1 58 CODE2 0 M1 2187 C11 16281 CLOUD [ [ 27, 1458 ], [ 81, 648 ], [ 243, 54 ], [ 729, 24 ], [ 2187, 3 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 50 10 S0 0 M0 1 C10 729 S1 58 CODE2 0 M1 2187 C11 16281 CLOUD [ [ 27, 1458 ], [ 81, 648 ], [ 243, 54 ], [ 729, 24 ], [ 2187, 3 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 50 11 S0 0 M0 1 C10 729 S1 58 CODE2 0 M1 2187 C11 16281 CLOUD [ [ 27, 1458 ], [ 81, 648 ], [ 243, 54 ], [ 729, 24 ], [ 2187, 3 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 50 12 S0 0 M0 1 C10 729 S1 58 CODE2 0 M1 2187 C11 16281 CLOUD [ [ 27, 1458 ], [ 81, 648 ], [ 243, 54 ], [ 729, 24 ], [ 2187, 3 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 50 13 S0 0 M0 1 C10 729 S1 58 CODE2 0 M1 2187 C11 16281 CLOUD [ [ 27, 1458 ], [ 81, 648 ], [ 243, 54 ], [ 729, 24 ], [ 2187, 3 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 50 14 S0 0 M0 1 C10 729 S1 58 CODE2 0 M1 2187 C11 16281 CLOUD [ [ 27, 1458 ], [ 81, 648 ], [ 243, 54 ], [ 729, 24 ], [ 2187, 3 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 50 15 S0 0 M0 1 C10 729 S1 58 CODE2 0 M1 2187 C11 16281 CLOUD [ [ 27, 1458 ], [ 81, 648 ], [ 243, 54 ], [ 729, 24 ], [ 2187, 3 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 50 16 S0 0 M0 1 C10 729 S1 58 CODE2 0 M1 2187 C11 16281 CLOUD [ [ 27, 1458 ], [ 81, 648 ], [ 243, 54 ], [ 729, 24 ], [ 2187, 3 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 50 17 S0 0 M0 1 C10 729 S1 58 CODE2 0 M1 2187 C11 16281 CLOUD [ [ 27, 1458 ], [ 81, 648 ], [ 243, 54 ], [ 729, 24 ], [ 2187, 3 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 50 18 S0 0 M0 1 C10 729 S1 58 CODE2 0 M1 2187 C11 16281 CLOUD [ [ 27, 1458 ], [ 81, 648 ], [ 243, 54 ], [ 729, 24 ], [ 2187, 3 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 50 19 S0 0 M0 1 C10 729 S1 58 CODE2 0 M1 2187 C11 16281 CLOUD [ [ 27, 1458 ], [ 81, 648 ], [ 243, 54 ], [ 729, 24 ], [ 2187, 3 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 50 20 S0 0 M0 1 C10 729 S1 58 CODE2 0 M1 2187 C11 16281 CLOUD [ [ 27, 1458 ], [ 81, 648 ], [ 243, 54 ], [ 729, 24 ], [ 2187, 3 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 50 21 S0 0 M0 1 C10 729 S1 58 CODE2 0 M1 2187 C11 16281 CLOUD [ [ 27, 1458 ], [ 81, 648 ], [ 243, 54 ], [ 729, 24 ], [ 2187, 3 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 50 22 S0 0 M0 1 C10 729 S1 58 CODE2 0 M1 2187 C11 16281 CLOUD [ [ 27, 1458 ], [ 81, 648 ], [ 243, 54 ], [ 729, 24 ], [ 2187, 3 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 50 23 S0 0 M0 1 C10 729 S1 58 CODE2 0 M1 2187 C11 16281 CLOUD [ [ 27, 1458 ], [ 81, 648 ], [ 243, 54 ], [ 729, 24 ], [ 2187, 3 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 50 24 S0 0 M0 1 C10 729 S1 58 CODE2 0 M1 2187 C11 16281 CLOUD [ [ 27, 1458 ], [ 81, 648 ], [ 243, 54 ], [ 729, 24 ], [ 2187, 3 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 50 25 S0 0 M0 1 C10 729 S1 58 CODE2 0 M1 2187 C11 16281 CLOUD [ [ 27, 1458 ], [ 81, 648 ], [ 243, 54 ], [ 729, 24 ], [ 2187, 3 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 50 26 S0 0 M0 1 C10 729 S1 58 CODE2 0 M1 2187 C11 16281 CLOUD [ [ 27, 1458 ], [ 81, 648 ], [ 243, 54 ], [ 729, 24 ], [ 2187, 3 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+DIST 50 [ [ [ 0, 58 ], 18 ], [ [ 56, 2 ], 8 ] ]
+STRAT 50 S0 0 minS1 58 count 18
+STRAT 50 S0 56 minS1 2 count 8
+GROUP 729 51 k 57 D 3
+ROW 51 1 S0 56 M0 729 C10 10449 S1 2 CODE2 39 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 51 2 S0 56 M0 729 C10 10449 S1 2 CODE2 39 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 51 3 S0 56 M0 729 C10 10449 S1 2 CODE2 9 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 51 4 S0 56 M0 729 C10 10449 S1 2 CODE2 33 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 51 5 S0 56 M0 729 C10 10449 S1 2 CODE2 27 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 51 6 S0 56 M0 729 C10 10449 S1 2 CODE2 9 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 51 7 S0 56 M0 729 C10 10449 S1 2 CODE2 27 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 51 8 S0 56 M0 729 C10 10449 S1 2 CODE2 33 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 51 9 S0 8 M0 165 C10 2349 S1 74 CODE2 0 M1 2187 C11 29241 CLOUD [ [ 27, 972 ], [ 81, 1134 ], [ 243, 54 ], [ 729, 18 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 51 10 S0 8 M0 165 C10 2349 S1 74 CODE2 0 M1 2187 C11 29241 CLOUD [ [ 27, 972 ], [ 81, 1134 ], [ 243, 54 ], [ 729, 18 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 51 11 S0 8 M0 165 C10 2349 S1 74 CODE2 0 M1 2187 C11 29241 CLOUD [ [ 27, 972 ], [ 81, 1134 ], [ 243, 54 ], [ 729, 18 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 51 12 S0 8 M0 165 C10 2349 S1 74 CODE2 0 M1 2187 C11 29241 CLOUD [ [ 27, 972 ], [ 81, 1134 ], [ 243, 54 ], [ 729, 18 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 51 13 S0 8 M0 165 C10 2349 S1 74 CODE2 0 M1 2187 C11 29241 CLOUD [ [ 27, 972 ], [ 81, 1134 ], [ 243, 54 ], [ 729, 18 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 51 14 S0 8 M0 165 C10 2349 S1 74 CODE2 0 M1 2187 C11 29241 CLOUD [ [ 27, 972 ], [ 81, 1134 ], [ 243, 54 ], [ 729, 18 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 51 15 S0 8 M0 165 C10 2349 S1 74 CODE2 0 M1 2187 C11 29241 CLOUD [ [ 27, 972 ], [ 81, 1134 ], [ 243, 54 ], [ 729, 18 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 51 16 S0 8 M0 165 C10 2349 S1 74 CODE2 0 M1 2187 C11 29241 CLOUD [ [ 27, 972 ], [ 81, 1134 ], [ 243, 54 ], [ 729, 18 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 51 17 S0 8 M0 165 C10 2349 S1 74 CODE2 0 M1 2187 C11 29241 CLOUD [ [ 27, 972 ], [ 81, 1134 ], [ 243, 54 ], [ 729, 18 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 51 18 S0 8 M0 165 C10 2349 S1 74 CODE2 0 M1 2187 C11 29241 CLOUD [ [ 27, 972 ], [ 81, 1134 ], [ 243, 54 ], [ 729, 18 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 51 19 S0 8 M0 165 C10 2349 S1 74 CODE2 0 M1 2187 C11 29241 CLOUD [ [ 27, 972 ], [ 81, 1134 ], [ 243, 54 ], [ 729, 18 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 51 20 S0 8 M0 165 C10 2349 S1 74 CODE2 0 M1 2187 C11 29241 CLOUD [ [ 27, 972 ], [ 81, 1134 ], [ 243, 54 ], [ 729, 18 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 51 21 S0 8 M0 165 C10 2349 S1 74 CODE2 0 M1 2187 C11 29241 CLOUD [ [ 27, 972 ], [ 81, 1134 ], [ 243, 54 ], [ 729, 18 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 51 22 S0 8 M0 165 C10 2349 S1 74 CODE2 0 M1 2187 C11 29241 CLOUD [ [ 27, 972 ], [ 81, 1134 ], [ 243, 54 ], [ 729, 18 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 51 23 S0 8 M0 165 C10 2349 S1 74 CODE2 0 M1 2187 C11 29241 CLOUD [ [ 27, 972 ], [ 81, 1134 ], [ 243, 54 ], [ 729, 18 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 51 24 S0 8 M0 165 C10 2349 S1 74 CODE2 0 M1 2187 C11 29241 CLOUD [ [ 27, 972 ], [ 81, 1134 ], [ 243, 54 ], [ 729, 18 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 51 25 S0 8 M0 165 C10 2349 S1 74 CODE2 0 M1 2187 C11 29241 CLOUD [ [ 27, 972 ], [ 81, 1134 ], [ 243, 54 ], [ 729, 18 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 51 26 S0 8 M0 165 C10 2349 S1 74 CODE2 0 M1 2187 C11 29241 CLOUD [ [ 27, 972 ], [ 81, 1134 ], [ 243, 54 ], [ 729, 18 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+DIST 51 [ [ [ 8, 74 ], 18 ], [ [ 56, 2 ], 8 ] ]
+STRAT 51 S0 8 minS1 74 count 18
+STRAT 51 S0 56 minS1 2 count 8
+GROUP 729 52 k 57 D 3
+ROW 52 1 S0 56 M0 729 C10 10449 S1 2 CODE2 36 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 52 2 S0 56 M0 729 C10 10449 S1 2 CODE2 36 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 52 3 S0 56 M0 729 C10 10449 S1 2 CODE2 9 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 52 4 S0 56 M0 729 C10 10449 S1 2 CODE2 27 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 52 5 S0 56 M0 729 C10 10449 S1 2 CODE2 27 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 52 6 S0 56 M0 729 C10 10449 S1 2 CODE2 9 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 52 7 S0 56 M0 729 C10 10449 S1 2 CODE2 27 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 52 8 S0 56 M0 729 C10 10449 S1 2 CODE2 27 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 52 9 S0 8 M0 61 C10 1701 S1 2 CODE2 9 M1 19 C11 2673 CLOUD [ [ 27, 1458 ], [ 81, 486 ], [ 243, 198 ], [ 729, 42 ], [ 2187, 3 ] ] CLOUD2 [ [ 27, 4374 ], [ 81, 1458 ], [ 243, 540 ], [ 729, 180 ], [ 2187, 6 ], [ 6561, 3 ] ]
+ROW 52 10 S0 8 M0 61 C10 1701 S1 2 CODE2 9 M1 19 C11 2673 CLOUD [ [ 27, 1458 ], [ 81, 486 ], [ 243, 198 ], [ 729, 42 ], [ 2187, 3 ] ] CLOUD2 [ [ 27, 4374 ], [ 81, 1458 ], [ 243, 540 ], [ 729, 180 ], [ 2187, 6 ], [ 6561, 3 ] ]
+ROW 52 11 S0 8 M0 61 C10 1701 S1 2 CODE2 9 M1 19 C11 2673 CLOUD [ [ 27, 1458 ], [ 81, 486 ], [ 243, 198 ], [ 729, 42 ], [ 2187, 3 ] ] CLOUD2 [ [ 27, 4374 ], [ 81, 1458 ], [ 243, 540 ], [ 729, 180 ], [ 2187, 6 ], [ 6561, 3 ] ]
+ROW 52 12 S0 8 M0 61 C10 1701 S1 2 CODE2 9 M1 19 C11 2673 CLOUD [ [ 27, 1458 ], [ 81, 486 ], [ 243, 198 ], [ 729, 42 ], [ 2187, 3 ] ] CLOUD2 [ [ 27, 4374 ], [ 81, 1458 ], [ 243, 540 ], [ 729, 180 ], [ 2187, 6 ], [ 6561, 3 ] ]
+ROW 52 13 S0 8 M0 61 C10 1701 S1 2 CODE2 9 M1 19 C11 2673 CLOUD [ [ 27, 1458 ], [ 81, 486 ], [ 243, 198 ], [ 729, 42 ], [ 2187, 3 ] ] CLOUD2 [ [ 27, 4374 ], [ 81, 1458 ], [ 243, 540 ], [ 729, 180 ], [ 2187, 6 ], [ 6561, 3 ] ]
+ROW 52 14 S0 8 M0 61 C10 1701 S1 2 CODE2 9 M1 19 C11 2673 CLOUD [ [ 27, 1458 ], [ 81, 486 ], [ 243, 198 ], [ 729, 42 ], [ 2187, 3 ] ] CLOUD2 [ [ 27, 4374 ], [ 81, 1458 ], [ 243, 540 ], [ 729, 180 ], [ 2187, 6 ], [ 6561, 3 ] ]
+ROW 52 15 S0 8 M0 61 C10 1701 S1 26 CODE2 9 M1 511 C11 9477 CLOUD [ [ 27, 1458 ], [ 81, 486 ], [ 243, 198 ], [ 729, 42 ], [ 2187, 3 ] ] CLOUD2 [ [ 27, 4374 ], [ 243, 2052 ], [ 729, 54 ], [ 2187, 78 ], [ 6561, 3 ] ]
+ROW 52 16 S0 8 M0 61 C10 1701 S1 26 CODE2 9 M1 511 C11 9477 CLOUD [ [ 27, 1458 ], [ 81, 486 ], [ 243, 198 ], [ 729, 42 ], [ 2187, 3 ] ] CLOUD2 [ [ 27, 4374 ], [ 243, 2052 ], [ 729, 54 ], [ 2187, 78 ], [ 6561, 3 ] ]
+ROW 52 17 S0 8 M0 61 C10 1701 S1 26 CODE2 9 M1 511 C11 9477 CLOUD [ [ 27, 1458 ], [ 81, 486 ], [ 243, 198 ], [ 729, 42 ], [ 2187, 3 ] ] CLOUD2 [ [ 27, 4374 ], [ 243, 2052 ], [ 729, 54 ], [ 2187, 78 ], [ 6561, 3 ] ]
+ROW 52 18 S0 8 M0 61 C10 1701 S1 2 CODE2 9 M1 19 C11 2673 CLOUD [ [ 27, 1458 ], [ 81, 486 ], [ 243, 198 ], [ 729, 42 ], [ 2187, 3 ] ] CLOUD2 [ [ 27, 4374 ], [ 81, 1458 ], [ 243, 540 ], [ 729, 180 ], [ 2187, 6 ], [ 6561, 3 ] ]
+ROW 52 19 S0 8 M0 61 C10 1701 S1 2 CODE2 9 M1 19 C11 2673 CLOUD [ [ 27, 1458 ], [ 81, 486 ], [ 243, 198 ], [ 729, 42 ], [ 2187, 3 ] ] CLOUD2 [ [ 27, 4374 ], [ 81, 1458 ], [ 243, 540 ], [ 729, 180 ], [ 2187, 6 ], [ 6561, 3 ] ]
+ROW 52 20 S0 8 M0 61 C10 1701 S1 2 CODE2 9 M1 19 C11 2673 CLOUD [ [ 27, 1458 ], [ 81, 486 ], [ 243, 198 ], [ 729, 42 ], [ 2187, 3 ] ] CLOUD2 [ [ 27, 4374 ], [ 81, 1458 ], [ 243, 540 ], [ 729, 180 ], [ 2187, 6 ], [ 6561, 3 ] ]
+ROW 52 21 S0 8 M0 61 C10 1701 S1 26 CODE2 9 M1 511 C11 9477 CLOUD [ [ 27, 1458 ], [ 81, 486 ], [ 243, 198 ], [ 729, 42 ], [ 2187, 3 ] ] CLOUD2 [ [ 27, 4374 ], [ 243, 2052 ], [ 729, 54 ], [ 2187, 78 ], [ 6561, 3 ] ]
+ROW 52 22 S0 8 M0 61 C10 1701 S1 26 CODE2 9 M1 511 C11 9477 CLOUD [ [ 27, 1458 ], [ 81, 486 ], [ 243, 198 ], [ 729, 42 ], [ 2187, 3 ] ] CLOUD2 [ [ 27, 4374 ], [ 243, 2052 ], [ 729, 54 ], [ 2187, 78 ], [ 6561, 3 ] ]
+ROW 52 23 S0 8 M0 61 C10 1701 S1 26 CODE2 9 M1 511 C11 9477 CLOUD [ [ 27, 1458 ], [ 81, 486 ], [ 243, 198 ], [ 729, 42 ], [ 2187, 3 ] ] CLOUD2 [ [ 27, 4374 ], [ 243, 2052 ], [ 729, 54 ], [ 2187, 78 ], [ 6561, 3 ] ]
+ROW 52 24 S0 8 M0 61 C10 1701 S1 2 CODE2 9 M1 19 C11 2673 CLOUD [ [ 27, 1458 ], [ 81, 486 ], [ 243, 198 ], [ 729, 42 ], [ 2187, 3 ] ] CLOUD2 [ [ 27, 4374 ], [ 81, 1458 ], [ 243, 540 ], [ 729, 180 ], [ 2187, 6 ], [ 6561, 3 ] ]
+ROW 52 25 S0 8 M0 61 C10 1701 S1 2 CODE2 9 M1 19 C11 2673 CLOUD [ [ 27, 1458 ], [ 81, 486 ], [ 243, 198 ], [ 729, 42 ], [ 2187, 3 ] ] CLOUD2 [ [ 27, 4374 ], [ 81, 1458 ], [ 243, 540 ], [ 729, 180 ], [ 2187, 6 ], [ 6561, 3 ] ]
+ROW 52 26 S0 8 M0 61 C10 1701 S1 2 CODE2 9 M1 19 C11 2673 CLOUD [ [ 27, 1458 ], [ 81, 486 ], [ 243, 198 ], [ 729, 42 ], [ 2187, 3 ] ] CLOUD2 [ [ 27, 4374 ], [ 81, 1458 ], [ 243, 540 ], [ 729, 180 ], [ 2187, 6 ], [ 6561, 3 ] ]
+DIST 52 [ [ [ 8, 2 ], 12 ], [ [ 8, 26 ], 6 ], [ [ 56, 2 ], 8 ] ]
+STRAT 52 S0 8 minS1 2 count 18
+STRAT 52 S0 56 minS1 2 count 8
+GROUP 729 53 k 57 D 3
+ROW 53 1 S0 56 M0 729 C10 10449 S1 2 CODE2 27 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 53 2 S0 56 M0 729 C10 10449 S1 2 CODE2 27 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 53 3 S0 56 M0 729 C10 10449 S1 2 CODE2 9 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 53 4 S0 56 M0 729 C10 10449 S1 2 CODE2 36 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 53 5 S0 56 M0 729 C10 10449 S1 2 CODE2 27 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 53 6 S0 56 M0 729 C10 10449 S1 2 CODE2 9 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 53 7 S0 56 M0 729 C10 10449 S1 2 CODE2 27 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 53 8 S0 56 M0 729 C10 10449 S1 2 CODE2 36 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 53 9 S0 8 M0 165 C10 2349 S1 74 CODE2 0 M1 2187 C11 29241 CLOUD [ [ 27, 972 ], [ 81, 1134 ], [ 243, 54 ], [ 729, 18 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 53 10 S0 8 M0 165 C10 2349 S1 74 CODE2 0 M1 2187 C11 29241 CLOUD [ [ 27, 972 ], [ 81, 1134 ], [ 243, 54 ], [ 729, 18 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 53 11 S0 8 M0 165 C10 2349 S1 74 CODE2 0 M1 2187 C11 29241 CLOUD [ [ 27, 972 ], [ 81, 1134 ], [ 243, 54 ], [ 729, 18 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 53 12 S0 8 M0 165 C10 2349 S1 74 CODE2 0 M1 2187 C11 29241 CLOUD [ [ 27, 972 ], [ 81, 1134 ], [ 243, 54 ], [ 729, 18 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 53 13 S0 8 M0 165 C10 2349 S1 74 CODE2 0 M1 2187 C11 29241 CLOUD [ [ 27, 972 ], [ 81, 1134 ], [ 243, 54 ], [ 729, 18 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 53 14 S0 8 M0 165 C10 2349 S1 74 CODE2 0 M1 2187 C11 29241 CLOUD [ [ 27, 972 ], [ 81, 1134 ], [ 243, 54 ], [ 729, 18 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 53 15 S0 8 M0 165 C10 2349 S1 74 CODE2 0 M1 2187 C11 29241 CLOUD [ [ 27, 972 ], [ 81, 1134 ], [ 243, 54 ], [ 729, 18 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 53 16 S0 8 M0 165 C10 2349 S1 74 CODE2 0 M1 2187 C11 29241 CLOUD [ [ 27, 972 ], [ 81, 1134 ], [ 243, 54 ], [ 729, 18 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 53 17 S0 8 M0 165 C10 2349 S1 74 CODE2 0 M1 2187 C11 29241 CLOUD [ [ 27, 972 ], [ 81, 1134 ], [ 243, 54 ], [ 729, 18 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 53 18 S0 8 M0 165 C10 2349 S1 74 CODE2 0 M1 2187 C11 29241 CLOUD [ [ 27, 972 ], [ 81, 1134 ], [ 243, 54 ], [ 729, 18 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 53 19 S0 8 M0 165 C10 2349 S1 74 CODE2 0 M1 2187 C11 29241 CLOUD [ [ 27, 972 ], [ 81, 1134 ], [ 243, 54 ], [ 729, 18 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 53 20 S0 8 M0 165 C10 2349 S1 74 CODE2 0 M1 2187 C11 29241 CLOUD [ [ 27, 972 ], [ 81, 1134 ], [ 243, 54 ], [ 729, 18 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 53 21 S0 8 M0 165 C10 2349 S1 74 CODE2 0 M1 2187 C11 29241 CLOUD [ [ 27, 972 ], [ 81, 1134 ], [ 243, 54 ], [ 729, 18 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 53 22 S0 8 M0 165 C10 2349 S1 74 CODE2 0 M1 2187 C11 29241 CLOUD [ [ 27, 972 ], [ 81, 1134 ], [ 243, 54 ], [ 729, 18 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 53 23 S0 8 M0 165 C10 2349 S1 74 CODE2 0 M1 2187 C11 29241 CLOUD [ [ 27, 972 ], [ 81, 1134 ], [ 243, 54 ], [ 729, 18 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 53 24 S0 8 M0 165 C10 2349 S1 74 CODE2 0 M1 2187 C11 29241 CLOUD [ [ 27, 972 ], [ 81, 1134 ], [ 243, 54 ], [ 729, 18 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 53 25 S0 8 M0 165 C10 2349 S1 74 CODE2 0 M1 2187 C11 29241 CLOUD [ [ 27, 972 ], [ 81, 1134 ], [ 243, 54 ], [ 729, 18 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 53 26 S0 8 M0 165 C10 2349 S1 74 CODE2 0 M1 2187 C11 29241 CLOUD [ [ 27, 972 ], [ 81, 1134 ], [ 243, 54 ], [ 729, 18 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+DIST 53 [ [ [ 8, 74 ], 18 ], [ [ 56, 2 ], 8 ] ]
+STRAT 53 S0 8 minS1 74 count 18
+STRAT 53 S0 56 minS1 2 count 8
+GROUP 729 55 k 57 D 3
+ROW 55 1 S0 56 M0 729 C10 10449 S1 2 CODE2 27 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 55 2 S0 56 M0 729 C10 10449 S1 2 CODE2 27 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 55 3 S0 56 M0 729 C10 10449 S1 2 CODE2 36 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 55 4 S0 56 M0 729 C10 10449 S1 2 CODE2 27 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 55 5 S0 56 M0 729 C10 10449 S1 2 CODE2 27 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 55 6 S0 56 M0 729 C10 10449 S1 2 CODE2 36 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 55 7 S0 56 M0 729 C10 10449 S1 2 CODE2 27 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 55 8 S0 56 M0 729 C10 10449 S1 2 CODE2 27 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 55 9 S0 8 M0 165 C10 2349 S1 74 CODE2 0 M1 2187 C11 29241 CLOUD [ [ 27, 972 ], [ 81, 1134 ], [ 243, 54 ], [ 729, 18 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 55 10 S0 8 M0 165 C10 2349 S1 74 CODE2 0 M1 2187 C11 29241 CLOUD [ [ 27, 972 ], [ 81, 1134 ], [ 243, 54 ], [ 729, 18 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 55 11 S0 8 M0 165 C10 2349 S1 74 CODE2 0 M1 2187 C11 29241 CLOUD [ [ 27, 972 ], [ 81, 1134 ], [ 243, 54 ], [ 729, 18 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 55 12 S0 8 M0 165 C10 2349 S1 74 CODE2 0 M1 2187 C11 29241 CLOUD [ [ 27, 972 ], [ 81, 1134 ], [ 243, 54 ], [ 729, 18 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 55 13 S0 8 M0 165 C10 2349 S1 74 CODE2 0 M1 2187 C11 29241 CLOUD [ [ 27, 972 ], [ 81, 1134 ], [ 243, 54 ], [ 729, 18 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 55 14 S0 8 M0 165 C10 2349 S1 74 CODE2 0 M1 2187 C11 29241 CLOUD [ [ 27, 972 ], [ 81, 1134 ], [ 243, 54 ], [ 729, 18 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 55 15 S0 8 M0 165 C10 2349 S1 74 CODE2 0 M1 2187 C11 29241 CLOUD [ [ 27, 972 ], [ 81, 1134 ], [ 243, 54 ], [ 729, 18 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 55 16 S0 8 M0 165 C10 2349 S1 74 CODE2 0 M1 2187 C11 29241 CLOUD [ [ 27, 972 ], [ 81, 1134 ], [ 243, 54 ], [ 729, 18 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 55 17 S0 8 M0 165 C10 2349 S1 74 CODE2 0 M1 2187 C11 29241 CLOUD [ [ 27, 972 ], [ 81, 1134 ], [ 243, 54 ], [ 729, 18 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 55 18 S0 8 M0 165 C10 2349 S1 74 CODE2 0 M1 2187 C11 29241 CLOUD [ [ 27, 972 ], [ 81, 1134 ], [ 243, 54 ], [ 729, 18 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 55 19 S0 8 M0 165 C10 2349 S1 74 CODE2 0 M1 2187 C11 29241 CLOUD [ [ 27, 972 ], [ 81, 1134 ], [ 243, 54 ], [ 729, 18 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 55 20 S0 8 M0 165 C10 2349 S1 74 CODE2 0 M1 2187 C11 29241 CLOUD [ [ 27, 972 ], [ 81, 1134 ], [ 243, 54 ], [ 729, 18 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 55 21 S0 8 M0 165 C10 2349 S1 74 CODE2 0 M1 2187 C11 29241 CLOUD [ [ 27, 972 ], [ 81, 1134 ], [ 243, 54 ], [ 729, 18 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 55 22 S0 8 M0 165 C10 2349 S1 74 CODE2 0 M1 2187 C11 29241 CLOUD [ [ 27, 972 ], [ 81, 1134 ], [ 243, 54 ], [ 729, 18 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 55 23 S0 8 M0 165 C10 2349 S1 74 CODE2 0 M1 2187 C11 29241 CLOUD [ [ 27, 972 ], [ 81, 1134 ], [ 243, 54 ], [ 729, 18 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 55 24 S0 8 M0 165 C10 2349 S1 74 CODE2 0 M1 2187 C11 29241 CLOUD [ [ 27, 972 ], [ 81, 1134 ], [ 243, 54 ], [ 729, 18 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 55 25 S0 8 M0 165 C10 2349 S1 74 CODE2 0 M1 2187 C11 29241 CLOUD [ [ 27, 972 ], [ 81, 1134 ], [ 243, 54 ], [ 729, 18 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 55 26 S0 8 M0 165 C10 2349 S1 74 CODE2 0 M1 2187 C11 29241 CLOUD [ [ 27, 972 ], [ 81, 1134 ], [ 243, 54 ], [ 729, 18 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+DIST 55 [ [ [ 8, 74 ], 18 ], [ [ 56, 2 ], 8 ] ]
+STRAT 55 S0 8 minS1 74 count 18
+STRAT 55 S0 56 minS1 2 count 8
+GROUP 729 67 k 57 D 3
+ROW 67 1 S0 56 M0 729 C10 7857 S1 26 CODE2 4 M1 147 C11 18225 CLOUD [ [ 81, 1458 ], [ 243, 594 ], [ 729, 126 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1458 ], [ 729, 594 ], [ 2187, 126 ], [ 6561, 9 ] ]
+ROW 67 2 S0 56 M0 729 C10 7857 S1 26 CODE2 4 M1 147 C11 18225 CLOUD [ [ 81, 1458 ], [ 243, 594 ], [ 729, 126 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1458 ], [ 729, 594 ], [ 2187, 126 ], [ 6561, 9 ] ]
+ROW 67 3 S0 32 M0 549 C10 4941 S1 26 CODE2 27 M1 183 C11 15309 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 5832 ], [ 729, 648 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 67 4 S0 32 M0 549 C10 4941 S1 26 CODE2 3 M1 183 C11 15309 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 5832 ], [ 729, 648 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 67 5 S0 32 M0 549 C10 4941 S1 26 CODE2 3 M1 183 C11 15309 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 5832 ], [ 729, 648 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 67 6 S0 32 M0 549 C10 4941 S1 26 CODE2 27 M1 183 C11 15309 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 5832 ], [ 729, 648 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 67 7 S0 32 M0 549 C10 4941 S1 26 CODE2 3 M1 183 C11 15309 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 5832 ], [ 729, 648 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 67 8 S0 32 M0 549 C10 4941 S1 26 CODE2 3 M1 183 C11 15309 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 5832 ], [ 729, 648 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 67 9 S0 56 M0 729 C10 7857 S1 26 CODE2 27 M1 183 C11 15309 CLOUD [ [ 81, 1458 ], [ 243, 594 ], [ 729, 126 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1296 ], [ 729, 810 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 67 10 S0 56 M0 729 C10 7857 S1 26 CODE2 9 M1 183 C11 15309 CLOUD [ [ 81, 1458 ], [ 243, 594 ], [ 729, 126 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1296 ], [ 729, 810 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 67 11 S0 56 M0 729 C10 7857 S1 26 CODE2 9 M1 183 C11 15309 CLOUD [ [ 81, 1458 ], [ 243, 594 ], [ 729, 126 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1296 ], [ 729, 810 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 67 12 S0 32 M0 549 C10 4941 S1 2 CODE2 27 M1 3 C11 6561 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 5832 ], [ 243, 486 ], [ 729, 216 ], [ 2187, 18 ], [ 6561, 9 ] ]
+ROW 67 13 S0 32 M0 549 C10 4941 S1 2 CODE2 9 M1 3 C11 6561 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 5832 ], [ 243, 486 ], [ 729, 216 ], [ 2187, 18 ], [ 6561, 9 ] ]
+ROW 67 14 S0 32 M0 549 C10 4941 S1 2 CODE2 9 M1 3 C11 6561 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 5832 ], [ 243, 486 ], [ 729, 216 ], [ 2187, 18 ], [ 6561, 9 ] ]
+ROW 67 15 S0 32 M0 549 C10 4941 S1 2 CODE2 27 M1 3 C11 6561 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 5832 ], [ 243, 486 ], [ 729, 216 ], [ 2187, 18 ], [ 6561, 9 ] ]
+ROW 67 16 S0 32 M0 549 C10 4941 S1 2 CODE2 9 M1 3 C11 6561 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 5832 ], [ 243, 486 ], [ 729, 216 ], [ 2187, 18 ], [ 6561, 9 ] ]
+ROW 67 17 S0 32 M0 549 C10 4941 S1 2 CODE2 9 M1 3 C11 6561 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 5832 ], [ 243, 486 ], [ 729, 216 ], [ 2187, 18 ], [ 6561, 9 ] ]
+ROW 67 18 S0 56 M0 729 C10 7857 S1 26 CODE2 9 M1 507 C11 12393 CLOUD [ [ 81, 1458 ], [ 243, 594 ], [ 729, 126 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3240 ], [ 729, 324 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 67 19 S0 56 M0 729 C10 7857 S1 26 CODE2 9 M1 183 C11 15309 CLOUD [ [ 81, 1458 ], [ 243, 594 ], [ 729, 126 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1296 ], [ 729, 810 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 67 20 S0 56 M0 729 C10 7857 S1 26 CODE2 9 M1 183 C11 15309 CLOUD [ [ 81, 1458 ], [ 243, 594 ], [ 729, 126 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1296 ], [ 729, 810 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 67 21 S0 32 M0 549 C10 4941 S1 2 CODE2 27 M1 3 C11 6561 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 5832 ], [ 243, 486 ], [ 729, 216 ], [ 2187, 18 ], [ 6561, 9 ] ]
+ROW 67 22 S0 32 M0 549 C10 4941 S1 2 CODE2 9 M1 3 C11 6561 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 5832 ], [ 243, 486 ], [ 729, 216 ], [ 2187, 18 ], [ 6561, 9 ] ]
+ROW 67 23 S0 32 M0 549 C10 4941 S1 2 CODE2 9 M1 3 C11 6561 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 5832 ], [ 243, 486 ], [ 729, 216 ], [ 2187, 18 ], [ 6561, 9 ] ]
+ROW 67 24 S0 32 M0 549 C10 4941 S1 2 CODE2 27 M1 3 C11 6561 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 5832 ], [ 243, 486 ], [ 729, 216 ], [ 2187, 18 ], [ 6561, 9 ] ]
+ROW 67 25 S0 32 M0 549 C10 4941 S1 2 CODE2 9 M1 3 C11 6561 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 5832 ], [ 243, 486 ], [ 729, 216 ], [ 2187, 18 ], [ 6561, 9 ] ]
+ROW 67 26 S0 32 M0 549 C10 4941 S1 2 CODE2 9 M1 3 C11 6561 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 5832 ], [ 243, 486 ], [ 729, 216 ], [ 2187, 18 ], [ 6561, 9 ] ]
+DIST 67 [ [ [ 32, 2 ], 12 ], [ [ 32, 26 ], 6 ], [ [ 56, 26 ], 8 ] ]
+STRAT 67 S0 32 minS1 2 count 18
+STRAT 67 S0 56 minS1 26 count 8
+GROUP 729 70 k 57 D 3
+ROW 70 1 S0 56 M0 729 C10 7857 S1 26 CODE2 4 M1 147 C11 18225 CLOUD [ [ 81, 1458 ], [ 243, 594 ], [ 729, 126 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1458 ], [ 729, 594 ], [ 2187, 126 ], [ 6561, 9 ] ]
+ROW 70 2 S0 56 M0 729 C10 7857 S1 26 CODE2 4 M1 147 C11 18225 CLOUD [ [ 81, 1458 ], [ 243, 594 ], [ 729, 126 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1458 ], [ 729, 594 ], [ 2187, 126 ], [ 6561, 9 ] ]
+ROW 70 3 S0 32 M0 549 C10 4941 S1 26 CODE2 27 M1 183 C11 15309 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 5832 ], [ 729, 648 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 70 4 S0 32 M0 549 C10 4941 S1 26 CODE2 3 M1 183 C11 15309 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 5832 ], [ 729, 648 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 70 5 S0 32 M0 549 C10 4941 S1 26 CODE2 3 M1 183 C11 15309 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 5832 ], [ 729, 648 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 70 6 S0 32 M0 549 C10 4941 S1 26 CODE2 27 M1 183 C11 15309 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 5832 ], [ 729, 648 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 70 7 S0 32 M0 549 C10 4941 S1 26 CODE2 3 M1 183 C11 15309 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 5832 ], [ 729, 648 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 70 8 S0 32 M0 549 C10 4941 S1 26 CODE2 3 M1 183 C11 15309 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 5832 ], [ 729, 648 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 70 9 S0 32 M0 549 C10 4941 S1 26 CODE2 9 M1 507 C11 12393 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 70 10 S0 32 M0 549 C10 4941 S1 26 CODE2 9 M1 507 C11 12393 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 70 11 S0 32 M0 549 C10 4941 S1 26 CODE2 9 M1 507 C11 12393 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 70 12 S0 32 M0 549 C10 4941 S1 2 CODE2 27 M1 3 C11 6561 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 5832 ], [ 243, 486 ], [ 729, 216 ], [ 2187, 18 ], [ 6561, 9 ] ]
+ROW 70 13 S0 32 M0 549 C10 4941 S1 2 CODE2 9 M1 3 C11 6561 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 5832 ], [ 243, 486 ], [ 729, 216 ], [ 2187, 18 ], [ 6561, 9 ] ]
+ROW 70 14 S0 32 M0 549 C10 4941 S1 2 CODE2 9 M1 3 C11 6561 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 5832 ], [ 243, 486 ], [ 729, 216 ], [ 2187, 18 ], [ 6561, 9 ] ]
+ROW 70 15 S0 56 M0 729 C10 7857 S1 2 CODE2 81 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 594 ], [ 729, 126 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1782 ], [ 729, 378 ], [ 2187, 18 ], [ 6561, 9 ] ]
+ROW 70 16 S0 56 M0 729 C10 7857 S1 2 CODE2 9 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 594 ], [ 729, 126 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1782 ], [ 729, 378 ], [ 2187, 18 ], [ 6561, 9 ] ]
+ROW 70 17 S0 56 M0 729 C10 7857 S1 2 CODE2 9 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 594 ], [ 729, 126 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1782 ], [ 729, 378 ], [ 2187, 18 ], [ 6561, 9 ] ]
+ROW 70 18 S0 32 M0 549 C10 4941 S1 26 CODE2 9 M1 507 C11 12393 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 70 19 S0 32 M0 549 C10 4941 S1 26 CODE2 9 M1 507 C11 12393 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 70 20 S0 32 M0 549 C10 4941 S1 26 CODE2 9 M1 507 C11 12393 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 70 21 S0 56 M0 729 C10 7857 S1 2 CODE2 27 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 594 ], [ 729, 126 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1782 ], [ 729, 378 ], [ 2187, 18 ], [ 6561, 9 ] ]
+ROW 70 22 S0 56 M0 729 C10 7857 S1 2 CODE2 9 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 594 ], [ 729, 126 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1782 ], [ 729, 378 ], [ 2187, 18 ], [ 6561, 9 ] ]
+ROW 70 23 S0 56 M0 729 C10 7857 S1 2 CODE2 9 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 594 ], [ 729, 126 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1782 ], [ 729, 378 ], [ 2187, 18 ], [ 6561, 9 ] ]
+ROW 70 24 S0 32 M0 549 C10 4941 S1 2 CODE2 27 M1 3 C11 6561 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 5832 ], [ 243, 486 ], [ 729, 216 ], [ 2187, 18 ], [ 6561, 9 ] ]
+ROW 70 25 S0 32 M0 549 C10 4941 S1 2 CODE2 9 M1 3 C11 6561 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 5832 ], [ 243, 486 ], [ 729, 216 ], [ 2187, 18 ], [ 6561, 9 ] ]
+ROW 70 26 S0 32 M0 549 C10 4941 S1 2 CODE2 9 M1 3 C11 6561 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 5832 ], [ 243, 486 ], [ 729, 216 ], [ 2187, 18 ], [ 6561, 9 ] ]
+DIST 70 [ [ [ 32, 2 ], 6 ], [ [ 32, 26 ], 12 ], [ [ 56, 2 ], 6 ], [ [ 56, 26 ], 2 ] ]
+STRAT 70 S0 32 minS1 2 count 18
+STRAT 70 S0 56 minS1 2 count 8
+GROUP 729 71 k 57 D 3
+ROW 71 1 S0 56 M0 729 C10 7857 S1 26 CODE2 4 M1 147 C11 18225 CLOUD [ [ 81, 1458 ], [ 243, 594 ], [ 729, 126 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1458 ], [ 729, 594 ], [ 2187, 126 ], [ 6561, 9 ] ]
+ROW 71 2 S0 56 M0 729 C10 7857 S1 26 CODE2 4 M1 147 C11 18225 CLOUD [ [ 81, 1458 ], [ 243, 594 ], [ 729, 126 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1458 ], [ 729, 594 ], [ 2187, 126 ], [ 6561, 9 ] ]
+ROW 71 3 S0 32 M0 549 C10 4941 S1 26 CODE2 27 M1 183 C11 15309 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 5832 ], [ 729, 648 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 71 4 S0 32 M0 549 C10 4941 S1 26 CODE2 3 M1 183 C11 15309 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 5832 ], [ 729, 648 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 71 5 S0 32 M0 549 C10 4941 S1 26 CODE2 3 M1 183 C11 15309 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 5832 ], [ 729, 648 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 71 6 S0 32 M0 549 C10 4941 S1 26 CODE2 27 M1 183 C11 15309 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 5832 ], [ 729, 648 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 71 7 S0 32 M0 549 C10 4941 S1 26 CODE2 3 M1 183 C11 15309 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 5832 ], [ 729, 648 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 71 8 S0 32 M0 549 C10 4941 S1 26 CODE2 3 M1 183 C11 15309 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 5832 ], [ 729, 648 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 71 9 S0 32 M0 549 C10 4941 S1 26 CODE2 9 M1 507 C11 12393 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 71 10 S0 32 M0 549 C10 4941 S1 26 CODE2 9 M1 507 C11 12393 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 71 11 S0 32 M0 549 C10 4941 S1 26 CODE2 9 M1 507 C11 12393 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 71 12 S0 32 M0 549 C10 4941 S1 2 CODE2 27 M1 3 C11 6561 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 5832 ], [ 243, 486 ], [ 729, 216 ], [ 2187, 18 ], [ 6561, 9 ] ]
+ROW 71 13 S0 32 M0 549 C10 4941 S1 2 CODE2 9 M1 3 C11 6561 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 5832 ], [ 243, 486 ], [ 729, 216 ], [ 2187, 18 ], [ 6561, 9 ] ]
+ROW 71 14 S0 32 M0 549 C10 4941 S1 2 CODE2 9 M1 3 C11 6561 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 5832 ], [ 243, 486 ], [ 729, 216 ], [ 2187, 18 ], [ 6561, 9 ] ]
+ROW 71 15 S0 56 M0 729 C10 7857 S1 2 CODE2 81 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 594 ], [ 729, 126 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1782 ], [ 729, 378 ], [ 2187, 18 ], [ 6561, 9 ] ]
+ROW 71 16 S0 56 M0 729 C10 7857 S1 2 CODE2 9 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 594 ], [ 729, 126 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1782 ], [ 729, 378 ], [ 2187, 18 ], [ 6561, 9 ] ]
+ROW 71 17 S0 56 M0 729 C10 7857 S1 2 CODE2 9 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 594 ], [ 729, 126 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1782 ], [ 729, 378 ], [ 2187, 18 ], [ 6561, 9 ] ]
+ROW 71 18 S0 32 M0 549 C10 4941 S1 26 CODE2 9 M1 507 C11 12393 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 71 19 S0 32 M0 549 C10 4941 S1 26 CODE2 9 M1 507 C11 12393 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 71 20 S0 32 M0 549 C10 4941 S1 26 CODE2 9 M1 507 C11 12393 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 71 21 S0 56 M0 729 C10 7857 S1 2 CODE2 27 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 594 ], [ 729, 126 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1782 ], [ 729, 378 ], [ 2187, 18 ], [ 6561, 9 ] ]
+ROW 71 22 S0 56 M0 729 C10 7857 S1 2 CODE2 9 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 594 ], [ 729, 126 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1782 ], [ 729, 378 ], [ 2187, 18 ], [ 6561, 9 ] ]
+ROW 71 23 S0 56 M0 729 C10 7857 S1 2 CODE2 9 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 594 ], [ 729, 126 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1782 ], [ 729, 378 ], [ 2187, 18 ], [ 6561, 9 ] ]
+ROW 71 24 S0 32 M0 549 C10 4941 S1 2 CODE2 27 M1 3 C11 6561 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 5832 ], [ 243, 486 ], [ 729, 216 ], [ 2187, 18 ], [ 6561, 9 ] ]
+ROW 71 25 S0 32 M0 549 C10 4941 S1 2 CODE2 9 M1 3 C11 6561 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 5832 ], [ 243, 486 ], [ 729, 216 ], [ 2187, 18 ], [ 6561, 9 ] ]
+ROW 71 26 S0 32 M0 549 C10 4941 S1 2 CODE2 9 M1 3 C11 6561 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 5832 ], [ 243, 486 ], [ 729, 216 ], [ 2187, 18 ], [ 6561, 9 ] ]
+DIST 71 [ [ [ 32, 2 ], 6 ], [ [ 32, 26 ], 12 ], [ [ 56, 2 ], 6 ], [ [ 56, 26 ], 2 ] ]
+STRAT 71 S0 32 minS1 2 count 18
+STRAT 71 S0 56 minS1 2 count 8
+GROUP 729 74 k 57 D 3
+ROW 74 1 S0 56 M0 729 C10 7857 S1 26 CODE2 4 M1 147 C11 18225 CLOUD [ [ 81, 1458 ], [ 243, 594 ], [ 729, 126 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1458 ], [ 729, 594 ], [ 2187, 126 ], [ 6561, 9 ] ]
+ROW 74 2 S0 56 M0 729 C10 7857 S1 26 CODE2 4 M1 147 C11 18225 CLOUD [ [ 81, 1458 ], [ 243, 594 ], [ 729, 126 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1458 ], [ 729, 594 ], [ 2187, 126 ], [ 6561, 9 ] ]
+ROW 74 3 S0 32 M0 549 C10 4941 S1 50 CODE2 3 M1 687 C11 21141 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1458 ], [ 729, 594 ], [ 2187, 126 ], [ 6561, 9 ] ]
+ROW 74 4 S0 32 M0 549 C10 4941 S1 50 CODE2 3 M1 687 C11 21141 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1458 ], [ 729, 594 ], [ 2187, 126 ], [ 6561, 9 ] ]
+ROW 74 5 S0 32 M0 549 C10 4941 S1 50 CODE2 3 M1 687 C11 21141 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1458 ], [ 729, 594 ], [ 2187, 126 ], [ 6561, 9 ] ]
+ROW 74 6 S0 32 M0 549 C10 4941 S1 50 CODE2 3 M1 687 C11 21141 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1458 ], [ 729, 594 ], [ 2187, 126 ], [ 6561, 9 ] ]
+ROW 74 7 S0 32 M0 549 C10 4941 S1 50 CODE2 3 M1 687 C11 21141 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1458 ], [ 729, 594 ], [ 2187, 126 ], [ 6561, 9 ] ]
+ROW 74 8 S0 32 M0 549 C10 4941 S1 50 CODE2 3 M1 687 C11 21141 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1458 ], [ 729, 594 ], [ 2187, 126 ], [ 6561, 9 ] ]
+ROW 74 9 S0 56 M0 729 C10 7857 S1 26 CODE2 9 M1 183 C11 15309 CLOUD [ [ 81, 1458 ], [ 243, 594 ], [ 729, 126 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1296 ], [ 729, 810 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 74 10 S0 56 M0 729 C10 7857 S1 26 CODE2 9 M1 183 C11 15309 CLOUD [ [ 81, 1458 ], [ 243, 594 ], [ 729, 126 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1296 ], [ 729, 810 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 74 11 S0 56 M0 729 C10 7857 S1 26 CODE2 9 M1 183 C11 15309 CLOUD [ [ 81, 1458 ], [ 243, 594 ], [ 729, 126 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1296 ], [ 729, 810 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 74 12 S0 32 M0 549 C10 4941 S1 26 CODE2 9 M1 507 C11 12393 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 74 13 S0 32 M0 549 C10 4941 S1 26 CODE2 9 M1 507 C11 12393 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 74 14 S0 32 M0 549 C10 4941 S1 26 CODE2 9 M1 507 C11 12393 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 74 15 S0 32 M0 549 C10 4941 S1 26 CODE2 9 M1 507 C11 12393 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 74 16 S0 32 M0 549 C10 4941 S1 26 CODE2 9 M1 507 C11 12393 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 74 17 S0 32 M0 549 C10 4941 S1 26 CODE2 9 M1 507 C11 12393 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 74 18 S0 56 M0 729 C10 7857 S1 26 CODE2 9 M1 183 C11 15309 CLOUD [ [ 81, 1458 ], [ 243, 594 ], [ 729, 126 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1296 ], [ 729, 810 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 74 19 S0 56 M0 729 C10 7857 S1 26 CODE2 9 M1 183 C11 15309 CLOUD [ [ 81, 1458 ], [ 243, 594 ], [ 729, 126 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1296 ], [ 729, 810 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 74 20 S0 56 M0 729 C10 7857 S1 26 CODE2 9 M1 183 C11 15309 CLOUD [ [ 81, 1458 ], [ 243, 594 ], [ 729, 126 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1296 ], [ 729, 810 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 74 21 S0 32 M0 549 C10 4941 S1 26 CODE2 9 M1 507 C11 12393 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 74 22 S0 32 M0 549 C10 4941 S1 26 CODE2 9 M1 507 C11 12393 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 74 23 S0 32 M0 549 C10 4941 S1 26 CODE2 9 M1 507 C11 12393 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 74 24 S0 32 M0 549 C10 4941 S1 26 CODE2 9 M1 507 C11 12393 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 74 25 S0 32 M0 549 C10 4941 S1 26 CODE2 9 M1 507 C11 12393 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 74 26 S0 32 M0 549 C10 4941 S1 26 CODE2 9 M1 507 C11 12393 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+DIST 74 [ [ [ 32, 26 ], 12 ], [ [ 32, 50 ], 6 ], [ [ 56, 26 ], 8 ] ]
+STRAT 74 S0 32 minS1 26 count 18
+STRAT 74 S0 56 minS1 26 count 8
+GROUP 729 75 k 57 D 3
+ROW 75 1 S0 56 M0 729 C10 7857 S1 2 CODE2 9 M1 7 C11 3645 CLOUD [ [ 81, 1458 ], [ 243, 594 ], [ 729, 126 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1782 ], [ 729, 360 ], [ 2187, 42 ], [ 6561, 3 ] ]
+ROW 75 2 S0 56 M0 729 C10 7857 S1 2 CODE2 9 M1 7 C11 3645 CLOUD [ [ 81, 1458 ], [ 243, 594 ], [ 729, 126 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1782 ], [ 729, 360 ], [ 2187, 42 ], [ 6561, 3 ] ]
+ROW 75 3 S0 32 M0 549 C10 4941 S1 2 CODE2 3 M1 7 C11 3645 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 5832 ], [ 243, 486 ], [ 729, 198 ], [ 2187, 42 ], [ 6561, 3 ] ]
+ROW 75 4 S0 32 M0 549 C10 4941 S1 2 CODE2 3 M1 7 C11 3645 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 5832 ], [ 243, 486 ], [ 729, 198 ], [ 2187, 42 ], [ 6561, 3 ] ]
+ROW 75 5 S0 32 M0 549 C10 4941 S1 2 CODE2 3 M1 7 C11 3645 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 5832 ], [ 243, 486 ], [ 729, 198 ], [ 2187, 42 ], [ 6561, 3 ] ]
+ROW 75 6 S0 32 M0 549 C10 4941 S1 2 CODE2 3 M1 7 C11 3645 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 5832 ], [ 243, 486 ], [ 729, 198 ], [ 2187, 42 ], [ 6561, 3 ] ]
+ROW 75 7 S0 32 M0 549 C10 4941 S1 2 CODE2 3 M1 7 C11 3645 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 5832 ], [ 243, 486 ], [ 729, 198 ], [ 2187, 42 ], [ 6561, 3 ] ]
+ROW 75 8 S0 32 M0 549 C10 4941 S1 2 CODE2 3 M1 7 C11 3645 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 5832 ], [ 243, 486 ], [ 729, 198 ], [ 2187, 42 ], [ 6561, 3 ] ]
+ROW 75 9 S0 56 M0 729 C10 7857 S1 98 CODE2 3 M1 1647 C11 44469 CLOUD [ [ 81, 1458 ], [ 243, 594 ], [ 729, 126 ], [ 2187, 9 ] ] CLOUD2 [ [ 243, 5832 ], [ 729, 486 ], [ 2187, 216 ], [ 6561, 27 ] ]
+ROW 75 10 S0 56 M0 729 C10 7857 S1 98 CODE2 3 M1 1647 C11 44469 CLOUD [ [ 81, 1458 ], [ 243, 594 ], [ 729, 126 ], [ 2187, 9 ] ] CLOUD2 [ [ 243, 5832 ], [ 729, 486 ], [ 2187, 216 ], [ 6561, 27 ] ]
+ROW 75 11 S0 56 M0 729 C10 7857 S1 98 CODE2 3 M1 1647 C11 44469 CLOUD [ [ 81, 1458 ], [ 243, 594 ], [ 729, 126 ], [ 2187, 9 ] ] CLOUD2 [ [ 243, 5832 ], [ 729, 486 ], [ 2187, 216 ], [ 6561, 27 ] ]
+ROW 75 12 S0 32 M0 549 C10 4941 S1 26 CODE2 9 M1 507 C11 12393 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 75 13 S0 32 M0 549 C10 4941 S1 26 CODE2 9 M1 507 C11 12393 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 75 14 S0 32 M0 549 C10 4941 S1 26 CODE2 9 M1 507 C11 12393 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 75 15 S0 32 M0 549 C10 4941 S1 26 CODE2 9 M1 507 C11 12393 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 75 16 S0 32 M0 549 C10 4941 S1 26 CODE2 9 M1 507 C11 12393 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 75 17 S0 32 M0 549 C10 4941 S1 26 CODE2 9 M1 507 C11 12393 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 75 18 S0 56 M0 729 C10 7857 S1 98 CODE2 3 M1 1647 C11 44469 CLOUD [ [ 81, 1458 ], [ 243, 594 ], [ 729, 126 ], [ 2187, 9 ] ] CLOUD2 [ [ 243, 5832 ], [ 729, 486 ], [ 2187, 216 ], [ 6561, 27 ] ]
+ROW 75 19 S0 56 M0 729 C10 7857 S1 98 CODE2 3 M1 1647 C11 44469 CLOUD [ [ 81, 1458 ], [ 243, 594 ], [ 729, 126 ], [ 2187, 9 ] ] CLOUD2 [ [ 243, 5832 ], [ 729, 486 ], [ 2187, 216 ], [ 6561, 27 ] ]
+ROW 75 20 S0 56 M0 729 C10 7857 S1 98 CODE2 3 M1 1647 C11 44469 CLOUD [ [ 81, 1458 ], [ 243, 594 ], [ 729, 126 ], [ 2187, 9 ] ] CLOUD2 [ [ 243, 5832 ], [ 729, 486 ], [ 2187, 216 ], [ 6561, 27 ] ]
+ROW 75 21 S0 32 M0 549 C10 4941 S1 26 CODE2 9 M1 507 C11 12393 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 75 22 S0 32 M0 549 C10 4941 S1 26 CODE2 9 M1 507 C11 12393 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 75 23 S0 32 M0 549 C10 4941 S1 26 CODE2 9 M1 507 C11 12393 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 75 24 S0 32 M0 549 C10 4941 S1 26 CODE2 9 M1 507 C11 12393 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 75 25 S0 32 M0 549 C10 4941 S1 26 CODE2 9 M1 507 C11 12393 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 75 26 S0 32 M0 549 C10 4941 S1 26 CODE2 9 M1 507 C11 12393 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+DIST 75 [ [ [ 32, 2 ], 6 ], [ [ 32, 26 ], 12 ], [ [ 56, 2 ], 2 ], [ [ 56, 98 ], 6 ] ]
+STRAT 75 S0 32 minS1 2 count 18
+STRAT 75 S0 56 minS1 2 count 8
+GROUP 729 76 k 57 D 3
+ROW 76 1 S0 56 M0 729 C10 7857 S1 26 CODE2 4 M1 147 C11 18225 CLOUD [ [ 81, 1458 ], [ 243, 594 ], [ 729, 126 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1458 ], [ 729, 594 ], [ 2187, 126 ], [ 6561, 9 ] ]
+ROW 76 2 S0 56 M0 729 C10 7857 S1 26 CODE2 4 M1 147 C11 18225 CLOUD [ [ 81, 1458 ], [ 243, 594 ], [ 729, 126 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1458 ], [ 729, 594 ], [ 2187, 126 ], [ 6561, 9 ] ]
+ROW 76 3 S0 32 M0 549 C10 4941 S1 50 CODE2 3 M1 687 C11 21141 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1458 ], [ 729, 594 ], [ 2187, 126 ], [ 6561, 9 ] ]
+ROW 76 4 S0 32 M0 549 C10 4941 S1 50 CODE2 3 M1 687 C11 21141 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1458 ], [ 729, 594 ], [ 2187, 126 ], [ 6561, 9 ] ]
+ROW 76 5 S0 32 M0 549 C10 4941 S1 50 CODE2 3 M1 687 C11 21141 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1458 ], [ 729, 594 ], [ 2187, 126 ], [ 6561, 9 ] ]
+ROW 76 6 S0 32 M0 549 C10 4941 S1 50 CODE2 3 M1 687 C11 21141 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1458 ], [ 729, 594 ], [ 2187, 126 ], [ 6561, 9 ] ]
+ROW 76 7 S0 32 M0 549 C10 4941 S1 50 CODE2 3 M1 687 C11 21141 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1458 ], [ 729, 594 ], [ 2187, 126 ], [ 6561, 9 ] ]
+ROW 76 8 S0 32 M0 549 C10 4941 S1 50 CODE2 3 M1 687 C11 21141 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1458 ], [ 729, 594 ], [ 2187, 126 ], [ 6561, 9 ] ]
+ROW 76 9 S0 32 M0 549 C10 4941 S1 26 CODE2 9 M1 507 C11 12393 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 76 10 S0 32 M0 549 C10 4941 S1 26 CODE2 9 M1 507 C11 12393 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 76 11 S0 32 M0 549 C10 4941 S1 26 CODE2 9 M1 507 C11 12393 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 76 12 S0 56 M0 729 C10 7857 S1 98 CODE2 3 M1 1647 C11 44469 CLOUD [ [ 81, 1458 ], [ 243, 594 ], [ 729, 126 ], [ 2187, 9 ] ] CLOUD2 [ [ 243, 5832 ], [ 729, 486 ], [ 2187, 216 ], [ 6561, 27 ] ]
+ROW 76 13 S0 56 M0 729 C10 7857 S1 98 CODE2 3 M1 1647 C11 44469 CLOUD [ [ 81, 1458 ], [ 243, 594 ], [ 729, 126 ], [ 2187, 9 ] ] CLOUD2 [ [ 243, 5832 ], [ 729, 486 ], [ 2187, 216 ], [ 6561, 27 ] ]
+ROW 76 14 S0 56 M0 729 C10 7857 S1 98 CODE2 3 M1 1647 C11 44469 CLOUD [ [ 81, 1458 ], [ 243, 594 ], [ 729, 126 ], [ 2187, 9 ] ] CLOUD2 [ [ 243, 5832 ], [ 729, 486 ], [ 2187, 216 ], [ 6561, 27 ] ]
+ROW 76 15 S0 32 M0 549 C10 4941 S1 26 CODE2 9 M1 507 C11 12393 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 76 16 S0 32 M0 549 C10 4941 S1 26 CODE2 9 M1 507 C11 12393 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 76 17 S0 32 M0 549 C10 4941 S1 26 CODE2 9 M1 507 C11 12393 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 76 18 S0 32 M0 549 C10 4941 S1 26 CODE2 9 M1 507 C11 12393 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 76 19 S0 32 M0 549 C10 4941 S1 26 CODE2 9 M1 507 C11 12393 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 76 20 S0 32 M0 549 C10 4941 S1 26 CODE2 9 M1 507 C11 12393 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 76 21 S0 32 M0 549 C10 4941 S1 26 CODE2 9 M1 507 C11 12393 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 76 22 S0 32 M0 549 C10 4941 S1 26 CODE2 9 M1 507 C11 12393 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 76 23 S0 32 M0 549 C10 4941 S1 26 CODE2 9 M1 507 C11 12393 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 76 24 S0 56 M0 729 C10 7857 S1 98 CODE2 3 M1 1647 C11 44469 CLOUD [ [ 81, 1458 ], [ 243, 594 ], [ 729, 126 ], [ 2187, 9 ] ] CLOUD2 [ [ 243, 5832 ], [ 729, 486 ], [ 2187, 216 ], [ 6561, 27 ] ]
+ROW 76 25 S0 56 M0 729 C10 7857 S1 98 CODE2 3 M1 1647 C11 44469 CLOUD [ [ 81, 1458 ], [ 243, 594 ], [ 729, 126 ], [ 2187, 9 ] ] CLOUD2 [ [ 243, 5832 ], [ 729, 486 ], [ 2187, 216 ], [ 6561, 27 ] ]
+ROW 76 26 S0 56 M0 729 C10 7857 S1 98 CODE2 3 M1 1647 C11 44469 CLOUD [ [ 81, 1458 ], [ 243, 594 ], [ 729, 126 ], [ 2187, 9 ] ] CLOUD2 [ [ 243, 5832 ], [ 729, 486 ], [ 2187, 216 ], [ 6561, 27 ] ]
+DIST 76 [ [ [ 32, 26 ], 12 ], [ [ 32, 50 ], 6 ], [ [ 56, 26 ], 2 ], [ [ 56, 98 ], 6 ] ]
+STRAT 76 S0 32 minS1 26 count 18
+STRAT 76 S0 56 minS1 26 count 8
+GROUP 729 77 k 57 D 3
+ROW 77 1 S0 56 M0 729 C10 7857 S1 26 CODE2 4 M1 147 C11 18225 CLOUD [ [ 81, 1458 ], [ 243, 594 ], [ 729, 126 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1458 ], [ 729, 594 ], [ 2187, 126 ], [ 6561, 9 ] ]
+ROW 77 2 S0 56 M0 729 C10 7857 S1 26 CODE2 4 M1 147 C11 18225 CLOUD [ [ 81, 1458 ], [ 243, 594 ], [ 729, 126 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1458 ], [ 729, 594 ], [ 2187, 126 ], [ 6561, 9 ] ]
+ROW 77 3 S0 32 M0 549 C10 4941 S1 50 CODE2 3 M1 687 C11 21141 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1458 ], [ 729, 594 ], [ 2187, 126 ], [ 6561, 9 ] ]
+ROW 77 4 S0 32 M0 549 C10 4941 S1 50 CODE2 3 M1 687 C11 21141 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1458 ], [ 729, 594 ], [ 2187, 126 ], [ 6561, 9 ] ]
+ROW 77 5 S0 32 M0 549 C10 4941 S1 50 CODE2 3 M1 687 C11 21141 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1458 ], [ 729, 594 ], [ 2187, 126 ], [ 6561, 9 ] ]
+ROW 77 6 S0 32 M0 549 C10 4941 S1 50 CODE2 3 M1 687 C11 21141 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1458 ], [ 729, 594 ], [ 2187, 126 ], [ 6561, 9 ] ]
+ROW 77 7 S0 32 M0 549 C10 4941 S1 50 CODE2 3 M1 687 C11 21141 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1458 ], [ 729, 594 ], [ 2187, 126 ], [ 6561, 9 ] ]
+ROW 77 8 S0 32 M0 549 C10 4941 S1 50 CODE2 3 M1 687 C11 21141 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1458 ], [ 729, 594 ], [ 2187, 126 ], [ 6561, 9 ] ]
+ROW 77 9 S0 32 M0 549 C10 4941 S1 26 CODE2 9 M1 507 C11 12393 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 77 10 S0 32 M0 549 C10 4941 S1 26 CODE2 9 M1 507 C11 12393 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 77 11 S0 32 M0 549 C10 4941 S1 26 CODE2 9 M1 507 C11 12393 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 77 12 S0 56 M0 729 C10 7857 S1 98 CODE2 3 M1 1647 C11 44469 CLOUD [ [ 81, 1458 ], [ 243, 594 ], [ 729, 126 ], [ 2187, 9 ] ] CLOUD2 [ [ 243, 5832 ], [ 729, 486 ], [ 2187, 216 ], [ 6561, 27 ] ]
+ROW 77 13 S0 56 M0 729 C10 7857 S1 98 CODE2 3 M1 1647 C11 44469 CLOUD [ [ 81, 1458 ], [ 243, 594 ], [ 729, 126 ], [ 2187, 9 ] ] CLOUD2 [ [ 243, 5832 ], [ 729, 486 ], [ 2187, 216 ], [ 6561, 27 ] ]
+ROW 77 14 S0 56 M0 729 C10 7857 S1 98 CODE2 3 M1 1647 C11 44469 CLOUD [ [ 81, 1458 ], [ 243, 594 ], [ 729, 126 ], [ 2187, 9 ] ] CLOUD2 [ [ 243, 5832 ], [ 729, 486 ], [ 2187, 216 ], [ 6561, 27 ] ]
+ROW 77 15 S0 32 M0 549 C10 4941 S1 26 CODE2 9 M1 507 C11 12393 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 77 16 S0 32 M0 549 C10 4941 S1 26 CODE2 9 M1 507 C11 12393 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 77 17 S0 32 M0 549 C10 4941 S1 26 CODE2 9 M1 507 C11 12393 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 77 18 S0 32 M0 549 C10 4941 S1 26 CODE2 9 M1 507 C11 12393 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 77 19 S0 32 M0 549 C10 4941 S1 26 CODE2 9 M1 507 C11 12393 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 77 20 S0 32 M0 549 C10 4941 S1 26 CODE2 9 M1 507 C11 12393 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 77 21 S0 32 M0 549 C10 4941 S1 26 CODE2 9 M1 507 C11 12393 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 77 22 S0 32 M0 549 C10 4941 S1 26 CODE2 9 M1 507 C11 12393 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 77 23 S0 32 M0 549 C10 4941 S1 26 CODE2 9 M1 507 C11 12393 CLOUD [ [ 81, 1944 ], [ 243, 162 ], [ 729, 72 ], [ 2187, 9 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 77 24 S0 56 M0 729 C10 7857 S1 98 CODE2 3 M1 1647 C11 44469 CLOUD [ [ 81, 1458 ], [ 243, 594 ], [ 729, 126 ], [ 2187, 9 ] ] CLOUD2 [ [ 243, 5832 ], [ 729, 486 ], [ 2187, 216 ], [ 6561, 27 ] ]
+ROW 77 25 S0 56 M0 729 C10 7857 S1 98 CODE2 3 M1 1647 C11 44469 CLOUD [ [ 81, 1458 ], [ 243, 594 ], [ 729, 126 ], [ 2187, 9 ] ] CLOUD2 [ [ 243, 5832 ], [ 729, 486 ], [ 2187, 216 ], [ 6561, 27 ] ]
+ROW 77 26 S0 56 M0 729 C10 7857 S1 98 CODE2 3 M1 1647 C11 44469 CLOUD [ [ 81, 1458 ], [ 243, 594 ], [ 729, 126 ], [ 2187, 9 ] ] CLOUD2 [ [ 243, 5832 ], [ 729, 486 ], [ 2187, 216 ], [ 6561, 27 ] ]
+DIST 77 [ [ [ 32, 26 ], 12 ], [ [ 32, 50 ], 6 ], [ [ 56, 26 ], 2 ], [ [ 56, 98 ], 6 ] ]
+STRAT 77 S0 32 minS1 26 count 18
+STRAT 77 S0 56 minS1 26 count 8
+GROUP 729 81 k 57 D 3
+ROW 81 1 S0 56 M0 729 C10 10449 S1 26 CODE2 3 M1 183 C11 15309 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1458 ], [ 729, 594 ], [ 2187, 126 ], [ 6561, 9 ] ]
+ROW 81 2 S0 56 M0 729 C10 10449 S1 26 CODE2 3 M1 183 C11 15309 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1458 ], [ 729, 594 ], [ 2187, 126 ], [ 6561, 9 ] ]
+ROW 81 3 S0 56 M0 729 C10 10449 S1 2 CODE2 87 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 81 4 S0 56 M0 729 C10 10449 S1 2 CODE2 84 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 81 5 S0 56 M0 729 C10 10449 S1 2 CODE2 84 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 81 6 S0 56 M0 729 C10 10449 S1 2 CODE2 87 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 81 7 S0 56 M0 729 C10 10449 S1 2 CODE2 84 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 81 8 S0 56 M0 729 C10 10449 S1 2 CODE2 84 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 81 9 S0 56 M0 729 C10 10449 S1 170 CODE2 0 M1 2187 C11 94041 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 243, 4374 ], [ 729, 1944 ], [ 2187, 162 ], [ 6561, 81 ] ]
+ROW 81 10 S0 56 M0 729 C10 10449 S1 170 CODE2 0 M1 2187 C11 94041 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 243, 4374 ], [ 729, 1944 ], [ 2187, 162 ], [ 6561, 81 ] ]
+ROW 81 11 S0 56 M0 729 C10 10449 S1 170 CODE2 0 M1 2187 C11 94041 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 243, 4374 ], [ 729, 1944 ], [ 2187, 162 ], [ 6561, 81 ] ]
+ROW 81 12 S0 56 M0 729 C10 10449 S1 26 CODE2 9 M1 495 C11 21141 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 81 13 S0 56 M0 729 C10 10449 S1 26 CODE2 9 M1 495 C11 21141 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 81 14 S0 56 M0 729 C10 10449 S1 26 CODE2 9 M1 495 C11 21141 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 81 15 S0 56 M0 729 C10 10449 S1 26 CODE2 9 M1 495 C11 21141 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 81 16 S0 56 M0 729 C10 10449 S1 26 CODE2 9 M1 495 C11 21141 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 81 17 S0 56 M0 729 C10 10449 S1 26 CODE2 9 M1 495 C11 21141 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 81 18 S0 56 M0 729 C10 10449 S1 170 CODE2 0 M1 2187 C11 94041 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 243, 4374 ], [ 729, 1944 ], [ 2187, 162 ], [ 6561, 81 ] ]
+ROW 81 19 S0 56 M0 729 C10 10449 S1 170 CODE2 0 M1 2187 C11 94041 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 243, 4374 ], [ 729, 1944 ], [ 2187, 162 ], [ 6561, 81 ] ]
+ROW 81 20 S0 56 M0 729 C10 10449 S1 170 CODE2 0 M1 2187 C11 94041 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 243, 4374 ], [ 729, 1944 ], [ 2187, 162 ], [ 6561, 81 ] ]
+ROW 81 21 S0 56 M0 729 C10 10449 S1 26 CODE2 9 M1 495 C11 21141 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 81 22 S0 56 M0 729 C10 10449 S1 26 CODE2 9 M1 495 C11 21141 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 81 23 S0 56 M0 729 C10 10449 S1 26 CODE2 9 M1 495 C11 21141 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 81 24 S0 56 M0 729 C10 10449 S1 26 CODE2 9 M1 495 C11 21141 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 81 25 S0 56 M0 729 C10 10449 S1 26 CODE2 9 M1 495 C11 21141 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 81 26 S0 56 M0 729 C10 10449 S1 26 CODE2 9 M1 495 C11 21141 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+DIST 81 [ [ [ 56, 2 ], 6 ], [ [ 56, 26 ], 14 ], [ [ 56, 170 ], 6 ] ]
+STRAT 81 S0 56 minS1 2 count 26
+GROUP 729 82 k 57 D 3
+ROW 82 1 S0 56 M0 729 C10 10449 S1 26 CODE2 9 M1 183 C11 15309 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1458 ], [ 729, 594 ], [ 2187, 126 ], [ 6561, 9 ] ]
+ROW 82 2 S0 56 M0 729 C10 10449 S1 26 CODE2 9 M1 183 C11 15309 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1458 ], [ 729, 594 ], [ 2187, 126 ], [ 6561, 9 ] ]
+ROW 82 3 S0 56 M0 729 C10 10449 S1 50 CODE2 9 M1 675 C11 29889 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 2916 ], [ 729, 594 ], [ 2187, 108 ], [ 6561, 27 ] ]
+ROW 82 4 S0 56 M0 729 C10 10449 S1 50 CODE2 9 M1 675 C11 29889 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 2916 ], [ 729, 594 ], [ 2187, 108 ], [ 6561, 27 ] ]
+ROW 82 5 S0 56 M0 729 C10 10449 S1 50 CODE2 9 M1 675 C11 29889 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 2916 ], [ 729, 594 ], [ 2187, 108 ], [ 6561, 27 ] ]
+ROW 82 6 S0 56 M0 729 C10 10449 S1 50 CODE2 9 M1 675 C11 29889 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 2916 ], [ 729, 594 ], [ 2187, 108 ], [ 6561, 27 ] ]
+ROW 82 7 S0 56 M0 729 C10 10449 S1 50 CODE2 9 M1 675 C11 29889 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 2916 ], [ 729, 594 ], [ 2187, 108 ], [ 6561, 27 ] ]
+ROW 82 8 S0 56 M0 729 C10 10449 S1 50 CODE2 9 M1 675 C11 29889 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 2916 ], [ 729, 594 ], [ 2187, 108 ], [ 6561, 27 ] ]
+ROW 82 9 S0 56 M0 729 C10 10449 S1 26 CODE2 9 M1 183 C11 15309 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1458 ], [ 729, 594 ], [ 2187, 126 ], [ 6561, 9 ] ]
+ROW 82 10 S0 56 M0 729 C10 10449 S1 26 CODE2 9 M1 183 C11 15309 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1458 ], [ 729, 594 ], [ 2187, 126 ], [ 6561, 9 ] ]
+ROW 82 11 S0 56 M0 729 C10 10449 S1 26 CODE2 27 M1 495 C11 21141 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 82 12 S0 56 M0 729 C10 10449 S1 26 CODE2 9 M1 495 C11 21141 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 82 13 S0 56 M0 729 C10 10449 S1 26 CODE2 9 M1 495 C11 21141 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 82 14 S0 56 M0 729 C10 10449 S1 26 CODE2 9 M1 495 C11 21141 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 82 15 S0 56 M0 729 C10 10449 S1 170 CODE2 0 M1 2187 C11 94041 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 243, 4374 ], [ 729, 1944 ], [ 2187, 162 ], [ 6561, 81 ] ]
+ROW 82 16 S0 56 M0 729 C10 10449 S1 170 CODE2 0 M1 2187 C11 94041 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 243, 4374 ], [ 729, 1944 ], [ 2187, 162 ], [ 6561, 81 ] ]
+ROW 82 17 S0 56 M0 729 C10 10449 S1 170 CODE2 0 M1 2187 C11 94041 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 243, 4374 ], [ 729, 1944 ], [ 2187, 162 ], [ 6561, 81 ] ]
+ROW 82 18 S0 56 M0 729 C10 10449 S1 26 CODE2 9 M1 183 C11 15309 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1458 ], [ 729, 594 ], [ 2187, 126 ], [ 6561, 9 ] ]
+ROW 82 19 S0 56 M0 729 C10 10449 S1 26 CODE2 27 M1 495 C11 21141 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 82 20 S0 56 M0 729 C10 10449 S1 26 CODE2 9 M1 183 C11 15309 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1458 ], [ 729, 594 ], [ 2187, 126 ], [ 6561, 9 ] ]
+ROW 82 21 S0 56 M0 729 C10 10449 S1 170 CODE2 0 M1 2187 C11 94041 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 243, 4374 ], [ 729, 1944 ], [ 2187, 162 ], [ 6561, 81 ] ]
+ROW 82 22 S0 56 M0 729 C10 10449 S1 170 CODE2 0 M1 2187 C11 94041 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 243, 4374 ], [ 729, 1944 ], [ 2187, 162 ], [ 6561, 81 ] ]
+ROW 82 23 S0 56 M0 729 C10 10449 S1 170 CODE2 0 M1 2187 C11 94041 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 243, 4374 ], [ 729, 1944 ], [ 2187, 162 ], [ 6561, 81 ] ]
+ROW 82 24 S0 56 M0 729 C10 10449 S1 26 CODE2 9 M1 495 C11 21141 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 82 25 S0 56 M0 729 C10 10449 S1 26 CODE2 9 M1 495 C11 21141 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 82 26 S0 56 M0 729 C10 10449 S1 26 CODE2 9 M1 495 C11 21141 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+DIST 82 [ [ [ 56, 26 ], 14 ], [ [ 56, 50 ], 6 ], [ [ 56, 170 ], 6 ] ]
+STRAT 82 S0 56 minS1 26 count 26
+GROUP 729 83 k 57 D 3
+ROW 83 1 S0 56 M0 729 C10 10449 S1 26 CODE2 9 M1 183 C11 15309 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1458 ], [ 729, 594 ], [ 2187, 126 ], [ 6561, 9 ] ]
+ROW 83 2 S0 56 M0 729 C10 10449 S1 26 CODE2 9 M1 183 C11 15309 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1458 ], [ 729, 594 ], [ 2187, 126 ], [ 6561, 9 ] ]
+ROW 83 3 S0 56 M0 729 C10 10449 S1 50 CODE2 9 M1 675 C11 29889 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 2916 ], [ 729, 594 ], [ 2187, 108 ], [ 6561, 27 ] ]
+ROW 83 4 S0 56 M0 729 C10 10449 S1 50 CODE2 9 M1 675 C11 29889 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 2916 ], [ 729, 594 ], [ 2187, 108 ], [ 6561, 27 ] ]
+ROW 83 5 S0 56 M0 729 C10 10449 S1 50 CODE2 9 M1 675 C11 29889 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 2916 ], [ 729, 594 ], [ 2187, 108 ], [ 6561, 27 ] ]
+ROW 83 6 S0 56 M0 729 C10 10449 S1 50 CODE2 9 M1 675 C11 29889 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 2916 ], [ 729, 594 ], [ 2187, 108 ], [ 6561, 27 ] ]
+ROW 83 7 S0 56 M0 729 C10 10449 S1 50 CODE2 9 M1 675 C11 29889 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 2916 ], [ 729, 594 ], [ 2187, 108 ], [ 6561, 27 ] ]
+ROW 83 8 S0 56 M0 729 C10 10449 S1 50 CODE2 9 M1 675 C11 29889 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 2916 ], [ 729, 594 ], [ 2187, 108 ], [ 6561, 27 ] ]
+ROW 83 9 S0 56 M0 729 C10 10449 S1 26 CODE2 9 M1 183 C11 15309 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1458 ], [ 729, 594 ], [ 2187, 126 ], [ 6561, 9 ] ]
+ROW 83 10 S0 56 M0 729 C10 10449 S1 26 CODE2 9 M1 183 C11 15309 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1458 ], [ 729, 594 ], [ 2187, 126 ], [ 6561, 9 ] ]
+ROW 83 11 S0 56 M0 729 C10 10449 S1 26 CODE2 27 M1 495 C11 21141 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 83 12 S0 56 M0 729 C10 10449 S1 26 CODE2 9 M1 495 C11 21141 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 83 13 S0 56 M0 729 C10 10449 S1 26 CODE2 9 M1 495 C11 21141 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 83 14 S0 56 M0 729 C10 10449 S1 26 CODE2 9 M1 495 C11 21141 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 83 15 S0 56 M0 729 C10 10449 S1 170 CODE2 0 M1 2187 C11 94041 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 243, 4374 ], [ 729, 1944 ], [ 2187, 162 ], [ 6561, 81 ] ]
+ROW 83 16 S0 56 M0 729 C10 10449 S1 170 CODE2 0 M1 2187 C11 94041 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 243, 4374 ], [ 729, 1944 ], [ 2187, 162 ], [ 6561, 81 ] ]
+ROW 83 17 S0 56 M0 729 C10 10449 S1 170 CODE2 0 M1 2187 C11 94041 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 243, 4374 ], [ 729, 1944 ], [ 2187, 162 ], [ 6561, 81 ] ]
+ROW 83 18 S0 56 M0 729 C10 10449 S1 26 CODE2 9 M1 183 C11 15309 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1458 ], [ 729, 594 ], [ 2187, 126 ], [ 6561, 9 ] ]
+ROW 83 19 S0 56 M0 729 C10 10449 S1 26 CODE2 27 M1 495 C11 21141 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 83 20 S0 56 M0 729 C10 10449 S1 26 CODE2 9 M1 183 C11 15309 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1458 ], [ 729, 594 ], [ 2187, 126 ], [ 6561, 9 ] ]
+ROW 83 21 S0 56 M0 729 C10 10449 S1 170 CODE2 0 M1 2187 C11 94041 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 243, 4374 ], [ 729, 1944 ], [ 2187, 162 ], [ 6561, 81 ] ]
+ROW 83 22 S0 56 M0 729 C10 10449 S1 170 CODE2 0 M1 2187 C11 94041 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 243, 4374 ], [ 729, 1944 ], [ 2187, 162 ], [ 6561, 81 ] ]
+ROW 83 23 S0 56 M0 729 C10 10449 S1 170 CODE2 0 M1 2187 C11 94041 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 243, 4374 ], [ 729, 1944 ], [ 2187, 162 ], [ 6561, 81 ] ]
+ROW 83 24 S0 56 M0 729 C10 10449 S1 26 CODE2 9 M1 495 C11 21141 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 83 25 S0 56 M0 729 C10 10449 S1 26 CODE2 9 M1 495 C11 21141 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 83 26 S0 56 M0 729 C10 10449 S1 26 CODE2 9 M1 495 C11 21141 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+DIST 83 [ [ [ 56, 26 ], 14 ], [ [ 56, 50 ], 6 ], [ [ 56, 170 ], 6 ] ]
+STRAT 83 S0 56 minS1 26 count 26
+GROUP 729 88 k 57 D 3
+ROW 88 1 S0 56 M0 729 C10 10449 S1 26 CODE2 3 M1 183 C11 15309 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1458 ], [ 729, 594 ], [ 2187, 126 ], [ 6561, 9 ] ]
+ROW 88 2 S0 56 M0 729 C10 10449 S1 26 CODE2 3 M1 183 C11 15309 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1458 ], [ 729, 594 ], [ 2187, 126 ], [ 6561, 9 ] ]
+ROW 88 3 S0 56 M0 729 C10 10449 S1 2 CODE2 3 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 88 4 S0 56 M0 729 C10 10449 S1 2 CODE2 81 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 88 5 S0 56 M0 729 C10 10449 S1 2 CODE2 108 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 88 6 S0 56 M0 729 C10 10449 S1 2 CODE2 3 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 88 7 S0 56 M0 729 C10 10449 S1 2 CODE2 108 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 88 8 S0 56 M0 729 C10 10449 S1 2 CODE2 81 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 88 9 S0 56 M0 729 C10 10449 S1 170 CODE2 0 M1 2187 C11 94041 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 243, 4374 ], [ 729, 1944 ], [ 2187, 162 ], [ 6561, 81 ] ]
+ROW 88 10 S0 56 M0 729 C10 10449 S1 170 CODE2 0 M1 2187 C11 94041 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 243, 4374 ], [ 729, 1944 ], [ 2187, 162 ], [ 6561, 81 ] ]
+ROW 88 11 S0 56 M0 729 C10 10449 S1 170 CODE2 0 M1 2187 C11 94041 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 243, 4374 ], [ 729, 1944 ], [ 2187, 162 ], [ 6561, 81 ] ]
+ROW 88 12 S0 56 M0 729 C10 10449 S1 26 CODE2 9 M1 495 C11 21141 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 88 13 S0 56 M0 729 C10 10449 S1 26 CODE2 9 M1 495 C11 21141 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 88 14 S0 56 M0 729 C10 10449 S1 26 CODE2 9 M1 495 C11 21141 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 88 15 S0 56 M0 729 C10 10449 S1 26 CODE2 9 M1 495 C11 21141 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 88 16 S0 56 M0 729 C10 10449 S1 26 CODE2 9 M1 495 C11 21141 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 88 17 S0 56 M0 729 C10 10449 S1 26 CODE2 9 M1 495 C11 21141 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 88 18 S0 56 M0 729 C10 10449 S1 170 CODE2 0 M1 2187 C11 94041 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 243, 4374 ], [ 729, 1944 ], [ 2187, 162 ], [ 6561, 81 ] ]
+ROW 88 19 S0 56 M0 729 C10 10449 S1 170 CODE2 0 M1 2187 C11 94041 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 243, 4374 ], [ 729, 1944 ], [ 2187, 162 ], [ 6561, 81 ] ]
+ROW 88 20 S0 56 M0 729 C10 10449 S1 170 CODE2 0 M1 2187 C11 94041 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 243, 4374 ], [ 729, 1944 ], [ 2187, 162 ], [ 6561, 81 ] ]
+ROW 88 21 S0 56 M0 729 C10 10449 S1 26 CODE2 9 M1 495 C11 21141 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 88 22 S0 56 M0 729 C10 10449 S1 26 CODE2 9 M1 495 C11 21141 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 88 23 S0 56 M0 729 C10 10449 S1 26 CODE2 9 M1 495 C11 21141 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 88 24 S0 56 M0 729 C10 10449 S1 26 CODE2 9 M1 495 C11 21141 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 88 25 S0 56 M0 729 C10 10449 S1 26 CODE2 9 M1 495 C11 21141 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 88 26 S0 56 M0 729 C10 10449 S1 26 CODE2 9 M1 495 C11 21141 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+DIST 88 [ [ [ 56, 2 ], 6 ], [ [ 56, 26 ], 14 ], [ [ 56, 170 ], 6 ] ]
+STRAT 88 S0 56 minS1 2 count 26
+GROUP 729 89 k 57 D 3
+ROW 89 1 S0 56 M0 729 C10 10449 S1 26 CODE2 3 M1 183 C11 15309 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1458 ], [ 729, 594 ], [ 2187, 126 ], [ 6561, 9 ] ]
+ROW 89 2 S0 56 M0 729 C10 10449 S1 26 CODE2 3 M1 183 C11 15309 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1458 ], [ 729, 594 ], [ 2187, 126 ], [ 6561, 9 ] ]
+ROW 89 3 S0 56 M0 729 C10 10449 S1 2 CODE2 81 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 89 4 S0 56 M0 729 C10 10449 S1 2 CODE2 9 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 89 5 S0 56 M0 729 C10 10449 S1 2 CODE2 9 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 89 6 S0 56 M0 729 C10 10449 S1 2 CODE2 81 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 89 7 S0 56 M0 729 C10 10449 S1 2 CODE2 9 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 89 8 S0 56 M0 729 C10 10449 S1 2 CODE2 9 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 89 9 S0 56 M0 729 C10 10449 S1 170 CODE2 0 M1 2187 C11 94041 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 243, 4374 ], [ 729, 1944 ], [ 2187, 162 ], [ 6561, 81 ] ]
+ROW 89 10 S0 56 M0 729 C10 10449 S1 170 CODE2 0 M1 2187 C11 94041 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 243, 4374 ], [ 729, 1944 ], [ 2187, 162 ], [ 6561, 81 ] ]
+ROW 89 11 S0 56 M0 729 C10 10449 S1 170 CODE2 0 M1 2187 C11 94041 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 243, 4374 ], [ 729, 1944 ], [ 2187, 162 ], [ 6561, 81 ] ]
+ROW 89 12 S0 56 M0 729 C10 10449 S1 2 CODE2 9 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 89 13 S0 56 M0 729 C10 10449 S1 2 CODE2 9 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 89 14 S0 56 M0 729 C10 10449 S1 2 CODE2 9 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 89 15 S0 56 M0 729 C10 10449 S1 2 CODE2 9 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 89 16 S0 56 M0 729 C10 10449 S1 2 CODE2 9 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 89 17 S0 56 M0 729 C10 10449 S1 2 CODE2 9 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 89 18 S0 56 M0 729 C10 10449 S1 170 CODE2 0 M1 2187 C11 94041 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 243, 4374 ], [ 729, 1944 ], [ 2187, 162 ], [ 6561, 81 ] ]
+ROW 89 19 S0 56 M0 729 C10 10449 S1 170 CODE2 0 M1 2187 C11 94041 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 243, 4374 ], [ 729, 1944 ], [ 2187, 162 ], [ 6561, 81 ] ]
+ROW 89 20 S0 56 M0 729 C10 10449 S1 170 CODE2 0 M1 2187 C11 94041 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 243, 4374 ], [ 729, 1944 ], [ 2187, 162 ], [ 6561, 81 ] ]
+ROW 89 21 S0 56 M0 729 C10 10449 S1 2 CODE2 9 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 89 22 S0 56 M0 729 C10 10449 S1 2 CODE2 9 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 89 23 S0 56 M0 729 C10 10449 S1 2 CODE2 9 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 89 24 S0 56 M0 729 C10 10449 S1 2 CODE2 9 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 89 25 S0 56 M0 729 C10 10449 S1 2 CODE2 9 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 89 26 S0 56 M0 729 C10 10449 S1 2 CODE2 9 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+DIST 89 [ [ [ 56, 2 ], 18 ], [ [ 56, 26 ], 2 ], [ [ 56, 170 ], 6 ] ]
+STRAT 89 S0 56 minS1 2 count 26
+GROUP 729 90 k 57 D 3
+ROW 90 1 S0 56 M0 729 C10 10449 S1 26 CODE2 9 M1 183 C11 15309 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1458 ], [ 729, 594 ], [ 2187, 126 ], [ 6561, 9 ] ]
+ROW 90 2 S0 56 M0 729 C10 10449 S1 26 CODE2 9 M1 183 C11 15309 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1458 ], [ 729, 594 ], [ 2187, 126 ], [ 6561, 9 ] ]
+ROW 90 3 S0 56 M0 729 C10 10449 S1 26 CODE2 9 M1 183 C11 15309 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1458 ], [ 729, 594 ], [ 2187, 126 ], [ 6561, 9 ] ]
+ROW 90 4 S0 56 M0 729 C10 10449 S1 26 CODE2 9 M1 183 C11 15309 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1458 ], [ 729, 594 ], [ 2187, 126 ], [ 6561, 9 ] ]
+ROW 90 5 S0 56 M0 729 C10 10449 S1 50 CODE2 3 M1 675 C11 29889 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 2916 ], [ 729, 594 ], [ 2187, 108 ], [ 6561, 27 ] ]
+ROW 90 6 S0 56 M0 729 C10 10449 S1 26 CODE2 9 M1 183 C11 15309 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1458 ], [ 729, 594 ], [ 2187, 126 ], [ 6561, 9 ] ]
+ROW 90 7 S0 56 M0 729 C10 10449 S1 50 CODE2 3 M1 675 C11 29889 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 2916 ], [ 729, 594 ], [ 2187, 108 ], [ 6561, 27 ] ]
+ROW 90 8 S0 56 M0 729 C10 10449 S1 26 CODE2 9 M1 183 C11 15309 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1458 ], [ 729, 594 ], [ 2187, 126 ], [ 6561, 9 ] ]
+ROW 90 9 S0 56 M0 729 C10 10449 S1 26 CODE2 27 M1 495 C11 21141 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 90 10 S0 56 M0 729 C10 10449 S1 2 CODE2 9 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 90 11 S0 56 M0 729 C10 10449 S1 2 CODE2 9 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 90 12 S0 56 M0 729 C10 10449 S1 26 CODE2 27 M1 183 C11 15309 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1458 ], [ 729, 594 ], [ 2187, 126 ], [ 6561, 9 ] ]
+ROW 90 13 S0 56 M0 729 C10 10449 S1 170 CODE2 0 M1 2187 C11 94041 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 243, 4374 ], [ 729, 1944 ], [ 2187, 162 ], [ 6561, 81 ] ]
+ROW 90 14 S0 56 M0 729 C10 10449 S1 170 CODE2 0 M1 2187 C11 94041 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 243, 4374 ], [ 729, 1944 ], [ 2187, 162 ], [ 6561, 81 ] ]
+ROW 90 15 S0 56 M0 729 C10 10449 S1 2 CODE2 36 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 90 16 S0 56 M0 729 C10 10449 S1 26 CODE2 9 M1 495 C11 21141 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 90 17 S0 56 M0 729 C10 10449 S1 2 CODE2 9 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 90 18 S0 56 M0 729 C10 10449 S1 26 CODE2 27 M1 495 C11 21141 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 90 19 S0 56 M0 729 C10 10449 S1 2 CODE2 9 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 90 20 S0 56 M0 729 C10 10449 S1 2 CODE2 9 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 90 21 S0 56 M0 729 C10 10449 S1 2 CODE2 27 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 90 22 S0 56 M0 729 C10 10449 S1 2 CODE2 9 M1 3 C11 6561 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1944 ], [ 729, 162 ], [ 2187, 72 ], [ 6561, 9 ] ]
+ROW 90 23 S0 56 M0 729 C10 10449 S1 26 CODE2 9 M1 495 C11 21141 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 2916 ], [ 243, 3402 ], [ 729, 162 ], [ 2187, 54 ], [ 6561, 27 ] ]
+ROW 90 24 S0 56 M0 729 C10 10449 S1 26 CODE2 9 M1 183 C11 15309 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 81, 4374 ], [ 243, 1458 ], [ 729, 594 ], [ 2187, 126 ], [ 6561, 9 ] ]
+ROW 90 25 S0 56 M0 729 C10 10449 S1 170 CODE2 0 M1 2187 C11 94041 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 243, 4374 ], [ 729, 1944 ], [ 2187, 162 ], [ 6561, 81 ] ]
+ROW 90 26 S0 56 M0 729 C10 10449 S1 170 CODE2 0 M1 2187 C11 94041 CLOUD [ [ 81, 1458 ], [ 243, 648 ], [ 729, 54 ], [ 2187, 27 ] ] CLOUD2 [ [ 243, 4374 ], [ 729, 1944 ], [ 2187, 162 ], [ 6561, 81 ] ]
+DIST 90 [ [ [ 56, 2 ], 8 ], [ [ 56, 26 ], 12 ], [ [ 56, 50 ], 2 ], [ [ 56, 170 ], 4 ] ]
+STRAT 90 S0 56 minS1 2 count 26
+WALL 126.40 s

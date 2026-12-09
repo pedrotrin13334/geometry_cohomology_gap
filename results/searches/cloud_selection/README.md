@@ -1079,18 +1079,32 @@ The two endpoints are not new states. They are exactly the base
 group's S0=32 and S0=8 endpoints. Cloud states recur across different
 groups, which supports a small universal state set for the automaton.
 
-The law is not universal at the next order. `SmallGroup(243,2)` has a
-minimum tie between (2,32) with 162 codes and (26,8) with 72 codes,
-both with sum 34. `endpoint_probe.g` enumerates all optimal
-second-level lifts for all 242 codes of the group. The (2,32) profile
-is endpoint-unique, 0 of 162 codes have multiple endpoints. In the
-(26,8) profile, 8 of the 72 codes have two distinct endpoints, and 64
-land on the common cloud. The (98,8) profile, with sum 106, is
-endpoint-unique on its 8 codes. Endpoint uniqueness within a state
-therefore fails at order 243. A weaker statement survives. The tied
-profiles share a common endpoint, reached by all 162 codes of (2,32)
-and 64 of the 72 codes of (26,8). The full order-243 scan will show
-whether common sharing holds at every tie at that order.
+The law is not universal at the next order. The full order-243 scan
+covers 59 groups and 21,904 cocycles, in three balanced shards of about
+5,580 cocycles with wall times 725, 692 and 1118 seconds. Five groups
+have a two-level minimum tie.
+
+| group | minimum | tied profiles | endpoint sharing |
+|-------|---------|---------------|------------------|
+| 2 | 34 | (2,32):162, (26,8):72 | common endpoint, 8 of 72 codes in the second profile have a second endpoint |
+| 11 | 106 | (2,104):18, (98,8):8 | single shared endpoint |
+| 16 | 58 | (26,32):6, (50,8):8 | common endpoint, 2 of 8 codes in the second profile have a second endpoint |
+| 40 | 10 | (2,8):12, (10,0):24 | different endpoints, no common endpoint |
+| 60 | 10 | (2,8):18, (10,0):4 | different endpoints, no common endpoint |
+
+Endpoint uniqueness within a state fails already at group 2, where 8 of
+the 72 codes of the (26,8) profile have two distinct endpoints.
+`endpoint_probe.g` verifies this over all 242 codes. The strong
+endpoint law, one endpoint for the whole tied set, holds at only 1 of
+the 5 ties. The weak common-endpoint law holds at 3 of the 5. The
+class-budget identity holds at all 5. The order-243 minimum at order
+2187 is k(F) = 43, achieved by groups 3, 4, 56, 57 and 58. That matches
+the base-12 value 43 at the same order, so no order-243 base improves
+on it.
+
+The order-243 landscape also contains a base with the smallest local
+ratio in the whole scan, group 21 at 1.081, but its absolute endpoint
+is 107, so the ratio is not a useful ranking.
 
 The other 12 groups have a unique two-level minimum, so the law has no
 tie to act on there. At several of those groups the budgets vary
@@ -1105,13 +1119,73 @@ The scan also gives a local diagnostic. The two-level growth ratio
 k(F)/k ranges from 1.242 at `SmallGroup(81,12)` to 9.000 at the
 elementary abelian group. The base group has the smallest ratio in the
 order-81 landscape. The order-243 landscape has groups with slightly
-smaller ratios, 1.229 at `SmallGroup(243,3)` and `SmallGroup(243,4)`.
-The local ratio is not a sufficient base-selection criterion. A tower
-from `SmallGroup(243,3)` reaches k = 2331 at order 3^15 against 1227
-for the base-12 tower, and k = 3987 at 3^17 against 1395. The run was
-stopped after s = 17 once the comparison was conclusive. The absolute
-class number and the subsequent path dominate. The ratio is a one-step
-diagnostic, not a ranking of long-run bases.
+smaller ratios, 1.229 at `SmallGroup(243,3)` and `SmallGroup(243,4)`,
+and 1.157 at groups 51, 52 and 53. The local ratio is not a sufficient
+base-selection criterion. A tower from `SmallGroup(243,3)` reaches
+k = 2331 at order 3^15 against 1227 for the base-12 tower, and
+k = 3987 at 3^17 against 1395. The run was stopped after s = 17 once
+the comparison was conclusive.
+
+The correct local comparison is the absolute class number at a common
+target order. The order-81 landscape targets order 729, where the
+minimum is k(F) = 41. That minimum is achieved not only by
+`SmallGroup(81,12)` but also by the k = 17 groups 7, 8 and 9, which
+have a much larger split sum. The order-243 landscape targets order
+2187. Among the completed groups the minimum is k(F) = 43, which
+matches the base-12 path at order 2187. Groups 3, 4, 56 and 58 reach
+43, and groups 51, 52, 53 and 59 reach 59. No completed order-243 base
+improves on the base-12 absolute class number at the common order
+2187, but several match it. Group 57, with k = 35, is the only
+remaining group that could go below 43, since its two-level final class
+number is 39 + 2S. Shard 1 was still running when this was written.
+
+Matching at one order does not determine the long run. The Gupta-Sidki
+base is one of the k = 17 groups, so it also reaches 41 at order 729,
+yet its long-run density is 0.456 against 0.406 for base-12. The
+`SmallGroup(243,3)` tower matches base-12 through order 2187, both at
+k = 43, is better at orders 6561 and 19683 with 81 and 99 against 97
+and 291, and is worse from order 531441 onward with 801 against 657.
+It ends at 3987 against 1395 at order 3^17. Local two-level data is
+necessary but not sufficient. The ratio is a one-step diagnostic.
+
+### The next layer: order 729
+
+The promising object is the minimum class number at each order, not the
+best path. The order-729 landscape has 504 groups. Their class numbers
+are quantized, with values 41, 57, 73, 89, 105 and larger. Forty-one
+groups have the minimum k = 41. Eight of them have D = 3 and five have
+D = 4, so those sectors are cheap to scan completely.
+
+The D=3, k=41 sector is groups 36, 39, 46, 47, 56, 99, 100 and 101. It
+gives endpoints 97 for groups 36 and 39, and 129 for the rest. The D=4,
+k=41 sector contains the breakthrough. Group 35 has two-level minimum
+2, with the profile (0,2) on 36 codes, and endpoint k(F) = 49 at order
+6561. The base-12 path has k = 97 at the same order. Group 44
+reproduces the Q2 conservation, with tied profiles (0,26) and (8,18),
+a shared endpoint and endpoint 97. Group 38 gives 97, and groups 45 and
+57 give 113.
+
+The path from `SmallGroup(729,35)` is
+
+    41, 43, 49, 67, 185, 267, 369, 1107
+
+at orders 3^6 to 3^13. The base-12 path at the same orders is
+
+    41, 43, 97, 291, 313, 603, 657, 963.
+
+The new path is ahead through order 3^12, by factors up to 4.3, and is
+overtaken at 3^13 when it pays a full split, 369 to 1107, against 657
+to 963. It continues 2313 at 3^14 and 4347 at 3^15, against 1209 and
+1227 for base-12. The run was stopped after s = 15 once the comparison
+was conclusive. The two-level winner at 3^8 loses by 3^15.
+
+This is the sawtooth again, and it is the decisive lesson of this
+layer. The per-order minimum must be optimized over longer blocks, r =
+3 or 4, not just two levels. The two-level optimum at 3^8 is a mirage.
+It dominates for six consecutive levels and then pays a forced full
+split. The class-number minimum at 3^8 over these bases is at most 49,
+not 97, so the base-12 path was far from optimal at that order. The
+long-run comparison at 3^15 still favours base-12, 1227 against 4347.
 
 ## Conclusion
 
@@ -1176,6 +1250,7 @@ Towers:
     gap -q cloud_tower_fast.g > tower_fast_fisher_rank.out
     gap -q cloud_tower_base12.g > tower_base12_fisher.out
     gap -q cloud_tower_base243_3.g > tower_base243_3.out
+    gap -q cloud_tower_base729_35.g > tower_base729_35.out
     gap -q cloud_tower_capacity.g > tower_capacity_297_fixed.out
     gap -q cloud_tower_capacity469.g > tower_capacity_469_fixed.out
     gap -q cloud_tower_capacity12.g > tower_capacity_12_maxD.out
@@ -1210,6 +1285,18 @@ Transport, kernel and cloud states:
     python3 tie_analysis.py tie_scan.out
     gap -q tie_scan243.g > tie_scan243.out
     python3 tie_analysis.py tie_scan243.out 243
+    # balanced shards of the same scan, for wall-clock speed
+    gap -q tie_scan243_s1.g > tie_scan243_s1.out
+    gap -q tie_scan243_s2.g > tie_scan243_s2.out
+    gap -q tie_scan243_s3.g > tie_scan243_s3.out
+    python3 merge_tie_scan.py tie_scan243.out tie_scan243_s1.out \
+        tie_scan243_s2.out tie_scan243_s3.out > tie_scan243_merged.out
+    python3 tie_analysis.py tie_scan243_merged.out 243
+    gap -q tie_scan729_d3.g > tie_scan729_d3.out
+    gap -q tie_scan729_d4.g > tie_scan729_d4.out
+    gap -q tie_scan729_d5.g > tie_scan729_d5.out
+    gap -q tie_scan729_d3k57.g > tie_scan729_d3k57.out
+    python3 tie_analysis.py tie_scan729_d4.out 729
     gap -q endpoint_probe.g > endpoint_probe.out
     python3 rstep_growth.py
     python3 cloud_automaton.py candidate_clouds.out 729 "27:648, 81:72, 729:9"
@@ -1256,9 +1343,10 @@ Data map:
   full per-cocycle cloud and two-level profiles at the critical group,
   at the base, and the all-minimizers endpoint probe at
   `SmallGroup(243,2)`.
-- `tie_scan.g`, `tie_scan243.g`, `tie_analysis.py`: the exhaustive
-  two-level trade-offs over the groups of order 81 and of order 243
-  with D <= 7, and the shared-endpoint test.
+- `tie_scan.g`, `tie_scan243.g`, `tie_scan243_s*.g`,
+  `merge_tie_scan.py`, `tie_analysis.py`: the exhaustive two-level
+  trade-offs over the groups of order 81 and of order 243 with
+  D <= 7, the balanced shards, and the shared-endpoint test.
 - `rstep_growth.py`: the r-step growth windows along the best path.
 - `cloud_automaton.py`: the first transition tables of the cloud
   automaton.

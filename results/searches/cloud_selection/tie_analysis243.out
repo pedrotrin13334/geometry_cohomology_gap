@@ -1,0 +1,74 @@
+groups: 59  cocycles: 21904
+ id    k   D  min    kF   kF/k  tie profiles                           endpoints budgets
+  1  243   1  970  2187  9.000 False (242, 728):2                               0    True
+  2   99   5   34   171  1.727  True (2, 32):162 (26, 8):72                     2   False
+      profile (2, 32): n=162 final clouds=1 mass=[0.288065844] C1sum=[7290]
+      profile (26, 8): n=72 final clouds=2 mass=[0.271604938, 0.288065844] C1sum=[7290, 10206]
+  3   35   4    2    43  1.229 False (2, 0):20                                  0    True
+  4   35   3    2    43  1.229 False (2, 0):12                                  0    True
+  5   35   2   42   123  3.514 False (34, 8):8                                  0    True
+  6   35   3   10    59  1.686 False (10, 0):12                                 0    True
+  7   35   2   42   123  3.514 False (34, 8):8                                  0    True
+  8   35   3   18    75  2.143 False (10, 8):18                                 0   False
+  9   35   3   10    59  1.686 False (2, 8):18                                  0    True
+ 10  243   3   34   315  1.296 False (26, 8):18                                 0    True
+ 11   99   3  106   315  3.182  True (2, 104):18 (98, 8):8                      1    True
+      profile (2, 104): n=18 final clouds=1 mass=[1.012345679] C1sum=[18954]
+      profile (98, 8): n=8 final clouds=1 mass=[1.012345679] C1sum=[18954]
+ 12   99   4   34   171  1.727 False (26, 8):12                                 0   False
+ 13   51   4    2    59  1.157 False (2, 0):12                                  0    True
+ 14   51   4   10    75  1.471 False (2, 8):6                                   0    True
+ 15   51   4   34   123  2.412 False (26, 8):12                                 0   False
+ 16   51   3   58   171  3.353  True (26, 32):6 (50, 8):8                       2   False
+      profile (26, 32): n=6 final clouds=1 mass=[1.012345679] C1sum=[11178]
+      profile (50, 8): n=8 final clouds=2 mass=[1.012345679, 1.028806584] C1sum=[8262, 11178]
+ 17   51   4   10    75  1.471 False (2, 8):4                                   0    True
+ 18   51   3   34   123  2.412 False (26, 8):6                                  0    True
+ 19   51   3   34   123  2.412 False (26, 8):4                                  0    True
+ 20   51   3   34   123  2.412 False (26, 8):4                                  0    True
+ 21   99   3    2   107  1.081 False (2, 0):6                                   0    True
+ 22   35   2   34   107  3.057 False (34, 0):6                                  0    True
+ 23  243   3   34   315  1.296 False (26, 8):4                                  0    True
+ 24   99   2  106   315  3.182 False (98, 8):6                                  0    True
+ 25   35   3   10    59  1.686 False (10, 0):10                                 0    True
+ 26   35   4   10    59  1.686 False (10, 0):6                                  0    True
+ 27   35   3   18    75  2.143 False (10, 8):12                                 0    True
+ 28   19   3   18    59  3.105 False (18, 0):10                                 0    True
+ 29   19   3   18    59  3.105 False (18, 0):4                                  0    True
+ 30   19   3   18    59  3.105 False (18, 0):8                                  0    True
+ 31  243   6   34   315  1.296 False (26, 8):126                                0    True
+ 32   99   7    2   107  1.081 False (2, 0):24                                  0    True
+ 33   99   6   26   155  1.566 False (26, 0):24                                 0    True
+ 34   99   5   26   155  1.566 False (26, 0):4                                  0    True
+ 35   99   7   10   123  1.242 False (2, 8):1296                                0    True
+ 36   99   5   26   155  1.566 False (26, 0):6                                  0    True
+ 38   51   6    2    59  1.157 False (2, 0):84                                  0    True
+ 39   51   6   10    75  1.471 False (2, 8):12                                  0    True
+ 40   51   6   10    75  1.471  True (2, 8):12 (10, 0):24                       2   False
+      profile (2, 8): n=12 final clouds=1 mass=[0.090534979] C1sum=[3402]
+      profile (10, 0): n=24 final clouds=1 mass=[0.260631001] C1sum=[1782]
+ 41   51   4   26   107  2.098 False (26, 0):18                                 0    True
+ 42   51   5   26   107  2.098 False (26, 0):18                                 0    True
+ 43   51   4   26   107  2.098 False (26, 0):16                                 0    True
+ 44   51   4   26   107  2.098 False (26, 0):18                                 0    True
+ 45   51   4   26   107  2.098 False (26, 0):16                                 0    True
+ 46   51   4   26   107  2.098 False (26, 0):18                                 0    True
+ 47   51   4   26   107  2.098 False (26, 0):18                                 0    True
+ 48  243   6   34   315  1.296 False (26, 8):42                                 0    True
+ 49   99   5   34   171  1.727 False (26, 8):72                                 0   False
+ 50   99   5   34   171  1.727 False (26, 8):40                                 0   False
+ 51   51   6    2    59  1.157 False (2, 0):8                                   0    True
+ 52   51   6    2    59  1.157 False (2, 0):8                                   0    True
+ 53   51   7    2    59  1.157 False (2, 0):12                                  0    True
+ 54   51   6   10    75  1.471 False (2, 8):12                                  0    True
+ 55   51   6   10    75  1.471 False (2, 8):12                                  0    True
+ 56   35   6    2    43  1.229 False (2, 0):18                                  0    True
+ 57   35   6    2    43  1.229 False (2, 0):6                                   0    True
+ 58   35   7    2    43  1.229 False (2, 0):18                                  0    True
+ 59   35   6   10    59  1.686 False (2, 8):18                                  0    True
+ 60   35   6   10    59  1.686  True (2, 8):18 (10, 0):4                        2   False
+      profile (2, 8): n=18 final clouds=1 mass=[0.238683128] C1sum=[3078]
+      profile (10, 0): n=4 final clouds=1 mass=[0.260631001] C1sum=[1782]
+
+ties at the two-level minimum: 5
+of those, shared final cloud: 1

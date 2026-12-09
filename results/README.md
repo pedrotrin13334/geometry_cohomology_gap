@@ -94,7 +94,8 @@
   Wasserstein transport, with the class increment equal to the
   transport cost, and the two-level conservation extends to three
   budgets: total W1 56, moved mass 0.551440 and centralizer load 11178.
-  Every class-optimal two-step lift lands on the same final cloud. The
+  At the critical group every class-optimal two-step lift lands on the
+  same final cloud. The
   2186 candidates at the critical group collapse to four
   non-isomorphic child clouds, and the number of distinct clouds among
   the minimum-split ties stays at 1 or 2 along all computed paths, so
@@ -102,7 +103,14 @@
   first transition tables of the automaton are recorded, and an
   exhaustive two-level scan of all order-81 groups finds exactly two
   minimum ties, with the tied profiles sharing the endpoint and both
-  budget sums in each case. The optimal transports, the
+  budget sums in each case. The order-243 scan (59 groups, 21904
+  cocycles) finds five minimum ties. The strong endpoint law holds at
+  only one of them and the weak common-endpoint law at three, so
+  endpoint sharing is not general. The class-budget identity is
+  general. In the order-729 landscape the minimal-class sector reaches
+  `k=49` at order 6561, against 97 for the best tower, but a tower from
+  that base is overtaken by a forced split and reaches 4347 against
+  1227 at order `3^15`. The optimal transports, the
   moment recursions and the four-state kernel geometry are documented
   in the directory README. Module lifts of
   dimension 2 and 3 are worse. The directory README includes a full
