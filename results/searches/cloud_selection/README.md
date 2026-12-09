@@ -207,6 +207,235 @@ The module lifts are worse because the identity class costs p^d and
 the translation spans do not reach full rank. The failure of
 surjectivity is the central obstruction.
 
+## Option A: cohomological capacity
+
+Option A asks for quotient groups with enough H^2 that the splitting
+set can be made small or empty at every level. The capacity is not a
+free parameter. It is a cohomological dimension that can be measured,
+selected and, within limits, carried from one level to the next.
+
+### The capacity landscape
+
+`base_scan.g` computes, for every group of order 3^4, 3^5 and 3^6, the
+class number k, the dimension D = dim H^2(Q,F_3) with trivial
+coefficients, the number of classes with cyclic self-centralizer, and
+the generator rank. Selected forced-free groups are:
+
+| group | k | D | rank | class | eta | D - log_3 k |
+|-------|---|---|------|-------|-----|-------------|
+| 81,9 | 17 | 4 | 2 | 3 | 0.645 | 1.42 |
+| 81,12 | 33 | 7 | 3 | 2 | 0.796 | 3.82 |
+| 243,58 | 35 | 7 | 3 | 3 | 0.647 | 3.76 |
+| 243,37 | 51 | 9 | 3 | 2 | 0.716 | 5.42 |
+| 729,297 | 57 | 9 | 3 | 3 | 0.613 | 5.32 |
+| 729,469 | 89 | 12 | 4 | 2 | 0.680 | 7.92 |
+| 729,122 | 105 | 11 | 3 | 2 | 0.707 | 6.76 |
+| 729,425 | 153 | 13 | 4 | 2 | 0.763 | 8.42 |
+
+The capacity exists in abundance. The best rank-2 forced-free group is
+`SmallGroup(729,34)` with k = 41, D = 5 and eta = 0.563. The best
+capacity margin at low class number is `SmallGroup(729,469)` with
+D - log_3 k = 7.92, at the price of rank 4 and k = 89.
+
+### The splitting scanner
+
+`scan_splitting.c` enumerates all p^D cocycles and returns the minimum
+|S| together with evenly spread minimisers. It also returns near
+minimisers at excesses e = 1, 2, ..., which is how a class budget can
+be traded for capacity. The scanner was validated against
+`ConjugacyLiftProfile` on the order-729 level: minimum 0, 486
+minimisers, same minimising cocycle. The GAP side exports the
+constraint vectors and parses the scanner output. Compile it with
+`gcc -O3 -march=native -o scan_splitting scan_splitting.c`.
+
+### The capacity-guided protocol
+
+At each level:
+
+1. Run the scanner to get the minimisers of |S|.
+2. Build the corresponding extensions and keep those whose generator
+   rank does not exceed the rank of Q.
+3. Among them choose the child maximising dim H^2(child, F_3), with
+   the Bhattacharyya overlap as a tie-break.
+4. Carry the chosen child to the next level.
+
+The splitting set depends only on the antisymmetric part of the
+cocycle. The symmetric part does not change S, and it is the part that
+carries the child cohomology. The protocol exploits this separation:
+the scanner fixes the class-optimal antisymmetric part, and the
+capacity tie-break uses the remaining freedom.
+
+### Data
+
+The plain Fisher tower from the capacity-rich base `SmallGroup(81,12)`
+is the best long-run tower so far:
+
+| s | k | D | S | S/k | eta |
+|---|---|---|-----|-----|-----|
+| 4 | 33 | 7 | 0 | 0.000 | 0.796 |
+| 5 | 35 | 6 | 2 | 0.057 | 0.647 |
+| 6 | 41 | 7 | 0 | 0.000 | 0.563 |
+| 7 | 43 | 6 | 26 | 0.605 | 0.489 |
+| 8 | 97 | 5 | 96 | 0.990 | 0.521 |
+| 9 | 291 | 7 | 10 | 0.034 | 0.574 |
+| 10 | 313 | 6 | 144 | 0.460 | 0.523 |
+| 11 | 603 | 8 | 26 | 0.043 | 0.530 |
+| 12 | 657 | 7 | 152 | 0.231 | 0.492 |
+| 13 | 963 | 7 | 122 | 0.127 | 0.481 |
+| 14 | 1209 | 8 | 8 | 0.007 | 0.462 |
+| 15 | 1227 | 7 | 74 | 0.060 | 0.432 |
+| 16 | 1377 | 7 | 8 | 0.006 | 0.411 |
+| 17 | 1395 | 6 | 1034 | 0.741 | 0.388 |
+| 18 | 3465 | 8 | 656 | 0.189 | 0.412 |
+| 19 | 4779 | | | | 0.405 |
+
+The density declines monotonically from 0.492 at s = 10 to 0.388 at
+s = 17. At s = 17 the class number is 1395, against 4707 for the
+Gupta-Sidki path. The repeated small lifts S = 8 at s = 14 and s = 16
+are genuine cloud-preserving events, with overlap above 0.998. The
+level s = 17 to 18 is a strong split, S = 1034. The density returns to
+0.412 at s = 18 and 0.405 at s = 19. The decline pauses after the
+split but stays below the Gupta-Sidki value.
+
+The fixed capacity-guided run from `SmallGroup(729,469)` gives:
+
+| s | k | D | S | S/k | child D | eta |
+|---|---|---|-----|-----|---------|-----|
+| 6 | 89 | 12 | 0 | 0.000 | 11 | 0.681 |
+| 7 | 91 | 11 | 2 | 0.022 | 10 | 0.587 |
+| 8 | 97 | 10 | 16 | 0.165 | 9 | 0.521 |
+| 9 | 131 | 9 | 98 | 0.748 | 8 | 0.493 |
+| 10 | 329 | 8 | 328 | 0.997 | 10 | 0.528 |
+| 11 | 987 | 10 | 26 | 0.026 | 9 | 0.571 |
+| 12 | 1041 | 9 | 80 | 0.077 | 9 | 0.527 |
+| 13 | 1203 | 9 | 2 | 0.002 | 8 | 0.497 |
+| 14 | 1209 | 8 | 464 | 0.384 | 7 | 0.462 |
+| 15 | 2139 | 7 | 2138 | 0.999 | 11 | 0.468 |
+| 16 | 6417 | 11 | | | | 0.501 |
+
+The capacity oscillates between 7 and 12 and the class number grows
+slowly in the good phases. The S = 2 lift at s = 13, with k = 1203 to
+1209 while the order triples, is the best single lift of the capacity
+series. It is followed by a collapse: S = 464 at s = 14 and an
+all-split S = 2138 at s = 15. The run continues, but by s = 16 its
+class number is 6417 against 1377 for the base-81,12 Fisher tower.
+
+The earlier two-argument scanner produced contaminated levels after
+the interface change. The clean capacity run from `SmallGroup(81,12)`
+also exists. Its max-D tie-break diverged and is worse than the plain
+Fisher path: it reaches k = 2649 at s = 14 against 1209 for the Fisher
+tower. This is an important negative selection result.
+
+### Mathematics of the capacity
+
+For a central extension by C_p the Lyndon-Hochschild-Serre spectral
+sequence has E_2^{p,q} = H^p(Q,F_p) in every row q. Only the terms of
+total degree 2 contribute to H^2(E), and the differentials give the
+exact formula
+
+    dim H^2(E) = D(Q) - 1 + dim ker( cup: H^1(Q) -> H^3(Q) ) + e,
+
+where the cup product is with the extension class alpha and
+e is in {0,1}, the survival of the transgression class. Equivalently,
+the correction c = D(E) - D(Q) + 1 is
+
+    c = dim ker(alpha cup -) + e.
+
+The two terms have different origins. The kernel part is commutator
+capacity. The e term is power capacity. The total correction is at
+most d(Q)+1.
+
+The formula is visible on small groups. For Q = C_3^2, D = 3 and
+d(Q) = 2. The 26 nonzero cocycles split into 16 with c = 0, 8 with
+c = 1, and 2 with c = 2. The 2 maximal ones are the multiples of the
+alternating class, the Heisenberg extension, where the cup product
+vanishes and the kernel has dimension 2. The 8 with c = 1 are the
+power classes, where the cup product is injective and e = 1. For
+Q = SmallGroup(27,3), D = 4 and the corrections are 0 and 1. For
+Q = SmallGroup(81,12), D = 7 and the corrections are 0, 1 and 3,
+with 8 of 300 sampled cocycles reaching the maximum 3.
+
+A direct test on `SmallGroup(81,12)` confirms the decomposition. Every
+sampled cocycle with c = 3 has vanishing power coordinates. The
+c = 1 corrections occur on both pure alternating and mixed cocycles.
+The maximal correction is therefore pure commutator capacity.
+
+The sawtooth theorem is then immediate. If c(alpha) = 0 at a level,
+then D decreases by one. A run of D levels with zero correction ends
+at D = 0. At D = 0 the only central extension by C_p is split, so
+S = k(Q) - 1 and k(E) = p k(Q). A tower whose corrections vanish at a
+positive density therefore has exponential class growth. Subexponential
+growth requires positive corrections at a positive density and, at the
+same time, splitting sets that stay small.
+
+The joint distribution of (|S|, c) shows that this combination is
+possible but rare. On `SmallGroup(81,12)`, out of 400 random cocycles,
+225 have (S,c) = (0,0), 10 have (0,1), 154 have (8,0), 2 have (8,1),
+2 have (8,3), and 7 have (32,1). The maximal correction c = 3 was
+never seen with S = 0, only with S = 8. On `SmallGroup(27,3)`, out of
+80 cocycles, 61 have (2,0), 7 have (2,1), and 12 have (10,1).
+
+The capacity-floor experiment tests the maintenance directly. The
+selection allows excess e = 1,2 and keeps D if any candidate does,
+with the Fisher overlap as tie-break. On base 81,12 it maintains
+D = 7 at s = 4 and s = 5 with excess 0, then no candidate maintains D
+at s = 6, and the capacity erodes to 6 and then 5. The floor cannot
+always be held, even with a class budget. The full floor run then
+follows the same trajectory as the max-D capacity run: k = 1971 at
+s = 13, 2649 at s = 14, 6651 at s = 15, against 963, 1209, 1227 for
+the Fisher tower. Maintaining the floor does not rescue the capacity
+path.
+
+A general negative proof of the subexponential question cannot come
+from a universal split-capacity trade-off. The Heisenberg extension of
+C_3^2 has S = 0 and maximal correction c = 2 at the same time. So
+capacity and class-minimality are compatible in general. A proof must
+use the specific tower structure, or a lower bound on the density of
+positive-correction cocycles along every path. The computed towers
+show corrections concentrated after collapses and zero in the good
+phases, which is exactly the sawtooth regime that forces exponential
+growth.
+
+### Selection lesson
+
+Maximising child H^2 among the class-optimal lifts is not reliable on
+its own. In the base-81,12 comparison it chose children with high D
+that later split heavily: S = 624 at s = 12 and S = 2000 at s = 14.
+The Fisher overlap is the better tie-break because it keeps the cloud
+geometry stable. The two criteria agree often but not always. The
+capacity is a resource, not a sufficient target.
+
+### What the capacity does
+
+For a central extension by C_p, the Lyndon-Hochschild-Serre spectral
+sequence gives
+
+    dim H^2(E,F_p) = D(Q) - 1 + correction,
+
+where the correction comes from the cup product with the extension
+class and the transgression. In the fixed 729,469 run the corrections
+are 0, 0, 0, 0, +3, 0, +1, 0 at s = 6,...,13. The good phase erodes
+the capacity by one dimension per level. When D falls to its low end
+for the group, every class can split, the class number triples, and
+the next correction is positive, which recharges the capacity. The
+cycle of erosion and recharge is the visible mechanism of the capacity
+towers.
+
+The correction is not always controllable. At `SmallGroup(729,469)`
+every sampled cocycle, with S = 0, S = 8, and S = 40, gives child
+D = 11. The excess strata at that level take only the values S = 0 and
+S = 8, and both give D = 11. Paying classes does not buy capacity
+there. At the order-6561 level of the 729,297 tower the correction was
+controllable: minimisers with child D = 6 and D = 7 both occur, and
+the capacity choice selects D = 7. That single choice reduced the next
+splitting set from S = 194 to S = 74.
+
+The capacity-rich base 81,12 is the best evidence for option A. It
+carries D between 5 and 8, repeatedly produces S = 8 lifts, and
+reaches density 0.388 at s = 17. Whether the capacity can be kept
+above the floor for all levels, or must be periodically recharged by a
+tripling level, is the decisive open question of this construction.
+
 ## Conclusion
 
 The central C_p construction is optimal at each level in the strong

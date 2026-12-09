@@ -1,0 +1,775 @@
+#I  autpgrp package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  alnuth package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  crisp package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  ctbllib package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  factint package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  irredsol package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  laguna package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  packagemanager package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  polenta package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/kernels.gi:262
+        F := FieldByMatricesNC( mats );
+             ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/kernels.gi:265
+        rels := RelationLatticeOfTFUnits( F, mats );
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/kernels.gi:288
+            F := FieldByMatricesNC( mats );
+                 ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/kernels.gi:293
+            rels := RelationLatticeOfTFUnits( F, imats );
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/kernels.gi:338
+    F := FieldByMatricesNC( mats );
+         ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/kernels.gi:341
+    if not IsUnitOfNumberField( F, m ) then return false; fi;
+           ^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/kernels.gi:344
+    r := RelationLatticeOfUnits( F, Concatenation( [m], mats ) )[1];
+         ^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:94
+    K := FieldByMatricesNC( linG );
+         ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:99
+    L := FieldByMatrixBasisNC( baseL );
+         ^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:100
+    U := UnitGroup( L );
+         ^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:104
+    exp := IntersectionOfUnitSubgroups( K, linG, linU );
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:155
+    K := FieldByMatricesNC( linG );
+         ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:156
+    baseK := BasisVectors( MaximalOrderBasis( K ) );
+                           ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:165
+    L := FieldByMatrixBasisNC( baseL );
+         ^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:174
+    C := NormCosetsOfNumberField( L, b );
+         ^^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:176
+    C := Filtered( C, x -> IsUnitOfNumberField( K, x ) );
+                           ^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:180
+    U := GeneratorsOfGroup(UnitGroup(L));
+                           ^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:184
+    h := IntersectionOfTFUnitsByCosets( K, linG, C );
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/exam/generic.gi:175
+    F := FieldByMatricesNC([m]);
+         ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/exam/generic.gi:178
+    O := MaximalOrderBasis(F);
+         ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/exam/generic.gi:179
+    U := UnitGroup(F);
+         ^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:51
+    chars := TwoStepCentralizersByLcs(G); Add(chars, C);
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:52
+    bases := List( chars, x -> FrattiniQuotientBase( pcgs, x ) ) * One(f);
+                               ^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:55
+    S := StabilizingMatrixGroup( bases, r, p );
+         ^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:58
+    H := FrattiniQuotientPGroup( G );
+         ^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:59
+    kern := InitAgAutos( H, p );
+            ^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:63
+    A.glAutos := InitGlAutos( H, GeneratorsOfGroup(S) );
+                 ^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:68
+    A.one     := IdentityPGAutomorphism( H );
+                 ^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:76
+    TrySolvableSubgroup(A);
+    ^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:93
+        AddInfoCover( Q, P, M, U );
+        ^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:96
+        LinearActionAutGrp( A, P, M );
+        ^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:103
+        baseU := EcheloniseMat( baseU );
+                 ^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:104
+        PGOrbitStabilizer( A, baseU, baseN, false );
+        ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:111
+        A := InduceAutGroup( A, Q, P, M, U );
+             ^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:125
+    PGHybridOrbitStabilizer(A,A.glAutos,A.agAutos,Cimg,OnSubs,true);
+    ^^^^^^^^^^^^^^^^^^^^^^^
+#I  resclasses package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  sophus package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  tomlib package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/FR/gap/helpers\
+.gi:70
+        command := IO_FindExecutable(prog);
+                   ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/FR/gap/helpers\
+.gi:74
+            command := IO_FindExecutable(a[1]);
+                       ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/FR/gap/helpers\
+.gi:488
+                return ValueGlobal("JupyterRenderable")(rec(("image/svg+xml") \
+:=IO_PipeThrough("dot",["-Tsvg"],S)),rec());
+                                                                              \
+  ^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/FR/gap/mealy.g\
+i:1199
+        return ValueGlobal("JupyterRenderable")(rec(("image/svg+xml") :=IO_Pip\
+eThrough("dot",["-Tsvg"],MM2DOT@(M))),rec());
+                                                                        ^^^^^^\
+^^^^^^^^
+n,id,k,D,forced,rank,abelian,exponent,class
+# order 3^4 groups 15
+4,1,81,1,54,1,true,81,1
+4,2,81,3,0,2,true,9,1
+4,3,33,4,0,2,false,9,2
+4,4,33,3,0,2,false,9,2
+4,5,81,3,0,2,true,27,1
+4,6,33,2,18,2,false,27,2
+4,7,17,3,4,2,false,9,3
+4,8,17,3,4,2,false,9,3
+4,9,17,4,0,2,false,9,3
+4,10,17,3,6,2,false,9,3
+4,11,81,6,0,3,true,9,1
+4,12,33,7,0,3,false,3,2
+4,13,33,5,0,3,false,9,2
+4,14,33,5,0,3,false,9,2
+4,15,81,10,0,4,true,3,1
+# order 3^5 groups 67
+5,1,243,1,162,1,true,243,1
+5,2,99,5,0,2,false,9,2
+5,3,35,4,0,2,false,9,3
+5,4,35,3,0,2,false,9,3
+5,5,35,2,0,2,false,9,3
+5,6,35,3,0,2,false,9,3
+5,7,35,2,0,2,false,9,3
+5,8,35,3,0,2,false,9,3
+5,9,35,3,0,2,false,9,3
+5,10,243,3,0,2,true,27,1
+5,11,99,3,0,2,false,27,2
+5,12,99,4,0,2,false,27,2
+5,13,51,4,0,2,false,9,3
+5,14,51,4,0,2,false,9,3
+5,15,51,4,0,2,false,9,3
+5,16,51,3,18,2,false,27,3
+5,17,51,4,0,2,false,9,3
+5,18,51,3,0,2,false,9,3
+5,19,51,3,12,2,false,27,3
+5,20,51,3,12,2,false,27,3
+5,21,99,3,0,2,false,27,2
+5,22,35,2,18,2,false,27,3
+5,23,243,3,0,2,true,81,1
+5,24,99,2,54,2,false,81,2
+5,25,35,3,4,2,false,9,4
+5,26,35,4,0,2,false,9,4
+5,27,35,3,6,2,false,9,4
+5,28,19,3,2,2,false,9,4
+5,29,19,3,6,2,false,9,4
+5,30,19,3,4,2,false,9,4
+5,31,243,6,0,3,true,9,1
+5,32,99,7,0,3,false,9,2
+5,33,99,6,0,3,false,9,2
+5,34,99,5,0,3,false,9,2
+5,35,99,7,0,3,false,9,2
+5,36,99,5,0,3,false,9,2
+5,37,51,9,0,3,false,3,2
+5,38,51,6,0,3,false,9,2
+5,39,51,6,0,3,false,9,2
+5,40,51,6,0,3,false,9,2
+5,41,51,4,0,3,false,9,2
+5,42,51,5,0,3,false,9,2
+5,43,51,4,0,3,false,9,2
+5,44,51,4,0,3,false,9,2
+5,45,51,4,0,3,false,9,2
+5,46,51,4,0,3,false,9,2
+5,47,51,4,0,3,false,9,2
+5,48,243,6,0,3,true,27,1
+5,49,99,5,0,3,false,27,2
+5,50,99,5,0,3,false,27,2
+5,51,51,6,0,3,false,9,3
+5,52,51,6,0,3,false,9,3
+5,53,51,7,0,3,false,9,3
+5,54,51,6,0,3,false,9,3
+5,55,51,6,0,3,false,9,3
+5,56,35,6,0,3,false,9,3
+5,57,35,6,0,3,false,9,3
+5,58,35,7,0,3,false,9,3
+5,59,35,6,0,3,false,9,3
+5,60,35,6,0,3,false,9,3
+5,61,243,10,0,4,true,9,1
+5,62,99,11,0,4,false,3,2
+5,63,99,9,0,4,false,9,2
+5,64,99,9,0,4,false,9,2
+5,65,83,9,0,4,false,3,2
+5,66,83,9,0,4,false,9,2
+5,67,243,15,0,5,true,3,1
+# order 3^6 groups 504
+6,1,729,1,486,1,true,729,1
+6,2,729,3,0,2,true,27,1
+6,3,297,3,0,2,false,27,2
+6,4,153,4,0,2,false,27,3
+6,5,153,4,0,2,false,27,3
+6,6,153,4,0,2,false,27,3
+6,7,153,4,0,2,false,27,3
+6,8,153,3,0,2,false,27,3
+6,9,105,5,0,2,false,9,3
+6,10,105,4,0,2,false,9,3
+6,11,105,4,0,2,false,9,3
+6,12,105,4,0,2,false,9,3
+6,13,105,3,0,2,false,27,3
+6,14,105,2,0,2,false,27,3
+6,15,105,2,0,2,false,27,3
+6,16,105,3,0,2,false,27,3
+6,17,105,3,0,2,false,27,3
+6,18,105,3,0,2,false,27,3
+6,19,105,3,0,2,false,27,3
+6,20,105,3,0,2,false,27,3
+6,21,105,3,0,2,false,27,3
+6,22,105,3,0,2,false,27,3
+6,23,297,5,0,2,false,27,2
+6,24,105,4,0,2,false,9,2
+6,25,105,4,0,2,false,27,2
+6,26,153,5,0,2,false,9,3
+6,27,153,4,0,2,false,27,3
+6,28,153,4,0,2,false,27,3
+6,29,153,4,0,2,false,27,3
+6,30,105,4,0,2,false,9,3
+6,31,105,4,0,2,false,27,3
+6,32,105,4,0,2,false,27,3
+6,33,105,4,0,2,false,27,3
+6,34,41,5,0,2,false,9,4
+6,35,41,4,0,2,false,9,4
+6,36,41,3,0,2,false,9,4
+6,37,41,5,0,2,false,9,4
+6,38,41,4,0,2,false,9,4
+6,39,41,3,0,2,false,9,4
+6,40,57,5,0,2,false,9,4
+6,41,57,4,0,2,false,9,4
+6,42,57,3,0,2,false,9,4
+6,43,57,3,0,2,false,9,4
+6,44,41,4,0,2,false,9,4
+6,45,41,4,0,2,false,9,4
+6,46,41,3,0,2,false,9,4
+6,47,41,3,0,2,false,9,4
+6,48,57,4,0,2,false,9,4
+6,49,57,4,0,2,false,9,4
+6,50,57,3,0,2,false,9,4
+6,51,57,3,0,2,false,9,4
+6,52,57,3,0,2,false,9,4
+6,53,57,3,0,2,false,9,4
+6,54,57,4,0,2,false,9,4
+6,55,57,3,0,2,false,9,4
+6,56,41,3,0,2,false,9,4
+6,57,41,4,0,2,false,9,4
+6,58,729,3,0,2,true,81,1
+6,59,297,3,0,2,false,81,2
+6,60,105,2,54,2,false,81,2
+6,61,297,4,0,2,false,81,2
+6,62,153,3,54,2,false,81,3
+6,63,153,3,36,2,false,81,3
+6,64,153,3,36,2,false,81,3
+6,65,57,5,0,2,false,9,4
+6,66,57,4,0,2,false,9,4
+6,67,57,3,18,2,false,27,4
+6,68,57,5,0,2,false,9,4
+6,69,57,4,0,2,false,9,4
+6,70,57,3,18,2,false,27,4
+6,71,57,3,18,2,false,27,4
+6,72,57,4,0,2,false,9,4
+6,73,57,4,0,2,false,9,4
+6,74,57,3,18,2,false,27,4
+6,75,57,3,0,2,false,9,4
+6,76,57,3,18,2,false,27,4
+6,77,57,3,18,2,false,27,4
+6,78,105,4,0,2,false,9,4
+6,79,105,4,0,2,false,9,4
+6,80,105,3,18,2,false,27,4
+6,81,57,3,0,2,false,9,4
+6,82,57,3,18,2,false,27,4
+6,83,57,3,18,2,false,27,4
+6,84,105,4,0,2,false,9,4
+6,85,105,3,0,2,false,9,4
+6,86,105,3,12,2,false,27,4
+6,87,57,4,0,2,false,9,4
+6,88,57,3,0,2,false,9,4
+6,89,57,3,0,2,false,9,4
+6,90,57,3,12,2,false,27,4
+6,91,297,3,0,2,false,81,2
+6,92,105,2,54,2,false,81,3
+6,93,729,3,0,2,true,243,1
+6,94,297,2,162,2,false,243,2
+6,95,89,4,0,2,false,27,5
+6,96,89,3,6,2,false,27,5
+6,97,89,3,4,2,false,27,5
+6,98,89,3,4,2,false,27,5
+6,99,41,3,4,2,false,27,5
+6,100,41,3,2,2,false,27,5
+6,101,41,3,6,2,false,27,5
+6,102,729,6,0,3,true,9,1
+6,103,297,8,0,3,false,9,2
+6,104,297,6,0,3,false,9,2
+6,105,297,7,0,3,false,9,2
+6,106,297,6,0,3,false,9,2
+6,107,153,9,0,3,false,9,2
+6,108,153,7,0,3,false,9,2
+6,109,153,7,0,3,false,9,2
+6,110,153,6,0,3,false,9,2
+6,111,153,6,0,3,false,9,2
+6,112,153,6,0,3,false,9,2
+6,113,153,6,0,3,false,9,2
+6,114,153,6,0,3,false,9,2
+6,115,153,9,0,3,false,9,2
+6,116,153,7,0,3,false,9,2
+6,117,153,6,0,3,false,9,2
+6,118,153,7,0,3,false,9,2
+6,119,153,5,0,3,false,9,2
+6,120,153,6,0,3,false,9,2
+6,121,153,5,0,3,false,9,2
+6,122,105,11,0,3,false,3,2
+6,123,105,8,0,3,false,9,2
+6,124,105,8,0,3,false,9,2
+6,125,105,6,0,3,false,9,2
+6,126,105,6,0,3,false,9,2
+6,127,105,6,0,3,false,9,2
+6,128,105,6,0,3,false,9,2
+6,129,105,6,0,3,false,9,2
+6,130,105,6,0,3,false,9,2
+6,131,105,6,0,3,false,9,2
+6,132,105,6,0,3,false,9,2
+6,133,105,5,0,3,false,9,2
+6,134,105,5,0,3,false,9,2
+6,135,105,5,0,3,false,9,2
+6,136,105,5,0,3,false,9,2
+6,137,105,5,0,3,false,9,2
+6,138,105,7,0,3,false,9,3
+6,139,105,6,0,3,false,9,3
+6,140,105,5,0,3,false,9,3
+6,141,105,6,0,3,false,9,3
+6,142,105,5,0,3,false,9,3
+6,143,105,5,0,3,false,9,3
+6,144,105,6,0,3,false,9,3
+6,145,105,6,0,3,false,9,3
+6,146,105,6,0,3,false,9,3
+6,147,105,5,0,3,false,9,3
+6,148,105,5,0,3,false,9,3
+6,149,73,7,0,3,false,9,3
+6,150,73,6,0,3,false,9,3
+6,151,73,6,0,3,false,9,3
+6,152,73,5,0,3,false,9,3
+6,153,73,6,0,3,false,9,3
+6,154,73,5,0,3,false,9,3
+6,155,73,5,0,3,false,9,3
+6,156,73,7,0,3,false,9,3
+6,157,73,6,0,3,false,9,3
+6,158,73,6,0,3,false,9,3
+6,159,73,7,0,3,false,9,3
+6,160,73,6,0,3,false,9,3
+6,161,73,6,0,3,false,9,3
+6,162,73,6,0,3,false,9,3
+6,163,73,6,0,3,false,9,3
+6,164,73,5,0,3,false,9,3
+6,165,73,5,0,3,false,9,3
+6,166,73,5,0,3,false,9,3
+6,167,73,5,0,3,false,9,3
+6,168,73,6,0,3,false,9,3
+6,169,73,6,0,3,false,9,3
+6,170,73,5,0,3,false,9,3
+6,171,73,5,0,3,false,9,3
+6,172,73,5,0,3,false,9,3
+6,173,73,5,0,3,false,9,3
+6,174,73,6,0,3,false,9,3
+6,175,73,5,0,3,false,9,3
+6,176,73,5,0,3,false,9,3
+6,177,73,6,0,3,false,9,3
+6,178,73,5,0,3,false,9,3
+6,179,73,6,0,3,false,9,3
+6,180,73,6,0,3,false,9,3
+6,181,73,5,0,3,false,9,3
+6,182,73,6,0,3,false,9,3
+6,183,73,5,0,3,false,9,3
+6,184,73,5,0,3,false,9,3
+6,185,73,5,0,3,false,9,3
+6,186,73,5,0,3,false,9,3
+6,187,73,5,0,3,false,9,3
+6,188,57,7,0,3,false,9,3
+6,189,57,6,0,3,false,9,3
+6,190,57,6,0,3,false,9,3
+6,191,57,5,0,3,false,9,3
+6,192,57,6,0,3,false,9,3
+6,193,57,5,0,3,false,9,3
+6,194,57,5,0,3,false,9,3
+6,195,57,6,0,3,false,9,3
+6,196,57,7,0,3,false,9,3
+6,197,57,6,0,3,false,9,3
+6,198,57,6,0,3,false,9,3
+6,199,57,6,0,3,false,9,3
+6,200,57,6,0,3,false,9,3
+6,201,57,6,0,3,false,9,3
+6,202,57,5,0,3,false,9,3
+6,203,57,6,0,3,false,9,3
+6,204,57,5,0,3,false,9,3
+6,205,57,5,0,3,false,9,3
+6,206,57,5,0,3,false,9,3
+6,207,57,5,0,3,false,9,3
+6,208,57,6,0,3,false,9,3
+6,209,57,5,0,3,false,9,3
+6,210,57,5,0,3,false,9,3
+6,211,57,5,0,3,false,9,3
+6,212,57,5,0,3,false,9,3
+6,213,57,5,0,3,false,9,3
+6,214,57,6,0,3,false,9,3
+6,215,57,5,0,3,false,9,3
+6,216,41,7,0,3,false,9,3
+6,217,41,6,0,3,false,9,3
+6,218,41,6,0,3,false,9,3
+6,219,41,5,0,3,false,9,3
+6,220,41,5,0,3,false,9,3
+6,221,41,6,0,3,false,9,3
+6,222,41,5,0,3,false,9,3
+6,223,41,5,0,3,false,9,3
+6,224,41,5,0,3,false,9,3
+6,225,41,7,0,3,false,9,3
+6,226,41,6,0,3,false,9,3
+6,227,41,6,0,3,false,9,3
+6,228,41,6,0,3,false,9,3
+6,229,41,6,0,3,false,9,3
+6,230,41,6,0,3,false,9,3
+6,231,41,5,0,3,false,9,3
+6,232,41,5,0,3,false,9,3
+6,233,41,5,0,3,false,9,3
+6,234,41,5,0,3,false,9,3
+6,235,41,6,0,3,false,9,3
+6,236,41,5,0,3,false,9,3
+6,237,41,5,0,3,false,9,3
+6,238,729,6,0,3,true,27,1
+6,239,297,6,0,3,false,27,2
+6,240,297,5,0,3,false,27,2
+6,241,297,5,0,3,false,27,2
+6,242,297,7,0,3,false,27,2
+6,243,153,6,0,3,false,27,2
+6,244,153,6,0,3,false,27,2
+6,245,153,7,0,3,false,9,3
+6,246,153,7,0,3,false,9,3
+6,247,153,7,0,3,false,9,3
+6,248,153,6,0,3,false,9,3
+6,249,105,7,0,3,false,9,3
+6,250,105,7,0,3,false,9,3
+6,251,105,7,0,3,false,9,3
+6,252,105,6,0,3,false,9,3
+6,253,153,6,0,3,false,27,3
+6,254,105,6,0,3,false,27,3
+6,255,153,7,0,3,false,9,3
+6,256,153,6,0,3,false,9,3
+6,257,153,6,0,3,false,9,3
+6,258,105,7,0,3,false,9,3
+6,259,105,6,0,3,false,9,3
+6,260,105,6,0,3,false,9,3
+6,261,153,6,0,3,false,27,3
+6,262,105,6,0,3,false,27,3
+6,263,153,6,0,3,false,27,3
+6,264,105,6,0,3,false,27,3
+6,265,297,6,0,3,false,27,2
+6,266,153,5,0,3,false,27,2
+6,267,153,5,0,3,false,27,2
+6,268,105,5,0,3,false,27,3
+6,269,105,5,0,3,false,27,3
+6,270,297,5,0,3,false,27,2
+6,271,153,5,0,3,false,27,2
+6,272,153,4,0,3,false,27,2
+6,273,153,4,0,3,false,27,2
+6,274,297,7,0,3,false,27,2
+6,275,153,6,0,3,false,27,2
+6,276,153,6,0,3,false,9,3
+6,277,153,6,0,3,false,9,3
+6,278,153,7,0,3,false,9,3
+6,279,153,6,0,3,false,9,3
+6,280,105,6,0,3,false,9,3
+6,281,105,6,0,3,false,9,3
+6,282,105,7,0,3,false,9,3
+6,283,105,6,0,3,false,9,3
+6,284,153,6,0,3,false,27,3
+6,285,105,6,0,3,false,27,3
+6,286,297,5,0,3,false,27,2
+6,287,153,4,0,3,false,27,2
+6,288,153,4,0,3,false,27,2
+6,289,153,4,0,3,false,27,2
+6,290,105,8,0,3,false,9,3
+6,291,105,8,0,3,false,9,3
+6,292,105,9,0,3,false,9,3
+6,293,105,8,0,3,false,9,3
+6,294,105,8,0,3,false,9,3
+6,295,57,8,0,3,false,9,3
+6,296,57,8,0,3,false,9,3
+6,297,57,9,0,3,false,9,3
+6,298,57,8,0,3,false,9,3
+6,299,57,8,0,3,false,9,3
+6,300,73,9,0,3,false,9,3
+6,301,73,8,0,3,false,9,3
+6,302,73,8,0,3,false,9,3
+6,303,73,8,0,3,false,9,3
+6,304,73,8,0,3,false,9,3
+6,305,73,8,0,3,false,9,3
+6,306,73,8,0,3,false,9,3
+6,307,57,8,0,3,false,9,3
+6,308,57,8,0,3,false,9,3
+6,309,57,8,0,3,false,9,3
+6,310,57,8,0,3,false,9,3
+6,311,57,8,0,3,false,9,3
+6,312,57,8,0,3,false,9,3
+6,313,57,8,0,3,false,9,3
+6,314,57,8,0,3,false,9,3
+6,315,57,8,0,3,false,9,3
+6,316,57,8,0,3,false,9,3
+6,317,57,8,0,3,false,9,3
+6,318,57,8,0,3,false,9,3
+6,319,57,8,0,3,false,9,3
+6,320,57,8,0,3,false,9,3
+6,321,57,8,0,3,false,9,3
+6,322,57,8,0,3,false,9,3
+6,323,57,8,0,3,false,9,3
+6,324,57,8,0,3,false,9,3
+6,325,105,6,0,3,false,9,3
+6,326,105,6,0,3,false,9,3
+6,327,105,6,0,3,false,9,3
+6,328,105,6,0,3,false,9,3
+6,329,57,6,0,3,false,9,3
+6,330,57,6,0,3,false,9,3
+6,331,57,6,0,3,false,9,3
+6,332,57,6,0,3,false,9,3
+6,333,57,6,0,3,false,9,3
+6,334,57,6,0,3,false,9,3
+6,335,57,6,0,3,false,9,3
+6,336,57,6,0,3,false,9,3
+6,337,73,6,0,3,false,9,3
+6,338,73,6,0,3,false,9,3
+6,339,73,6,0,3,false,9,3
+6,340,73,5,0,3,false,9,3
+6,341,73,5,0,3,false,9,3
+6,342,73,5,0,3,false,9,3
+6,343,73,5,0,3,false,9,3
+6,344,105,5,0,3,false,9,3
+6,345,105,5,0,3,false,9,3
+6,346,105,6,0,3,false,9,3
+6,347,105,5,0,3,false,9,3
+6,348,57,5,0,3,false,9,3
+6,349,57,5,0,3,false,9,3
+6,350,57,6,0,3,false,9,3
+6,351,57,5,0,3,false,9,3
+6,352,73,6,0,3,false,9,3
+6,353,73,5,0,3,false,9,3
+6,354,73,5,0,3,false,9,3
+6,355,73,6,0,3,false,9,3
+6,356,73,5,0,3,false,9,3
+6,357,73,5,0,3,false,9,3
+6,358,73,5,0,3,false,9,3
+6,359,73,5,0,3,false,9,3
+6,360,73,5,0,3,false,9,3
+6,361,73,5,0,3,false,9,3
+6,362,73,5,0,3,false,9,3
+6,363,73,5,0,3,false,9,3
+6,364,73,6,0,3,false,9,3
+6,365,73,6,0,3,false,9,3
+6,366,73,6,0,3,false,9,3
+6,367,73,6,0,3,false,9,3
+6,368,73,6,0,3,false,9,3
+6,369,73,6,0,3,false,9,3
+6,370,73,5,0,3,false,9,3
+6,371,105,6,0,3,false,9,3
+6,372,105,5,0,3,false,9,3
+6,373,105,5,0,3,false,9,3
+6,374,57,6,0,3,false,9,3
+6,375,57,5,0,3,false,9,3
+6,376,57,5,0,3,false,9,3
+6,377,57,5,0,3,false,9,3
+6,378,73,6,0,3,false,9,3
+6,379,73,6,0,3,false,9,3
+6,380,73,6,0,3,false,9,3
+6,381,73,5,0,3,false,9,3
+6,382,73,5,0,3,false,9,3
+6,383,73,5,0,3,false,9,3
+6,384,73,5,0,3,false,9,3
+6,385,73,5,0,3,false,9,3
+6,386,73,5,0,3,false,9,3
+6,387,73,5,0,3,false,9,3
+6,388,57,4,18,3,false,27,3
+6,389,57,4,18,3,false,27,3
+6,390,57,4,18,3,false,27,3
+6,391,729,6,0,3,true,81,1
+6,392,297,5,0,3,false,81,2
+6,393,297,5,0,3,false,81,2
+6,394,105,6,0,3,false,9,4
+6,395,105,7,0,3,false,9,4
+6,396,105,6,0,3,false,9,4
+6,397,105,6,0,3,false,9,4
+6,398,57,6,0,3,false,9,4
+6,399,57,7,0,3,false,9,4
+6,400,57,6,0,3,false,9,4
+6,401,57,6,0,3,false,9,4
+6,402,57,6,0,3,false,9,4
+6,403,57,6,0,3,false,9,4
+6,404,57,6,0,3,false,9,4
+6,405,57,6,0,3,false,9,4
+6,406,57,6,0,3,false,9,4
+6,407,57,6,0,3,false,9,4
+6,408,57,6,0,3,false,9,4
+6,409,57,6,0,3,false,9,4
+6,410,57,6,0,3,false,9,4
+6,411,41,6,0,3,false,9,4
+6,412,41,6,0,3,false,9,4
+6,413,41,6,0,3,false,9,4
+6,414,41,6,0,3,false,9,4
+6,415,729,10,0,4,true,9,1
+6,416,297,11,0,4,false,9,2
+6,417,297,10,0,4,false,9,2
+6,418,297,9,0,4,false,9,2
+6,419,297,11,0,4,false,9,2
+6,420,297,9,0,4,false,9,2
+6,421,297,9,0,4,false,9,2
+6,422,249,9,0,4,false,9,2
+6,423,249,9,0,4,false,9,2
+6,424,249,9,0,4,false,9,2
+6,425,153,13,0,4,false,3,2
+6,426,153,10,0,4,false,9,2
+6,427,153,10,0,4,false,9,2
+6,428,153,10,0,4,false,9,2
+6,429,153,10,0,4,false,9,2
+6,430,153,8,0,4,false,9,2
+6,431,153,9,0,4,false,9,2
+6,432,153,8,0,4,false,9,2
+6,433,153,8,0,4,false,9,2
+6,434,153,8,0,4,false,9,2
+6,435,153,8,0,4,false,9,2
+6,436,153,8,0,4,false,9,2
+6,437,153,8,0,4,false,9,2
+6,438,153,8,0,4,false,9,2
+6,439,153,8,0,4,false,9,2
+6,440,105,12,0,4,false,3,2
+6,441,105,10,0,4,false,9,2
+6,442,105,10,0,4,false,9,2
+6,443,105,8,0,4,false,9,2
+6,444,105,8,0,4,false,9,2
+6,445,105,8,0,4,false,9,2
+6,446,105,8,0,4,false,9,2
+6,447,105,8,0,4,false,9,2
+6,448,105,8,0,4,false,9,2
+6,449,105,8,0,4,false,9,2
+6,450,105,8,0,4,false,9,2
+6,451,105,8,0,4,false,9,2
+6,452,105,8,0,4,false,9,2
+6,453,121,12,0,4,false,3,2
+6,454,121,10,0,4,false,9,2
+6,455,121,10,0,4,false,9,2
+6,456,121,10,0,4,false,9,2
+6,457,121,8,0,4,false,9,2
+6,458,121,8,0,4,false,9,2
+6,459,121,8,0,4,false,9,2
+6,460,121,8,0,4,false,9,2
+6,461,121,8,0,4,false,9,2
+6,462,121,8,0,4,false,9,2
+6,463,121,8,0,4,false,9,2
+6,464,121,8,0,4,false,9,2
+6,465,121,8,0,4,false,9,2
+6,466,121,8,0,4,false,9,2
+6,467,121,8,0,4,false,9,2
+6,468,121,8,0,4,false,9,2
+6,469,89,12,0,4,false,3,2
+6,470,89,8,0,4,false,9,2
+6,471,89,8,0,4,false,9,2
+6,472,89,8,0,4,false,9,2
+6,473,89,8,0,4,false,9,2
+6,474,89,8,0,4,false,9,2
+6,475,729,10,0,4,true,27,1
+6,476,297,9,0,4,false,27,2
+6,477,297,9,0,4,false,27,2
+6,478,249,9,0,4,false,27,2
+6,479,153,10,0,4,false,9,3
+6,480,153,10,0,4,false,9,3
+6,481,153,11,0,4,false,9,3
+6,482,153,10,0,4,false,9,3
+6,483,153,10,0,4,false,9,3
+6,484,105,10,0,4,false,9,3
+6,485,105,10,0,4,false,9,3
+6,486,105,11,0,4,false,9,3
+6,487,105,10,0,4,false,9,3
+6,488,105,10,0,4,false,9,3
+6,489,105,10,0,4,false,9,3
+6,490,105,10,0,4,false,9,3
+6,491,105,10,0,4,false,9,3
+6,492,105,10,0,4,false,9,3
+6,493,105,10,0,4,false,9,3
+6,494,105,10,0,4,false,9,3
+6,495,105,10,0,4,false,9,3
+6,496,105,10,0,4,false,9,3
+6,497,729,15,0,5,true,9,1
+6,498,297,16,0,5,false,3,2
+6,499,297,14,0,5,false,9,2
+6,500,297,14,0,5,false,9,2
+6,501,249,14,0,5,false,3,2
+6,502,249,14,0,5,false,9,2
+6,503,249,14,0,5,false,9,2
+6,504,729,21,0,6,true,3,1
+BASE SCAN END

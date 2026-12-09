@@ -1,0 +1,28 @@
+SetPrintFormattingStatus("*stdout*", false);;
+LoadPackage("geometry_cohomology_gap");;
+p := 3;;
+H2Dim := function(Q) local Mod,cs,cc; Mod:=GModuleByMats(List(Pcgs(Q),x->IdentityMat(1,GF(p))),GF(p)); cs:=TwoCocycles(Q,Mod); cc:=TwoCohomology(Q,Mod); if Length(cs)=0 then return 0; fi; return Dimension(VectorSpace(GF(p),List(cs,c->Image(cc.cohom,c)))); end;;
+Q := Image(IsomorphismPcGroup(SmallGroup(81,12)));;
+P := Pcgs(Q);; n := Length(P);;
+Mod := GModuleByMats(List(P,x->IdentityMat(1,GF(p))),GF(p));;
+cs := TwoCocycles(Q,Mod);; cc := TwoCohomology(Q,Mod);;
+imgs := List(cs,x->Image(cc.cohom,x));;
+Bo := Basis(VectorSpace(GF(p),imgs));; D := Length(Bo);;
+idx := List(Bo,b->Position(imgs,b));;
+powpos := List([1..n], i -> (i*i+i)/2);;
+Print("n ",n," D ",D," power positions ",powpos," cocycle length ",Length(cs[1]),"\n");
+seed := 1122334455;;
+nextrand := function() seed := (1103515245*seed+12345) mod 2147483648; return seed; end;;
+res := [];;
+for trial in [1..400] do
+  coeffs := List([1..D],j->nextrand() mod p);
+  if ForAll(coeffs,x->x=0) then coeffs[1]:=1; fi;
+  c := 0*cs[1];
+  for j in [1..D] do c := c + (coeffs[j]*One(GF(p)))*cs[idx[j]]; od;
+  ext := Extension(Q,Mod,c);
+  corr := H2Dim(ext)-D+1;
+  pz := ForAll(powpos, q -> IsZero(c[q]));
+  Add(res,[corr,pz]);
+od;
+Print("joint (corr, powerzero): ",Collected(res),"\n");
+QUIT;

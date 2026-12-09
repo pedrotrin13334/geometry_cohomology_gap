@@ -877,6 +877,80 @@ module on every fibre.
 Files: `results/searches/cloud_selection/README.md`,
 `cloud_tower_fast.g`, `module_dim3_order243.g`.
 
+#### Option A: cohomological capacity
+
+The capacity route asks for quotient groups with enough `H^2` that the
+splitting set becomes small at every level. A scan of all groups of
+order `3^4`, `3^5` and `3^6` gives the landscape of class number
+against `D = dim H^2(Q,F_3)`. Selected forced-free groups are
+
+    SmallGroup(81,12):   k=33,  D=7,  rank 3
+    SmallGroup(243,58):  k=35,  D=7,  rank 3
+    SmallGroup(243,37):  k=51,  D=9,  rank 3
+    SmallGroup(729,297): k=57,  D=9,  rank 3
+    SmallGroup(729,469): k=89,  D=12, rank 4
+    SmallGroup(729,425): k=153, D=13, rank 4
+
+The best rank-2 forced-free group is `SmallGroup(729,34)` with
+`k=41` and `D=5`.
+
+The C scanner `scan_splitting.c` enumerates all `p^D` cocycles and
+returns a spread of minimisers together with near-minimisers at
+excesses `e = 1, 2, ...`. It was validated against
+`ConjugacyLiftProfile` on the order-729 level: minimum 0, 486
+minimisers, same minimising cocycle.
+
+The Fisher tower from `SmallGroup(81,12)` is the best long-run tower
+so far. Its class numbers at `s = 4..19` are
+
+    33, 35, 41, 43, 97, 291, 313, 603, 657, 963, 1209, 1227,
+    1377, 1395, 3465, 4779.
+
+The density declines from `0.492` at `s=10` to `0.388` at `s=17`,
+then returns to `0.412` and `0.405` after a strong split. The capacity
+stays between 5 and 8, with repeated `S=8` lifts at `s=14` and `s=16`.
+
+The fixed capacity-guided run from `SmallGroup(729,469)` has class
+numbers `89, 91, 97, 131, 329, 987, 1041, 1203, 1209, 2139, 6417` at
+`s = 6..16`, with `D = 12, 11, 10, 9, 8, 10, 9, 9, 8, 7, 11` and a
+near-perfect lift `S=2` at `s=13`. The lift is followed by a collapse:
+`S=464` at `s=14` and an all-split `S=2138` at `s=15`. By `s=16` this
+tower has `k=6417`, against `1377` for the base-81,12 Fisher tower.
+
+Maximising child `H^2` alone is not reliable. On base 81,12 it chose
+high-capacity children that later split heavily (`S=624` at `s=12` and
+`S=2000` at `s=14`) and reached `k=2649` at `s=14` against `1209` for
+the Fisher tower. The Fisher overlap is the better tie-break. In the
+spectral sequence the capacity obeys `D(E) = D(Q) - 1 + c`, with
+correction `c=0` in the good phase and positive after an all-split
+level, so the capacity erodes and recharges in cycles.
+
+The capacity has an exact spectral-sequence formula. For a central
+extension by `C_p`,
+
+    dim H^2(E) = D(Q) - 1 + dim ker(alpha cup -) + e,
+
+with `e` in `{0,1}` and the cup product taken from `H^1(Q)` to
+`H^3(Q)`. The correction is the sum of commutator capacity (the kernel)
+and power capacity (`e`). On `C_3^2` the alternating classes have
+correction 2 and the power classes 1. On `SmallGroup(81,12)` every
+sampled maximal-correction cocycle has vanishing power coordinates.
+The joint `(S,c)` distribution on 81,12 over 400 samples is
+`(0,0):225`, `(0,1):10`, `(8,0):154`, `(8,1):2`, `(8,3):2`,
+`(32,1):7`. The capacity-floor selection held `D=7` at levels 4 and 5
+and then eroded at level 6 even with excess `e <= 2` allowed. The full
+floor run follows the max-D capacity path exactly, with class numbers
+`1971, 2649, 6651` at `s=13,14,15`, against `963, 1209, 1227` for the
+Fisher tower. Maintaining the floor does not rescue the path. A
+universal split-capacity trade-off is false, because the Heisenberg
+extension of `C_3^2` has `S=0` and maximal correction `c=2`. A
+negative proof of subexponential growth must therefore use the tower
+structure, or a lower bound on the density of positive-correction
+cocycles along every path.
+
+Files: `results/searches/cloud_selection/base_scan.g`,
+`scan_splitting.c`, `cloud_tower_capacity.g`, `cloud_tower_floor.g`.
+
 #### Design obstructions
 
 Two structural facts constrain any construction.

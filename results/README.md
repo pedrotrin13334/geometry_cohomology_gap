@@ -71,10 +71,14 @@
   `k(E) = k(Q) + (p-1)(1+|S|)`, the parametrized cloud, the Fisher mass
   identity `1-BC =` the element mass of the splitting set, the linear
   cocycle scan, and a custom tower from the Gupta-Sidki level-2
-  quotient to order `3^17`. The optimal tower is exponential with
-  per-level factor about `1.45` and splitting fraction near `0.22`.
-  Module lifts of dimension 2 and 3 are worse. All scripts and outputs
-  are included.
+  quotient. It also contains the option A capacity construction: a scan
+  of all groups of order `3^4` to `3^6` for the landscape of `k` against
+  `D = dim H^2(Q,F_3)`, a C scanner for high-dimensional cohomology, and
+  capacity-guided towers. The best tower starts at `SmallGroup(81,12)`
+  with `k=33`, `D=7`, rank 3, and reaches density `0.388` at order
+  `3^17`, against `0.453` for the Gupta-Sidki path. Maximising child
+  `H^2` alone is less reliable than the Fisher tie-break. Module lifts
+  of dimension 2 and 3 are worse. All scripts and outputs are included.
 - `benchmarks.csv`: wall time, CPU time, and peak RSS for the large
   calculations.
 - `raw/`: raw GAP outputs. The level-6 spectrum took about 111 seconds and
