@@ -877,6 +877,35 @@ The two-level conservation is the first obstruction. At k = 41 it
 forces 56 units of Wasserstein budget over two levels, hence k = 97 at
 the next level.
 
+### r-step growth along the best path
+
+`rstep_growth.py` computes the ratio k(s+r)/k(s) for every window of r
+consecutive levels of the base-12 Fisher tower, and the implied density
+log(ratio)/(r log p). The result:
+
+| r | windows | min density | mean density | max density | min ratio | max ratio |
+|---|---------|-------------|--------------|-------------|-----------|-----------|
+| 1 | 15 | 0.0118 | 0.3019 | 1.0000 | 1.0131 | 3.0000 |
+| 2 | 14 | 0.0584 | 0.3111 | 0.8702 | 1.1369 | 6.7674 |
+| 4 | 12 | 0.0843 | 0.3141 | 0.6009 | 1.4486 | 14.0233 |
+| 6 | 10 | 0.1272 | 0.3114 | 0.4716 | 2.3134 | 22.3953 |
+| 8 | 8 | 0.1783 | 0.3091 | 0.3850 | 4.7938 | 29.4878 |
+| 11 | 5 | 0.2919 | 0.3161 | 0.3632 | 34.0244 | 80.5814 |
+
+The mean density is stable at 0.31 for every window length. The minimum
+density over windows of length r increases with r, from 0.012 at r = 1
+to 0.29 at r = 11, and the minimum growth factor from 1.013 to 34. The
+sawtooth is bounded in a precise sense. A single level can be almost
+flat, but no long window is. Along this path k_s is asymptotic to
+k_0 |G_s|^0.30.
+
+The first two-level block ratio is 1.242, exactly the minimum two-level
+growth ratio in the order-81 landscape. The global two-level optimum at
+the base is realized by the greedy tower. This is the achieved growth
+along the best path, not a lower bound over all paths. The landscape
+scan supplies the global two-level minimum at order 81. The r-step
+global minimum is not computed.
+
 ### Kernel lift
 
 The square-root map Phi(P) = sqrt(P) sends clouds into the unit sphere
@@ -1050,6 +1079,19 @@ The two endpoints are not new states. They are exactly the base
 group's S0=32 and S0=8 endpoints. Cloud states recur across different
 groups, which supports a small universal state set for the automaton.
 
+The law is not universal at the next order. `SmallGroup(243,2)` has a
+minimum tie between (2,32) with 162 codes and (26,8) with 72 codes,
+both with sum 34. `endpoint_probe.g` enumerates all optimal
+second-level lifts for all 242 codes of the group. The (2,32) profile
+is endpoint-unique, 0 of 162 codes have multiple endpoints. In the
+(26,8) profile, 8 of the 72 codes have two distinct endpoints, and 64
+land on the common cloud. The (98,8) profile, with sum 106, is
+endpoint-unique on its 8 codes. Endpoint uniqueness within a state
+therefore fails at order 243. A weaker statement survives. The tied
+profiles share a common endpoint, reached by all 162 codes of (2,32)
+and 64 of the 72 codes of (26,8). The full order-243 scan will show
+whether common sharing holds at every tie at that order.
+
 The other 12 groups have a unique two-level minimum, so the law has no
 tie to act on there. At several of those groups the budgets vary
 within the optimal profile, so the budget constancy is not automatic.
@@ -1059,15 +1101,17 @@ geometric budget sums. This is the shared-endpoint law, and it is the
 mechanism behind the sawtooth. Retiming the split between the two
 levels does not change the endpoint or its transport budget.
 
-The scan also gives a base-selection criterion. The two-level growth
-ratio k(F)/k is the final class number divided by the current one at
-the two-level optimum. Across the 14 groups it ranges from 1.242 at
-`SmallGroup(81,12)` to 9.000 at the elementary abelian group. The base
-group has the smallest ratio in the whole order-81 landscape. The next
-smallest is 1.296 at the abelian groups 2, 5 and 11, which start with
-k = 81. The criterion agrees with the long-run towers, where
-`SmallGroup(81,12)` is the best base. A base search can therefore rank
-candidates by their two-step growth ratio before running any tower.
+The scan also gives a local diagnostic. The two-level growth ratio
+k(F)/k ranges from 1.242 at `SmallGroup(81,12)` to 9.000 at the
+elementary abelian group. The base group has the smallest ratio in the
+order-81 landscape. The order-243 landscape has groups with slightly
+smaller ratios, 1.229 at `SmallGroup(243,3)` and `SmallGroup(243,4)`.
+The local ratio is not a sufficient base-selection criterion. A tower
+from `SmallGroup(243,3)` reaches k = 2331 at order 3^15 against 1227
+for the base-12 tower, and k = 3987 at 3^17 against 1395. The run was
+stopped after s = 17 once the comparison was conclusive. The absolute
+class number and the subsequent path dominate. The ratio is a one-step
+diagnostic, not a ranking of long-run bases.
 
 ## Conclusion
 
@@ -1130,6 +1174,8 @@ Towers:
 
     gap -q cloud_tower.g > tower_slow_greedy.out
     gap -q cloud_tower_fast.g > tower_fast_fisher_rank.out
+    gap -q cloud_tower_base12.g > tower_base12_fisher.out
+    gap -q cloud_tower_base243_3.g > tower_base243_3.out
     gap -q cloud_tower_capacity.g > tower_capacity_297_fixed.out
     gap -q cloud_tower_capacity469.g > tower_capacity_469_fixed.out
     gap -q cloud_tower_capacity12.g > tower_capacity_12_maxD.out
@@ -1162,6 +1208,10 @@ Transport, kernel and cloud states:
     gap -q cloud_tower_transport_mass.g > tower_transport_mass.out
     gap -q tie_scan.g > tie_scan.out
     python3 tie_analysis.py tie_scan.out
+    gap -q tie_scan243.g > tie_scan243.out
+    python3 tie_analysis.py tie_scan243.out 243
+    gap -q endpoint_probe.g > endpoint_probe.out
+    python3 rstep_growth.py
     python3 cloud_automaton.py candidate_clouds.out 729 "27:648, 81:72, 729:9"
     python3 cloud_automaton.py candidate_clouds_base.out 81 "27:72, 81:9"
 
@@ -1202,11 +1252,14 @@ Data map:
 - `validate_*.g`: the method validations.
 - `zero_probe*.g`, `full_tradeoff_Q2.g`: the forced-jump and trade-off
   probes.
-- `candidate_clouds*.g`, `invariant_probe.g`: the full per-cocycle
-  cloud and two-level profiles at the critical group and at the base,
-  and the group invariant probe.
-- `tie_scan.g`, `tie_analysis.py`: the exhaustive two-level trade-off
-  over all groups of order 81 and the shared-endpoint test.
+- `candidate_clouds*.g`, `invariant_probe.g`, `endpoint_probe.g`: the
+  full per-cocycle cloud and two-level profiles at the critical group,
+  at the base, and the all-minimizers endpoint probe at
+  `SmallGroup(243,2)`.
+- `tie_scan.g`, `tie_scan243.g`, `tie_analysis.py`: the exhaustive
+  two-level trade-offs over the groups of order 81 and of order 243
+  with D <= 7, and the shared-endpoint test.
+- `rstep_growth.py`: the r-step growth windows along the best path.
 - `cloud_automaton.py`: the first transition tables of the cloud
   automaton.
 - `cloud_transport.py`, `cloud_stats.py`, `cloud_stats_norm.py`,

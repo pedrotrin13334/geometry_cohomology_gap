@@ -29,19 +29,21 @@ def parse(path):
         rows.append(d)
     return rows
 
-def load_scan():
+def load_scan(porder=81):
+    exp = {81: '4', 243: '5', 729: '6', 2187: '7'}.get(porder, '4')
     meta = {}
     try:
         for line in open('base_scan.csv'):
             f = line.strip().split(',')
-            if len(f) == 9 and f[0] == '4':
+            if len(f) == 9 and f[0] == exp:
                 meta[int(f[1])] = (int(f[2]), int(f[3]))
     except FileNotFoundError:
         pass
     return meta
 
-def main(path):
-    meta = load_scan()
+def main(path, porder=81):
+    meta = load_scan(porder)
+    corder = 3 * porder
     rows = parse(path)
     by = collections.defaultdict(list)
     for r in rows:
@@ -67,7 +69,7 @@ def main(path):
         all_final = set().union(*finals.values()) if len(opt) > 1 else set()
         n_shared = len(all_final)
         # total moved mass including both identity classes
-        mass = {k: {r['M0'] / 81 + r['M1'] / 243 for r in prof[k]} for k in opt}
+        mass = {k: {r['M0'] / porder + r['M1'] / corder for r in prof[k]} for k in opt}
         c1sum = {k: {r['C10'] + r['C11'] for r in prof[k]} for k in opt}
         all_mass = set().union(*mass.values())
         all_c1 = set().union(*c1sum.values())
@@ -90,4 +92,5 @@ def main(path):
     print(f"of those, shared final cloud: {shared}")
 
 if __name__ == "__main__":
-    main(sys.argv[1] if len(sys.argv) > 1 else "tie_scan.out")
+    main(sys.argv[1] if len(sys.argv) > 1 else "tie_scan.out",
+         int(sys.argv[2]) if len(sys.argv) > 2 else 81)

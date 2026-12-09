@@ -1074,8 +1074,18 @@ A path is parametrized by its split counts `a_s = 1+|S_s|`, with
 lifts of all full towers, the empirical envelope is `A = 25.8` at
 `theta = 0.6`, `4.64` at `0.8`, `2.15` at `0.9` and `1.0` at `1.0`. The
 per-path log-log slopes are `0.90` to `1.36`, so every computed path is
-in the linear transport regime. The best path has mean `a/k = 0.245`
-and density `0.406`. No computed path has `theta < 1`.
+in the linear transport regime. The best path has mean `a/k = 0.245`.
+Its final running density is `0.406`, and the asymptotic growth slope
+fitted from the base is `0.30`. No computed path has `theta < 1`.
+
+The r-step growth along the same path is in `rstep_growth.py`. For a
+window of `r` levels the minimum density over all windows increases
+from `0.012` at `r = 1` to `0.29` at `r = 11`, and the minimum growth
+factor from `1.013` to `34`. The mean density is stable at `0.31` for
+every window length. A single level can be almost flat, but no long
+window is. The first two-level block ratio is `1.242`, exactly the
+minimum two-level growth ratio in the order-81 landscape, so the greedy
+tower realizes the global two-level optimum at the base.
 
 Two transport selection policies were added to the fast tower. Mode 4
 minimizes the variance load `K_1` among the class-minimal lifts, mode 5
@@ -1155,12 +1165,29 @@ several no-tie groups the budgets vary within the profile, so the
 budget constancy is not automatic. The shared-endpoint law holds at
 every minimum tie in the landscape.
 
-The scan also gives a base-selection criterion. The two-level growth
-ratio `k(F)/k` ranges from `1.242` at `SmallGroup(81,12)` to `9.000` at
-the elementary abelian group. The base group has the smallest ratio in
-the order-81 landscape. The next smallest is `1.296` at the abelian
-groups 2, 5 and 11. The ranking agrees with the long-run towers, where
-`SmallGroup(81,12)` is the best base.
+The scan also gives a local diagnostic. The two-level growth ratio
+`k(F)/k` ranges from `1.242` at `SmallGroup(81,12)` to `9.000` at the
+elementary abelian group. The order-243 landscape has groups with
+slightly smaller ratios, `1.229` at `SmallGroup(243,3)` and
+`SmallGroup(243,4)`. The local ratio is not a sufficient base-selection
+criterion. A tower from `SmallGroup(243,3)` reaches `k = 2331` at order
+`3^15` against `1227` for the base-12 tower, and `k = 3987` at `3^17`
+against `1395`. The run was stopped after `s = 17` once the comparison
+was conclusive. The absolute class number and the subsequent path
+dominate.
+
+The strong endpoint law fails at order 243. In the partial scan,
+`SmallGroup(243,2)` ties `(2,32)` with 162 codes against `(26,8)` with
+72 codes at sum `34`. `endpoint_probe.g` enumerates all optimal
+second-level lifts for all 242 codes of the group. The `(2,32)` profile
+is endpoint-unique, 0 of 162 codes have multiple endpoints. In the
+`(26,8)` profile, 8 of 72 codes have two distinct endpoints, and 64
+land on the common cloud. The `(98,8)` profile is endpoint-unique on
+its 8 codes. Endpoint uniqueness within a state therefore fails at
+order 243. A weaker common-endpoint statement survives: the tied
+profiles share the cloud reached by all 162 codes of `(2,32)` and 64
+of the 72 codes of `(26,8)`. The full order-243 scan will decide
+whether common sharing holds at every tie at that order.
 
 A reproduction guide, with commands for the scanner, the validations,
 the landscape, every tower and every probe, is in
