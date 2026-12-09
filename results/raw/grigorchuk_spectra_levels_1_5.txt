@@ -1,0 +1,43 @@
+#I  autpgrp package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  alnuth package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  crisp package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  ctbllib package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  factint package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  irredsol package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  laguna package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  packagemanager package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  polenta package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  resclasses package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  sophus package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  tomlib package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+n=1 order=2 classes=2 time_ms=0
+  spectrum=[ [ [ 2, 1 ], 2 ] ]
+n=2 order=8 classes=5 time_ms=1
+  spectrum=[ [ [ 4, 2 ], 3 ], [ [ 8, 1 ], 2 ] ]
+n=3 order=128 classes=20 time_ms=1
+  spectrum=[ [ [ 8, 16 ], 3 ], [ [ 16, 8 ], 5 ], [ [ 32, 4 ], 9 ], 
+  [ [ 64, 2 ], 1 ], [ [ 128, 1 ], 2 ] ]
+n=4 order=4096 classes=61 time_ms=42
+  spectrum=[ [ [ 16, 256 ], 7 ], [ [ 32, 128 ], 6 ], [ [ 64, 64 ], 12 ], 
+  [ [ 128, 32 ], 19 ], [ [ 256, 16 ], 7 ], [ [ 512, 8 ], 4 ], 
+  [ [ 1024, 4 ], 3 ], [ [ 2048, 2 ], 1 ], [ [ 4096, 1 ], 2 ] ]
+n=5 order=4194304 classes=619 time_ms=563
+  spectrum=[ [ [ 32, 131072 ], 10 ], [ [ 64, 65536 ], 10 ], 
+  [ [ 128, 32768 ], 21 ], [ [ 256, 16384 ], 22 ], [ [ 512, 8192 ], 49 ], 
+  [ [ 1024, 4096 ], 107 ], [ [ 2048, 2048 ], 105 ], [ [ 4096, 1024 ], 70 ], 
+  [ [ 8192, 512 ], 68 ], [ [ 16384, 256 ], 41 ], [ [ 32768, 128 ], 38 ], 
+  [ [ 65536, 64 ], 35 ], [ [ 131072, 32 ], 17 ], [ [ 262144, 16 ], 14 ], 
+  [ [ 524288, 8 ], 6 ], [ [ 1048576, 4 ], 3 ], [ [ 2097152, 2 ], 1 ], 
+  [ [ 4194304, 1 ], 2 ] ]

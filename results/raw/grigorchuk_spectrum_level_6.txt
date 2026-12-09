@@ -1,0 +1,46 @@
+#I  autpgrp package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  alnuth package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  crisp package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  ctbllib package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  factint package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  irredsol package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  laguna package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  packagemanager package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  polenta package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  resclasses package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  sophus package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  tomlib package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+order=4398046511104
+classes=61216 time_ms=111016
+spectrum_length=37
+spectrum=[ [ [ 64, 68719476736 ], 8 ], [ [ 128, 34359738368 ], 16 ], 
+  [ [ 256, 17179869184 ], 22 ], [ [ 512, 8589934592 ], 56 ], 
+  [ [ 1024, 4294967296 ], 154 ], [ [ 2048, 2147483648 ], 137 ], 
+  [ [ 4096, 1073741824 ], 372 ], [ [ 8192, 536870912 ], 334 ], 
+  [ [ 16384, 268435456 ], 884 ], [ [ 32768, 134217728 ], 1848 ], 
+  [ [ 65536, 67108864 ], 1798 ], [ [ 131072, 33554432 ], 3946 ], 
+  [ [ 262144, 16777216 ], 5066 ], [ [ 524288, 8388608 ], 5548 ], 
+  [ [ 1048576, 4194304 ], 4208 ], [ [ 2097152, 2097152 ], 3831 ], 
+  [ [ 4194304, 1048576 ], 4598 ], [ [ 8388608, 524288 ], 5129 ], 
+  [ [ 16777216, 262144 ], 4435 ], [ [ 33554432, 131072 ], 3730 ], 
+  [ [ 67108864, 65536 ], 3452 ], [ [ 134217728, 32768 ], 2821 ], 
+  [ [ 268435456, 16384 ], 2475 ], [ [ 536870912, 8192 ], 2129 ], 
+  [ [ 1073741824, 4096 ], 1620 ], [ [ 2147483648, 2048 ], 1049 ], 
+  [ [ 4294967296, 1024 ], 660 ], [ [ 8589934592, 512 ], 386 ], 
+  [ [ 17179869184, 256 ], 235 ], [ [ 34359738368, 128 ], 130 ], 
+  [ [ 68719476736, 64 ], 72 ], [ [ 137438953472, 32 ], 37 ], 
+  [ [ 274877906944, 16 ], 18 ], [ [ 549755813888, 8 ], 6 ], 
+  [ [ 1099511627776, 4 ], 3 ], [ [ 2199023255552, 2 ], 1 ], 
+  [ [ 4398046511104, 1 ], 2 ] ]

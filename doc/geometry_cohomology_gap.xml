@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Book>
+  <Title>geometry_cohomology_gap</Title>
+  <Chapter>
+    <Heading>Centralizer cohomology computations</Heading>
+    <Section>
+      <Heading>Functions</Heading>
+      <#Include Label="CentralizerSpectrum">
+      <#Include Label="CloudDistanceMatrix">
+      <#Include Label="ExtensionProfile">
+      <#Include Label="SelfSimilarLevelQuotient">
+      <#Include Label="GrigorchukLevel">
+      <#Include Label="GrigorchukSpectrum">
+      <#Include Label="OrbitalRank">
+      <#Include Label="ColoredBettiNumbers">
+    </Section>
+  </Chapter>
+</Book>

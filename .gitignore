@@ -1,0 +1,10 @@
+*.o
+*.so
+*.dll
+*.dylib
+*.lo
+doc/manual.pdf
+doc/manual.six
+doc/chap*.html
+doc/*.aux
+doc/*.log
