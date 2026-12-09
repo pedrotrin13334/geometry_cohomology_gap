@@ -1,0 +1,16 @@
+group,level,order,classes,distinctCentralizerSizes,cpu_ms
+Basilica,1,2,2,1,0
+Basilica,2,8,5,2,0
+Basilica,3,64,13,4,1
+Basilica,4,4096,64,9,49
+GuptaSidki,1,3,3,1,0
+GuptaSidki,2,27,11,2,0
+GuptaSidki,3,2187,59,5,19
+GuptaSidki,4,1162261467,18091,14,7934
+FabrykowskiGupta,1,3,3,1,1
+FabrykowskiGupta,2,81,17,3,1
+FabrykowskiGupta,3,59049,169,8,65
+FabrykowskiGupta,4,22876792454961,585265,25,364246
+Hanoi3,1,6,3,3,0
+Hanoi3,2,648,14,8,13
+Hanoi3,3,816293376,427,77,150

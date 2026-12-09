@@ -1,0 +1,124 @@
+# Literature survey: finite-level problems and constraints
+
+Distilled from a survey of problem lists, surveys, and recent papers. Every
+entry records what is open, what the package could compute, and a confidence
+label. Bibliographic details marked "verify" have not yet been checked
+against the publisher record.
+
+## 1. Hereditary conjugacy separability of Gupta-Sidki groups
+
+- Question: are the Gupta-Sidki p-groups GS(p) hereditarily conjugacy
+  separable, and hence p-hereditarily conjugacy separable? More generally,
+  is this automatic for contracting regular branch groups with the
+  congruence subgroup property?
+- Source: Bishop, Ferov, Pengitore, arXiv:2409.06200, accepted in Groups,
+  Geometry, and Dynamics. The question is stated after Theorem 5.15.
+- Known: ordinary conjugacy separability of GS(p) for odd p and of the
+  Grigorchuk group is due to Wilson and Zalesskii, Arch. Math. 68 (1997),
+  441-449.
+- Finite object: level quotients GS(3)_n, their finite-index subgroups, and
+  conjugacy classes of pairs in those subgroups. The package computes the
+  conjugacy data at level 4 (order 3^19, 18,091 classes).
+- Why not cohomolo: the question is conjugacy separation, not module
+  cohomology.
+- Fit: indirect. Testing quotients of subgroups needs machinery beyond the
+  current package.
+- Confidence: question verified. The computational route is inferred.
+
+## 2. Commutator width 2 of the Grigorchuk group
+
+- Question: does the first Grigorchuk group have commutator width 2?
+- Source: Fink, Internat. J. Algebra Comput. 24 (2014), 1213-1231,
+  Question 4, DOI 10.1142/S0218196714500544 (verify).
+- Known: finite commutator width holds. Fink proves bounded conjugacy width.
+  A counterexample must have word length at least 17.
+- Finite object: level quotients G_n. The commutator set is a union of
+  conjugacy classes, so centralizer and class data enter. A quotient of width
+  greater than 2 disproves the question.
+- Why not cohomolo: commutator width is not a cohomology computation.
+- Fit: medium. Needs a class-product implementation.
+- Confidence: question verified. The finite-level route is inferred.
+
+## 3. Twisted conjugacy separability of the Grigorchuk group
+
+- Question: is the Grigorchuk group twisted conjugacy separable with respect
+  to all automorphisms? Are the twisted classes closed?
+- Source: D'Angeli, Rodaro, arXiv:2611.14127, Question 9.3 (verify).
+- Known: ordinary conjugacy separability is known. The Reidemeister number
+  is infinite for every automorphism of a saturated weakly branch group
+  (Fel'shtyn, Leonov, Troitsky, Geom. Dedicata 134 (2008), 61-73).
+- Finite object: Reidemeister numbers R_n(alpha) of the induced automorphisms
+  on G_n, and twisted centralizers as stabilizers.
+- Why not cohomolo: twisted conjugacy is non-abelian H^1 of a cyclic group.
+- Fit: medium-high. Needs a twisted orbit implementation.
+- Confidence: question verified. The mapping is inferred.
+
+## 4. Conjugacy class growth in pro-p groups
+
+- Question: is there a pro-p group whose number of conjugacy classes in its
+  finite quotients grows non-exponentially?
+- Source: Jaikin-Zapirain, J. London Math. Soc. 68 (2003), 699-711,
+  DOI 10.1112/S002461070300454X (verify).
+- Known: linear growth is impossible, and many known pro-p groups have
+  exponential growth. No example with polynomial or intermediate growth is
+  known.
+- Finite object: class numbers k(G_n) of the level quotients, read from the
+  centralizer spectrum. The package reaches orders 2^42 and 3^29.
+- Why not cohomolo: class growth is a conjugacy invariant.
+- Fit: high for new data. The cube-root conjecture is a quantitative
+  refinement for binary branch groups.
+- Confidence: question verified. The conjecture is empirical.
+
+## 5. Lamplighter R-infinity residual cases
+
+- Question: determine R-infinity for the residual cases of A wr Z^k, in
+  particular finite abelian A with k >= 2 and arbitrary finite non-abelian A.
+- Source: Troitsky, arXiv:2208.13018, Math. Notes 113 (2023), 605-609
+  (verify).
+- Finite object: twisted orbit counts on A wr (Z/m)^k.
+- Fit: low with current code. Needs twisted orbit counting.
+- Confidence: question verified. The route is inferred.
+
+## 6. Hanoi double coset separability
+
+- Question: are the Hanoi towers groups H^(k), k >= 4, double coset
+  separable? Describe the closure of PQ for H^(3).
+- Source: D'Angeli, Rodaro, arXiv:2611.14127, Questions 9.1 and 9.2
+  (verify).
+- Known: the Grigorchuk group and the Gupta-Sidki 3-group are not double
+  coset separable.
+- Finite object: level quotients H^(k)_n and images of the subgroups P, Q.
+- Fit: medium. Needs a double coset closure test.
+- Confidence: question verified. The route is inferred.
+
+## 7. Hanoi non-abelian level extensions
+
+- Question: classify the level extensions
+  `1 -> K_{n-1,n} -> H_n -> H_{n-1} -> 1` of H^(3), and determine the
+  non-abelian H^2 classes and twist pairs.
+- Source: no explicit problem in the literature. Background: Grigorchuk and
+  Sunic, Groups St Andrews 2005, LMS Lecture Note Ser. 339 (2007), 36-95.
+- Computed: level 2 has |H_2|=648, kernel order 108, I_alpha=4.1699,
+  I_alpha_out=2.58496, and the extension splits.
+- Fit: high for the twist pair. The exact profile is out of reach because
+  there are 108^5 = 14,693,280,768 sections, and the extension is split, so
+  the cocycle defect is zero without enumeration.
+- Confidence: structural claim inferred.
+
+## 8. Fabrykowski-Gupta computational conjectures
+
+- Question: commutator width 2 and infinite Schur multiplier for the
+  generalized Fabrykowski-Gupta groups.
+- Source: Hartung, LMS J. Comput. Math. 13 (2010), 260-271 (verify).
+- Fit: weak. The finite Schur multipliers are abelian and already accessible
+  to HAP or GAP.
+- Confidence: verified conjecture. Weak fit for a non-abelian package.
+
+## Dead ends
+
+- Amenability questions are not finite-level.
+- Conjugacy separability of the Grigorchuk group and GS(p) is solved.
+- Schur multipliers of the Grigorchuk level quotients are known:
+  H_2(G_n,Z) is (C_2)^(2n-2) (Benli, arXiv:1011.3880).
+- Growth degree and finite presentability are not centralizer questions.
+- Non-amenability of H^(k), k >= 4, cannot be certified by finite quotients.

@@ -29,6 +29,12 @@ if OrbitalRank(C4,[1..4]) <> 4 then
     Error("OrbitalRank(C4) failed");
 fi;
 
+lp := ConjugacyLiftProfile(G,N);;
+if lp.classCount <> Length(ConjugacyClasses(G))
+   or lp.quotientClassCount <> Length(ConjugacyClasses(FactorGroup(G,N))) then
+    Error("ConjugacyLiftProfile(D8,C2xC2) failed");
+fi;
+
 if IsBound(_SectionProfileC) then
     sp := SectionProfileC(G,N);;
     if sp.minDistinct <> r.minDistinct

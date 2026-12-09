@@ -271,3 +271,23 @@ DeclareGlobalFunction( "SectionProfileC" );
 ##  </#GAPDoc>
 ##
 DeclareGlobalFunction( "GibbsBarcodeC" );
+
+#############################################################################
+##
+##  <#GAPDoc Label="ConjugacyLiftProfile">
+##  <ManSection>
+##  <Func Name="ConjugacyLiftProfile" Arg="E, N"/>
+##  <Returns>the number of conjugacy classes of <A>E</A> over each class of
+##  the quotient, computed by the extension recursion.</Returns>
+##  <Description>
+##  For the extension <M>1 \to N \to E \to Q \to 1</M>, the classes of
+##  <M>E</M> over a class <M>C</M> of <M>Q</M> with representative
+##  <M>q</M> are the orbits of <M>\pi^{-1}(C_Q(q))</M> on the fiber
+##  <M>\pi^{-1}(q)</M>. The function counts these orbits directly and
+##  returns the list of counts together with their sum. It does not call
+##  <C>ConjugacyClasses</C> on <A>E</A>.
+##  </Description>
+##  </ManSection>
+##  </#GAPDoc>
+##
+DeclareGlobalFunction( "ConjugacyLiftProfile" );

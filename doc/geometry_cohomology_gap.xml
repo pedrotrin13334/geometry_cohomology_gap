@@ -17,6 +17,7 @@
       <#Include Label="OrbitalComplex">
       <#Include Label="ColoredSchreierBarcode">
       <#Include Label="ResidualLoss">
+      <#Include Label="ConjugacyLiftProfile">
       <#Include Label="SectionProfileC">
       <#Include Label="GibbsBarcodeC">
     </Section>

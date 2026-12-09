@@ -1,0 +1,352 @@
+# Computational logbook
+
+Chronological record of the computations and the interpretation of each result.
+All times are measured on the same machine with GAP 4.16.0 and FR 2.4.13.
+
+## 2026-12-08
+
+### Package and kernels
+
+- Pure GAP core completed: `CentralizerSpectrum`, `CloudDistanceMatrix`,
+  `ExtensionProfile`, `TwistPair`, `OrbitalComplex`, `ColoredBettiNumbers`,
+  `ColoredSchreierBarcode`, `ResidualLoss`, and the FR level functions.
+- Kernel `src/section_profile.c` (`SectionProfileC`) streams normalized
+  sections. Validated against `ExtensionProfile` on D8/C4, Q8/C4, D8xC4/D8,
+  and Grigorchuk level 2. A full level-3 profile over `268435456` sections
+  takes `77.72` s CPU and `79.12` s wall.
+- Kernel `src/gibbs_barcode.c` (`GibbsBarcodeC`) computes the Gibbs state by
+  scaling and squaring with sparse Horner steps. Validated against
+  `ColoredSchreierBarcode` on C4, disconnected graphs, random 6-point
+  actions, and Grigorchuk levels 2-4. Level-10 barcode (`1024` vertices)
+  takes `136` ms CPU.
+- `ConjugacyLiftProfile(E,N)` implements the class-count recursion
+  `k(E) = sum over classes of Q of the number of orbits of
+  pi^{-1}(C_Q(q)) on the fiber`. It does not call `ConjugacyClasses(E)`.
+  Validated on D8/C4, Q8/C4, and Grigorchuk levels 2-5. Level 5 reproduces
+  `k(G_5)=619` from `61` quotient classes with fibers of size `1024` in
+  `1138` ms CPU.
+
+### Centralizer spectra
+
+Grigorchuk group, levels 1-6. Columns: `|G_n|`, class number `k`, number of
+distinct centralizer sizes.
+
+| n | order | k | sizes |
+|---|-------|---|-------|
+| 1 | 2 | 2 | 1 |
+| 2 | 8 | 5 | 2 |
+| 3 | 128 | 20 | 5 |
+| 4 | 4096 | 61 | 9 |
+| 5 | 4194304 | 619 | 17 |
+| 6 | 2^42 | 61216 | 37 |
+
+Other groups:
+
+| group | n | order | k | sizes | CPU |
+|-------|---|-------|---|-------|-----|
+| Basilica | 4 | 4096 | 64 | 9 | 49 ms |
+| Basilica | 5 | 8388608 | 776 | 19 | 837 ms |
+| Gupta-Sidki | 4 | 1162261467 | 18091 | 14 | 7.9 s |
+| Fabrykowski-Gupta | 4 | 3^29 | 585265 | 25 | 364 s |
+| Hanoi H^(3) | 3 | 816293376 | 427 | 77 | 150 ms |
+
+The class equation `sum m(c) = |G|` was checked for Grigorchuk levels 1-6.
+The spectra agree with the character-table centralizer sizes for Grigorchuk
+levels 3 and 4.
+
+### Orbital ranks
+
+Grigorchuk and Basilica: rank `n+1` for the level actions.
+Gupta-Sidki and Fabrykowski-Gupta: rank `2n+1`.
+Hanoi H^(3): rank `n+1`.
+
+### Twist pairs
+
+Grigorchuk level extensions. `I_alpha` is the action defect.
+
+| n | kernel order | quotient order | I_alpha | I_alpha_out | split |
+|---|--------------|----------------|---------|-------------|-------|
+| 2 | 4 | 2 | 1 | 1 | yes |
+| 3 | 16 | 8 | 3 | 3 | yes |
+| 4 | 32 | 128 | 7 | 7 | no |
+| 5 | 1024 | 4096 | 12 | 12 | no |
+
+Hanoi level 2: `|H_2|=648`, kernel order `108`, `I_alpha=4.1699`,
+`I_alpha_out=2.58496`, split.
+
+### Exact non-abelian section profiles
+
+| E | kernel | quotient | sections | minDistinct | minimizers | profile |
+|---|--------|----------|----------|-------------|------------|---------|
+| SmallGroup(64,31) | Q8 | C8 | 2097152 | 2 | 528 | [[64,64]] |
+| SmallGroup(64,97) | D8 | C4xC2 | 2097152 | 2 | 1040 | [[64,64]] |
+
+In both cases all cocycle values are central and `I_c=1`.
+
+### Conjugacy density
+
+Define `delta_n = log k(G_n) / log |G_n|` and
+`eta_n = log(k(G_n)/k(G_{n-1})) / log |K_{n-1,n}|`.
+
+Grigorchuk:
+
+| n | k | delta | eta | k / |G|^{1/3} |
+|---|---|-------|-----|----------------|
+| 3 | 20 | 0.617 | 0.500 | 3.97 |
+| 4 | 61 | 0.494 | 0.322 | 3.81 |
+| 5 | 619 | 0.422 | 0.334 | 3.84 |
+| 6 | 61216 | 0.379 | 0.331 | 3.74 |
+
+Basilica level 5: `k=776`, `eta=0.327`, `k/|G|^{1/3}=3.82`.
+
+The ratio `k(G_n)/|G_n|^{1/3}` is nearly constant near `3.8` for both binary
+branch groups. This is the empirical basis of the cube-root conjecture:
+`k(G_n) = Theta(|G_n|^{1/3})`.
+
+Class-lift profiles for Grigorchuk:
+
+| n | quotient classes | k | min | max | mean | identity fiber |
+|---|------------------|---|-----|-----|------|----------------|
+| 2 | 2 | 5 | 2 | 3 | 2.5 | 3 |
+| 3 | 5 | 20 | 2 | 6 | 4.0 | 6 |
+| 4 | 20 | 61 | 1 | 7 | 3.05 | 7 |
+| 5 | 61 | 619 | 1 | 42 | 10.15 | 28 |
+
+The mean lift count at level 5 is `10.15` against `|K|^{1/3}=10.08`.
+At level 4 it is `3.05` against `32^{1/3}=3.17`.
+
+### Bounds
+
+The recursion gives `k(Q) <= k(E) <= k(Q)|N|`. The sharper bound
+`k(E) <= k(Q)k(N)` was tested on 21,935 normal subgroup pairs in groups of
+order at most 64, with no violation. It still needs a proof.
+
+### GAP limitations and C candidates
+
+- `ConjugacyClasses` of large pc groups is the true bottleneck. Grigorchuk
+  level 6 takes 111 s for 61,216 classes. Level 7 is predicted to have about
+  `6e8` classes and is out of reach.
+- `ConjugacyLiftProfile` is limited by fiber orbit enumeration in GAP.
+  For elementary abelian kernels the action on a fiber is affine over `F_p`.
+  A C kernel that receives the affine generators and runs BFS on `p^d` points
+  would compute lift profiles at level 6 and beyond without class
+  enumeration.
+- `SectionProfileC` needs the multiplication table of `E`, which caps the
+  group order at 4096 and the kernel at moderate size.
+- `GibbsBarcodeC` has an artificial 1024-vertex cap. The dense squaring cost
+  and memory allow about 16k vertices within an hour.
+- `TwistPair` enumerates `Elements(N)` and builds permutation actions on `N`.
+  It is limited to kernels of order about `10^5`.
+
+### Literature survey (distilled)
+
+The survey found these open problems closest to the package:
+
+1. Hereditary conjugacy separability of Gupta-Sidki groups
+   (Bishop-Ferov-Pengitore, arXiv:2409.06200). Needs subgroup quotient
+   machinery not in the package.
+2. Commutator width 2 of the Grigorchuk group (Fink, IJAC 24 (2014),
+   Question 4). A level quotient of width greater than 2 would disprove it.
+3. Twisted conjugacy separability of the Grigorchuk group
+   (D'Angeli-Rodaro, arXiv:2611.14127, Question 9.3). Needs twisted orbit
+   counting.
+4. Conjugacy class growth in pro-p groups (Jaikin-Zapirain, JLMS 68 (2003)).
+   The cube-root conjecture is a quantitative refinement for binary branch
+   groups.
+5. Lamplighter R-infinity residual cases (Troitsky, arXiv:2208.13018).
+6. Hanoi double coset separability (D'Angeli-Rodaro, Questions 9.1-9.2).
+
+References from the survey are marked for DOI verification before they enter
+the bibliography.
+
+## Files
+
+- `results/grigorchuk/`: spectra, orbitals, twist pairs, section profile,
+  barcodes, lift profiles.
+- `results/other_groups/`: spectra summary, orbitals.
+- `results/nonabelian_extensions/`: exact profiles for order-64 extensions.
+- `results/benchmarks.csv`: wall time, CPU time, peak RSS.
+- `results/raw/archive_2026-12-08.tar.gz`: scripts and raw outputs.
+
+## 2026-12-08: reverse-engineering search for subexponential class growth
+
+Goal: use the class-lift recursion to search for a self-similar group whose
+level quotients have subexponential conjugacy class growth.
+
+### Identity orbit counts
+
+The identity fiber alone forces `k(G_n) >= omega_n`. The exponent
+`alpha = log(omega)/log|K|` is the first screening quantity.
+
+Grigorchuk: `omega = 3, 6, 7, 28, 482` at kernel dimensions
+`d = 2, 4, 5, 10, 20`, giving `alpha = 0.79, 0.65, 0.56, 0.48, 0.45`.
+The exponent decreases but stays positive at level 6.
+
+Sylow tower (maximal coordinate action): `omega = 3, 6, 21, 231` at
+`d = 2, 4, 8, 16`, giving `alpha = 0.79, 0.65, 0.55, 0.49`. The maximal
+permutation action is worse than Grigorchuk at the same dimensions.
+
+Gupta-Sidki level 4: `omega = 2281` at `d = 12`, so `alpha = 0.59`.
+
+Conclusion: the permutation-module design does not give polynomial identity
+orbits. Even the full Sylow action has an exponentially growing orbit count.
+
+### Sylow tower class numbers
+
+| depth | order | classes | eta |
+|-------|-------|---------|-----|
+| 3 | 128 | 20 | 0.500 |
+| 4 | 32768 | 230 | 0.441 |
+| 5 | 2^31 | 26795 | 0.429 |
+
+The extremal transitive tower has a positive exponent near 0.43.
+
+### GGS groups
+
+For `p=3`, the two groups are the Fabrykowski-Gupta type
+(`e=[0,1]`, orders `3, 81, 59049, 3^29`, classes `3, 17, 169`) and the
+Gupta-Sidki type (`e=[1,1]`, orders `3, 81, 19683, 3^23`, classes
+`3, 17, 99`). The exponent `eta_3` is `0.348` and `0.321`.
+
+For `p=5`, all eight vectors have level-2 order `5^6`, `649` classes, and
+`eta_2 = 0.605`. Increasing the prime makes the exponent worse.
+
+For `p=7`, level-2 order is `7^8 = 5764801`; the class count is not yet
+computed.
+
+### Custom section search
+
+Two-generator p-ary automata with a fixed odometer and the second generator
+sections ranging over `{identity, a, b}`. For `p=3` (27 machines) and `p=5`
+(243 machines), the best `eta_3` is `0.321`, attained by the Gupta-Sidki
+type group. No custom machine improves on the known families.
+
+### Automaton screens
+
+- All 3-state binary automata with transitions over the full state set
+  (5832 machines): largest level-3 order 128, best `eta_3 = 0.485`.
+- The 4-state and 5-state screens in `/tmp` used transitions in `{1,2}`
+  only and are invalid for the intended search. They are archived as
+  rejected runs.
+
+### Hanoi branching family
+
+Hanoi H^(k) level-2 class numbers, computed through permutation groups:
+
+| k | level-2 order | classes | eta_2 |
+|---|---------------|---------|-------|
+| 3 | 648 | 14 | 0.329 |
+| 4 | 3981312 | 116 | 0.262 |
+| 5 | 1492992000000 | 793 | 0.204 |
+
+For H^(3), level 3 has 427 classes and `eta_3 = 0.243`. Level 4 requires
+about 953 GB with the current class algorithm, so the trend cannot be
+followed. The Hanoi groups are not p-groups.
+
+### Nottingham quotients
+
+Matrix construction of the Nottingham quotients over F_3, with `m` the
+truncation parameter and order `3^(m-1)`.
+
+| m | order | classes | delta |
+|---|-------|---------|-------|
+| 3 | 9 | 9 | 1.000 |
+| 4 | 27 | 11 | 0.728 |
+| 5 | 81 | 17 | 0.645 |
+| 6 | 243 | 35 | 0.647 |
+| 7 | 729 | 41 | 0.563 |
+| 8 | 2187 | 59 | 0.530 |
+| 9 | 6561 | 113 | 0.538 |
+| 10 | 19683 | 131 | 0.493 |
+| 11 | 59049 | 185 | 0.473 |
+
+The density decreases. The sequence is being extended to `m = 15` and
+beyond. This is the current best candidate for a uniserial-kernel
+construction, since the level kernels are expected to be uniserial over a
+cyclic quotient.
+
+### Design conclusions
+
+- Permutation-module kernels fail: a transitive p-group action on F_p^m
+  does not give polynomial orbit counts. The Sylow tower has exponent
+  about 0.49.
+- The viable target is a uniserial (unitriangular) kernel module, where
+  the orbit count is at most d+1.
+- The Nottingham quotients are the natural test family for this structure.
+
+### Nottingham lift profile
+
+The kernel of `N_3(m) -> N_3(m-1)` has order 3, so every class of the
+quotient lifts to either one or three classes. The distribution of lift
+counts is:
+
+| m | classes | quotient classes | splits (lift 3) |
+|---|---------|------------------|-----------------|
+| 5 | 17 | 11 | 3 |
+| 6 | 35 | 17 | 9 |
+| 7 | 41 | 35 | 3 |
+| 8 | 59 | 41 | 9 |
+| 9 | 113 | 59 | 27 |
+| 10 | 131 | 113 | 9 |
+| 11 | 185 | 131 | 27 |
+
+The class number obeys `k_m = k_{m-1} + 2 s_m`, where `s_m` is the number
+of splitting classes. The sequence `s_m` is `1, 3, 9, 3, 9, 27, 9, 27`
+for `m = 4..11` (starting with `m=4`). The growth is therefore driven by
+the splitting classes, not by the identity fiber.
+
+### Palfy abundance formula
+
+P. Hall's class number formula for a p-group of order `p^(2n+e)` is
+
+    k(G) = (p^2-1) n + p^e + (p^2-1)(p-1) a,
+
+where `a` is the abundance. Palfy (Proc. Edinburgh Math. Soc. 41 (1998),
+369-384) computes the abundance of the natural Nottingham quotients for
+`t = log_p|G| <= 3p+1`:
+
+- `a = 0` for `t <= p+1`,
+- `a = floor((t-p)/2)` for `p+2 <= t <= 2p+1`,
+- `a = p floor((t-2p)/2) + floor((t-p)/2)` for `2p+2 <= t <= 3p+1`.
+
+Our computed class numbers match this formula exactly for p=3 and
+`t = 2..10`. The first value beyond the published range is `t=11`, where
+the class number is 219 and the abundance is 11, against a naive extension
+of the formula giving 10.
+
+| t | order exponent | classes | abundance |
+|---|----------------|---------|-----------|
+| 2 | 2 | 9 | 0 |
+| 3 | 3 | 11 | 0 |
+| 4 | 4 | 17 | 0 |
+| 5 | 5 | 35 | 1 |
+| 6 | 6 | 41 | 1 |
+| 7 | 7 | 59 | 2 |
+| 8 | 8 | 113 | 5 |
+| 9 | 9 | 131 | 6 |
+| 10 | 10 | 185 | 9 |
+| 11 | 11 | 219 | 11 |
+
+The class number is linear in the order exponent and in the abundance.
+The growth question for the Nottingham tower is therefore exactly the
+growth question for the abundance sequence `a(t)`.
+
+### C enumerator for the Nottingham class numbers
+
+GAP's class algorithm stalls on the matrix groups beyond order `3^11`. A C
+program `/tmp/nottingham_c/nottingham_classes.c` enumerates the elements as
+base-3 coefficient vectors, conjugates by the elementary generators, and
+counts orbits with BFS. The inverse of `x -> x + x^i` uses the alternating
+Catalan coefficients
+
+    (-1)^n binom(n i, n) / (n(i-1)+1).
+
+The program reproduces all GAP class numbers for order exponents `2..11`
+(`9, 11, 17, 35, 41, 59, 113, 131, 185`), and the arithmetic checks
+(inverse, fixed generators, associativity) pass at `t=13`.
+
+New values: order exponent 12 gives 273 classes and abundance 14. The
+abundance sequence `0,0,0,1,1,2,5,6,9,11,14` matches Palfy's formula up to
+`3p+1=10` and exceeds its naive extension by one at exponents 11 and 12.
+The growth of the abundance decides whether the Nottingham tower is
+subexponential.

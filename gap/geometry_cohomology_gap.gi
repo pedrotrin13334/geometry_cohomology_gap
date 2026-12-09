@@ -699,3 +699,45 @@ InstallGlobalFunction( GibbsBarcodeC, function( G, X, gens, theta )
         entropy          := res.entropy
     );
 end );
+
+#############################################################################
+##
+##  ConjugacyLiftProfile( E, N )
+##
+InstallGlobalFunction( ConjugacyLiftProfile, function( E, N )
+    local pi, Q, qclasses, counts, C, rep, e, fiber, cq, gensH, H, orbs;
+
+    if not IsFinite( E ) then
+        Error( "ConjugacyLiftProfile: E must be finite" );
+    fi;
+    if not IsNormal( E, N ) then
+        Error( "ConjugacyLiftProfile: N must be normal in E" );
+    fi;
+
+    pi := NaturalHomomorphismByNormalSubgroup( E, N );
+    Q := Image( pi );
+    qclasses := ConjugacyClasses( Q );
+    counts := [];
+
+    for C in qclasses do
+        rep := Representative( C );
+        e := PreImagesRepresentative( pi, rep );
+        fiber := List( Elements( N ), n -> e * n );
+        cq := Centralizer( Q, rep );
+        gensH := Concatenation( GeneratorsOfGroup( N ),
+            List( GeneratorsOfGroup( cq ),
+                  g -> PreImagesRepresentative( pi, g ) ) );
+        H := Subgroup( E, gensH );
+        orbs := OrbitsDomain( H, fiber, OnPoints );
+        Add( counts, Length( orbs ) );
+    od;
+
+    return rec(
+        totalGroupOrder     := Size( E ),
+        kernelOrder         := Size( N ),
+        quotientOrder       := Size( Q ),
+        quotientClassCount  := Length( qclasses ),
+        classCount          := Sum( counts ),
+        liftCounts          := counts
+    );
+end );

@@ -1,0 +1,5 @@
+depth,degree,kernelOrder,log2Kernel,identityOrbits,alpha
+2,4,4,2.0,3,0.7925
+3,8,16,4.0,6,0.6462
+4,16,256,8.0,21,0.5492
+5,32,65536,16.0,231,0.4908
