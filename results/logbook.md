@@ -948,8 +948,30 @@ negative proof of subexponential growth must therefore use the tower
 structure, or a lower bound on the density of positive-correction
 cocycles along every path.
 
+The lookahead tower chooses among the class-optimal lifts by the
+minimum splitting set `S1` of the child. The two-level class cost is
+`k(Q) + (p-1)(1+S0) + (p-1)(1+S1)` and `S0` is fixed among the
+minimisers. The narrow run on base 81,12 gives class numbers
+`297, 523, 577` at `s=10,11,12`, against `313, 603, 657` for the
+Fisher tower. It then chose a child with `S1=432` at `s=11`, because
+only 4 of the 256 optimal lifts were tried, and jumped to `1443` at
+`s=13` against `963` for the Fisher path. Widened and stride-sampled
+reruns with up to 32 candidates are in progress.
+
+The beam keeps three distinct group paths, scored by
+`k(E) + (p-1)(1+S1)`. It ties the Fisher tower through `s=7`, wins at
+`s=8..11` with class numbers `65, 195, 201, 475` against
+`97, 291, 313, 603`, ties at `s=12` with `657`, and then loses at
+`s=13..16` with `1251, 2025, 2619, 4401` against `963, 1209, 1227,
+1377`. The split delay is bounded by about four levels. Future-oriented
+selection cannot convert the delay into a persistent gain, and the
+simple greedy Fisher tower remains the best long-run tower at density
+`0.388`. The sawtooth is robust under both one-step lookahead and beam
+search.
+
 Files: `results/searches/cloud_selection/base_scan.g`,
-`scan_splitting.c`, `cloud_tower_capacity.g`, `cloud_tower_floor.g`.
+`scan_splitting.c`, `cloud_tower_capacity.g`, `cloud_tower_floor.g`,
+`cloud_tower_lookahead.g`, `cloud_tower_beam.g`.
 
 #### Design obstructions
 

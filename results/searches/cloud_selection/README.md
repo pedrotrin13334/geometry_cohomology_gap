@@ -436,6 +436,139 @@ reaches density 0.388 at s = 17. Whether the capacity can be kept
 above the floor for all levels, or must be periodically recharged by a
 tripling level, is the decisive open question of this construction.
 
+### Lookahead selection
+
+The one-level criteria are local. The two-level class cost of a lift
+with splitting set S0 and child E is
+
+    k(Q) + (p-1)(1+S0) + (p-1)(1+S1),
+
+where S1 is the minimum splitting set of E. As S0 is fixed among the
+optimal lifts, the choice reduces to minimizing S1. The lookahead
+tower builds every candidate child, runs the full splitting scan on
+it, and selects the child with the smallest S1. Capacity is the first
+tie-break among equal S1, the Fisher overlap the second.
+
+The narrow run, with 4 candidates at s = 11, gives:
+
+| s | k | D | S0 | S1 | next k | eta |
+|---|---|---|-----|-----|--------|-----|
+| 4 | 33 | 7 | 0 | 2 | 41 | 0.796 |
+| 5 | 35 | 7 | 2 | 0 | 43 | 0.647 |
+| 6 | 41 | 7 | 0 | 26 | 97 | 0.563 |
+| 7 | 43 | 6 | 26 | 96 | 291 | 0.489 |
+| 8 | 97 | 5 | 96 | 2 | 297 | 0.521 |
+| 9 | 291 | 8 | 2 | 112 | 523 | 0.574 |
+| 10 | 297 | 7 | 112 | 26 | 577 | 0.518 |
+| 11 | 523 | 7 | 26 | 432 | 1443 | 0.518 |
+| 12 | 577 | 6 | 432 | | | 0.482 |
+
+It beats the Fisher benchmark at s = 10, 11 and 12: k = 297 against
+313, 523 against 603, 577 against 657. It then chooses a child with
+S1 = 432 at s = 11 and jumps to 1443 at s = 13, against 963 for the
+Fisher path. The cause is sampling. Only 4 of the 256 optimal lifts
+were tried at s = 11, and the child with S1 = 152 was not among them.
+
+The stride-sampled run samples across the full returned set and finds
+a much better path at the same class numbers:
+
+| s | k | D | S0 | S1 | next k | eta |
+|---|---|---|-----|-----|--------|-----|
+| 4 | 33 | 7 | 0 | 2 | 41 | 0.796 |
+| 5 | 35 | 6 | 2 | 0 | 43 | 0.647 |
+| 6 | 41 | 7 | 0 | 26 | 97 | 0.563 |
+| 7 | 43 | 6 | 26 | 8 | 115 | 0.489 |
+| 8 | 97 | 6 | 8 | 114 | 345 | 0.521 |
+| 9 | 115 | 5 | 114 | 8 | 363 | 0.480 |
+| 10 | 345 | 7 | 8 | 122 | 609 | 0.532 |
+| 11 | 363 | 6 | 122 | 464 | 1539 | 0.488 |
+| 12 | 609 | 5 | 464 | 26 | 1593 | 0.486 |
+| 13 | 1539 | 6 | 26 | 512 | 2619 | 0.514 |
+| 14 | 1593 | 5 | 512 | | | 0.479 |
+
+At s = 7 it chooses a different child with the same class number 97 at
+s = 8, but whose own minimum splitting set is 8 instead of 96. That
+single choice cuts k at s = 9 from 291 to 115. The density at s = 9 is
+0.480 against 0.574 for the Fisher path. The group at s = 10 has
+S = 8, so the next lift reaches k = 363 at s = 11, against 603 for
+Fisher.
+
+The advantage does not persist. At s = 12 the avoided split reappears
+as S = 464, and k = 1539 at s = 13. At s = 14 the splitting set is
+again S = 512, so k = 2619 is predicted at s = 15. The Fisher tower
+has k = 963, 1209 and 1227 at s = 13, 14 and 15. The one-step
+lookahead delays the splitting cost by a few levels but does not
+remove it.
+
+The densities oscillate around the Fisher values:
+
+    0.480 vs 0.574 at s = 9,
+    0.532 vs 0.523 at s = 10,
+    0.488 vs 0.530 at s = 11,
+    0.486 vs 0.492 at s = 12,
+    0.514 vs 0.470 at s = 13,
+    0.479 vs 0.462 at s = 14.
+
+The lookahead wins at s = 9, 11 and 12, and loses at s = 10, 13 and
+14. The long-run density is not improved over the Fisher tower.
+
+The lesson is positive for the method but not for the growth. Groups
+with the same class number can have next-level splitting sets that
+differ by a factor of twelve, and the two-level cost sees the
+difference. That is real exploitable structure. But the splitting is
+conserved over the horizon that matters. The next lever is a two-step
+lookahead on S2 or a beam search, which would test whether the split
+can be delayed indefinitely or must reappear at a fixed density. The
+one-step data favor reappearance.
+
+### Beam search
+
+The one-step lookahead is myopic. The beam keeps B = 3 distinct group
+paths at every level. Each path expands its best candidate children,
+every child is scored by the predicted next-level class number
+
+    score = k(E) + (p-1)(1+S1),
+
+and the three best distinct groups survive. Deduplication uses
+IdGroup when available and a pc group key otherwise. The beam therefore
+keeps a path with a worse current k when its next-level splitting set
+is much smaller, and it keeps the low-k path as an alternative.
+
+| level | beam best k | Fisher k | beam eta | Fisher eta | verdict |
+|-------|-------------|----------|----------|------------|---------|
+| 5 | 35 | 35 | 0.647 | 0.647 | tie |
+| 6 | 41 | 41 | 0.563 | 0.563 | tie |
+| 7 | 43 | 43 | 0.489 | 0.489 | tie |
+| 8 | 65 | 97 | 0.475 | 0.521 | win |
+| 9 | 195 | 291 | 0.533 | 0.574 | win |
+| 10 | 201 | 313 | 0.483 | 0.523 | win |
+| 11 | 475 | 603 | 0.510 | 0.530 | win |
+| 12 | 657 | 657 | 0.492 | 0.492 | tie |
+| 13 | 1251 | 963 | 0.499 | 0.481 | loss |
+| 14 | 2025 | 1209 | 0.495 | 0.462 | loss |
+| 15 | 2619 | 1227 | 0.478 | 0.432 | loss |
+| 16 | 4401 | 1377 | 0.477 | 0.411 | loss |
+
+The beam ties through s = 7, wins at s = 8 to 11, ties at s = 12, and
+loses at s = 13 to 16. The delay is bounded by about four levels. The
+paths that win at s = 8 to 11 pay with large splitting sets at
+s = 12 to 15. The beam carries the Fisher-like path as a fallback, but
+even the best current class number in the beam is behind the Fisher
+tower from s = 13 on.
+
+This is the strongest negative evidence of the search. Future-oriented
+selection, even with a beam of three paths, cannot convert the split
+delay into a persistent gain. The sawtooth is robust. The simple
+greedy Fisher tower remains the best long-run tower, with density
+0.388 at s = 17.
+
+A subexponential construction would have to prevent the splits while
+keeping the capacity, not delay them. The capacity-floor experiment
+showed that this is not possible with the available bases and the
+central C_p extension class, and the beam shows that delaying is also
+bounded. Both directions now point to the same conclusion for this
+family.
+
 ## Conclusion
 
 The central C_p construction is optimal at each level in the strong

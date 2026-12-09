@@ -1,0 +1,289 @@
+#I  autpgrp package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  alnuth package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  crisp package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  ctbllib package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  factint package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  irredsol package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  laguna package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  packagemanager package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  polenta package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/kernels.gi:262
+        F := FieldByMatricesNC( mats );
+             ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/kernels.gi:265
+        rels := RelationLatticeOfTFUnits( F, mats );
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/kernels.gi:288
+            F := FieldByMatricesNC( mats );
+                 ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/kernels.gi:293
+            rels := RelationLatticeOfTFUnits( F, imats );
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/kernels.gi:338
+    F := FieldByMatricesNC( mats );
+         ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/kernels.gi:341
+    if not IsUnitOfNumberField( F, m ) then return false; fi;
+           ^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/kernels.gi:344
+    r := RelationLatticeOfUnits( F, Concatenation( [m], mats ) )[1];
+         ^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:94
+    K := FieldByMatricesNC( linG );
+         ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:99
+    L := FieldByMatrixBasisNC( baseL );
+         ^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:100
+    U := UnitGroup( L );
+         ^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:104
+    exp := IntersectionOfUnitSubgroups( K, linG, linU );
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:155
+    K := FieldByMatricesNC( linG );
+         ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:156
+    baseK := BasisVectors( MaximalOrderBasis( K ) );
+                           ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:165
+    L := FieldByMatrixBasisNC( baseL );
+         ^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:174
+    C := NormCosetsOfNumberField( L, b );
+         ^^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:176
+    C := Filtered( C, x -> IsUnitOfNumberField( K, x ) );
+                           ^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:180
+    U := GeneratorsOfGroup(UnitGroup(L));
+                           ^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:184
+    h := IntersectionOfTFUnitsByCosets( K, linG, C );
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/exam/generic.gi:175
+    F := FieldByMatricesNC([m]);
+         ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/exam/generic.gi:178
+    O := MaximalOrderBasis(F);
+         ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/exam/generic.gi:179
+    U := UnitGroup(F);
+         ^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:51
+    chars := TwoStepCentralizersByLcs(G); Add(chars, C);
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:52
+    bases := List( chars, x -> FrattiniQuotientBase( pcgs, x ) ) * One(f);
+                               ^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:55
+    S := StabilizingMatrixGroup( bases, r, p );
+         ^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:58
+    H := FrattiniQuotientPGroup( G );
+         ^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:59
+    kern := InitAgAutos( H, p );
+            ^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:63
+    A.glAutos := InitGlAutos( H, GeneratorsOfGroup(S) );
+                 ^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:68
+    A.one     := IdentityPGAutomorphism( H );
+                 ^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:76
+    TrySolvableSubgroup(A);
+    ^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:93
+        AddInfoCover( Q, P, M, U );
+        ^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:96
+        LinearActionAutGrp( A, P, M );
+        ^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:103
+        baseU := EcheloniseMat( baseU );
+                 ^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:104
+        PGOrbitStabilizer( A, baseU, baseN, false );
+        ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:111
+        A := InduceAutGroup( A, Q, P, M, U );
+             ^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:125
+    PGHybridOrbitStabilizer(A,A.glAutos,A.agAutos,Cimg,OnSubs,true);
+    ^^^^^^^^^^^^^^^^^^^^^^^
+#I  resclasses package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  sophus package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  tomlib package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/FR/gap/helpers\
+.gi:70
+        command := IO_FindExecutable(prog);
+                   ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/FR/gap/helpers\
+.gi:74
+            command := IO_FindExecutable(a[1]);
+                       ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/FR/gap/helpers\
+.gi:488
+                return ValueGlobal("JupyterRenderable")(rec(("image/svg+xml") \
+:=IO_PipeThrough("dot",["-Tsvg"],S)),rec());
+                                                                              \
+  ^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/FR/gap/mealy.g\
+i:1199
+        return ValueGlobal("JupyterRenderable")(rec(("image/svg+xml") :=IO_Pip\
+eThrough("dot",["-Tsvg"],MM2DOT@(M))),rec());
+                                                                        ^^^^^^\
+^^^^^^^^
+BEAM BASE SmallGroup(81,12)
+CHILD parent 1 code 270 rank 3 k 35 D 6 S0 0 S1 2 score 41
+CHILD parent 1 code 594 rank 3 k 35 D 6 S0 0 S1 2 score 41
+CHILD parent 1 code 902 rank 3 k 35 D 6 S0 0 S1 2 score 41
+CHILD parent 1 code 1228 rank 3 k 35 D 6 S0 0 S1 2 score 41
+CHILD parent 1 code 1548 rank 3 k 35 D 6 S0 0 S1 2 score 41
+CHILD parent 1 code 1874 rank 3 k 35 D 6 S0 0 S1 2 score 41
+BEAM s 4 kept 2 ms 233 best k 35 best score 41
+KEEP k 35 D 6 S0 0 S1 2 score 41 parent 1 code 270
+KEEP k 35 D 6 S0 0 S1 2 score 41 parent 1 code 594
+CHILD parent 1 code 261 rank 3 k 41 D 7 S0 2 S1 0 score 43
+CHILD parent 1 code 342 rank 3 k 41 D 5 S0 2 S1 40 score 123
+CHILD parent 1 code 423 rank 3 k 41 D 5 S0 2 S1 40 score 123
+CHILD parent 1 code 495 rank 3 k 41 D 7 S0 2 S1 0 score 43
+CHILD parent 1 code 576 rank 3 k 41 D 5 S0 2 S1 40 score 123
+CHILD parent 1 code 657 rank 3 k 41 D 5 S0 2 S1 40 score 123
+CHILD parent 2 code 252 rank 3 k 41 D 5 S0 2 S1 40 score 123
+CHILD parent 2 code 333 rank 3 k 41 D 6 S0 2 S1 8 score 59
+CHILD parent 2 code 414 rank 3 k 41 D 6 S0 2 S1 8 score 59
+CHILD parent 2 code 504 rank 3 k 41 D 5 S0 2 S1 40 score 123
+CHILD parent 2 code 585 rank 3 k 41 D 6 S0 2 S1 8 score 59
+CHILD parent 2 code 666 rank 3 k 41 D 6 S0 2 S1 8 score 59
+BEAM s 5 kept 3 ms 952 best k 41 best score 43
+KEEP k 41 D 7 S0 2 S1 0 score 43 parent 1 code 261
+KEEP k 41 D 6 S0 2 S1 8 score 59 parent 2 code 333
+KEEP k 41 D 5 S0 2 S1 40 score 123 parent 1 code 342
+CHILD parent 1 code 243 rank 3 k 43 D 6 S0 0 S1 26 score 97
+CHILD parent 1 code 323 rank 3 k 43 D 6 S0 0 S1 26 score 97
+CHILD parent 1 code 405 rank 3 k 43 D 6 S0 0 S1 26 score 97
+CHILD parent 1 code 486 rank 3 k 43 D 6 S0 0 S1 26 score 97
+CHILD parent 1 code 566 rank 3 k 43 D 6 S0 0 S1 26 score 97
+CHILD parent 1 code 648 rank 3 k 43 D 6 S0 0 S1 26 score 97
+CHILD parent 2 code 243 rank 3 k 59 D 6 S0 8 S1 2 score 65
+CHILD parent 2 code 323 rank 3 k 59 D 5 S0 8 S1 58 score 177
+CHILD parent 2 code 405 rank 3 k 59 D 5 S0 8 S1 58 score 177
+CHILD parent 2 code 486 rank 3 k 59 D 6 S0 8 S1 2 score 65
+CHILD parent 2 code 566 rank 3 k 59 D 5 S0 8 S1 58 score 177
+CHILD parent 2 code 648 rank 3 k 59 D 5 S0 8 S1 58 score 177
+CHILD parent 3 code 40 rank 3 k 123 D 5 S0 40 S1 10 score 145
+CHILD parent 3 code 81 rank 3 k 123 D 7 S0 40 S1 2 score 129
+CHILD parent 3 code 121 rank 3 k 123 D 4 S0 40 S1 122 score 369
+CHILD parent 3 code 162 rank 3 k 123 D 7 S0 40 S1 2 score 129
+CHILD parent 3 code 202 rank 3 k 123 D 4 S0 40 S1 122 score 369
+BEAM s 6 kept 3 ms 1768 best k 59 best score 65
+KEEP k 59 D 6 S0 8 S1 2 score 65 parent 2 code 243
+KEEP k 43 D 6 S0 0 S1 26 score 97 parent 1 code 243
+KEEP k 43 D 6 S0 0 S1 26 score 97 parent 1 code 323
+CHILD parent 1 code 243 rank 3 k 65 D 5 S0 2 S1 64 score 195
+CHILD parent 1 code 365 rank 3 k 65 D 5 S0 2 S1 64 score 195
+CHILD parent 1 code 486 rank 3 k 65 D 5 S0 2 S1 64 score 195
+CHILD parent 1 code 608 rank 3 k 65 D 5 S0 2 S1 64 score 195
+CHILD parent 2 code 243 rank 3 k 97 D 5 S0 26 S1 96 score 291
+CHILD parent 2 code 365 rank 3 k 97 D 5 S0 26 S1 96 score 291
+CHILD parent 2 code 486 rank 3 k 97 D 5 S0 26 S1 96 score 291
+CHILD parent 2 code 608 rank 3 k 97 D 5 S0 26 S1 96 score 291
+CHILD parent 3 code 243 rank 3 k 97 D 5 S0 26 S1 96 score 291
+CHILD parent 3 code 365 rank 3 k 97 D 5 S0 26 S1 96 score 291
+CHILD parent 3 code 486 rank 3 k 97 D 5 S0 26 S1 96 score 291
+CHILD parent 3 code 608 rank 3 k 97 D 5 S0 26 S1 96 score 291
+BEAM s 7 kept 3 ms 1797 best k 65 best score 195
+KEEP k 65 D 5 S0 2 S1 64 score 195 parent 1 code 243
+KEEP k 65 D 5 S0 2 S1 64 score 195 parent 1 code 365
+KEEP k 97 D 5 S0 26 S1 96 score 291 parent 2 code 243
+CHILD parent 1 code 60 rank 3 k 195 D 5 S0 64 S1 58 score 313
+CHILD parent 1 code 121 rank 3 k 195 D 5 S0 64 S1 10 score 217
+CHILD parent 1 code 182 rank 3 k 195 D 5 S0 64 S1 2 score 201
+CHILD parent 2 code 60 rank 3 k 195 D 5 S0 64 S1 58 score 313
+CHILD parent 2 code 121 rank 3 k 195 D 5 S0 64 S1 10 score 217
+CHILD parent 2 code 182 rank 3 k 195 D 4 S0 64 S1 194 score 585
+CHILD parent 3 code 60 rank 3 k 291 D 7 S0 96 S1 2 score 297
+CHILD parent 3 code 121 rank 3 k 291 D 5 S0 96 S1 98 score 489
+CHILD parent 3 code 182 rank 3 k 291 D 6 S0 96 S1 26 score 345
+BEAM s 8 kept 3 ms 4571 best k 195 best score 201
+KEEP k 195 D 5 S0 64 S1 2 score 201 parent 1 code 182
+KEEP k 195 D 5 S0 64 S1 10 score 217 parent 1 code 121
+KEEP k 291 D 7 S0 96 S1 2 score 297 parent 3 code 60
+CHILD parent 1 code 81 rank 3 k 201 D 4 S0 2 S1 200 score 603
+CHILD parent 1 code 135 rank 3 k 201 D 4 S0 2 S1 200 score 603
+CHILD parent 1 code 189 rank 3 k 201 D 4 S0 2 S1 200 score 603
+CHILD parent 2 code 81 rank 3 k 217 D 4 S0 10 S1 216 score 651
+CHILD parent 2 code 135 rank 3 k 217 D 4 S0 10 S1 216 score 651
+CHILD parent 2 code 189 rank 3 k 217 D 4 S0 10 S1 216 score 651
+CHILD parent 3 code 1215 rank 3 k 297 D 6 S0 2 S1 88 score 475
+CHILD parent 3 code 1377 rank 3 k 297 D 6 S0 2 S1 88 score 475
+CHILD parent 3 code 1781 rank 3 k 297 D 6 S0 2 S1 88 score 475
+BEAM s 9 kept 3 ms 7598 best k 297 best score 475
+KEEP k 297 D 6 S0 2 S1 88 score 475 parent 3 code 1215
+KEEP k 297 D 6 S0 2 S1 88 score 475 parent 3 code 1781
+KEEP k 201 D 4 S0 2 S1 200 score 603 parent 1 code 81
+CHILD parent 1 code 243 rank 3 k 475 D 5 S0 88 S1 306 score 1089
+CHILD parent 1 code 405 rank 3 k 475 D 5 S0 88 S1 306 score 1089
+CHILD parent 1 code 566 rank 3 k 475 D 5 S0 88 S1 306 score 1089
+CHILD parent 2 code 243 rank 3 k 475 D 5 S0 88 S1 306 score 1089
+CHILD parent 2 code 405 rank 3 k 475 D 5 S0 88 S1 306 score 1089
+CHILD parent 2 code 566 rank 3 k 475 D 5 S0 88 S1 306 score 1089
+CHILD parent 3 code 27 rank 3 k 603 D 7 S0 200 S1 26 score 657
+CHILD parent 3 code 54 rank 3 k 603 D 7 S0 200 S1 26 score 657
+BEAM s 10 kept 3 ms 14120 best k 603 best score 657
+KEEP k 603 D 7 S0 200 S1 26 score 657 parent 3 code 27
+KEEP k 475 D 5 S0 88 S1 306 score 1089 parent 1 code 243
+KEEP k 475 D 5 S0 88 S1 306 score 1089 parent 1 code 566
+CHILD parent 1 code 324 rank 3 k 657 D 6 S0 26 S1 296 score 1251
+CHILD parent 1 code 1081 rank 3 k 657 D 6 S0 26 S1 296 score 1251
+CHILD parent 2 code 81 rank 3 k 1089 D 7 S0 306 S1 80 score 1251
+CHILD parent 2 code 162 rank 3 k 1089 D 7 S0 306 S1 80 score 1251

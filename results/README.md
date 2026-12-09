@@ -77,8 +77,15 @@
   capacity-guided towers. The best tower starts at `SmallGroup(81,12)`
   with `k=33`, `D=7`, rank 3, and reaches density `0.388` at order
   `3^17`, against `0.453` for the Gupta-Sidki path. Maximising child
-  `H^2` alone is less reliable than the Fisher tie-break. Module lifts
-  of dimension 2 and 3 are worse. All scripts and outputs are included.
+  `H^2` alone is less reliable than the Fisher tie-break. A two-level
+  lookahead that minimizes the next-level splitting set lowers the
+  class numbers at `s=10,11,12` to `297, 523, 577`, against
+  `313, 603, 657` for the Fisher path, before a sampling-limited jump
+  at `s=13`. A beam of three group paths ties Fisher through `s=7`,
+  wins at `s=8` to `11`, and loses at `s=13` to `16`, so the split
+  delay is bounded by about four levels. The greedy Fisher tower
+  remains the best long-run tower. Module lifts of dimension 2 and 3
+  are worse. All scripts and outputs are included.
 - `benchmarks.csv`: wall time, CPU time, and peak RSS for the large
   calculations.
 - `raw/`: raw GAP outputs. The level-6 spectrum took about 111 seconds and
