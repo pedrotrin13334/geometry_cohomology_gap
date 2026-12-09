@@ -30,6 +30,10 @@
   the minimum number of distinct cocycle values is 2, every value is
   central, and the GAP reference refuses the instance by its section-count
   guard.
+- `searches/nottingham/`: Nottingham quotient class numbers and abundances,
+  the export script, and the reproduction instructions. The class numbers
+  match Palfy's published abundance formula for order exponents up to 10 and
+  extend it to exponent 14.
 - `benchmarks.csv`: wall time, CPU time, and peak RSS for the large
   calculations.
 - `raw/`: raw GAP outputs. The level-6 spectrum took about 111 seconds and

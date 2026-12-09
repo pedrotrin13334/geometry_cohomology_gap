@@ -741,3 +741,17 @@ InstallGlobalFunction( ConjugacyLiftProfile, function( E, N )
         liftCounts          := counts
     );
 end );
+
+#############################################################################
+##
+##  NottinghamClassNumber( p, t )
+##
+InstallGlobalFunction( NottinghamClassNumber, function( p, t )
+    if not IsBound( _NottinghamClassNumberC ) then
+        Error( "NottinghamClassNumber: the kernel extension is not loaded" );
+    fi;
+    if not IsInt( p ) or not IsInt( t ) or p < 2 or t < 2 then
+        Error( "NottinghamClassNumber: p and t must be integers with p >= 2 and t >= 2" );
+    fi;
+    return _NottinghamClassNumberC( [ p, t ] );
+end );

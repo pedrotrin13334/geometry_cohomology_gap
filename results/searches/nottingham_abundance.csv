@@ -10,3 +10,7 @@ orderExponent,classes,abundance,source
 10,185,9,GAP
 11,219,11,GAP and C
 12,273,14,C
+13,339,18,C
+14,441,24,C
+15,459,25,C OpenMP
+16,657,37,C OpenMP

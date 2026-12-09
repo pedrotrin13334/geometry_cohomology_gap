@@ -122,3 +122,25 @@ against the publisher record.
   H_2(G_n,Z) is (C_2)^(2n-2) (Benli, arXiv:1011.3880).
 - Growth degree and finite presentability are not centralizer questions.
 - Non-amenability of H^(k), k >= 4, cannot be certified by finite quotients.
+
+## Nottingham abundance
+
+P. Hall's class number formula for a p-group of order `p^(2n+e)` is
+
+    k(G) = (p^2-1) n + p^e + (p^2-1)(p-1) a,
+
+where `a` is the abundance. The abundance of the natural Nottingham
+quotients is computed in the following papers.
+
+- P. P. Palfy, "The number of conjugacy classes in some quotients of the
+  Nottingham group", Proc. Edinburgh Math. Soc. (II) 41 (1998), 369-384,
+  DOI 10.1017/S0013091500019714. The abundance is given for order exponent
+  `t <= 3p+1`.
+- J. Sangroniz, "Conjugacy classes and characters in some quotients of the
+  Nottingham group", J. Algebra 211 (1999), 26-41.
+- I. O. York, Proc. Edinburgh Math. Soc. 33 (1990), 483-490, for
+  `t <= p+1`.
+
+The package computations reproduce these values and extend the table to
+order exponent 14. The growth of the abundance beyond `3p+1` is the open
+quantitative question.

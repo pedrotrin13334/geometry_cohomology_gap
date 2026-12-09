@@ -41,6 +41,20 @@ cost `O(g n^2)` each; only the scaling squarings are dense `n^3` products.
 The kernel supports up to 1024 vertices and is used automatically by
 `ColoredSchreierBarcode` when the vertex set has more than 64 points.
 
+## nottingham_classes.c
+
+Counts conjugacy classes of the finite Nottingham quotients
+
+```
+{ x -> x + a_2 x^2 + ... + a_t x^t }
+```
+
+of order `p^(t-1)`. Elements are encoded as base-`p` coefficient vectors.
+Conjugation by the elementary generators `e_i(x) = x + x^i` uses truncated
+power series, with the compositional inverse coefficients
+`(-1)^n binom(n i, n)/(n(i-1)+1)`. Orbits are counted by BFS. The GAP entry
+point is `NottinghamClassNumber(p, t)`.
+
 ## Build
 
 From the package root:

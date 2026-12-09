@@ -65,4 +65,12 @@ if IsBound(_GibbsBarcodeC) then
     fi;
 fi;
 
+if IsBound(_NottinghamClassNumberC) then
+    for pair in [[3,9],[4,11],[5,17],[10,131],[11,185]] do
+        if NottinghamClassNumber(3,pair[1]).classes <> pair[2] then
+            Error("NottinghamClassNumber failed");
+        fi;
+    od;
+fi;
+
 Print("core tests passed\n");

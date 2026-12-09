@@ -1,0 +1,16 @@
+orderExponent,classes,abundance,source
+2,9,0,GAP
+3,11,0,GAP
+4,17,0,GAP
+5,35,1,GAP
+6,41,1,GAP
+7,59,2,GAP
+8,113,5,GAP
+9,131,6,GAP
+10,185,9,GAP
+11,219,11,GAP and C
+12,273,14,C
+13,339,18,C
+14,441,24,C
+15,459,25,C OpenMP
+16,657,37,C OpenMP

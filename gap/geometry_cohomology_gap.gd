@@ -291,3 +291,23 @@ DeclareGlobalFunction( "GibbsBarcodeC" );
 ##  </#GAPDoc>
 ##
 DeclareGlobalFunction( "ConjugacyLiftProfile" );
+
+#############################################################################
+##
+##  <#GAPDoc Label="NottinghamClassNumber">
+##  <ManSection>
+##  <Func Name="NottinghamClassNumber" Arg="p, t"/>
+##  <Returns>the number of conjugacy classes of the finite Nottingham
+##  quotient of order <M>p^{t-1}</M>.</Returns>
+##  <Description>
+##  The quotient consists of the substitutions
+##  <M>x \mapsto x + a_2 x^2 + \cdots + a_t x^t</M> over the field with
+##  <M>p</M> elements. The function calls the kernel extension, which
+##  enumerates the elements as base-<M>p</M> coefficient vectors and counts
+##  the orbits of the conjugation action. It is intended for order
+##  exponents beyond the reach of the GAP class algorithm.
+##  </Description>
+##  </ManSection>
+##  </#GAPDoc>
+##
+DeclareGlobalFunction( "NottinghamClassNumber" );

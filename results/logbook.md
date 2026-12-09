@@ -350,3 +350,89 @@ abundance sequence `0,0,0,1,1,2,5,6,9,11,14` matches Palfy's formula up to
 `3p+1=10` and exceeds its naive extension by one at exponents 11 and 12.
 The growth of the abundance decides whether the Nottingham tower is
 subexponential.
+
+The C enumerator reaches beyond GAP. GAP did not finish the quotient of
+order `3^12` in 30 minutes. The C program gives 339 classes at order
+exponent 13, so the abundance is 18. The abundance sequence is now
+
+    0, 0, 0, 1, 1, 2, 5, 6, 9, 11, 14, 18    (T = 2..13).
+
+Linear continuation of Palfy's formula predicts 15 at `T=13`, while a
+quadratic fit predicts about 17. The observed 18 is the first clear
+deviation upward. The next value at `T=14` decides between linear and
+quadratic growth of the abundance.
+
+The C enumerator at order exponent 14 gives 441 classes and abundance 24.
+The abundance sequence is
+
+    0, 0, 0, 1, 1, 2, 5, 6, 9, 11, 14, 18, 24    (T = 2..14).
+
+The successive ratios are 1.27, 1.29 and 1.33, and the effective polynomial
+degree computed from the last two ratios is about 4. This is the first
+regime where the abundance grows faster than the linear prediction of the
+published formula. Order exponents 15 and 16 are running in the C
+enumerator.
+
+The splitting counts are `s_T = (k_T - k_{T-1})/2`,
+`1,3,9,3,9,27,9,27,17,27,33,51` for `T=3..14`, in
+`results/searches/nottingham/splitting_counts.csv`. The last ratios are
+`27/17 = 1.59`, `33/27 = 1.22`, `51/33 = 1.55`. They have not settled.
+
+`analyze_abundance.py` converts the class numbers to abundance and splitting
+counts and prints local growth data. The local polynomial degree of the
+abundance, `log(a_T/a_{T-1})/log(T/(T-1))`, is
+
+    2.11, 2.77, 3.14, 3.88    (T = 11, 12, 13, 14).
+
+It is rising. A polynomial abundance would have a bounded local degree. The
+rise is evidence against polynomial abundance, but the range is short and
+order exponents 15 and 16 are the next test.
+
+The OpenMP enumerator gives the order exponent 15 quotient (order 3^15)
+459 classes in 153 seconds on eight threads. The abundance is 25, so the
+sequence continues `..., 24, 25`. The abundance ratio drops to 1.04, and
+the splitting count drops from 51 to 9. This is a sharp fluctuation at
+`T=15` (divisible by 3 and 5) and is consistent with a subexponential
+trend, but one value is not enough. Order exponent 16 is running.
+
+The OpenMP enumerator gives the order exponent 16 quotient (order 3^16,
+43046721 elements) 657 classes in 505 seconds on eight threads. The
+abundance is 37, so the sequence has jumped `24, 25, 37` at exponents
+14, 15, 16. The splitting counts jump `51, 9, 99`. The abundance ratios
+`1.04` then `1.48` show that the arithmetic of the order exponent dominates
+the local trend. Curve fitting at this range is not meaningful. The next
+step is a structural explanation of the splitting counts, not more values.
+
+### Ramification criterion for the splitting classes
+
+The split enumerator labels every class of `N_3(t)` by its lowest nonzero
+degree `ram` and records whether it splits in `N_3(t+1)`. At `t=13,14,15`
+the splitting classes satisfy the necessary condition
+
+    ram = 1 - t  (mod 3).
+
+For `t=13` this is the residue 0, for `t=14` the residue 2, and for `t=15`
+the residue 1. The condition is not sufficient. Within the correct residue,
+the split rate depends on the second break and on higher coefficients.
+Examples: at `t=15`, ram 4 and ram 7 have no splits, ram 10 and ram 13
+split completely. At `t=14`, ram 2 with second break 3 splits 9 of 24
+classes, while second breaks 4 and 5 do not split.
+
+The identity class always splits, because the level kernel is central of
+order 3 and contributes three classes.
+
+The raw class-by-class data are in `results/searches/nottingham/splits/`.
+The necessary residue law is the first structural explanation of the
+arithmetic oscillations in `s_t`.
+
+At `t=16` the quotient has 657 classes, the base has 459, and 99 classes
+split. This matches `(657-459)/2`. The splitting classes have ramification
+`3,6,9,12,15`, all in the residue `1-16 = -15 = 0 (mod 3)`. The necessary
+residue law is confirmed at `t=13,14,15,16`. The split data are in
+`results/searches/nottingham/splits/nottingham_split_16.txt`.
+
+The oscillation in `s_t` (`27,17,27,33,51,9,99`) is therefore a moving
+residue selection: at each level the split classes are those whose
+ramification lies in the residue class `1-t mod 3`, and the number of such
+classes varies with the arithmetic of the level. The within-residue rate
+depends on the second break and higher coefficients.

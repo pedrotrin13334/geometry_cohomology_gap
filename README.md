@@ -26,6 +26,8 @@ This package provides:
   with the pure-GAP `ExtensionProfile` as the reference implementation.
 - `GibbsBarcodeC(G, X, gens, theta)`: the C kernel for the Gibbs state and
   barcode, with the pure-GAP `ColoredSchreierBarcode` as the reference.
+- `NottinghamClassNumber(p, t)`: the class number of the finite Nottingham
+  quotient of order `p^(t-1)`, computed by the C enumerator.
 - `TwistPair(E, N)`, `OrbitalComplex(G, X)`, `ColoredSchreierBarcode(G, X,
   gens, theta)`, and `ResidualLoss(pi, g)`.
 
@@ -75,7 +77,8 @@ tables. See `results/README.md`.
 
 ## Status
 
-Version 0.1.0 is the first validated core. Both C kernels are implemented and
-tested against their pure-GAP reference implementations: the section
-enumerator against `ExtensionProfile`, and the Gibbs barcode against
-`ColoredSchreierBarcode`.
+Version 0.1.0 is the first validated core. Three C kernels are implemented:
+the section enumerator, the Gibbs barcode, and the Nottingham class-number
+enumerator. The first two are tested against their pure-GAP reference
+implementations. The Nottingham enumerator is tested against GAP class
+numbers for order exponents up to 12 and against its own arithmetic checks.

@@ -20,6 +20,7 @@
       <#Include Label="ConjugacyLiftProfile">
       <#Include Label="SectionProfileC">
       <#Include Label="GibbsBarcodeC">
+      <#Include Label="NottinghamClassNumber">
     </Section>
   </Chapter>
 </Book>
