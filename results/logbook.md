@@ -614,9 +614,17 @@ density `log_5 k(G_n)/n` is `0.715, 0.750, 0.778, 0.700`. It rises
 through level 9 and falls at level 10.
 
 The level-10 value is a lower bound on the mainline, because the
-systematic scan records the first capable child in each shard. Even so,
-the plateau is the first slow-growth signal in the maximal class towers
-and the strongest subexponential candidate found so far.
+systematic scan records the first capable child in each shard. The
+plateau does not continue. A complete test of all `5^4 = 625`
+cohomology classes of the `k = 78649` group found zero class-10
+extensions. The group is terminal at level 11, so the sequence
+`32, 162, 813, 818` is a terminal side branch, not the infinite
+mainline.
+
+The true level-10 mainline group is a different capable child of the
+level-9 group, presumably with a larger class number. The low class
+numbers are again terminal, as at the lower levels. The maximal class
+mainline remains exponential in every branch tested.
 
 The coefficient pattern is structured. The curves `(2,0,x,0,1)` give
 capable children with `k = 3649` and level-9 class numbers `3749` or
@@ -719,10 +727,44 @@ subexponential growth.
 The GGS scan contains a separate self-similar lead. The Gupta-Sidki
 type on the ternary tree has orders `3, 81, 19683, 3^23`, classes
 `3, 17, 99`, and per-level exponent `eta3 = 0.3208`, below `1/3`. The
-level-4 order is `3^23` and its class number is the decisive test. The
-FR package's built-in `GuptaSidkiGroup` is a different normalization,
-with level orders `3^7` and `3^19` and level-4 class number `18091`,
-giving `eta4 = 0.434`. It is not the standard Gupta-Sidki automaton.
+standard automaton is `a = (1,1,1) sigma` and `b = (a,a,b)`, with
+`sigma` the 3-cycle. The FR machine is
+`FRMachine(["a","b"], [[[],[],[]],[[1],[1],[2]]], [(1,2,3),()])`.
+
+The level-4 quotient was computed: order `3^23 = 94143178827`, class
+number `14475`. The per-level exponent is
+
+    eta4 = log(14475/99)/log(3^14) = 0.3241,
+
+essentially the same as `eta3`. The global density at level 4 is
+`log_3(14475)/23 = 0.379`. The Gupta-Sidki group beats the cube-root
+exponent per level but the exponent is stable, not decaying. It is
+exponential with density about `0.32`, not subexponential. It is a
+counterexample to a universal `1/3` law for non-binary branch groups.
+
+All 27 machines with the odometer `a=(1,1,1)sigma` and the sections of
+`b` in `{identity, a, b}` were scanned through level 3. The best
+`eta3 = 0.32075` is attained by six machines, all section variants of
+the Gupta-Sidki group. The next value is `0.34842`, the
+Fabrykowski-Gupta type. The Gupta-Sidki level-4 exponent is `0.3241`,
+slightly above `eta3`. The small ternary family has no decaying
+exponent.
+
+The FR package's built-in `GuptaSidkiGroup` is a different
+normalization, with level orders `3^7` and `3^19` and level-4 class
+number `18091`, giving `eta4 = 0.434`. It is not the standard
+Gupta-Sidki automaton.
+
+The section set was widened to words in `a` and `b`, giving 512
+machines. The scan found 114 machines with `eta3 < 0.3208`, but the
+lowest values are small-level transients. The machine
+`b = (ab, a, ab^-1)` has `eta3 = 0.183` and `eta4 = 0.451`. The machine
+`b = (ab, a, a)` has `eta3 = 0.290` and `eta4 = 0.545`. The
+Gupta-Sidki group remains the best at `eta ~ 0.32`.
+
+Files: `results/searches/ggs/gs3_scan27.out`,
+`results/searches/ggs/gs3_wide.out`,
+`results/searches/ggs/slow_candidates.out`.
 
 Files: `results/searches/vector_nottingham/README.md`,
 `results/searches/ggs/README.md`.
@@ -752,6 +794,88 @@ and `523` at order `3^11`.
 
 Files: `results/searches/maximal_class/affine_search.g`,
 `ut_sl.g`.
+
+#### Augmentation affine groups
+
+For a finite p-group `Q` the group `(I/I^k) x Q` acts by affine
+transformations on the truncated augmentation module, and the
+conjugation action of `Q` on the kernel is the left multiplication of
+the group ring. For the Heisenberg quotient `Q = SmallGroup(27,3)` the
+augmentation filtration is
+
+    dim I = 26, dim I^2 = 24, dim I^3 = 20, dim I^4 = 16.
+
+The group `(I/I^3) x Q` has module dimension 6, order `3^8`, and class
+number 417. The density is `log_3(417)/8 = 0.685`, much larger than the
+Gupta-Sidki value 99 at order `3^9`. The centralizer spectrum is
+
+    [[243, 5184], [729, 1296], [6561, 81]],
+
+so 79 percent of the elements have centralizer 243 and the Fisher
+weight of those elements is `1 - 243/6561 = 0.963`. The group-ring
+conjugation action produces too many classes. Files:
+`results/searches/augmentation_affine/`.
+
+#### Cloud-guided central C_p tower
+
+Date: 2026-12-09.
+
+For a central extension by `C_p` the lift recursion is exact. Let
+`alpha` be in `H^2(Q,F_p)` and let `b_alpha(q,r)` be the commutator
+pairing on lifts. A class `C` with representative `q` lifts to one
+class if and only if `b_alpha(q, C_Q(q))` is nonzero, and to `p`
+classes otherwise. With
+
+    S(alpha) = { C != 1 : b_alpha(q_C, C_Q(q_C)) = 0 },
+
+the class number is `k(E) = k(Q) + (p-1)(1+|S|)`. The cloud is
+parametrized. Classes outside `S` keep their centralizer and their
+element fraction. Classes inside `S` move to centralizer `p c_C` with
+the same element fraction. The identity class contributes `p` central
+classes. The Fisher overlap satisfies `1 - BC =` the element mass of
+`S` plus collision terms, so the class cost is the cardinality of `S`
+and the Fisher deficit is its mass.
+
+The collected cocycle tails are linear in the cocycle vector, so the
+scan over all `p^D` cocycles is linear algebra over `F_p^D` with no
+class computation. The evaluator was checked against
+`ConjugacyLiftProfile` on all 26 cocycles of the order-81 quotient.
+
+The tower starts at the Gupta-Sidki level-2 quotient, order `3^4`,
+class number 17. At each level the scan minimizes `|S|`, excludes the
+zero cocycle, breaks ties by the largest Bhattacharyya overlap, and
+keeps the generator rank at 2. The class numbers at order exponents
+`s = 4..19` are
+
+    17, 35, 41, 43, 81, 99, 297, 555, 801, 819, 1449, 2187, 3249,
+    4707, 6489, 13563.
+
+The per-level factor after level 13 is `1.77, 1.51, 1.49, 1.45, 1.38, 2.09`, matching
+`1 + 2(1+|S|)/k`. The splitting fraction over the same levels is
+`0.383, 0.254, 0.242, 0.224, 0.189, 0.545`. The apparent five-level
+decline ends with the jump at level 18, so the fraction fluctuates
+around a positive value and the exponential reading is the better fit.
+The density over levels 13 to 19 is
+`0.470, 0.473, 0.467, 0.460, 0.453, 0.444, 0.456`. The near-perfect
+lift at level 12 to 13 (`S = 8`, `BC = 0.9999956`) is a transient.
+
+Module lifts with trivial kernel `F_p^d` are worse. For `d = 2` on the
+order-81 quotient the minimum over all 728 cocycles is 105 at order
+729. For `d = 3` on the order-243 quotient a sampled search over the
+`3^12` cocycles gives 273 at order 6561, with no transitive fibre. The
+identity class costs `p^d`, and classes with cyclic self-centralizer
+never lift transitively.
+
+Conclusion: the central `C_p` tower is optimal at every level within
+the family. The splitting fraction fluctuates around a positive value
+and the tower is exponential over the computed range. A subexponential
+custom group needs either a quotient family with no cyclic
+self-centralizer and enough cohomology to make `S` vanish at almost
+every level, or a module family whose translation images generate the
+module on every fibre.
+
+Files: `results/searches/cloud_selection/README.md`,
+`cloud_tower_fast.g`, `module_dim3_order243.g`.
 
 #### Design obstructions
 

@@ -63,6 +63,18 @@
   The standard Gupta-Sidki type has `eta3 = 0.321` at order `3^9` and
   level-4 order `3^23`. The FR package group is a different
   normalization, with level-4 class number `18091` and `eta4 = 0.434`.
+- `searches/augmentation_affine/`: affine groups `(I/I^k) x Q` built
+  from the augmentation filtration of the group ring. The Heisenberg
+  case has module dimension 6, order `3^8`, class number 417, and
+  density `0.685`. The group-ring conjugation action is too large.
+- `searches/cloud_selection/`: the exact central `C_p` lift calculus
+  `k(E) = k(Q) + (p-1)(1+|S|)`, the parametrized cloud, the Fisher mass
+  identity `1-BC =` the element mass of the splitting set, the linear
+  cocycle scan, and a custom tower from the Gupta-Sidki level-2
+  quotient to order `3^17`. The optimal tower is exponential with
+  per-level factor about `1.45` and splitting fraction near `0.22`.
+  Module lifts of dimension 2 and 3 are worse. All scripts and outputs
+  are included.
 - `benchmarks.csv`: wall time, CPU time, and peak RSS for the large
   calculations.
 - `raw/`: raw GAP outputs. The level-6 spectrum took about 111 seconds and

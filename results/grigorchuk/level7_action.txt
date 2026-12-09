@@ -1,0 +1,40 @@
+Grigorchuk level-7 kernel action
+================================
+
+The level-7 quotient G_7 has order 2^82, the level-6 quotient G_6 has
+order 2^42, and the kernel K = ker(G_7 -> G_6) has order 2^40.
+
+Construction:
+
+  G := GrigorchukGroup;
+  e7 := EpimorphismPcGroup(G,7);
+  e6 := EpimorphismPcGroup(G,6);
+  imgs7 := List(GeneratorsOfGroup(G), g -> Image(e7,g));
+  imgs6 := List(GeneratorsOfGroup(G), g -> Image(e6,g));
+  hom := GroupHomomorphismByImages(Image(e7), Image(e6), imgs7, imgs6);
+
+The homomorphism is valid and K is normal of order 2^40. A pcgs of K has
+length 40 and all relative orders 2.
+
+Conjugation matrices: for each of the four FR generators g_i, conjugate
+the 40 basis elements of K by imgs7[i] and express the result in the
+pcgs of K. The ranks of A_i - I over F_2 are
+
+  generator 1: 20
+  generator 2: 17
+  generator 3: 13
+  generator 4: 8
+
+These ranks define a nontrivial 40-dimensional F_2 module for G_6. The
+common fixed subspace and the affine orbit count are the next step. The
+identity orbit counts at lower levels are
+
+  level 2: kernel 2^2,  3 orbits
+  level 3: kernel 2^4,  6 orbits
+  level 4: kernel 2^5,  7 orbits
+  level 5: kernel 2^10, 28 orbits
+  level 6: kernel 2^20, 482 orbits
+
+The level-7 kernel is 2^40. The expected class number is about
+6 x 10^8 under the cube-root law. Direct enumeration is impossible, so
+the affine orbit counter is needed.

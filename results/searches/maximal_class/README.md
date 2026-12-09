@@ -191,9 +191,16 @@ falls at level 10.
 
 The level-10 value is a lower bound on the mainline: the systematic
 scan records the first capable child in each shard, and there may be a
-higher class number on the same level. Even so, the plateau is the
-first slow-growth signal in the maximal class towers and is the
-strongest subexponential candidate found so far.
+higher class number on the same level. The plateau does not continue.
+A complete test of all `5^4 = 625` cohomology classes of the `k = 78649`
+group found zero class-10 extensions. The group is terminal at level
+11, so the sequence `32, 162, 813, 818` is a terminal side branch, not
+the infinite mainline.
+
+The true level-10 mainline group is a different capable child of the
+level-9 group, presumably with a larger class number. The low class
+numbers are again terminal, as in the lower levels. The maximal class
+mainline remains exponential in every branch tested.
 
 The coefficient pattern is structured, not random. The curves
 `(2,0,x,0,1)` give capable children with `k = 3649` and level-9 class

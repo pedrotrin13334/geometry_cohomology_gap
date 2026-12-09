@@ -1,0 +1,356 @@
+#I  autpgrp package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  alnuth package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  crisp package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  ctbllib package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  factint package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  irredsol package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  laguna package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  packagemanager package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  polenta package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/kernels.gi:262
+        F := FieldByMatricesNC( mats );
+             ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/kernels.gi:265
+        rels := RelationLatticeOfTFUnits( F, mats );
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/kernels.gi:288
+            F := FieldByMatricesNC( mats );
+                 ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/kernels.gi:293
+            rels := RelationLatticeOfTFUnits( F, imats );
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/kernels.gi:338
+    F := FieldByMatricesNC( mats );
+         ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/kernels.gi:341
+    if not IsUnitOfNumberField( F, m ) then return false; fi;
+           ^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/kernels.gi:344
+    r := RelationLatticeOfUnits( F, Concatenation( [m], mats ) )[1];
+         ^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:94
+    K := FieldByMatricesNC( linG );
+         ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:99
+    L := FieldByMatrixBasisNC( baseL );
+         ^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:100
+    U := UnitGroup( L );
+         ^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:104
+    exp := IntersectionOfUnitSubgroups( K, linG, linU );
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:155
+    K := FieldByMatricesNC( linG );
+         ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:156
+    baseK := BasisVectors( MaximalOrderBasis( K ) );
+                           ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:165
+    L := FieldByMatrixBasisNC( baseL );
+         ^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:174
+    C := NormCosetsOfNumberField( L, b );
+         ^^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:176
+    C := Filtered( C, x -> IsUnitOfNumberField( K, x ) );
+                           ^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:180
+    U := GeneratorsOfGroup(UnitGroup(L));
+                           ^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:184
+    h := IntersectionOfTFUnitsByCosets( K, linG, C );
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/exam/generic.gi:175
+    F := FieldByMatricesNC([m]);
+         ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/exam/generic.gi:178
+    O := MaximalOrderBasis(F);
+         ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/exam/generic.gi:179
+    U := UnitGroup(F);
+         ^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:51
+    chars := TwoStepCentralizersByLcs(G); Add(chars, C);
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:52
+    bases := List( chars, x -> FrattiniQuotientBase( pcgs, x ) ) * One(f);
+                               ^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:55
+    S := StabilizingMatrixGroup( bases, r, p );
+         ^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:58
+    H := FrattiniQuotientPGroup( G );
+         ^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:59
+    kern := InitAgAutos( H, p );
+            ^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:63
+    A.glAutos := InitGlAutos( H, GeneratorsOfGroup(S) );
+                 ^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:68
+    A.one     := IdentityPGAutomorphism( H );
+                 ^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:76
+    TrySolvableSubgroup(A);
+    ^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:93
+        AddInfoCover( Q, P, M, U );
+        ^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:96
+        LinearActionAutGrp( A, P, M );
+        ^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:103
+        baseU := EcheloniseMat( baseU );
+                 ^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:104
+        PGOrbitStabilizer( A, baseU, baseN, false );
+        ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:111
+        A := InduceAutGroup( A, Q, P, M, U );
+             ^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:125
+    PGHybridOrbitStabilizer(A,A.glAutos,A.agAutos,Cimg,OnSubs,true);
+    ^^^^^^^^^^^^^^^^^^^^^^^
+#I  resclasses package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  sophus package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  tomlib package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/FR/gap/helpers\
+.gi:70
+        command := IO_FindExecutable(prog);
+                   ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/FR/gap/helpers\
+.gi:74
+            command := IO_FindExecutable(a[1]);
+                       ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/FR/gap/helpers\
+.gi:488
+                return ValueGlobal("JupyterRenderable")(rec(("image/svg+xml") \
+:=IO_PipeThrough("dot",["-Tsvg"],S)),rec());
+                                                                              \
+  ^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/FR/gap/mealy.g\
+i:1199
+        return ValueGlobal("JupyterRenderable")(rec(("image/svg+xml") :=IO_Pip\
+eThrough("dot",["-Tsvg"],MM2DOT@(M))),rec());
+                                                                        ^^^^^^\
+^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/Documents/code/geometry\
+_cohomology_gap/results/searches/cloud_selection/cloud_tower.g:65
+    for j in [1..d] do Add(coeffs, n mod p); n := QuoInt(n,p); od;
+        ^
+Syntax warning: Unbound global variable in /home/pedro/Documents/code/geometry\
+_cohomology_gap/results/searches/cloud_selection/cloud_tower.g:67
+    for j in [1..d] do c := c + (coeffs[j]*One(GF(p)))*cs[idx[j]]; od;
+        ^
+Syntax warning: Unbound global variable in /home/pedro/Documents/code/geometry\
+_cohomology_gap/results/searches/cloud_selection/cloud_tower.g:84
+  for j in [1..d] do Add(coeffs, n mod p); n := QuoInt(n,p); od;
+      ^
+Syntax warning: Unbound global variable in /home/pedro/Documents/code/geometry\
+_cohomology_gap/results/searches/cloud_selection/cloud_tower.g:86
+  for j in [1..d] do c := c + (coeffs[j]*One(GF(p)))*cs[idx[j]]; od;
+      ^
+STEP order 81 s 4 k 17 eta 0.6447254807906414 forced 4
+  cloud [ [ 9, 54 ], [ 27, 24 ], [ 81, 3 ] ]
+  H2 dim 3 candidates 26
+  scan ms 390 min k 35 minimizers 18
+  CHOSEN code 3 coeffs [ 0, 1, 0 ] id [ 243, 3 ]
+  child k 35 order 243 eta 0.6472434539758699
+  S size 8 Sdesc [ [ 9, 9 ], [ 1, 81 ], [ 9, 9 ], [ 9, 9 ], [ 1, 81 ], 
+  [ 9, 9 ], [ 9, 9 ], [ 9, 9 ] ]
+  child cloud [ [ 27, 234 ], [ 243, 9 ] ]
+  BC 0.5341557445131836 Hellinger2 0.4658442554868164
+STEP order 243 s 5 k 35 eta 0.6472434539758699 forced 0
+  cloud [ [ 27, 234 ], [ 243, 9 ] ]
+  H2 dim 4 candidates 80
+  scan ms 2517 min k 41 minimizers 36
+  CHOSEN code 3 coeffs [ 0, 1, 0, 0 ] id [ 729, 37 ]
+  child k 41 order 729 eta 0.5633731610033259
+  S size 2 Sdesc [ [ 9, 27 ], [ 9, 27 ] ]
+  child cloud [ [ 27, 648 ], [ 81, 54 ], [ 243, 24 ], [ 729, 3 ] ]
+  BC 0.9601037420435428 Hellinger2 0.03989625795645724
+STEP order 729 s 6 k 41 eta 0.5633731610033259 forced 0
+  cloud [ [ 27, 648 ], [ 81, 54 ], [ 243, 24 ], [ 729, 3 ] ]
+  H2 dim 5 candidates 242
+  scan ms 13454 min k 43 minimizers 72
+  CHOSEN code 30 coeffs [ 0, 1, 0, 1, 0 ] id n/a
+  child k 43 order 2187 eta 0.4890845549282399
+  S size 0 Sdesc [  ]
+  child cloud [ [ 27, 1944 ], [ 81, 162 ], [ 243, 72 ], [ 729, 6 ], 
+  [ 2187, 3 ] ]
+  BC 0.9992448418968218 Hellinger2 0.0007551581031781662
+STEP order 2187 s 7 k 43 eta 0.4890845549282399 forced 12
+  cloud [ [ 27, 1944 ], [ 81, 162 ], [ 243, 72 ], [ 729, 6 ], [ 2187, 3 ] ]
+  H2 dim 4 candidates 80
+  scan ms 5777 min k 81 minimizers 36
+  CHOSEN code 27 coeffs [ 0, 0, 0, 1 ] id n/a
+  child k 81 order 6561 eta 0.5
+  S size 18 Sdesc [ [ 1, 2187 ], [ 1, 2187 ], [ 9, 243 ], [ 9, 243 ], 
+  [ 9, 243 ], [ 9, 243 ], [ 81, 27 ], [ 81, 27 ], [ 81, 27 ], [ 81, 27 ], 
+  [ 81, 27 ], [ 81, 27 ], [ 81, 27 ], [ 81, 27 ], [ 81, 27 ], [ 81, 27 ], 
+  [ 81, 27 ], [ 81, 27 ] ]
+  child cloud [ [ 27, 2916 ], [ 81, 3402 ], [ 243, 108 ], [ 729, 126 ], 
+  [ 6561, 9 ] ]
+  BC 0.8550587522317928 Hellinger2 0.1449412477682072
+STEP order 6561 s 8 k 81 eta 0.5 forced 0
+  cloud [ [ 27, 2916 ], [ 81, 3402 ], [ 243, 108 ], [ 729, 126 ], [ 6561, 9 ] 
+ ]
+  H2 dim 4 candidates 80
+  scan ms 10643 min k 99 minimizers 54
+  CHOSEN code 3 coeffs [ 0, 1, 0, 0 ] id n/a
+  child k 99 order 19683 eta 0.4647398154049042
+  S size 8 Sdesc [ [ 9, 729 ], [ 9, 729 ], [ 81, 81 ], [ 81, 81 ], 
+  [ 81, 81 ], [ 81, 81 ], [ 81, 81 ], [ 81, 81 ] ]
+  child cloud [ [ 27, 8748 ], [ 81, 8748 ], [ 243, 1782 ], [ 729, 324 ], 
+  [ 2187, 54 ], [ 6561, 24 ], [ 19683, 3 ] ]
+  BC 0.982176656668536 Hellinger2 0.01782334333146396
+STEP order 19683 s 9 k 99 eta 0.4647398154049042 forced 0
+  cloud [ [ 27, 8748 ], [ 81, 8748 ], [ 243, 1782 ], [ 729, 324 ], 
+  [ 2187, 54 ], [ 6561, 24 ], [ 19683, 3 ] ]
+  H2 dim 3 candidates 26
+  scan ms 5143 min k 297 minimizers 26
+  CHOSEN code 1 coeffs [ 1, 0, 0 ] id n/a
+  child k 297 order 59049 eta 0.5182658338644138
+  S size 98 Sdesc [ [ 1, 19683 ], [ 1, 19683 ], [ 3, 6561 ], [ 3, 6561 ], 
+  [ 3, 6561 ], [ 3, 6561 ], [ 3, 6561 ], [ 3, 6561 ], [ 3, 6561 ], 
+  [ 3, 6561 ], [ 9, 2187 ], [ 9, 2187 ], [ 9, 2187 ], [ 9, 2187 ], 
+  [ 9, 2187 ], [ 9, 2187 ], [ 81, 243 ], [ 81, 243 ], [ 81, 243 ], 
+  [ 27, 729 ], [ 27, 729 ], [ 27, 729 ], [ 27, 729 ], [ 27, 729 ], 
+  [ 27, 729 ], [ 81, 243 ], [ 27, 729 ], [ 27, 729 ], [ 27, 729 ], 
+  [ 27, 729 ], [ 27, 729 ], [ 27, 729 ], [ 81, 243 ], [ 81, 243 ], 
+  [ 81, 243 ], [ 81, 243 ], [ 81, 243 ], [ 81, 243 ], [ 81, 243 ], 
+  [ 81, 243 ], [ 81, 243 ], [ 81, 243 ], [ 81, 243 ], [ 81, 243 ], 
+  [ 81, 243 ], [ 81, 243 ], [ 81, 243 ], [ 81, 243 ], [ 81, 243 ], 
+  [ 81, 243 ], [ 729, 27 ], [ 729, 27 ], [ 729, 27 ], [ 729, 27 ], 
+  [ 729, 27 ], [ 729, 27 ], [ 729, 27 ], [ 729, 27 ], [ 729, 27 ], 
+  [ 243, 81 ], [ 243, 81 ], [ 243, 81 ], [ 243, 81 ], [ 243, 81 ], 
+  [ 243, 81 ], [ 243, 81 ], [ 243, 81 ], [ 243, 81 ], [ 243, 81 ], 
+  [ 243, 81 ], [ 243, 81 ], [ 243, 81 ], [ 243, 81 ], [ 243, 81 ], 
+  [ 243, 81 ], [ 243, 81 ], [ 243, 81 ], [ 729, 27 ], [ 729, 27 ], 
+  [ 729, 27 ], [ 243, 81 ], [ 243, 81 ], [ 243, 81 ], [ 243, 81 ], 
+  [ 243, 81 ], [ 243, 81 ], [ 243, 81 ], [ 243, 81 ], [ 243, 81 ], 
+  [ 243, 81 ], [ 243, 81 ], [ 243, 81 ], [ 243, 81 ], [ 243, 81 ], 
+  [ 243, 81 ], [ 243, 81 ], [ 243, 81 ], [ 243, 81 ] ]
+  child cloud [ [ 81, 26244 ], [ 243, 26244 ], [ 729, 5346 ], [ 2187, 972 ], 
+  [ 6561, 162 ], [ 19683, 72 ], [ 59049, 9 ] ]
+  BC 0.692622453143779 Hellinger2 0.307377546856221
+STEP order 59049 s 10 k 297 eta 0.5182658338644138 forced 0
+  cloud [ [ 81, 26244 ], [ 243, 26244 ], [ 729, 5346 ], [ 2187, 972 ], 
+  [ 6561, 162 ], [ 19683, 72 ], [ 59049, 9 ] ]
+  H2 dim 4 candidates 80
+  scan ms 50072 min k 555 minimizers 54
+  CHOSEN code 1 coeffs [ 1, 0, 0, 0 ] id n/a
+  child k 555 order 177147 eta 0.5228884226305636
+  S size 128 Sdesc [ [ 1, 59049 ], [ 1, 59049 ], [ 3, 19683 ], [ 3, 19683 ], 
+  [ 3, 19683 ], [ 3, 19683 ], [ 3, 19683 ], [ 3, 19683 ], [ 3, 19683 ], 
+  [ 3, 19683 ], [ 9, 6561 ], [ 9, 6561 ], [ 9, 6561 ], [ 9, 6561 ], 
+  [ 9, 6561 ], [ 9, 6561 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], 
+  [ 81, 729 ], [ 3, 19683 ], [ 3, 19683 ], [ 9, 6561 ], [ 9, 6561 ], 
+  [ 9, 6561 ], [ 9, 6561 ], [ 9, 6561 ], [ 9, 6561 ], [ 81, 729 ], 
+  [ 81, 729 ], [ 81, 729 ], [ 27, 2187 ], [ 27, 2187 ], [ 27, 2187 ], 
+  [ 27, 2187 ], [ 27, 2187 ], [ 27, 2187 ], [ 81, 729 ], [ 3, 19683 ], 
+  [ 3, 19683 ], [ 9, 6561 ], [ 9, 6561 ], [ 9, 6561 ], [ 9, 6561 ], 
+  [ 9, 6561 ], [ 9, 6561 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], 
+  [ 81, 729 ], [ 27, 2187 ], [ 27, 2187 ], [ 27, 2187 ], [ 27, 2187 ], 
+  [ 27, 2187 ], [ 27, 2187 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], 
+  [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], 
+  [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], 
+  [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], 
+  [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], 
+  [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], 
+  [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], 
+  [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], 
+  [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], 
+  [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], 
+  [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], [ 81, 729 ], 
+  [ 81, 729 ], [ 729, 81 ], [ 729, 81 ], [ 729, 81 ], [ 729, 81 ], 
+  [ 729, 81 ], [ 729, 81 ], [ 729, 81 ], [ 729, 81 ], [ 729, 81 ], 
+  [ 729, 81 ], [ 729, 81 ], [ 729, 81 ], [ 729, 81 ], [ 729, 81 ], 
+  [ 729, 81 ], [ 729, 81 ], [ 729, 81 ], [ 729, 81 ] ]
+  child cloud [ [ 81, 39366 ], [ 243, 118098 ], [ 2187, 17982 ], 
+  [ 6561, 972 ], [ 19683, 594 ], [ 59049, 126 ], [ 177147, 9 ] ]
+  BC 0.9057088810798624 Hellinger2 0.09429111892013764
+STEP order 177147 s 11 k 555 eta 0.5228884226305636 forced 0
+  cloud [ [ 81, 39366 ], [ 243, 118098 ], [ 2187, 17982 ], [ 6561, 972 ], 
+  [ 19683, 594 ], [ 59049, 126 ], [ 177147, 9 ] ]
+  H2 dim 5 candidates 242
+  scan ms 278674 min k 801 minimizers 54
+  CHOSEN code 27 coeffs [ 0, 0, 0, 1, 0 ] id n/a
+  child k 801 order 531441 eta 0.5071444081495066
+  S size 122 Sdesc [ [ 1, 177147 ], [ 1, 177147 ], [ 3, 59049 ], 
+  [ 3, 59049 ], [ 3, 59049 ], [ 3, 59049 ], [ 3, 59049 ], [ 3, 59049 ], 
+  [ 3, 59049 ], [ 3, 59049 ], [ 3, 59049 ], [ 3, 59049 ], [ 3, 59049 ], 
+  [ 3, 59049 ], [ 9, 19683 ], [ 9, 19683 ], [ 9, 19683 ], [ 9, 19683 ], 
+  [ 9, 19683 ], [ 9, 19683 ], [ 9, 19683 ], [ 9, 19683 ], [ 9, 19683 ], 
+  [ 9, 19683 ], [ 9, 19683 ], [ 9, 19683 ], [ 9, 19683 ], [ 9, 19683 ], 
+  [ 9, 19683 ], [ 9, 19683 ], [ 9, 19683 ], [ 9, 19683 ], [ 81, 2187 ], 
+  [ 81, 2187 ], [ 81, 2187 ], [ 81, 2187 ], [ 81, 2187 ], [ 81, 2187 ], 
+  [ 81, 2187 ], [ 81, 2187 ], [ 81, 2187 ], [ 81, 2187 ], [ 81, 2187 ], 
+  [ 81, 2187 ], [ 81, 2187 ], [ 81, 2187 ], [ 81, 2187 ], [ 81, 2187 ], 
+  [ 81, 2187 ], [ 81, 2187 ], [ 81, 2187 ], [ 81, 2187 ], [ 81, 2187 ], 
+  [ 81, 2187 ], [ 81, 2187 ], [ 81, 2187 ], [ 81, 2187 ], [ 81, 2187 ], 
+  [ 81, 2187 ], [ 81, 2187 ], [ 81, 2187 ], [ 81, 2187 ], [ 81, 2187 ], 
+  [ 81, 2187 ], [ 81, 2187 ], [ 27, 6561 ], [ 27, 6561 ], [ 27, 6561 ], 
+  [ 27, 6561 ], [ 27, 6561 ], [ 27, 6561 ], [ 81, 2187 ], [ 81, 2187 ], 
+  [ 81, 2187 ], [ 81, 2187 ], [ 81, 2187 ], [ 81, 2187 ], [ 81, 2187 ], 
+  [ 81, 2187 ], [ 81, 2187 ], [ 81, 2187 ], [ 81, 2187 ], [ 81, 2187 ], 
+  [ 81, 2187 ], [ 81, 2187 ], [ 81, 2187 ], [ 81, 2187 ], [ 81, 2187 ], 
+  [ 81, 2187 ], [ 81, 2187 ], [ 81, 2187 ], [ 81, 2187 ], [ 81, 2187 ], 
+  [ 81, 2187 ], [ 81, 2187 ], [ 81, 2187 ], [ 81, 2187 ], [ 81, 2187 ], 
+  [ 27, 6561 ], [ 27, 6561 ], [ 27, 6561 ], [ 27, 6561 ], [ 27, 6561 ], 
+  [ 27, 6561 ], [ 2187, 81 ], [ 2187, 81 ], [ 2187, 81 ], [ 2187, 81 ], 
+  [ 2187, 81 ], [ 2187, 81 ], [ 2187, 81 ], [ 2187, 81 ], [ 2187, 81 ], 
+  [ 2187, 81 ], [ 2187, 81 ], [ 2187, 81 ], [ 2187, 81 ], [ 2187, 81 ], 
+  [ 2187, 81 ], [ 2187, 81 ], [ 2187, 81 ], [ 2187, 81 ] ]
+  child cloud [ [ 243, 472392 ], [ 2187, 39366 ], [ 6561, 16524 ], 
+  [ 19683, 2268 ], [ 59049, 756 ], [ 177147, 126 ], [ 531441, 9 ] ]
+  BC 0.8744736612635707 Hellinger2 0.1255263387364293
+TOWER END

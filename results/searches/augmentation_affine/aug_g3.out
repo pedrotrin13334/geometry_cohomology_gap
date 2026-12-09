@@ -1,0 +1,10 @@
+dim I 26 dim I3 20
+dim M 6
+module elements 729
+Syntax warning: Unbound global variable in /tmp/aug_g3.g:63
+  A := List([1..Length(B)], i -> List([1..Length(B)], j -> Coefficients(B, ima\
+ges[i])[j]));
+                                                                           ^^^\
+^^^
+affine group order 6561
+classes 417
