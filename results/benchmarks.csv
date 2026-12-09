@@ -17,3 +17,5 @@ date,computation,input,implementation,wall_s,cpu_s,maxrss_kb,notes
 2026-12-09,Cloud state counts base 12 path,all min-split ties; levels s=4 to 14,pure GAP,67.47,,,counts 1 except s=12 and s=14 (2)
 2026-12-09,Cloud state counts base 9 path,all min-split ties; levels s=4 to 12,pure GAP,12.76,,,counts 1 except s=8 (2)
 2026-12-09,Cloud state counts base 297 path,all min-split ties; levels s=6 to 12,pure GAP,57.47,,,counts 1 except s=7 (2)
+2026-12-09,Base-group two-level profile,order-81 base; 2186 cocycles; 2186 child cohomology scans,pure GAP with C scanner,109.14,,,three profiles 0-2 with 1296 codes; 8-2 with 864; 32-2 with 26; greedy profile is two-level optimal
+2026-12-09,Order-81 two-level tie scan,14 groups of order 81; 3724 cocycles; exhaustive,pure GAP with C scanner,226.62,,,two minimum ties in groups 4 and 10; tied profiles share final cloud and both budget sums

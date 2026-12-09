@@ -28,8 +28,8 @@ import re, sys, math
 import numpy as np
 
 P = 3
-ORDER1 = 729      # Q2
-ORDER2 = 2187     # E
+ORDER1 = int(sys.argv[2]) if len(sys.argv) > 2 else 729
+ORDER2 = int(sys.argv[3]) if len(sys.argv) > 3 else 2187
 
 def parse(path):
     rows = []

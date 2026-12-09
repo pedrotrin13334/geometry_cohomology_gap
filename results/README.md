@@ -99,8 +99,12 @@
   non-isomorphic child clouds, and the number of distinct clouds among
   the minimum-split ties stays at 1 or 2 along all computed paths, so
   the tower admits a finite-state cloud automaton description. The
-  optimal transports, the moment recursions and the four-state kernel
-  geometry are documented in the directory README. Module lifts of
+  first transition tables of the automaton are recorded, and an
+  exhaustive two-level scan of all order-81 groups finds exactly two
+  minimum ties, with the tied profiles sharing the endpoint and both
+  budget sums in each case. The optimal transports, the
+  moment recursions and the four-state kernel geometry are documented
+  in the directory README. Module lifts of
   dimension 2 and 3 are worse. The directory README includes a full
   reproduction guide with the scanner build, the validation scripts,
   the landscape, every tower and every probe.

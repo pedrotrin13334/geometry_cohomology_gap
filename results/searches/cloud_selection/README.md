@@ -782,6 +782,30 @@ class, matching `mass_tradeoff.g`. Including both identity classes the
 common value is 0.551440. The C1 sum is the total centralizer load over
 the two splits.
 
+The class budget has a simple explanation. Telescoping the lift formula
+over two levels gives
+
+    k(F) = k(Q) + (p-1)(2 + S0 + S1),
+
+so S0 + S1 = (k(F) - k(Q))/(p-1) - 2. Minimizing the two-level split
+sum is the same as minimizing the final class number k(F). Every
+class-optimal pair has k(F) = 97 at Q2, hence S0 + S1 = 26. The
+conservation of the class budget is the additivity of the lift formula,
+not an independent invariant. The nontrivial content is in the geometry
+of the minimizing set, not in the sum.
+
+The identity generalizes to a central kernel C_p^r. After r levels,
+
+    k(F) = k(Q) + (p-1)(r + S_0 + ... + S_{r-1}),
+
+so the r-level class budget is the class number of the final extension
+F. Minimizing over r-level chains is minimizing k(F) over the central
+extensions of Q with an order-p^r abelian kernel and a flag. The split
+schedule is a factorization of the chosen extension, and the class cost
+does not depend on the factorization. This is the parametrized form of
+the conservation: the parameter is the kernel rank r, and the bound is
+the minimum final class number at that rank.
+
 The endpoint is unique as well. Both class-optimal profiles produce the
 same cloud at order 6561,
 
@@ -794,15 +818,34 @@ mean. The moved mass and C1 sums are additional invariants of the
 factorization, not functions of the endpoint alone. The two-step
 class-optimal lift is therefore cloud-deterministic at the critical
 group. Every optimal two-level choice lands on the same cloud, and only
-the timing of the transport differs. The two class-optimal rows, 1944 of
-the 2186 cocycles, have the same total W1 budget 56 and the same total
-moved mass. Only the timing differs. The conservation law is therefore
-a transport statement: over two levels the split can be moved between
-the levels but neither the Wasserstein budget nor the Fisher mass can
-be reduced. The 486 cocycles with S0 = 0 spend nothing now and
-everything next. The 1458 cocycles with S0 = 8 split the budget
-differently. The 242 cocycles with S0 = 40 pay 88 over two levels, so
-they are not competitive.
+the timing of the transport differs.
+
+The two class-optimal rows, 1944 of the 2186 cocycles, have the same
+total W1 budget 56 and the same total moved mass. The W1 budget is the
+class budget and is fixed by the endpoint. The moved mass is the
+additional invariant. Over two levels the split can be moved between
+the levels, but neither the endpoint class number nor the total moved
+mass can be reduced. The 486
+cocycles with S0 = 0 spend nothing now and everything next. The 1458
+cocycles with S0 = 8 split the budget differently. The 242 cocycles
+with S0 = 40 pay 88 over two levels, so they are not competitive.
+
+The base group gives the contrast. The same enumeration over its 2186
+cocycles, with a run time of 109 seconds, produces three profiles:
+
+| S0 | S1 | cocycles | first cloud | final cloud | budgets (M0,M1,C10,C11) |
+|----|----|----------|-------------|-------------|--------------------------|
+| 0 | 2 | 1296 | 27:216, 81:24, 243:3 | 27:648, 81:72, 729:9 | 1, 3, 81, 729 |
+| 8 | 2 | 864 | 27:162, 81:72, 243:9 | 27:486, 81:216, 243:18, 729:9 | 21, 3, 405, 729 |
+| 32 | 2 | 26 | 81:216, 243:27 | 81:648, 243:72, 729:9 | 81, 3, 1377, 729 |
+
+At the base the first-level minimum S0 = 0 also has the minimum second
+level S1 = 2, so the greedy profile is the two-level optimum. Each
+profile has a unique first and final cloud, and the profiles have
+different endpoints and different budgets. The Q2 conservation is a tie
+phenomenon. At Q2 two different first-level strata reach the same
+two-level class cost and then share the endpoint. At the base there is
+no tie, so there is nothing to conserve.
 
 ### Parametrized paths and the envelope
 
@@ -874,9 +917,10 @@ load 11178, yet their Fisher-Rao distance is 1.347. The same class
 cost can therefore be realized by two geometrically distinct transport
 plans.
 
-The four cloud states are four non-isomorphic child groups. The center
-orders are 27, 3, 3 and 9, the derived subgroup orders are 27, 81, 81
-and 81, and the abelian invariants are [3,3,9] and [3,3,3]. The two
+The four cloud states are four non-isomorphic child groups. In the
+probe order S0 = 40, then S0 = 0, then the two S0 = 8 realizations, the
+center orders are 27, 3, 3, 9, the derived subgroup orders are 27, 81,
+81, 81, and the abelian invariants are [3,3,9] and [3,3,3]. The two
 S0=8 realizations differ in the center, 3 against 9. The conservation
 therefore relates non-isomorphic groups: the three class-optimal child
 types all lead to the same final cloud.
@@ -934,6 +978,97 @@ split count are linear coordinates on the state. The four-state
 computation at the critical group is the first transition table of this
 cloud automaton.
 
+### The cloud automaton
+
+Fix a group Q and its H^2(Q,F_p). The tree of cocycles has as vertices
+the groups reached by successive central C_p lifts, and as edges the
+nonzero cocycles. The cloud map sends a vertex to its element cloud.
+The fibre of a cloud state P is the set of cocycle edges at the parent
+that produce P. The cloud automaton has the distinct clouds as states
+and the minimum-split lifts as transitions, labelled by the fibre size
+and the transport data.
+
+At Q2, of order 729 with k = 41 and D = 7, the parent cloud is
+27:648, 81:72, 729:9. The four child states are:
+
+| state | fibre | S0 | M0 | C10 | S1 | M1 | C11 | child cloud | final cloud |
+|-------|-------|----|----|-----|----|----|-----|-------------|-------------|
+| 1 | 242 | 40 | 729 | 7857 | 2 | 3 | 6561 | 81:1944, 243:216, 2187:27 | 81:5832, 243:648, 2187:72, 6561:9 |
+| 2 | 486 | 0 | 1 | 729 | 26 | 1203 | 10449 | 27:1944, 81:216, 729:24, 2187:3 | 27:2916, 81:2916, 243:648, 729:36, 2187:36, 6561:9 |
+| 3 | 486 | 8 | 73 | 1377 | 18 | 987 | 9801 | 27:1944, 243:216, 729:24, 2187:3 | 27:2916, 81:2916, 243:648, 729:36, 2187:36, 6561:9 |
+| 4 | 972 | 8 | 165 | 2349 | 18 | 711 | 8829 | 27:1458, 81:702, 729:18, 2187:9 | 27:2916, 81:2916, 243:648, 729:36, 2187:36, 6561:9 |
+
+The fibres sum to 2186. States 2, 3 and 4 all have two-level sum 26 and
+transition to the same final cloud. State 1 has sum 42 and a different
+final cloud. The automaton is deterministic at the optimum. The
+minimum-split transition from the parent is state 2, with S0 = 0 and
+fibre 486, and its next optimum is S1 = 26. The capacity-investing
+states 3 and 4 reach the same endpoint.
+
+At the base, of order 81 with k = 33 and D = 7, the parent cloud is
+27:72, 81:9. The three child states are:
+
+| state | fibre | S0 | M0 | C10 | S1 | M1 | C11 | child cloud | final cloud |
+|-------|-------|----|----|-----|----|----|-----|-------------|-------------|
+| 1 | 26 | 32 | 81 | 1377 | 2 | 3 | 729 | 81:216, 243:27 | 81:648, 243:72, 729:9 |
+| 2 | 864 | 8 | 21 | 405 | 2 | 3 | 729 | 27:162, 81:72, 243:9 | 27:486, 81:216, 243:18, 729:9 |
+| 3 | 1296 | 0 | 1 | 81 | 2 | 3 | 729 | 27:216, 81:24, 243:3 | 27:648, 81:72, 729:9 |
+
+The two-level sums are 34, 10 and 2. Each state transitions to a
+different final cloud, and the optimal state is the greedy one, state 3.
+
+The fibres are the sets on which a self-similar action has to act. The
+stabiliser of a state in Aut(Q) x GL(D,p) permutes its fibre and
+preserves the cloud. The next computation is the orbit decomposition
+of each fibre under Aut(Q). If the orbits are few, the states can be
+refined to orbit states, and the self-similar group is generated by the
+fibre permutations. The endpoint cloud is constant on each state in
+the data, so the tables do not depend on which optimal second lift is
+chosen. The two tables above are the first two levels of this
+automaton.
+
+### The shared-endpoint law on the order-81 landscape
+
+`tie_scan.g` enumerates the full two-level trade-off for every group of
+order 81 with D <= 7. That is 14 groups and 3724 cocycles, in 227
+seconds. `tie_analysis.py` separates the groups where the two-level
+minimum is attained by more than one profile. Exactly two groups have
+such a tie.
+
+| group | k | D | minimum S0+S1 | profiles | final cloud | moved mass | C1 sum |
+|-------|---|----|---------------|----------|-------------|------------|--------|
+| 4 | 33 | 3 | 34 | (0,34):18, (32,2):8 | 81:648, 243:72, 729:9 | 1.012345679 | 2106 |
+| 10 | 17 | 3 | 18 | (8,10):6, (16,2):2 | 27:486, 81:216, 243:18, 729:9 | 1.012345679 | 1242 |
+
+In both ties the two profiles share the final cloud, the total moved
+mass and the total C1 load. The two profiles are complementary in the
+transport. In group 4 the (0,34) profile moves the whole cloud at the
+second level and the (32,2) profile moves the whole cloud at the first
+level. The endpoint is the same.
+
+The two endpoints are not new states. They are exactly the base
+group's S0=32 and S0=8 endpoints. Cloud states recur across different
+groups, which supports a small universal state set for the automaton.
+
+The other 12 groups have a unique two-level minimum, so the law has no
+tie to act on there. At several of those groups the budgets vary
+within the optimal profile, so the budget constancy is not automatic.
+The content of the table is that at every two-level minimum tie in the
+order-81 landscape, the tied profiles share the endpoint and both
+geometric budget sums. This is the shared-endpoint law, and it is the
+mechanism behind the sawtooth. Retiming the split between the two
+levels does not change the endpoint or its transport budget.
+
+The scan also gives a base-selection criterion. The two-level growth
+ratio k(F)/k is the final class number divided by the current one at
+the two-level optimum. Across the 14 groups it ranges from 1.242 at
+`SmallGroup(81,12)` to 9.000 at the elementary abelian group. The base
+group has the smallest ratio in the whole order-81 landscape. The next
+smallest is 1.296 at the abelian groups 2, 5 and 11, which start with
+k = 81. The criterion agrees with the long-run towers, where
+`SmallGroup(81,12)` is the best base. A base search can therefore rank
+candidates by their two-step growth ratio before running any tower.
+
 ## Conclusion
 
 The central C_p construction is optimal at each level in the strong
@@ -962,11 +1097,14 @@ restrictions. Neither holds in the computed families.
 
 The experiment does not produce a subexponential group over the
 computed range. It produces the exact calculus that reduces the
-construction to the splitting set, the Fisher mass identity that
-separates class count from cloud movement, and the precise conditions
-that a successful custom construction must satisfy. The next decisive
-test is a longer tower, or a proof that the splitting fraction has a
-positive limit.
+construction to the splitting set, the transport form of the lift that
+makes the class increment a Wasserstein cost, the two-level identity
+that makes the class budget the final class number, and the cloud
+automaton that collapses the candidate sets to one or two states per
+level. The next decisive test is a proof that the minimum final class
+number grows at a positive linear rate in k along every tower, or a
+construction of a base where the cloud automaton has bounded state
+space and the split fraction tends to zero.
 
 ## Reproduction
 
@@ -1005,6 +1143,34 @@ Probes:
     gap -q zero_probe6.g           # all optimal children at the order-729 group
     gap -q full_tradeoff_Q2.g      # all 2186 cocycles, (S0,S1) map
 
+Transport, kernel and cloud states:
+
+    python3 cloud_transport.py tower_base12_fisher.out
+    python3 cloud_stats.py tower_base12_fisher.out > cloud_stats.out
+    python3 cloud_stats_norm.py > cloud_stats_norm.out
+    python3 transport_envelope.py
+    gap -q candidate_clouds.g > candidate_clouds.out
+    python3 kernel_geometry.py candidate_clouds.out
+    gap -q candidate_clouds_base.g > candidate_clouds_base.out
+    python3 kernel_geometry.py candidate_clouds_base.out 81 243
+    gap -q invariant_probe.g > invariant_probe.out
+    gap -q cloud_tower_states.g > tower_states.out
+    gap -q cloud_tower_states12.g > tower_states12.out
+    gap -q cloud_tower_states9.g > tower_states9.out
+    gap -q cloud_tower_states297.g > tower_states297.out
+    gap -q cloud_tower_transport.g > tower_transport_c1.out
+    gap -q cloud_tower_transport_mass.g > tower_transport_mass.out
+    gap -q tie_scan.g > tie_scan.out
+    python3 tie_analysis.py tie_scan.out
+    python3 cloud_automaton.py candidate_clouds.out 729 "27:648, 81:72, 729:9"
+    python3 cloud_automaton.py candidate_clouds_base.out 81 "27:72, 81:9"
+
+The two transport policy scripts are variants of `cloud_tower_fast.g`
+and therefore run on the Gupta-Sidki base. They were stopped at `s = 17`
+after the comparison was conclusive. The load policy matches the
+Gupta-Sidki Fisher path there. The moved-mass policy diverges at
+`s = 16`.
+
 Tables:
 
     python3 parse_base_scan.py
@@ -1032,11 +1198,23 @@ Data map:
   landscape of all groups of order 3^4 to 3^6.
 - `scan_splitting.c`: the excess-stratified C scanner.
 - `cloud_tower*.g`: the tower scripts (greedy, Fisher, capacity,
-  floor, lookahead, beam).
+  floor, lookahead, beam, transport policies, cloud-state counts).
 - `validate_*.g`: the method validations.
 - `zero_probe*.g`, `full_tradeoff_Q2.g`: the forced-jump and trade-off
   probes.
+- `candidate_clouds*.g`, `invariant_probe.g`: the full per-cocycle
+  cloud and two-level profiles at the critical group and at the base,
+  and the group invariant probe.
+- `tie_scan.g`, `tie_analysis.py`: the exhaustive two-level trade-off
+  over all groups of order 81 and the shared-endpoint test.
+- `cloud_automaton.py`: the first transition tables of the cloud
+  automaton.
+- `cloud_transport.py`, `cloud_stats.py`, `cloud_stats_norm.py`,
+  `transport_envelope.py`, `kernel_geometry.py`: the transport,
+  information and kernel analysis.
 - `tower_*.out`, `tower_*.csv`: every run and its table.
+- `candidate_clouds*.out`, `kernel_geometry*.out`,
+  `tower_*_transport.csv`: the candidate datasets and their analysis.
 - `gs3_full_spectra.*`: the full Gupta-Sidki spectra at levels 3 and 4.
 - `module_dim2_order81.*`, `module_dim3_order243.*`: the module lift
   experiments.

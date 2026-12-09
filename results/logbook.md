@@ -996,10 +996,6 @@ The conservation is the mechanism behind the sawtooth and rules out
 redistribution between two consecutive levels as a way around the
 forced jump.
 
-A reproduction guide, with commands for the scanner, the validations,
-the landscape, every tower and every probe, is in
-`results/searches/cloud_selection/README.md` under "Reproduction".
-
 #### Transport geometry of the lift
 
 The element cloud is the probability measure on the centralizer line
@@ -1037,6 +1033,19 @@ moved mass `0.549611`. The `(40,2)` row has budget `88` and mass
 `0.999543`. The split can be timed differently over two levels but
 neither the transport budget nor the Fisher mass can be reduced.
 
+Telescoping the lift formula gives `k(F) = k(Q) + (p-1)(2+S0+S1)`, so
+the two-level split sum is exactly the final class number,
+`S0+S1 = (k(F)-k(Q))/(p-1) - 2`. The class-budget conservation is the
+additivity of the lift formula, not an independent invariant. The
+nontrivial content is that different intermediate groups achieve the
+same minimum final class number and share the final cloud and the
+moved-mass and C1 sums. With a kernel `C_p^r` the identity is
+`k(F) = k(Q) + (p-1)(r + sum S_i)`, so the r-level optimization is a
+single minimization over central extensions with kernel rank r. The
+split schedule is a factorization of the chosen extension and does not
+affect the class cost. The kernel rank is the parametrization of the
+path, and the minimum final class number is the bound at that rank.
+
 The enumeration of all 2186 cocycles also shows that the endpoint is
 unique. Both class-optimal profiles produce the same cloud at order
 6561, with `k = 97` and shells `27:2916, 81:2916, 243:648, 729:36,
@@ -1047,6 +1056,17 @@ cloud, and only the timing of the transport differs. Since the
 two-step composition is a monotone transport, its W1 is the endpoint
 mean difference `97 - 41 = 56`. The moved mass and C1 sums are
 additional invariants of the factorization.
+
+The base group gives the contrast. The same enumeration over its 2186
+cocycles took 109 seconds and produced three profiles: `(0,2)` with
+1296 codes, `(8,2)` with 864 and `(32,2)` with 26. At the base the
+first-level minimum `S0 = 0` also has the minimum second level `S1 = 2`,
+so the greedy profile is the two-level optimum. Each profile has a
+unique first cloud and a unique final cloud, and the profiles have
+different endpoints and budgets. The Q2 conservation is a tie
+phenomenon: two different first-level strata reach the same two-level
+class cost and then share the endpoint. At the base there is no tie,
+so there is nothing to conserve.
 
 A path is parametrized by its split counts `a_s = 1+|S_s|`, with
 `k_s = k_0 + (p-1) sum a_t`. The target bound `a_s <= A k_s^theta` with
@@ -1111,11 +1131,36 @@ count as linear coordinates. That is the clean setting for a
 self-similar action on the clouds. The four-state computation at the
 critical group is the first transition table of this cloud automaton.
 
-Files: `results/searches/cloud_selection/cloud_transport.py`,
-`cloud_stats.py`, `cloud_stats_norm.py`, `transport_envelope.py`,
-`tower_base12_fisher_transport.csv`, `cloud_tower_transport.g`,
-`cloud_tower_transport_mass.g`, `candidate_clouds.g`,
-`kernel_geometry.py`, `cloud_tower_states.g`.
+The first two transition tables are computed by `cloud_automaton.py`.
+At Q2 the parent cloud `27:648, 81:72, 729:9` has four child states
+with fibres `242, 486, 486, 972`. The three class-optimal states share
+the final cloud. The fourth state, with two-level sum `42`, has a
+different endpoint. At the base the parent `27:72, 81:9` has three
+child states with fibres `26, 864, 1296`, two-level sums `34, 10, 2`,
+and three distinct endpoints. The fibres are the sets on which the
+self-similar action must act. The stabiliser of a state in
+`Aut(Q) x GL(D,p)` permutes the fibre, and the next computation is the
+orbit decomposition of the fibres under `Aut(Q)`.
+
+The order-81 landscape test is complete. `tie_scan.g` enumerated the
+two-level trade-off for all 14 groups of order 81 with `D <= 7`, 3724
+cocycles in 227 seconds. Exactly two groups have a two-level minimum
+tie. Group 4 has profiles `(0,34)` with 18 codes and `(32,2)` with 8
+codes, minimum `34`. Group 10 has `(8,10)` with 6 codes and `(16,2)`
+with 2 codes, minimum `18`. In both, the tied profiles share the final
+cloud and both geometric budget sums. The final clouds are the base
+group's `S0=32` and `S0=8` endpoints, so cloud states recur across
+different groups. The other 12 groups have a unique minimum. At
+several no-tie groups the budgets vary within the profile, so the
+budget constancy is not automatic. The shared-endpoint law holds at
+every minimum tie in the landscape.
+
+The scan also gives a base-selection criterion. The two-level growth
+ratio `k(F)/k` ranges from `1.242` at `SmallGroup(81,12)` to `9.000` at
+the elementary abelian group. The base group has the smallest ratio in
+the order-81 landscape. The next smallest is `1.296` at the abelian
+groups 2, 5 and 11. The ranking agrees with the long-run towers, where
+`SmallGroup(81,12)` is the best base.
 
 A reproduction guide, with commands for the scanner, the validations,
 the landscape, every tower and every probe, is in
@@ -1124,7 +1169,14 @@ the landscape, every tower and every probe, is in
 Files: `results/searches/cloud_selection/base_scan.g`,
 `scan_splitting.c`, `cloud_tower_capacity.g`, `cloud_tower_floor.g`,
 `cloud_tower_lookahead.g`, `cloud_tower_beam.g`,
-`zero_probe.g`, `zero_probe6.g`, `full_tradeoff_Q2.g`.
+`zero_probe.g`, `zero_probe6.g`, `full_tradeoff_Q2.g`,
+`cloud_transport.py`, `cloud_stats.py`, `cloud_stats_norm.py`,
+`transport_envelope.py`, `tower_base12_fisher_transport.csv`,
+`cloud_tower_transport.g`, `cloud_tower_transport_mass.g`,
+`candidate_clouds.g`, `candidate_clouds_base.g`, `kernel_geometry.py`,
+`invariant_probe.g`, `cloud_tower_states.g`, `cloud_tower_states12.g`,
+`cloud_tower_states9.g`, `cloud_tower_states297.g`,
+`tie_scan.g`, `tie_analysis.py`, `cloud_automaton.py`.
 
 #### Design obstructions
 

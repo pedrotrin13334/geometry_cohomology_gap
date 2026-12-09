@@ -1,0 +1,23 @@
+groups: 14  cocycles: 3724
+ id    k   D  min    kF   kF/k  tie profiles                           endpoints budgets
+  1   81   1  322   729  9.000 False (80, 242):2                                0    True
+  2   81   3   10   105  1.296 False (8, 2):18                                  0    True
+  3   33   4   10    57  1.727 False (8, 2):12                                  0   False
+  4   33   3   34   105  3.182  True (0, 34):18 (32, 2):8                       1    True
+      profile (0, 34): n=18 final clouds=1 mass=[1.012345679] C1sum=[2106]
+      profile (32, 2): n=8 final clouds=1 mass=[1.012345679] C1sum=[2106]
+  5   81   3   10   105  1.296 False (8, 2):4                                   0    True
+  6   33   2   34   105  3.182 False (32, 2):6                                  0    True
+  7   17   3   10    41  2.412 False (8, 2):8                                   0    True
+  8   17   3   10    41  2.412 False (8, 2):4                                   0    True
+  9   17   4   10    41  2.412 False (8, 2):8                                   0   False
+ 10   17   3   18    57  3.353  True (8, 10):6 (16, 2):2                        1    True
+      profile (8, 10): n=6 final clouds=1 mass=[1.012345679] C1sum=[1242]
+      profile (16, 2): n=2 final clouds=1 mass=[1.012345679] C1sum=[1242]
+ 11   81   6   10   105  1.296 False (8, 2):42                                  0    True
+ 12   33   7    2    41  1.242 False (0, 2):1296                                0    True
+ 13   33   5   10    57  1.727 False (8, 2):36                                  0   False
+ 14   33   5   10    57  1.727 False (8, 2):40                                  0   False
+
+ties at the two-level minimum: 2
+of those, shared final cloud: 2
