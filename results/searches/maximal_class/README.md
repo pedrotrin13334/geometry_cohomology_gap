@@ -67,6 +67,14 @@ sequence. The groups with `k = 19` at level 5 have no maximal class
 descendant at level 6. The unique infinite path is the main line
 `11, 17, 35, 89, 251`, with `k = 3^(n-2) + 8`.
 
+Level 8 was computed with GAP's `Extensions` function rather than the
+SmallGroups library. Only id 386 (the main-line group at level 7) has
+maximal class descendants. There are 54 of them, with class numbers
+`305` and `737`. The 36 groups with `k = 305` have no level-9 maximal
+class descendant. Hence the unique infinite maximal class tower over
+`F_3` is the main line, and its class number is `3^(n-2) + 8` for all
+`n`. The full scan is in `extensions_search.g`.
+
 ## p = 5 and p = 7: the abundance-zero chain
 
 For p = 5 (Poland threshold `p + 2 = 7`):
@@ -105,6 +113,62 @@ subexponential tower, because after the death of `a = 0` the abundance
 has to grow, and in the p = 3 case the growth is exponential
 (`0, 0, 0, 1, 4, 14, 44, 135, 408` for `n = 3, ..., 11`).
 
+## Descendants beyond the SmallGroups library
+
+GAP's pc-group function `Extensions(G, M)` constructs all extensions of
+`G` by an elementary abelian module `M`, using the pc 2-cohomology. For
+the trivial one-dimensional module over `F_p`, this enumerates all
+central extensions by `C_p`. A maximal class descendant of order
+`p^(n+1)` is exactly a central extension of class `n`. The function
+`TwoCocycles(G, M)` gives a basis of the cocycle space, and
+`Extension(G, M, c)` constructs the group for a single cocycle `c`.
+This gives a descendant generator beyond the SmallGroups library.
+
+For `p = 3`, all six maximal class groups of order `3^7` were extended.
+Only the main-line group `SmallGroup(2187,386)` has maximal class
+extensions. It has 54, with class numbers `305` and `737`. The 36
+groups with `k = 305` have no level-9 maximal class descendant. Hence
+the unique infinite maximal class tower over `F_3` is the main line and
+`k(G_n) = 3^(n-2) + 8`.
+
+For `p = 5`, a cocycle sampling scan of all 99 maximal class groups of
+order `5^7` found exactly five capable groups:
+
+```
+id     k      abundance   level-8 child class numbers
+1287   3149   32          3169, 3649, 15649
+1290    749    7          769, 1249
+1301    269    2          289, 769
+1308    269    2          289, 769
+1374     77    0          193
+```
+
+The abundance-zero chain does survive Poland's threshold, but only
+through id 1374. Its full child enumeration gives 3125 extensions and
+2500 maximal class children, and every child has `k = 193`, the minimal
+possible value at level 8, with abundance one. The other capable groups
+have higher abundance.
+
+Every level-8 child in the table was tested at level 9 by taking the
+basis of its cocycle space and constructing the extension for each
+basis vector. All of them are terminal. For example, the `k = 193`
+group at level 8 has a 10-dimensional cocycle space, but every basis
+cocycle gives an extension of class 7, not 8. The same holds for
+`k = 289, 769, 1249, 3169, 3649, 15649`. The class-8 condition is
+linear in the cocycle, so basis testing is complete. The `p = 3`
+main-line level-8 group was used as a control: five of its ten basis
+cocycles give class 8, and the full enumeration finds 54 class-8
+extensions.
+
+The minimal class number along a level-8 child of a capable group is
+therefore attained by a terminal group, and the infinite path, if it
+exists, must pass through a rare child type not found by sampling. The
+data are in `capability_p5_level7.csv`.
+
+The script `extensions_search.g` reproduces the p = 3 part. The p = 5
+part is recorded here, since the full scan of 99 level-7 groups is
+longer than the p = 3 scan.
+
 ## Affine unitriangular extensions
 
 The split extension of `UT_d(F_p)` by its natural module is
@@ -138,6 +202,12 @@ approaching `1/3`.
 
 * `mainline3.g`: builds the p = 3 main line and verifies
   `k(G_n) = 3^(n-2) + 8` for `n = 3..12`.
+* `extensions_search.g`: generates the p = 3 level-8 descendants with
+  GAP's `Extensions` function and tests the terminality of the
+  `k = 305` branch.
+* `cocycle_path.g`: samples the p = 5 cocycle space of
+  `SmallGroup(5^7,1287)`, finds the `k = 3169` level-8 descendant, and
+  tests all basis cocycles of that descendant at level 9.
 * `smallgroups_stats.g`: prints the maximal class tree statistics for
   p = 3, 5, 7 using the SmallGroups library.
 * `affine_search.g`: enumerates the affine extensions of `UT_3`.

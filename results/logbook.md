@@ -539,6 +539,62 @@ descend from the `a = 0` groups at level 6.
 Files: `results/searches/maximal_class/README.md`,
 `mainline3.g`, `smallgroups_stats.g`.
 
+#### Coclass graph generation past Poland's threshold
+
+GAP's pc-group function `Extensions(G, M)` constructs all extensions of
+`G` by an elementary abelian module `M` using the pc 2-cohomology. For
+the trivial one-dimensional module over `F_p`, this enumerates all
+central extensions by `C_p`. A maximal class descendant of order
+`p^(n+1)` is exactly a central extension of class `n`. This gives a
+descendant generator beyond the SmallGroups library.
+
+For `p = 3`, all six maximal class groups of order `3^7` were extended.
+Only the main-line group `SmallGroup(2187,386)` has maximal class
+extensions. It has 54, with class numbers `305` and `737`. The 36
+groups with `k = 305` have no level-9 maximal class descendant. Hence
+the unique infinite maximal class tower over `F_3` is the main line and
+`k(G_n) = 3^(n-2) + 8`.
+
+For `p = 5`, a cocycle sampling scan of all 99 maximal class groups of
+order `5^7` found exactly five capable groups:
+
+```
+id     k      abundance   level-8 child class numbers
+1287   3149   32          3169, 3649, 15649
+1290    749    7          769, 1249
+1301    269    2          289, 769
+1308    269    2          289, 769
+1374     77    0          193
+```
+
+The abundance-zero chain survives Poland's threshold through id 1374.
+The full child enumeration of id 1374 gives 3125 extensions and 2500
+maximal class children, and every child has `k = 193`, the minimal
+possible value at level 8, with abundance one. The other capable groups
+have higher abundance.
+
+Every level-8 child in the table was tested at level 9 by taking a
+basis of its cocycle space and constructing the extension for each
+basis vector. All are terminal. The `k = 193` group at level 8 has a
+10-dimensional cocycle space, but every basis cocycle gives an
+extension of class 7, not 8. The same holds for `k = 289, 769, 1249,
+3169, 3649, 15649`. The class-8 condition is linear in the cocycle, so
+basis testing is complete. The `p = 3` main-line level-8 group is the
+control: five of its ten basis cocycles give class 8, and the full
+enumeration finds 54 class-8 extensions.
+
+The minimal class number at level 8 is therefore attained by a
+terminal group, and the infinite path, if it exists, must pass through
+a rare child type not found by sampling. The data are in
+`capability_p5_level7.csv`.
+
+The pattern is that the minimal class number at each level is attained
+by terminal groups, and every surviving path has to move to higher
+abundance. The infinite path, where it exists, is the one with growing
+abundance.
+
+Files: `extensions_search.g`, `README.md`.
+
 #### Affine unitriangular and congruence groups
 
 The split affine group of `UT_d(F_p)` by its natural module is
