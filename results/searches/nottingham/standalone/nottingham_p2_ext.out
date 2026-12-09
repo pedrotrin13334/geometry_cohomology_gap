@@ -1,0 +1,36 @@
+== p=2 T=13
+classes=97 time_s=1 threads=4
+WALL 0.56 s RSS 1920 KB
+== p=2 T=14
+classes=98 time_s=0 threads=4
+WALL 0.50 s RSS 1920 KB
+== p=2 T=15
+classes=160 time_s=1 threads=4
+WALL 1.02 s RSS 1920 KB
+== p=2 T=16
+classes=161 time_s=2 threads=4
+WALL 1.37 s RSS 1920 KB
+== p=2 T=17
+classes=229 time_s=2 threads=4
+WALL 2.79 s RSS 1920 KB
+== p=2 T=18
+classes=230 time_s=6 threads=4
+WALL 5.20 s RSS 1920 KB
+== p=2 T=19
+classes=364 time_s=12 threads=4
+WALL 12.61 s RSS 2048 KB
+== p=2 T=20
+classes=365 time_s=23 threads=4
+WALL 23.11 s RSS 2176 KB
+== p=2 T=21
+classes=457 time_s=51 threads=4
+WALL 51.03 s RSS 2944 KB
+== p=2 T=22
+classes=458 time_s=109 threads=4
+WALL 108.66 s RSS 3968 KB
+== p=2 T=23
+classes=754 time_s=236 threads=4
+WALL 236.06 s RSS 5888 KB
+== p=2 T=24
+classes=755 time_s=489 threads=4
+WALL 489.01 s RSS 10112 KB

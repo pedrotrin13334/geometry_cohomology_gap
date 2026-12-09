@@ -79,7 +79,43 @@ against the publisher record.
   7, 8, 9 and density `0.716, 0.752, 0.781`, increasing toward one. The
   permutation-module lamplighter tower has density one, and the affine
   unitriangular and congruence-subgroup towers have densities between
-  one third and one half. Every tested tower is exponential.
+  one third and one half. The central cloud towers have density 0.30 to
+  0.58. These are exponential.
+- Extended Nottingham data: the level-quotient class numbers now reach
+  order exponent 17, with values `9, 11, 17, 35, 41, 59, 113, 131, 185,
+  219, 273, 339, 441, 459, 657, 963` and abundances `0, 0, 0, 1, 1, 2,
+  5, 6, 9, 11, 14, 18, 24, 25, 37, 56`. The density falls from `0.4459`
+  at exponent 11 to `0.3691` at exponent 16 and `0.3678` at exponent
+  17, so the last decrement is only `0.0013`. The ratio `k/n^3` falls to
+  `0.136` at exponent 15, then rises through `0.160` at 16 to `0.196` at
+  17, so the cubic fit is breaking down. For p = 5 the abundance is 0
+  through order `5^6`, then `1, 1, 2, 2, 3` at exponents 7 to 11, with
+  class numbers `29, 49, 53, 73, 173, 193, 293, 313, 413` and density
+  falling to `0.34`. On this range the abundance is
+  `max(0, floor((n-5)/2))`, linear in the order exponent. The whole p = 5
+  range is inside Palfy's proven range `t <= 3p+1 = 16`, so it validates
+  the enumerator against the published formula rather than extending it.
+  The new values are the p = 3 ones beyond `t = 10`. Palfy's formula is
+  reproduced exactly on the whole proven range, `n <= 10` for p = 3 and
+  `n <= 16` for p = 5. Beyond it the deviation `d = a - A` from the
+  continuation of Palfy's third branch is `0, 1, 1, 4, 7, 7, 16, 34` at
+  exponents 10 to 17, with increments `1, 0, 3, 3, 0, 9, 18`.
+  The deviation increments measure the split classes beyond Palfy's
+  baseline exactly: the extra split count is `8` times the increment,
+  confirmed in the ramification dumps at `t = 13, 14, 16` and by the
+  identity `S_17 = 153`. The period-3 pair pattern suggested by the
+  increments through 16 predicted 819 classes at exponent 17. The
+  computed value, 963, rejects that pattern and the cubic prediction of
+  755. The exponential fit predicted 1123 and is the closest, but it
+  overshoots by about 14 percent. The flattening density favors
+  `k ~ q^alpha` with `alpha` near `0.37`, a polynomial class growth in
+  `q`, over the polylogarithmic cubic fit. Both readings are
+  subexponential. The `T=19` and `T=20` runs test the plateau.
+  Caveat: Jaikin-Zapirain's `r_n` is the maximum over all quotients of
+  index `n`, and the level quotients are a subsequence, so this does not
+  settle the pro-p question. It is the first tested family whose density
+  stays bounded away from one, and the natural test case for the
+  abundance growth beyond Palfy's range.
 - Why not cohomolo: class growth is a conjugacy invariant.
 - Fit: high for new data. The cube-root conjecture is a quantitative
   refinement for binary branch groups.
@@ -158,5 +194,28 @@ quotients is computed in the following papers.
   `t <= p+1`.
 
 The package computations reproduce these values and extend the table to
-order exponent 14. The growth of the abundance beyond `3p+1` is the open
-quantitative question.
+order exponent 16 for p=3, exponent 23 for p=2, and exponent 11 for p=5.
+The p=5 range lies inside Palfy's theorem, so it validates the
+enumerator. The p=2 and p=3 extensions go beyond `3p+1`.
+
+Two further connections matter.
+
+- Jaikin-Zapirain, "On the number of conjugacy classes in finite
+  p-groups", J. London Math. Soc. (2) 68 (2003), 699-711, DOI
+  10.1112/S002461070300454X. This is the same paper as the pro-p
+  conjugacy growth function `r_n` in Section 4. It proves finiteness of
+  p-groups of given abundance and shows that the Nottingham quotients do
+  not answer Pyber's question on the minimum number of conjugacy classes
+  of a p-group of given order negatively (verify the precise statement).
+  Our abundance growth data is exactly the input to that question for
+  the Nottingham tower.
+- Kourovka Notebook problems 14.89-14.91 (Fernandez-Alcober, O'Brien,
+  Shalev) ask whether coclass is bounded by a function of the abundance,
+  whether a centralizer bound `|C_P(s)| <= p^f(a)` holds, and whether
+  p-groups of every abundance exist. The Nottingham quotients realize
+  abundances `a(n)` growing with the order exponent, so they are a
+  natural test family for these questions.
+
+The growth of the abundance beyond `3p+1` is the open quantitative
+question. No later extension of Palfy's range surfaced in the search.
+The core literature on the abundance is 1998-2009.

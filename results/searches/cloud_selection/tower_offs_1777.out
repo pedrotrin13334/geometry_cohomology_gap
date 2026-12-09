@@ -1,0 +1,286 @@
+#I  autpgrp package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  alnuth package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  crisp package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  ctbllib package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  factint package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  irredsol package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  laguna package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  packagemanager package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  polenta package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/kernels.gi:262
+        F := FieldByMatricesNC( mats );
+             ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/kernels.gi:265
+        rels := RelationLatticeOfTFUnits( F, mats );
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/kernels.gi:288
+            F := FieldByMatricesNC( mats );
+                 ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/kernels.gi:293
+            rels := RelationLatticeOfTFUnits( F, imats );
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/kernels.gi:338
+    F := FieldByMatricesNC( mats );
+         ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/kernels.gi:341
+    if not IsUnitOfNumberField( F, m ) then return false; fi;
+           ^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/kernels.gi:344
+    r := RelationLatticeOfUnits( F, Concatenation( [m], mats ) )[1];
+         ^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:94
+    K := FieldByMatricesNC( linG );
+         ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:99
+    L := FieldByMatrixBasisNC( baseL );
+         ^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:100
+    U := UnitGroup( L );
+         ^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:104
+    exp := IntersectionOfUnitSubgroups( K, linG, linU );
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:155
+    K := FieldByMatricesNC( linG );
+         ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:156
+    baseK := BasisVectors( MaximalOrderBasis( K ) );
+                           ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:165
+    L := FieldByMatrixBasisNC( baseL );
+         ^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:174
+    C := NormCosetsOfNumberField( L, b );
+         ^^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:176
+    C := Filtered( C, x -> IsUnitOfNumberField( K, x ) );
+                           ^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:180
+    U := GeneratorsOfGroup(UnitGroup(L));
+                           ^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:184
+    h := IntersectionOfTFUnitsByCosets( K, linG, C );
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/exam/generic.gi:175
+    F := FieldByMatricesNC([m]);
+         ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/exam/generic.gi:178
+    O := MaximalOrderBasis(F);
+         ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/exam/generic.gi:179
+    U := UnitGroup(F);
+         ^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:51
+    chars := TwoStepCentralizersByLcs(G); Add(chars, C);
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:52
+    bases := List( chars, x -> FrattiniQuotientBase( pcgs, x ) ) * One(f);
+                               ^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:55
+    S := StabilizingMatrixGroup( bases, r, p );
+         ^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:58
+    H := FrattiniQuotientPGroup( G );
+         ^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:59
+    kern := InitAgAutos( H, p );
+            ^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:63
+    A.glAutos := InitGlAutos( H, GeneratorsOfGroup(S) );
+                 ^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:68
+    A.one     := IdentityPGAutomorphism( H );
+                 ^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:76
+    TrySolvableSubgroup(A);
+    ^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:93
+        AddInfoCover( Q, P, M, U );
+        ^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:96
+        LinearActionAutGrp( A, P, M );
+        ^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:103
+        baseU := EcheloniseMat( baseU );
+                 ^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:104
+        PGOrbitStabilizer( A, baseU, baseN, false );
+        ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:111
+        A := InduceAutGroup( A, Q, P, M, U );
+             ^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:125
+    PGHybridOrbitStabilizer(A,A.glAutos,A.agAutos,Cimg,OnSubs,true);
+    ^^^^^^^^^^^^^^^^^^^^^^^
+#I  resclasses package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  sophus package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  tomlib package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/FR/gap/helpers\
+.gi:70
+        command := IO_FindExecutable(prog);
+                   ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/FR/gap/helpers\
+.gi:74
+            command := IO_FindExecutable(a[1]);
+                       ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/FR/gap/helpers\
+.gi:488
+                return ValueGlobal("JupyterRenderable")(rec(("image/svg+xml") \
+:=IO_PipeThrough("dot",["-Tsvg"],S)),rec());
+                                                                              \
+  ^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/FR/gap/mealy.g\
+i:1199
+        return ValueGlobal("JupyterRenderable")(rec(("image/svg+xml") :=IO_Pip\
+eThrough("dot",["-Tsvg"],MM2DOT@(M))),rec());
+                                                                        ^^^^^^\
+^^^^^^^^
+BASE SmallGroup(729,35) mode 1
+LEVEL s 6 order 729 k 41 forced 0
+PARENTCLOUD [ [ 27, 648 ], [ 81, 54 ], [ 243, 24 ], [ 729, 3 ] ]
+H2DIM 4 cands 80 setupms 116
+TAILMS 123
+SCAN minS 0 nmin 36 bestBC -2. ms 132
+CHOSEN code 40 coeffs [ 1, 1, 1, 1 ] rank 2 rankQ 2 tries 1 childorder 2187
+CHILD k 43 S 0
+CHILDCLOUD [ [ 27, 1944 ], [ 81, 162 ], [ 243, 72 ], [ 729, 6 ], [ 2187, 3 ] ]
+BC 0.9992448418968218 HELLINGER2 0.0007551581031781662 stepms 134
+LEVEL s 7 order 2187 k 43 forced 0
+PARENTCLOUD [ [ 27, 1944 ], [ 81, 162 ], [ 243, 72 ], [ 729, 6 ], [ 2187, 3 ] ]
+H2DIM 4 cands 80 setupms 145
+TAILMS 158
+SCAN minS 2 nmin 54 bestBC -2. ms 167
+CHOSEN code 76 coeffs [ 1, 1, 2, 2 ] rank 2 rankQ 2 tries 1 childorder 6561
+CHILD k 49 S 2
+CHILDCLOUD [ [ 27, 5346 ], [ 81, 972 ], [ 243, 216 ], [ 729, 18 ], [ 2187, 6 ], [ 6561, 3 ] ]
+BC 0.9925881958507297 HELLINGER2 0.00741180414927034 stepms 169
+LEVEL s 8 order 6561 k 49 forced 12
+PARENTCLOUD [ [ 27, 5346 ], [ 81, 972 ], [ 243, 216 ], [ 729, 18 ], [ 2187, 6 ], [ 6561, 3 ] ]
+H2DIM 3 cands 26 setupms 226
+TAILMS 246
+SCAN minS 40 nmin 18 bestBC -2. ms 250
+CHOSEN code 22 coeffs [ 1, 1, 2 ] rank 2 rankQ 2 tries 1 childorder 19683
+CHILD k 131 S 40
+CHILDCLOUD [ [ 81, 17496 ], [ 243, 1620 ], [ 729, 486 ], [ 2187, 54 ], [ 6561, 18 ], [ 19683, 9 ] ]
+BC 0.4254023720188945 HELLINGER2 0.5745976279811056 stepms 253
+LEVEL s 9 order 19683 k 131 forced 0
+PARENTCLOUD [ [ 81, 17496 ], [ 243, 1620 ], [ 729, 486 ], [ 2187, 54 ], [ 6561, 18 ], [ 19683, 9 ] ]
+H2DIM 4 cands 80 setupms 601
+TAILMS 712
+SCAN minS 34 nmin 54 bestBC -2. ms 745
+CHOSEN code 67 coeffs [ 1, 1, 1, 2 ] rank 2 rankQ 2 tries 1 childorder 59049
+CHILD k 201 S 34
+CHILDCLOUD [ [ 81, 39366 ], [ 243, 17496 ], [ 729, 1620 ], [ 2187, 324 ], [ 6561, 198 ], [ 19683, 36 ], [ 59049, 9 ] ]
+BC 0.9581481758032957 HELLINGER2 0.0418518241967043 stepms 749
+LEVEL s 10 order 59049 k 201 forced 0
+PARENTCLOUD [ [ 81, 39366 ], [ 243, 17496 ], [ 729, 1620 ], [ 2187, 324 ], [ 6561, 198 ], [ 19683, 36 ], [ 59049, 9 ] ]
+H2DIM 3 cands 26 setupms 935
+TAILMS 1153
+SCAN minS 128 nmin 18 bestBC -2. ms 1187
+CHOSEN code 22 coeffs [ 1, 1, 2 ] rank 2 rankQ 2 tries 1 childorder 177147
+CHILD k 459 S 128
+CHILDCLOUD [ [ 243, 157464 ], [ 729, 13122 ], [ 2187, 4860 ], [ 6561, 1296 ], [ 19683, 324 ], [ 59049, 54 ], [ 177147, 27 ] ]
+BC 0.5767739625922682 HELLINGER2 0.4232260374077318 stepms 1190
+LEVEL s 11 order 177147 k 459 forced 0
+PARENTCLOUD [ [ 243, 157464 ], [ 729, 13122 ], [ 2187, 4860 ], [ 6561, 1296 ], [ 19683, 324 ], [ 59049, 54 ], [ 177147, 27 ] ]
+H2DIM 4 cands 80 setupms 2187
+TAILMS 3312
+SCAN minS 26 nmin 54 bestBC -2. ms 3415
+CHOSEN code 76 coeffs [ 1, 1, 2, 2 ] rank 2 rankQ 2 tries 1 childorder 531441
+CHILD k 513 S 26
+CHILDCLOUD [ [ 243, 472392 ], [ 729, 39366 ], [ 2187, 11664 ], [ 6561, 6318 ], [ 19683, 1296 ], [ 59049, 324 ], [ 177147, 72 ], [ 531441, 9 ] ]
+BC 0.9995142159990821 HELLINGER2 0.0004857840009179215 stepms 3420
+LEVEL s 12 order 531441 k 513 forced 0
+PARENTCLOUD [ [ 243, 472392 ], [ 729, 39366 ], [ 2187, 11664 ], [ 6561, 6318 ], [ 19683, 1296 ], [ 59049, 324 ], [ 177147, 72 ], [ 531441, 9 ] ]
+H2DIM 4 cands 80 setupms 2963
+TAILMS 4854
+SCAN minS 8 nmin 54 bestBC -2. ms 4975
+CHOSEN code 76 coeffs [ 1, 1, 2, 2 ] rank 2 rankQ 2 tries 1 childorder 1594323
+CHILD k 531 S 8
+CHILDCLOUD [ [ 243, 1417176 ], [ 729, 118098 ], [ 2187, 34992 ], [ 6561, 18954 ], [ 19683, 3402 ], [ 59049, 1458 ], [ 177147, 198 ], [ 531441, 42 ], [ 1594323, 3 ] ]
+BC 0.9999779355668161 HELLINGER2 2.206443318386597e-05 stepms 4992
+LEVEL s 13 order 1594323 k 531 forced 0
+PARENTCLOUD [ [ 243, 1417176 ], [ 729, 118098 ], [ 2187, 34992 ], [ 6561, 18954 ], [ 19683, 3402 ], [ 59049, 1458 ], [ 177147, 198 ], [ 531441, 42 ], [ 1594323, 3 ] ]
+H2DIM 3 cands 26 setupms 3665
+TAILMS 7083
+SCAN minS 170 nmin 18 bestBC -2. ms 7153
+CHOSEN code 22 coeffs [ 1, 1, 2 ] rank 2 rankQ 2 tries 1 childorder 4782969
+CHILD k 873 S 170
+CHILDCLOUD [ [ 243, 4251528 ], [ 2187, 354294 ], [ 6561, 148716 ], [ 19683, 20412 ], [ 59049, 5346 ], [ 177147, 2268 ], [ 531441, 378 ], [ 1594323, 18 ], [ 4782969, 9 ] ]
+BC 0.9527555092254775 HELLINGER2 0.04724449077452253 stepms 7159
+LEVEL s 14 order 4782969 k 873 forced 0
+PARENTCLOUD [ [ 243, 4251528 ], [ 2187, 354294 ], [ 6561, 148716 ], [ 19683, 20412 ], [ 59049, 5346 ], [ 177147, 2268 ], [ 531441, 378 ], [ 1594323, 18 ], [ 4782969, 9 ] ]
+H2DIM 4 cands 80 setupms 5914
+TAILMS 12588
+SCAN minS 8 nmin 54 bestBC -2. ms 12795
+CHOSEN code 76 coeffs [ 1, 1, 2, 2 ] rank 2 rankQ 2 tries 1 childorder 14348907
+CHILD k 891 S 8
+CHILDCLOUD [ [ 243, 12754584 ], [ 2187, 1062882 ], [ 6561, 446148 ], [ 19683, 61236 ], [ 59049, 15066 ], [ 177147, 7614 ], [ 531441, 1242 ], [ 1594323, 108 ], [ 4782969, 24 ], [ 14348907, 3 ] ]
+BC 0.9999981611469912 HELLINGER2 1.838853008750974e-06 stepms 12803
+LEVEL s 15 order 14348907 k 891 forced 0
+PARENTCLOUD [ [ 243, 12754584 ], [ 2187, 1062882 ], [ 6561, 446148 ], [ 19683, 61236 ], [ 59049, 15066 ], [ 177147, 7614 ], [ 531441, 1242 ], [ 1594323, 108 ], [ 4782969, 24 ], [ 14348907, 3 ] ]
+H2DIM 3 cands 26 setupms 7232
+TAILMS 19062
+SCAN minS 170 nmin 18 bestBC -2. ms 19171
+CHOSEN code 22 coeffs [ 1, 1, 2 ] rank 2 rankQ 2 tries 1 childorder 43046721
+CHILD k 1233 S 170
+CHILDCLOUD [ [ 243, 28697814 ], [ 729, 9565938 ], [ 2187, 3188646 ], [ 6561, 1338444 ], [ 19683, 78732 ], [ 59049, 131220 ], [ 177147, 38394 ], [ 531441, 6318 ], [ 1594323, 810 ], [ 4782969, 360 ], [ 14348907, 36 ], [ 43046721, 9 ] ]
+BC 0.8803668438000867 HELLINGER2 0.1196331561999133 stepms 19180
+LEVEL s 16 order 43046721 k 1233 forced 0
+PARENTCLOUD [ [ 243, 28697814 ], [ 729, 9565938 ], [ 2187, 3188646 ], [ 6561, 1338444 ], [ 19683, 78732 ], [ 59049, 131220 ], [ 177147, 38394 ], [ 531441, 6318 ], [ 1594323, 810 ], [ 4782969, 360 ], [ 14348907, 36 ], [ 43046721, 9 ] ]
+H2DIM 2 cands 8 setupms 10098
+TAILMS 30707
+SCAN minS 1232 nmin 8 bestBC -2. ms 30790
+CHOSEN code 2 coeffs [ 2, 0 ] rank 2 rankQ 2 tries 1 childorder 129140163
+CHILD k 3699 S 1232
+CHILDCLOUD [ [ 729, 86093442 ], [ 2187, 28697814 ], [ 6561, 9565938 ], [ 19683, 4015332 ], [ 59049, 236196 ], [ 177147, 393660 ], [ 531441, 115182 ], [ 1594323, 18954 ], [ 4782969, 2430 ], [ 14348907, 1080 ], [ 43046721, 108 ], [ 129140163, 27 ] ]
+BC 0.5731728051042098 HELLINGER2 0.4268271948957902 stepms 30808
+STOP EXP
+FAST TOWER END

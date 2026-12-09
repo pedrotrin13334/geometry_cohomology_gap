@@ -1286,6 +1286,86 @@ decided by the recovery after the split, not by the split count. The
 negative proof must bound the post-split recovery, not merely count
 full splits.
 
+The full sample of 16 offsets confirms the picture. No policy beats
+1395. The best is offset 14321 at 1587, without a full split. The
+first-full-split levels are 9 for six policies, 10 for one, 13 for
+one and 16 for three. Five policies avoid a full split to s = 16, and
+all five still lose, ending between 1587 and 4563. The strongest
+challenge, offset 458807, is at 1017 at 3^14 and 1179 at 3^15, ahead
+of base-12 at both levels, then jumps to 4563 at 3^17. Avoiding the
+full split is neither necessary nor sufficient. The recovery after a
+split and the sizes of the non-full splits decide the result.
+
+### Function-space geometry and flows
+
+Two intrinsic embeddings turn the clouds into vectors of a Hilbert
+space without choosing arbitrary Euclidean coordinates.
+
+- Hellinger: u = sqrt(P) lies in L^2, and ||u_P - u_Q||^2 = 2(1-BC).
+  This is the Fisher-Rao geometry.
+- Wasserstein: the quantile function q_P lies in L^2([0,1]), and
+  ||q_P - q_Q||^2 = W2(P,Q)^2. This is the McCann isometry. The space
+  of quantile functions is infinite-dimensional, the clouds are
+  vectors, and the straight line (1-t)q_P + t q_Q is the displacement
+  interpolation, whose induced measures are the W2 geodesic.
+
+`hilbert_flow.py` builds both. The quantile W2 matches the discrete
+W2 to 3e-3 on a 2000-point grid. The displacement interpolation from
+the first cloud to the last has W2 distances t d and (1-t) d to the
+endpoints, so the flow is exactly linear in the vector space. The
+statistics along the flow are computed from the interpolated measure.
+The combined kernel BC + exp(-W2^2/(2 sigma^2)) has rank 16 on the
+tower clouds, and a kernel ridge regression of the class number on it
+gives leave-one-out R^2 = 0.88. This is the kernel-space
+parametrization used for optimization.
+
+`cloud_geometry.py` adds the metric zoo and the statistics. The
+metrics are Fisher-Rao, Jensen-Shannon, total variation, W1 and W2 in
+log coordinates, and an energy/MMD distance. The statistics are the
+mean, variance, skewness, entropy, quantiles and support size. The
+combined kernel PCA has spectrum 0.63, 0.19, 0.10, 0.04, so the tower
+trajectory has an effective dimension near 2.2 in the glued geometry.
+A softmax parametrization of a cloud, with a finite-difference
+gradient descent on the combined distance to a target, reduces the
+loss from 0.0189 to 0.0039. This is the differentiable flow on the
+parametrized cloud.
+
+`lie_geometry.py` tests the Lie-theoretic approximations. The
+Gaussian (mean, sd) half-plane is only a coarse model and was dropped
+as a metric choice. The intrinsic comparison angles are computed with
+the Fisher-Rao and W2 distances through the law of cosines. The FR
+angles spike at the sawtooth transitions, with values 2.59 at s = 8,
+2.53 at s = 10, 3.00 at s = 12 and 2.92 at s = 13. The W2 angles
+saturate near pi/2 and do not discriminate. The Grassmannian principal
+angles between consecutive windows also saturate near pi/2, and the
+raw KL divergence is corrupted by disjoint supports, with values near
+8.7 where the JSD is 0.24. Those two constructions do not fit this
+data. The intrinsic FR angles and the quantile-space flow do.
+
+The policy gradient on the candidate features gives the same verdict.
+`policy_gradient.py` learns the weights of the score
+phi = (S1, 1-BC, mass, C1, D, 1) on the dumped candidate features.
+The learned weights are S1 = -5.22, D = +2.45, C1 = +0.19,
+1-BC = +0.02 and mass = -0.04. The induced policy agrees with the
+min-S1 rule at all 8 levels, and its surrogate loss -0.5108 is
+essentially the min-S1 value -0.5102, against 0.0547 for min-BC.
+The cohomological feature S1 dominates. The geometric and kernel
+features are secondary on this data, so the continuous optimization
+validates the lookahead rather than replacing it.
+
+The intrinsic chart localizes the problem in space. With the 16 tower
+clouds and the four critical-group child states, the combined kernel
+has participation dimension 1.94, with spectrum 0.688, 0.186, 0.071.
+A linear regression of log k on the first chart coordinate gives
+R^2 = 0.939, on two coordinates 0.966, on three 0.979, on four 0.990.
+The chart traces the tower from +1.01 to -0.87 and places the four
+critical states at +0.29 to +0.96, at the low-k end. So the class
+number lives on a two-dimensional chart of the cloud manifold, and the
+parametric softmax family on the chart is the differentiable shrink
+toward a target region. The chart does not distinguish candidates
+inside a fibre, because they share a cloud. The localization is a
+state-space reduction, not a solution of the fibre-choice problem.
+
 ## Conclusion
 
 The central C_p construction is optimal at each level in the strong

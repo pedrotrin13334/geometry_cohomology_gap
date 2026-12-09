@@ -31,9 +31,26 @@
   central, and the GAP reference refuses the instance by its section-count
   guard.
 - `searches/nottingham/`: Nottingham quotient class numbers and abundances,
-  the export script, and the reproduction instructions. The class numbers
-  match Palfy's published abundance formula for order exponents up to 10 and
-  extend it to exponent 14.
+  the export script, the standalone OpenMP enumerator, and the
+  reproduction instructions. The enumerator reproduces Palfy's published
+  abundance formula exactly on its whole proven range, `n <= 10` for
+  `p=3` and `n <= 16` for `p=5`, including the new `p=5` value `n=11`
+  (413 classes, abundance 3). The `p=3` table extends to exponent 17
+  with 963 classes and abundance 56, giving abundances `0, 0, 0, 1, 1,
+  2, 5, 6, 9, 11, 14, 18, 24, 25, 37, 56`. The density is `0.3691` at
+  exponent 16 and `0.3678` at exponent 17, so it is flattening near
+  `0.37`. Beyond Palfy's range the deviation `d = a - A` is `1, 1, 4, 7,
+  7, 16, 34` at exponents 11 to 17, with increments `1, 0, 3, 3, 0, 9,
+  18`. The increments are `1/8` of the extra split classes. The T=18
+  value rejects the cubic prediction of 755 and the period-3 prediction
+  of 819. The exponential fit predicted 1123 and is closest but
+  overshoots. The flattening density favors `k ~ q^alpha` with `alpha`
+  near `0.37`, a polynomial growth in `q`, over the polylogarithmic
+  cubic fit. Both are subexponential. The caveat is that
+  Jaikin-Zapirain's `r_n` is the maximum over all quotients of index
+  `n`, and the level quotients are a subsequence, so the pro-p question
+  is not settled by this alone. The `T=19` and `T=20` runs test the
+  plateau. The `p=2` tower is a cheaper probe, extended to exponent 23.
 - `searches/lamplighter/`: the exact class number formula for the
   wreath products `C_p wr C_{p^n}`. The formula gives
   `k(L_n) = sum phi(p^r) N_p(p^(n-r))`, reproduces the computed values

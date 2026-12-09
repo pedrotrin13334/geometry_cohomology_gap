@@ -1,0 +1,27 @@
+epoch    0 tau 1.000 loss  0.044085 w [-6.242e-02  1.952e-06 -4.817e-06  1.801e-05  4.463e-02 -1.042e-19]
+epoch 1000 tau 0.562 loss -0.527713 w [-2.703e+00  7.576e-03 -1.869e-02  7.003e-02  2.574e+00  3.662e-17]
+epoch 2000 tau 0.250 loss -0.584669 w [-4.488e+00  1.897e-02 -4.680e-02  1.752e-01  2.579e+00  9.119e-16]
+epoch 3000 tau 0.062 loss -0.615340 w [-5.161e+00  2.313e-02 -5.706e-02  2.132e-01  2.579e+00 -4.277e-15]
+
+learned weights:
+      S1: -5.1619
+    1-BC:  0.0231
+    mass: -0.0571
+      C1:  0.2132
+       D:  2.5794
+    bias: -0.0000
+
+per-level policies (code chosen by argmax):
+  s= 6 learned     27  minS1     27  minBC     27
+  s= 7 learned     27  minS1     27  minBC     27
+  s= 8 learned     27  minS1     27  minBC     27
+  s= 9 learned      9  minS1      9  minBC      9
+  s=10 learned      9  minS1      9  minBC     45
+  s=11 learned     36  minS1     36  minBC      9
+  s=12 learned      9  minS1      9  minBC      9
+  s=13 learned      9  minS1      9  minBC      1
+  s=14 learned    102  minS1      9  minBC     39
+  s=15 learned     15  minS1     15  minBC      9
+
+agreement with min-S1: 9/10  with min-BC: 5/10
+surrogate loss: learned -0.615380  min-S1 -0.602424  min-BC 0.044518

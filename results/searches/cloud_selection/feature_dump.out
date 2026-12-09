@@ -1,0 +1,545 @@
+#I  autpgrp package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  alnuth package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  crisp package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  ctbllib package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  factint package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  irredsol package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  laguna package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  packagemanager package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  polenta package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/kernels.gi:262
+        F := FieldByMatricesNC( mats );
+             ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/kernels.gi:265
+        rels := RelationLatticeOfTFUnits( F, mats );
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/kernels.gi:288
+            F := FieldByMatricesNC( mats );
+                 ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/kernels.gi:293
+            rels := RelationLatticeOfTFUnits( F, imats );
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/kernels.gi:338
+    F := FieldByMatricesNC( mats );
+         ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/kernels.gi:341
+    if not IsUnitOfNumberField( F, m ) then return false; fi;
+           ^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/kernels.gi:344
+    r := RelationLatticeOfUnits( F, Concatenation( [m], mats ) )[1];
+         ^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:94
+    K := FieldByMatricesNC( linG );
+         ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:99
+    L := FieldByMatrixBasisNC( baseL );
+         ^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:100
+    U := UnitGroup( L );
+         ^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:104
+    exp := IntersectionOfUnitSubgroups( K, linG, linU );
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:155
+    K := FieldByMatricesNC( linG );
+         ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:156
+    baseK := BasisVectors( MaximalOrderBasis( K ) );
+                           ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:165
+    L := FieldByMatrixBasisNC( baseL );
+         ^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:174
+    C := NormCosetsOfNumberField( L, b );
+         ^^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:176
+    C := Filtered( C, x -> IsUnitOfNumberField( K, x ) );
+                           ^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:180
+    U := GeneratorsOfGroup(UnitGroup(L));
+                           ^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:184
+    h := IntersectionOfTFUnitsByCosets( K, linG, C );
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/exam/generic.gi:175
+    F := FieldByMatricesNC([m]);
+         ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/exam/generic.gi:178
+    O := MaximalOrderBasis(F);
+         ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/exam/generic.gi:179
+    U := UnitGroup(F);
+         ^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:51
+    chars := TwoStepCentralizersByLcs(G); Add(chars, C);
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:52
+    bases := List( chars, x -> FrattiniQuotientBase( pcgs, x ) ) * One(f);
+                               ^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:55
+    S := StabilizingMatrixGroup( bases, r, p );
+         ^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:58
+    H := FrattiniQuotientPGroup( G );
+         ^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:59
+    kern := InitAgAutos( H, p );
+            ^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:63
+    A.glAutos := InitGlAutos( H, GeneratorsOfGroup(S) );
+                 ^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:68
+    A.one     := IdentityPGAutomorphism( H );
+                 ^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:76
+    TrySolvableSubgroup(A);
+    ^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:93
+        AddInfoCover( Q, P, M, U );
+        ^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:96
+        LinearActionAutGrp( A, P, M );
+        ^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:103
+        baseU := EcheloniseMat( baseU );
+                 ^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:104
+        PGOrbitStabilizer( A, baseU, baseN, false );
+        ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:111
+        A := InduceAutGroup( A, Q, P, M, U );
+             ^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:125
+    PGHybridOrbitStabilizer(A,A.glAutos,A.agAutos,Cimg,OnSubs,true);
+    ^^^^^^^^^^^^^^^^^^^^^^^
+#I  resclasses package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  sophus package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  tomlib package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/FR/gap/helpers\
+.gi:70
+        command := IO_FindExecutable(prog);
+                   ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/FR/gap/helpers\
+.gi:74
+            command := IO_FindExecutable(a[1]);
+                       ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/FR/gap/helpers\
+.gi:488
+                return ValueGlobal("JupyterRenderable")(rec(("image/svg+xml") \
+:=IO_PipeThrough("dot",["-Tsvg"],S)),rec());
+                                                                              \
+  ^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/FR/gap/mealy.g\
+i:1199
+        return ValueGlobal("JupyterRenderable")(rec(("image/svg+xml") :=IO_Pip\
+eThrough("dot",["-Tsvg"],MM2DOT@(M))),rec());
+                                                                        ^^^^^^\
+^^^^^^^^
+BASE SmallGroup(729,35) geometric lookahead
+LEVEL s 6 order 729 k 41 D 4 minS0 0 nmin 36
+FEAT s 6 code 27 S0 0 S1 2 BC 0.9992448418968218 D 4 M 1 C1 729 rank 2
+FEAT s 6 code 28 S0 0 S1 2 BC 0.9992448418968218 D 4 M 1 C1 729 rank 2
+FEAT s 6 code 29 S0 0 S1 2 BC 0.9992448418968218 D 4 M 1 C1 729 rank 2
+FEAT s 6 code 30 S0 0 S1 2 BC 0.9992448418968218 D 4 M 1 C1 729 rank 2
+FEAT s 6 code 31 S0 0 S1 2 BC 0.9992448418968218 D 4 M 1 C1 729 rank 2
+FEAT s 6 code 32 S0 0 S1 2 BC 0.9992448418968218 D 4 M 1 C1 729 rank 2
+FEAT s 6 code 33 S0 0 S1 2 BC 0.9992448418968218 D 4 M 1 C1 729 rank 2
+FEAT s 6 code 34 S0 0 S1 2 BC 0.9992448418968218 D 4 M 1 C1 729 rank 2
+FEAT s 6 code 35 S0 0 S1 2 BC 0.9992448418968218 D 4 M 1 C1 729 rank 2
+FEAT s 6 code 36 S0 0 S1 2 BC 0.9992448418968218 D 4 M 1 C1 729 rank 2
+FEAT s 6 code 37 S0 0 S1 2 BC 0.9992448418968218 D 4 M 1 C1 729 rank 2
+FEAT s 6 code 38 S0 0 S1 2 BC 0.9992448418968218 D 4 M 1 C1 729 rank 2
+FEAT s 6 code 39 S0 0 S1 2 BC 0.9992448418968218 D 4 M 1 C1 729 rank 2
+FEAT s 6 code 40 S0 0 S1 2 BC 0.9992448418968218 D 4 M 1 C1 729 rank 2
+FEAT s 6 code 41 S0 0 S1 2 BC 0.9992448418968218 D 4 M 1 C1 729 rank 2
+FEAT s 6 code 42 S0 0 S1 2 BC 0.9992448418968218 D 4 M 1 C1 729 rank 2
+FEAT s 6 code 43 S0 0 S1 2 BC 0.9992448418968218 D 4 M 1 C1 729 rank 2
+FEAT s 6 code 44 S0 0 S1 2 BC 0.9992448418968218 D 4 M 1 C1 729 rank 2
+FEAT s 6 code 54 S0 0 S1 2 BC 0.9992448418968218 D 4 M 1 C1 729 rank 2
+FEAT s 6 code 55 S0 0 S1 2 BC 0.9992448418968218 D 4 M 1 C1 729 rank 2
+FEAT s 6 code 56 S0 0 S1 2 BC 0.9992448418968218 D 4 M 1 C1 729 rank 2
+FEAT s 6 code 57 S0 0 S1 2 BC 0.9992448418968218 D 4 M 1 C1 729 rank 2
+FEAT s 6 code 58 S0 0 S1 2 BC 0.9992448418968218 D 4 M 1 C1 729 rank 2
+FEAT s 6 code 59 S0 0 S1 2 BC 0.9992448418968218 D 4 M 1 C1 729 rank 2
+FEAT s 6 code 60 S0 0 S1 2 BC 0.9992448418968218 D 4 M 1 C1 729 rank 2
+FEAT s 6 code 61 S0 0 S1 2 BC 0.9992448418968218 D 4 M 1 C1 729 rank 2
+FEAT s 6 code 62 S0 0 S1 2 BC 0.9992448418968218 D 4 M 1 C1 729 rank 2
+FEAT s 6 code 72 S0 0 S1 2 BC 0.9992448418968218 D 4 M 1 C1 729 rank 2
+FEAT s 6 code 73 S0 0 S1 2 BC 0.9992448418968218 D 4 M 1 C1 729 rank 2
+FEAT s 6 code 74 S0 0 S1 2 BC 0.9992448418968218 D 4 M 1 C1 729 rank 2
+FEAT s 6 code 75 S0 0 S1 2 BC 0.9992448418968218 D 4 M 1 C1 729 rank 2
+FEAT s 6 code 76 S0 0 S1 2 BC 0.9992448418968218 D 4 M 1 C1 729 rank 2
+FEAT s 6 code 77 S0 0 S1 2 BC 0.9992448418968218 D 4 M 1 C1 729 rank 2
+FEAT s 6 code 78 S0 0 S1 2 BC 0.9992448418968218 D 4 M 1 C1 729 rank 2
+FEAT s 6 code 79 S0 0 S1 2 BC 0.9992448418968218 D 4 M 1 C1 729 rank 2
+FEAT s 6 code 80 S0 0 S1 2 BC 0.9992448418968218 D 4 M 1 C1 729 rank 2
+CHOSEN code 27 rank 2 rankQ 2 S0 0 S1 2 childD 4
+CHILD k 43 nextk 49 BC 0.9992448418968218 stepms 3990
+LEVEL s 7 order 2187 k 43 D 4 minS0 2 nmin 54
+FEAT s 7 code 27 S0 2 S1 8 BC 0.9925881958507297 D 4 M 163 C1 2241 rank 2
+FEAT s 7 code 28 S0 2 S1 8 BC 0.9925881958507297 D 4 M 163 C1 2241 rank 2
+FEAT s 7 code 29 S0 2 S1 8 BC 0.9925881958507297 D 4 M 163 C1 2241 rank 2
+FEAT s 7 code 30 S0 2 S1 40 BC 0.9925881958507297 D 3 M 163 C1 2241 rank 2
+FEAT s 7 code 31 S0 2 S1 40 BC 0.9925881958507297 D 3 M 163 C1 2241 rank 2
+FEAT s 7 code 32 S0 2 S1 40 BC 0.9925881958507297 D 3 M 163 C1 2241 rank 2
+FEAT s 7 code 33 S0 2 S1 40 BC 0.9925881958507297 D 3 M 163 C1 2241 rank 2
+FEAT s 7 code 34 S0 2 S1 40 BC 0.9925881958507297 D 3 M 163 C1 2241 rank 2
+FEAT s 7 code 35 S0 2 S1 40 BC 0.9925881958507297 D 3 M 163 C1 2241 rank 2
+FEAT s 7 code 36 S0 2 S1 8 BC 0.9925881958507297 D 4 M 163 C1 2241 rank 2
+FEAT s 7 code 37 S0 2 S1 8 BC 0.9925881958507297 D 4 M 163 C1 2241 rank 2
+FEAT s 7 code 38 S0 2 S1 8 BC 0.9925881958507297 D 4 M 163 C1 2241 rank 2
+FEAT s 7 code 39 S0 2 S1 40 BC 0.9925881958507297 D 3 M 163 C1 2241 rank 2
+FEAT s 7 code 40 S0 2 S1 40 BC 0.9925881958507297 D 3 M 163 C1 2241 rank 2
+FEAT s 7 code 41 S0 2 S1 40 BC 0.9925881958507297 D 3 M 163 C1 2241 rank 2
+FEAT s 7 code 42 S0 2 S1 40 BC 0.9925881958507297 D 3 M 163 C1 2241 rank 2
+FEAT s 7 code 43 S0 2 S1 40 BC 0.9925881958507297 D 3 M 163 C1 2241 rank 2
+FEAT s 7 code 44 S0 2 S1 40 BC 0.9925881958507297 D 3 M 163 C1 2241 rank 2
+FEAT s 7 code 45 S0 2 S1 8 BC 0.9925881958507297 D 4 M 163 C1 2241 rank 2
+FEAT s 7 code 46 S0 2 S1 8 BC 0.9925881958507297 D 4 M 163 C1 2241 rank 2
+FEAT s 7 code 47 S0 2 S1 8 BC 0.9925881958507297 D 4 M 163 C1 2241 rank 2
+FEAT s 7 code 48 S0 2 S1 40 BC 0.9925881958507297 D 3 M 163 C1 2241 rank 2
+FEAT s 7 code 49 S0 2 S1 40 BC 0.9925881958507297 D 3 M 163 C1 2241 rank 2
+FEAT s 7 code 50 S0 2 S1 40 BC 0.9925881958507297 D 3 M 163 C1 2241 rank 2
+FEAT s 7 code 51 S0 2 S1 40 BC 0.9925881958507297 D 3 M 163 C1 2241 rank 2
+FEAT s 7 code 52 S0 2 S1 40 BC 0.9925881958507297 D 3 M 163 C1 2241 rank 2
+FEAT s 7 code 53 S0 2 S1 40 BC 0.9925881958507297 D 3 M 163 C1 2241 rank 2
+FEAT s 7 code 54 S0 2 S1 8 BC 0.9925881958507297 D 4 M 163 C1 2241 rank 2
+FEAT s 7 code 55 S0 2 S1 8 BC 0.9925881958507297 D 4 M 163 C1 2241 rank 2
+FEAT s 7 code 56 S0 2 S1 8 BC 0.9925881958507297 D 4 M 163 C1 2241 rank 2
+FEAT s 7 code 57 S0 2 S1 40 BC 0.9925881958507297 D 3 M 163 C1 2241 rank 2
+FEAT s 7 code 58 S0 2 S1 40 BC 0.9925881958507297 D 3 M 163 C1 2241 rank 2
+FEAT s 7 code 59 S0 2 S1 40 BC 0.9925881958507297 D 3 M 163 C1 2241 rank 2
+FEAT s 7 code 60 S0 2 S1 40 BC 0.9925881958507297 D 3 M 163 C1 2241 rank 2
+FEAT s 7 code 61 S0 2 S1 40 BC 0.9925881958507297 D 3 M 163 C1 2241 rank 2
+FEAT s 7 code 62 S0 2 S1 40 BC 0.9925881958507297 D 3 M 163 C1 2241 rank 2
+FEAT s 7 code 63 S0 2 S1 8 BC 0.9925881958507297 D 4 M 163 C1 2241 rank 2
+FEAT s 7 code 64 S0 2 S1 8 BC 0.9925881958507297 D 4 M 163 C1 2241 rank 2
+FEAT s 7 code 65 S0 2 S1 8 BC 0.9925881958507297 D 4 M 163 C1 2241 rank 2
+FEAT s 7 code 66 S0 2 S1 40 BC 0.9925881958507297 D 3 M 163 C1 2241 rank 2
+FEAT s 7 code 67 S0 2 S1 40 BC 0.9925881958507297 D 3 M 163 C1 2241 rank 2
+FEAT s 7 code 68 S0 2 S1 40 BC 0.9925881958507297 D 3 M 163 C1 2241 rank 2
+FEAT s 7 code 69 S0 2 S1 40 BC 0.9925881958507297 D 3 M 163 C1 2241 rank 2
+FEAT s 7 code 70 S0 2 S1 40 BC 0.9925881958507297 D 3 M 163 C1 2241 rank 2
+FEAT s 7 code 71 S0 2 S1 40 BC 0.9925881958507297 D 3 M 163 C1 2241 rank 2
+FEAT s 7 code 72 S0 2 S1 8 BC 0.9925881958507297 D 4 M 163 C1 2241 rank 2
+FEAT s 7 code 73 S0 2 S1 8 BC 0.9925881958507297 D 4 M 163 C1 2241 rank 2
+FEAT s 7 code 74 S0 2 S1 8 BC 0.9925881958507297 D 4 M 163 C1 2241 rank 2
+FEAT s 7 code 75 S0 2 S1 40 BC 0.9925881958507297 D 3 M 163 C1 2241 rank 2
+FEAT s 7 code 76 S0 2 S1 40 BC 0.9925881958507297 D 3 M 163 C1 2241 rank 2
+FEAT s 7 code 77 S0 2 S1 40 BC 0.9925881958507297 D 3 M 163 C1 2241 rank 2
+FEAT s 7 code 78 S0 2 S1 40 BC 0.9925881958507297 D 3 M 163 C1 2241 rank 2
+FEAT s 7 code 79 S0 2 S1 40 BC 0.9925881958507297 D 3 M 163 C1 2241 rank 2
+FEAT s 7 code 80 S0 2 S1 40 BC 0.9925881958507297 D 3 M 163 C1 2241 rank 2
+CHOSEN code 27 rank 2 rankQ 2 S0 2 S1 8 childD 4
+CHILD k 49 nextk 67 BC 0.9925881958507297 stepms 8803
+LEVEL s 8 order 6561 k 49 D 4 minS0 8 nmin 54
+FEAT s 8 code 27 S0 8 S1 58 BC 0.964405127015764 D 3 M 1513 C1 7209 rank 2
+FEAT s 8 code 28 S0 8 S1 58 BC 0.964405127015764 D 3 M 1513 C1 7209 rank 2
+FEAT s 8 code 29 S0 8 S1 58 BC 0.964405127015764 D 3 M 1513 C1 7209 rank 2
+FEAT s 8 code 30 S0 8 S1 58 BC 0.964405127015764 D 3 M 1513 C1 7209 rank 2
+FEAT s 8 code 31 S0 8 S1 58 BC 0.964405127015764 D 3 M 1513 C1 7209 rank 2
+FEAT s 8 code 32 S0 8 S1 58 BC 0.964405127015764 D 3 M 1513 C1 7209 rank 2
+FEAT s 8 code 33 S0 8 S1 58 BC 0.964405127015764 D 3 M 1513 C1 7209 rank 2
+FEAT s 8 code 34 S0 8 S1 58 BC 0.964405127015764 D 3 M 1513 C1 7209 rank 2
+FEAT s 8 code 35 S0 8 S1 58 BC 0.964405127015764 D 3 M 1513 C1 7209 rank 2
+FEAT s 8 code 36 S0 8 S1 58 BC 0.964405127015764 D 3 M 1513 C1 7209 rank 2
+FEAT s 8 code 37 S0 8 S1 58 BC 0.964405127015764 D 3 M 1513 C1 7209 rank 2
+FEAT s 8 code 38 S0 8 S1 58 BC 0.964405127015764 D 3 M 1513 C1 7209 rank 2
+FEAT s 8 code 39 S0 8 S1 58 BC 0.964405127015764 D 3 M 1513 C1 7209 rank 2
+FEAT s 8 code 40 S0 8 S1 58 BC 0.964405127015764 D 3 M 1513 C1 7209 rank 2
+FEAT s 8 code 41 S0 8 S1 58 BC 0.964405127015764 D 3 M 1513 C1 7209 rank 2
+FEAT s 8 code 42 S0 8 S1 58 BC 0.964405127015764 D 3 M 1513 C1 7209 rank 2
+FEAT s 8 code 43 S0 8 S1 58 BC 0.964405127015764 D 3 M 1513 C1 7209 rank 2
+FEAT s 8 code 44 S0 8 S1 58 BC 0.964405127015764 D 3 M 1513 C1 7209 rank 2
+FEAT s 8 code 45 S0 8 S1 58 BC 0.964405127015764 D 3 M 1513 C1 7209 rank 2
+FEAT s 8 code 46 S0 8 S1 58 BC 0.964405127015764 D 3 M 1513 C1 7209 rank 2
+FEAT s 8 code 47 S0 8 S1 58 BC 0.964405127015764 D 3 M 1513 C1 7209 rank 2
+FEAT s 8 code 48 S0 8 S1 58 BC 0.964405127015764 D 3 M 1513 C1 7209 rank 2
+FEAT s 8 code 49 S0 8 S1 58 BC 0.964405127015764 D 3 M 1513 C1 7209 rank 2
+FEAT s 8 code 50 S0 8 S1 58 BC 0.964405127015764 D 3 M 1513 C1 7209 rank 2
+FEAT s 8 code 51 S0 8 S1 58 BC 0.964405127015764 D 3 M 1513 C1 7209 rank 2
+FEAT s 8 code 52 S0 8 S1 58 BC 0.964405127015764 D 3 M 1513 C1 7209 rank 2
+FEAT s 8 code 53 S0 8 S1 58 BC 0.964405127015764 D 3 M 1513 C1 7209 rank 2
+FEAT s 8 code 54 S0 8 S1 58 BC 0.964405127015764 D 3 M 1513 C1 7209 rank 2
+FEAT s 8 code 55 S0 8 S1 58 BC 0.964405127015764 D 3 M 1513 C1 7209 rank 2
+FEAT s 8 code 56 S0 8 S1 58 BC 0.964405127015764 D 3 M 1513 C1 7209 rank 2
+FEAT s 8 code 57 S0 8 S1 58 BC 0.964405127015764 D 3 M 1513 C1 7209 rank 2
+FEAT s 8 code 58 S0 8 S1 58 BC 0.964405127015764 D 3 M 1513 C1 7209 rank 2
+FEAT s 8 code 59 S0 8 S1 58 BC 0.964405127015764 D 3 M 1513 C1 7209 rank 2
+FEAT s 8 code 60 S0 8 S1 58 BC 0.964405127015764 D 3 M 1513 C1 7209 rank 2
+FEAT s 8 code 61 S0 8 S1 58 BC 0.964405127015764 D 3 M 1513 C1 7209 rank 2
+FEAT s 8 code 62 S0 8 S1 58 BC 0.964405127015764 D 3 M 1513 C1 7209 rank 2
+FEAT s 8 code 63 S0 8 S1 58 BC 0.964405127015764 D 3 M 1513 C1 7209 rank 2
+FEAT s 8 code 64 S0 8 S1 58 BC 0.964405127015764 D 3 M 1513 C1 7209 rank 2
+FEAT s 8 code 65 S0 8 S1 58 BC 0.964405127015764 D 3 M 1513 C1 7209 rank 2
+FEAT s 8 code 66 S0 8 S1 58 BC 0.964405127015764 D 3 M 1513 C1 7209 rank 2
+FEAT s 8 code 67 S0 8 S1 58 BC 0.964405127015764 D 3 M 1513 C1 7209 rank 2
+FEAT s 8 code 68 S0 8 S1 58 BC 0.964405127015764 D 3 M 1513 C1 7209 rank 2
+FEAT s 8 code 69 S0 8 S1 58 BC 0.964405127015764 D 3 M 1513 C1 7209 rank 2
+FEAT s 8 code 70 S0 8 S1 58 BC 0.964405127015764 D 3 M 1513 C1 7209 rank 2
+FEAT s 8 code 71 S0 8 S1 58 BC 0.964405127015764 D 3 M 1513 C1 7209 rank 2
+FEAT s 8 code 72 S0 8 S1 58 BC 0.964405127015764 D 3 M 1513 C1 7209 rank 2
+FEAT s 8 code 73 S0 8 S1 58 BC 0.964405127015764 D 3 M 1513 C1 7209 rank 2
+FEAT s 8 code 74 S0 8 S1 58 BC 0.964405127015764 D 3 M 1513 C1 7209 rank 2
+FEAT s 8 code 75 S0 8 S1 58 BC 0.964405127015764 D 3 M 1513 C1 7209 rank 2
+FEAT s 8 code 76 S0 8 S1 58 BC 0.964405127015764 D 3 M 1513 C1 7209 rank 2
+FEAT s 8 code 77 S0 8 S1 58 BC 0.964405127015764 D 3 M 1513 C1 7209 rank 2
+FEAT s 8 code 78 S0 8 S1 58 BC 0.964405127015764 D 3 M 1513 C1 7209 rank 2
+FEAT s 8 code 79 S0 8 S1 58 BC 0.964405127015764 D 3 M 1513 C1 7209 rank 2
+FEAT s 8 code 80 S0 8 S1 58 BC 0.964405127015764 D 3 M 1513 C1 7209 rank 2
+CHOSEN code 27 rank 2 rankQ 2 S0 8 S1 58 childD 3
+CHILD k 67 nextk 185 BC 0.964405127015764 stepms 15942
+LEVEL s 9 order 19683 k 67 D 3 minS0 58 nmin 18
+FEAT s 9 code 9 S0 58 S1 40 BC 0.6009689025235899 D 4 M 18063 C1 85725 rank 2
+FEAT s 9 code 10 S0 58 S1 40 BC 0.6009689025235899 D 4 M 18063 C1 85725 rank 2
+FEAT s 9 code 11 S0 58 S1 40 BC 0.6009689025235899 D 4 M 18063 C1 85725 rank 2
+FEAT s 9 code 12 S0 58 S1 64 BC 0.6009689025235899 D 3 M 18063 C1 85725 rank 2
+FEAT s 9 code 13 S0 58 S1 40 BC 0.6009689025235899 D 3 M 18063 C1 85725 rank 2
+FEAT s 9 code 14 S0 58 S1 40 BC 0.6009689025235899 D 3 M 18063 C1 85725 rank 2
+FEAT s 9 code 15 S0 58 S1 64 BC 0.6009689025235899 D 3 M 18063 C1 85725 rank 2
+FEAT s 9 code 16 S0 58 S1 40 BC 0.6009689025235899 D 3 M 18063 C1 85725 rank 2
+FEAT s 9 code 17 S0 58 S1 40 BC 0.6009689025235899 D 3 M 18063 C1 85725 rank 2
+FEAT s 9 code 18 S0 58 S1 40 BC 0.6009689025235899 D 4 M 18063 C1 85725 rank 2
+FEAT s 9 code 19 S0 58 S1 40 BC 0.6009689025235899 D 4 M 18063 C1 85725 rank 2
+FEAT s 9 code 20 S0 58 S1 40 BC 0.6009689025235899 D 4 M 18063 C1 85725 rank 2
+FEAT s 9 code 21 S0 58 S1 64 BC 0.6009689025235899 D 3 M 18063 C1 85725 rank 2
+FEAT s 9 code 22 S0 58 S1 40 BC 0.6009689025235899 D 3 M 18063 C1 85725 rank 2
+FEAT s 9 code 23 S0 58 S1 40 BC 0.6009689025235899 D 3 M 18063 C1 85725 rank 2
+FEAT s 9 code 24 S0 58 S1 64 BC 0.6009689025235899 D 3 M 18063 C1 85725 rank 2
+FEAT s 9 code 25 S0 58 S1 40 BC 0.6009689025235899 D 3 M 18063 C1 85725 rank 2
+FEAT s 9 code 26 S0 58 S1 40 BC 0.6009689025235899 D 3 M 18063 C1 85725 rank 2
+CHOSEN code 9 rank 2 rankQ 2 S0 58 S1 40 childD 4
+CHILD k 185 nextk 267 BC 0.6009689025235899 stepms 17357
+LEVEL s 10 order 59049 k 185 D 4 minS0 40 nmin 36
+FEAT s 10 code 9 S0 40 S1 26 BC 0.9731427250729809 D 4 M 14121 C1 259281 rank 2
+FEAT s 10 code 10 S0 40 S1 26 BC 0.9731427250729809 D 4 M 14121 C1 259281 rank 2
+FEAT s 10 code 11 S0 40 S1 26 BC 0.9731427250729809 D 4 M 14121 C1 259281 rank 2
+FEAT s 10 code 12 S0 40 S1 194 BC 0.9731427250729809 D 3 M 14121 C1 259281 rank 2
+FEAT s 10 code 13 S0 40 S1 194 BC 0.9731427250729809 D 3 M 14121 C1 259281 rank 2
+FEAT s 10 code 14 S0 40 S1 194 BC 0.9731427250729809 D 3 M 14121 C1 259281 rank 2
+FEAT s 10 code 15 S0 40 S1 194 BC 0.9731427250729809 D 3 M 14121 C1 259281 rank 2
+FEAT s 10 code 16 S0 40 S1 194 BC 0.9731427250729809 D 3 M 14121 C1 259281 rank 2
+FEAT s 10 code 17 S0 40 S1 194 BC 0.9731427250729809 D 3 M 14121 C1 259281 rank 2
+FEAT s 10 code 18 S0 40 S1 26 BC 0.9731427250729809 D 4 M 14121 C1 259281 rank 2
+FEAT s 10 code 19 S0 40 S1 26 BC 0.9731427250729809 D 4 M 14121 C1 259281 rank 2
+FEAT s 10 code 20 S0 40 S1 26 BC 0.9731427250729809 D 4 M 14121 C1 259281 rank 2
+FEAT s 10 code 21 S0 40 S1 194 BC 0.9731427250729809 D 3 M 14121 C1 259281 rank 2
+FEAT s 10 code 22 S0 40 S1 194 BC 0.9731427250729809 D 3 M 14121 C1 259281 rank 2
+FEAT s 10 code 23 S0 40 S1 194 BC 0.9731427250729809 D 3 M 14121 C1 259281 rank 2
+FEAT s 10 code 24 S0 40 S1 194 BC 0.9731427250729809 D 3 M 14121 C1 259281 rank 2
+FEAT s 10 code 25 S0 40 S1 194 BC 0.9731427250729809 D 3 M 14121 C1 259281 rank 2
+FEAT s 10 code 26 S0 40 S1 194 BC 0.9731427250729809 D 3 M 14121 C1 259281 rank 2
+FEAT s 10 code 45 S0 40 S1 50 BC 0.9737684226704603 D 4 M 14337 C1 253449 rank 2
+FEAT s 10 code 46 S0 40 S1 50 BC 0.9737684226704603 D 4 M 14337 C1 253449 rank 2
+FEAT s 10 code 47 S0 40 S1 50 BC 0.9737684226704603 D 4 M 14337 C1 253449 rank 2
+FEAT s 10 code 48 S0 40 S1 194 BC 0.9737684226704603 D 3 M 14337 C1 253449 rank 2
+FEAT s 10 code 49 S0 40 S1 194 BC 0.9737684226704603 D 3 M 14337 C1 253449 rank 2
+FEAT s 10 code 50 S0 40 S1 194 BC 0.9737684226704603 D 3 M 14337 C1 253449 rank 2
+FEAT s 10 code 51 S0 40 S1 194 BC 0.9737684226704603 D 3 M 14337 C1 253449 rank 2
+FEAT s 10 code 52 S0 40 S1 194 BC 0.9737684226704603 D 3 M 14337 C1 253449 rank 2
+FEAT s 10 code 53 S0 40 S1 194 BC 0.9737684226704603 D 3 M 14337 C1 253449 rank 2
+FEAT s 10 code 63 S0 40 S1 50 BC 0.9737684226704603 D 4 M 14337 C1 253449 rank 2
+FEAT s 10 code 64 S0 40 S1 50 BC 0.9737684226704603 D 4 M 14337 C1 253449 rank 2
+FEAT s 10 code 65 S0 40 S1 50 BC 0.9737684226704603 D 4 M 14337 C1 253449 rank 2
+FEAT s 10 code 66 S0 40 S1 194 BC 0.9737684226704603 D 3 M 14337 C1 253449 rank 2
+FEAT s 10 code 67 S0 40 S1 194 BC 0.9737684226704603 D 3 M 14337 C1 253449 rank 2
+FEAT s 10 code 68 S0 40 S1 194 BC 0.9737684226704603 D 3 M 14337 C1 253449 rank 2
+FEAT s 10 code 69 S0 40 S1 194 BC 0.9737684226704603 D 3 M 14337 C1 253449 rank 2
+FEAT s 10 code 70 S0 40 S1 194 BC 0.9737684226704603 D 3 M 14337 C1 253449 rank 2
+FEAT s 10 code 71 S0 40 S1 194 BC 0.9737684226704603 D 3 M 14337 C1 253449 rank 2
+CHOSEN code 9 rank 2 rankQ 2 S0 40 S1 26 childD 4
+CHILD k 267 nextk 321 BC 0.9731427250729809 stepms 62825
+LEVEL s 11 order 177147 k 267 D 4 minS0 26 nmin 36
+FEAT s 11 code 9 S0 26 S1 32 BC 0.9987087424918587 D 4 M 1299 C1 636417 rank 2
+FEAT s 11 code 10 S0 26 S1 32 BC 0.9987087424918587 D 4 M 1299 C1 636417 rank 2
+FEAT s 11 code 11 S0 26 S1 32 BC 0.9987087424918587 D 4 M 1299 C1 636417 rank 2
+FEAT s 11 code 12 S0 26 S1 32 BC 0.9987087424918587 D 4 M 1299 C1 636417 rank 2
+FEAT s 11 code 13 S0 26 S1 32 BC 0.9987087424918587 D 4 M 1299 C1 636417 rank 2
+FEAT s 11 code 14 S0 26 S1 32 BC 0.9987087424918587 D 4 M 1299 C1 636417 rank 2
+FEAT s 11 code 15 S0 26 S1 32 BC 0.9987087424918587 D 4 M 1299 C1 636417 rank 2
+FEAT s 11 code 16 S0 26 S1 32 BC 0.9987087424918587 D 4 M 1299 C1 636417 rank 2
+FEAT s 11 code 18 S0 26 S1 32 BC 0.9987087424918587 D 4 M 1299 C1 636417 rank 2
+FEAT s 11 code 19 S0 26 S1 32 BC 0.9987087424918587 D 4 M 1299 C1 636417 rank 2
+FEAT s 11 code 20 S0 26 S1 32 BC 0.9987087424918587 D 4 M 1299 C1 636417 rank 2
+FEAT s 11 code 21 S0 26 S1 32 BC 0.9987087424918587 D 4 M 1299 C1 636417 rank 2
+FEAT s 11 code 22 S0 26 S1 32 BC 0.9987087424918587 D 4 M 1299 C1 636417 rank 2
+FEAT s 11 code 23 S0 26 S1 32 BC 0.9987087424918587 D 4 M 1299 C1 636417 rank 2
+FEAT s 11 code 24 S0 26 S1 32 BC 0.9987087424918587 D 4 M 1299 C1 636417 rank 2
+FEAT s 11 code 25 S0 26 S1 32 BC 0.9987087424918587 D 4 M 1299 C1 636417 rank 2
+FEAT s 11 code 36 S0 26 S1 8 BC 0.9987087424918587 D 4 M 1299 C1 636417 rank 2
+FEAT s 11 code 37 S0 26 S1 8 BC 0.9987087424918587 D 4 M 1299 C1 636417 rank 2
+FEAT s 11 code 38 S0 26 S1 8 BC 0.9987087424918587 D 4 M 1299 C1 636417 rank 2
+FEAT s 11 code 39 S0 26 S1 8 BC 0.9987087424918587 D 4 M 1299 C1 636417 rank 2
+FEAT s 11 code 40 S0 26 S1 8 BC 0.9987087424918587 D 4 M 1299 C1 636417 rank 2
+FEAT s 11 code 41 S0 26 S1 8 BC 0.9987087424918587 D 4 M 1299 C1 636417 rank 2
+FEAT s 11 code 42 S0 26 S1 8 BC 0.9987087424918587 D 4 M 1299 C1 636417 rank 2
+FEAT s 11 code 43 S0 26 S1 8 BC 0.9987087424918587 D 4 M 1299 C1 636417 rank 2
+FEAT s 11 code 72 S0 26 S1 8 BC 0.9987087424918587 D 4 M 1299 C1 636417 rank 2
+FEAT s 11 code 73 S0 26 S1 8 BC 0.9987087424918587 D 4 M 1299 C1 636417 rank 2
+FEAT s 11 code 74 S0 26 S1 8 BC 0.9987087424918587 D 4 M 1299 C1 636417 rank 2
+FEAT s 11 code 75 S0 26 S1 8 BC 0.9987087424918587 D 4 M 1299 C1 636417 rank 2
+FEAT s 11 code 76 S0 26 S1 8 BC 0.9987087424918587 D 4 M 1299 C1 636417 rank 2
+FEAT s 11 code 77 S0 26 S1 8 BC 0.9987087424918587 D 4 M 1299 C1 636417 rank 2
+FEAT s 11 code 78 S0 26 S1 8 BC 0.9987087424918587 D 4 M 1299 C1 636417 rank 2
+FEAT s 11 code 79 S0 26 S1 8 BC 0.9987087424918587 D 4 M 1299 C1 636417 rank 2
+CHOSEN code 36 rank 2 rankQ 2 S0 26 S1 8 childD 4
+CHILD k 321 nextk 339 BC 0.9987087424918587 stepms 85438
+LEVEL s 12 order 531441 k 321 D 4 minS0 8 nmin 54
+FEAT s 12 code 9 S0 8 S1 338 BC 0.999952374641303 D 3 M 541 C1 610173 rank 2
+FEAT s 12 code 10 S0 8 S1 338 BC 0.999952374641303 D 3 M 541 C1 610173 rank 2
+FEAT s 12 code 12 S0 8 S1 338 BC 0.999952374641303 D 3 M 541 C1 610173 rank 2
+FEAT s 12 code 14 S0 8 S1 338 BC 0.999952374641303 D 3 M 541 C1 610173 rank 2
+FEAT s 12 code 15 S0 8 S1 338 BC 0.999952374641303 D 3 M 541 C1 610173 rank 2
+FEAT s 12 code 17 S0 8 S1 338 BC 0.999952374641303 D 3 M 541 C1 610173 rank 2
+FEAT s 12 code 19 S0 8 S1 338 BC 0.999952374641303 D 3 M 541 C1 610173 rank 2
+FEAT s 12 code 20 S0 8 S1 338 BC 0.999952374641303 D 3 M 541 C1 610173 rank 2
+FEAT s 12 code 22 S0 8 S1 338 BC 0.999952374641303 D 3 M 541 C1 610173 rank 2
+FEAT s 12 code 24 S0 8 S1 338 BC 0.999952374641303 D 3 M 541 C1 610173 rank 2
+FEAT s 12 code 25 S0 8 S1 338 BC 0.999952374641303 D 3 M 541 C1 610173 rank 2
+FEAT s 12 code 27 S0 8 S1 338 BC 0.999952374641303 D 3 M 541 C1 610173 rank 2
+FEAT s 12 code 29 S0 8 S1 338 BC 0.999952374641303 D 3 M 541 C1 610173 rank 2
+FEAT s 12 code 30 S0 8 S1 338 BC 0.999952374641303 D 3 M 541 C1 610173 rank 2
+FEAT s 12 code 32 S0 8 S1 338 BC 0.999952374641303 D 3 M 541 C1 610173 rank 2
+FEAT s 12 code 34 S0 8 S1 338 BC 0.999952374641303 D 3 M 541 C1 610173 rank 2
+FEAT s 12 code 45 S0 8 S1 338 BC 0.999952374641303 D 3 M 541 C1 610173 rank 2
+FEAT s 12 code 46 S0 8 S1 338 BC 0.999952374641303 D 3 M 541 C1 610173 rank 2
+FEAT s 12 code 48 S0 8 S1 338 BC 0.999952374641303 D 3 M 541 C1 610173 rank 2
+FEAT s 12 code 50 S0 8 S1 338 BC 0.999952374641303 D 3 M 541 C1 610173 rank 2
+FEAT s 12 code 51 S0 8 S1 338 BC 0.999952374641303 D 3 M 541 C1 610173 rank 2
+FEAT s 12 code 53 S0 8 S1 338 BC 0.999952374641303 D 3 M 541 C1 610173 rank 2
+FEAT s 12 code 55 S0 8 S1 338 BC 0.999952374641303 D 3 M 541 C1 610173 rank 2
+FEAT s 12 code 56 S0 8 S1 338 BC 0.999952374641303 D 3 M 541 C1 610173 rank 2
+FEAT s 12 code 58 S0 8 S1 338 BC 0.999952374641303 D 3 M 541 C1 610173 rank 2
+FEAT s 12 code 60 S0 8 S1 338 BC 0.999952374641303 D 3 M 541 C1 610173 rank 2
+FEAT s 12 code 61 S0 8 S1 338 BC 0.999952374641303 D 3 M 541 C1 610173 rank 2
+FEAT s 12 code 63 S0 8 S1 338 BC 0.999952374641303 D 3 M 541 C1 610173 rank 2
+FEAT s 12 code 65 S0 8 S1 338 BC 0.999952374641303 D 3 M 541 C1 610173 rank 2
+FEAT s 12 code 66 S0 8 S1 338 BC 0.999952374641303 D 3 M 541 C1 610173 rank 2
+FEAT s 12 code 68 S0 8 S1 338 BC 0.999952374641303 D 3 M 541 C1 610173 rank 2
+FEAT s 12 code 70 S0 8 S1 338 BC 0.999952374641303 D 3 M 541 C1 610173 rank 2
+CHOSEN code 9 rank 2 rankQ 2 S0 8 S1 338 childD 3
+CHILD k 339 nextk 1017 BC 0.999952374641303 stepms 129461
+LEVEL s 13 order 1594323 k 339 D 3 minS0 338 nmin 27
+FEAT s 13 code 1 S0 338 S1 512 BC 0.6058044889363876 D 5 M 1594323 C1 12819465 rank 2
+FEAT s 13 code 2 S0 338 S1 512 BC 0.6058044889363876 D 5 M 1594323 C1 12819465 rank 2
+FEAT s 13 code 3 S0 338 S1 512 BC 0.6058044889363876 D 4 M 1594323 C1 12819465 rank 2
+FEAT s 13 code 4 S0 338 S1 512 BC 0.6058044889363876 D 4 M 1594323 C1 12819465 rank 2
+FEAT s 13 code 5 S0 338 S1 512 BC 0.6058044889363876 D 4 M 1594323 C1 12819465 rank 2
+FEAT s 13 code 6 S0 338 S1 512 BC 0.6058044889363876 D 4 M 1594323 C1 12819465 rank 2
+FEAT s 13 code 7 S0 338 S1 512 BC 0.6058044889363876 D 4 M 1594323 C1 12819465 rank 2
+FEAT s 13 code 9 S0 338 S1 80 BC 0.6058044889363876 D 5 M 1594323 C1 12819465 rank 2
+FEAT s 13 code 10 S0 338 S1 80 BC 0.6058044889363876 D 5 M 1594323 C1 12819465 rank 2
+FEAT s 13 code 11 S0 338 S1 80 BC 0.6058044889363876 D 5 M 1594323 C1 12819465 rank 2
+FEAT s 13 code 12 S0 338 S1 80 BC 0.6058044889363876 D 4 M 1594323 C1 12819465 rank 2
+FEAT s 13 code 13 S0 338 S1 80 BC 0.6058044889363876 D 4 M 1594323 C1 12819465 rank 2
+FEAT s 13 code 14 S0 338 S1 80 BC 0.6058044889363876 D 4 M 1594323 C1 12819465 rank 2
+FEAT s 13 code 15 S0 338 S1 80 BC 0.6058044889363876 D 4 M 1594323 C1 12819465 rank 2
+FEAT s 13 code 16 S0 338 S1 80 BC 0.6058044889363876 D 4 M 1594323 C1 12819465 rank 2
+FEAT s 13 code 18 S0 338 S1 80 BC 0.6058044889363876 D 5 M 1594323 C1 12819465 rank 2
+FEAT s 13 code 19 S0 338 S1 80 BC 0.6058044889363876 D 5 M 1594323 C1 12819465 rank 2
+FEAT s 13 code 20 S0 338 S1 80 BC 0.6058044889363876 D 5 M 1594323 C1 12819465 rank 2
+FEAT s 13 code 21 S0 338 S1 80 BC 0.6058044889363876 D 4 M 1594323 C1 12819465 rank 2
+FEAT s 13 code 22 S0 338 S1 80 BC 0.6058044889363876 D 4 M 1594323 C1 12819465 rank 2
+FEAT s 13 code 23 S0 338 S1 80 BC 0.6058044889363876 D 4 M 1594323 C1 12819465 rank 2
+FEAT s 13 code 24 S0 338 S1 80 BC 0.6058044889363876 D 4 M 1594323 C1 12819465 rank 2
+FEAT s 13 code 25 S0 338 S1 80 BC 0.6058044889363876 D 4 M 1594323 C1 12819465 rank 2
+CHOSEN code 9 rank 2 rankQ 2 S0 338 S1 80 childD 5
+CHILD k 1017 nextk 1179 BC 0.6058044889363876 stepms 306730
+LEVEL s 14 order 4782969 k 1017 D 5 minS0 80 nmin 144
+FEAT s 14 code 9 S0 80 S1 386 BC 0.9996710603091951 D 4 M 14425 C1 11868849 rank 2
+FEAT s 14 code 15 S0 80 S1 386 BC 0.9996710603091951 D 4 M 14425 C1 11868849 rank 2
+FEAT s 14 code 21 S0 80 S1 386 BC 0.9996710603091951 D 4 M 14425 C1 11868849 rank 2
+FEAT s 14 code 27 S0 80 S1 386 BC 0.9996710603091951 D 4 M 14425 C1 11868849 rank 2
+FEAT s 14 code 33 S0 80 S1 386 BC 0.9996710603091951 D 4 M 14425 C1 11868849 rank 2
+FEAT s 14 code 39 S0 80 S1 386 BC 0.9998317435125395 D 4 M 11509 C1 12577437 rank 2
+FEAT s 14 code 54 S0 80 S1 386 BC 0.9996710603091951 D 4 M 14425 C1 11868849 rank 2
+FEAT s 14 code 60 S0 80 S1 386 BC 0.9996710603091951 D 4 M 14425 C1 11868849 rank 2
+FEAT s 14 code 75 S0 80 S1 386 BC 0.9998317435125395 D 4 M 11509 C1 12577437 rank 2
+FEAT s 14 code 81 S0 80 S1 386 BC 0.9998317435125395 D 4 M 11509 C1 12577437 rank 2
+FEAT s 14 code 87 S0 80 S1 386 BC 0.9998317435125395 D 4 M 11509 C1 12577437 rank 2
+FEAT s 14 code 102 S0 80 S1 386 BC 0.9996734749140118 D 4 M 14277 C1 26749197 rank 2
+FEAT s 14 code 126 S0 80 S1 386 BC 0.9996710603091951 D 4 M 14425 C1 11868849 rank 2
+FEAT s 14 code 132 S0 80 S1 386 BC 0.9996710603091951 D 4 M 14425 C1 11868849 rank 2
+FEAT s 14 code 138 S0 80 S1 386 BC 0.9996734749140118 D 4 M 14277 C1 26749197 rank 2
+FEAT s 14 code 144 S0 80 S1 386 BC 0.9996710603091951 D 4 M 14425 C1 11868849 rank 2
+FEAT s 14 code 150 S0 80 S1 386 BC 0.9996710603091951 D 4 M 14425 C1 11868849 rank 2
+FEAT s 14 code 165 S0 80 S1 386 BC 0.9998317435125395 D 4 M 11509 C1 12577437 rank 2
+FEAT s 14 code 171 S0 80 S1 386 BC 0.9996734749140118 D 4 M 14277 C1 26749197 rank 2
+FEAT s 14 code 177 S0 80 S1 386 BC 0.9996734749140118 D 4 M 14277 C1 26749197 rank 2
+FEAT s 14 code 192 S0 80 S1 386 BC 0.9996734749140118 D 4 M 14277 C1 26749197 rank 2
+FEAT s 14 code 207 S0 80 S1 386 BC 0.9996710603091951 D 4 M 14425 C1 11868849 rank 2
+FEAT s 14 code 213 S0 80 S1 386 BC 0.9996710603091951 D 4 M 14425 C1 11868849 rank 2
+FEAT s 14 code 228 S0 80 S1 386 BC 0.9996710603091951 D 4 M 14425 C1 11868849 rank 2
+CHOSEN code 39 rank 2 rankQ 2 S0 80 S1 386 childD 4
+CHILD k 1179 nextk 1953 BC 0.9998317435125395 stepms 433635
+LEVEL s 15 order 14348907 k 1179 D 4 minS0 386 nmin 36
+FEAT s 15 code 9 S0 386 S1 1736 BC 0.9834670099871242 D 3 M 1505583 C1 122119893 rank 2
+FEAT s 15 code 12 S0 386 S1 1736 BC 0.9834670099871242 D 3 M 1505583 C1 122119893 rank 2
+FEAT s 15 code 15 S0 386 S1 368 BC 0.9834670099871242 D 4 M 1505583 C1 122119893 rank 2
+FEAT s 15 code 18 S0 386 S1 1736 BC 0.9834670099871242 D 3 M 1505583 C1 122119893 rank 2
+FEAT s 15 code 21 S0 386 S1 368 BC 0.9834670099871242 D 4 M 1505583 C1 122119893 rank 2
+FEAT s 15 code 24 S0 386 S1 1736 BC 0.9834670099871242 D 3 M 1505583 C1 122119893 rank 2
+FEAT s 15 code 45 S0 386 S1 1736 BC 0.9834669458384633 D 3 M 1505571 C1 128497185 rank 2
+FEAT s 15 code 48 S0 386 S1 1736 BC 0.9834669458384633 D 3 M 1505571 C1 128497185 rank 2
+FEAT s 15 code 51 S0 386 S1 368 BC 0.9834669458384633 D 4 M 1505571 C1 128497185 rank 2
+FEAT s 15 code 63 S0 386 S1 1736 BC 0.9834669458384633 D 3 M 1505571 C1 128497185 rank 2
+FEAT s 15 code 66 S0 386 S1 368 BC 0.9834669458384633 D 4 M 1505571 C1 128497185 rank 2
+FEAT s 15 code 69 S0 386 S1 1736 BC 0.9834669458384633 D 3 M 1505571 C1 128497185 rank 2
+CHOSEN code 15 rank 2 rankQ 2 S0 386 S1 368 childD 4
+CHILD k 1953 nextk 2691 BC 0.9834670099871242 stepms 957229
+LEVEL s 16 order 43046721 k 1953 D 4 minS0 368 nmin 36
+FEAT s 16 code 9 S0 368 S1 2690 BC 0.9973038036526107 D 3 M 473949 C1 286879725 rank 2
+FEAT s 16 code 12 S0 368 S1 2690 BC 0.9973038036526107 D 3 M 473949 C1 286879725 rank 2
+FEAT s 16 code 15 S0 368 S1 2690 BC 0.9973038036526107 D 3 M 473949 C1 286879725 rank 2
+FEAT s 16 code 18 S0 368 S1 2690 BC 0.9973038036526107 D 3 M 473949 C1 286879725 rank 2
+FEAT s 16 code 21 S0 368 S1 2690 BC 0.9973038036526107 D 3 M 473949 C1 286879725 rank 2
+FEAT s 16 code 24 S0 368 S1 2690 BC 0.9973038036526107 D 3 M 473949 C1 286879725 rank 2
+FEAT s 16 code 27 S0 368 S1 2690 BC 0.9973038036526107 D 3 M 473949 C1 286879725 rank 2
+FEAT s 16 code 30 S0 368 S1 2690 BC 0.9973038036526107 D 3 M 473949 C1 286879725 rank 2

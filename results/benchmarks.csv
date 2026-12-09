@@ -30,3 +30,11 @@ date,computation,input,implementation,wall_s,cpu_s,maxrss_kb,notes
 2026-12-09,Tower from SmallGroup(729 34),9 lifts to order 3^14,pure GAP,35.78,,,k=1737 at 3^14 above base-12 final 1395 at 3^17; beats base 12 at 3^13 with 819 against 963; pruned by monotonicity
 2026-12-09,Policy towers from SmallGroup(729 35) modes 1 4 5,8 lifts to order 3^14 each,pure GAP,43.17,,,longest of the three; mode 4 follows the Fisher path; modes 1 and 5 avoid the 3^13 split with k=585 at 3^14 against 1209 for base 12
 2026-12-09,Mode 1 tower from SmallGroup(729 35) long,11 lifts to order 3^17,pure GAP,53.5,,,sum of per-level stepms; k=801 at 3^16 against 1377 for base 12; full split at 3^17 gives 2403 against 1395; loses at the target order
+2026-12-09,Nottingham quotient class number,order exponent 16; order 3^16,C OpenMP enumerator (8 threads),505.0,,,"classes=657; abundance=37; time_s=505"
+2026-12-09,Nottingham quotient class number,order 5^9=1953125,C OpenMP enumerator (2 threads),17.95,,,"p=5 T=10; classes=293; abundance=2"
+2026-12-09,Nottingham quotient class number,order 5^10=9765625,C OpenMP enumerator (2 threads),124.85,,,"p=5 T=11; classes=313; abundance=2"
+2026-12-09,Nottingham quotient class number,order 5^11=48828125,C OpenMP enumerator (2 threads),876.03,,,"p=5 T=12; classes=413; abundance=3"
+2026-12-09,Nottingham quotient class number p=2,order 2^21; T=22,C OpenMP enumerator (4 threads),108.66,,,"classes=458; abundance=142"
+2026-12-09,Nottingham quotient class number p=2,order 2^22; T=23,C OpenMP enumerator (4 threads),236.06,,,"classes=754; abundance=240"
+2026-12-09,Nottingham quotient class number p=2,order 2^23; T=24,C OpenMP enumerator (4 threads),489.01,,,"classes=755; abundance=240"
+2026-12-09,Nottingham quotient class number,order exponent 17; order 3^17,C OpenMP enumerator (8 threads),2814.97,,129664,"classes=963; abundance=56; time_s=2815"

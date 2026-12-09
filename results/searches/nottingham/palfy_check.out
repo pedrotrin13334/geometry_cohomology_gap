@@ -1,0 +1,50 @@
+p=3, Palfy baseline A(n)
+  n   K    a   A   d   S   dS
+   2    9   0   0   0   -  -
+   3   11   0   0   0   1   0
+   4   17   0   0   0   3   0
+   5   35   1   1   0   9   0
+   6   41   1   1   0   3   0
+   7   59   2   2   0   9   0
+   8  113   5   5   0  27   0
+   9  131   6   6   0   9   0
+  10  185   9   9   0  27   0
+  11  219  11  10   1  17   1
+  12  273  14  13   1  27   0
+  13  339  18  14   4  33   3
+  14  441  24  17   7  51   3
+  15  459  25  18   7   9   0
+  16  657  37  21  16  99   9
+  17  963  56  22  34 153  18
+
+Palfy range p=3: n <= 10. Deviation starts at n = 11.
+Hall cross-check: K = (p^2-1)m + p^e + (p^2-1)(p-1)a
+  n=14  a=24  Hall K= 441
+  n=15  a=25  Hall K= 459
+  n=16  a=37  Hall K= 657
+  n=17  a=56  Hall K= 963
+
+Status of the deviation beyond the range.
+Increments at n = 11..17: 1, 0, 3, 3, 0, 9, 18
+At n = 17 the increment is 18, not the 9 of the period-3
+pair pattern. That pattern predicted K(17) = 819, the cubic
+fit predicted 755, and the exponential fit predicted 1123.
+The computed K(17) = 963 rejects the first two and is closest
+to the exponential fit, undershooting it by about 14 percent.
+The density log K/(n log 3) is 0.3691 at n = 16 and 0.3678 at
+n = 17, so it is flattening near 0.37 rather than tending to
+zero. This favors K ~ q^alpha with alpha about 0.37, a
+polynomial class growth in q, over the polylogarithmic fit.
+More values (T=19, T=20) are needed to confirm the plateau.
+
+p=5, check against Palfy (range n <= 16)
+  n   a   A  d
+   3   0   0   0
+   4   0   0   0
+   5   0   0   0
+   6   0   0   0
+   7   1   1   0
+   8   1   1   0
+   9   2   2   0
+  10   2   2   0
+  11   3   3   0

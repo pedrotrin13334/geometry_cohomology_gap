@@ -1,0 +1,22 @@
+  offset   first full split   k(3^17)  status
+       0               s=16      2403    dead
+      17               none      4563    dead
+      43                s=9      1971    dead
+     101               none      2691    dead
+     211               s=13      8883    dead
+     431               s=16      2403    dead
+     881               none      4563    dead
+    1777               s=16      3699    dead
+    3571                s=9      2115    dead
+    7151                s=9      5859    dead
+   14321               none      1587    dead
+   28657                s=9     15795    dead
+   57313                s=9      2115    dead
+  114689               none      2691    dead
+  229393               s=10      4563    dead
+  458807                s=9      4563    dead
+
+first full-split levels: min 9 max 16 median 9
+distribution: {9: 6, 10: 1, 13: 1, 16: 3}
+policies: 16  complete: 16  winners below 1395: 0
+best complete target k: 1587 at offset 14321

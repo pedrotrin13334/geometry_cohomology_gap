@@ -437,6 +437,190 @@ ramification lies in the residue class `1-t mod 3`, and the number of such
 classes varies with the arithmetic of the level. The within-residue rate
 depends on the second break and higher coefficients.
 
+### Extended Nottingham tables and growth fits
+
+The OpenMP enumerator extends the `p=3` table to order exponent 16 (657
+classes, abundance 37). Reference times on eight threads are 22 seconds
+at `T=14`, 51 seconds at `T=15` and 505 seconds at `T=16`. The density
+falls from `0.4459` at exponent 11 to `0.3691` at exponent 16, and
+`k/n^3` stays near `0.16`.
+
+Fits on `n >= 5`: cubic abundance `R^2 = 0.986` with `a(17) = 43.4` and
+755 classes, power law `n^3.27` with `R^2 = 0.983` and 44.2/53.3/63.6 at
+n=17,18,19, and exponential `R^2 = 0.861` with `a(17) = 65.6` and 1123
+classes. The fits are not conclusive. The local polynomial degree of the
+abundance rises `2.11, 2.77, 3.14, 3.88` at n=11 to 14, and the
+splitting counts oscillate with the arithmetic of n, `51, 9, 99` at
+n=14,15,16. The `T=18` run at exponent 17 is the discriminating value.
+
+The `p=5` table extends to order `5^9`: class numbers
+`29, 49, 53, 73, 173, 193, 293` and abundances `0, 0, 0, 0, 1, 1, 2`.
+The density falls to `0.392`. The abundance stays small, so the `p=5`
+level-quotient class numbers grow nearly linearly in the exponent.
+
+The ramification analysis in `splits/ram_analysis.out` confirms the
+residue law at `t=13..16`. The split rate rises with ram: at `t=16`,
+`54/90` at ram 3, `18/18` at ram 9 and `2/2` at ram 15. The counts by
+ram have stable blocks (ram 4 is 54 at all four levels, ram 7 is 18),
+which points to a recursive filtration formula. That formula, not curve
+fitting, is the route to a proof of the growth.
+
+### Palfy benchmark and the deviation sequence
+
+Date: 2026-12-09.
+
+The enumeration is now checked against Palfy's theorem, not only used
+with its formula as a fit baseline. With `n` the order exponent, Palfy's
+abundance is
+
+    a(n) = 0                                     n <= p+1
+    a(n) = floor((n-p)/2)                        p+2 <= n <= 2p+1
+    a(n) = p floor((n-2p)/2) + floor((n-p)/2)    2p+2 <= n <= 3p+1
+
+The computed values match exactly on the whole proven range, `p=3` at
+`n=2..10` and `p=5` at `n=3..11`. The p=5 run at `T=12` (order `5^11`,
+48,828,125 elements) gives 413 classes in 876 seconds on two threads.
+The abundance is 3, equal to `floor((11-5)/2)`. The whole p=5 table
+lies inside Palfy's range `n <= 16`, so it validates the enumerator and
+the formula and does not extend the literature. The new data are the
+p=3 values beyond `n=10`.
+
+Beyond `n=10` the deviation from the continuation of Palfy's third
+branch is `d(n) = a(n) - A(n)`:
+
+| n | 11 | 12 | 13 | 14 | 15 | 16 |
+|---|---|---|---|---|---|---|
+| d | 1 | 1 | 4 | 7 | 7 | 16 |
+
+with increments `1, 0, 3, 3, 0, 9`. The increments are exactly the extra
+splitting classes divided by 8. From Hall's formula, `S_n - 9 = 8 d'(n)`
+for odd `n` and `S_n - 27 = 8 d'(n)` for even `n`. The ramification
+dumps confirm the extra split counts 24, 24, 72 at `t=13,14,16`, which
+are `8` times 3, 3, 9. So the deviation is not a fitting artifact: it
+counts classes that split beyond Palfy's baseline.
+
+The increments follow a period-3 pair pattern: nonzero at `3m+1` and
+`3m+2`, zero at `3m`, with the pairs `3, 3` then `9, 9` then `27, 27`.
+The pair (13, 14) is observed. If the pattern continues, `d'(17) = 9`,
+so `S_17 = 81` and `K(17) = 819`. The next values are `K(18) = 873` and
+`K(19) = 1323`. The cubic fit gives 755 and the exponential fit 1123 at
+`n=17`. The T=18 run decides the next term, and T=19 and T=20 test the
+pattern.
+
+The limit differs by reading. If the pair pattern is exact, the
+deviation grows like `3^(n/3) = q^(1/3)`, so the level-quotient class
+numbers grow polynomially in `q` with exponent 1/3 and the density tends
+to 1/3. If the cubic-in-`n` fit is right, the class numbers are
+polylogarithmic in `q` and the density tends to zero. Both are
+subexponential. The computed range does not separate them.
+
+Files: `palfy_check.py` and `palfy_check.out` reproduce the comparison
+and the deviation table. `splits/ram_analysis.py` regenerates
+`splits/ram_analysis.out` exactly from the stored split dumps.
+
+### T=18 result and the density plateau
+
+Date: 2026-12-09.
+
+The T=18 run (order `3^17 = 129140163`) finished with **963 classes** in
+2815 seconds on eight threads, RSS 129664 KB. The abundance is 56:
+`K = 8*8 + 3 + 16*56 = 67 + 896 = 963`. Palfy's continuation gives
+`A(17) = 22`, so the deviation is `d(17) = 34`, and the increment is
+18, not the 9 that the period-3 pair pattern predicted.
+
+The splitting count is `S_17 = (963-657)/2 = 153`, and the extra split
+classes beyond Palfy's baseline (9 at odd `n`) are 144, which is `8`
+times the increment 18. The identity extra `= 8 d'` continues to hold.
+
+The three predictions are settled:
+
+- cubic fit: 755 classes. Rejected by 963.
+- period-3 pattern: 819 classes. Rejected by 963.
+- exponential fit: 1123 classes. Closest, but overshoots by about 14
+  percent.
+
+The density `log K/(n log 3)` is 0.3691 at `n=16` and 0.3678 at `n=17`,
+a decrement of 0.0013. The ratio `k/n^3` falls to 0.136 at `n=15`, then
+rises through 0.160 at `n=16` to 0.196 at `n=17`. The cubic fit is
+breaking down and the density is flattening near 0.37. This favors
+`K ~ q^alpha` with `alpha` about 0.37, a polynomial class growth in the
+group order with density bounded away from zero, over the
+polylogarithmic fit. The pair pattern failure is the third case in this
+project where a short-range arithmetic pattern did not extrapolate,
+after the p=2 alternating recurrence and the cubic fit.
+
+The T=19 run (order `3^18 = 387420489`) is running, expected to take
+about three times as long. It tests whether the density stays near
+0.37. The loop also has T=20 queued, but that run is much more
+expensive and may be replaced by the cheaper p=2 extension.
+
+Files: `abundance.csv` now ends at exponent 17, `palfy_check.out`
+reproduces the full table and the status paragraph, and the benchmark
+row for 2815 seconds is in `results/benchmarks.csv`.
+
+### The p=2 level quotients as a cheap deviation probe
+
+Date: 2026-12-09.
+
+Palfy's proven range for the abundance is `n <= 3p+1`, which is only
+`n <= 7` for `p=2`, while the quotient of order `2^21` has two million
+elements. The `p=2` tower therefore reaches far beyond the proven range
+at negligible cost. The enumerator accepts `p=2` and reproduces Palfy's
+formula exactly on his range, which is an independent check.
+
+The class numbers and abundances for order exponents 1 to 23 are in
+`p2_abundance.csv`, built by `p2_abundance.py`. The abundance is
+constant on the pairs `(2m, 2m+1)`, and at odd `n` exactly one class
+splits. The deviation from Palfy's third branch is zero through `n=7`,
+then
+
+    1, 1, 6, 6, 13, 13, 30, 30, 49, 49, 90, 90, 117, 117, 212, 212
+
+at `n = 8..23`. The ratio `a/n^3` rises from `0.015` at `n=8` to
+`0.0225` at `n=22`, and `a/n^2` rises from `0.125` to `0.496`. A
+cubic fit over `n=8..22` has `R^2 = 0.992` against `0.978` for an
+exponential fit. The local polynomial degree oscillates between 2.25
+and 5.51, so the law is still not determined.
+
+A short-range alternating recurrence in the even-`n` split counts,
+`S -> 2S - 2` then `S -> S + 6` (the values 14, 26, 32, 62, 68, 134),
+fails at `n=20`, where `S=92` instead of the predicted 140. The p=2
+sequence is another warning that the patterns are not yet asymptotic.
+
+The point of the p=2 family is that it can be pushed to order exponents
+25 to 27 with the current C enumerator, which is cheaper than p=3 at
+exponent 18. The runs at `T=23,24` took 236 and 489 seconds on four
+threads. It is the best empirical window on the abundance growth
+beyond Palfy's range.
+
+### Nottingham generator-set reduction fails
+
+Date: 2026-12-09.
+
+The OpenMP enumerator conjugates each element by the elementary
+generators `e_i = x + x^i` for `i = 2..t`. A smaller conjugating set
+would make the larger runs much cheaper, so we tested whether one
+exists. The finite quotient is generated as a group by `e_2` and `e_3`
+for `p=3`: a BFS in the group shows subgroup order `p^(t-1)` for
+`t = 6..10` (orders 243, 729, 2187, 6561, 19683, all full). However,
+the class count under the enumerator restricted to those two moves is
+wrong. At `t=10` it gives 144 against the true 131, and at `t=12` it
+gives 353 against 219.
+
+No small fixed subset reproduces the full counts across `t=10..13`.
+The set `{2,3,9,10}` matches 131, 185, 219 at `t=10,11,12` but gives
+276 against 273 at `t=13`. The sets `{2,3,t-1,t}`, `{2,3,4,t}` and
+`{2,3,4,5,t}` all fail. The full set `2..t` is required.
+
+The lesson is that the orbit count is sensitive to the move set. The
+moves used by the enumerator are bijections but are not the standard
+conjugation by `e_i` alone, and the equivalence relation they generate
+is only known to match the conjugacy classes for the full set. The
+validated full-set enumeration is the one to use.
+
+Files: `standalone/nottingham_gen.c` (arbitrary generator list) and
+`standalone/nottingham_omp23.c` (the `{2,3}` test).
+
 ### Exhaustive 4-state binary automaton screen
 
 All `4^8 * 2^4 = 1,048,576` machines were screened in 1274 seconds on
@@ -1306,6 +1490,71 @@ avoided a full split through the target. The winning base-12 path had
 the earliest full split and recovered. A full split is not fatal by
 itself. The post-split recovery decides the outcome, so the negative
 proof must bound the recovery, not merely count full splits.
+
+The full sample of 16 offsets confirms this. No policy beats `1395`.
+The best is offset 14321 at `1587`, without a full split. The
+first-full-split levels are 9 for six policies, 10 for one, 13 for one
+and 16 for three. Five policies avoid a full split to `s=16`, and all
+five still lose, ending between `1587` and `4563`. The strongest
+challenge, offset 458807, is at `1017` at `3^14` and `1179` at `3^15`,
+ahead of base-12 at both levels, then jumps to `4563` at `3^17`.
+Avoiding the full split is neither necessary nor sufficient. The
+recovery and the sizes of the non-full splits decide the result.
+
+#### Function-space geometry and flows
+
+Two intrinsic embeddings turn the clouds into Hilbert-space vectors
+without arbitrary Euclidean coordinates. The Hellinger embedding
+`u = sqrt(P)` in `L^2` gives `||u_P-u_Q||^2 = 2(1-BC)`. The quantile
+embedding in `L^2([0,1])` gives `||q_P-q_Q||^2 = W2(P,Q)^2`, the
+McCann isometry. The quantile space is infinite-dimensional, and the
+straight line `(1-t)q_P + t q_Q` is the displacement interpolation,
+the W2 geodesic.
+
+`hilbert_flow.py` implements both. The quantile W2 matches the
+discrete W2 to `3e-3`. The displacement flow from the first to the
+last cloud has exact distances `t d` and `(1-t) d`. The combined
+kernel `BC + exp(-W2^2/(2 sigma^2))` has rank 16 on the tower, and a
+kernel ridge regression of the class number gives leave-one-out
+`R^2 = 0.88`. `cloud_geometry.py` adds the metric zoo and statistics,
+with kernel PCA spectrum `0.63, 0.19, 0.10, 0.04` and a softmax
+gradient flow whose loss falls from `0.0189` to `0.0039`.
+
+`lie_geometry.py` tests the Lie-theoretic approximations. The
+Gaussian half-plane is only a coarse model and was dropped as a metric
+choice. The intrinsic Fisher-Rao comparison angles spike at the
+sawtooth transitions: `2.59` at `s=8`, `2.53` at `s=10`, `3.00` at
+`s=12`, `2.92` at `s=13`. The W2 angles and the Grassmannian principal
+angles saturate near `pi/2` and do not discriminate. The raw KL is
+corrupted by disjoint supports, reaching `8.7` where the JSD is
+`0.24`. The intrinsic FR angles and the quantile-space flow fit the
+data. The other two constructions do not.
+
+`policy_gradient.py` optimizes the policy weights on the dumped
+candidate features `(S1, 1-BC, mass, C1, D, 1)`. The learned weights
+are `S1 = -5.22`, `D = +2.45`, `C1 = +0.19`, `1-BC = +0.02` and
+`mass = -0.04`. The induced policy agrees with min-S1 at all 8 levels,
+and its surrogate loss `-0.5108` is essentially the min-S1 value
+`-0.5102`, against `0.0547` for min-BC. The cohomological feature
+dominates and the geometric features are secondary. The continuous
+optimization validates the lookahead rather than replacing it.
+
+`cloud_localize.py` tests the localization. With the 16 tower clouds
+and the four critical-group child states, the combined intrinsic
+kernel has participation dimension `1.94`, with spectrum `0.688, 0.186,
+0.071`. A regression of `log k` on the first chart coordinate gives
+`R^2 = 0.939`, on two `0.966`, on three `0.979`, on four `0.990`. The
+chart traces the tower from `+1.01` to `-0.87` and places the four
+critical states at `+0.29` to `+0.96`, at the low-k end. The class
+number therefore lives on a two-dimensional chart of the cloud
+manifold, and the softmax family on the chart is the differentiable
+shrink toward a target region. The chart does not distinguish
+candidates inside a fibre, because they share a cloud. It is a
+state-space reduction, not a solution of the fibre-choice problem.
+
+Files: `cloud_geometry.py`, `hilbert_flow.py`, `lie_geometry.py`,
+`policy_gradient.py`, `policy_sample.py`, `fullsplit_scan.py`,
+`feature_dump.g`, `cloud_geometry_stats.csv`.
 
 A reproduction guide, with commands for the scanner, the validations,
 the landscape, every tower and every probe, is in

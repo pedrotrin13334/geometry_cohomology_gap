@@ -1,0 +1,6 @@
+=== T=18
+p=3 t=18 order=129140163
+classes=963 time_s=2815 threads=8
+WALL 2814.97 s RSS 129664 KB
+=== T=19
+p=3 t=19 order=387420489

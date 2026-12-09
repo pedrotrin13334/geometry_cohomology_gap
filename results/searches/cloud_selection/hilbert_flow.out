@@ -1,0 +1,25 @@
+clouds: 16  shells: 20  sigma_W2: 1.4962
+W2 kernel Gram rank: 15 of 16
+combined BC + W2 kernel rank: 16
+max |quantile W2 - discrete W2|: 3.45e-03
+
+W2 path length along the tower: 5.5223
+
+displacement interpolation from the first to the last cloud:
+  W2(P0,P1) = 3.655817
+  t=0.00  W2_to_start=0.00000  W2_to_target=3.65582  mean=3.111  var=0.099  H=0.3486
+  t=0.10  W2_to_start=0.36558  W2_to_target=3.29024  mean=3.126  var=0.140  H=0.3926
+  t=0.20  W2_to_start=0.73116  W2_to_target=2.92465  mean=4.112  var=0.101  H=0.3543
+  t=0.30  W2_to_start=1.09675  W2_to_target=2.55907  mean=4.156  var=0.223  H=0.4237
+  t=0.40  W2_to_start=1.46233  W2_to_target=2.19349  mean=4.647  var=0.420  H=0.9449
+  t=0.50  W2_to_start=1.82791  W2_to_target=1.82791  mean=4.686  var=0.524  H=1.0179
+  t=0.60  W2_to_start=2.19349  W2_to_target=1.46233  mean=5.172  var=0.300  H=0.4562
+  t=0.70  W2_to_start=2.55907  W2_to_target=1.09675  mean=5.693  var=0.603  H=1.0041
+  t=0.80  W2_to_start=2.92465  W2_to_target=0.73116  mean=5.707  var=0.688  H=1.0251
+  t=0.90  W2_to_start=3.29024  W2_to_target=0.36558  mean=6.663  var=0.492  H=0.9787
+  t=1.00  W2_to_start=3.65582  W2_to_target=0.00000  mean=6.708  var=0.698  H=1.0275
+
+angle between the first and last quantile vectors: 0.0888 rad
+
+kernel ridge of k on BC + W2 kernel: train R^2 0.9995
+kernel ridge leave-one-out R^2: 0.8833
