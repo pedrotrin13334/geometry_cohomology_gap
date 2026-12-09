@@ -29,4 +29,20 @@ if OrbitalRank(C4,[1..4]) <> 4 then
     Error("OrbitalRank(C4) failed");
 fi;
 
+if IsBound(_SectionProfileC) then
+    sp := SectionProfileC(G,N);;
+    if sp.minDistinct <> r.minDistinct
+       or sp.minimizingSections <> r.minimizingSections
+       or sp.profile <> r.profiles[1] then
+        Error("SectionProfileC(D8,C2xC2) disagrees with ExtensionProfile");
+    fi;
+    Q8 := QuaternionGroup(IsPcGroup,8);;
+    i := First(GeneratorsOfGroup(Q8), g -> Order(g)=4);;
+    rq := ExtensionProfile(Q8, Subgroup(Q8,[i]));;
+    sq := SectionProfileC(Q8, Subgroup(Q8,[i]));;
+    if sq.minDistinct <> 2 or sq.minDistinct <> rq.minDistinct then
+        Error("SectionProfileC(Q8,C4) failed");
+    fi;
+fi;
+
 Print("core tests passed\n");

@@ -223,3 +223,31 @@ DeclareGlobalFunction( "ColoredSchreierBarcode" );
 ##  </#GAPDoc>
 ##
 DeclareGlobalFunction( "ResidualLoss" );
+
+#############################################################################
+##
+##  <#GAPDoc Label="SectionProfileC">
+##  <ManSection>
+##  <Func Name="SectionProfileC" Arg="E, N[, limit]"/>
+##  <Returns>the exact cocycle profile of the extension
+##  <M>1 \to N \to E \to Q \to 1</M>, computed by the kernel extension.</Returns>
+##  <Description>
+##  The function streams through the normalized sections with an odometer in
+##  <C>src/section_profile.c</C> and never materializes the Cartesian product
+##  of the fibers. It returns the minimum number of distinct cocycle values,
+##  the number of minimizing sections among those evaluated, the profile of
+##  the first minimizing section, the number of sections evaluated, and a
+##  flag <C>complete</C>. The optional <A>limit</A> bounds the number of
+##  sections (default <C>100000000</C>). With a bound below the total number
+##  of sections, the result is a certified lower bound and
+##  <C>complete = false</C>.
+##  <P/>
+##  The multiplication table of <A>E</A> is built on the GAP side, so the
+##  function is intended for groups of moderate order with a large number of
+##  sections. For small instances, <Ref Func="ExtensionProfile"/> is the
+##  reference implementation.
+##  </Description>
+##  </ManSection>
+##  </#GAPDoc>
+##
+DeclareGlobalFunction( "SectionProfileC" );

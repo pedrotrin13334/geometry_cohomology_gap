@@ -545,3 +545,109 @@ InstallGlobalFunction( ResidualLoss, function( pi, g )
                           and ( Dm - loss - Dn ) < 1.0e-9
     );
 end );
+
+#############################################################################
+##
+##  SectionProfileC( E, N[, limit] )
+##
+InstallGlobalFunction( SectionProfileC, function( arg )
+    local E, N, limit, elts, nE, epos, i, x, classes, c, d, csize,
+          distinctSizes, cls, pi, Q, qelts, qpos, qmul, fibers, qi,
+          mult, inv, idpos, args, res, profile, filter, t0;
+
+    t0 := Runtime();
+    if Length( arg ) < 2 or Length( arg ) > 3 then
+        Error( "usage: SectionProfileC( E, N [, limit] )" );
+    fi;
+    E := arg[ 1 ];
+    N := arg[ 2 ];
+    limit := 100000000;
+    if Length( arg ) = 3 then
+        limit := arg[ 3 ];
+    fi;
+
+    if not IsFinite( E ) then
+        Error( "SectionProfileC: E must be finite" );
+    fi;
+    if not IsNormal( E, N ) then
+        Error( "SectionProfileC: N must be normal in E" );
+    fi;
+    if not IsBound( _SectionProfileC ) then
+        Error( "SectionProfileC: the kernel extension is not loaded" );
+    fi;
+
+    nE := Size( E );
+    if nE > 4096 then
+        Error( "SectionProfileC: the multiplication table is limited to groups of order 4096" );
+    fi;
+
+    elts := Elements( E );
+    epos := NewDictionary( elts, true );
+    for i in [ 1 .. nE ] do
+        AddDictionary( epos, elts[ i ], i );
+    od;
+
+    classes := ConjugacyClasses( E );
+    csize := [];
+    for c in classes do
+        d := Size( E ) / Size( c );
+        for x in c do
+            csize[ LookupDictionary( epos, x ) ] := d;
+        od;
+    od;
+    distinctSizes := Set( csize );
+    cls := List( csize, d -> Position( distinctSizes, d ) );
+
+    pi := NaturalHomomorphismByNormalSubgroup( E, N );
+    Q := Image( pi );
+    qelts := Elements( Q );
+    qelts := Concatenation( [ One( Q ) ],
+        Filtered( qelts, q -> q <> One( Q ) ) );
+    qpos := NewDictionary( qelts, true );
+    for i in [ 1 .. Length( qelts ) ] do
+        AddDictionary( qpos, qelts[ i ], i );
+    od;
+
+    qmul := Concatenation( List( qelts,
+        a -> List( qelts, b -> LookupDictionary( qpos, a * b ) ) ) );
+
+    fibers := List( [ 1 .. Length( qelts ) - 1 ], i -> [] );
+    for x in elts do
+        qi := LookupDictionary( qpos, Image( pi, x ) );
+        if qi > 1 then
+            Add( fibers[ qi - 1 ], LookupDictionary( epos, x ) );
+        fi;
+    od;
+    filter := Filtered( fibers, f -> Length( f ) = 0 );
+    if not IsEmpty( filter ) then
+        Error( "SectionProfileC: a fiber over Q is empty" );
+    fi;
+
+    mult := Concatenation( List( elts,
+        x -> List( elts, y -> LookupDictionary( epos, x * y ) ) ) );
+    inv := List( elts, x -> LookupDictionary( epos, x^-1 ) );
+    idpos := LookupDictionary( epos, One( E ) );
+
+    args := [ mult, inv, cls, fibers, qmul, idpos, limit,
+              nE, Length( qelts ), Length( distinctSizes ), 0 ];
+    res := _SectionProfileC( args );
+
+    profile := Filtered( List( [ 1 .. Length( distinctSizes ) ],
+        i -> [ distinctSizes[ i ], res.bestProfile[ i ] ] ),
+        p -> p[ 2 ] > 0 );
+    Sort( profile );
+
+    return rec(
+        totalGroupOrder     := Size( E ),
+        kernelOrder         := Size( N ),
+        quotientOrder       := Length( qelts ),
+        sectionCount        := res.totalSections,
+        minDistinct         := res.minDistinct,
+        minimizingSections  := res.minimizingSections,
+        profiles            := [ profile ],
+        profile             := profile,
+        sectionsEvaluated   := res.sectionsEvaluated,
+        complete            := res.complete,
+        cpuMilliseconds     := Runtime() - t0
+    );
+end );

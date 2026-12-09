@@ -22,6 +22,10 @@ This package provides:
   quotients of FR self-similar groups.
 - `OrbitalRank(G, X)` and `ColoredBettiNumbers(G, X, gens)`: orbital and
   colored Schreier data without materializing the flag complex.
+- `SectionProfileC(E, N)`: the C kernel for streaming section enumeration,
+  with the pure-GAP `ExtensionProfile` as the reference implementation.
+- `TwistPair(E, N)`, `OrbitalComplex(G, X)`, `ColoredSchreierBarcode(G, X,
+  gens, theta)`, and `ResidualLoss(pi, g)`.
 
 ## Installation
 
@@ -30,7 +34,12 @@ The package requires GAP 4.12 or newer. The self-similar functions require the
 
 ```bash
 ln -s /path/to/geometry_cohomology_gap ~/.gap/pkg/geometry_cohomology_gap
+cd /path/to/geometry_cohomology_gap && make
 ```
+
+The second command builds the optional C kernel in
+`bin/<GAPInfo.Architecture>/`. Without it the package still loads, and
+`SectionProfileC` reports that the kernel is unavailable.
 
 Then in GAP:
 
@@ -64,5 +73,6 @@ tables. See `results/README.md`.
 
 ## Status
 
-Version 0.1.0 is the first validated core. The C/C++ section enumerator and the
-Gibbs barcode kernel are planned under `src/`.
+Version 0.1.0 is the first validated core. The C section enumerator is
+implemented and tested against `ExtensionProfile`; the Gibbs barcode kernel is
+planned.
