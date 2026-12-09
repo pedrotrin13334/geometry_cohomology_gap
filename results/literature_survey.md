@@ -74,7 +74,9 @@ against the publisher record.
   The minimal class numbers at levels 3 to 7 are `11, 17, 19, 41, 107` and
   the minimal groups do not form a coherent sequence. For p = 5 the
   abundance-zero chain is coherent through level 7 with class numbers
-  `49, 53, 73, 77`, and level 8 forces abundance at least one. The
+  `49, 53, 73, 77`, and level 8 forces abundance at least one. The unique
+  maximal class mainline for p = 5 has abundance `32, 162, 813` at levels
+  7, 8, 9 and density `0.716, 0.752, 0.781`, increasing toward one. The
   permutation-module lamplighter tower has density one, and the affine
   unitriangular and congruence-subgroup towers have densities between
   one third and one half. Every tested tower is exponential.

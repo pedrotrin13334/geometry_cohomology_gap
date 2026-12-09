@@ -161,13 +161,40 @@ cocycles give class 8, and the full enumeration finds 54 class-8
 extensions.
 
 The minimal class number along a level-8 child of a capable group is
-therefore attained by a terminal group, and the infinite path, if it
-exists, must pass through a rare child type not found by sampling. The
-data are in `capability_p5_level7.csv`.
+therefore attained by a terminal group. The infinite path is not a low
+abundance branch.
 
-The script `extensions_search.g` reproduces the p = 3 part. The p = 5
-part is recorded here, since the full scan of 99 level-7 groups is
-longer than the p = 3 scan.
+### The p = 5 mainline
+
+The cohomology of `SmallGroup(5^7,1287)` is five-dimensional. A basis
+of the cocycle space with positions `1, 3, 4, 7, 9` maps isomorphically
+to `H^2`. Enumerating all `5^5 = 3125` cohomology classes systematically
+found capable children immediately. The mainline cocycle is
+
+    (2, 0, 0, 0, 1)
+
+in that basis. It gives a level-8 group with `k = 15649` and abundance
+`162`, and a level-9 group with `k = 78149` and abundance `813`. The
+abundance sequence along the mainline is
+
+    32, 162, 813
+
+at levels 7, 8, 9. It grows by a factor of about five per level, and
+the density
+
+    log_5 k(G_n) / n
+
+is `0.716, 0.752, 0.781`, increasing toward one.
+
+The coefficient pattern is structured, not random. The curves
+`(2,0,x,0,1)` give capable children with `k = 3649` and level-9 class
+numbers `3749` or `6149`. The mainline is the `x = 0` case with
+`k = 15649`.
+
+The script `systematic_descendants.g` enumerates all cohomology classes
+of a maximal class group, keeps the maximal class extensions, and tests
+whether each one has a higher class extension. The p = 3 part is in
+`extensions_search.g`.
 
 ## Affine unitriangular extensions
 

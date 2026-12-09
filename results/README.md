@@ -44,6 +44,12 @@
   abundance-zero chains and Poland's theorem, affine unitriangular
   extensions, and congruence subgroups of `SL_2` and `SL_3`. All tested
   towers have exponential class growth.
+- `searches/coclass2/`: coclass-two groups at orders `3^5` to `3^7` and
+  `5^5` to `5^6`, with their derived lengths and class numbers. The
+  non-metabelian low-class-number branches are terminal, and the
+  surviving mainline settles at positive density. Shalev's coclass bound
+  and the metabelian cube-root bound together rule out this finite
+  coclass route to subexponential growth.
 - `benchmarks.csv`: wall time, CPU time, and peak RSS for the large
   calculations.
 - `raw/`: raw GAP outputs. The level-6 spectrum took about 111 seconds and

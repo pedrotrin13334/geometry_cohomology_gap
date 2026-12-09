@@ -590,10 +590,66 @@ a rare child type not found by sampling. The data are in
 
 The pattern is that the minimal class number at each level is attained
 by terminal groups, and every surviving path has to move to higher
-abundance. The infinite path, where it exists, is the one with growing
 abundance.
 
+### The p = 5 mainline
+
+The cohomology of `SmallGroup(5^7,1287)` is five-dimensional. A basis of
+the cocycle space with positions `1, 3, 4, 7, 9` maps isomorphically to
+`H^2`. Enumerating all `5^5 = 3125` cohomology classes systematically
+found capable children immediately. The mainline cocycle is
+
+    (2, 0, 0, 0, 1)
+
+in that basis. It gives a level-8 group with `k = 15649` and abundance
+`162`, and a level-9 group with `k = 78149` and abundance `813`. The
+abundance sequence along the mainline is
+
+    32, 162, 813
+
+at levels 7, 8, 9, growing by a factor of about five per level. The
+density `log_5 k(G_n)/n` is `0.716, 0.752, 0.781`, increasing toward
+one.
+
+The coefficient pattern is structured. The curves `(2,0,x,0,1)` give
+capable children with `k = 3649` and level-9 class numbers `3749` or
+`6149`. The mainline is the `x = 0` case with `k = 15649`.
+
+Files: `systematic_descendants.g`, `README.md`.
+
 Files: `extensions_search.g`, `README.md`.
+
+#### Coclass two and growing derived length
+
+Shalev's proof of the coclass conjectures bounds the derived length of
+finite p-groups of fixed coclass r by a function g(p,r). Growing derived
+length in a fixed-p tower therefore requires infinite coclass.
+
+Coclass two still produces non-metabelian few-class groups. At order
+`3^7` there are 60 coclass-two groups of derived length three, and 13 of
+them have `k = 43`. The maximal class mainline at this order has
+`k = 251`, and the smallest maximal class group has `k = 107`. This is
+the Kovacs--Leedham-Green phenomenon at a computable order.
+
+The small class numbers do not survive. The group id 232 with `k = 43`
+has 54 coclass-two children at order `3^8`, all with `k = 49`, and all
+54 types are terminal at level 9. The group id 247 with `k = 123` has
+children with `k = 129, 177, 321`. All 108 types with `k = 129` are
+terminal. A `k = 177` type is capable. Its children have `k = 195` and
+`k = 339`. The `k = 195` child has derived length three and is terminal
+at level 10. The `k = 339` child is the surviving mainline, with density
+`0.589`. A `k = 321` type is also capable, with children `339, 483, 915`.
+
+The pattern is the same as in maximal class. The minimal class numbers
+belong to terminal non-metabelian branches, and the surviving mainline
+settles at a higher class number with positive density.
+
+For fixed p and coclass, the metabelian cube-root bound applies to the
+metabelian branches and Shalev's theorem bounds the derived length of
+the non-metabelian ones. The computed coclass-two mainline has density
+near 0.6. Finite coclass does not give subexponential growth.
+
+Files: `results/searches/coclass2/README.md`.
 
 #### Affine unitriangular and congruence groups
 
