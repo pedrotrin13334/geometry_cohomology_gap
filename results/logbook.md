@@ -2320,6 +2320,14 @@ because the C core stopped at level 14.  No improvement appeared, so
 the two-size jump does not escape the family.  This agrees with the
 structural comparison below.
 
+m=8 rung.  The projected champion was lifted exactly into m=8, with
+four new columns and twenty new bits, and the top a bits held at zero.
+The long-window search returned the seed itself at -0.2255 in every
+generation.  The gate extended the seed to level 20 with its exact
+profile, rate -0.1294 and tail plateau zero, and skipped the two other
+proposals because the C core stopped at level 14.  The four-size jump
+does not escape the family either.
+
 Structural comparison.  The first evolutionary champion is affine
 over F_2^4, but only eight of its sixteen states are reachable from
 the generators: 0, 1, 2, 3, 12, 13, 14 and 15, the subspace where bits
@@ -2365,6 +2373,24 @@ increment 16 with order 1024, 40 classes at level 15 and order 2048,
 56 classes at level 16.  The champion is tower-optimal within its size
 class, and the last step is rigid under both the new-column sweep and
 the full search.
+
+Extension cloud at G13.  The cloud lifting was applied to the
+champion's first nontrivial growth step, level 13 to 14.  The split
+test found a central C_2 kernel, 32 classes in G13 and 7 splitting
+classes, so k14 = 32 + 1 + 7 = 40, matching the champion.  The
+abelianization C_2 x C_8 contributes two Ext factors and the Schur
+multiplier C_2^4 contributes four, so dim H^2(G13, C_2) = 6 and the
+cloud has 64 central extensions.  The early scanner `scan_splitting`,
+fed by GAP's `TwoCocycles` and the SQ collector with p = 2, found a
+minimum split set of 1, attained by 12 codes: 22, 23, 26, 27, 28, 29,
+48, 49, 54, 55, 60 and 61.  The built extensions have order 1024 and
+34 classes each, confirmed by direct class counts.  The champion's
+extension is therefore six classes above the cloud optimum at level
+14.  This is the first positive result of the cloud-lifting pipeline:
+the quotient-level cloud can extend the tower more slowly than the
+champion's own machine.  The next questions are the recursive cloud
+tower from the better extension and whether an automaton can realise
+it.
 
 Gate test.  The two proposals were run through the gate.  The m=5
 winner had relative rate -0.1990 over levels 10 to 20, a passing

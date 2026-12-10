@@ -276,6 +276,20 @@ the three-level growth certificate.
   mutant, and the kept ones tied the seed at increment 16 with order
   1024, 40 classes at level 15 and order 2048, 56 classes at level
   16.  The champion is tower-optimal within its size class.
+- The extension cloud at G13 was scanned with the early
+  `scan_splitting` machinery and GAP's `TwoCocycles` with p = 2.
+  There are 64 central C_2 extensions, since dim H^2 = 6 from the
+  C_2 x C_8 abelianization and the C_2^4 Schur multiplier.  The
+  minimum split set is 1, attained by 12 codes, and the built
+  extensions have order 1024 and 34 classes, against the champion's
+  40.  This is the first positive result of the cloud-lifting
+  pipeline.  The next steps are the recursive cloud tower from the
+  better extension and the automaton realisation.
+- The m=8 rung, lifting the projected champion four sizes up with
+  twenty new bits, returned the seed at -0.2255 in every generation.
+  The gate found no improvement; the two other proposals stopped at
+  level 14 in the C core.  The four-size jump does not escape the
+  family either.
 - The validation gate requires a tail plateau of at most two levels,
   a passing certificate and a better aligned rate.
   `validate_proposals.py` automates it, and the search records the

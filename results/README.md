@@ -228,6 +228,16 @@ conjugacy classes of the pc group, not element enumeration of the
   the fast GAP method and accepts one only with a better aligned
   relative rate, a passing certificate and a tail plateau of at most
   two levels.
+- `searches/cloud_selection/tower_embedding.py`: the tower-guided
+  embedding step. It enumerates the new column and selects the
+  extension with the smallest next-level class increment. The 19
+  nontrivial extensions all tie at increment 16, so the zero-fill is
+  already tower-optimal.
+- `searches/cloud_selection/tower_search.py`: the full tower-guided
+  search, scoring every kept mutant at m=5 by k16 - k15 with a size
+  band on the level-15 order. It finds no in-band improvement, and
+  the raw unconstrained increment collapses to an abelian order-8
+  machine.
 - `searches/cloud_selection/ground_truth.py` and
   `ground_truth_m2.json.gz`, `ground_truth_m3.json.gz`: the exhaustive
   template ground truths, stored compressed.

@@ -1,0 +1,12 @@
+LoadPackage("fr");;
+trans := [[15,15],[16,16],[14,14],[13,13],[11,9],[12,10],[10,12],[9,11],[7,7],[8,8],[6,6],[5,5],[3,1],[4,2],[2,4],[1,3]];;
+outs := [(),(1,2),(),(1,2),(1,2),(),(1,2),(),(),(1,2),(),(1,2),(1,2),(),(1,2),()];;
+g1 := MealyElement(trans, outs, 1);;
+g1 := MealyElement(trans, outs, 1);;
+g2 := MealyElement(trans, outs, 2);;
+G13 := Group(ActivityPerm(g1, 13), ActivityPerm(g2, 13));;
+P := Image(IsomorphismPcGroup(G13));;
+Print("order ", Size(P), "\n");
+Print("abinv ", AbelianInvariants(P), "\n");
+Print("multiplier ", AbelianInvariantsMultiplier(P), "\n");
+QUIT;
