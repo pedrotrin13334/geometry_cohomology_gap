@@ -1,0 +1,29 @@
+large search m=10 d=1024 k=2 nmax=13 samples=32 generations=15
+gen 0: no growing sample
+gen 1: 1 growing, gen best rho  0.1379, global best rho  0.1379 k=[2, 5, 11, 13, 28, 32, 40, 56, 128, 160, 224]
+gen 2: 1 growing, gen best rho  0.1456, global best rho  0.1379 k=[2, 5, 11, 13, 28, 32, 40, 56, 128, 160, 224]
+gen 3: 1 growing, gen best rho  1.2788, global best rho  0.1379 k=[2, 5, 11, 13, 28, 32, 40, 56, 128, 160, 224]
+gen 4: 2 growing, gen best rho -0.1159, global best rho -0.1159 k=[1, 2, 5, 10, 19, 23, 50, 52, 88, 92, 100]
+gen 5: 2 growing, gen best rho  1.2788, global best rho -0.1159 k=[1, 2, 5, 10, 19, 23, 50, 52, 88, 92, 100]
+gen 6: 2 growing, gen best rho  0.1379, global best rho -0.1159 k=[1, 2, 5, 10, 19, 23, 50, 52, 88, 92, 100]
+gen 7: 4 growing, gen best rho  0.1266, global best rho -0.1159 k=[1, 2, 5, 10, 19, 23, 50, 52, 88, 92, 100]
+gen 8: 3 growing, gen best rho  0.0823, global best rho -0.1159 k=[1, 2, 5, 10, 19, 23, 50, 52, 88, 92, 100]
+gen 9: 4 growing, gen best rho -0.0578, global best rho -0.1159 k=[1, 2, 5, 10, 19, 23, 50, 52, 88, 92, 100]
+gen 10: 3 growing, gen best rho -0.0304, global best rho -0.1159 k=[1, 2, 5, 10, 19, 23, 50, 52, 88, 92, 100]
+gen 11: 4 growing, gen best rho  0.0823, global best rho -0.1159 k=[1, 2, 5, 10, 19, 23, 50, 52, 88, 92, 100]
+gen 12: 1 growing, gen best rho  0.0832, global best rho -0.1159 k=[1, 2, 5, 10, 19, 23, 50, 52, 88, 92, 100]
+gen 13: 4 growing, gen best rho  0.0832, global best rho -0.1159 k=[1, 2, 5, 10, 19, 23, 50, 52, 88, 92, 100]
+gen 14: 1 growing, gen best rho  0.1379, global best rho -0.1159 k=[1, 2, 5, 10, 19, 23, 50, 52, 88, 92, 100]
+
+best rho -0.1159
+template k=[1, 2, 5, 10, 19, 23, 50, 52, 88, 92, 100]
+  rate_n=0.4187 rate_exp=0.4655 rate_inf=0.6003 power_exp=2.118 subexp_d=0.29
+  relative rho=0.0538 (log k_n / k_n^ref slope), last increment -0.0853
+  AIC best I, BIC best I, growing order True
+     model      RSS      AIC      BIC
+         E   1.6697   -16.74   -15.94
+         P   0.5996   -28.00   -27.21
+         M   0.3820   -30.96   -29.77
+         S   0.3164   -33.03   -31.84 d=0.29
+         I   0.2325   -36.43   -35.23 d=1.32
+params {"a": [[0, 1, 0, 0, 0, 1, 1, 1, 1, 0], [0, 0, 1, 1, 0, 1, 1, 0, 1, 1]], "b": [[1, 0, 1, 1, 1, 1, 1, 1, 0, 1], [1, 0, 0, 0, 0, 0, 1, 1, 0, 1]], "omask": [0, 0, 0, 0, 1, 0, 0, 0, 1, 1]}

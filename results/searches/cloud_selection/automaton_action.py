@@ -179,6 +179,25 @@ def relative_action(ns, ks, orders=None):
     return act
 
 
+def tail_relative_action(ns, ks, orders=None, window=5):
+    """Relative action fitted on the last `window` levels.
+
+    The full-window slope rewards an early deficit.  The tail slope is
+    the local asymptotic signal, and with the four-level growth
+    certificate it rejects plateaus and transients.
+    """
+    act = relative_action(ns, ks, orders)
+    if act is None:
+        return None
+    if len(ns) >= window:
+        xn = np.asarray(ns[-window:], float)
+        yn = np.asarray(act["rel_t"][-window:], float)
+        act["tail_rho"] = float(np.polyfit(xn, yn, 1)[0])
+    else:
+        act["tail_rho"] = None
+    return act
+
+
 def sequence_action(ns, ks, orders=None):
     """The action of one exact sequence and its growth-law diagnostics."""
     ns = list(ns)
@@ -192,9 +211,12 @@ def sequence_action(ns, ks, orders=None):
     if orders is not None and len(orders) >= 2:
         growing = orders[-1] > orders[-2]
         if len(orders) >= 3:
-            # A finite group can grow and then stabilize, so require
-            # strict growth across the last three observed levels.
             growing = growing and orders[-2] > orders[-3]
+        if len(orders) >= 4:
+            # A finite group, or a transient, can grow and then
+            # plateau, so require strict growth across the last four
+            # observed levels.
+            growing = growing and orders[-3] > orders[-4]
     # finite-size scaling of the rate, r_n = r_inf + a/n
     rate_inf = None
     if len(ns) >= 4:

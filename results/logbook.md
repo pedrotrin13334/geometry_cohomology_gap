@@ -2038,6 +2038,52 @@ a lucky sample until the search passes the small-template check.  The
 validation protocol is now part of the workflow: any new search is
 first checked against an exhaustively enumerable template.
 
+After the checkpoint an entropy floor was added: every Bernoulli
+probability is clamped to [0.1, 0.9] after the elite update and after
+seeding, so the distribution cannot collapse.  With 32 samples and 15
+generations the search then finds the m = 2 exhaustive best
+rho = -0.0914 in both tested seeds.  With 16 samples and 12
+generations it still misses it at +0.0145.  The fix is validated at the
+larger budget, and the small budget is insufficient.
+
+The 1024-state search (m = 10, d = 1024) used 32 samples, 15
+generations, and levels 1 to 10.  The best point has rho = -0.1217 with
+k = [1, 2, 4, 4, 4, 4, 8, 8, 16, 32]; the classes equal the orders, so
+the level groups are abelian.  Extended to level 15, the sequence is
+k = [1, 2, 4, 4, 4, 4, 8, 8, 16, 32, 64, 64, 128, 256, 256], the
+relative rho becomes +0.0236, and the last three orders 128, 256, 256
+fail the growth certificate.  The ten-level advantage was a transient.
+The large-state search is fast, minutes, but the template's best
+points found so far are finite-window transients, like the d = 64
+candidate.
+
+The class-economical candidate.  The centralizer and economy filter
+produced a 1024-state template point whose class sequence is
+k = [1, 2, 5, 10, 19, 23, 50, 52, 88, 92, 100, 104, 224, 256, 320,
+352, 784, 1040] at levels 1 to 18, with orders up to 8388608.  The
+groups are abelian only through level 2.  The central count at the
+tail is 4, the maximum class size is 4096 at level 14, and the
+class-to-order ratio falls to 0.000124 at level 18, four times below
+the tower's 0.0005.  The full-window relative slope went from +0.028
+at 13 levels to +0.012 at 15 and +0.004 at 18, with irregular class
+increments (0.095, 0.801, 0.283 at levels 15 to 18).  The mixed model
+is the best fit by AIC and BIC, with the subexponential model second.
+GAP's ActivityPerm reproduced levels 5 and 14 exactly and computed 15
+to 18, with level 18 in 57 s.  The candidate is more economical than
+the tower and sits below the extrapolated tower path in absolute class
+number, but its growth rate is still about 0.36 and the relative slope
+has only approached zero, so it is not yet an asymptotic improvement.
+Levels 19 and 20 are running.
+
+The m = 3 ground-truth failure.  The exhaustive best is rho = -0.1609
+with k = [2, 5, 5, 5, 11, 13, 13, 13, 28, 32].  The cross-entropy with
+32 samples and 15 generations found -0.0914 with the m = 2 sequence.
+The cause is coverage and exploration: 480 evaluations are 47 percent
+of the 1024 m = 2 points but 1.5 percent of the 32768 m = 3 points,
+and the entropy floor gives a distant 15-bit point a probability of
+about 4e-6 per draw.  The search is a local stochastic optimizer, not
+a global one.  This is a caution for all sampled large-state results.
+
 ### Scans and status
 
 - Binary two-state and three-state fast scans are validated.  The

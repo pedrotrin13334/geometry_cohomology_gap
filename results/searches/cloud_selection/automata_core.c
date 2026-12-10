@@ -245,6 +245,38 @@ int level_perms_export(int q, int d, const int *trans, const int *out,
     return level_perms(q, d, trans, out, n, (uint16_t *)out_perms);
 }
 
+/* Export only the first ngens level-n permutations, which is enough for
+ * a GAP computation of a group with a small generating set. */
+int level_perms_export_subset(int q, int d, const int *trans,
+                              const int *out, int n, int ngens,
+                              unsigned short *out_perms)
+{
+    int64_t deg = 1;
+    int step;
+    uint16_t *full;
+    for (step = 0; step < n; step++) {
+        if (deg > 65535 / q)
+            return -1;
+        deg *= q;
+    }
+    if (ngens < 1)
+        ngens = 1;
+    if (ngens > d)
+        ngens = d;
+    full = (uint16_t *)malloc((size_t)((int64_t)d * deg) *
+                              sizeof(uint16_t));
+    if (!full)
+        return -1;
+    if (level_perms(q, d, trans, out, n, full) != 0) {
+        free(full);
+        return -1;
+    }
+    memcpy(out_perms, full, (size_t)((int64_t)ngens * deg) *
+           sizeof(uint16_t));
+    free(full);
+    return 0;
+}
+
 /* ------------------------------------------------------------------ */
 /* Closure and conjugacy classes                                      */
 /* ------------------------------------------------------------------ */
@@ -296,7 +328,8 @@ static int group_closure(ESet *s, const uint16_t *gens, int ngens)
  * the class count exceeds max_classes, -3 on allocation failure. */
 static int class_count(ESet *s, const uint16_t *gens,
                        const uint16_t *invs, int ngens,
-                       int64_t max_classes, int64_t *classes_out)
+                       int64_t max_classes, int64_t *classes_out,
+                       int64_t *central_out, int64_t *maxsize_out)
 {
     int64_t n = s->m;
     int deg = s->deg;
@@ -305,8 +338,12 @@ static int class_count(ESet *s, const uint16_t *gens,
     uint16_t *t1 = (uint16_t *)malloc((size_t)deg * sizeof(uint16_t));
     uint16_t *t2 = (uint16_t *)malloc((size_t)deg * sizeof(uint16_t));
     int64_t classes = 0;
+    int64_t central = 0;
+    int64_t maxsize = 0;
     int64_t i;
     int k, j;
+    *central_out = 0;
+    *maxsize_out = 0;
     if (!seen || !queue || !t1 || !t2) {
         free(seen);
         free(queue);
@@ -320,6 +357,8 @@ static int class_count(ESet *s, const uint16_t *gens,
             continue;
         classes++;
         if (classes > max_classes) {
+            *central_out = central;
+            *maxsize_out = maxsize;
             free(seen);
             free(queue);
             free(t1);
@@ -348,8 +387,14 @@ static int class_count(ESet *s, const uint16_t *gens,
                 }
             }
         }
+        if (tail == 1)
+            central++;
+        if (tail > maxsize)
+            maxsize = tail;
     }
     *classes_out = classes;
+    *central_out = central;
+    *maxsize_out = maxsize;
     free(seen);
     free(queue);
     free(t1);
@@ -374,6 +419,7 @@ int evaluate_level_batch(int q, int d, int ngens,
                          long long max_order, long long max_classes,
                          int threads,
                          long long *orders, long long *classes,
+                         long long *central, long long *maxclass,
                          int *status)
 {
     int64_t deg = 1;
@@ -410,6 +456,10 @@ int evaluate_level_batch(int q, int d, int ngens,
             int64_t j;
             orders[a] = 0;
             classes[a] = 0;
+            if (central)
+                central[a] = 0;
+            if (maxclass)
+                maxclass[a] = 0;
             status[a] = -3;
             if (!genbuf || !gens || !invs)
                 goto done;
@@ -462,10 +512,15 @@ int evaluate_level_batch(int q, int d, int ngens,
                 }
             }
             {
-                int64_t ncls = 0;
+                int64_t ncls = 0, ncentral = 0, nmaxcls = 0;
                 int rc = class_count(&s, gens, invs, ngens,
-                                     (int64_t)max_classes, &ncls);
+                                     (int64_t)max_classes, &ncls,
+                                     &ncentral, &nmaxcls);
                 orders[a] = (long long)s.m;
+                if (central)
+                    central[a] = (long long)ncentral;
+                if (maxclass)
+                    maxclass[a] = (long long)nmaxcls;
                 if (rc == 0) {
                     classes[a] = (long long)ncls;
                     status[a] = 0;

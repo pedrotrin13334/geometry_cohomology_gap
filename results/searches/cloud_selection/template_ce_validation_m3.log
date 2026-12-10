@@ -1,0 +1,41 @@
+EXHAUSTIVE m=3 points=32768
+EXHAUSTIVE m=3 growing=20662
+  rho=-0.1609 orders=[2, 8, 8, 8, 32, 64, 64, 64, 256, 512] k=[2, 5, 5, 5, 11, 13, 13, 13, 28, 32]
+  rho=-0.1609 orders=[2, 8, 8, 8, 32, 64, 64, 64, 256, 512] k=[2, 5, 5, 5, 11, 13, 13, 13, 28, 32]
+  rho=-0.1609 orders=[2, 8, 8, 8, 32, 64, 64, 64, 256, 512] k=[2, 5, 5, 5, 11, 13, 13, 13, 28, 32]
+  rho=-0.1609 orders=[2, 8, 8, 8, 32, 64, 64, 64, 256, 512] k=[2, 5, 5, 5, 11, 13, 13, 13, 28, 32]
+  rho=-0.1609 orders=[2, 8, 8, 8, 32, 64, 64, 64, 256, 512] k=[2, 5, 5, 5, 11, 13, 13, 13, 28, 32]
+
+CROSS-ENTROPY entropy-floor 32x15
+large search m=3 d=8 k=2 nmax=10 samples=32 generations=15
+gen 0: 16 growing, gen best rho  0.0145, global best rho  0.0145 k=[2, 5, 11, 13, 28, 32, 40, 56, 128, 160]
+gen 1: 23 growing, gen best rho -0.0914, global best rho -0.0914 k=[1, 2, 4, 5, 10, 11, 11, 13, 26, 28]
+gen 2: 20 growing, gen best rho  0.0145, global best rho -0.0914 k=[1, 2, 4, 5, 10, 11, 11, 13, 26, 28]
+gen 3: 23 growing, gen best rho -0.0210, global best rho -0.0914 k=[1, 2, 4, 5, 10, 11, 11, 13, 26, 28]
+gen 4: 25 growing, gen best rho  0.0145, global best rho -0.0914 k=[1, 2, 4, 5, 10, 11, 11, 13, 26, 28]
+gen 5: 27 growing, gen best rho  0.0145, global best rho -0.0914 k=[1, 2, 4, 5, 10, 11, 11, 13, 26, 28]
+gen 6: 26 growing, gen best rho -0.0267, global best rho -0.0914 k=[1, 2, 4, 5, 10, 11, 11, 13, 26, 28]
+gen 7: 22 growing, gen best rho  0.0145, global best rho -0.0914 k=[1, 2, 4, 5, 10, 11, 11, 13, 26, 28]
+gen 8: 26 growing, gen best rho  0.0145, global best rho -0.0914 k=[1, 2, 4, 5, 10, 11, 11, 13, 26, 28]
+gen 9: 25 growing, gen best rho  0.0114, global best rho -0.0914 k=[1, 2, 4, 5, 10, 11, 11, 13, 26, 28]
+gen 10: 28 growing, gen best rho -0.0210, global best rho -0.0914 k=[1, 2, 4, 5, 10, 11, 11, 13, 26, 28]
+gen 11: 26 growing, gen best rho -0.0027, global best rho -0.0914 k=[1, 2, 4, 5, 10, 11, 11, 13, 26, 28]
+gen 12: 27 growing, gen best rho -0.0420, global best rho -0.0914 k=[1, 2, 4, 5, 10, 11, 11, 13, 26, 28]
+gen 13: 21 growing, gen best rho -0.0379, global best rho -0.0914 k=[1, 2, 4, 5, 10, 11, 11, 13, 26, 28]
+gen 14: 30 growing, gen best rho -0.0210, global best rho -0.0914 k=[1, 2, 4, 5, 10, 11, 11, 13, 26, 28]
+
+best rho -0.0914
+template k=[1, 2, 4, 5, 10, 11, 11, 13, 26, 28]
+  rate_n=0.3332 rate_exp=0.3412 rate_inf=0.4511 power_exp=1.436 subexp_d=0.28
+  relative rho=-0.0914 (log k_n / k_n^ref slope), last increment -0.2711
+  AIC best M, BIC best M, growing order True
+     model      RSS      AIC      BIC
+         E   0.7171   -22.35   -21.75
+         P   0.3444   -29.68   -29.08
+         M   0.2525   -30.79   -29.88
+         S   0.2568   -30.62   -29.71 d=0.28
+         I   0.2613   -30.45   -29.54 d=1.25
+params {"a": [[1, 1, 1], [1, 1, 1]], "b": [[1, 1, 1], [0, 1, 1]], "omask": [0, 1, 1]}
+COMPARISON exhaustive=-0.1609 ce=-0.0914
+EXH k [2, 5, 5, 5, 11, 13, 13, 13, 28, 32]
+CE  k [1, 2, 4, 5, 10, 11, 11, 13, 26, 28]

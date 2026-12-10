@@ -84,26 +84,35 @@ def evaluate_params(params_list, m, nmax, k=2, cap=100000, kcap=5000,
     """Exact level sequences for a list of template points."""
     d = 1 << m
     autos = [bitwise_automaton(p, m, k) for p in params_list]
-    res = [dict(ns=[], orders=[], classes=[]) for _ in autos]
+    res = [dict(ns=[], orders=[], classes=[], central=[], maxclass=[])
+           for _ in autos]
     alive = list(range(len(autos)))
     for n in range(1, nmax + 1):
         if not alive:
             break
         tables = [(autos[i].trans, autos[i].out) for i in alive]
-        cres = automata_c.evaluate_level_batch(
-            2, d, tables, n, cap, kcap, threads=threads, ngens=k)
+        deg = 1 << n
+        cap_n = automata_c.max_order_for(deg, threads=threads,
+                                         total_budget=1 << 30,
+                                         order_cap=cap)
+        cres = automata_c.evaluate_level_batch_full(
+            2, d, tables, n, cap_n, kcap, threads=threads, ngens=k)
         nxt = []
-        for i, (order, classes, status) in zip(alive, cres):
+        for i, (order, classes, central, maxclass, status) in zip(alive, cres):
             if status == 0:
                 res[i]["ns"].append(n)
                 res[i]["orders"].append(order)
                 res[i]["classes"].append(classes)
+                res[i]["central"].append(central)
+                res[i]["maxclass"].append(maxclass)
                 if classes <= kcap:
                     nxt.append(i)
             elif status == -2:
                 res[i]["ns"].append(n)
                 res[i]["orders"].append(order)
                 res[i]["classes"].append(kcap + 1)
+                res[i]["central"].append(central)
+                res[i]["maxclass"].append(maxclass)
         alive = nxt
     return res
 
@@ -114,25 +123,45 @@ def evaluate_params(params_list, m, nmax, k=2, cap=100000, kcap=5000,
 
 
 class BitDistribution:
-    def __init__(self, m, seed_params=None, alpha=0.0):
+    def __init__(self, m, seed_params=None, alpha=0.0, eps=0.1):
         self.m = m
+        self.eps = float(eps)
         self.pa = [[0.5] * m for _ in range(2)]
         self.pb = [[0.5] * m for _ in range(2)]
         self.po = [0.5] * m
         if seed_params is not None:
             self.concentrate(seed_params, alpha)
 
+    def _clamp(self, p):
+        """Entropy floor, so the search keeps exploring."""
+        if p < self.eps:
+            return self.eps
+        if p > 1.0 - self.eps:
+            return 1.0 - self.eps
+        return p
+
     def concentrate(self, p, alpha):
         for x in range(2):
             for j in range(self.m):
-                self.pa[x][j] = ((1 - alpha) * self.pa[x][j]
-                                 + alpha * p["a"][x][j])
-                self.pb[x][j] = ((1 - alpha) * self.pb[x][j]
-                                 + alpha * p["b"][x][j])
+                self.pa[x][j] = self._clamp(
+                    (1 - alpha) * self.pa[x][j] + alpha * p["a"][x][j])
+                self.pb[x][j] = self._clamp(
+                    (1 - alpha) * self.pb[x][j] + alpha * p["b"][x][j])
         for j in range(self.m):
-            self.po[j] = ((1 - alpha) * self.po[j] + alpha * p["omask"][j])
+            self.po[j] = self._clamp(
+                (1 - alpha) * self.po[j] + alpha * p["omask"][j])
 
-    def sample(self, rng):
+    def sample(self, rng, uniform_mix=0.0):
+        # A uniform component guarantees global coverage at rate
+        # uniform_mix.  The entropy floor alone cannot reach a distant
+        # basin, because its per-bit probability is eps^d.
+        if uniform_mix > 0.0 and rng.random() < uniform_mix:
+            a = [[rng.randint(0, 1) for _ in range(self.m)]
+                 for _ in range(2)]
+            b = [[rng.randint(0, 1) for _ in range(self.m)]
+                 for _ in range(2)]
+            omask = [rng.randint(0, 1) for _ in range(self.m)]
+            return dict(a=a, b=b, omask=omask)
         a = [[1 if rng.random() < self.pa[x][j] else 0
               for j in range(self.m)] for x in range(2)]
         b = [[1 if rng.random() < self.pb[x][j] else 0
@@ -151,12 +180,98 @@ class BitDistribution:
                 cb = sum(p["b"][x][j] for p in elites)
                 na = (ca + smoothing) / (t + 2 * smoothing)
                 nb = (cb + smoothing) / (t + 2 * smoothing)
-                self.pa[x][j] = (1 - blend) * self.pa[x][j] + blend * na
-                self.pb[x][j] = (1 - blend) * self.pb[x][j] + blend * nb
+                self.pa[x][j] = self._clamp(
+                    (1 - blend) * self.pa[x][j] + blend * na)
+                self.pb[x][j] = self._clamp(
+                    (1 - blend) * self.pb[x][j] + blend * nb)
         for j in range(self.m):
             co = sum(p["omask"][j] for p in elites)
             no = (co + smoothing) / (t + 2 * smoothing)
-            self.po[j] = (1 - blend) * self.po[j] + blend * no
+            self.po[j] = self._clamp(
+                (1 - blend) * self.po[j] + blend * no)
+
+
+# ----------------------------------------------------------------------
+# Scoring core and evolutionary search
+# ----------------------------------------------------------------------
+
+
+def random_params(m, rng):
+    return dict(
+        a=[[rng.randint(0, 1) for _ in range(m)] for _ in range(2)],
+        b=[[rng.randint(0, 1) for _ in range(m)] for _ in range(2)],
+        omask=[rng.randint(0, 1) for _ in range(m)])
+
+
+def embed_params(p, m_new, fill=0):
+    """Warm start: embed an m-bit point into a larger template."""
+    m_old = len(p["a"][0])
+    if m_new <= m_old:
+        return p
+
+    def ext(row):
+        return list(row) + [fill] * (m_new - m_old)
+
+    return dict(a=[ext(row) for row in p["a"]],
+                b=[ext(row) for row in p["b"]],
+                omask=list(p["omask"]) + [fill] * (m_new - m_old))
+
+
+def crossover(p1, p2, rng, m):
+    def mix(x1, x2):
+        return [[x1[x][j] if rng.random() < 0.5 else x2[x][j]
+                 for j in range(m)] for x in range(2)]
+    return dict(a=mix(p1["a"], p2["a"]),
+                b=mix(p1["b"], p2["b"]),
+                omask=[p1["omask"][j] if rng.random() < 0.5
+                       else p2["omask"][j] for j in range(m)])
+
+
+def mutate(p, rng, m, rate):
+    def flip(x):
+        return [[bit ^ (1 if rng.random() < rate else 0) for bit in row]
+                for row in x]
+    return dict(a=flip(p["a"]), b=flip(p["b"]),
+                omask=[bit ^ (1 if rng.random() < rate else 0)
+                       for bit in p["omask"]])
+
+
+def _score_all(params, m, k, nmax, cap, kcap, threads,
+               min_levels=None, econ_max=0.5, econ_central_max=0.5,
+               econ_penalty=2.0, econ_window=5):
+    """Score every parameter point.  key is None for rejected points."""
+    res = evaluate_params(params, m, nmax, k=k, cap=cap, kcap=kcap,
+                          threads=threads)
+    floor = min_levels if min_levels is not None else max(6, nmax - 3)
+    out = []
+    for p, r in zip(params, res):
+        act = None
+        key = None
+        if len(r["ns"]) >= floor:
+            act = aa.tail_relative_action(r["ns"], r["classes"],
+                                          r["orders"])
+            if act is not None and act["growing"]:
+                act["central"] = r["central"]
+                act["maxclass"] = r["maxclass"]
+                key = (act["tail_rho"] if act["tail_rho"] is not None
+                       else act["rel_rate"])
+                to = r["orders"][-econ_window:]
+                tc = r["classes"][-econ_window:]
+                ratio = (max(c / o for o, c in zip(to, tc))
+                         if to else 1.0)
+                key += econ_penalty * max(0.0, ratio - econ_max)
+                cn = r["central"][-econ_window:]
+                cl = r["classes"][-econ_window:]
+                cf = (max(a / max(b, 1) for a, b in zip(cn, cl))
+                      if cl else 1.0)
+                key += econ_penalty * max(0.0, cf - econ_central_max)
+        out.append((key, act, p))
+    return out
+
+
+def _rank_scores(scores):
+    return sorted(scores, key=lambda t: (t[0] is None,
+                                         t[0] if t[0] is not None else 0.0))
 
 
 # ----------------------------------------------------------------------
@@ -166,6 +281,8 @@ class BitDistribution:
 
 def search(m, k, nmax, samples, generations, threads=0, cap=100000,
            kcap=5000, seed_params=None, seed=0, save_path=None,
+           min_levels=None, econ_max=0.5, econ_central_max=0.5,
+           econ_penalty=2.0, econ_window=5, uniform_mix=0.2,
            verbose=True):
     rng = random.Random(seed)
     dist = BitDistribution(m, seed_params=seed_params,
@@ -176,15 +293,16 @@ def search(m, k, nmax, samples, generations, threads=0, cap=100000,
     print("large search m=%d d=%d k=%d nmax=%d samples=%d generations=%d"
           % (m, 1 << m, k, nmax, samples, generations), flush=True)
     for gen in range(generations):
-        params = [dist.sample(rng) for _ in range(samples)]
+        params = [dist.sample(rng, uniform_mix) for _ in range(samples)]
         res = evaluate_params(params, m, nmax, k=k, cap=cap, kcap=kcap,
                               threads=threads)
-        scored = []
-        for p, r in zip(params, res):
-            act = aa.relative_action(r["ns"], r["classes"], r["orders"])
-            if act is None or not act["growing"]:
-                continue
-            scored.append((act["rel_rate"], act, p))
+        scores = _score_all(params, m, k, nmax, cap, kcap, threads,
+                            min_levels=min_levels, econ_max=econ_max,
+                            econ_central_max=econ_central_max,
+                            econ_penalty=econ_penalty,
+                            econ_window=econ_window)
+        scored = [(key, act, p) for key, act, p in scores
+                  if key is not None]
         scored.sort(key=lambda t: t[0])
         if scored:
             if best is None or scored[0][0] < best[0]:
@@ -216,6 +334,137 @@ def search(m, k, nmax, samples, generations, threads=0, cap=100000,
     else:
         print("\nno growing template point found")
     return best, history
+
+
+def evolve_search(m, k, nmax, pop_size, generations, offspring,
+                  threads=0, cap=100000, kcap=5000, seed_params=None,
+                  seed=0, save_path=None, min_levels=None,
+                  econ_max=0.5, econ_central_max=0.5, econ_penalty=2.0,
+                  econ_window=5, mutation_rate=0.05, elite_frac=0.25,
+                  verbose=True):
+    """Elitist evolutionary search with crossover and mutation.
+
+    Crossover can maintain correlations between bits that the
+    independent-Bernoulli cross-entropy cannot represent.
+    """
+    rng = random.Random(seed)
+    pop = []
+    if seed_params:
+        for sp in seed_params:
+            pop.append(embed_params(sp, m))
+    while len(pop) < pop_size:
+        pop.append(random_params(m, rng))
+    ranked = _rank_scores(_score_all(
+        pop, m, k, nmax, cap, kcap, threads, min_levels=min_levels,
+        econ_max=econ_max, econ_central_max=econ_central_max,
+        econ_penalty=econ_penalty, econ_window=econ_window))
+    best = None
+    for key, act, p in ranked:
+        if key is not None:
+            best = (key, act, p)
+            break
+    print("evolve m=%d d=%d k=%d pop=%d generations=%d offspring=%d"
+          % (m, 1 << m, k, pop_size, generations, offspring), flush=True)
+    history = []
+    for gen in range(generations):
+        elites = [p for key, _, p in ranked if key is not None]
+        elites = elites[:max(2, int(elite_frac * pop_size))]
+        if not elites:
+            elites = [ranked[0][2]]
+        children = []
+        for _ in range(offspring):
+            if len(elites) >= 2:
+                p1, p2 = rng.sample(elites, 2)
+            else:
+                p1 = p2 = elites[0]
+            c = crossover(p1, p2, rng, m)
+            c = mutate(c, rng, m, mutation_rate)
+            children.append(c)
+        child_scores = _score_all(
+            children, m, k, nmax, cap, kcap, threads,
+            min_levels=min_levels, econ_max=econ_max,
+            econ_central_max=econ_central_max, econ_penalty=econ_penalty,
+            econ_window=econ_window)
+        pool = _rank_scores(ranked + child_scores)
+        pop = [p for _, _, p in pool[:pop_size]]
+        while len(pop) < pop_size:
+            pop.append(random_params(m, rng))
+        ranked = _rank_scores(_score_all(
+            pop, m, k, nmax, cap, kcap, threads, min_levels=min_levels,
+            econ_max=econ_max, econ_central_max=econ_central_max,
+            econ_penalty=econ_penalty, econ_window=econ_window))
+        gen_best = None
+        for key, act, p in ranked:
+            if key is not None:
+                gen_best = (key, act, p)
+                if best is None or key < best[0]:
+                    best = (key, act, p)
+                break
+        history.append(dict(gen=gen,
+                            gen_best=None if gen_best is None else gen_best[0],
+                            best=None if best is None else best[0]))
+        if verbose:
+            print("gen %d: gen best %s global %s"
+                  % (gen,
+                     "none" if gen_best is None else "%.4f" % gen_best[0],
+                     "none" if best is None else "%.4f" % best[0]),
+                  flush=True)
+        if save_path and best is not None:
+            with open(save_path, "w") as fh:
+                json.dump(dict(m=m, k=k, nmax=nmax, method="evolve",
+                               history=history,
+                               best=dict(rate_exp=best[0],
+                                         ks=best[1]["ks"],
+                                         orders=best[1]["orders"],
+                                         best_params=best[2])), fh,
+                          indent=2)
+    if best is not None:
+        print("\nevolve best key % .4f" % best[0])
+        aa.report_action(best[1], "evolve")
+    return best, history
+
+
+def search_multi(m, k, nmax, restarts, samples, generations, method="ce",
+                 threads=0, cap=100000, kcap=5000, seed_params_list=None,
+                 seed=0, save_path=None, pop_size=16, offspring=16,
+                 verbose=True):
+    """Run several independent chains and keep the best."""
+    best = None
+    allres = []
+    for r in range(restarts):
+        sp = None
+        if seed_params_list and r < len(seed_params_list):
+            sp = seed_params_list[r]
+        if verbose:
+            print("\n=== restart %d/%d method=%s"
+                  % (r + 1, restarts, method), flush=True)
+        if method == "evolve":
+            b, _ = evolve_search(
+                m, k, nmax, pop_size, generations, offspring,
+                threads=threads, cap=cap, kcap=kcap,
+                seed_params=([sp] if sp else None), seed=seed + r,
+                verbose=verbose)
+        else:
+            b, _ = search(m, k, nmax, samples, generations,
+                          threads=threads, cap=cap, kcap=kcap,
+                          seed_params=sp, seed=seed + r, verbose=verbose)
+        allres.append(b)
+        if b is not None and (best is None or b[0] < best[0]):
+            best = b
+    if best is not None:
+        print("\nMULTI BEST key % .4f" % best[0])
+        aa.report_action(best[1], "multi")
+    if save_path and best is not None:
+        with open(save_path, "w") as fh:
+            json.dump(dict(m=m, k=k, nmax=nmax, method=method,
+                           restarts=restarts,
+                           best=dict(rate_exp=best[0], ks=best[1]["ks"],
+                                     orders=best[1]["orders"],
+                                     best_params=best[2]),
+                           all_best=[None if b is None else b[0]
+                                     for b in allres]), fh, indent=2)
+        print("wrote %s" % save_path)
+    return best, allres
 
 
 def main(argv):

@@ -59,12 +59,19 @@ def load():
         ctypes.c_longlong, ctypes.c_longlong, ctypes.c_int,
         ctypes.POINTER(ctypes.c_longlong),
         ctypes.POINTER(ctypes.c_longlong),
+        ctypes.POINTER(ctypes.c_longlong),
+        ctypes.POINTER(ctypes.c_longlong),
         ctypes.POINTER(ctypes.c_int)]
     lib.level_perms_export.restype = ctypes.c_int
     lib.level_perms_export.argtypes = [
         ctypes.c_int, ctypes.c_int,
         ctypes.POINTER(ctypes.c_int), ctypes.POINTER(ctypes.c_int),
         ctypes.c_int, ctypes.POINTER(ctypes.c_ushort)]
+    lib.level_perms_export_subset.restype = ctypes.c_int
+    lib.level_perms_export_subset.argtypes = [
+        ctypes.c_int, ctypes.c_int,
+        ctypes.POINTER(ctypes.c_int), ctypes.POINTER(ctypes.c_int),
+        ctypes.c_int, ctypes.c_int, ctypes.POINTER(ctypes.c_ushort)]
     _lib = lib
     return lib
 
@@ -83,17 +90,11 @@ def _flatten(q, d, tables):
     return trans_flat, out_flat
 
 
-def evaluate_level_batch(q, d, tables, n, max_order, max_classes,
-                         threads=0, ngens=None):
-    """Exact level data for a list of (trans, out) table pairs.
-
-    Only the first ngens states generate the group.  The default uses
-    all d states; a structured large machine can set ngens small and
-    keep the remaining states as sections.
-    """
+def _evaluate_level_batch(q, d, tables, n, max_order, max_classes,
+                          threads=0, ngens=None):
     count = len(tables)
     if count == 0:
-        return []
+        return 0, None, None, None, None, None
     if ngens is None:
         ngens = d
     ngens = max(1, min(int(ngens), d))
@@ -101,12 +102,46 @@ def evaluate_level_batch(q, d, tables, n, max_order, max_classes,
     trans_flat, out_flat = _flatten(q, d, tables)
     orders = (ctypes.c_longlong * count)()
     classes = (ctypes.c_longlong * count)()
+    central = (ctypes.c_longlong * count)()
+    maxclass = (ctypes.c_longlong * count)()
     status = (ctypes.c_int * count)()
     lib.evaluate_level_batch(q, d, ngens, trans_flat, out_flat, n, count,
                              int(max_order), int(max_classes),
-                             int(threads), orders, classes, status)
+                             int(threads), orders, classes, central,
+                             maxclass, status)
+    return count, orders, classes, central, maxclass, status
+
+
+def evaluate_level_batch(q, d, tables, n, max_order, max_classes,
+                         threads=0, ngens=None):
+    """Exact level data for a list of (trans, out) table pairs.
+
+    Only the first ngens states generate the group.  The default uses
+    all d states; a structured large machine can set ngens small and
+    keep the remaining states as sections.  Returns (order, classes,
+    status) triples.
+    """
+    count, orders, classes, central, maxclass, status = \
+        _evaluate_level_batch(q, d, tables, n, max_order, max_classes,
+                              threads, ngens)
+    if count == 0:
+        return []
     return [(int(orders[i]), int(classes[i]), int(status[i]))
             for i in range(count)]
+
+
+def evaluate_level_batch_full(q, d, tables, n, max_order, max_classes,
+                              threads=0, ngens=None):
+    """Like evaluate_level_batch, but also returns the central classes
+    and the maximum class size: (order, classes, central, maxclass,
+    status)."""
+    count, orders, classes, central, maxclass, status = \
+        _evaluate_level_batch(q, d, tables, n, max_order, max_classes,
+                              threads, ngens)
+    if count == 0:
+        return []
+    return [(int(orders[i]), int(classes[i]), int(central[i]),
+             int(maxclass[i]), int(status[i])) for i in range(count)]
 
 
 def level_perms(q, d, trans, out, n):
@@ -127,6 +162,28 @@ def level_perms(q, d, trans, out, n):
         raise RuntimeError("level_perms failed with %d" % rc)
     return [[int(buf[s * deg + i]) for i in range(deg)]
             for s in range(d)]
+
+
+def level_perms_subset(q, d, trans, out, n, ngens):
+    """The first ngens level-n permutations, without materializing all
+    d states in Python.  Used for the GAP level quotients at the uint16
+    degree boundary."""
+    deg = q ** n
+    if deg > 65535:
+        raise ValueError("degree exceeds uint16")
+    lib = load()
+    t = (ctypes.c_int * (d * q))()
+    o = (ctypes.c_int * (d * q))()
+    for s in range(d):
+        for x in range(q):
+            t[s * q + x] = int(trans[s][x])
+            o[s * q + x] = int(out[s][x])
+    buf = (ctypes.c_ushort * (ngens * deg))()
+    rc = lib.level_perms_export_subset(q, d, t, o, n, int(ngens), buf)
+    if rc != 0:
+        raise RuntimeError("level_perms_subset failed with %d" % rc)
+    return [[int(buf[s * deg + i]) for i in range(deg)]
+            for s in range(ngens)]
 
 
 def max_order_for(deg, threads=0, total_budget=1 << 30,

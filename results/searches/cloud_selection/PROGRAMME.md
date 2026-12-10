@@ -161,10 +161,13 @@ the three-level growth certificate.
 - The d=64 template cross-entropy improves rho from +0.101 to -0.1525
   with k = [2, 5, 5, 10, 11, 13, 13, 26, 28, 32].  Extended, the order
   plateaus at 2048 and the certificate fails at levels 14 and 15.
-- The m=2 validation failed: exhaustive enumeration gives the best
-  growing point rho = -0.0914 with k = [1, 2, 4, 5, 10, 11, 11, 13, 26,
-  28], while the cross-entropy found only rho = +0.0145.  The d=64
-  candidate is therefore unvalidated.
+- The m=2 validation initially failed: exhaustive enumeration gives the
+  best growing point rho = -0.0914 with k = [1, 2, 4, 5, 10, 11, 11,
+  13, 26, 28], while the cross-entropy found only rho = +0.0145.  An
+  entropy floor on the Bernoulli probabilities fixes it: with 32
+  samples and 15 generations both seeds find -0.0914, while 16 by 12
+  still misses it.  The d=64 candidate remains provisional until the
+  m=3 check and the fixed large-budget rerun.
 
 ## Caveats
 

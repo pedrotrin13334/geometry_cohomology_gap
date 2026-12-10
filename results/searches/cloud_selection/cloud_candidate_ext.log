@@ -1,0 +1,29 @@
+level  1 order=1        classes=1      central=1    maxclass=1      status=0 cap=200000 0.0s
+level  2 order=2        classes=2      central=2    maxclass=1      status=0 cap=200000 0.0s
+level  3 order=8        classes=5      central=2    maxclass=2      status=0 cap=200000 0.0s
+level  4 order=16       classes=10     central=4    maxclass=2      status=0 cap=200000 0.0s
+level  5 order=64       classes=19     central=4    maxclass=8      status=0 cap=200000 0.0s
+level  6 order=128      classes=23     central=4    maxclass=8      status=0 cap=200000 0.0s
+level  7 order=512      classes=50     central=4    maxclass=16     status=0 cap=200000 0.0s
+level  8 order=1024     classes=52     central=4    maxclass=32     status=0 cap=200000 0.0s
+level  9 order=4096     classes=88     central=4    maxclass=128    status=0 cap=200000 0.0s
+level 10 order=8192     classes=92     central=4    maxclass=256    status=0 cap=200000 0.1s
+level 11 order=16384    classes=100    central=2    maxclass=512    status=0 cap=130308 0.4s
+level 12 order=32768    classes=104    central=2    maxclass=1024   status=0 cap=65344 1.8s
+level 13 order=131072   classes=224    central=4    maxclass=2048   status=0 cap=150000 14.8s
+level 14 order=150001   classes=0      central=0    maxclass=0      status=-1 cap=150000 17.8s
+cloud candidate extended k=[1, 2, 5, 10, 19, 23, 50, 52, 88, 92, 100, 104, 224]
+  rate_n=0.4163 rate_exp=0.4107 rate_inf=0.5606 power_exp=2.150 subexp_d=0.25
+  relative rho=0.0283 (log k_n / k_n^ref slope), last increment 0.3173
+  AIC best I, BIC best I, growing order True
+     model      RSS      AIC      BIC
+         E   2.6033   -16.91   -15.78
+         P   0.7984   -32.27   -31.14
+         M   0.5632   -34.81   -33.11
+         S   0.4961   -36.46   -34.76 d=0.25
+         I   0.4093   -38.96   -37.26 d=1.29
+classes: [1, 2, 5, 10, 19, 23, 50, 52, 88, 92, 100, 104, 224]
+orders: [1, 2, 8, 16, 64, 128, 512, 1024, 4096, 8192, 16384, 32768, 131072]
+central: [1, 2, 2, 4, 4, 4, 4, 4, 4, 4, 2, 2, 4]
+maxclass: [1, 1, 2, 2, 8, 8, 16, 32, 128, 256, 512, 1024, 2048]
+tail_rho: -0.07664518886391383 rel_rate: 0.028253382607397386

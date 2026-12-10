@@ -1,0 +1,25 @@
+level  1 order=1        classes=1      status=0 0.0s
+level  2 order=2        classes=2      status=0 0.0s
+level  3 order=4        classes=4      status=0 0.0s
+level  4 order=4        classes=4      status=0 0.0s
+level  5 order=4        classes=4      status=0 0.0s
+level  6 order=4        classes=4      status=0 0.0s
+level  7 order=8        classes=8      status=0 0.0s
+level  8 order=8        classes=8      status=0 0.0s
+level  9 order=16       classes=16     status=0 0.0s
+level 10 order=32       classes=32     status=0 0.0s
+level 11 order=64       classes=64     status=0 0.0s
+level 12 order=64       classes=64     status=0 0.0s
+level 13 order=128      classes=128    status=0 0.1s
+level 14 order=256      classes=256    status=0 0.2s
+level 15 order=256      classes=256    status=0 0.3s
+1024-state candidate extended k=[1, 2, 4, 4, 4, 4, 8, 8, 16, 32, 64, 64, 128, 256, 256]
+  rate_n=0.3697 rate_exp=0.3911 rate_inf=0.3817 power_exp=2.035 subexp_d=1.00
+  relative rho=0.0236 (log k_n / k_n^ref slope), last increment -0.3144
+  AIC best M, BIC best M, growing order False
+     model      RSS      AIC      BIC
+         E   1.8143   -27.69   -26.27
+         P   9.1951    -3.34    -1.92
+         M   1.4923   -28.62   -26.49
+         S   1.8143   -25.69   -23.56 d=1.00
+         I   3.5650   -15.55   -13.43 d=2.00
