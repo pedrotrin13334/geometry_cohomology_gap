@@ -1679,7 +1679,12 @@ Date: 2026-12-09.
   L-BFGS-B under annealing, snapped to `F_p^D` and checked exactly.
   The transport diagnostic reports the soft class number and the
   Bhattacharyya coefficient. The first run on the true N12 arrangement
-  is in progress.
+  (272 classes, D=6) found the exact minimum split 8 in all four
+  restarts in 12 s, without enumerating the 360 cocycles of the scan;
+  the transport diagnostic gives k(C)=291 and BC=0.999788. The smooth
+  objective's continuous minimum can lie in the complement of the
+  periodic flats, so the lattice snap and exact check certify the
+  result.
 
 - Sharded minimal-lift sweeps (`shard_n12_*.g`): the true N12 S=8 and
   S=32 strata are split into four ranges each and swept in parallel.

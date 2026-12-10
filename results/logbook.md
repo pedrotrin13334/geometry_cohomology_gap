@@ -945,10 +945,17 @@ the objective `F(alpha;T) = sum_C exp(-e_C/T)`, optimises it with
 L-BFGS-B under an annealing schedule, snaps to `F_p^D` and checks the
 exact split count. The transport diagnostic reports the soft class
 number, the Bhattacharyya coefficient and the bound. This is the chain
-from the symbolic class calculus to continuous optimisation. The
-cohomological side, the child's `H^2` via the extension spectral
-sequence, remains to be implemented before the relaxation can replace
-the sweeps at depth.
+from the symbolic class calculus to continuous optimisation. The first
+run on the true N12 arrangement (272 classes, D=6) found the exact
+minimum split 8 in all four restarts in 12 seconds, without
+enumerating the 360 minimal cocycles of the scan. The transport
+diagnostic at that cocycle gives k(C)=291 and BC=0.999788. One caveat:
+the smooth objective's continuous minimum can lie in the complement of
+the periodic flats, so the smooth value is not the exact count; the
+lattice snap and exact check certify the result. The cohomological
+side, the child's `H^2` via the extension spectral sequence, remains
+to be implemented before the relaxation can replace the sweeps at
+depth.
 
 **Running at the time of writing.** The true N12 S=8 and S=32 minimal
 lifts are being swept in eight parallel shards. The best splits found

@@ -175,7 +175,7 @@
   exactly at orders 729 and 2187, and the N12 arrangement was exported
   for a continuous relaxation (L-BFGS-B with a smooth mod-p penalty) as
   the first classical optimization formulation of the split-count
-  problem. The N12 S=8 and S=32 minimal lifts are being swept in
+  problem. The first N12 run found the exact minimum split 8 in 12 s. The N12 S=8 and S=32 minimal lifts are being swept in
   parallel shards, with best splits 50 and 26, both giving 393 at
   `3^14` against the natural 441. The C scan's 256-code sample
   diverges from the full GAP path at level 19, giving 6507 against the
