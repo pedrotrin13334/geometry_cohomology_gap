@@ -1,0 +1,232 @@
+#I  autpgrp package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  alnuth package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  crisp package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  ctbllib package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  factint package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  irredsol package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  laguna package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  packagemanager package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  polenta package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/kernels.gi:262
+        F := FieldByMatricesNC( mats );
+             ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/kernels.gi:265
+        rels := RelationLatticeOfTFUnits( F, mats );
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/kernels.gi:288
+            F := FieldByMatricesNC( mats );
+                 ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/kernels.gi:293
+            rels := RelationLatticeOfTFUnits( F, imats );
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/kernels.gi:338
+    F := FieldByMatricesNC( mats );
+         ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/kernels.gi:341
+    if not IsUnitOfNumberField( F, m ) then return false; fi;
+           ^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/kernels.gi:344
+    r := RelationLatticeOfUnits( F, Concatenation( [m], mats ) )[1];
+         ^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:94
+    K := FieldByMatricesNC( linG );
+         ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:99
+    L := FieldByMatrixBasisNC( baseL );
+         ^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:100
+    U := UnitGroup( L );
+         ^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:104
+    exp := IntersectionOfUnitSubgroups( K, linG, linU );
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:155
+    K := FieldByMatricesNC( linG );
+         ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:156
+    baseK := BasisVectors( MaximalOrderBasis( K ) );
+                           ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:165
+    L := FieldByMatrixBasisNC( baseL );
+         ^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:174
+    C := NormCosetsOfNumberField( L, b );
+         ^^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:176
+    C := Filtered( C, x -> IsUnitOfNumberField( K, x ) );
+                           ^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:180
+    U := GeneratorsOfGroup(UnitGroup(L));
+                           ^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:184
+    h := IntersectionOfTFUnitsByCosets( K, linG, C );
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/exam/generic.gi:175
+    F := FieldByMatricesNC([m]);
+         ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/exam/generic.gi:178
+    O := MaximalOrderBasis(F);
+         ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/exam/generic.gi:179
+    U := UnitGroup(F);
+         ^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:51
+    chars := TwoStepCentralizersByLcs(G); Add(chars, C);
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:52
+    bases := List( chars, x -> FrattiniQuotientBase( pcgs, x ) ) * One(f);
+                               ^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:55
+    S := StabilizingMatrixGroup( bases, r, p );
+         ^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:58
+    H := FrattiniQuotientPGroup( G );
+         ^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:59
+    kern := InitAgAutos( H, p );
+            ^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:63
+    A.glAutos := InitGlAutos( H, GeneratorsOfGroup(S) );
+                 ^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:68
+    A.one     := IdentityPGAutomorphism( H );
+                 ^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:76
+    TrySolvableSubgroup(A);
+    ^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:93
+        AddInfoCover( Q, P, M, U );
+        ^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:96
+        LinearActionAutGrp( A, P, M );
+        ^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:103
+        baseU := EcheloniseMat( baseU );
+                 ^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:104
+        PGOrbitStabilizer( A, baseU, baseN, false );
+        ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:111
+        A := InduceAutGroup( A, Q, P, M, U );
+             ^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:125
+    PGHybridOrbitStabilizer(A,A.glAutos,A.agAutos,Cimg,OnSubs,true);
+    ^^^^^^^^^^^^^^^^^^^^^^^
+#I  resclasses package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  sophus package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  tomlib package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/FR/gap/helpers\
+.gi:70
+        command := IO_FindExecutable(prog);
+                   ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/FR/gap/helpers\
+.gi:74
+            command := IO_FindExecutable(a[1]);
+                       ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/FR/gap/helpers\
+.gi:488
+                return ValueGlobal("JupyterRenderable")(rec(("image/svg+xml") \
+:=IO_PipeThrough("dot",["-Tsvg"],S)),rec());
+                                                                              \
+  ^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/FR/gap/mealy.g\
+i:1199
+        return ValueGlobal("JupyterRenderable")(rec(("image/svg+xml") :=IO_Pip\
+eThrough("dot",["-Tsvg"],MM2DOT@(M))),rec());
+                                                                        ^^^^^^\
+^^^^^^^^
+== parent G13 ==
+order 512 k 32
+abelian invariants [ 2, 8 ]
+derived 32 center 2
+nilpotency class 6
+spectrum [ [ 16, 320 ], [ 32, 112 ], [ 64, 56 ], [ 128, 20 ], [ 256, 2 ], 
+  [ 512, 2 ] ]
+== level 13 scan ==
+D 6 MINS 1 ncands 12
+codes [ 22, 23, 26, 27, 28, 29, 48, 49, 54, 55, 60, 61 ]
+chosen code 22 coeffs [ 0, 1, 1, 0, 1, 0 ]
+split count SOf 1
+split classes [index, class size, centralizer] [ [ 14, 16, 32 ] ]
+== built E14 ==
+order 1024 k 34
+abelian invariants [ 2, 8 ]
+derived 64 center 2
+nilpotency class 7
+spectrum [ [ 16, 640 ], [ 32, 192 ], [ 64, 144 ], [ 128, 40 ], [ 256, 4 ], 
+  [ 512, 2 ], [ 1024, 2 ] ]
+== level 14 scan ==
+order 1024 k 34 D 6 MINS 3 ncands 24
+codes [ 16, 17, 18, 19, 20, 21, 24, 25, 28, 29, 30, 31, 50, 51, 52, 53, 54, 
+  55, 56, 57, 58, 59, 62, 63 ]
+chosen code 16 coeffs [ 0, 0, 0, 0, 1, 0 ]
+built order 2048 k 38
+abelian invariants [ 2, 8 ]
+derived 128 center 2
+spectrum [ [ 16, 1280 ], [ 32, 384 ], [ 64, 224 ], [ 128, 144 ], [ 512, 12 ], 
+  [ 1024, 2 ], [ 2048, 2 ] ]
+== level 15 scan ==
+order 2048 k 38 D 6 MINS 1 ncands 16
+codes [ 16, 17, 22, 23, 26, 27, 28, 29, 48, 49, 54, 55, 58, 59, 60, 61 ]
+chosen code 16 coeffs [ 0, 0, 0, 0, 1, 0 ]
+built order 4096 k 40
+abelian invariants [ 2, 8 ]
+derived 256 center 2
+spectrum [ [ 16, 2560 ], [ 32, 768 ], [ 64, 448 ], [ 128, 256 ], [ 256, 32 ], 
+  [ 512, 24 ], [ 1024, 4 ], [ 2048, 2 ], [ 4096, 2 ] ]
+== level 16 scan ==
+order 4096 k 40 D 5 MINS 24 ncands 16
+codes [ 2, 3, 4, 5, 8, 9, 14, 15, 18, 19, 20, 21, 24, 25, 30, 31 ]
+chosen code 2 coeffs [ 0, 1, 0, 0, 0 ]
+built order 8192 k 65
+abelian invariants [ 2, 8 ]
+derived 512 center 4
+spectrum [ [ 32, 5120 ], [ 64, 2176 ], [ 128, 640 ], [ 256, 192 ], 
+  [ 512, 32 ], [ 1024, 16 ], [ 2048, 8 ], [ 4096, 4 ], [ 8192, 4 ] ]

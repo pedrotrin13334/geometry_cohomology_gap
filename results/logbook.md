@@ -2392,6 +2392,54 @@ champion's own machine.  The next questions are the recursive cloud
 tower from the better extension and whether an automaton can realise
 it.
 
+Recursive cloud tower.  Starting from G13, the greedy minimum-split
+lift was iterated.  The class numbers are 32 at level 13, 34 at 14,
+38 at 15, 40 at 16 and 65 at 17, with split sets 1, 3, 1 and 24.  The
+m=4 champion's tower at the same levels is 32, 40, 40, 56 and 56.
+The cloud tower is better at levels 14, 15 and 16, by 6, 2 and 16
+classes, and worse at level 17, 65 against 56.  The split set jumps
+from 1 at the step from 15 to 16 to 24 at the step from 16 to 17,
+with D dropping from 6 to 5, so the greedy local choice loses its
+advantage at 17.  A lookahead over the cloud choices and the
+automaton realisation are the next questions.
+
+Cloud action search.  The cloud tower's class numbers at levels 13 to
+17 were used as the reference of the relative action, with the m=4
+champion as the seed.  Without a size guard the m=4 search found only a
+finite trap, order 32 and 11 classes at every level, with slope -0.158
+against the seed's -0.0124.  A guard was added: the final order must
+be at least 512, the order of the base G13, and never shrink.  The
+m=5 search from the exact lift then found no machine beating the seed.
+Most generations had no valid machine at all, and the few kept tied
+the seed at -0.0124 with the champion's own levels [32, 40, 40, 56,
+56].  The cloud tower's levels 14 to 16 are therefore not realised by
+the mutations sampled around the champion, which is consistent with
+the rigidity found earlier.
+
+Cloud automaton of the extended tower.  The two-level profile scan
+over the 63 cocycles of G13, with the optimal second lift computed for
+each, groups the cocycles into 7 child-cloud states with fibres 3, 32,
+8, 4, 4, 8 and 4.  The states with first-lift split S0 = 1 are states
+6 and 7, with clouds [16:640, 32:192, 64:144, 128:40, 256:4, 512:2,
+1024:2] and [16:640, 32:224, 64:112, 128:32, 256:12, 512:2, 1024:2].
+The second-lift split is 3 on most branches and 15 on some, and the
+transitions are nondeterministic: each state has two to four distinct
+next clouds, so the child cloud does not determine the next one and
+the early deterministic cloud automaton becomes a nondeterministic one
+for the champion's tower.  The 7-state table is the compact base-path
+mapping of the extended cloud.
+
+Marked cloud automaton.  Marking each child cloud by its first
+cocycle and adding the optimal second lift gives a functional graph
+with 63 first nodes, 26 distinct next nodes and 89 nodes in total.
+It has no recurrent node and no cycle.  The unmarked cloud strings do
+not recur either: there are 7 distinct level-14 clouds and 14
+distinct level-15 clouds, with empty intersection.  The extended
+cloud therefore does not close into a finite-state cloud automaton at
+these levels, unlike the Nottingham tower, whose cloud states
+recurred.  The 7-state table is a compression of the level-14
+choices, not a closed machine.  The realisation gap persists.
+
 Gate test.  The two proposals were run through the gate.  The m=5
 winner had relative rate -0.1990 over levels 10 to 20, a passing
 certificate and a tail plateau of 3, so it was rejected.  The m=4
@@ -2413,6 +2461,64 @@ below the tower's 0.32 but not subexponential.  The subexponential
 reading now requires alpha to keep falling as |G'| grows, which the
 last four levels do not show.  The module orbit structure is the
 test.
+
+Tower mapping search.  The cloud tower's levels 13 to 15 were used as
+the target of a cross-entropy search over the m-bit template, seeded
+with the exact lift of the m=4 champion.  The target path is
+(order, classes) = (512, 32), (1024, 34), (2048, 38), the profile of
+the extended cloud.  At m=5, m=8 and m=10 the search returned the seed
+itself at cost 0.5144 in every generation.  The best machine has
+classes [32, 40, 40] and orders [512, 1024, 1024], so the residual is
+the level-15 order, 1024 against the target 2048, together with the
+level-14 class excess, 40 against 34.  The mutations sampled around
+the champion lift never traded one for the other, so the cloud tower's
+path is not reached by this search at any of the three sizes.
+
+The stall has a structural explanation.  The champion lift's effective
+dynamics is three-dimensional: its reachable states repeat bits 2 and
+3, and columns 3 and above decouple because a[x][2] = 0.  Flipping any
+single bit at column 3 or above, or all of them together, leaves the
+level data up to 15 unchanged, while flips in columns 0 to 2 change it
+or break the tower.  The decoupling is not a low-level accident: the
+low bits 0 to 2 never use a higher bit, the output ignores every bit
+above 2, and the higher bits never feed back, so they are passive
+decorations at every level.  The lifted machine induces exactly the
+same tree automorphisms as its 8-state low core at all depths.  The
+target levels 13 to 15 depend only on that core, and the extra columns
+of the larger templates are exact flat directions of the whole action,
+not new reach at deeper levels.
+
+Cloud-extension champion candidate.  The winner of the cloud lifting
+on the mutated m=4 champion is recorded in
+`champion_cloud_extension.json`, with the construction script
+`cloud_tower_g13_record.g` and its log.  The parent is the champion's
+level-13 group G13, order 512 with 32 classes, abelianization
+C_2 x C_8, derived subgroup 32, center 2, nilpotency class 6 and cloud
+16:320, 32:112, 64:56, 128:20, 256:2, 512:2.  The scan has dim H^2 = 6
+and 64 central C_2 extensions.  The minimum split set is 1, attained
+by twelve codes 22, 23, 26, 27, 28, 29, 48, 49, 54, 55, 60 and 61.
+The greedy choice is code 22, coefficients [0, 1, 1, 0, 1, 0], with a
+unique split class of size 16 and centralizer 32, so
+k(E) = 32 + 1 + 1 = 34.  The extension E14 has order 1024 and 34
+classes, abelianization C_2 x C_8, derived subgroup 64, center 2,
+nilpotency class 7 and cloud 16:640, 32:192, 64:144, 128:40, 256:4,
+512:2, 1024:2.  The recursive greedy tower continues with E15 (code
+16, minimum split 3, order 2048, 38 classes), E16 (code 16, minimum
+split 1, order 4096, 40 classes) and E17 (code 2, minimum split 24,
+order 8192, 65 classes).  The orders double at every level, exponent
+1.0, the abelianization stays C_2 x C_8 through E16, and the center
+rises to C_2 x C_2 at E17.  The tower 32, 34, 38, 40, 65 beats the
+champion's 32, 40, 40, 56, 56 at levels 14 to 16 and loses at level
+17, 65 against 56.
+
+This is the last cloud candidate.  It is an abstract central-extension
+tower, not the level tower of a self-similar group.  The exact
+mapping search stalled at the champion lift at m=5, 8 and 10 with cost
+0.5144, and the rate-invariant search, which allows bounded-factor
+changes of the level data, stalled at the same lift with cost 0.3391
+at all three sizes.  The m=4 projected champion remains the best
+realised automaton candidate, with 32, 40, 40, 56, 56 at levels 13 to
+17.
 
 The economical candidate passes the long window at levels 14 to 19
 with strict growth, but its relative slope there is +0.067, so it does

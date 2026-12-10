@@ -1,0 +1,10 @@
+seed slope -0.0124 ks [32, 40, 40, 56, 56]
+gen 0: kept 3, best slope -0.0194 ks [16, 16, 16, 16, 32]
+gen 1: kept 3, best slope -0.0194 ks [8, 8, 8, 8, 16]
+gen 2: kept 1, best slope -0.0194 ks [8, 8, 8, 8, 16]
+gen 3: kept 5, best slope -0.1580 ks [11, 11, 11, 11, 11]
+gen 4: kept 4, best slope -0.1580 ks [11, 11, 11, 11, 11]
+gen 5: kept 5, best slope -0.1580 ks [11, 11, 11, 11, 11]
+gen 6: kept 9, best slope -0.1580 ks [11, 11, 11, 11, 11]
+gen 7: kept 2, best slope -0.1580 ks [11, 11, 11, 11, 11]
+wrote cloud_action_best.json slope -0.1580
