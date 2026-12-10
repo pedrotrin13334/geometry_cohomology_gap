@@ -85,5 +85,11 @@
    }
   ],
   "conclusion": "the explicit automaton confirms level groups G_n x W3, orders |G_n|*128, classes 20 k(G_n) = 80, 100, 100, 220, and derived length 3 at every level 3 to 6"
+ },
+ "finite_factor_search": {
+  "scan": "of the 2328 groups of order 128, 14 are non-metabelian; the minimum number of conjugacy classes among them is 17, attained by SmallGroup(128,134)",
+  "realizability": "SmallGroup(128,134) embeds in W4, the automorphism group of the binary tree at depth 4 (order 32768), with 7 embedding classes, so it is realizable as a finite self-similar group on the binary tree",
+  "product_with_17_class_factor": "champion x SmallGroup(128,134) has class numbers 17 k(G_n) instead of 20 k(G_n) with W3; the class-growth rate is still the champion's",
+  "use_as_seed": "the product is a non-metabelian seed with controlled class growth, unlike the explosive m=3 and 16-state seeds; it can seed the non-metabelian automata search on the product space or in the factorized form"
  }
 }

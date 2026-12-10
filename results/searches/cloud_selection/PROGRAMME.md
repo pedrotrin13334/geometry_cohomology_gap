@@ -382,6 +382,31 @@ the three-level growth certificate.
   matching G_n x W3 and 20 k(G_n).  A first version placed the W3 root
   swap on the identity state instead of tau and was corrected.  The
   verification is recorded in nonmetabelian_analog.json.
+- Product-space search: the verified 136-state product automaton was
+  relabelled so the nine generators come first and used as the seed of
+  a table cross-entropy over the 4-ary tree at levels 4-7, with the
+  reference 17 k(champion).  The seed reproduces the product with W3,
+  orders 1024, 1024, 4096, 4096 and classes 100, 100, 220, 220.  No
+  sampled machine passes the below-reference guards in 8 generations.
+  The local-mutation rerun (alpha 0.99, about five flips per sample,
+  10 x 10) also found no machine below the benchmark.  The product
+  benchmark is not beaten in this space.
+- Non-metabelian reference search: the product benchmark 17 k(champion)
+  was used as the reference in the 16-state table space with the 9
+  non-metabelian seeds.  At a level-6 horizon the best score is
+  -1.1868, but the machine is a finite order-32 metabelian group with
+  the class number flat at 11.  At a level-15 horizon with reach level
+  12 required, only one machine is valid, score +0.1071, and it is
+  below the reference at level 15 (log ratio -0.19) but catching up
+  from -2.8.  No genuine non-metabelian machine beats the product
+  benchmark with a negative trend in this space.
+- Finite factor search: among the 14 non-metabelian groups of order
+  128, the minimum number of classes is 17, at SmallGroup(128,134).
+  It embeds in W4 with 7 embedding classes, so it is a realizable
+  finite self-similar factor.  The product champion x K has class
+  numbers 17 k(G_n) instead of 20 k(G_n), a better non-metabelian
+  analog, with the same champion rate.  The product is a valid
+  non-explosive seed for the non-metabelian search.
 - Non-metabelian subexponential tower: because k(G x H) = k(G)k(H),
   the champion factor dominates any product, so the subexponential
   factor must take the main slot.  Taking the Nottingham quotients

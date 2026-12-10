@@ -2543,6 +2543,47 @@ the second derived subgroup of order 2 at every level.  This is exactly
 G_n x W3 with |G_n| 128 and 20 k(G_n).  The analysis is confirmed, and
 the corrected construction is recorded in nonmetabelian_analog.json.
 
+Product-space search.  The verified 136-state product automaton was
+relabelled with the nine generators first and used as the seed of a
+table cross-entropy over the 4-ary tree.  The C core with q=4 and
+ngens=9 reproduces the product with W3 at levels 4 to 7: orders 1024,
+1024, 4096, 4096 and classes 100, 100, 220, 220.  The reference is
+17 k(G_n), so the seed is above it and the search looks for machines
+below.  In eight generations of eight samples no machine passed the
+below-reference guards.  A local-mutation rerun with alpha 0.99, about
+five flips per sample instead of fifty, and ten generations of ten
+samples also found no machine below the benchmark.  The product
+benchmark is not beaten in the product space either.  The
+non-metabelian reference line is closed in both the binary 16-state
+space and the product space.
+
+Non-metabelian reference search.  The product benchmark 17 k(G_n) was
+used as the reference of the action, with the 9 non-metabelian
+16-state seeds and the table cross-entropy.  At a level-6 horizon the
+search found a machine with score -1.1868, apparently beating the
+product, but the evaluation to level 12 shows a finite order-32
+metabelian group with the class number flat at 11 from level 6, so it
+is a trap.  With the horizon at level 15 and a reach-level-12
+requirement, only one machine is valid in twelve generations, with
+score +0.1071.  It is below the product reference at level 15 (log
+ratio -0.19) but its relative log rises from -2.8, so it is catching
+up, not improving.  The reference search in this binary space does not
+produce a genuine non-metabelian machine beating the product
+benchmark.  The remaining version is the product-tree space with the
+product itself as the seed and the non-metabelian guard inside the
+loop.
+
+Finite non-metabelian factor search.  All 2328 groups of order 128
+were scanned.  Fourteen are non-metabelian, and the minimum number of
+conjugacy classes among them is 17, at SmallGroup(128,134).
+IsomorphicSubgroups finds seven embedding classes of this group in W4,
+the automorphism group of the binary tree at depth 4, so it is a
+realizable finite self-similar factor.  The product of the champion
+with this factor has class numbers 17 k(G_n) instead of 20 k(G_n) with
+W3.  The class-growth rate is still the champion's, but the constant
+is smaller, and the product is a non-metabelian seed with controlled
+class growth, unlike the explosive m=3 and 16-state seeds.
+
 Non-metabelian subexponential tower.  The class number multiplies
 under direct products, k(G x H) = k(G) k(H), so the class-growth rates
 add.  Replacing W3 inside the champion product cannot make the product

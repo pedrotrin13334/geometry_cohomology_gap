@@ -1,0 +1,14 @@
+no seed passes the guards; using the first seed as the distribution centre
+gen 0: no valid machine
+gen 1: no valid machine
+gen 2: no valid machine
+gen 3: no valid machine
+gen 4: valid 1 best 0.1071 signature q2d16t5144131510829215251221510111131412
+gen 5: no valid machine
+gen 6: no valid machine
+gen 7: no valid machine
+gen 8: no valid machine
+gen 9: no valid machine
+gen 10: no valid machine
+gen 11: no valid machine
+wrote nonmeta_reference_best.json cost 0.1071

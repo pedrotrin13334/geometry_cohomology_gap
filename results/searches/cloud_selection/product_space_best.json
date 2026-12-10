@@ -1,0 +1,74 @@
+{
+ "d": 136,
+ "q": 4,
+ "ref": [
+  34,
+  68,
+  68,
+  85,
+  85,
+  187,
+  187,
+  221,
+  221,
+  476,
+  476,
+  544,
+  544,
+  680,
+  680
+ ],
+ "best_cost": null,
+ "history": [
+  {
+   "gen": 0,
+   "best": null,
+   "valid": 0
+  },
+  {
+   "gen": 1,
+   "best": null,
+   "valid": 0
+  },
+  {
+   "gen": 2,
+   "best": null,
+   "valid": 0
+  },
+  {
+   "gen": 3,
+   "best": null,
+   "valid": 0
+  },
+  {
+   "gen": 4,
+   "best": null,
+   "valid": 0
+  },
+  {
+   "gen": 5,
+   "best": null,
+   "valid": 0
+  },
+  {
+   "gen": 6,
+   "best": null,
+   "valid": 0
+  },
+  {
+   "gen": 7,
+   "best": null,
+   "valid": 0
+  },
+  {
+   "gen": 8,
+   "best": null,
+   "valid": 0
+  },
+  {
+   "gen": 9,
+   "best": null,
+   "valid": 0
+  }
+ ]
+}
