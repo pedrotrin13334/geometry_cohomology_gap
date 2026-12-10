@@ -363,6 +363,107 @@ the three-level growth certificate.
   at 0.0256 in every generation, and at m = 8 (153 bits) every
   generation had no valid machine.  The affine couplings do not reach
   the cloud band.
+- The greedy cloud tower was extended to level 20: orders 16384,
+  32768, 65536, classes 124, 164, 268, split sets 58, 39, 103.  The
+  full class sequence is 32, 34, 38, 40, 65, 124, 164, 268 over levels
+  13 to 20.  The derived subgroup doubles every level, and alpha =
+  log k / log |G'| stabilizes at 0.67 to 0.70 over levels 17 to 20.
+  The class rate is 0.304 over 13 to 20 and 0.472 over 17 to 20, and
+  the last jump ratios are 1.63, 1.91, 1.32 and 1.63.  All 64
+  extensions at G13 were scanned: alpha is minimized exactly by the
+  min-split codes, so the subexponentiality policy agrees with the
+  greedy rule at the first step.  The refined tower is exponential,
+  not subexponential.
+- Explicit product automaton verification: the full 136-state product
+  automaton (champion with an added identity, times the 8-state W3
+  Mealy automaton) over the 4-letter alphabet was built and evaluated.
+  Levels 3-6 give orders 512, 1024, 1024, 4096 and classes 80, 100,
+  100, 220 with derived subgroup squared of order 2 at every level,
+  matching G_n x W3 and 20 k(G_n).  A first version placed the W3 root
+  swap on the identity state instead of tau and was corrected.  The
+  verification is recorded in nonmetabelian_analog.json.
+- Non-metabelian subexponential tower: because k(G x H) = k(G)k(H),
+  the champion factor dominates any product, so the subexponential
+  factor must take the main slot.  Taking the Nottingham quotients
+  N_n (subexponential, about n^3) times W3 (order 128, 20 classes,
+  derived length 3) gives level groups N_n x W3 with class numbers
+  20 k(N_n).  At exponents 12-18 these are 5460, 6780, 8820, 9180,
+  13140, 19260, 23220, still about 20 n^3 and subexponential.  The
+  level groups are non-metabelian.  This is a genuine non-metabelian
+  subexponential class-growth tower, but it is abstract: the
+  Nottingham tower is not known to be self-similar.  Saved in
+  nonmetabelian_subexp_tower.json.
+- Direct product non-metabelian analog: instead of mixing generators
+  on one tree, take the direct product of the champion with the finite
+  non-metabelian group W3 = C2 wr C2 wr C2 (order 128, 20 classes,
+  derived length 3) on a second binary tree.  The product automaton
+  acts on the product tree, and the level groups are G_n x W3 with
+  class numbers 20 k(G_n) at levels 3 and above.  Levels 3-6 have
+  orders 512, 1024, 1024, 4096 and classes 80, 100, 100, 220 against
+  the champion's 4, 5, 5, 11.  The class-growth ratios are the
+  champion's exactly, and every level group is non-metabelian.  This
+  is the direct non-metabelian analog; it lives on the 4-ary product
+  tree, encodable on the binary tree as an even subtree.  Saved in
+  nonmetabelian_analog.json.
+- Direct non-metabelian joins with the champion: the reflection sigma
+  is already in the champion's low-level groups.  The root swap tau
+  doubles orders and class numbers and stays metabelian.  The finite
+  group D8 = C2 wr C2 of rooted automorphisms gives orders 16, 128, 128,
+  1024 and classes 10, 32, 32, 82 against the champion's 4, 5, 5, 11,
+  and stays metabelian.  The adding machine is non-metabelian from
+  level 5 but explosive, with order 131072 and 212 classes at level 5
+  and order 4.29e9 and 94336 classes at level 6.  Metabelian joins
+  preserve metabelianity and the class rate; non-metabelian joins
+  explode.
+- Longer horizon: the guarded search was rerun with the horizon at
+  level 15 and the requirement that the machine reach level 12.  No
+  machine passed in ten generations, because the non-metabelian seeds
+  die before level 12.  A diagnostic on the 1522 level-10 m=3
+  candidates shows 1386 reach level 12 and none has fewer than 32
+  classes there, the champion's value.  The champion is at the
+  class-number minimum at level 12 in this family.
+- Guarded non-metabelian search: the corrected objective requires
+  reaching level 8, strict order and class growth, k <= order^0.9
+  (which rejects abelian machines) and a final class number below the
+  champion.  With the 9 non-metabelian 16-state seeds and 10
+  generations of 16 samples, no machine passes in any generation.  The
+  champion-reference search line is closed in this form.
+- Larger m: the 16-state champion-reference search with the strict
+  guards and the 9 non-metabelian 16-state seeds.  The best score is
+  0.2198 against the champion's zero.  The best machine is again
+  abelian, below the champion up to level 7, crossing at level 8 and
+  reaching +2.5 in log ratio by level 15.  The low-level advantage is a
+  trap, not an asymptotic improvement.
+- Bounded-activity champion-reference search: 8-state general tables,
+  seeded by the 48 non-metabelian m=3 machines, with the champion class
+  numbers levels 1-15 as reference.  An early finite order-32 plateau
+  scored -0.3932 and was rejected by the strict-growth guards.  The
+  final best is 0.1273 against the champion's zero, and the machine is
+  abelian, with derived subgroup trivial and order and class number
+  doubling every two levels.  No genuine machine beats the champion in
+  this family yet.
+- Champion-reference non-metabelian search: the champion class numbers
+  at levels 1-15 are the reference, and the atoms are the 9
+  non-metabelian 16-state seeds from the random scan.  The table
+  cross-entropy (8 x 12, alpha 0.9) improved the best seed score from
+  0.64 to 0.4056, but the champion's own score is zero, so no machine
+  beats the champion on the relative action yet.  The data are saved
+  in nonmeta_seeds_d16.json, scan_d16_level6_survivors.json and
+  nonmeta_champion_best.json.
+- Metabelian orbit bound: for a metabelian G with derived subgroup
+  M and abelianization A, the classes inside M are the A-orbits on M,
+  so k >= |M|/|A|.  With bounded |A| and exponential |M|, k is
+  exponential and alpha = log k / log |G'| tends to one.  The champion
+  is metabelian with |A| = 32, and its ratio k/(|G'|/|A|) falls from
+  16 at level 18 to 5.5 at level 25.  The champion's asymptotic class
+  rate is at least the derived-subgroup rate, about 0.385 per level.
+- Non-metabelian seed scan: of 32768 m=3 machines, 5838 are moderate
+  at level 6, and a 300-sample has 48 non-metabelian machines.  The
+  best has order 1024, derived 128, abelianization 8, 37 classes and
+  ratio 2.31, but the seeds explode by level 7.  A level-10 scan
+  leaves 1522 machines, and a 352-sample is entirely metabelian.
+  Slow machines are metabelian, non-metabelian machines are
+  explosive, so the subexponential object is outside this family.
 - Cloud-extension champion candidate.  `champion_cloud_extension.json`
   records the winner of the cloud lifting on the mutated m=4 champion
   with its construction script `cloud_tower_g13_record.g` and log.

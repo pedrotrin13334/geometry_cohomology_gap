@@ -2511,6 +2511,166 @@ rises to C_2 x C_2 at E17.  The tower 32, 34, 38, 40, 65 beats the
 champion's 32, 40, 40, 56, 56 at levels 14 to 16 and loses at level
 17, 65 against 56.
 
+Extended cloud tower and the subexponential test.  The greedy
+min-split tower was extended to level 20.  The levels 18, 19 and 20
+have orders 16384, 32768, 65536 and classes 124, 164, 268, with split
+sets 58, 39 and 103.  The full sequence is 32, 34, 38, 40, 65, 124,
+164, 268 over levels 13 to 20.  The derived subgroup doubles at every
+level, 1024, 2048, 4096 at the last three, so alpha = log k / log |G'|
+is 0.848 at level 14, falls to 0.665 at 16 and then stays at 0.67 to
+0.70 through level 20.  The class rate is 0.304 per level over 13 to
+20 and 0.472 over 17 to 20.  The last jump ratios are 1.63, 1.91,
+1.32 and 1.63, not decaying to one.  All 64 extensions at G13 were
+also scanned: the split count is 1, 7, 19, 25 or 31, the derived
+subgroup has order 64 for sixty codes and 32 for four, and alpha is
+minimized exactly by the min-split codes, S = 1, k = 34, alpha 0.848.
+The subexponentiality policy of minimizing alpha therefore agrees with
+the greedy rule at the first step, and the refined tower is
+exponential.  The conditions for subexponential class growth, jump
+ratios tending to one and alpha tending to zero, fail at levels 17 to
+20.  This construction does not contain the desired object.
+
+Explicit product automaton.  The full product automaton of the
+champion with W3 was built over the 4-letter alphabet: 136 states,
+namely 17 champion states (the 16 states plus an added identity) times
+the 8 states of the W3 Mealy automaton, with generators (g, id) for the
+champion and (id, k) for the seven rooted swaps of W3.  The first
+table assigned the W3 root swap to the identity state instead of tau,
+so the K factor lost its root swap and the level-3 order came out 64
+instead of 128.  After the correction, GAP gives orders 512, 1024,
+1024 and 4096 and classes 80, 100, 100 and 220 at levels 3 to 6, with
+the second derived subgroup of order 2 at every level.  This is exactly
+G_n x W3 with |G_n| 128 and 20 k(G_n).  The analysis is confirmed, and
+the corrected construction is recorded in nonmetabelian_analog.json.
+
+Non-metabelian subexponential tower.  The class number multiplies
+under direct products, k(G x H) = k(G) k(H), so the class-growth rates
+add.  Replacing W3 inside the champion product cannot make the product
+subexponential: the champion's factor keeps its positive rate.  The
+subexponential factor must take the main slot.  The Nottingham
+quotients N_n have subexponential class numbers, about n^3 over the
+computed range.  Their direct product with W3 has level groups
+N_n x W3 and class numbers 20 k(N_n).  At exponents 12 to 18 these are
+5460, 6780, 8820, 9180, 13140, 19260 and 23220, still about 20 n^3 and
+subexponential, with non-metabelian level groups.  This is a genuine
+non-metabelian subexponential class-growth tower, but it is abstract:
+the Nottingham tower is not known to be self-similar or finite-state.
+The transfer is exact: any subexponential self-similar group K would
+give the non-metabelian self-similar object K x W3 with the same
+subexponential rate.
+
+Direct non-metabelian joins.  The champion was attacked directly by
+joining it with finite and infinite automorphisms.  The reflection
+sigma = (12)(sigma, sigma) gives the champion's own level groups at
+levels 3 to 7, so it is already present.  The root swap tau doubles
+the orders (4, 16, 16, 64 against 4, 8, 8, 32) and doubles the class
+numbers (4, 10, 10, 22 against 4, 5, 5, 11) and stays metabelian.  The
+finite group D8 = C2 wr C2 of rooted automorphisms gives orders 16,
+128, 128, 1024 and classes 10, 32, 32, 82 against the champion's 4, 5,
+5, 11, and the level groups are still metabelian at levels 3 to 6.
+The adding machine is non-metabelian from level 5 (the second derived
+subgroup has order 256), but it is explosive: order 131072 and 212
+classes at level 5, order 4.29e9 and 94336 classes at level 6.  The
+semidirect or direct product of a metabelian group with a metabelian
+finite group is metabelian, and the non-metabelian joins explode, so
+the direct join route does not produce a slow non-metabelian analog.
+
+Longer horizon.  The guarded non-metabelian search was rerun with the
+horizon at level 15 and the requirement that the machine reach level
+12.  No machine passed in ten generations of sixteen samples.  The
+non-metabelian seeds die before level 12, and the deep survivors are
+metabelian.  A direct diagnostic on the 1522 level-10 m=3 candidates
+shows 1386 reach level 12 and none has fewer than 32 classes there,
+which is exactly the champion's value.  The champion is at the
+class-number minimum at level 12 in this family, so there is no deep
+machine to beat it and the longer-horizon target is empty.  The
+champion-reference search line is closed.
+
+Guarded non-metabelian search.  The corrected objective is the
+strongest form of the champion-reference programme: the machine must
+reach level 8, the order must at least double over the window, the
+class number must still grow in the last entries, k must be at most
+order^0.9 so abelian machines are rejected, and the final relative
+class number must be below the champion's.  With the nine
+non-metabelian 16-state seeds and ten generations of sixteen samples,
+no machine passes in any generation.  The corrected objective is not
+met anywhere in the sampled non-metabelian neighbourhood.  The
+champion-reference search line is closed in this form.  The remaining
+routes are a direct non-metabelian construction or the write-up of the
+structural results.
+
+Larger m: 16-state champion-reference search.  The general 16-state
+table space was seeded by the nine non-metabelian machines from the
+random level-6 scan, with the champion class numbers levels 1 to 15 as
+reference and the finite-plateau and strict-growth guards (12
+generations of 16 samples, alpha 0.9).  The best score is 0.2198
+against the champion's zero.  The best machine is abelian: derived
+subgroup trivial at levels 6, 8 and 10, orders and classes
+1, 1, 2, 2, 2, 4, 8, 16, 32, 32, 64, 128, 256, 256, 512.  It is below
+the champion in log ratio up to level 7, crosses at level 8 and
+reaches +2.5 by level 15.  The low-level advantage is a trap, not an
+asymptotic improvement.  The non-metabelian seeds themselves score
+0.64 and above, and the search did not turn them into a champion
+beater.
+
+Bounded-activity champion-reference search.  The general 8-state
+table space has activity at most 8 at every level, so the sections
+never spread across the tree.  It contains both the metabelian champion
+core and the 48 non-metabelian m=3 seeds.  The table cross-entropy with
+the champion class numbers at levels 1 to 15 as reference (12
+generations of 16 samples, alpha 0.9) first found a score of -0.3932,
+but the machine is a finite order-32 group with classes flat at 11 from
+level 3, so the strict-growth guards (the order must double over the
+window and the class number must still grow in the last entries)
+reject it.  With the guards the best score is 0.1273, and that machine
+is abelian: derived subgroup trivial, order and class number doubling
+every two levels.  The non-metabelian seeds score 0.42 and above.  No
+genuine machine beats the champion in this family yet.
+
+Champion-reference non-metabelian search.  The champion's class
+numbers at levels 1 to 15 were used as the reference of the relative
+action, exactly as the natural tower was used before.  The atoms are
+the nine non-metabelian 16-state machines found in a random scan of
+3000 tables, where 134 survive level 6 with order at most 2000 and
+nine are non-metabelian.  The table cross-entropy with local sampling
+(alpha 0.9, 8 generations of 12 samples) improved the best seed score
+from 0.64 to 0.4056.  The champion's own score is zero, so no sampled
+machine beats the champion on the relative action.  The seeds are
+below the champion at levels 1 to 4 in some cases, but they jump above
+it at levels 5 and 6, and the search did not remove the jump.  The
+seeds and the scans are saved in nonmeta_seeds_d16.json,
+scan_d16_level6_survivors.json and the two m=3 scan files.
+
+Metabelian orbit bound.  For a finite metabelian group G with abelian
+derived subgroup M = G' and abelianization A = G/G', the conjugacy
+classes inside M are the A-orbits on M.  Every orbit has size at most
+|A|, so k(G) >= |M|/|A|.  If |A| is bounded and |M| grows
+exponentially, then k grows exponentially at the rate of |M|, and the
+exponent alpha = log k / log |G'| satisfies alpha >= 1 - log|A|/log|M|,
+so alpha tends to one.  The m=4 champion is metabelian at every
+computed level, with |A| = 32 from level 16.  Its ratio
+k/(|G'|/|A|) falls from 16 at level 18 to 5.5 at level 25, so the
+bound is tightening.  The observed alpha near 0.77 is a transient.
+The champion's asymptotic class rate is at least the derived-subgroup
+rate, about 0.385 per level in the natural log, and its class growth
+cannot be subexponential.  The same bound rules out the whole
+metabelian basin of the bitwise and affine templates.
+
+Non-metabelian seed scan.  All 32768 m=3 template machines were
+evaluated to level 6.  Of these, 5838 have order between 64 and 2000
+and at most 100 classes.  A random sample of 300 contains 48
+non-metabelian machines, 16 percent.  The best non-metabelian one has
+order 1024, derived subgroup 128, abelianization 8 and 37 classes, so
+k/(|G'|/|A|) = 2.31, far below the metabelian champion's ratio at the
+same order.  But the seeds are explosive: they reach only level 6 or
+7, the order jumps by a factor 4 to 16 at the next level and the
+class number from 37 to 94.  A second scan to level 10, with order cap
+5000 and class cap 500, leaves 1522 machines, and a 352-machine
+sample, including every big-order machine, is entirely metabelian at
+level 6.  Within the bitwise template the slow surviving machines are
+metabelian and the non-metabelian machines are explosive.  The
+subexponential object, if it exists, is not in this family.
+
 This is the last cloud candidate.  It is an abstract central-extension
 tower, not the level tower of a self-similar group.  The exact
 mapping search stalled at the champion lift at m=5, 8 and 10 with cost

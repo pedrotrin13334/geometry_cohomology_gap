@@ -1,0 +1,90 @@
+{
+ "name": "structural obstruction to subexponential class growth in the metabelian template",
+ "date": "2026-12-10",
+ "orbit_bound": {
+  "statement": "For a finite metabelian group G with M=G' abelian and A=G/M, the classes inside M are the A-orbits on M, so k(G) >= |M|/|A|. If |A| is bounded and |M| grows exponentially along a tower, then k(G) grows exponentially at least at the rate of |M|.",
+  "consequence": "A metabelian tower with bounded abelianization cannot have subexponential conjugacy class growth. The alpha exponent log k / log |G'| satisfies alpha >= 1 - log|A|/log|M|, so alpha tends to 1."
+ },
+ "champion_ratio_table": {
+  "note": "m=4 projected champion; level groups metabelian at every computed level; abelianization C2 x C16 of order 32 from level 16",
+  "levels": [
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25
+  ],
+  "orders": [
+   8192,
+   8192,
+   16384,
+   16384,
+   32768,
+   32768,
+   65536,
+   65536
+  ],
+  "derived_orders": [
+   256,
+   256,
+   512,
+   512,
+   1024,
+   1024,
+   2048,
+   2048
+  ],
+  "abelian_order": 32,
+  "classes": [
+   128,
+   128,
+   160,
+   160,
+   224,
+   224,
+   352,
+   352
+  ],
+  "bound_ratio": [
+   8,
+   8,
+   16,
+   16,
+   32,
+   32,
+   64,
+   64
+  ],
+  "k_over_bound": [
+   16,
+   16,
+   10,
+   10,
+   7,
+   7,
+   5.5,
+   5.5
+  ],
+  "alpha": [
+   0.875,
+   0.875,
+   0.814,
+   0.814,
+   0.781,
+   0.781,
+   0.769,
+   0.769
+  ]
+ },
+ "nonmetabelian_seed_scan": {
+  "level6_scan": "all 32768 m=3 template machines evaluated to level 6; 5838 have order 64..2000 and classes <=100; a random 300 sample has 48 non-metabelian machines (16 percent)",
+  "best_nonmetabelian": "order 1024, derived subgroup 128, abelianization 8, classes 37, ratio k/(|G'|/|A|) = 2.3125",
+  "explosion": "the non-metabelian seeds reach only levels 6 or 7; at level 7 the order jumps by a factor 4 to 16; classes 37 to 94",
+  "level10_scan": "all 32768 m=3 machines evaluated to level 10 with order cap 5000 and class cap 500; 1522 survive with order 256..5000 and classes <=200; a 352-machine sample (all 152 big-order machines plus 200 small) is entirely metabelian at level 6",
+  "pattern": "within the bitwise template, slow surviving machines are metabelian; non-metabelian machines are explosive"
+ },
+ "conclusion": "The subexponential conjugacy class object cannot be metabelian with bounded abelianization, and the bitwise template's non-metabelian machines are explosive. The object, if it exists, requires a different automaton family where non-metabelianity does not force explosive order growth."
+}

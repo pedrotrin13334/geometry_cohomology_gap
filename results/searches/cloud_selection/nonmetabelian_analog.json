@@ -1,0 +1,89 @@
+{
+ "name": "non-metabelian analog of the champion by a direct product with W3",
+ "date": "2026-12-10",
+ "construction": {
+  "idea": "Break metabelianity without mixing the generators on one tree.  Take the direct product of the champion automaton G on the binary tree X* with a finite non-metabelian self-similar group K on a second binary tree Y*.  The product automaton acts on the product tree X* x Y* (the 4-ary tree) by coordinatewise transitions and outputs.",
+  "K": "W3 = C2 wr C2 wr C2, the automorphism group of the depth-3 binary tree extended below, order 128",
+  "K_class_number": 20,
+  "K_nonmetabelian": "derived subgroup squared has order 2, so the derived length is 3",
+  "level_group": "G_n x K_n",
+  "class_formula": "k(G_n x K_n) = k(G_n) k(K_n); K_n = W3 for n >= 3, so k_n = 20 k(G_n) at levels 3 and above",
+  "order_formula": "|G_n x K_n| = 128 |G_n| at levels 3 and above"
+ },
+ "level_table": {
+  "levels": [
+   3,
+   4,
+   5,
+   6
+  ],
+  "champion_orders": [
+   4,
+   8,
+   8,
+   32
+  ],
+  "champion_classes": [
+   4,
+   5,
+   5,
+   11
+  ],
+  "product_orders": [
+   512,
+   1024,
+   1024,
+   4096
+  ],
+  "product_classes": [
+   80,
+   100,
+   100,
+   220
+  ],
+  "comment": "the product has exactly the champion's class-growth ratios, scaled by 20, and every level group is non-metabelian"
+ },
+ "caveat": "The product lives on the product of two binary trees (the 4-ary tree).  By the standard binary encoding of the 4-ary tree it can be viewed on the binary tree as a subgroup acting on an even subtree, with the class-growth rate preserved.",
+ "status": "a genuine non-metabelian analog with the champion's class-growth rate, not itself subexponential",
+ "explicit_verification": {
+  "automaton": "full product automaton over the 4-letter alphabet, 136 states = 17 champion states (16 plus an added identity) times 8 W3 states",
+  "w3_mealy_table": "8 states over the binary alphabet: id, tau, s0, s1, s00, s01, s10, s11, with transitions id:[0,0], tau:[0,0], s0:[1,0], s1:[0,1], s00:[2,0], s01:[3,0], s10:[0,2], s11:[0,3] and the root swap only at tau",
+  "generators": "champion states (0,id), (1,id); W3 states (id,tau), (id,s0), (id,s1), (id,s00), (id,s01), (id,s10), (id,s11)",
+  "bug_found_and_fixed": "the first product table assigned the root swap to the identity state instead of tau, so the K factor lost its root swap and the level-3 order came out 64 instead of 128; after the fix everything matches",
+  "level_table": [
+   {
+    "level": 3,
+    "A_order": 4,
+    "K_order": 128,
+    "order": 512,
+    "classes": 80,
+    "der2": 2
+   },
+   {
+    "level": 4,
+    "A_order": 8,
+    "K_order": 128,
+    "order": 1024,
+    "classes": 100,
+    "der2": 2
+   },
+   {
+    "level": 5,
+    "A_order": 8,
+    "K_order": 128,
+    "order": 1024,
+    "classes": 100,
+    "der2": 2
+   },
+   {
+    "level": 6,
+    "A_order": 32,
+    "K_order": 128,
+    "order": 4096,
+    "classes": 220,
+    "der2": 2
+   }
+  ],
+  "conclusion": "the explicit automaton confirms level groups G_n x W3, orders |G_n|*128, classes 20 k(G_n) = 80, 100, 100, 220, and derived length 3 at every level 3 to 6"
+ }
+}

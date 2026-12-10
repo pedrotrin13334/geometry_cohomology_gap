@@ -1,0 +1,72 @@
+{
+ "name": "non-metabelian subexponential class-growth tower: Nottingham quotients times W3",
+ "date": "2026-12-10",
+ "multiplication_law": "For finite groups, k(G x H) = k(G) k(H).  The class-growth rates add.  Therefore the direct product of the champion with any factor keeps the champion's exponential rate; replacing W3 by a subexponential factor inside the champion product cannot give a subexponential product.",
+ "corrected_construction": "Put the subexponential factor in the main slot and W3 in the non-metabelian slot: N_n x W3, where N_n are the Nottingham quotients (subexponential class numbers, about n^3) and W3 = C2 wr C2 wr C2 has order 128, 20 classes and derived length 3.",
+ "level_table": [
+  {
+   "level": 12,
+   "nottingham_classes": 273,
+   "product_classes": 5460
+  },
+  {
+   "level": 13,
+   "nottingham_classes": 339,
+   "product_classes": 6780
+  },
+  {
+   "level": 14,
+   "nottingham_classes": 441,
+   "product_classes": 8820
+  },
+  {
+   "level": 15,
+   "nottingham_classes": 459,
+   "product_classes": 9180
+  },
+  {
+   "level": 16,
+   "nottingham_classes": 657,
+   "product_classes": 13140
+  },
+  {
+   "level": 17,
+   "nottingham_classes": 963,
+   "product_classes": 19260
+  },
+  {
+   "level": 18,
+   "nottingham_classes": 1161,
+   "product_classes": 23220
+  }
+ ],
+ "levels": [
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18
+ ],
+ "nottingham_classes": [
+  273,
+  339,
+  441,
+  459,
+  657,
+  963,
+  1161
+ ],
+ "product_classes": [
+  5460,
+  6780,
+  8820,
+  9180,
+  13140,
+  19260,
+  23220
+ ],
+ "status": "a genuine non-metabelian tower with subexponential conjugacy class growth, but abstract: the Nottingham tower is not known to be self-similar or finite-state",
+ "caveat": "The self-similar realization of the Nottingham tower remains the open problem.  The direct product construction is a transfer: any subexponential self-similar group K would give the non-metabelian self-similar object K x W3 with the same subexponential rate."
+}

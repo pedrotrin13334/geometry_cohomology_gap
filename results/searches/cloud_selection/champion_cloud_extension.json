@@ -1,6 +1,6 @@
 {
  "name": "cloud-extension champion candidate (winner cloud extension of the mutated m=4 champion)",
- "status": "last champion candidate from the cloud lifting line; explicit abstract central-extension tower, not realised as a self-similar automaton",
+ "status": "extended to level 20; exponential class growth with alpha stable at about 0.67; not subexponential",
  "date": "2026-12-10",
  "source": {
   "champion": "champion_m4.json",
@@ -471,14 +471,20 @@
    14,
    15,
    16,
-   17
+   17,
+   18,
+   19,
+   20
   ],
   "orders": [
    512,
    1024,
    2048,
    4096,
-   8192
+   8192,
+   16384,
+   32768,
+   65536
   ],
   "order_exponent_per_level": 1.0,
   "classes": [
@@ -486,13 +492,19 @@
    34,
    38,
    40,
-   65
+   65,
+   124,
+   164,
+   268
   ],
   "split_sets": [
    1,
    3,
    1,
-   24
+   24,
+   58,
+   39,
+   103
   ],
   "class_rate_13_to_16": 0.074381,
   "class_rate_13_to_17": 0.177163,
@@ -507,7 +519,38 @@
   "class_rate_13_to_15": 0.085925,
   "champion_class_rate_13_to_15": 0.111572,
   "champion_class_rate_13_to_16": 0.186539,
-  "champion_order_exponent_13_to_17": 0.5
+  "champion_order_exponent_13_to_17": 0.5,
+  "derived_orders": [
+   32,
+   64,
+   128,
+   256,
+   512,
+   1024,
+   2048,
+   4096
+  ],
+  "alpha_by_level": [
+   1.0,
+   0.848,
+   0.75,
+   0.665,
+   0.669,
+   0.695,
+   0.669,
+   0.672
+  ],
+  "class_rate_13_to_20": 0.304,
+  "class_rate_17_to_20": 0.472,
+  "jump_ratios": [
+   1.062,
+   1.118,
+   1.053,
+   1.625,
+   1.908,
+   1.323,
+   1.634
+  ]
  },
  "caveats": [
   "The tower consists of abstract central C2 extensions. It is not the level tower of a self-similar automaton.",
@@ -522,5 +565,37 @@
   "levels_14_to_17": "abstract central C2 extensions only. Orders and class counts are exact by GAP Extension and ConjugacyClasses, but no automaton realises these level groups",
   "mapping_searches": "exact CE at m=5, 8 and 10 stalled at the champion lift with cost 0.5144. Rate-invariant CE with a factor-2 band stalled at the same lift with cost 0.3391",
   "base_automaton": "the m=4 projected champion automaton is validated as a self-similar group to level 25 in champion_m4.json (levels ns, orders, classes)"
+ },
+ "extended_tower": {
+  "levels": [
+   18,
+   19,
+   20
+  ],
+  "orders": [
+   16384,
+   32768,
+   65536
+  ],
+  "classes": [
+   124,
+   164,
+   268
+  ],
+  "split_sets": [
+   58,
+   39,
+   103
+  ],
+  "derived_orders": [
+   1024,
+   2048,
+   4096
+  ],
+  "abelian_invariants": [
+   2,
+   8
+  ],
+  "note": "greedy min-split policy to level 20; alpha stable at 0.67 to 0.70 over 17-20; class rate 0.472 per level over 17-20; the tower is exponential in conjugacy class growth"
  }
 }
