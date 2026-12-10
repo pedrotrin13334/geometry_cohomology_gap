@@ -2520,6 +2520,42 @@ at all three sizes.  The m=4 projected champion remains the best
 realised automaton candidate, with 32, 40, 40, 56, 56 at levels 13 to
 17.
 
+Open-chain template.  The cyclic wrap of the bitwise template was
+replaced by an open chain, so the top bit has no neighbour and the old
+top coefficient a[x][m-1] becomes the coupling from the new bit into
+the old top.  This is the structural fix for the passive new columns.
+The cloud reference search over levels 13 to 15 was run at m=4, 5, 8
+and 10.  Every run returned the champion lift at cost 0.0256 in every
+generation.  The only machine found below the seed had classes flat at
+40 with orders 1024, 1024, 1024, which is a finite plateau; a guard
+requiring the order to at least double over the two steps rejects it.
+The coupling does not unlock the levels: a single flip of a[x][m-1] or
+of b[x][m] leaves levels 13 to 15 unchanged because a[x][2] = 0 blocks
+the chain from bit 3 into the core, while flipping a[x][2] alone
+destroys the tower and returns no level data.  The new knob is gated
+by the core's top coupling, and the cross-entropy cannot cross the
+barrier.
+
+Full table space.  The full 16-state table space was tested in two
+ways.  The exhaustive one-entry sweep changes every single transition
+and every single output permutation of the champion table, 496
+neighbours, screens them at level 10 and evaluates the survivors at
+levels 13 to 15.  Of the 496, 272 survive the screen and 266 are valid
+at the cloud levels.  The best cost is 0.0256, the champion's own
+cost, tied by many neighbours.  No one-entry change improves the cloud
+action.  A prefilted cross-entropy over the full tables produced no
+valid mutant in a small run, because random table mutations blow up
+before the cloud levels.  The unfiltered batches are intractable
+because the automaton_action wrapper sends order-cap hits to GAP.
+
+Affine template.  The affine F_2^m template allows an arbitrary
+matrix L_x, an arbitrary translation t_x and one output form per
+state, and contains the champion exactly.  The cloud-reference
+cross-entropy was run at m=4 (45 bits), m=5 (66 bits) and m=8 (153
+bits).  At m=4 and m=5 every generation returned the champion at cost
+0.0256.  At m=8 every generation had no valid machine.  The affine
+couplings do not reach the cloud band either.
+
 The economical candidate passes the long window at levels 14 to 19
 with strict growth, but its relative slope there is +0.067, so it does
 not beat the tower.

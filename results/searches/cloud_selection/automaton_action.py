@@ -448,11 +448,15 @@ def analyze_scan(path, top=20, min_levels=4):
 
 def evaluate_automata(autos, nmax, kcap=5000, sizecap=10 ** 11,
                       chunk=40, timeout=240, verbose=False, use_c=True,
-                      threads=0, order_cap=100000, budget=1 << 30):
+                      threads=0, order_cap=100000, budget=1 << 30,
+                      ngens=None):
     """Exact sequences for a list of automata, level by level.
 
     The C core handles groups below the order cap.  Larger groups are
-    handed to parallel GAP shards.
+    handed to parallel GAP shards.  With ngens set, only the first
+    ngens states generate the group and the rest are sections.  The
+    default uses all states, which is the convention of the exhaustive
+    scans.
     """
     res = [dict(ns=[], orders=[], classes=[]) for _ in autos]
     alive = list(range(len(autos)))
@@ -474,7 +478,7 @@ def evaluate_automata(autos, nmax, kcap=5000, sizecap=10 ** 11,
                 part = alive[start:start + chunk]
                 tables = [(autos[i].trans, autos[i].out) for i in part]
                 cres = core.evaluate_level_batch(q, d, tables, n, cap,
-                                                 kcap, threads)
+                                                 kcap, threads, ngens)
                 for i, (order, classes, status) in zip(part, cres):
                     if status == 0:
                         results[i] = (order, classes)
@@ -485,8 +489,12 @@ def evaluate_automata(autos, nmax, kcap=5000, sizecap=10 ** 11,
         else:
             fallback = list(alive)
         if fallback:
-            items = [("%d_%d" % (i, n), autos[i].level_perms(n))
-                     for i in fallback]
+            items = []
+            for i in fallback:
+                perms = autos[i].level_perms(n)
+                if ngens is not None:
+                    perms = perms[:ngens]
+                items.append(("%d_%d" % (i, n), perms))
             got = automata.gap_batch_parallel(items, shards=threads,
                                               timeout=timeout,
                                               verbose=False)

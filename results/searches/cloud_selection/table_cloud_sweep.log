@@ -1,0 +1,19 @@
+variants 496
+survivors at level 10 272
+level 13: alive 270
+level 14: alive 266
+level 15: alive 266
+valid variants 266
+cost 0.0256 ('trans', 0, 0, 6) ks13-15 [32, 40, 40] orders13-15 [512, 1024, 1024]
+cost 0.0256 ('trans', 0, 1, 6) ks13-15 [32, 40, 40] orders13-15 [512, 1024, 1024]
+cost 0.0256 ('trans', 1, 0, 7) ks13-15 [32, 40, 40] orders13-15 [512, 1024, 1024]
+cost 0.0256 ('trans', 1, 1, 7) ks13-15 [32, 40, 40] orders13-15 [512, 1024, 1024]
+cost 0.0256 ('trans', 2, 0, 5) ks13-15 [32, 40, 40] orders13-15 [512, 1024, 1024]
+cost 0.0256 ('trans', 2, 1, 5) ks13-15 [32, 40, 40] orders13-15 [512, 1024, 1024]
+cost 0.0256 ('trans', 3, 0, 4) ks13-15 [32, 40, 40] orders13-15 [512, 1024, 1024]
+cost 0.0256 ('trans', 3, 1, 4) ks13-15 [32, 40, 40] orders13-15 [512, 1024, 1024]
+cost 0.0256 ('trans', 4, 0, 0) ks13-15 [32, 40, 40] orders13-15 [512, 1024, 1024]
+cost 0.0256 ('trans', 4, 0, 1) ks13-15 [32, 40, 40] orders13-15 [512, 1024, 1024]
+cost 0.0256 ('trans', 4, 0, 2) ks13-15 [32, 40, 40] orders13-15 [512, 1024, 1024]
+cost 0.0256 ('trans', 4, 0, 3) ks13-15 [32, 40, 40] orders13-15 [512, 1024, 1024]
+wrote table_cloud_sweep.json

@@ -1,0 +1,14 @@
+seed cost 0.0256 ks [32, 40, 40] orders [512, 1024, 1024]
+gen 0: no valid machine
+gen 1: no valid machine
+gen 2: no valid machine
+gen 3: no valid machine
+gen 4: no valid machine
+gen 5: no valid machine
+gen 6: no valid machine
+gen 7: no valid machine
+gen 8: no valid machine
+gen 9: no valid machine
+gen 10: no valid machine
+gen 11: no valid machine
+wrote affine_cloud_best.json cost 0.0256

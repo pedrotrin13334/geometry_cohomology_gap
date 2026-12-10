@@ -1,0 +1,22 @@
+seed cost 0.0256 ks [32, 40, 40] orders [512, 1024, 1024]
+gen 0: best cost 0.0256 ks [32, 40, 40] orders [512, 1024, 1024]
+gen 1: no valid machine
+gen 2: best cost 0.0256 ks [32, 40, 40] orders [512, 1024, 1024]
+gen 3: best cost 0.0256 ks [32, 40, 40] orders [512, 1024, 1024]
+gen 4: no valid machine
+gen 5: no valid machine
+gen 6: best cost 0.0256 ks [32, 40, 40] orders [512, 1024, 1024]
+gen 7: no valid machine
+gen 8: best cost 0.0256 ks [32, 40, 40] orders [512, 1024, 1024]
+gen 9: no valid machine
+gen 10: best cost 0.0256 ks [32, 40, 40] orders [512, 1024, 1024]
+gen 11: best cost 0.0256 ks [32, 40, 40] orders [512, 1024, 1024]
+gen 12: best cost 0.0256 ks [32, 40, 40] orders [512, 1024, 1024]
+gen 13: best cost 0.0256 ks [32, 40, 40] orders [512, 1024, 1024]
+gen 14: no valid machine
+gen 15: best cost 0.0256 ks [32, 40, 40] orders [512, 1024, 1024]
+gen 16: best cost 0.0256 ks [32, 40, 40] orders [512, 1024, 1024]
+gen 17: no valid machine
+gen 18: best cost 0.0256 ks [32, 40, 40] orders [512, 1024, 1024]
+gen 19: best cost 0.0256 ks [32, 40, 40] orders [512, 1024, 1024]
+wrote affine_cloud_best.json cost 0.0256

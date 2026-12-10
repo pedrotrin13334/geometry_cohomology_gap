@@ -1,0 +1,4 @@
+seed cost 0.0256 ks [2, 4, 4, 5, 5, 11, 11, 13, 13, 28, 28, 32, 32, 40, 40] orders [2, 4, 4, 8, 8, 32, 32, 64, 64, 256, 256, 512, 512, 1024, 1024]
+gen 0: no valid machine
+gen 1: no valid machine
+wrote table_cloud_best.json cost 0.0256

@@ -342,6 +342,27 @@ the three-level growth certificate.
   At m = 5, 8 and 10 it returned the seed at cost 0.3391 in every
   generation.  Even allowing bounded-factor changes of the level data,
   no machine near the champion lift matches the cloud's growth class.
+- The open-chain nested template removes the cyclic wrap, so the old
+  top coefficient a[x][m-1] becomes the coupling from the new bit into
+  the old top.  The cloud-reference search over levels 13 to 15 ran at
+  m = 4, 5, 8 and 10 and returned the champion lift at cost 0.0256 in
+  every generation.  The only machine below the seed was a finite
+  plateau with classes flat at 40 and orders 1024, 1024, 1024, rejected
+  by a doubled-order guard.  The coupling is gated by a[x][2] = 0 in
+  the core: single flips of the new column leave levels 13 to 15
+  unchanged, and flipping a[x][2] alone destroys the tower.
+- The full 16-state table space was tested by an exhaustive one-entry
+  sweep: 496 single transition or output changes, 272 survive the
+  level-10 screen and 266 are valid at the cloud levels.  The best
+  cost is 0.0256, the champion's own, so no single table entry
+  improves.  A prefilted table cross-entropy produced no valid mutant
+  in a small run, since random table mutations blow up early.
+- The affine F_2^m template, with arbitrary L_x and one output form
+  per state, contains the champion exactly.  The cloud-reference
+  search at m = 4 (45 bits) and m = 5 (66 bits) returned the champion
+  at 0.0256 in every generation, and at m = 8 (153 bits) every
+  generation had no valid machine.  The affine couplings do not reach
+  the cloud band.
 - Cloud-extension champion candidate.  `champion_cloud_extension.json`
   records the winner of the cloud lifting on the mutated m=4 champion
   with its construction script `cloud_tower_g13_record.g` and log.
