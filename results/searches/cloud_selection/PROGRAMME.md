@@ -2,8 +2,9 @@
 
 This directory contains the runnable pipeline that combines the exact
 Nottingham tower, the cloud/arrangement geometry, continuous
-optimization, the variational layer, the extrapolation, and the
-weighted self-similar family.
+optimization, the variational layer, the extrapolation, the weighted
+self-similar family, the self-similar automaton space, the
+tower-relative action, and the large-state template search.
 
 ## Layers
 
@@ -20,6 +21,12 @@ weighted self-similar family.
 5. Outer well-posed layer: the weighted filtration family, where every
    parameter point is a self-similar filtration and the objective is the
    polynomial exponent c(theta).
+6. Automaton layer: the space of d-state Mealy automata over q letters,
+   where every atom is an actual self-similar group. The exact level
+   class numbers, the tower-relative action, the gauge transformations,
+   and the continuous relaxation with exact snapping live here. A
+   low-dimensional bitwise template carries the large-state machines,
+   and the search objective is the slope rho of log(k_n / k_n^ref).
 
 ## Stage commands
 
@@ -68,6 +75,36 @@ Lookahead and dynamic program:
     gap -q -b true_n11_lookahead.g
     shard_n12_s8_*.g, shard_n12_s32_*.g         # parallel N12 sweeps
 
+Self-similar automaton family and action:
+
+    python3 -I automata.py selftest
+    python3 -I automata_c.py selftest          # builds and checks automata_core.so
+    python3 -I automata.py scan 2 3 8 scan_binary_d3.csv 2000 10000000000 1000000 8
+    python3 -I automata.py scan 3 2 6 scan_ternary_d2.csv 2000 10000000000 1000000 8
+    python3 -I automaton_action.py tower
+    python3 -I automaton_action.py analyze scan_ternary_d2.csv
+    python3 -I automaton_action.py invariance q2d2t0101o0110
+    python3 -I automaton_action.py match scan_ternary_d2.csv 6
+    python3 -I automaton_action.py search 3 2 6 24 6 scan_ternary_d2.csv search_ternary_seeded.json
+
+The scan is the fast path: the C core evaluates every group below the
+order cap (100000 by default) and the remaining large groups are spread
+over parallel GAP shards.  Rows are appended and flushed per chunk and
+per shard, so the CSV is readable while the scan runs.  The GAP chunks
+are small (8 atoms) so one slow atom cannot block a large batch.
+
+Large-state template search:
+
+    python3 -I large_search.py 6 2 10 16 8 4 /tmp/large_m6.json
+    python3 -I large_search.py 8 2 10 16 8 4 /tmp/large_m8.json
+
+The template is the bitwise cellular family of `large_search.py`: d =
+2^m states, k generators, 5m binary parameters, sections
+s_j' = s_j XOR (a[x][j] AND s_{j+1}) XOR b[x][j], and output swap iff
+the parity of (s AND omask) is one.  Every parameter point is an actual
+d-state self-similar group.  The action is the tower-relative rho with
+the three-level growth certificate.
+
 ## Data files
 
 - `true_quotients.csv`: levels 6 to 12, class numbers, spectra, minima,
@@ -76,6 +113,16 @@ Lookahead and dynamic program:
   the arrangements (constraint vectors per class).
 - `n11_natural.txt`: the exact natural split set at N11 (26 of 218).
 - `extrapolation.csv`, `weighted_family.csv`: forecast and family scans.
+- `scan_binary_d2_fast.csv`, `scan_binary_d3_fast.csv`: exact level
+  orders and class numbers from the accelerated scans.
+- `scan_ternary_d2.csv`, `scan_ternary_d2_partial.csv`: the ternary
+  scan and its preserved partial state.
+- `large_search_m6.json`: the d=64 template cross-entropy history and
+  best parameter point.
+- `template_ce_validation_m2.txt`: the exhaustive m=2 ground truth and
+  the cross-entropy comparison.
+- `search_binary_d4.json`: relaxed search history and best atom.
+- `binary_two_state_ext.log`: the extended binary two-state sequence.
 
 ## Current status
 
@@ -91,6 +138,33 @@ Lookahead and dynamic program:
   smallest exponent, 2.073; the proper subgroups are worse.
 - The local exponential extrapolation is backtested to about 10 percent
   over one to three steps.
+- The automaton engine reproduces the Grigorchuk spectrum exactly at all
+  six levels, so the exact class evaluator is validated.
+- State relabeling and alphabet conjugation leave every level class
+  number exactly invariant, verified on the binary two-state atom.
+- The relaxed cross-entropy search finds the exhaustive optimum of the
+  binary two-state family.
+- The tower holdout forecast (fit levels 1 to 9, predict 10 to 12)
+  confirms the exponential law overpredicts and the intermediate law is
+  best at the three-step horizon.
+- The C core reproduces the Grigorchuk spectrum and matches the GAP scan
+  exactly on the binary two-state family, 252 of 252 values.
+- The hybrid scan of binary three-state levels 1 to 5 runs in 179 s
+  against 583 s of accumulated GAP level time, with identical survivors.
+  Lowering the order cap from 1000000 to 100000 cuts the C time at level
+  5 from 37.5 s to 1.67 s.
+- The relaxed search is connected to the C core and uses an elitist
+  archive across generations, so the cross-entropy update cannot regress.
+- The relative action t_n = log(k_n / k_n^ref) is implemented.  The
+  four-state transient has rho = +0.402 and is rejected, and the finite
+  order-16 template point is rejected by the three-level certificate.
+- The d=64 template cross-entropy improves rho from +0.101 to -0.1525
+  with k = [2, 5, 5, 10, 11, 13, 13, 26, 28, 32].  Extended, the order
+  plateaus at 2048 and the certificate fails at levels 14 and 15.
+- The m=2 validation failed: exhaustive enumeration gives the best
+  growing point rho = -0.0914 with k = [1, 2, 4, 5, 10, 11, 11, 13, 26,
+  28], while the cross-entropy found only rho = +0.0145.  The d=64
+  candidate is therefore unvalidated.
 
 ## Caveats
 
@@ -101,3 +175,11 @@ set. The outer weighted family is the layer where the map back to a
 self-similar group is structural. The asymptotic rate requires the
 log/max-plus form and a stationary family; the finite data cannot
 determine it.
+
+The automaton tables are discrete. The continuous automaton layer is a
+relaxation whose atoms are the actual automata, and the action is
+integer-valued at the atoms. Finite-level data can rank candidates but
+cannot certify subexponential growth. The template cross-entropy has
+not yet passed the small-template ground-truth check, so large-state
+results from it remain provisional. The template family itself limits
+what the search can reach.

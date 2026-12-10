@@ -1,84 +1,90 @@
-scan q=3 d=2 levels=1..6 automata=1176
-  gap chunk of 100 (depth 0)
-  100/1176 groups done
-  gap chunk of 100 (depth 0)
-  200/1176 groups done
-  gap chunk of 100 (depth 0)
-  300/1176 groups done
-  gap chunk of 100 (depth 0)
-  400/1176 groups done
-  gap chunk of 100 (depth 0)
-  500/1176 groups done
-  gap chunk of 100 (depth 0)
-  600/1176 groups done
-  gap chunk of 100 (depth 0)
-  700/1176 groups done
-  gap chunk of 100 (depth 0)
-  800/1176 groups done
-  gap chunk of 100 (depth 0)
-  900/1176 groups done
-  gap chunk of 100 (depth 0)
-  1000/1176 groups done
-  gap chunk of 100 (depth 0)
-  1100/1176 groups done
-  gap chunk of 76 (depth 0)
-  1176/1176 groups done
-level 1: 1176 alive, 1176 sizes, 1176 class counts, 12.8s
-  gap chunk of 100 (depth 0)
-  100/1176 groups done
-  gap chunk of 100 (depth 0)
-  200/1176 groups done
-  gap chunk of 100 (depth 0)
-  300/1176 groups done
-  gap chunk of 100 (depth 0)
-  400/1176 groups done
-  gap chunk of 100 (depth 0)
-  500/1176 groups done
-  gap chunk of 100 (depth 0)
-  600/1176 groups done
-  gap chunk of 100 (depth 0)
-  700/1176 groups done
-  gap chunk of 100 (depth 0)
-  800/1176 groups done
-  gap chunk of 100 (depth 0)
-  900/1176 groups done
-  gap chunk of 100 (depth 0)
-  1000/1176 groups done
-  gap chunk of 100 (depth 0)
-  1100/1176 groups done
-  gap chunk of 76 (depth 0)
-  1176/1176 groups done
-level 2: 1176 alive, 1176 sizes, 1176 class counts, 15.7s
-  gap chunk of 100 (depth 0)
-  100/1176 groups done
-  gap chunk of 100 (depth 0)
-  200/1176 groups done
-  gap chunk of 100 (depth 0)
-  300/1176 groups done
-  gap chunk of 100 (depth 0)
-  400/1176 groups done
-  gap chunk of 100 (depth 0)
-  500/1176 groups done
-  gap chunk of 100 (depth 0)
-  600/1176 groups done
-  gap chunk of 100 (depth 0)
-  700/1176 groups done
-  gap chunk of 100 (depth 0)
-  800/1176 groups done
-  gap chunk of 100 (depth 0)
-  900/1176 groups done
-  gap chunk of 100 (depth 0)
-  1000/1176 groups done
-  gap chunk of 100 (depth 0)
-  1100/1176 groups done
-  gap chunk of 76 (depth 0)
-  1176/1176 groups done
-level 3: 1176 alive, 1176 sizes, 1176 class counts, 172.3s
-  gap chunk of 100 (depth 0)
-  100/1176 groups done
-  gap chunk of 100 (depth 0)
-  gap chunk of 50 (depth 1)
-  gap chunk of 50 (depth 1)
-  gap chunk of 25 (depth 2)
-  gap chunk of 12 (depth 3)
-  gap chunk of 13 (depth 3)
+fast scan q=3 d=2 levels=1..6 automata=1176 c_core=True threads=8
+  level 1 chunk 1/19 64 atoms 0.0s fallback-so-far 0
+  level 1 chunk 2/19 64 atoms 0.0s fallback-so-far 0
+  level 1 chunk 3/19 64 atoms 0.0s fallback-so-far 0
+  level 1 chunk 4/19 64 atoms 0.0s fallback-so-far 0
+  level 1 chunk 5/19 64 atoms 0.0s fallback-so-far 0
+  level 1 chunk 6/19 64 atoms 0.0s fallback-so-far 0
+  level 1 chunk 7/19 64 atoms 0.0s fallback-so-far 0
+  level 1 chunk 8/19 64 atoms 0.0s fallback-so-far 0
+  level 1 chunk 9/19 64 atoms 0.0s fallback-so-far 0
+  level 1 chunk 10/19 64 atoms 0.0s fallback-so-far 0
+  level 1 chunk 11/19 64 atoms 0.0s fallback-so-far 0
+  level 1 chunk 12/19 64 atoms 0.0s fallback-so-far 0
+  level 1 chunk 13/19 64 atoms 0.0s fallback-so-far 0
+  level 1 chunk 14/19 64 atoms 0.0s fallback-so-far 0
+  level 1 chunk 15/19 64 atoms 0.0s fallback-so-far 0
+  level 1 chunk 16/19 64 atoms 0.0s fallback-so-far 0
+  level 1 chunk 17/19 64 atoms 0.0s fallback-so-far 0
+  level 1 chunk 18/19 64 atoms 0.0s fallback-so-far 0
+  level 1 chunk 19/19 24 atoms 0.0s fallback-so-far 0
+level 1: 1176 alive, 0.0s total
+  level 2 chunk 1/19 64 atoms 0.0s fallback-so-far 0
+  level 2 chunk 2/19 64 atoms 0.0s fallback-so-far 0
+  level 2 chunk 3/19 64 atoms 0.0s fallback-so-far 0
+  level 2 chunk 4/19 64 atoms 0.0s fallback-so-far 0
+  level 2 chunk 5/19 64 atoms 0.0s fallback-so-far 0
+  level 2 chunk 6/19 64 atoms 0.0s fallback-so-far 0
+  level 2 chunk 7/19 64 atoms 0.0s fallback-so-far 0
+  level 2 chunk 8/19 64 atoms 0.0s fallback-so-far 0
+  level 2 chunk 9/19 64 atoms 0.0s fallback-so-far 0
+  level 2 chunk 10/19 64 atoms 0.0s fallback-so-far 0
+  level 2 chunk 11/19 64 atoms 0.0s fallback-so-far 0
+  level 2 chunk 12/19 64 atoms 0.0s fallback-so-far 0
+  level 2 chunk 13/19 64 atoms 0.0s fallback-so-far 0
+  level 2 chunk 14/19 64 atoms 0.0s fallback-so-far 0
+  level 2 chunk 15/19 64 atoms 0.0s fallback-so-far 0
+  level 2 chunk 16/19 64 atoms 0.0s fallback-so-far 0
+  level 2 chunk 17/19 64 atoms 0.0s fallback-so-far 0
+  level 2 chunk 18/19 64 atoms 0.0s fallback-so-far 0
+  level 2 chunk 19/19 24 atoms 0.0s fallback-so-far 0
+level 2: 1176 alive, 0.0s total
+  level 3 chunk 1/19 64 atoms 0.0s fallback-so-far 0
+  level 3 chunk 2/19 64 atoms 0.0s fallback-so-far 0
+  level 3 chunk 3/19 64 atoms 0.0s fallback-so-far 0
+  level 3 chunk 4/19 64 atoms 0.1s fallback-so-far 0
+  level 3 chunk 5/19 64 atoms 0.2s fallback-so-far 0
+  level 3 chunk 6/19 64 atoms 0.2s fallback-so-far 0
+  level 3 chunk 7/19 64 atoms 0.3s fallback-so-far 0
+  level 3 chunk 8/19 64 atoms 0.6s fallback-so-far 44
+  level 3 chunk 9/19 64 atoms 0.9s fallback-so-far 93
+  level 3 chunk 10/19 64 atoms 1.1s fallback-so-far 98
+  level 3 chunk 11/19 64 atoms 1.2s fallback-so-far 112
+  level 3 chunk 12/19 64 atoms 1.5s fallback-so-far 161
+  level 3 chunk 13/19 64 atoms 1.7s fallback-so-far 196
+  level 3 chunk 14/19 64 atoms 1.8s fallback-so-far 196
+  level 3 chunk 15/19 64 atoms 1.9s fallback-so-far 196
+  level 3 chunk 16/19 64 atoms 2.1s fallback-so-far 233
+  level 3 chunk 17/19 64 atoms 2.3s fallback-so-far 253
+  level 3 chunk 18/19 64 atoms 2.6s fallback-so-far 294
+  level 3 chunk 19/19 24 atoms 2.6s fallback-so-far 294
+  level 3 GAP fallback for 294 atoms, 8 shards
+  level 3 fallback shard done, 37/294
+  level 3 fallback shard done, 73/294
+  level 3 fallback shard done, 110/294
+  level 3 fallback shard done, 147/294
+  level 3 fallback shard done, 184/294
+  level 3 fallback shard done, 220/294
+  level 3 fallback shard done, 257/294
+  level 3 fallback shard done, 294/294
+level 3: 1176 alive, 50.4s total
+  level 4 chunk 1/19 64 atoms 0.0s fallback-so-far 0
+  level 4 chunk 2/19 64 atoms 0.0s fallback-so-far 0
+  level 4 chunk 3/19 64 atoms 0.2s fallback-so-far 20
+  level 4 chunk 4/19 64 atoms 0.8s fallback-so-far 68
+  level 4 chunk 5/19 64 atoms 1.2s fallback-so-far 96
+  level 4 chunk 6/19 64 atoms 1.2s fallback-so-far 96
+  level 4 chunk 7/19 64 atoms 1.7s fallback-so-far 132
+  level 4 chunk 8/19 64 atoms 2.4s fallback-so-far 184
+  level 4 chunk 9/19 64 atoms 3.0s fallback-so-far 238
+  level 4 chunk 10/19 64 atoms 3.6s fallback-so-far 280
+  level 4 chunk 11/19 64 atoms 3.9s fallback-so-far 300
+  level 4 chunk 12/19 64 atoms 4.6s fallback-so-far 354
+  level 4 chunk 13/19 64 atoms 5.2s fallback-so-far 404
+  level 4 chunk 14/19 64 atoms 5.6s fallback-so-far 432
+  level 4 chunk 15/19 64 atoms 6.0s fallback-so-far 463
+  level 4 chunk 16/19 64 atoms 6.8s fallback-so-far 515
+  level 4 chunk 17/19 64 atoms 7.1s fallback-so-far 537
+  level 4 chunk 18/19 64 atoms 7.6s fallback-so-far 582
+  level 4 chunk 19/19 24 atoms 7.6s fallback-so-far 582
+  level 4 GAP fallback for 582 atoms, 8 shards

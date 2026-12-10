@@ -1,0 +1,5 @@
+search q=2 d=4 nmax=5 samples=24 generations=6
+initialization: uniform
+gen 0: 16 growing, best rate 0.5075 q2d4t22103333o10101001
+gen 1: 14 growing, best rate 1.0836 q2d4t20300230o01010110
+gen 2: 20 growing, best rate 0.5291 q2d4t21202133o01100110

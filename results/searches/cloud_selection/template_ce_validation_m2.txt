@@ -1,0 +1,42 @@
+EXHAUSTIVE m=2: growing=534 of 1024
+  rho=-0.0914 orders=[1, 2, 4, 8, 16, 32, 32, 64, 128, 256] k=[1, 2, 4, 5, 10, 11, 11, 13, 26, 28]
+  rho=-0.0914 orders=[1, 2, 4, 8, 16, 32, 32, 64, 128, 256] k=[1, 2, 4, 5, 10, 11, 11, 13, 26, 28]
+  rho=-0.0914 orders=[1, 2, 4, 8, 16, 32, 32, 64, 128, 256] k=[1, 2, 4, 5, 10, 11, 11, 13, 26, 28]
+  rho=-0.0914 orders=[1, 2, 4, 8, 16, 32, 32, 64, 128, 256] k=[1, 2, 4, 5, 10, 11, 11, 13, 26, 28]
+  rho=-0.0914 orders=[1, 2, 4, 8, 16, 32, 32, 64, 128, 256] k=[1, 2, 4, 5, 10, 11, 11, 13, 26, 28]
+
+CROSS-ENTROPY on the same template
+large search m=2 d=4 k=2 nmax=10 samples=16 generations=12
+gen 0: 6 growing, gen best rho  0.1348, global best rho  0.1348 k=[2, 4, 5, 11, 28, 46]
+gen 1: 13 growing, gen best rho  0.0145, global best rho  0.0145 k=[2, 5, 11, 13, 28, 32, 40, 56, 128, 160]
+gen 2: 10 growing, gen best rho  0.0145, global best rho  0.0145 k=[2, 5, 11, 13, 28, 32, 40, 56, 128, 160]
+gen 3: 9 growing, gen best rho  0.0145, global best rho  0.0145 k=[2, 5, 11, 13, 28, 32, 40, 56, 128, 160]
+gen 4: 10 growing, gen best rho  0.0145, global best rho  0.0145 k=[2, 5, 11, 13, 28, 32, 40, 56, 128, 160]
+gen 5: 10 growing, gen best rho  0.0145, global best rho  0.0145 k=[2, 5, 11, 13, 28, 32, 40, 56, 128, 160]
+gen 6: 7 growing, gen best rho  0.0145, global best rho  0.0145 k=[2, 5, 11, 13, 28, 32, 40, 56, 128, 160]
+gen 7: 13 growing, gen best rho  0.0145, global best rho  0.0145 k=[2, 5, 11, 13, 28, 32, 40, 56, 128, 160]
+gen 8: 11 growing, gen best rho  0.0145, global best rho  0.0145 k=[2, 5, 11, 13, 28, 32, 40, 56, 128, 160]
+gen 9: 10 growing, gen best rho  0.1395, global best rho  0.0145 k=[2, 5, 11, 13, 28, 32, 40, 56, 128, 160]
+gen 10: 10 growing, gen best rho  0.1411, global best rho  0.0145 k=[2, 5, 11, 13, 28, 32, 40, 56, 128, 160]
+gen 11: 11 growing, gen best rho  0.0145, global best rho  0.0145 k=[2, 5, 11, 13, 28, 32, 40, 56, 128, 160]
+
+best rho  0.0145
+template k=[2, 5, 11, 13, 28, 32, 40, 56, 128, 160]
+  rate_n=0.5075 rate_exp=0.4471 rate_inf=0.5551 power_exp=1.837 subexp_d=0.52
+  relative rho=0.0145 (log k_n / k_n^ref slope), last increment -0.1220
+  AIC best M, BIC best M, growing order True
+     model      RSS      AIC      BIC
+         E   0.6110   -23.95   -23.35
+         P   0.7781   -21.53   -20.93
+         M   0.2838   -29.62   -28.71
+         S   0.3201   -28.42   -27.51 d=0.52
+         I   0.4080   -25.99   -25.08 d=1.48
+params {"a": [[0, 1], [0, 1]], "b": [[1, 0], [1, 1]], "omask": [1, 1]}
+
+comparison:
+  exhaustive best rho -0.0914
+  CE best rho 0.0145
+  exhaustive k [1, 2, 4, 5, 10, 11, 11, 13, 26, 28]
+  CE k         [2, 5, 11, 13, 28, 32, 40, 56, 128, 160]
+
+[exited with code 0]

@@ -1943,3 +1943,120 @@ growth. The next candidate class would need a finitely generated tower
 whose level quotient has a large unipotent action and a cocycle that
 makes almost every nontrivial fibre transitive. No such construction is
 known at present.
+
+## Checkpoint: automaton space, C core, relative action, template search
+
+Date: 2026-12-09.
+
+### Automaton family and C core
+
+Every d-state Mealy automaton over q letters is now an executable
+self-similar group.  `automata.py` builds the tables, the level
+permutations, the canonical state relabeling, the GAP path and the
+accelerated scan.  `automata_core.c` with the ctypes wrapper
+`automata_c.py` computes the level permutations, closes the group with
+a hash set, counts conjugacy classes with an early abort at the class
+cap, runs the automata with OpenMP, and stops the closure at an order
+cap.  A generator/section split was added: only the first `ngens`
+states generate the group and the remaining states are sections, so a
+large structured machine can have a small effective rank.
+
+Validation, exact:
+- The package Grigorchuk spectrum at all six levels: orders 2, 8, 128,
+  4096, 2^22, 2^42 and class numbers 2, 5, 20, 61, 619, 61216.
+- The odometer gives k_n = q^n for q = 2 and q = 3.
+- The binary two-state family matches the GAP scan on all 252 values.
+
+Measured speed:
+- Binary two-state family, levels 1 to 7: 0.1 s against 7.2 s GAP.
+- Binary three-state level 4: 0.58 s against 29.1 s.
+- Hybrid binary three-state levels 1 to 5: 179 s against 583 s of
+  accumulated GAP level time, with identical survivors 996, 996, 996,
+  996, 964.
+- Order cap: at binary level 5, cap 100000 gives 1.67 s and cap
+  1000000 gives 37.5 s, with the same 756 exact and 240 fallback.
+  At ternary level 3, cap 100000 gives 2.43 s and cap 1000000 gives
+  22.95 s, with 294 and 288 fallback.
+- Structured large machines: 1000 states evaluate in 6 ms and 10000
+  states in 28 ms.  The general binary 1000-state family has about
+  10^6300 members, so blind table search at that size is impossible.
+
+The fast scan writes rows incrementally.  Every chunk of C results and
+every completed GAP shard appends and flushes its rows, and progress
+is printed, so the CSV is readable while the scan runs.
+
+### Relative action and gauge
+
+The tower path is the reference.  The relative action is
+t_n = log(k_n / k_n^ref), with rho the fitted slope.  The tower has
+rho = 0; negative rho means beating the tower profile.
+
+- Holdout forecast: fit levels 1 to 9 and predict 10 to 12.  The
+  exponential law overpredicts by up to 124 percent at level 12.  The
+  subexponential and intermediate laws forecast within 4 to 24 percent,
+  and the intermediate law is best at the three-step horizon with 3.8
+  percent error.
+- The four-state atom from the relaxed search has
+  k = [2, 4, 8, 10, 16, 64, 848] at levels 1 to 7 and rho = +0.402.
+  Its five-level advantage was a transient.
+- The finite-group trap appeared immediately: a template point with
+  order 16 has bounded classes and a negative raw slope.  The growth
+  certificate now requires strict order growth across the last three
+  observed levels.
+- Gauge: state relabeling and alphabet conjugation leave every level
+  class number exactly unchanged, verified at levels 1 to 3 on the
+  binary two-state atom.  These are flat directions.  Descent is
+  transverse.
+
+### Template cross-entropy and its validation failure
+
+`large_search.py` implements a bitwise cellular template with d = 2^m
+states, k generators, sections
+
+    s_j' = s_j XOR (a[x][j] AND s_{j+1}) XOR b[x][j],
+
+and output swap iff the parity of (s AND omask) is one.  The parameters
+are 5m bits, so every point is an actual d-state self-similar group.
+The cross-entropy method keeps Bernoulli distributions with an elitist
+archive and a blended update.
+
+- d = 64 pilot, 16 samples and 8 generations: rho improved from
+  +0.101 to -0.1525, with k = [2, 5, 5, 10, 11, 13, 13, 26, 28, 32].
+  Extended, the orders grow to 2048 and the classes to 56 at level 15,
+  with relative rho -0.158.  The order plateaus at levels 14 and 15, so
+  the three-level certificate fails, and level 16 exceeds the uint16
+  degree limit.
+- Validation on the m = 2 template, d = 4 and 1024 parameter points.
+  Exhaustive enumeration gives 534 growing points; the best has
+  rho = -0.0914 with k = [1, 2, 4, 5, 10, 11, 11, 13, 26, 28].  The
+  cross-entropy with 16 samples and 12 generations found only
+  rho = +0.0145 with the binary two-state sequence.
+
+The cross-entropy does not find the exhaustive ground truth at m = 2.
+The d = 64 candidate is therefore not validated and must be treated as
+a lucky sample until the search passes the small-template check.  The
+validation protocol is now part of the workflow: any new search is
+first checked against an exhaustively enumerable template.
+
+### Scans and status
+
+- Binary two-state and three-state fast scans are validated.  The
+  three-state levels 1 to 5 data are in `scan_binary_d3_fast.csv`.
+- The ternary two-state scan is partial.  Levels 1 to 3 are complete.
+  Level 4 has 594 C rows and 582 GAP fallback atoms pending.  The
+  fallback completed no shard in more than twenty minutes because
+  chunks of 50 atoms with a 180 s timeout let one slow atom block the
+  chunk and trigger repeated bisection.  The fix is a smaller chunk,
+  now set to 8, or a work queue.  The partial data are preserved in
+  `scan_ternary_d2_partial.csv` with 4123 rows.
+- The tower-seeded ternary search is waiting for the completed scan.
+
+### Open items
+
+1. Restart the ternary scan with the smaller fallback chunk.
+2. Make the template cross-entropy pass the m = 2 and m = 3 exhaustive
+   validations before trusting any large-state result.
+3. Rerun the d = 64 and d = 256 template searches, then extend the
+   candidates with the growth certificate.
+4. The certification caveat remains: finite-level data can rank
+   candidates but cannot prove subexponentiality.

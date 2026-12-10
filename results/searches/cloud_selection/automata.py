@@ -28,6 +28,10 @@ import sys
 import tempfile
 import time
 
+HERE = os.path.dirname(os.path.abspath(__file__))
+if HERE not in sys.path:
+    sys.path.insert(0, HERE)
+
 GAP = "gap"
 
 
@@ -279,6 +283,47 @@ def gap_batch(items, want_classes=True, chunk=100, timeout=180,
     return out
 
 
+def gap_batch_parallel(items, shards=8, timeout=180, chunk=8,
+                       on_part=None, verbose=False):
+    """Run gap_batch on independent shards in parallel.
+
+    on_part(part, got) is called as each shard finishes, so partial
+    results can be written while the fallback is still running.
+    """
+    if not items:
+        return {}
+    # GAP startup dominates tiny fallback sets, so only shard when the
+    # workload is large enough to amortize it.
+    shards = max(1, min(int(shards), len(items) // 16))
+    if shards == 1:
+        got = gap_batch(items, True, chunk, timeout, verbose)
+        if on_part is not None:
+            on_part(items, got)
+        return got
+    from concurrent.futures import ThreadPoolExecutor, as_completed
+    parts = [items[i::shards] for i in range(shards)]
+    out = {}
+    with ThreadPoolExecutor(max_workers=shards) as ex:
+        futures = {ex.submit(gap_batch, part, True, chunk, timeout, False):
+                   part for part in parts}
+        for fut in as_completed(futures):
+            got = fut.result()
+            out.update(got)
+            if on_part is not None:
+                on_part(futures[fut], got)
+    return out
+
+
+def _try_core():
+    try:
+        import automata_c
+        automata_c.load()
+        return automata_c
+    except Exception as exc:
+        print("C core unavailable (%s), using GAP only" % exc, file=sys.stderr)
+        return None
+
+
 # ----------------------------------------------------------------------
 # Scan
 # ----------------------------------------------------------------------
@@ -356,6 +401,117 @@ def scan(q, d, nmax, out_path, kcap=2000, sizecap=10 ** 10,
     return rows, wall
 
 
+def scan_fast(q, d, nmax, out_path, kcap=2000, sizecap=10 ** 10,
+              sample=None, seed=0, chunk=64, timeout=180, verbose=True,
+              use_c=True, threads=0, order_cap=100000, budget=1 << 30):
+    """C-accelerated scan with partial results.
+
+    Small and moderate groups are evaluated by the C core.  Groups whose
+    order exceeds the cap are handed to parallel GAP shards.  Rows are
+    appended to out_path and flushed as chunks and shards finish, so the
+    file is usable while the scan is still running.
+    """
+    started = time.time()
+    core = _try_core() if use_c else None
+    if threads is None or threads <= 0:
+        threads = os.cpu_count() or 1
+    automata_list = list(enumerate_canonical(q, d))
+    if sample is not None:
+        rng = random.Random(seed)
+        if sample < len(automata_list):
+            automata_list = rng.sample(automata_list, sample)
+    if verbose:
+        print("fast scan q=%d d=%d levels=1..%d automata=%d c_core=%s "
+              "threads=%d" % (q, d, nmax, len(automata_list),
+                              core is not None, threads), flush=True)
+    alive = list(range(len(automata_list)))
+    fh = open(out_path, "w")
+    fh.write("q,d,idx,signature,n,order,classes\n")
+    fh.flush()
+
+    def row(i, n, order, classes):
+        fh.write("%d,%d,%d,%s,%d,%s,%s\n" % (
+            q, d, i, automata_list[i].signature(), n,
+            "" if order is None else str(order),
+            "" if classes is None else str(classes)))
+
+    for n in range(1, nmax + 1):
+        t_level = time.time()
+        results = {}
+        fallback = []
+        if core is not None:
+            deg = q ** n
+            cap = core.max_order_for(deg, threads=threads,
+                                     total_budget=budget,
+                                     order_cap=order_cap)
+            nchunks = (len(alive) + chunk - 1) // chunk
+            for ci in range(nchunks):
+                part = alive[ci * chunk:(ci + 1) * chunk]
+                tables = [(automata_list[i].trans, automata_list[i].out)
+                          for i in part]
+                cres = core.evaluate_level_batch(q, d, tables, n, cap,
+                                                 kcap, threads)
+                for i, (order, classes, status) in zip(part, cres):
+                    if status == 0:
+                        results[i] = (order, classes)
+                        row(i, n, order, classes)
+                    elif status == -2:
+                        results[i] = (order, kcap + 1)
+                        row(i, n, order, kcap + 1)
+                    else:
+                        fallback.append(i)
+                fh.flush()
+                if verbose:
+                    print("  level %d chunk %d/%d %d atoms %.1fs "
+                          "fallback-so-far %d"
+                          % (n, ci + 1, nchunks, len(part),
+                             time.time() - t_level, len(fallback)),
+                          flush=True)
+        else:
+            fallback = list(alive)
+
+        if fallback:
+            if verbose:
+                print("  level %d GAP fallback for %d atoms, %d shards"
+                      % (n, len(fallback), threads), flush=True)
+            items = [(str(i), automata_list[i].level_perms(n))
+                     for i in fallback]
+            fb_index = {str(i): i for i in fallback}
+
+            def on_part(part, got):
+                for label, value in got.items():
+                    i = fb_index[label]
+                    results[i] = value
+                    row(i, n, value[0], value[1])
+                fh.flush()
+                if verbose:
+                    fin = sum(1 for j in fallback if j in results)
+                    print("  level %d fallback shard done, %d/%d"
+                          % (n, fin, len(fallback)), flush=True)
+
+            gap_batch_parallel(items, shards=threads, timeout=timeout,
+                               on_part=on_part, verbose=False)
+
+        nxt = []
+        for i in alive:
+            order, classes = results.get(i, (None, None))
+            if (order is None or classes is None or classes > kcap
+                    or order > sizecap):
+                continue
+            nxt.append(i)
+        alive = nxt
+        if verbose:
+            print("level %d: %d alive, %.1fs total"
+                  % (n, len(alive), time.time() - t_level), flush=True)
+        if not alive:
+            break
+    fh.close()
+    wall = time.time() - started
+    if verbose:
+        print("wrote %s (%.1fs)" % (out_path, wall), flush=True)
+    return wall
+
+
 # ----------------------------------------------------------------------
 # Self test
 # ----------------------------------------------------------------------
@@ -425,7 +581,9 @@ def main(argv):
         kcap = int(argv[6]) if len(argv) > 6 else 2000
         sizecap = int(argv[7]) if len(argv) > 7 else 10 ** 10
         sample = int(argv[8]) if len(argv) > 8 else None
-        scan(q, d, nmax, out, kcap=kcap, sizecap=sizecap, sample=sample)
+        threads = int(argv[9]) if len(argv) > 9 else 0
+        scan_fast(q, d, nmax, out, kcap=kcap, sizecap=sizecap,
+                  sample=sample, threads=threads)
         return 0
     print("unknown command", cmd)
     return 1

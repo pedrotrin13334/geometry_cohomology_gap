@@ -145,6 +145,40 @@ def fit_models(ns, ks):
     return out
 
 
+def reference_k(n):
+    """The natural tower class number at level n.
+
+    Levels 1 to 12 are exact.  Beyond them the late-window exponential
+    fit is used as the reference extension.
+    """
+    if 1 <= n <= len(TOWER_KS):
+        return float(TOWER_KS[n - 1])
+    ns = np.array(TOWER_NS[5:], float)
+    ks = np.log(np.array(TOWER_KS[5:], float))
+    slope, intercept = np.polyfit(ns, ks, 1)
+    return float(np.exp(intercept + slope * n))
+
+
+def relative_action(ns, ks, orders=None):
+    """Action of a sequence relative to the tower reference path.
+
+    t_n = log k_n - log k_n^ref.  A negative fitted slope rho means the
+    candidate beats the tower profile asymptotically.  The tower itself
+    has t_n = 0 identically.  Subtracting the reference removes the
+    common transient shape from the comparison.
+    """
+    act = sequence_action(ns, ks, orders)
+    if act is None:
+        return None
+    t = [math.log(k) - math.log(reference_k(n)) for n, k in zip(ns, ks)]
+    rho = (float(np.polyfit(np.asarray(ns, float), np.asarray(t, float), 1)[0])
+           if len(ns) >= 2 else None)
+    act["rel_t"] = t
+    act["rel_rate"] = rho
+    act["rel_increment"] = (t[-1] - t[-2]) if len(t) >= 2 else None
+    return act
+
+
 def sequence_action(ns, ks, orders=None):
     """The action of one exact sequence and its growth-law diagnostics."""
     ns = list(ns)
@@ -157,6 +191,10 @@ def sequence_action(ns, ks, orders=None):
     growing = True
     if orders is not None and len(orders) >= 2:
         growing = orders[-1] > orders[-2]
+        if len(orders) >= 3:
+            # A finite group can grow and then stabilize, so require
+            # strict growth across the last three observed levels.
+            growing = growing and orders[-2] > orders[-3]
     # finite-size scaling of the rate, r_n = r_inf + a/n
     rate_inf = None
     if len(ns) >= 4:
@@ -187,6 +225,10 @@ def report_action(act, label=""):
               "none" if act["rate_inf"] is None
               else "%.4f" % act["rate_inf"],
               act["power_exponent"], act["subexp_d"]))
+    if "rel_rate" in act:
+        print("  relative rho=%.4f (log k_n / k_n^ref slope), "
+              "last increment %.4f"
+              % (act["rel_rate"], act["rel_increment"]))
     print("  AIC best %s, BIC best %s, growing order %s" % (
         act["aic_best"], act["bic_best"], act["growing"]))
     print("  %8s %8s %8s %8s" % ("model", "RSS", "AIC", "BIC"))
@@ -330,27 +372,64 @@ def analyze_scan(path, top=20, min_levels=4):
 
 
 def evaluate_automata(autos, nmax, kcap=5000, sizecap=10 ** 11,
-                      chunk=40, timeout=240, verbose=False):
-    """Exact sequences for a list of automata, level by level."""
+                      chunk=40, timeout=240, verbose=False, use_c=True,
+                      threads=0, order_cap=100000, budget=1 << 30):
+    """Exact sequences for a list of automata, level by level.
+
+    The C core handles groups below the order cap.  Larger groups are
+    handed to parallel GAP shards.
+    """
     res = [dict(ns=[], orders=[], classes=[]) for _ in autos]
     alive = list(range(len(autos)))
+    if not autos:
+        return res
+    q, d = autos[0].q, autos[0].d
+    core = automata._try_core() if use_c else None
+    if threads is None or threads <= 0:
+        threads = os.cpu_count() or 1
     for n in range(1, nmax + 1):
-        items = [("%d_%d" % (i, n), autos[i].level_perms(n))
-                 for i in alive]
-        got = automata.gap_batch(items, chunk=chunk, timeout=timeout,
-                                 verbose=verbose)
+        results = {}
+        fallback = []
+        if core is not None:
+            deg = q ** n
+            cap = core.max_order_for(deg, threads=threads,
+                                     total_budget=budget,
+                                     order_cap=order_cap)
+            for start in range(0, len(alive), chunk):
+                part = alive[start:start + chunk]
+                tables = [(autos[i].trans, autos[i].out) for i in part]
+                cres = core.evaluate_level_batch(q, d, tables, n, cap,
+                                                 kcap, threads)
+                for i, (order, classes, status) in zip(part, cres):
+                    if status == 0:
+                        results[i] = (order, classes)
+                    elif status == -2:
+                        results[i] = (order, kcap + 1)
+                    else:
+                        fallback.append(i)
+        else:
+            fallback = list(alive)
+        if fallback:
+            items = [("%d_%d" % (i, n), autos[i].level_perms(n))
+                     for i in fallback]
+            got = automata.gap_batch_parallel(items, shards=threads,
+                                              timeout=timeout,
+                                              verbose=False)
+            for i in fallback:
+                results[i] = got.get("%d_%d" % (i, n), (None, None))
         nxt = []
         for i in alive:
-            order, classes = got.get("%d_%d" % (i, n), (None, None))
+            order, classes = results.get(i, (None, None))
             if order is None or classes is None:
-                continue
-            if order > sizecap or classes > kcap:
                 continue
             res[i]["ns"].append(n)
             res[i]["orders"].append(order)
             res[i]["classes"].append(classes)
-            nxt.append(i)
+            if order <= sizecap and classes <= kcap:
+                nxt.append(i)
         alive = nxt
+        if verbose:
+            print("  level %d: %d alive" % (n, len(alive)), flush=True)
     return res
 
 
@@ -408,26 +487,34 @@ class TableDistribution:
                for s in range(d)]
         return automata.Automaton(q, trans, out)
 
-    def update(self, elites, alpha=0.3, smoothing=1.0):
-        """Cross-entropy update from the elite atoms."""
+    def update(self, elites, smoothing=1.0, blend=0.5):
+        """Cross-entropy update from the elite atoms.
+
+        blend mixes the elite distribution with the previous one, so the
+        search cannot collapse onto a two-sample elite.
+        """
         d, q = self.d, self.q
         m = len(elites)
         if m == 0:
             return
         for s in range(d):
             for x in range(q):
+                old = self.trans[s][x]
                 counts = [0] * d
                 for a in elites:
                     counts[a.trans[s][x]] += 1
-                self.trans[s][x] = [
-                    (counts[j] + smoothing) / (m + smoothing * d)
-                    for j in range(d)]
+                new = [(counts[j] + smoothing) / (m + smoothing * d)
+                       for j in range(d)]
+                self.trans[s][x] = [(1 - blend) * old[j] + blend * new[j]
+                                    for j in range(d)]
+            old = self.out[s]
             counts = [0] * len(self.perms)
             for a in elites:
                 counts[self.perm_index[tuple(a.out[s])]] += 1
-            self.out[s] = [
-                (counts[j] + smoothing) / (m + smoothing * len(self.perms))
-                for j in range(len(self.perms))]
+            new = [(counts[j] + smoothing) / (m + smoothing * len(self.perms))
+                   for j in range(len(self.perms))]
+            self.out[s] = [(1 - blend) * old[j] + blend * new[j]
+                           for j in range(len(self.perms))]
 
 
 def tower_match(path, nmax, ternary_only=False):
@@ -474,31 +561,40 @@ def search(q, d, nmax, samples, generations, scan_path=None,
         source = "seed %s" % seed_sig
     dist = TableDistribution(q, d, seed_automaton=seed_a, alpha=alpha)
     print("search q=%d d=%d nmax=%d samples=%d generations=%d"
-          % (q, d, nmax, samples, generations))
-    print("initialization: %s" % source)
+          % (q, d, nmax, samples, generations), flush=True)
+    print("initialization: %s" % source, flush=True)
     best = None
+    archive = []
     history = []
     for gen in range(generations):
         autos = [dist.sample(rng) for _ in range(samples)]
         res = evaluate_automata(autos, nmax, kcap=kcap, verbose=False)
         scored = []
         for a, r in zip(autos, res):
-            act = sequence_action(r["ns"], r["classes"], r["orders"])
+            act = relative_action(r["ns"], r["classes"], r["orders"])
             if act is None or not act["growing"]:
                 continue
-            scored.append((act["rate_exp"], act, a))
+            key = (act["rel_rate"] if act["rel_rate"] is not None
+                   else act["rate_exp"])
+            scored.append((key, act, a))
         scored.sort(key=lambda t: t[0])
         if scored:
             if best is None or scored[0][0] < best[0]:
                 best = (scored[0][0], scored[0][1], scored[0][2])
-            elite = [a for _, _, a in scored[:max(2, int(elite_frac * len(scored)))]]
-            dist.update(elite, smoothing=1.0)
+            # Elitist archive across generations, so the update cannot
+            # regress to a noisy generation.
+            archive.extend((r, a) for r, _, a in scored)
+            archive.sort(key=lambda t: t[0])
+            archive = archive[:max(4, int(elite_frac * samples))]
+            dist.update([a for _, a in archive], smoothing=1.0, blend=0.5)
             history.append((gen, len(scored), scored[0][0],
-                            scored[0][2].signature()))
+                            scored[0][2].signature(), best[0],
+                            best[2].signature()))
             if verbose:
-                print("gen %d: %d growing, best rate %.4f %s"
-                      % (gen, len(scored), scored[0][0],
-                         scored[0][2].signature()), flush=True)
+                print("gen %d: %d growing, gen best rho %.4f, "
+                      "global best rho %.4f %s"
+                      % (gen, len(scored), scored[0][0], best[0],
+                         best[2].signature()), flush=True)
         elif verbose:
             print("gen %d: no growing sample" % gen, flush=True)
     if best is not None:
@@ -517,6 +613,7 @@ def search(q, d, nmax, samples, generations, scan_path=None,
                 orders=best[1]["orders"],
                 rate_n=best[1]["rate_n"],
                 rate_inf=best[1]["rate_inf"],
+                rel_rate=best[1]["rel_rate"],
                 power_exponent=best[1]["power_exponent"],
                 subexp_d=best[1]["subexp_d"],
                 aic_best=best[1]["aic_best"],

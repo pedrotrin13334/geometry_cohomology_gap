@@ -107,3 +107,12 @@ level 5: 964 alive, 996 sizes, 996 class counts, 522.2s
   gap chunk of 100 (depth 0)
   100/964 groups done
   gap chunk of 100 (depth 0)
+  gap chunk of 50 (depth 1)
+  gap chunk of 25 (depth 2)
+  gap chunk of 25 (depth 2)
+  gap chunk of 12 (depth 3)
+  gap chunk of 13 (depth 3)
+  gap chunk of 6 (depth 4)
+  gap chunk of 7 (depth 4)
+  gap chunk of 3 (depth 5)
+  gap chunk of 4 (depth 5)

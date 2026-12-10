@@ -207,3 +207,28 @@ visible to GAP.
 The level-6 calculation is the first value beyond the earlier paper. It uses
 conjugacy classes of the pc group, not element enumeration of the
 `2^42` elements.
+
+## Automata, C core, relative action
+
+- `searches/cloud_selection/automata.py`, `automata_core.c` and
+  `automata_c.py`: the self-similar automaton family, the exact level
+  class evaluator, and the OpenMP C core with the order cap and the
+  generator/section split. The engine reproduces the Grigorchuk spectrum
+  exactly and matches the GAP binary two-state scan on all 252 values.
+- `searches/cloud_selection/automaton_action.py`: growth-law fits, the
+  tower-relative action rho, the gauge checks (state relabeling and
+  alphabet conjugation), and the relaxed search with the elitist
+  archive.
+- `searches/cloud_selection/large_search.py`: the bitwise template
+  cross-entropy for large-state machines.
+- `searches/cloud_selection/scan_binary_d2_fast.csv` and
+  `scan_binary_d3_fast.csv`: accelerated exact scans.
+- `searches/cloud_selection/large_search_m6.json`: d=64 template
+  search history and best parameter point.
+- `searches/cloud_selection/template_ce_validation_m2.txt`: the m=2
+  exhaustive ground truth and the cross-entropy comparison. The
+  cross-entropy missed the exhaustive optimum, so large-state results
+  remain provisional.
+- `searches/cloud_selection/scan_ternary_d2_partial.csv`: the preserved
+  partial ternary scan. The GAP fallback chunking was the bottleneck,
+  and the chunk size is now 8.
