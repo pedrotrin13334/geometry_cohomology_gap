@@ -1,0 +1,24 @@
+large search m=4 d=16 k=2 nmax=15 samples=24 generations=10
+gen 0: 4 growing, gen best rho -0.2108, global best rho -0.2255 k=[2, 4, 4, 5, 5, 11, 11, 13, 13, 28, 28, 32, 32, 40, 40]
+gen 1: 1 growing, gen best rho -0.2070, global best rho -0.2255 k=[2, 4, 4, 5, 5, 11, 11, 13, 13, 28, 28, 32, 32, 40, 40]
+gen 2: 6 growing, gen best rho -0.2108, global best rho -0.2255 k=[2, 4, 4, 5, 5, 11, 11, 13, 13, 28, 28, 32, 32, 40, 40]
+gen 3: 5 growing, gen best rho -0.2108, global best rho -0.2255 k=[2, 4, 4, 5, 5, 11, 11, 13, 13, 28, 28, 32, 32, 40, 40]
+gen 4: 3 growing, gen best rho -0.2108, global best rho -0.2255 k=[2, 4, 4, 5, 5, 11, 11, 13, 13, 28, 28, 32, 32, 40, 40]
+gen 5: 4 growing, gen best rho -0.2108, global best rho -0.2255 k=[2, 4, 4, 5, 5, 11, 11, 13, 13, 28, 28, 32, 32, 40, 40]
+gen 6: 4 growing, gen best rho -0.1678, global best rho -0.2255 k=[2, 4, 4, 5, 5, 11, 11, 13, 13, 28, 28, 32, 32, 40, 40]
+gen 7: 5 growing, gen best rho -0.2255, global best rho -0.2255 k=[2, 4, 4, 5, 5, 11, 11, 13, 13, 28, 28, 32, 32, 40, 40]
+gen 8: 6 growing, gen best rho -0.2108, global best rho -0.2255 k=[2, 4, 4, 5, 5, 11, 11, 13, 13, 28, 28, 32, 32, 40, 40]
+gen 9: 6 growing, gen best rho -0.2108, global best rho -0.2255 k=[2, 4, 4, 5, 5, 11, 11, 13, 13, 28, 28, 32, 32, 40, 40]
+
+best rho -0.2255
+template k=[2, 4, 4, 5, 5, 11, 11, 13, 13, 28, 28, 32, 32, 40, 40]
+  rate_n=0.2459 rate_exp=0.2136 rate_inf=0.2589 power_exp=1.194 subexp_d=0.64
+  relative rho=-0.1539 (log k_n / k_n^ref slope), last increment -0.3144
+  AIC best S, BIC best S, growing order False
+     model      RSS      AIC      BIC
+         E   0.6610   -42.83   -41.41
+         P   1.2314   -33.50   -32.08
+         M   0.5043   -44.89   -42.77
+         S   0.4882   -45.38   -43.25 d=0.64
+         I   0.5063   -44.83   -42.71 d=1.93
+params {"a": [[1, 0, 0, 0], [1, 1, 0, 0]], "b": [[0, 1, 1, 1], [0, 1, 1, 1]], "omask": [1, 0, 1, 0]}

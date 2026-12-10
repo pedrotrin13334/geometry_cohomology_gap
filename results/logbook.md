@@ -2277,6 +2277,95 @@ champion, with the caveat that its catch-up could resume and its order
 is in a plateau at levels 24 and 25.  Its a[1][3] = 1 means it does not
 lift exactly into m=5.
 
+Constrained rerun.  Holding a[x][3] = 0 and seeding from the projected
+winner, the search returned that same point with key -0.2255 and could
+not improve on it.  The gate validated the top proposals to level 20.
+The sequence is exactly the unconstrained winner's
+[2, 4, 4, 5, 5, 11, 11, 13, 13, 28, 28, 32, 32, 40, 40, 56, 56, 128,
+128, 160], the aligned rate is -0.1294 and the tail plateau is zero.
+The projected winner is therefore exactly embeddable and keeps the
+validated profile of the first evolutionary champion through level 20.
+The a[1][3] bit was not needed for the profile over the validated
+range.
+
+m=5 rung.  The exact lift of the projected winner seeded the m=5
+constrained search, with a[x][4] = 0.  The search again reached the
+flat candidate at -0.2640, with orders flat at 256 and 28 classes from
+levels 17 to 20, and the gate rejected it with tail plateau 3.  The
+seed itself came back at -0.2255 with its exact profile, and a third
+proposal at -0.2191 had rate -0.1184, worse than the seed's -0.1294.
+No embeddable improvement appeared, so the first evolutionary champion
+stands.  Its projected form matched the unconstrained twin exactly at
+levels 21 to 25: orders 16384, 32768, 32768, 65536, 65536 and classes
+160, 224, 224, 352, 352.  At level 25 the first evolutionary champion
+has 352 classes against the original champion's 608.
+
+The level-26 attempts failed at the pre-set memory limit inside the
+random stabilizer chain, first at -o 26g -K 28g and then at the
+machine's maximum, -o 28g -K 30g.  Level 25 is therefore the verified
+horizon for the first evolutionary champion.  Level 27, at degree
+134217728, is beyond reach on this machine.  The way past the wall is
+the metabelian reduction |G_26| = 32 |G_26'| if the abelianization is
+still C_2 x C_16, with the abelian derived subgroup computed by linear
+algebra instead of a full stabilizer chain at degree 67108864.
+
+m+2 rung.  The projected champion was lifted exactly into m=6 and
+used as the seed of the constrained long-window search, with
+a[x][5] = 0, nmax 15, certificate window 6, 24 samples and 10
+generations.  The search returned the seed itself at -0.2255 in every
+generation.  The gate validated the top proposals to level 20: the
+seed came back at -0.1294 with tail plateau zero, a second proposal at
+-0.2191 had rate -0.1184 and was worse, and a third was skipped
+because the C core stopped at level 14.  No improvement appeared, so
+the two-size jump does not escape the family.  This agrees with the
+structural comparison below.
+
+Structural comparison.  The first evolutionary champion is affine
+over F_2^4, but only eight of its sixteen states are reachable from
+the generators: 0, 1, 2, 3, 12, 13, 14 and 15, the subspace where bits
+2 and 3 are equal.  Its effective core is therefore three-dimensional,
+like the m=3 champion, but the transition tables differ, some states
+send both letters to the same target, the translations are
+t0 = t1 = 14, and the output is s_0 XOR s_2.  The level groups are of
+the same type: at level 12 both champions have order 512,
+abelianization C_2 x C_8, derived subgroup 32, center 2 and are
+metabelian.  At level 10 the m=4 champion has order 256, derived 16
+and nilpotency class 5.  The growth laws are the same, shifted by one
+order bit: the order exponent gains about 0.556 per level over levels
+16 to 25 in both machines, and the class number scales as |G|^0.53 in
+both.  The evolutionary champion's lower class numbers are an offset,
+not a slower rate.  It is a close sibling in the same affine
+metabelian family, not an escape from the m=3 champion's structure.
+The literal level-12 IdGroup check hung in the small-groups lookup and
+was stopped, so the invariants match but the isomorphism is
+unconfirmed.
+
+Tower-guided embedding.  The tower rule was applied to the embedding
+step from the projected champion to m=5.  For each of the 32 settings
+of the new column, the level-15 data came from the C core and the
+level-16 data from GAP.  Among the 19 settings with a nontrivial
+kernel of order 2, the increment k16 - k15 is exactly 16 in every
+case, so the split set at the step from level 15 to 16 is invariant
+under the new column and the zero-fill is already tower-optimal.  One
+setting, all new bits one, has k15 = 16 and a trivial kernel at level
+16, so its zero increment is a plateau and not a tower extension.
+The tower method therefore does not produce a better last step for
+this family.  Twelve settings were skipped because the C core stopped
+before level 15.
+
+Tower-guided full search.  A cross-entropy search at m=5 scored every
+kept mutant by k16 - k15, with the C core pre-filtering level-15
+blow-ups and a single GAP process evaluating levels 15 and 16.  With
+the raw increment the best was 8, but that machine's level-15 group is
+abelian of order 8, so the raw criterion collapses to tiny groups.
+With the size constraint 512 <= |G15| <= 20000, which contains the
+champion's 1024, the search found no improvement.  Most generations
+had no valid in-band mutant, and the few kept all tied the seed at
+increment 16 with order 1024, 40 classes at level 15 and order 2048,
+56 classes at level 16.  The champion is tower-optimal within its size
+class, and the last step is rigid under both the new-column sweep and
+the full search.
+
 Gate test.  The two proposals were run through the gate.  The m=5
 winner had relative rate -0.1990 over levels 10 to 20, a passing
 certificate and a tail plateau of 3, so it was rejected.  The m=4

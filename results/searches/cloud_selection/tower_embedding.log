@@ -1,0 +1,72 @@
+wrote /home/pedro/Documents/code/geometry_cohomology_gap/results/searches/cloud_selection/tower_m5/c00000.g state 5 levels [16]
+run: gap -o 26g -K 28g -q -b /home/pedro/Documents/code/geometry_cohomology_gap/results/searches/cloud_selection/tower_m5/c00000.g
+c00000  k15 40 k16 56 inc 16 kernel 2
+wrote /home/pedro/Documents/code/geometry_cohomology_gap/results/searches/cloud_selection/tower_m5/c00001.g state 5 levels [16]
+run: gap -o 26g -K 28g -q -b /home/pedro/Documents/code/geometry_cohomology_gap/results/searches/cloud_selection/tower_m5/c00001.g
+c00001  k15 40 k16 56 inc 16 kernel 2
+wrote /home/pedro/Documents/code/geometry_cohomology_gap/results/searches/cloud_selection/tower_m5/c00010.g state 5 levels [16]
+run: gap -o 26g -K 28g -q -b /home/pedro/Documents/code/geometry_cohomology_gap/results/searches/cloud_selection/tower_m5/c00010.g
+c00010  k15 40 k16 56 inc 16 kernel 2
+wrote /home/pedro/Documents/code/geometry_cohomology_gap/results/searches/cloud_selection/tower_m5/c00100.g state 5 levels [16]
+run: gap -o 26g -K 28g -q -b /home/pedro/Documents/code/geometry_cohomology_gap/results/searches/cloud_selection/tower_m5/c00100.g
+c00100  k15 40 k16 56 inc 16 kernel 2
+wrote /home/pedro/Documents/code/geometry_cohomology_gap/results/searches/cloud_selection/tower_m5/c00110.g state 5 levels [16]
+run: gap -o 26g -K 28g -q -b /home/pedro/Documents/code/geometry_cohomology_gap/results/searches/cloud_selection/tower_m5/c00110.g
+c00110  k15 40 k16 56 inc 16 kernel 2
+wrote /home/pedro/Documents/code/geometry_cohomology_gap/results/searches/cloud_selection/tower_m5/c00111.g state 5 levels [16]
+run: gap -o 26g -K 28g -q -b /home/pedro/Documents/code/geometry_cohomology_gap/results/searches/cloud_selection/tower_m5/c00111.g
+c00111  k15 40 k16 56 inc 16 kernel 2
+wrote /home/pedro/Documents/code/geometry_cohomology_gap/results/searches/cloud_selection/tower_m5/c01000.g state 5 levels [16]
+run: gap -o 26g -K 28g -q -b /home/pedro/Documents/code/geometry_cohomology_gap/results/searches/cloud_selection/tower_m5/c01000.g
+c01000  k15 40 k16 56 inc 16 kernel 2
+wrote /home/pedro/Documents/code/geometry_cohomology_gap/results/searches/cloud_selection/tower_m5/c01010.g state 5 levels [16]
+run: gap -o 26g -K 28g -q -b /home/pedro/Documents/code/geometry_cohomology_gap/results/searches/cloud_selection/tower_m5/c01010.g
+c01010  k15 40 k16 56 inc 16 kernel 2
+wrote /home/pedro/Documents/code/geometry_cohomology_gap/results/searches/cloud_selection/tower_m5/c01100.g state 5 levels [16]
+run: gap -o 26g -K 28g -q -b /home/pedro/Documents/code/geometry_cohomology_gap/results/searches/cloud_selection/tower_m5/c01100.g
+c01100  k15 40 k16 56 inc 16 kernel 2
+wrote /home/pedro/Documents/code/geometry_cohomology_gap/results/searches/cloud_selection/tower_m5/c01110.g state 5 levels [16]
+run: gap -o 26g -K 28g -q -b /home/pedro/Documents/code/geometry_cohomology_gap/results/searches/cloud_selection/tower_m5/c01110.g
+c01110  k15 40 k16 56 inc 16 kernel 2
+wrote /home/pedro/Documents/code/geometry_cohomology_gap/results/searches/cloud_selection/tower_m5/c10000.g state 5 levels [16]
+run: gap -o 26g -K 28g -q -b /home/pedro/Documents/code/geometry_cohomology_gap/results/searches/cloud_selection/tower_m5/c10000.g
+c10000  k15 40 k16 56 inc 16 kernel 2
+wrote /home/pedro/Documents/code/geometry_cohomology_gap/results/searches/cloud_selection/tower_m5/c10010.g state 5 levels [16]
+run: gap -o 26g -K 28g -q -b /home/pedro/Documents/code/geometry_cohomology_gap/results/searches/cloud_selection/tower_m5/c10010.g
+c10010  k15 40 k16 56 inc 16 kernel 2
+wrote /home/pedro/Documents/code/geometry_cohomology_gap/results/searches/cloud_selection/tower_m5/c10100.g state 5 levels [16]
+run: gap -o 26g -K 28g -q -b /home/pedro/Documents/code/geometry_cohomology_gap/results/searches/cloud_selection/tower_m5/c10100.g
+c10100  k15 40 k16 56 inc 16 kernel 2
+wrote /home/pedro/Documents/code/geometry_cohomology_gap/results/searches/cloud_selection/tower_m5/c10110.g state 5 levels [16]
+run: gap -o 26g -K 28g -q -b /home/pedro/Documents/code/geometry_cohomology_gap/results/searches/cloud_selection/tower_m5/c10110.g
+c10110  k15 40 k16 56 inc 16 kernel 2
+wrote /home/pedro/Documents/code/geometry_cohomology_gap/results/searches/cloud_selection/tower_m5/c11000.g state 5 levels [16]
+run: gap -o 26g -K 28g -q -b /home/pedro/Documents/code/geometry_cohomology_gap/results/searches/cloud_selection/tower_m5/c11000.g
+c11000  k15 40 k16 56 inc 16 kernel 2
+wrote /home/pedro/Documents/code/geometry_cohomology_gap/results/searches/cloud_selection/tower_m5/c11001.g state 5 levels [16]
+run: gap -o 26g -K 28g -q -b /home/pedro/Documents/code/geometry_cohomology_gap/results/searches/cloud_selection/tower_m5/c11001.g
+c11001  k15 16 k16 32 inc 16 kernel 2
+wrote /home/pedro/Documents/code/geometry_cohomology_gap/results/searches/cloud_selection/tower_m5/c11010.g state 5 levels [16]
+run: gap -o 26g -K 28g -q -b /home/pedro/Documents/code/geometry_cohomology_gap/results/searches/cloud_selection/tower_m5/c11010.g
+c11010  k15 40 k16 56 inc 16 kernel 2
+wrote /home/pedro/Documents/code/geometry_cohomology_gap/results/searches/cloud_selection/tower_m5/c11100.g state 5 levels [16]
+run: gap -o 26g -K 28g -q -b /home/pedro/Documents/code/geometry_cohomology_gap/results/searches/cloud_selection/tower_m5/c11100.g
+c11100  k15 40 k16 56 inc 16 kernel 2
+wrote /home/pedro/Documents/code/geometry_cohomology_gap/results/searches/cloud_selection/tower_m5/c11110.g state 5 levels [16]
+run: gap -o 26g -K 28g -q -b /home/pedro/Documents/code/geometry_cohomology_gap/results/searches/cloud_selection/tower_m5/c11110.g
+c11110  k15 40 k16 56 inc 16 kernel 2
+wrote /home/pedro/Documents/code/geometry_cohomology_gap/results/searches/cloud_selection/tower_m5/c11111.g state 5 levels [16]
+run: gap -o 26g -K 28g -q -b /home/pedro/Documents/code/geometry_cohomology_gap/results/searches/cloud_selection/tower_m5/c11111.g
+c11111  k15 16 k16 16 inc 0 kernel 1
+
+tower order (smallest increment first):
+(1, 1, 1, 1, 1) k15 16 k16 16 inc 0 kernel 1
+(1, 1, 0, 0, 1) k15 16 k16 32 inc 16 kernel 2
+(0, 0, 0, 0, 0) k15 40 k16 56 inc 16 kernel 2
+(0, 0, 0, 0, 1) k15 40 k16 56 inc 16 kernel 2
+(0, 0, 0, 1, 0) k15 40 k16 56 inc 16 kernel 2
+(0, 0, 1, 0, 0) k15 40 k16 56 inc 16 kernel 2
+(0, 0, 1, 1, 0) k15 40 k16 56 inc 16 kernel 2
+(0, 0, 1, 1, 1) k15 40 k16 56 inc 16 kernel 2
+
+wrote seed_tower_m5.json from c11111 increment 0

@@ -336,7 +336,7 @@ def search(m, k, nmax, samples, generations, threads=0, cap=100000,
            min_levels=None, econ_max=0.5, econ_central_max=0.5,
            econ_penalty=2.0, econ_window=5, uniform_mix=0.2,
            screen_level=None, keep_frac=0.5, verbose=True,
-           budget=1 << 30, cert_window=None):
+           budget=1 << 30, cert_window=None, top_a_zero=False):
     rng = random.Random(seed)
     dist = BitDistribution(m, seed_params=seed_params,
                            alpha=0.3 if seed_params is not None else 0.0)
@@ -345,6 +345,11 @@ def search(m, k, nmax, samples, generations, threads=0, cap=100000,
     history = []
     # The seed is evaluated explicitly, so the search starts from the
     # known baseline instead of hoping the distribution samples it.
+    # With top_a_zero the top a-coefficients are held at zero, which is
+    # exactly the condition for the zero-fill lift to m+1 to be exact.
+    if seed_params is not None and top_a_zero:
+        for x in range(2):
+            seed_params["a"][x][m - 1] = 0
     if seed_params is not None:
         seed_scores = _score_all(
             [seed_params], m, k, nmax, cap, kcap, threads,
@@ -361,6 +366,10 @@ def search(m, k, nmax, samples, generations, threads=0, cap=100000,
           % (m, 1 << m, k, nmax, samples, generations), flush=True)
     for gen in range(generations):
         params = [dist.sample(rng, uniform_mix) for _ in range(samples)]
+        if top_a_zero:
+            for p in params:
+                for x in range(2):
+                    p["a"][x][m - 1] = 0
         scores = _score_all(params, m, k, nmax, cap, kcap, threads,
                             min_levels=min_levels, econ_max=econ_max,
                             econ_central_max=econ_central_max,
@@ -562,9 +571,12 @@ def main(argv):
     budget = int(os.environ.get("LARGE_SEARCH_BUDGET", str(1 << 30)))
     cw = os.environ.get("LARGE_SEARCH_CERT_WINDOW")
     cert_window = int(cw) if cw else None
+    tz = os.environ.get("LARGE_SEARCH_TOP_A_ZERO", "")
+    top_a_zero = tz not in ("", "0")
     search(m, k, nmax, samples, generations, threads=threads,
            seed_params=seed_params, save_path=save_path,
-           budget=budget, cert_window=cert_window)
+           budget=budget, cert_window=cert_window,
+           top_a_zero=top_a_zero)
     return 0
 
 

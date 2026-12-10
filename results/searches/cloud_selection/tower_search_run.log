@@ -1,0 +1,10 @@
+seed tower increment 16 (1024, 40, 2048, 56)
+gen 0: kept 8 of 24, best increment 16 (1024, 40, 2048, 56)
+gen 1: kept 6 of 24, best increment 8 (8, 8, 16, 16)
+gen 2: kept 16 of 24, best increment 8 (8, 8, 16, 16)
+gen 3: kept 8 of 24, best increment 8 (8, 8, 16, 16)
+gen 4: kept 12 of 24, best increment 8 (8, 8, 16, 16)
+gen 5: kept 13 of 24, best increment 8 (8, 8, 16, 16)
+gen 6: kept 12 of 24, best increment 8 (8, 8, 16, 16)
+gen 7: kept 15 of 24, best increment 8 (8, 8, 16, 16)
+wrote tower_search_best.json increment 8

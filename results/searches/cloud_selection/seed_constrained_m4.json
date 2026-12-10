@@ -1,0 +1,1 @@
+{"m": 4, "source": "projected m=4 winner with a[x][3]=0", "best": {"best_params": {"a": [[1, 0, 0, 0], [1, 1, 0, 0]], "b": [[0, 1, 1, 1], [0, 1, 1, 1]], "omask": [1, 0, 1, 0]}}}

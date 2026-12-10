@@ -240,29 +240,61 @@ the three-level growth certificate.
 - The first evolutionary rung, m=4 from the exact lift of the
   champion, improved the search key from -0.1742 to -0.2255 with
   k = [2, 4, 4, 5, 5, 11, 11, 13, 13, 28, 28, 32, 32, 40, 40].
-  Extended, the winner resumes growth to order 16384 and 160 classes
-  at level 20, matching the champion there.  At level 24 it matches
-  again, at 65536 and 352, and at level 25 it stays at 65536 and 352
-  while the champion grows to 131072 and 608.  Pointwise it has at
-  most as many classes as the champion at every level from 16 to 25,
+  Extended, the winner grows to order 65536 and 352 classes at level
+  25, against the champion's 131072 and 608.  Pointwise it has at most
+  as many classes as the champion at every level from 16 to 25,
   strictly fewer at eight of the ten.  The aligned rates are -0.1243
   against -0.1129 over 10 to 25 (winner better), -0.1090 against
   -0.1390 over 16 to 25 (champion better), and -0.1342 against
   -0.0850 over 20 to 25 (winner better).  Under the longest-window
-  rule the winner is the first evolutionary champion.  Its a[1][3] is
-  one, so it does not lift exactly into m=5.
-- The m=5 rung from the same exact lift improved the key to -0.2640
-  with orders flat at 256 and 28 classes from level 17 to 20, a tail
-  plateau of three levels.  The certificate alone would accept it
-  because the window includes the jump at level 17.  The validation
-  gate therefore requires a tail plateau of at most two levels, a
-  passing certificate and a better aligned relative rate.
-  `validate_proposals.py` automates the gate, and the search now
-  records the top archive points in its output.  The gate test rejected
-  the m=5 winner at rate -0.1990 with tail plateau 3 and accepted the
-  m=4 winner at -0.1294 with tail plateau 0.  The m=4 winner is under
-  extension to level 25, which decides whether it is a real
-  improvement or another catch-up artifact.
+  rule it is the first evolutionary champion.  Its a[1][3] is one, so
+  it does not lift exactly into m=5.
+- The constrained rerun held a[x][3] = 0 and returned the projected
+  winner with the same profile through level 20, aligned rate -0.1294
+  and tail plateau zero.  The projected winner is exactly embeddable
+  and, extended to level 25, matches the unconstrained twin exactly.
+- The m=5 constrained rung found no embeddable improvement.  The
+  search reached the flat candidate at -0.2640, rejected with tail
+  plateau 3, and the seed came back at -0.2255.  A third proposal at
+  -0.2191 had rate -0.1184, worse than the seed's -0.1294.
+- The m=6 rung, embedding the projected champion two sizes up,
+  returned the seed itself at -0.2255 in every generation.  The gate
+  rejected the other proposals: a second at -0.2191 had rate -0.1184,
+  worse than the seed's -0.1294, and a third stopped at level 14 in
+  the C core.  The two-size jump does not escape the family.
+- The tower-guided embedding step enumerated the 32 settings of the
+  new column at m=5.  Among the 19 nontrivial C_2 extensions the
+  level-16 increment is exactly 16 in every case, k15 = 40 to
+  k16 = 56, so the split set at the step from 15 to 16 is invariant
+  and the zero-fill is already tower-optimal.  The only zero
+  increment belongs to a trivial-kernel plateau, not a tower
+  extension.  The tower method does not give a better last step.
+- A full tower-guided cross-entropy search at m=5, scoring every kept
+  mutant by k16 - k15, found increment 8 with the raw criterion, but
+  on an abelian machine of order 8.  With the size band 512 to 20000
+  it found no improvement.  Most generations had no valid in-band
+  mutant, and the kept ones tied the seed at increment 16 with order
+  1024, 40 classes at level 15 and order 2048, 56 classes at level
+  16.  The champion is tower-optimal within its size class.
+- The validation gate requires a tail plateau of at most two levels,
+  a passing certificate and a better aligned rate.
+  `validate_proposals.py` automates it, and the search records the
+  top archive points in its output.
+- Structural comparison.  The evolutionary champion is affine over
+  F_2^4, but only eight of its sixteen states are reachable from the
+  generators, so its effective core is three-dimensional like the m=3
+  champion, with different tables, equal translations t0 = t1 = 14
+  and output s_0 XOR s_2.  At level 12 both champions have order 512,
+  abelianization C_2 x C_8, derived subgroup 32 and center 2.  The
+  growth laws are the same shifted by one order bit: the order
+  exponent gains about 0.556 per level over levels 16 to 25 and
+  k scales as |G|^0.53 in both.  The lower class numbers are an
+  offset, not a slower rate, so the evolutionary champion is a close
+  sibling, not an escape.
+- Level-26 attempts failed at the memory ceiling, first at -o 26g and
+  then at the machine maximum -o 28g -K 30g.  Level 25 is the verified
+  horizon.  The way past it is the metabelian reduction to the abelian
+  derived subgroup.
 - The long-window certificate is implemented in `automaton_action.py`
   and wired into `large_search.py` as `cert_window` and `budget`.
 - The economical 1024-state candidate has k19 = 1552, order 2^24, and

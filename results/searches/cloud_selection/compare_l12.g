@@ -1,0 +1,16 @@
+LoadPackage("fr");;
+trans := [[6,5],[5,6],[7,8],[8,7],[2,3],[1,4],[3,2],[4,1]];;
+outs := [(),(1,2),(1,2),(),(),(1,2),(1,2),()];;
+g1 := MealyElement(trans, outs, 1);;
+g2 := MealyElement(trans, outs, 2);;
+G3 := Group(ActivityPerm(g1, 12), ActivityPerm(g2, 12));;
+Print("m3 l12 order ", Size(G3), " id ", IdGroup(G3), "\n");
+trans := [[15,15],[16,16],[14,14],[13,13],[11,9],[12,10],[10,12],[9,11],[7,7],[8,8],[6,6],[5,5],[3,1],[4,2],[2,4],[1,3]];;
+outs := [(),(1,2),(),(1,2),(1,2),(),(1,2),(),(),(1,2),(),(1,2),(1,2),(),(1,2),()];;
+g1 := MealyElement(trans, outs, 1);;
+g2 := MealyElement(trans, outs, 2);;
+G4 := Group(ActivityPerm(g1, 12), ActivityPerm(g2, 12));;
+Print("m4 l12 order ", Size(G4), " id ", IdGroup(G4), "\n");
+iso := IsomorphismGroups(G3, G4);;
+Print("isomorphic ", iso <> fail, "\n");
+QUIT;

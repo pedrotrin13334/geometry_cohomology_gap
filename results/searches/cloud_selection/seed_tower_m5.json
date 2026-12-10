@@ -1,0 +1,1 @@
+{"m": 5, "source": "tower-optimal among nontrivial central extensions (all tied at increment 16); the naive minimum-increment rule selected the trivial-kernel plateau c11111, which is not a tower extension", "best": {"best_params": {"a": [[1, 0, 0, 0, 0], [1, 1, 0, 0, 0]], "b": [[0, 1, 1, 1, 0], [0, 1, 1, 1, 0]], "omask": [1, 0, 1, 0, 0]}}, "tower_increment": 16}
