@@ -54,6 +54,7 @@ ALPH = int(sys.argv[6]) if len(sys.argv) > 6 else 2
 BATCH = int(sys.argv[7]) if len(sys.argv) > 7 else 50000
 CLASSCAP = int(sys.argv[8]) if len(sys.argv) > 8 else 1000000
 SCREEN = float(sys.argv[9]) if len(sys.argv) > 9 else 0.8
+SCREEN_LEVELS = int(sys.argv[10]) if len(sys.argv) > 10 else min(3, NMAX)
 
 PERMS = list(itertools.permutations(range(ALPH)))
 NPERM = len(PERMS)
@@ -131,6 +132,31 @@ def batch_path(bid):
     return os.path.join(OUT, PREFIX + "_c_batch_%05d.tsv" % bid)
 
 
+def cycle_string(perm):
+    seen = set()
+    cycles = []
+    for i in range(1, len(perm) + 1):
+        if i in seen:
+            continue
+        cyc = []
+        x = i
+        while x not in seen:
+            seen.add(x)
+            cyc.append(x)
+            x = perm[x - 1]
+        if len(cyc) > 1:
+            cycles.append("(" + ",".join(str(v) for v in cyc) + ")")
+    return "".join(cycles) if cycles else "()"
+
+
+def gap_rep(autoid):
+    """The representative tables in the GAP MealyElement format."""
+    trans, out = decode(autoid)
+    tr = [[v + 1 for v in row] for row in trans]
+    ou = [cycle_string([v + 1 for v in img]) for img in out]
+    return dict(autoid=autoid, trans=tr, outs=ou)
+
+
 def run(start, deadline):
     total_batches = (TOTAL + BATCH - 1) // BATCH
     mon = open(os.path.join(HERE, "monitor_scan_c_%s.log" % PREFIX), "a")
@@ -156,7 +182,7 @@ def run(start, deadline):
         rows = []
         levels = {}
         per_auto = [[] for _ in range(count)]
-        top_level = min(3, NMAX)
+        top_level = min(SCREEN_LEVELS, NMAX)
         for n in range(1, top_level + 1):
             t0 = time.time()
             res = automata_c.evaluate_level_batch(
@@ -165,9 +191,10 @@ def run(start, deadline):
             for j, (order, classes, status) in enumerate(res):
                 rows.append((lo_idx + j, n, order, classes, status))
                 per_auto[j].append((n, order, classes, status))
-        l4_time = 0.0
-        l4_count = 0
-        if NMAX >= 4:
+        next_time = 0.0
+        next_count = 0
+        next_level = top_level + 1
+        if next_level <= NMAX:
             flagged = []
             for j in range(count):
                 ok = sorted((r for r in per_auto[j] if r[3] == 0),
@@ -200,13 +227,14 @@ def run(start, deadline):
                 sub = [tables[j] for j in flagged]
                 t0 = time.time()
                 res = automata_c.evaluate_level_batch(
-                    ALPH, STATES, sub, 4, CAP, CLASSCAP,
+                    ALPH, STATES, sub, next_level, CAP, CLASSCAP,
                     threads=THREADS)
-                l4_time = time.time() - t0
-                l4_count = len(flagged)
-                level4_total += l4_count
+                next_time = time.time() - t0
+                next_count = len(flagged)
+                level4_total += next_count
                 for j, (order, classes, status) in zip(flagged, res):
-                    rows.append((lo_idx + j, 4, order, classes, status))
+                    rows.append((lo_idx + j, next_level, order, classes,
+                                 status))
         with open(batch_path(bid), "w") as fh:
             for r in rows:
                 fh.write("%d\t%d\t%d\t%d\t%d\n" % r)
@@ -214,18 +242,19 @@ def run(start, deadline):
         timings = " ".join("L%d=%.1fs" % (n, levels[n][0])
                            for n in range(1, top_level + 1))
         mon.write("%s batch %d/%d automata %d..%d %s"
-                  " flagged %d L4=%.1fs\n"
+                  " flagged %d L%d=%.1fs\n"
                   % (datetime.now(timezone.utc).isoformat(), bid + 1,
                      total_batches, lo_idx, hi_idx, timings,
-                     l4_count, l4_time))
+                     next_count, next_level, next_time))
         mon.flush()
-        print("batch %d/%d %s flagged %d L4=%.1fs"
-              % (bid + 1, total_batches, timings, l4_count, l4_time),
+        print("batch %d/%d %s flagged %d L%d=%.1fs"
+              % (bid + 1, total_batches, timings, next_count,
+                 next_level, next_time),
               flush=True)
     mon.write("# scan_c done %.0f s, %d batches, flagged %d,"
-              " level4 %d\n"
+              " level%d %d\n"
               % (time.time() - start_time, done, flagged_total,
-                 level4_total))
+                 next_level, level4_total))
     mon.close()
     return done, flagged_total, level4_total
 
@@ -251,6 +280,7 @@ def collect(elapsed, done, flagged_total=0, level4_total=0):
                     for r in rows)
         groups.setdefault(key, []).append(autoid)
     presentations = {}
+    representatives = {}
     fingerprint_groups = []
     for key, ids in sorted(groups.items(),
                            key=lambda kv: (-len(kv[1]), kv[0])):
@@ -259,6 +289,7 @@ def collect(elapsed, done, flagged_total=0, level4_total=0):
         rep = min(ids)
         rows = rows_by_id[rep]
         presentations[name] = [dict(r) for r in rows]
+        representatives[name] = gap_rep(rep)
         fingerprint_groups.append(dict(name=name, automata=sorted(ids),
                                        size=len(ids),
                                        levels=[dict(r) for r in rows]))
@@ -276,12 +307,19 @@ def collect(elapsed, done, flagged_total=0, level4_total=0):
                    source=PREFIX, states=STATES, alphabet=ALPH,
                    threads=THREADS, nmax=NMAX, cap=CAP,
                    class_cap=CLASSCAP, batch=BATCH, screen_rate=SCREEN,
+                   screen_levels=SCREEN_LEVELS,
+                   followup_level=(min(SCREEN_LEVELS, NMAX) + 1
+                                   if min(SCREEN_LEVELS, NMAX) + 1 <= NMAX
+                                   else None),
                    level4_flagged=flagged_total,
                    level4_evaluated=level4_total,
+                   followup_flagged=flagged_total,
+                   followup_evaluated=level4_total,
                    elapsed=elapsed, total_automata=TOTAL,
                    covered_automata=len(rows_by_id),
                    unique_fingerprints=len(presentations),
                    presentations=presentations,
+                   representatives=representatives,
                    fingerprint_groups=fingerprint_groups,
                    candidates=candidates, near_misses=near)
     path = os.path.join(HERE, JSON_NAME)

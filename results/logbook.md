@@ -3253,3 +3253,155 @@ the orbital site has none.  The strict all-five view remains empty and
 the candidate and relation layers remain empty.  The enrichment used
 four workers under `nice -n 10`; the database build used 2.2 seconds;
 the machine did not halt.
+
+The construction relation layer was then populated for all 561
+presentations.  There are 5 alias relations and 305 letter-symmetry
+relations, 202 site classes and 251 symmetry classes.  The per-entry
+views now answer the mapping question directly: `grig_113` maps to
+`grig_112` by the period reduction and the letter swap
+`1->1,2->3,3->2`, and the site class of `grig_113` contains
+`grig001`, `grig002`, `grig_112`, `grig_221` and the rest of the
+32-presentation class.  The database with the relation layer is 9.7 MB
+and builds in 4.5 seconds.  The relation tables now hold real maps, not
+the empty candidate-gated layer.
+
+In parallel, the depth pass is extending the near-miss classes from
+the 3-state binary, 2-state ternary and 4-state binary universes from
+level 5 to level 8, with an order cap of ten million.  It runs two
+niced GAP workers and writes depth_pass.json with the merged level
+data and the full class rates.  The 3-state ternary C screen of
+4,251,528 automata was started and then stopped: its first batch of
+20,000 automata had not finished after about four minutes, because the
+ternary level-3 groups are much heavier than the binary ones at the
+same level index.  The next attempt should screen levels 1 and 2 for
+all automata and level 3 only for the shortlist.  The load is about
+nine on the eight cores with the two niced GAP workers, and memory is
+at 28 GB.
+
+The depth pass finished in 112 seconds and covered 58 near-miss
+classes through level 8.  Seven four-state classes with a zero class
+rate were finite, with both orders and class numbers stabilizing, and
+the prefilter tags them finite.  The metabelian `a4b_3d21cab95a` had
+rate 0.230 against 0.623 but is excluded by the orbit bound.  The one
+survivor was `a3_cafed8347d`: a non-metabelian 3-state binary class
+with orders 2, 8, 64, 128, 512, 1024, 2048 and 4096, class numbers 2,
+5, 16, 20, 35, 43, 53 and 73 at levels 1 to 8, derived second orders
+growing from 2 to 32, constant abelianization C2^3 and center 2.  Its
+class rate over levels 5 to 8 was 0.241 against 0.711 over the earlier
+window, the quadratic forecast was 0.131 and the confidence 0.99.  It
+became the first entry in `v_candidates`.
+
+The deep extension to level 16 refuted it.  The class numbers at levels
+9 to 16 are 148, 188, 244, 356, 532, 884, 1492 and 2708, and the last
+four levels give a class rate of 0.543, not 0.241.  The step rates rise
+from 0.40 to 0.51, 0.52 and 0.60, and the prediction reports an
+accelerating trend with rate 0.509 and quadratic forecast 0.653.  The
+prefilter excludes the class as heuristic_rate and `v_candidates`
+returns to zero.  The apparent decay was a four-level window artifact.
+The depth pass is now the standard verification step for any candidate:
+the finite-window label is a hypothesis, not a result.
+
+The database with the deep levels has 561 presentations, 0 candidates,
+310 construction relations, 202 site classes and 251 symmetry classes,
+and remains 9.7 MB.
+
+The levels-1-2 three-state ternary screen then completed the whole
+universe.  The scan covers all 4,251,528 automata in 294 seconds with
+eight threads, evaluating levels 1 and 2 for every automaton and level
+3 for 98,397 flagged automata.  The collector groups the automata into
+43 unique fingerprints and finds no candidates.  The lowest class rate
+is 0.458 over the class `a3t_f4dd6405e3`, a class of 2,124 automata
+with order sequence 2, 4, 8 and class numbers 2, 4, 5.  The next rates
+are 0.602, 0.602, 0.693, 0.693, 0.733, 0.770 and 0.805.  The ternary
+level-2 groups are light and most level-3 evaluations abort at the
+order cap, so the whole universe costs less than the level-1-3 screen
+of the binary spaces.  The collector crashed after the last batch
+because the scan function had no return statement.  All 213 batch
+tables were complete, so after adding the return the collector was run
+directly on the shards and the scan was not repeated.  The JSON now
+records the true elapsed time of 294 seconds, the screen horizon of 2
+and the follow-up level of 3.  The three-state ternary universe joins
+the 3-state binary, 2-state ternary and 4-state binary spaces as
+exponential at the screened depth.
+
+The class-poor program then moved past the five-million order cap with
+a centralizer profile of the top group.  For `A wr B` the class number
+is the Burnside sum over the classes of `B` of the centralizer average
+of `c_A^n(c)`, where `n(c)` is the number of cycles of `c` on the
+cycles of the class representative.  The profile depends only on `B`.
+The 78 classes of `G2 = A4 wr A4`, order 248,832, were profiled in 3.2
+seconds and reused for every base.  The formula agrees with GAP's own
+class enumeration on C2 wr C2 (5), C3 wr C2 (9), A4 wr A4 (78) and A4
+wr S3 (40), and the G2 profile reproduces the A4 tower class number
+`k(G_3) = 3,105,414`.  The level-2 simple-base class numbers are 337
+for A5 wr A5 at order 4.67e10, 5,856 for PSL(2,7) wr PSL(2,7) at
+6.35e17, 2,744 for A6 wr A6 at 7.84e17, 22,095 for A7 wr A7 at
+1.63e27, 681,240 for A8 wr A8 at 5.50e38 and 13,380,040 for M11 wr
+M11 at 6.09e46.  The class exponents are 0.2369, 0.2116, 0.1922,
+0.1597, 0.1506 and 0.1523.
+
+The level-3 products over G2 reach much larger orders.  The class
+number is 32,080,370 for A5 wr G2 at order 7.02e33, 250,038,828 for
+PSL(2,7) wr G2 at 1.00e41, 1,579,224,199 for A6 wr G2 at 1.98e46,
+39,171,127,914 for A7 wr G2 at 6.58e59, 18,847,387,381,914 for A8 wr
+G2 at 1.85e74 and 161,569,571,290 for M11 wr G2 at 5.96e67.  The class
+exponents fall from 0.2865 for A4 to 0.1654 for M11, with a shallow
+plateau at A7 (0.1771) and A8 (0.1787).  The exponents stay positive,
+so the finite families still do not settle the subexponential
+question for the infinite tower.  They do move the exact class data
+from order 4.6e22 to order 1.85e74, and they show that the class-poor
+simple bases suppress the exponent more than A4 does in the same
+construction.
+
+The growing-rank family was then solved exactly.  For a fixed finite
+`A` with `c = c_A` classes, the class number of `A wr S_n` is the
+number of `c`-coloured partitions of `n`, with generating function
+`prod_l (1-x^l)^(-c)` and recurrence
+`n p_c(n) = c sum_{k=1}^n sigma(k) p_c(n-k)`.  The Burnside profile of
+`S_n` gives the formula: the centralizer permutes the parts of equal
+length and the multisets of `c` colours on `m` parts are counted by
+`C(c+m-1, m)`.  The formula matches GAP's own class enumeration on eleven small cases.
+C2 wr C2 = 5, C3 wr C2 = 9, A4 wr A4 = 78, A4 wr S3 = 40, A4 wr S4 =
+105, A4 wr S5 = 252, A5 wr S3 = 65, and C2 wr S_n for `n = 3..6`
+gives 10, 20, 36 and 65.  The profile engine gives A5 wr S5 = 506,
+PSL(2,7) wr S7 = 6,372 and A6 wr S6 = 4,522, each equal to the
+corresponding coloured partition number.  `wreath_rank.py` computes
+eight bases up to `n = 200` in 0.09 seconds.
+
+The order is `|A|^n n!`, so the class exponent is
+`log p_c(n) / (n log |A| + log n!)`.  Since `log p_c(n)` grows like
+`pi sqrt(2 c n / 3)` and `log |G|` like `n log n`, the exponent is
+`O(1/(sqrt(n) log n))` and tends to zero.  The computed curves are
+monotone.  For A5 the exponent is 0.2966 at `n = 3`, 0.1845 at
+`n = 10`, 0.0844 at `n = 50` and 0.0403 at `n = 200`, where the order
+is `1e730`.  For M11 it is 0.136 at `n = 10` and 0.036 at `n = 200`.
+The thresholds for A5 are `n = 9` below 0.2, `n = 36` below 0.1 and
+`n = 135` below 0.05.  The growing-rank family is not a self-similar
+level tower, so it does not by itself produce a subexponential
+self-similar group.  It does give the clean mechanism `k =
+|G|^{o(1)}` with a fixed class-poor base, and it identifies the next
+construction target: a self-similar group whose level quotients
+contain these growing-rank wreath products as sections.
+
+The wreath families are stored in `wreath_class.json` and
+`wreath_rank.json` rather than in `atlas.sqlite`.  The cloud and
+extension sites need the centralizer spectra and the level abelian
+data, which are not available at these orders, and the same-tree-degree
+rule would mark every pair involving these finite groups undecidable.
+
+The 43 three-state ternary representatives were then enriched with
+GAP at levels 1 to 3, including the orbital rank and the Gibbs
+barcode, with eight niced workers.  The run took 24 seconds, all 43
+jobs exited zero, and it wrote 129 level rows and 126 site rows.  The
+level data matches the C screen on all 108 comparable order and class
+rows with 0 mismatches.  The enriched source `automata3t` was ingested
+in the full database build.  The database now has 604 presentations
+with all five sites populated, 12390 site-level rows, 182106 pairs,
+910530 site comparisons and 0 candidates.  The construction relation
+layer has 310 relations, 242 site classes and 294 symmetry classes.
+The Gibbs site now has 284 full witnesses over 133 presentations,
+against 250 over 106 before the ternary ingest.  The extension site
+keeps its two witnesses and the strict all-five view remains empty.
+The 1806 pairs between the ternary tree and the binary tree are marked
+undecidable, while the 1462 pairs between the two ternary sources are
+compared.  The build takes 2.3 seconds and the file is 11.7 MB.

@@ -533,7 +533,8 @@ def tree_degree(name):
             return int(name.split("_")[1])
         except (IndexError, ValueError):
             return None
-    if name.startswith("a2t_") or name in ("hanoi3", "gs3", "fg"):
+    if name.startswith("a2t_") or name.startswith("a3t_") \
+            or name in ("hanoi3", "gs3", "fg"):
         return 3
     return 2
 
@@ -548,6 +549,8 @@ def ingest_presentations(conn, payload, family_map, source):
             fam = "automata3"
         if name.startswith("a2t_"):
             fam = "automata2t"
+        if name.startswith("a3t_"):
+            fam = "automata3t"
         if name.startswith("a4b_"):
             fam = "automata4b"
         if name.startswith("tw_"):
@@ -842,7 +845,7 @@ def extra_sites():
     data = {}
     for fname in ("sites_v0.tsv", "sites_family.tsv", "sites_automata3.tsv",
                   "sites_automata2t.tsv", "sites_automata4b.tsv",
-                  "sites_towers.tsv"):
+                  "sites_automata3t.tsv", "sites_towers.tsv"):
         path = os.path.join(HERE, fname)
         if os.path.exists(path):
             for name, rows in load_site_tsv(path).items():
@@ -1120,9 +1123,8 @@ def compute_relations(conn, plausible_only=True):
             continue
         if pa not in allowed or pb not in allowed:
             continue
-        for src, dst in ((pa, pb), (pb, pa)):
-            rows.append((src, dst, "alias", "construction", 0, 1,
-                         "same GAP construction", "identity", None))
+        rows.append((pa, pb, "alias", "construction", 0, 0,
+                     "same GAP construction", "identity", None))
     for pid in sorted(allowed):
         name = pid_to_name[pid]
         if not name.startswith("grig_"):
@@ -1134,14 +1136,9 @@ def compute_relations(conn, plausible_only=True):
             continue
         detail = json.dumps(dict(word=word, period=period,
                                  canonical=canon))
-        rows.append((pid, tid, "letter_symmetry", "construction", 0, 1,
+        rows.append((pid, tid, "letter_symmetry", "construction", 0, 0,
                      "period reduction and letter permutation",
                      letter_map_text(period, perm), detail))
-        inv = {perm[i]: "123"[i] for i in range(3)}
-        inv_perm = tuple(inv[c] for c in "123")
-        rows.append((tid, pid, "letter_symmetry", "construction", 0, 1,
-                     "period reduction and letter permutation",
-                     letter_map_text(canon, inv_perm), detail))
     conn.executemany(
         "INSERT OR REPLACE INTO relation(source_id, target_id, kind,"
         " scope, level, directed, evidence, map, detail)"
@@ -1205,23 +1202,23 @@ def compute_classes(conn, plausible_only=True):
 
 def report_relations(conn):
     n_cand = conn.execute("SELECT COUNT(*) FROM v_candidates").fetchone()[0]
-    print("plausible non-exponential entries (may_be_subexponential=1): %d"
-          % n_cand)
-    if n_cand == 0:
-        print("  relation layer is empty by construction: no candidate to"
-              " relate")
-        return
-    print("relations by kind:")
-    for kind, n in conn.execute(
-            "SELECT kind, COUNT(*) FROM relation GROUP BY kind"
-            " ORDER BY kind"):
-        print("  %-16s %d" % (kind, n))
-    print("classes by kind:")
-    for kind, n in conn.execute(
-            "SELECT kind, COUNT(DISTINCT class_id) FROM presentation_class"
-            " GROUP BY kind ORDER BY kind"):
-        print("  %-16s %d" % (kind, n))
-    print("example per-group relations:")
+    n_rel = conn.execute("SELECT COUNT(*) FROM relation").fetchone()[0]
+    n_cls = conn.execute("SELECT COUNT(*) FROM presentation_class"
+                         ).fetchone()[0]
+    print("candidate entries: %d; construction relations: %d;"
+          " class rows: %d" % (n_cand, n_rel, n_cls))
+    if n_rel:
+        print("relations by kind:")
+        for kind, n in conn.execute(
+                "SELECT kind, COUNT(*) FROM relation GROUP BY kind"
+                " ORDER BY kind"):
+            print("  %-16s %d" % (kind, n))
+        print("classes by kind:")
+        for kind, n in conn.execute(
+                "SELECT kind, COUNT(DISTINCT class_id)"
+                " FROM presentation_class GROUP BY kind ORDER BY kind"):
+            print("  %-16s %d" % (kind, n))
+        print("example per-group relations:")
     for r in conn.execute(
             "SELECT name, other, kind, direction FROM v_group_relations"
             " ORDER BY name LIMIT 10"):
@@ -1372,8 +1369,8 @@ def main():
     compute_predictions(conn)
     populate_sites(conn)
     compute_site_necessity(conn)
-    compute_relations(conn)
-    compute_classes(conn)
+    compute_relations(conn, plausible_only=False)
+    compute_classes(conn, plausible_only=False)
     report_growth(conn)
     report_predictions(conn)
     report_sites(conn)

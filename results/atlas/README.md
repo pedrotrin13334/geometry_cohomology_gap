@@ -46,9 +46,19 @@ soon as it is computed.
 - `shards_scan/`, `scripts_scan/`, `automata2t_sweep.json`,
   `monitor_scan_a2t.log`: the 2-state ternary run.
 - `automata_scan_c.py`: the C-core fast path for large universes, with
-  the levels-1-3 screen and the level-4 shortlist.
+  a configurable screen horizon (levels 1-3 by default) and the
+  follow-up level for the shortlist.
 - `shards_scan_c/`, `automata4b_sweep.json`,
   `monitor_scan_c_a4b.log`: the four-state binary C scan.
+- `automata_3_3_sweep.json`, `monitor_scan_c_a3t.log`: the 4,251,528
+  three-state ternary screen, levels 1-2 for all and level 3 for the
+  shortlist.
+- `enrich_a3t.py`: the GAP enrichment of the 43 three-state ternary
+  fingerprints with the full level data and the orbital and Gibbs
+  sites.
+- `automata_3_3_enriched.json`, `sites_automata3t.tsv`,
+  `shards_enrich_a3t*/`: its enriched table, site rows and
+  checkpoints.
 - `enrich_a4b.py`: the GAP enrichment of the 25 four-state
   fingerprints with the full level data and the orbital and Gibbs
   sites.
@@ -63,6 +73,15 @@ soon as it is computed.
   the transitive groups of degree 2 to 8.
 - `classpoor_towers.json`, `shards_towers/`, `monitor_towers.log`: its
   towers, exponents and checkpoints.
+- `wreath_profiles.g`: the Burnside centralizer profile of a top
+  group, reused for every class-poor base, with the exact class
+  number of `A wr B`.
+- `wreath_profiles.tsv`, `wreath_analyze.py`, `wreath_class.json`: the
+  profiles, the analysis and the exact class numbers of the level-2
+  and level-3 wreath families.
+- `wreath_rank.py`, `wreath_rank.json`: the growing-rank formula
+  `k(A wr S_n) = p_c(n)`, the coloured partition numbers and the
+  alpha curves up to `n = 200`.
 - `atlas_db.py`: the SQLite build with the growth prefilter, the
   class-growth prediction and the five-site necessity layer.
 - `atlas.sqlite`: the database built from the collected JSON files.
@@ -144,14 +163,26 @@ python3 -u automata3_sweep.py [seconds] [workers] [nmax] [cap]
 python3 -u automata_scan.py [seconds] [workers] [nmax] [cap] \
     [states] [alphabet] [batch]
 python3 -u automata_scan_c.py [seconds] [threads] [nmax] [cap] \
-    [states] [alphabet] [batch] [class_cap] [screen_rate]
+    [states] [alphabet] [batch] [class_cap] [screen_rate] \
+    [screen_levels]
 python3 -u enrich_a4b.py [workers] [nmax] [cap]
+python3 -u enrich_a3t.py [workers] [nmax] [cap]
 python3 -u classpoor_census.py [seconds] [workers] [max_order]
 python3 -u classpoor_towers.py [seconds] [workers] [nmax] [cap]
+gap -q -b wreath_profiles.g
+python3 -u wreath_analyze.py
+python3 -u wreath_rank.py [nmax]
 python3 atlas_db.py atlas_v0.json family_sweep.json \
     automata3_sweep.json classpoor_towers.json automata2t_sweep.json \
-    automata4b_enriched.json
+    automata4b_enriched.json automata_3_3_enriched.json
 ```
+
+The three-state ternary screen is
+`python3 -u automata_scan_c.py 3600 8 3 1000000 3 3 20000 1000000 0.8 2`,
+which sets the screen to levels 1 and 2 and the follow-up to level 3.
+The wreath profile scan is `gap -q -b wreath_profiles.g` followed by
+`python3 -u wreath_analyze.py`, and the growing-rank computation is
+`python3 -u wreath_rank.py 200`.
 
 The defaults of `atlas_run.py` are `nmax = 6`, `class_cap = 1000000`,
 `workers = 8`.  The driver removes the old shard TSVs at the start, so
@@ -227,8 +258,10 @@ undecidable) and five level counts.  Pair storage fell from 42 MB to
 6.4 MB.  The `site_level` table now stores a reference into
 `site_value`, which holds the 1353 unique `(site, signature, payload)`
 triples instead of 11760 repeated rows; `site_level` plus `site_value`
-is 2.2 MB against 2.9 MB.  The final 561-presentation database is 9.6
-MB, a 4.7x reduction, and builds in 2.2 seconds including VACUUM.  The
+is 2.2 MB against 2.9 MB.  The 561-presentation build was 9.7
+MB, a 4.6x reduction, and built in about 4.5 seconds including the
+construction relations and VACUUM.  The current 604-presentation
+build with the ternary source is 11.7 MB and builds in 2.3 seconds.  The
 views `v_site_separation` and `v_pair_summary` unpack the packed pair
 table, so the query interface is unchanged.  The remaining large
 objects are the pair table (6.4 MB) and the site value/level pair (2.2
@@ -434,14 +467,19 @@ The relation layer stores typed maps between presentations:
   reserved for the next phases, `level_isomorphic`, `embedding`,
   `quotient` and `direct_product`.
 
-The population is gated on the prefilter.  Only entries with
-`may_be_subexponential = 1` receive relations and class rows, because
-the request was to spend the relation work on the plausible
-non-exponential entries and not on the exponential-like ones.  The
-current atlas has zero candidates, so the relation tables are empty by
-construction.  The machinery is tested on a copy of the database with a
-few entries forced plausible, and it produces the alias and symmetry
-maps and both class partitions correctly.
+The relation layer has two tiers.  The construction tier is populated
+for all 604 presentations: 5 alias relations and 305 letter-symmetry
+relations, with 242 site classes and 294 symmetry classes.  The
+candidate tier is the search-relation gate, and it is empty because
+there are no candidate entries.  The construction relations are the
+concrete maps.  An alias is the identity on the same GAP construction.
+A letter symmetry is the primitive-period reduction plus a letter
+permutation, and the `map` field gives the permutation; the views emit
+both directions, so a query on one group entry sees every relation
+that touches it.  For example `grig_113` maps to `grig_112` by
+`period 113; letters 1->1,2->3,3->2`, and the site class of `grig_113`
+contains `grig001`, `grig002`, `grig_112`, `grig_221` and the rest of
+the 32-presentation class.
 
 The views are:
 
@@ -657,9 +695,26 @@ finite and 5 orbit_bound, no candidates, in 42 seconds.  The 4-state
 binary universe (1,048,576 automata) is complete at levels 1 to 3 with
 a level-4 pass on the shortlist: 25 unique fingerprints, 0 candidates,
 in 35 seconds.  The lowest class rates are 0.534, 0.545, 0.552 and
-0.640, all heuristic_rate.  The remaining small space is the 4,251,528
-three-state ternary automata, which needs symmetry reduction before a
-full pass.
+0.640, all heuristic_rate.  The 4,251,528 three-state ternary
+automata were then screened with levels 1 and 2 for every automaton
+and level 3 only for the shortlist (`SCREEN_LEVELS=2`).  The run
+covered the whole universe in 294 seconds with eight threads and
+wrote 43 unique fingerprints, 0 candidates and 98,397 level-3
+shortlist evaluations.  The lowest class rate is 0.458 over the
+class `a3t_f4dd6405e3`, a class of 2,124 automata with order sequence
+2, 4, 8 and class numbers 2, 4, 5.  The next rates are 0.602, 0.602,
+0.693 and 0.693.  The collector crashed after the last batch because
+the scan function had no return statement, and the shards were
+collected directly after the fix, so the screen did not have to be
+rerun.  The 43 representatives were then enriched with GAP at levels
+1 to 3, including the orbital and Gibbs sites: 129 level rows and 126
+site rows in 24 seconds, with all 43 jobs exiting zero and the level
+data matching the C screen on all 108 comparable order and class rows.
+The enriched source `automata3t` is ingested in the database, which now
+has 604 presentations with all five sites populated.  The 1,806 pairs
+between the ternary tree and the binary tree are marked undecidable,
+and the 1,462 pairs between the two ternary sources are compared.  The
+database is 11.7 MB and builds in 2.3 seconds.
 
 `automata_scan_c.py` is the fast path for the large universes.  It uses
 the C core of the search (`automata_core.c`), which enumerates the level
@@ -684,6 +739,31 @@ presentations.  The Gibbs site then has 250 full witnesses over 106
 presentations, all same-degree; the extension site keeps its
 `tw_8_2`/`tw_8_3` witness and the orbital site has none.  The strict
 all-five view remains empty.
+
+### Depth verification of the near-miss classes
+
+`depth_pass.py` extended 58 near-miss classes from the 3-state binary,
+2-state ternary and 4-state binary screens from level 5 to level 8,
+with an order cap of ten million, two niced GAP workers and 112
+seconds.  Seven of the four-state classes labeled slow by the raw class
+rate were finite: their orders and class numbers both stabilize, and
+the prefilter tags them finite.  The metabelian near miss
+`a4b_3d21cab95a` has rate 0.230 against 0.623 but is excluded by the
+orbit bound.  One non-metabelian class survived: `a3_cafed8347d`, with
+class rate 0.241 over levels 5 to 8 against 0.711 earlier, a quadratic
+forecast of 0.131 and confidence 0.99.  It became the first entry in
+`v_candidates`.
+
+The decisive test extended it to level 16.  The class numbers continue
+148, 188, 244, 356, 532, 884, 1492 and 2708 at levels 9 to 16, and the
+last four levels give a class rate of 0.543, not 0.241.  The last step
+rates rise from 0.40 to 0.51 to 0.52 to 0.60, and the prediction now
+reports an accelerating trend with rate 0.509 and quadratic forecast
+0.653.  The prefilter excludes the class as heuristic_rate, and
+`v_candidates` returns to zero.  The apparent decay was a four-level
+window artifact: a finite-window candidate is a hypothesis, and the
+deep verification settles it.  This is a clean negative result and the
+reason the depth pass exists.
 
 ### Phase two: class-poor census and wreath towers
 
@@ -741,10 +821,118 @@ witness (extension) and presentation-level witnesses (Gibbs).
 
 The phase-two conclusion is that class-poor wreath towers reduce the
 class exponent but do not cross into subexponential growth at the
-measured depth.  The next construction step is the extension recursion
-(`ConjugacyLiftProfile`) for the deep class-poor seeds, or a
-growing-rank construction whose level quotients are simple-like groups
-with `k = |G|^{o(1)}`.
+measured depth.  The exact centralizer profile then extended the
+computations to order 1.85e74, and the growing-rank family gave the
+clean limit: with a fixed class-poor base and a growing symmetric top,
+the class number is the number of coloured partitions of the rank, and
+the exponent tends to zero.  The remaining step is a self-similar
+realization of the growing rank.
+
+### Exact class numbers at challenging orders
+
+The five-million order cap of the tower scan is not intrinsic.  The
+class number of `A wr B` follows from the class structure of `B`.  For
+a top group `B` of degree `d` with a class representative `sigma`, a
+centralizer `C(sigma)` acting on the cycles of `sigma`, and a base
+with `c_A` classes,
+
+    k(A wr B) = sum over classes [sigma] of B
+                  (1/|C(sigma)|) * sum_{c in C(sigma)} c_A^{n(c)},
+
+where `n(c)` is the number of cycles of `c` on the cycle set.  The
+expensive object is the profile of `B`, the histogram of `n(c)` over
+each centralizer.  It depends only on `B`.  The 78 classes of
+`G2 = A4 wr A4`, order 248832, were profiled once in 3.2 seconds and
+reused for every base.  `wreath_profiles.g` writes the profiles and
+the results to `wreath_profiles.tsv`, and `wreath_analyze.py` builds
+`wreath_class.json`.
+
+The formula agrees with GAP's own class enumeration on C2 wr C2 (5),
+C3 wr C2 (9), A4 wr A4 (78) and A4 wr S3 (40), and the same profile
+recomputes `k(A4 wr G2) = 3105414`, the class number of the A4 tower
+level 3.  The level-2 simple-base products are exact without any cap:
+
+| base A | order | classes | alpha |
+|---|---|---|---|
+| A5 | 4.6656e10 | 337 | 0.2369 |
+| PSL(2,7) | 6.3456e17 | 5856 | 0.2116 |
+| A6 | 7.8364e17 | 2744 | 0.1922 |
+| A7 | 1.6263e27 | 22095 | 0.1597 |
+| A8 | 5.5007e38 | 681240 | 0.1506 |
+| M11 | 6.0912e46 | 13380040 | 0.1523 |
+
+The level-3 products over the A4 level-2 group reach much larger
+orders:
+
+| base A | order | classes | alpha |
+|---|---|---|---|
+| A4 | 4.6005e22 | 3105414 | 0.2865 |
+| A5 | 7.0198e33 | 32080370 | 0.2218 |
+| PSL(2,7) | 1.0020e41 | 250038828 | 0.2048 |
+| A6 | 1.9804e46 | 1579224199 | 0.1987 |
+| A7 | 6.5813e59 | 39171127914 | 0.1771 |
+| A8 | 1.8525e74 | 18847387381914 | 0.1787 |
+| M11 | 5.9636e67 | 161569571290 | 0.1654 |
+
+The level-3 exponent falls from 0.2865 for A4 to 0.1654 for M11, with
+a shallow plateau at A7 and A8 (0.1771 and 0.1787).  The exponents
+stay positive, so these finite groups do not settle the subexponential
+question for the infinite tower.  They do move the exact class data
+from order 4.6e22 to order 1.85e74, and they show that the class-poor
+simple bases suppress the exponent more than A4 does in the same
+construction.
+
+### Growing rank
+
+The growing-rank family grows the top instead of the depth.  For a
+fixed finite group `A` with `c = c_A` classes and the symmetric group
+`S_n` acting on `n` points, the class number of `A wr S_n` is the
+number of `c`-coloured partitions of `n`,
+
+    k(A wr S_n) = p_c(n),
+    sum_n p_c(n) x^n = prod_{l>=1} (1 - x^l)^(-c).
+
+The Burnside profile of `S_n` gives the formula.  A class of `S_n` is
+a partition `lambda`, the cycles of a representative are its parts,
+and the centralizer permutes the parts of equal length.  A decoration
+of the `m_l` parts of length `l` by `c` colours is a multiset, so
+there are `C(c + m_l - 1, m_l)` choices.  The product over `l` is the
+coefficient of `x^n` in `prod_l (1-x^l)^(-c)`.  The recurrence
+`n p_c(n) = c sum_{k=1}^n sigma(k) p_c(n-k)` evaluates the numbers
+exactly.
+
+The formula matches GAP's own class enumeration on eleven small cases:
+C2 wr C2 = 5, C3 wr C2 = 9, A4 wr A4 = 78, A4 wr S3 = 40,
+A4 wr S4 = 105, A4 wr S5 = 252, A5 wr S3 = 65, and C2 wr S_n for
+`n = 3..6` (10, 20, 36, 65).  The profile engine also gives
+`k(A5 wr S5) = 506`, `k(PSL(2,7) wr S7) = 6372` and
+`k(A6 wr S6) = 4522`, each equal to the corresponding coloured
+partition number.  `wreath_rank.py` computes eight bases up to
+`n = 200` in 0.09 seconds and writes `wreath_rank.json`.
+
+The order is `|A|^n n!`, so the class exponent is
+
+    alpha_n = log p_c(n) / (n log |A| + log n!).
+
+The coloured partition numbers satisfy
+`log p_c(n) ~ pi sqrt(2 c n / 3)` and `log |G| ~ n log n`.  Hence
+`alpha_n = O(1/(sqrt(n) log n))` and tends to zero: the growing-rank
+wreath products have `k = |G|^{o(1)}`.  The computed curves are
+monotone.  For A5, alpha is 0.2966 at `n = 3`, 0.1845 at `n = 10`,
+0.0844 at `n = 50` and 0.0403 at `n = 200`, where the order is
+`1e730`.  For M11, alpha is 0.136 at `n = 10` and 0.036 at `n = 200`.
+The thresholds for A5 are `n = 9` for alpha below 0.2, `n = 36` for
+alpha below 0.1 and `n = 135` for alpha below 0.05.
+
+The exact formula separates the mechanism from the self-similar
+realization.  The growing-rank family is not a tower of level
+quotients of a single self-similar group, so it does not by itself
+produce a subexponential self-similar group.  It does show that a
+fixed class-poor base with growing rank has class number `|G|^{o(1)}`,
+which is the target the tower searches have not reached at finite
+depth.  The natural next step is a self-similar construction whose
+level quotients contain these growing-rank wreath products as
+sections.
 
 ## Provenance
 
