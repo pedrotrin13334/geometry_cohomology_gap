@@ -198,3 +198,13 @@ SHARD S 8 ncodes 360 range 181-270
 SHARD S 8 best i 181 code 261 nextS 50
 SHARD S 8 at 188 of 270
 SHARD S 8 at 196 of 270
+SHARD S 8 at 204 of 270
+SHARD S 8 at 212 of 270
+SHARD S 8 at 220 of 270
+SHARD S 8 at 228 of 270
+SHARD S 8 at 236 of 270
+SHARD S 8 at 244 of 270
+SHARD S 8 at 252 of 270
+SHARD S 8 at 260 of 270
+SHARD S 8 at 268 of 270
+SHARD RESULT S 8 range 181 270 bestcode 261 nextS 50

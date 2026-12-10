@@ -1,0 +1,84 @@
+scan q=3 d=2 levels=1..6 automata=1176
+  gap chunk of 100 (depth 0)
+  100/1176 groups done
+  gap chunk of 100 (depth 0)
+  200/1176 groups done
+  gap chunk of 100 (depth 0)
+  300/1176 groups done
+  gap chunk of 100 (depth 0)
+  400/1176 groups done
+  gap chunk of 100 (depth 0)
+  500/1176 groups done
+  gap chunk of 100 (depth 0)
+  600/1176 groups done
+  gap chunk of 100 (depth 0)
+  700/1176 groups done
+  gap chunk of 100 (depth 0)
+  800/1176 groups done
+  gap chunk of 100 (depth 0)
+  900/1176 groups done
+  gap chunk of 100 (depth 0)
+  1000/1176 groups done
+  gap chunk of 100 (depth 0)
+  1100/1176 groups done
+  gap chunk of 76 (depth 0)
+  1176/1176 groups done
+level 1: 1176 alive, 1176 sizes, 1176 class counts, 12.8s
+  gap chunk of 100 (depth 0)
+  100/1176 groups done
+  gap chunk of 100 (depth 0)
+  200/1176 groups done
+  gap chunk of 100 (depth 0)
+  300/1176 groups done
+  gap chunk of 100 (depth 0)
+  400/1176 groups done
+  gap chunk of 100 (depth 0)
+  500/1176 groups done
+  gap chunk of 100 (depth 0)
+  600/1176 groups done
+  gap chunk of 100 (depth 0)
+  700/1176 groups done
+  gap chunk of 100 (depth 0)
+  800/1176 groups done
+  gap chunk of 100 (depth 0)
+  900/1176 groups done
+  gap chunk of 100 (depth 0)
+  1000/1176 groups done
+  gap chunk of 100 (depth 0)
+  1100/1176 groups done
+  gap chunk of 76 (depth 0)
+  1176/1176 groups done
+level 2: 1176 alive, 1176 sizes, 1176 class counts, 15.7s
+  gap chunk of 100 (depth 0)
+  100/1176 groups done
+  gap chunk of 100 (depth 0)
+  200/1176 groups done
+  gap chunk of 100 (depth 0)
+  300/1176 groups done
+  gap chunk of 100 (depth 0)
+  400/1176 groups done
+  gap chunk of 100 (depth 0)
+  500/1176 groups done
+  gap chunk of 100 (depth 0)
+  600/1176 groups done
+  gap chunk of 100 (depth 0)
+  700/1176 groups done
+  gap chunk of 100 (depth 0)
+  800/1176 groups done
+  gap chunk of 100 (depth 0)
+  900/1176 groups done
+  gap chunk of 100 (depth 0)
+  1000/1176 groups done
+  gap chunk of 100 (depth 0)
+  1100/1176 groups done
+  gap chunk of 76 (depth 0)
+  1176/1176 groups done
+level 3: 1176 alive, 1176 sizes, 1176 class counts, 172.3s
+  gap chunk of 100 (depth 0)
+  100/1176 groups done
+  gap chunk of 100 (depth 0)
+  gap chunk of 50 (depth 1)
+  gap chunk of 50 (depth 1)
+  gap chunk of 25 (depth 2)
+  gap chunk of 12 (depth 3)
+  gap chunk of 13 (depth 3)

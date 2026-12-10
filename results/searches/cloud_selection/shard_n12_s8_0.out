@@ -198,3 +198,13 @@ SHARD S 8 ncodes 360 range 1-90
 SHARD S 8 best i 1 code 81 nextS 50
 SHARD S 8 at 8 of 90
 SHARD S 8 at 16 of 90
+SHARD S 8 at 24 of 90
+SHARD S 8 at 32 of 90
+SHARD S 8 at 40 of 90
+SHARD S 8 at 48 of 90
+SHARD S 8 at 56 of 90
+SHARD S 8 at 64 of 90
+SHARD S 8 at 72 of 90
+SHARD S 8 at 80 of 90
+SHARD S 8 at 88 of 90
+SHARD RESULT S 8 range 1 90 bestcode 81 nextS 50

@@ -197,3 +197,11 @@ SHARD S 32 order 531441 k 273
 SHARD S 32 ncodes 270 range 1-68
 SHARD S 32 best i 1 code 324 nextS 26
 SHARD S 32 at 8 of 68
+SHARD S 32 at 16 of 68
+SHARD S 32 at 24 of 68
+SHARD S 32 at 32 of 68
+SHARD S 32 at 40 of 68
+SHARD S 32 at 48 of 68
+SHARD S 32 at 56 of 68
+SHARD S 32 at 64 of 68
+SHARD RESULT S 32 range 1 68 bestcode 324 nextS 26

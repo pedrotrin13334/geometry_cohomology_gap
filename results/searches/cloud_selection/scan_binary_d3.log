@@ -1,0 +1,109 @@
+scan q=2 d=3 levels=1..8 automata=996
+  gap chunk of 100 (depth 0)
+  100/996 groups done
+  gap chunk of 100 (depth 0)
+  200/996 groups done
+  gap chunk of 100 (depth 0)
+  300/996 groups done
+  gap chunk of 100 (depth 0)
+  400/996 groups done
+  gap chunk of 100 (depth 0)
+  500/996 groups done
+  gap chunk of 100 (depth 0)
+  600/996 groups done
+  gap chunk of 100 (depth 0)
+  700/996 groups done
+  gap chunk of 100 (depth 0)
+  800/996 groups done
+  gap chunk of 100 (depth 0)
+  900/996 groups done
+  gap chunk of 96 (depth 0)
+  996/996 groups done
+level 1: 996 alive, 996 sizes, 996 class counts, 10.9s
+  gap chunk of 100 (depth 0)
+  100/996 groups done
+  gap chunk of 100 (depth 0)
+  200/996 groups done
+  gap chunk of 100 (depth 0)
+  300/996 groups done
+  gap chunk of 100 (depth 0)
+  400/996 groups done
+  gap chunk of 100 (depth 0)
+  500/996 groups done
+  gap chunk of 100 (depth 0)
+  600/996 groups done
+  gap chunk of 100 (depth 0)
+  700/996 groups done
+  gap chunk of 100 (depth 0)
+  800/996 groups done
+  gap chunk of 100 (depth 0)
+  900/996 groups done
+  gap chunk of 96 (depth 0)
+  996/996 groups done
+level 2: 996 alive, 996 sizes, 996 class counts, 10.5s
+  gap chunk of 100 (depth 0)
+  100/996 groups done
+  gap chunk of 100 (depth 0)
+  200/996 groups done
+  gap chunk of 100 (depth 0)
+  300/996 groups done
+  gap chunk of 100 (depth 0)
+  400/996 groups done
+  gap chunk of 100 (depth 0)
+  500/996 groups done
+  gap chunk of 100 (depth 0)
+  600/996 groups done
+  gap chunk of 100 (depth 0)
+  700/996 groups done
+  gap chunk of 100 (depth 0)
+  800/996 groups done
+  gap chunk of 100 (depth 0)
+  900/996 groups done
+  gap chunk of 96 (depth 0)
+  996/996 groups done
+level 3: 996 alive, 996 sizes, 996 class counts, 10.8s
+  gap chunk of 100 (depth 0)
+  100/996 groups done
+  gap chunk of 100 (depth 0)
+  200/996 groups done
+  gap chunk of 100 (depth 0)
+  300/996 groups done
+  gap chunk of 100 (depth 0)
+  400/996 groups done
+  gap chunk of 100 (depth 0)
+  500/996 groups done
+  gap chunk of 100 (depth 0)
+  600/996 groups done
+  gap chunk of 100 (depth 0)
+  700/996 groups done
+  gap chunk of 100 (depth 0)
+  800/996 groups done
+  gap chunk of 100 (depth 0)
+  900/996 groups done
+  gap chunk of 96 (depth 0)
+  996/996 groups done
+level 4: 996 alive, 996 sizes, 996 class counts, 29.1s
+  gap chunk of 100 (depth 0)
+  100/996 groups done
+  gap chunk of 100 (depth 0)
+  200/996 groups done
+  gap chunk of 100 (depth 0)
+  300/996 groups done
+  gap chunk of 100 (depth 0)
+  400/996 groups done
+  gap chunk of 100 (depth 0)
+  500/996 groups done
+  gap chunk of 100 (depth 0)
+  600/996 groups done
+  gap chunk of 100 (depth 0)
+  700/996 groups done
+  gap chunk of 100 (depth 0)
+  800/996 groups done
+  gap chunk of 100 (depth 0)
+  900/996 groups done
+  gap chunk of 96 (depth 0)
+  996/996 groups done
+level 5: 964 alive, 996 sizes, 996 class counts, 522.2s
+  gap chunk of 100 (depth 0)
+  100/964 groups done
+  gap chunk of 100 (depth 0)
