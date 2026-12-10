@@ -2084,9 +2084,119 @@ and the entropy floor gives a distant 15-bit point a probability of
 about 4e-6 per draw.  The search is a local stochastic optimizer, not
 a global one.  This is a caution for all sampled large-state results.
 The ground truths are stored compressed: `ground_truth_m2.json.gz`
-(992 bytes from 52.5 KB) and `ground_truth_m3.json.gz` when ready.
-`ground_truth.py` writes gzip and `load_ground_truth` reads either the
-compressed or the plain form.
+(992 bytes from 52.5 KB) and `ground_truth_m3.json.gz` (980 bytes from
+55.5 KB).  The m=3 ground truth has 4946 passing points and best key
+-0.12424, with the sequence [2, 5, 5, 10, 11, 13, 13, 26, 28, 32] that
+plateaus at level 15.  `ground_truth.py` writes gzip and
+`load_ground_truth` reads either the compressed or the plain form.
+
+Quick ten-level rungs.  The search was reframed to the ten-level
+objective, where the m=3 seed is valid, with 24 samples, 10
+generations, a screen at level 5 keeping 35 percent, and a small
+uniform mixture.  A duplicate evaluation inside the search, which ran
+every generation twice, was removed.  The m=4 and m=5 rungs reproduced
+the seed key -0.1242 and found nothing better.  The m=6 rung found
+k = [2, 5, 11, 13, 28, 29, 31] with key -0.1365; extended, the class
+number jumped from 31 to 308 at level 8 and the relative slope became
++0.102, so it is another transient.  The quick rung costs minutes.
+
+Larger rungs.  m = 7 and m = 8 reproduced the seed key -0.1242 and
+found nothing better.  m = 10, seeded from the economical 1024-state
+candidate, returned exactly that candidate as its best point, all 40
+table coordinates identical to the seed, with key -0.0473 at ten
+levels and no generated variant below it across ten generations.  The
+candidate is therefore a local optimum of the ten-level objective in
+the 1024-state family.  That objective favors the m = 3 profile, so
+the large-m comparison has to be made on the long horizon, which is
+what the level-20 split computation provides.
+
+The rungs above m = 10 cannot use that candidate as a warm start.
+The template sends bit j to bit j+1 mod m, so adding a bit changes the
+cycle and zero filling breaks the old machine.  The embedded candidate
+failed the ten-level certificate at m = 11 and the m = 12 and m = 13
+seeds likewise failed, so those runs were broad probes rather than
+lifts.  The m = 11 run, 2048 states, took 23 s and reached -0.1365 on
+the known transient [2, 5, 11, 13, 28, 29, 31].  The m = 12 run, 4096
+states, took 33 s and reached +0.0571 on [2, 5, 11, 13, 28, 32, 40,
+56, 128, 160].  The m = 13 run, 8192 states, took 56 s and reached
+-0.0521 on [2, 5, 10, 14, 23, 25, 29, 31, 76, 80], which jumps from 31
+to 76 at level 9 and hits the order cap at level 12.  None beats the
+m = 3 seed at ten levels.  The engine handles thousands of states in
+seconds, but a fresh 55 to 65 bit space with 240 samples is a blind
+probe, so these runs cannot settle the large-state question.
+
+Level-20 centrality.  The level-20 extension of the economical
+candidate has kernel of order 2, the non-identity kernel element moves
+all 1048576 points and is central on the generators, so the extension
+is a central C_2 extension and k_20 = 1552 + 1 + |S|.
+
+The split test was corrected and validated.  The two lifts qhat and
+qhat z are conjugate exactly when some c in the centralizer of q has
+Comm(qhat, chat) = z, so a class SPLITS exactly when no such witness
+exists.  The pilot's earlier labels marked the witness, the opposite
+of the split flag.  The test was validated at levels 10 to 11, where
+k10 = 92 and k11 = 100 are known exactly: the kernel has order 2 and
+is central, 84 non-identity classes have a witness, 7 do not, and
+92 + 1 + 7 = 100.  The counter is `gap_split_sweep.py`.
+
+The pilot with GAP's default workspace then completed on the real
+lift: the level-19 group has 1552 classes in 87.5 s, and the first
+five classes took 38.3 s.  With the corrected reading, classes 2 to 5
+have witnesses and class 6 splits.  The direct level-20 class
+computation remains out of reach: 33554432 elements of degree
+1048576.
+
+The four-shard full count failed on memory.  Run concurrently, the
+four GAP processes reached 5 to 12 GB each, the machine hit zero
+available memory, and two shards were killed during the level-19
+class computation.  The two survivors had processed 30 classes when
+they were stopped.  The full count needs one or two processes at a
+time, and the shard design should be revisited before rerunning.
+
+Long-window certificate.  `long_window_certificate` in
+`automaton_action.py` checks order growth across a window of six or
+more levels rather than four consecutive ones, and reports the strict,
+flat and decreasing steps, the final plateau length, and the relative
+slope on the same window.  It is threaded through `evaluate_params`,
+`_score_all` and `search` as `cert_window` and `budget`, with
+`LARGE_SEARCH_BUDGET` and `LARGE_SEARCH_CERT_WINDOW` in the command
+line.
+
+The test on the m=3 champion shows why the window matters.  At twelve
+levels the four-level test rejects it, because levels 9 to 12 are 256,
+512, 512, 512.  The six-level window over 7 to 12 sees growth from 64
+to 512 and accepts it.  The champion at level 16 has order 4096, at 18
+order 16384 with 160 classes, at 21 order 32768 with 224 classes, and
+at 22, 23 and 24 order 65536 with 352 classes.  The level-23 and
+level-24 kernels are trivial, since the order did not grow, so
+k23 = k22 and k24 = k23.  It is an
+infinite group that grows in steps, with plateaus of two or three
+levels.  Calling it a finite trap was wrong.
+
+The fast profile computes the order first and counts classes only at
+growth levels, in a pc-group image rather than in the degree-2^n
+permutation group.  The size times at levels 21, 22, 23 and 24 were
+25.0, 48.0, 84.1 and 178.2 s, and the pc class count took 5.7 s at
+level 21 and 7.1 s at level 22, against 73.7 s for the direct class
+computation at level 21.  The class rate over levels 16 to 24 is
+log(352/112)/8, about 0.143 per level, against the tower reference
+rate 0.316.  The long-window relative slope is -0.151 over 17 to 24,
+-0.121 over 19 to 24, and -0.179 over 21 to 24.  All three windows
+remain negative.
+
+The economical candidate passes the long window at levels 14 to 19
+with strict growth, but its relative slope there is +0.067, so it does
+not beat the tower.
+
+Cross-size embedding.  Zero filling the new bit is an exact embedding
+of the m machine into m+1 exactly when a[x][m-1] = 0 for both
+generators, because the new bit replaces bit 0 as the neighbor of the
+old top bit.  The m=3 champion has top coefficients [0, 0], and the
+zero fill at m=4, 5 and 8 reproduces the exact sequence [2, 5, 5, 10,
+11, 13, 13, 26, 28, 32].  The economical candidate has [0, 1], and its
+m=11 zero fill collapses to [1, 2, 4, 4, 8, 8, 8, 8, 16, 16, 16].  A
+nested template would need an open chain in place of the cyclic
+neighbor map.
 
 ### Scans and status
 

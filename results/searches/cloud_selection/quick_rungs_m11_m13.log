@@ -1,0 +1,78 @@
+=== m=11 start 00:34:44
+large search m=11 d=2048 k=2 nmax=10 samples=24 generations=10
+gen 0: 2 growing, gen best rho  2.1734, global best rho  2.1734 k=[1, 2, 4, 4, 8, 16, 16, 32, 64, 128]
+gen 1: 1 growing, gen best rho  0.3103, global best rho  0.3103 k=[1, 4, 10, 11, 26, 76, 160, 220, 448]
+gen 2: no growing sample
+gen 3: 4 growing, gen best rho  0.1554, global best rho  0.1554 k=[2, 4, 5, 5, 11, 26, 34, 44, 98, 224]
+gen 4: 1 growing, gen best rho  2.5535, global best rho  0.1554 k=[2, 4, 5, 5, 11, 26, 34, 44, 98, 224]
+gen 5: 1 growing, gen best rho  2.6073, global best rho  0.1554 k=[2, 4, 5, 5, 11, 26, 34, 44, 98, 224]
+gen 6: 2 growing, gen best rho -0.1365, global best rho -0.1365 k=[2, 5, 11, 13, 28, 29, 31]
+gen 7: 2 growing, gen best rho  0.9770, global best rho -0.1365 k=[2, 5, 11, 13, 28, 29, 31]
+gen 8: 1 growing, gen best rho  0.1779, global best rho -0.1365 k=[2, 5, 11, 13, 28, 29, 31]
+gen 9: 3 growing, gen best rho  2.1734, global best rho -0.1365 k=[2, 5, 11, 13, 28, 29, 31]
+
+best rho -0.1365
+template k=[2, 5, 11, 13, 28, 29, 31]
+  rate_n=0.4906 rate_exp=0.4526 rate_inf=0.6019 power_exp=1.491 subexp_d=0.05
+  relative rho=-0.0162 (log k_n / k_n^ref slope), last increment -0.2973
+  AIC best P, BIC best P, growing order True
+     model      RSS      AIC      BIC
+         E   0.6526   -12.61   -12.72
+         P   0.1355   -23.61   -23.72
+         M   0.1333   -21.72   -21.89
+         S   0.1383   -21.47   -21.63 d=0.05
+         I   0.1354   -21.62   -21.78 d=1.01
+params {"a": [[0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 0], [0, 1, 0, 0, 1, 1, 0, 1, 1, 0, 0]], "b": [[1, 0, 0, 1, 1, 1, 0, 1, 1, 0, 1], [1, 0, 0, 1, 0, 1, 1, 1, 1, 1, 0]], "omask": [1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1]}
+=== m=11 exit 0 at 00:35:07
+=== m=12 start 00:35:07
+large search m=12 d=4096 k=2 nmax=10 samples=24 generations=10
+gen 0: no growing sample
+gen 1: 1 growing, gen best rho  2.3244, global best rho  2.3244 k=[2, 2, 4, 11, 25, 37, 92]
+gen 2: 3 growing, gen best rho  2.1734, global best rho  2.1734 k=[1, 2, 2, 4, 8, 8, 8, 16, 32, 64]
+gen 3: 1 growing, gen best rho  0.0571, global best rho  0.0571 k=[2, 5, 11, 13, 28, 32, 40, 56, 128, 160]
+gen 4: 2 growing, gen best rho  0.3410, global best rho  0.0571 k=[2, 5, 11, 13, 28, 32, 40, 56, 128, 160]
+gen 5: 2 growing, gen best rho  2.1734, global best rho  0.0571 k=[2, 5, 11, 13, 28, 32, 40, 56, 128, 160]
+gen 6: 1 growing, gen best rho  0.6496, global best rho  0.0571 k=[2, 5, 11, 13, 28, 32, 40, 56, 128, 160]
+gen 7: no growing sample
+gen 8: 1 growing, gen best rho  2.3120, global best rho  0.0571 k=[2, 5, 11, 13, 28, 32, 40, 56, 128, 160]
+gen 9: 2 growing, gen best rho  0.2288, global best rho  0.0571 k=[2, 5, 11, 13, 28, 32, 40, 56, 128, 160]
+
+best rho  0.0571
+template k=[2, 5, 11, 13, 28, 32, 40, 56, 128, 160]
+  rate_n=0.5075 rate_exp=0.4471 rate_inf=0.5551 power_exp=1.837 subexp_d=0.52
+  relative rho=0.0145 (log k_n / k_n^ref slope), last increment -0.1220
+  AIC best M, BIC best M, growing order True
+     model      RSS      AIC      BIC
+         E   0.6110   -23.95   -23.35
+         P   0.7781   -21.53   -20.93
+         M   0.2838   -29.62   -28.71
+         S   0.3201   -28.42   -27.51 d=0.52
+         I   0.4080   -25.99   -25.08 d=1.48
+params {"a": [[0, 1, 0, 0, 0, 1, 1, 0, 1, 0, 0, 0], [0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 1, 0]], "b": [[0, 1, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0], [1, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0]], "omask": [1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0]}
+=== m=12 exit 0 at 00:35:40
+=== m=13 start 00:35:40
+large search m=13 d=8192 k=2 nmax=10 samples=24 generations=10
+gen 0: 1 growing, gen best rho  0.0571, global best rho  0.0571 k=[2, 5, 11, 13, 28, 32, 40, 56, 128, 160]
+gen 1: 2 growing, gen best rho  2.1734, global best rho  0.0571 k=[2, 5, 11, 13, 28, 32, 40, 56, 128, 160]
+gen 2: 1 growing, gen best rho  2.1734, global best rho  0.0571 k=[2, 5, 11, 13, 28, 32, 40, 56, 128, 160]
+gen 3: no growing sample
+gen 4: 3 growing, gen best rho -0.0521, global best rho -0.0521 k=[2, 5, 10, 14, 23, 25, 29, 31, 76, 80]
+gen 5: 5 growing, gen best rho  0.2288, global best rho -0.0521 k=[2, 5, 10, 14, 23, 25, 29, 31, 76, 80]
+gen 6: 3 growing, gen best rho  0.0571, global best rho -0.0521 k=[2, 5, 10, 14, 23, 25, 29, 31, 76, 80]
+gen 7: no growing sample
+gen 8: 2 growing, gen best rho  0.0571, global best rho -0.0521 k=[2, 5, 10, 14, 23, 25, 29, 31, 76, 80]
+gen 9: 2 growing, gen best rho  0.1681, global best rho -0.0521 k=[2, 5, 10, 14, 23, 25, 29, 31, 76, 80]
+
+best rho -0.0521
+template k=[2, 5, 10, 14, 23, 25, 29, 31, 76, 80]
+  rate_n=0.4382 rate_exp=0.3647 rate_inf=0.4999 power_exp=1.539 subexp_d=0.24
+  relative rho=-0.0679 (log k_n / k_n^ref slope), last increment -0.2939
+  AIC best M, BIC best M, growing order True
+     model      RSS      AIC      BIC
+         E   0.8910   -20.18   -19.57
+         P   0.4066   -28.03   -27.42
+         M   0.3182   -28.48   -27.57
+         S   0.3380   -27.87   -26.97 d=0.24
+         I   0.3589   -27.27   -26.37 d=1.17
+params {"a": [[0, 1, 1, 0, 0, 1, 0, 1, 0, 1, 1, 0, 0], [0, 1, 0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 1]], "b": [[1, 0, 1, 1, 0, 1, 0, 0, 1, 1, 0, 0, 0], [1, 0, 0, 1, 1, 0, 0, 1, 1, 0, 0, 0, 1]], "omask": [1, 1, 1, 0, 0, 0, 0, 1, 1, 0, 0, 0, 1]}
+=== m=13 exit 0 at 00:36:36

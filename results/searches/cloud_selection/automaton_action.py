@@ -198,6 +198,59 @@ def tail_relative_action(ns, ks, orders=None, window=5):
     return act
 
 
+def long_window_certificate(ns, ks, orders=None, window=6):
+    """Growth certificate over the last `window` exact levels.
+
+    The four-level test in `sequence_action` is local.  A slow group can
+    spend two or three levels on a plateau and then grow again, so a
+    short window can reject a live group, and a window that stops just
+    before a plateau can accept a dead one.  The long-window test asks
+    for order growth from the first to the last level of the window and
+    for no order decrease, and reports the strict, flat and decreasing
+    step counts, the final plateau length, the class behaviour, and the
+    relative action fitted on the same window.
+    """
+    ns = [int(n) for n in ns]
+    ks = [int(k) for k in ks]
+    n = min(window, len(ns), len(ks))
+    if orders is not None:
+        orders = [int(o) for o in orders]
+        n = min(n, len(orders))
+    if n < 2:
+        return None
+    ns_w, ks_w = ns[-n:], ks[-n:]
+    out = dict(window=n, ns=ns_w, ks=ks_w,
+               orders=list(orders[-n:]) if orders is not None else None)
+    if orders is not None:
+        ow = out["orders"]
+        strict = sum(1 for i in range(n - 1) if ow[i + 1] > ow[i])
+        flat = sum(1 for i in range(n - 1) if ow[i + 1] == ow[i])
+        dec = sum(1 for i in range(n - 1) if ow[i + 1] < ow[i])
+        tail = 0
+        for i in range(n - 1, 0, -1):
+            if ow[i] == ow[i - 1]:
+                tail += 1
+            else:
+                break
+        out.update(order_strict_steps=strict, order_flat_steps=flat,
+                   order_decreases=dec, order_tail_plateau=tail,
+                   order_growth=ow[-1] > ow[0],
+                   order_nondecreasing=dec == 0)
+    out["class_nondecreasing"] = all(
+        ks_w[i + 1] >= ks_w[i] for i in range(n - 1))
+    out["class_growth"] = ks_w[-1] > ks_w[0]
+    t = [math.log(k) - math.log(reference_k(m))
+         for m, k in zip(ns_w, ks_w)]
+    out["rel_t"] = t
+    out["rel_slope"] = float(np.polyfit(
+        np.asarray(ns_w, float), np.asarray(t, float), 1)[0])
+    out["rel_increment"] = t[-1] - t[-2]
+    out["growing"] = bool(
+        orders is not None and out["order_growth"]
+        and out["order_nondecreasing"])
+    return out
+
+
 def sequence_action(ns, ks, orders=None):
     """The action of one exact sequence and its growth-law diagnostics."""
     ns = list(ns)

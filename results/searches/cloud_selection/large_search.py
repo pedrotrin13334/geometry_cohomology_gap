@@ -80,12 +80,18 @@ def bitwise_automaton(params, m, k=2):
 
 
 def evaluate_params(params_list, m, nmax, k=2, cap=100000, kcap=5000,
-                    threads=0, screen_level=None, keep_frac=0.5):
+                    threads=0, screen_level=None, keep_frac=0.5,
+                    budget=1 << 30):
     """Exact level sequences for a list of template points.
 
     With screen_level set, every sample is evaluated to that level and
     only the better keep_frac is extended to nmax.  The high levels
     dominate the cost, so successive halving cuts the rung time.
+    `budget` is the total memory budget handed to max_order_for, in the
+    same units.  The default 1 GB keeps a parallel batch around 128 MB
+    per thread.  A long-window certificate needs levels 12 to 13, where
+    large groups need 2 to 8 GB, so the budget is raised explicitly
+    for those runs.
     """
     d = 1 << m
     autos = [bitwise_automaton(p, m, k) for p in params_list]
@@ -98,7 +104,7 @@ def evaluate_params(params_list, m, nmax, k=2, cap=100000, kcap=5000,
         tables = [(autos[i].trans, autos[i].out) for i in alive]
         deg = 1 << n
         cap_n = automata_c.max_order_for(deg, threads=threads,
-                                         total_budget=1 << 30,
+                                         total_budget=budget,
                                          order_cap=cap)
         cres = automata_c.evaluate_level_batch_full(
             2, d, tables, n, cap_n, kcap, threads=threads, ngens=k)
@@ -259,24 +265,48 @@ def mutate(p, rng, m, rate):
 def _score_all(params, m, k, nmax, cap, kcap, threads,
                min_levels=None, econ_max=0.5, econ_central_max=0.5,
                econ_penalty=2.0, econ_window=5,
-               screen_level=None, keep_frac=0.5):
-    """Score every parameter point.  key is None for rejected points."""
+               screen_level=None, keep_frac=0.5,
+               budget=1 << 30, cert_window=None):
+    """Score every parameter point.  key is None for rejected points.
+
+    With cert_window set, the growth gate and the key are the long
+    window certificate over the last cert_window levels.  The window
+    must exceed the length of the plateaus a live group can spend
+    between growth steps, and the evaluation must reach its end, so
+    nmax and budget have to be raised together.
+    """
     res = evaluate_params(params, m, nmax, k=k, cap=cap, kcap=kcap,
                           threads=threads, screen_level=screen_level,
-                          keep_frac=keep_frac)
+                          keep_frac=keep_frac, budget=budget)
     floor = min_levels if min_levels is not None else max(6, nmax - 3)
+    need = floor if cert_window is None else max(floor, cert_window)
     out = []
     for p, r in zip(params, res):
         act = None
+        cert = None
         key = None
-        if len(r["ns"]) >= floor:
-            act = aa.tail_relative_action(r["ns"], r["classes"],
-                                          r["orders"])
-            if act is not None and act["growing"]:
+        if len(r["ns"]) >= need:
+            if cert_window is not None:
+                cert = aa.long_window_certificate(
+                    r["ns"], r["classes"], r["orders"],
+                    window=cert_window)
+                growth = cert is not None and cert["growing"]
+                slope = cert["rel_slope"] if cert is not None else None
+            else:
+                act = aa.tail_relative_action(r["ns"], r["classes"],
+                                              r["orders"])
+                growth = act is not None and act["growing"]
+                slope = ((act["tail_rho"] if act["tail_rho"] is not None
+                          else act["rel_rate"])
+                         if act is not None else None)
+            if growth:
+                if act is None:
+                    act = aa.tail_relative_action(
+                        r["ns"], r["classes"], r["orders"])
+                    act["long_window"] = cert
                 act["central"] = r["central"]
                 act["maxclass"] = r["maxclass"]
-                key = (act["tail_rho"] if act["tail_rho"] is not None
-                       else act["rel_rate"])
+                key = slope
                 to = r["orders"][-econ_window:]
                 tc = r["classes"][-econ_window:]
                 ratio = (max(c / o for o, c in zip(to, tc))
@@ -305,26 +335,40 @@ def search(m, k, nmax, samples, generations, threads=0, cap=100000,
            kcap=5000, seed_params=None, seed=0, save_path=None,
            min_levels=None, econ_max=0.5, econ_central_max=0.5,
            econ_penalty=2.0, econ_window=5, uniform_mix=0.2,
-           screen_level=None, keep_frac=0.5, verbose=True):
+           screen_level=None, keep_frac=0.5, verbose=True,
+           budget=1 << 30, cert_window=None):
     rng = random.Random(seed)
     dist = BitDistribution(m, seed_params=seed_params,
                            alpha=0.3 if seed_params is not None else 0.0)
     archive = []
     best = None
     history = []
+    # The seed is evaluated explicitly, so the search starts from the
+    # known baseline instead of hoping the distribution samples it.
+    if seed_params is not None:
+        seed_scores = _score_all(
+            [seed_params], m, k, nmax, cap, kcap, threads,
+            min_levels=min_levels, econ_max=econ_max,
+            econ_central_max=econ_central_max, econ_penalty=econ_penalty,
+            econ_window=econ_window, screen_level=screen_level,
+            keep_frac=keep_frac, budget=budget,
+            cert_window=cert_window)
+        for key, act, p in seed_scores:
+            if key is not None:
+                best = (key, act, p)
+                archive.append((key, p))
     print("large search m=%d d=%d k=%d nmax=%d samples=%d generations=%d"
           % (m, 1 << m, k, nmax, samples, generations), flush=True)
     for gen in range(generations):
         params = [dist.sample(rng, uniform_mix) for _ in range(samples)]
-        res = evaluate_params(params, m, nmax, k=k, cap=cap, kcap=kcap,
-                              threads=threads)
         scores = _score_all(params, m, k, nmax, cap, kcap, threads,
                             min_levels=min_levels, econ_max=econ_max,
                             econ_central_max=econ_central_max,
                             econ_penalty=econ_penalty,
                             econ_window=econ_window,
                             screen_level=screen_level,
-                            keep_frac=keep_frac)
+                            keep_frac=keep_frac, budget=budget,
+                            cert_window=cert_window)
         scored = [(key, act, p) for key, act, p in scores
                   if key is not None]
         scored.sort(key=lambda t: t[0])
@@ -509,8 +553,16 @@ def main(argv):
         save_path = argv[8]
     elif len(argv) > 7:
         save_path = argv[7]
+    # The long-window certificate needs a deeper evaluation and a larger
+    # memory budget.  Keep the positional interface and take the two
+    # values from the environment, for example
+    #   LARGE_SEARCH_BUDGET=8589934592 LARGE_SEARCH_CERT_WINDOW=6
+    budget = int(os.environ.get("LARGE_SEARCH_BUDGET", str(1 << 30)))
+    cw = os.environ.get("LARGE_SEARCH_CERT_WINDOW")
+    cert_window = int(cw) if cw else None
     search(m, k, nmax, samples, generations, threads=threads,
-           seed_params=seed_params, save_path=save_path)
+           seed_params=seed_params, save_path=save_path,
+           budget=budget, cert_window=cert_window)
     return 0
 
 

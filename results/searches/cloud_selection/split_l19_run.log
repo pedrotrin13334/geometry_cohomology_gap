@@ -1,0 +1,4 @@
+./run_split_l19.sh: line 8: 584921 Killed                  timeout 7200 gap -q -b "split_l19_s$s.g" > "split_l19_s$s.log" 2>&1
+./run_split_l19.sh: line 8: 584923 Killed                  timeout 7200 gap -q -b "split_l19_s$s.g" > "split_l19_s$s.log" 2>&1
+=== split shard summaries
+=== all shards done

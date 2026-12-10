@@ -1,0 +1,23 @@
+level  1 order=2         classes=2     central=2    maxclass=1      status=0
+level  2 order=8         classes=5     central=2    maxclass=2      status=0
+level  3 order=32        classes=11    central=2    maxclass=4      status=0
+level  4 order=64        classes=13    central=2    maxclass=8      status=0
+level  5 order=256       classes=28    central=2    maxclass=16     status=0
+level  6 order=512       classes=29    central=2    maxclass=32     status=0
+level  7 order=1024      classes=31    central=2    maxclass=64     status=0
+level  8 order=131072    classes=308   central=2    maxclass=2048   status=0
+level  9 order=200001    classes=0     central=0    maxclass=0      status=-1
+quick m=6 candidate extended k=[2, 5, 11, 13, 28, 29, 31, 308]
+  rate_n=0.7163 rate_exp=0.5721 rate_inf=0.6247 power_exp=1.917 subexp_d=1.00
+  relative rho=0.1022 (log k_n / k_n^ref slope), last increment 1.6463
+  AIC best E, BIC best E, growing order True
+     model      RSS      AIC      BIC
+         E   1.8525    -7.70    -7.54
+         P   2.8672    -4.21    -4.05
+         M   1.8500    -5.71    -5.48
+         S   1.8525    -5.70    -5.47 d=1.00
+         I   2.1205    -4.62    -4.38 d=2.00
+classes: [2, 5, 11, 13, 28, 29, 31, 308]
+orders: [2, 8, 32, 64, 256, 512, 1024, 131072]
+central: [2, 2, 2, 2, 2, 2, 2, 2]
+maxclass: [1, 2, 4, 8, 16, 32, 64, 2048]

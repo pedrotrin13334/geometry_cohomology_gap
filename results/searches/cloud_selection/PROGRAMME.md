@@ -123,6 +123,25 @@ the three-level growth certificate.
   the cross-entropy comparison.
 - `search_binary_d4.json`: relaxed search history and best atom.
 - `binary_two_state_ext.log`: the extended binary two-state sequence.
+- `ground_truth_m2.json.gz`, `ground_truth_m3.json.gz`: the exhaustive
+  template ground truths, compressed.
+- `large_search_m10_cloud.json`: the economical 1024-state candidate.
+- `search_quick_m4.json` to `search_quick_m13.json`: the ten-level
+  rung searches, including the m=11, 12, 13 probes.
+- `seed_m11_from_m10.json`, `seed_m12_from_m10.json`,
+  `seed_m13_from_m10.json`: the zero-filled cross-size seeds.
+- `champion_fast.log`, `champion_fast2.log`: the order-first,
+  pc-group champion profile at levels 21 to 25.
+- `seed_m3_activity.log`, `seed_m3_activity2.log`: the champion
+  ActivityPerm profile at levels 16 to 21.
+- `split_val_10_11_v2.log`: the split-test validation at levels 10 to
+  11, k11 = 92 + 1 + 7.
+- `cloud_split_pilot2.log`: the five-class level-19 pilot.
+- `split_l19_s0.log` to `split_l19_s3.log`: the partial level-19
+  split run that failed on memory.
+- Scripts: `gap_split_sweep.py`, `gap_champion_fast.py`,
+  `gap_seed_m3_activity.py`, `long_window_report.py`, and
+  `run_split_l19.sh`.
 
 ## Current status
 
@@ -168,6 +187,37 @@ the three-level growth certificate.
   samples and 15 generations both seeds find -0.0914, while 16 by 12
   still misses it.  The d=64 candidate remains provisional until the
   m=3 check and the fixed large-budget rerun.
+- The m=2 and m=3 ground truths are stored compressed.  The m=3 ground
+  truth has 4946 passing points and best key -0.12424.
+- The ten-level objective is not a valid selection criterion.  Its
+  champion at m=3 grows in steps, so the four-level test either misses
+  the coming plateau or rejects a live group depending on where the
+  window ends.  At nmax 12 the four-level test rejects the champion
+  because levels 9 to 12 are 256, 512, 512, 512, while the six-level
+  window over 7 to 12 accepts it.
+- The champion is infinite.  The order is 16384 at levels 18 to 20,
+  32768 at 21, and 65536 at 22 to 24, with classes 160, 160, 160,
+  224 and 352.  The level-23 and level-24 kernels are trivial, so
+  k23 = k24 = k22.  The class rate over 16 to 24 is 0.143 per level
+  against the tower's 0.316, and the relative slope is -0.151 over 17
+  to 24, -0.121 over 19 to 24, and -0.179 over 21 to 24.  It was
+  wrongly called a finite trap earlier.
+- The long-window certificate is implemented in `automaton_action.py`
+  and wired into `large_search.py` as `cert_window` and `budget`.
+- The economical 1024-state candidate has k19 = 1552, order 2^24, and
+  a positive relative slope, +0.067 over 14 to 19, so it does not beat
+  the tower.
+- The central-extension split test is validated at levels 10 to 11:
+  k11 = 92 + 1 + 7 = 100.  The four-shard level-19 count failed on
+  memory, with two shards killed, and needs a one- or two-process
+  rerun.
+- Zero-fill embedding is exact exactly when a[x][m-1] = 0.  The
+  champion satisfies it and reproduces its exact sequence at m=4, 5
+  and 8.  The candidate has a[1][9] = 1 and its m=11 zero fill
+  collapses to [1, 2, 4, 4, 8, 8, 8, 8, 16, 16, 16].
+- The fast champion profile computes the order first and counts
+  classes in a pc-group image.  At level 21 the pc class count takes
+  5.7 s against 73.7 s for the direct permutation-group classes.
 
 ## Caveats
 
@@ -182,7 +232,18 @@ determine it.
 The automaton tables are discrete. The continuous automaton layer is a
 relaxation whose atoms are the actual automata, and the action is
 integer-valued at the atoms. Finite-level data can rank candidates but
-cannot certify subexponential growth. The template cross-entropy has
-not yet passed the small-template ground-truth check, so large-state
-results from it remain provisional. The template family itself limits
-what the search can reach.
+cannot certify subexponential growth. The m=2 ground truth is reached
+with the entropy floor at a larger budget, while the m=3 check remains
+coverage-limited, so large-state results from the cross-entropy remain
+provisional. The template family itself limits what the search can
+reach, and the cyclic template is not nested, so cross-size warm starts
+are exact only under the top-coefficient condition.
+
+The champion's lead is not yet asymptotic.  Its most recent two-level
+rate at the 21 and 22 growth steps is 0.39, above the tower's 0.32, so
+the negative long-window slope is partly a low intercept.  The class
+growth is stepwise and mirrors the order growth, so the rate depends
+on the window.  Level 25 is the next test, and after it the question
+is whether the order at 65536 is another temporary plateau or a
+ceiling.  The level-19 split count is also pending after the memory
+failure of the four-way run.

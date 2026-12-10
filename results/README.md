@@ -217,18 +217,40 @@ conjugacy classes of the pc group, not element enumeration of the
   exactly and matches the GAP binary two-state scan on all 252 values.
 - `searches/cloud_selection/automaton_action.py`: growth-law fits, the
   tower-relative action rho, the gauge checks (state relabeling and
-  alphabet conjugation), and the relaxed search with the elitist
-  archive.
+  alphabet conjugation), `long_window_certificate`, and the relaxed
+  search with the elitist archive.
 - `searches/cloud_selection/large_search.py`: the bitwise template
-  cross-entropy for large-state machines.
+  cross-entropy for large-state machines, with `cert_window` and
+  `budget` for long-window selection.
+- `searches/cloud_selection/ground_truth.py` and
+  `ground_truth_m2.json.gz`, `ground_truth_m3.json.gz`: the exhaustive
+  template ground truths, stored compressed.
+- `searches/cloud_selection/large_search_m10_cloud.json`: the
+  economical 1024-state candidate, k19 = 1552 with order 2^24 and a
+  positive relative slope of +0.067 over levels 14 to 19.
+- `searches/cloud_selection/gap_split_sweep.py`: the central-extension
+  split test, `k(E) = k(Q) + (p-1)(1+|S|)`, validated at levels 10 to
+  11 where k11 = 92 + 1 + 7. `cloud_split_pilot2.log` holds the
+  five-class level-19 pilot, and the four-shard level-19 run failed on
+  memory, leaving `split_l19_s0.log` to `split_l19_s3.log`.
+- `searches/cloud_selection/gap_champion_fast.py`,
+  `gap_seed_m3_activity.py` and `long_window_report.py`: the champion
+  profile. The order-first, pc-group version gives the m=3 champion
+  order 65536 and 352 classes at levels 22 and 23, with a relative
+  slope of -0.147 over 16 to 23. The ten-level objective is not a
+  valid selection criterion because the growth is stepwise.
+- `searches/cloud_selection/search_quick_m4.json` to
+  `search_quick_m13.json` and `seed_m11_from_m10.json` to
+  `seed_m13_from_m10.json`: the ten-level rungs and the zero-filled
+  cross-size seeds. Zero fill is exact only when a[x][m-1] = 0.
 - `searches/cloud_selection/scan_binary_d2_fast.csv` and
   `scan_binary_d3_fast.csv`: accelerated exact scans.
 - `searches/cloud_selection/large_search_m6.json`: d=64 template
   search history and best parameter point.
 - `searches/cloud_selection/template_ce_validation_m2.txt`: the m=2
   exhaustive ground truth and the cross-entropy comparison. The
-  cross-entropy missed the exhaustive optimum, so large-state results
-  remain provisional.
+  cross-entropy missed the exhaustive optimum at the original budget,
+  and the entropy floor fixes it only with a larger budget.
 - `searches/cloud_selection/scan_ternary_d2_partial.csv`: the preserved
   partial ternary scan. The GAP fallback chunking was the bottleneck,
   and the chunk size is now 8.
