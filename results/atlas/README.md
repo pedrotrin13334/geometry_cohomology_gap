@@ -32,13 +32,37 @@ soon as it is computed.
 - `site_pass.py`: computes the orbital rank and the Gibbs barcode at
   every collected level for a chosen source.
 - `shards_sites/`, `sites_v0.tsv`, `sites_family.tsv`,
-  `sites_automata3.tsv`, `monitor_sites.log`: the site-pass
-  checkpoints, merged tables and monitor trace.
+  `sites_automata3.tsv`, `sites_automata2t.tsv`, `sites_towers.tsv`,
+  `monitor_sites.log`: the site-pass checkpoints, merged tables and
+  monitor trace.
 - `automata3_sweep.py`: the exhaustive 3-state binary universe, 5832
   automata at levels 1 to 4, with batch checkpoints and a fingerprint
   collector.
 - `shards_a3/`, `automata3_sweep.json`, `monitor_a3.log`: its batch
   tables, collected fingerprints and monitor trace.
+- `automata_scan.py`: the generalized exhaustive scan for any
+  `n`-state, `d`-letter Mealy universe, with the count
+  `(d! n^d)^n`.
+- `shards_scan/`, `scripts_scan/`, `automata2t_sweep.json`,
+  `monitor_scan_a2t.log`: the 2-state ternary run.
+- `automata_scan_c.py`: the C-core fast path for large universes, with
+  the levels-1-3 screen and the level-4 shortlist.
+- `shards_scan_c/`, `automata4b_sweep.json`,
+  `monitor_scan_c_a4b.log`: the four-state binary C scan.
+- `enrich_a4b.py`: the GAP enrichment of the 25 four-state
+  fingerprints with the full level data and the orbital and Gibbs
+  sites.
+- `automata4b_enriched.json`, `sites_automata4b.tsv`,
+  `shards_enrich_a4b*/`: its enriched table, site rows and
+  checkpoints.
+- `classpoor_census.py`: the finite-group class-poor census up to order
+  255, with the class exponent `log k / log |G|` for every group.
+- `classpoor_census.json`, `classpoor_census.tsv`, `shards_census/`,
+  `monitor_census.log`: its collected table, records and checkpoints.
+- `classpoor_towers.py`: the iterated wreath-product tower scan over
+  the transitive groups of degree 2 to 8.
+- `classpoor_towers.json`, `shards_towers/`, `monitor_towers.log`: its
+  towers, exponents and checkpoints.
 - `atlas_db.py`: the SQLite build with the growth prefilter, the
   class-growth prediction and the five-site necessity layer.
 - `atlas.sqlite`: the database built from the collected JSON files.
@@ -115,9 +139,18 @@ records the load average and available memory throughout.
 cd results/atlas
 python3 -u atlas_run.py [nmax] [class_cap] [workers]
 python3 -u family_sweep.py [seconds] [workers] [nmax]
-python3 -u site_pass.py v0|family|automata3 [workers]
+python3 -u site_pass.py v0|family|automata3|automata2t|towers [workers]
 python3 -u automata3_sweep.py [seconds] [workers] [nmax] [cap]
-python3 atlas_db.py atlas_v0.json family_sweep.json automata3_sweep.json
+python3 -u automata_scan.py [seconds] [workers] [nmax] [cap] \
+    [states] [alphabet] [batch]
+python3 -u automata_scan_c.py [seconds] [threads] [nmax] [cap] \
+    [states] [alphabet] [batch] [class_cap] [screen_rate]
+python3 -u enrich_a4b.py [workers] [nmax] [cap]
+python3 -u classpoor_census.py [seconds] [workers] [max_order]
+python3 -u classpoor_towers.py [seconds] [workers] [nmax] [cap]
+python3 atlas_db.py atlas_v0.json family_sweep.json \
+    automata3_sweep.json classpoor_towers.json automata2t_sweep.json \
+    automata4b_enriched.json
 ```
 
 The defaults of `atlas_run.py` are `nmax = 6`, `class_cap = 1000000`,
@@ -175,18 +208,47 @@ schema has six main layers: `presentation` (the recipe), `level`
 status), `growth` (the derived features and the prefilter flags),
 `prediction` (the class-growth rate forecast), `site_level` (the five
 site payloads per level) and `site_summary` (the per-site comparison
-signature).  The derived layers are the separation tables `pair_site`
-and `site_necessity`, and the relation layer `presentation_class` and
-`relation`.  Every site row is tagged `group` or `presentation`.  The
-order is stored three ways, `order_text`, `order_bits` and the prime
-exponent, so a 2-group of order 2^42 costs two small integers.  The
-abelian invariants and the centralizer spectrum are stored as canonical
-strings, and the derived order is `order / abelian_order`.
+signature).  The derived layers are the packed separation table `pair`,
+`site_necessity`, `site_value` and `site_level`, and the relation layer
+`presentation_class` and `relation`.  Every site row is tagged `group`
+or `presentation`.  The order is stored three ways, `order_text`,
+`order_bits` and the prime exponent, so a 2-group of order 2^42 costs
+two small integers.  The abelian invariants and the centralizer
+spectrum are stored as canonical strings, and the derived order is
+`order / abelian_order`.
+
+### Storage and compression
+
+The first 536-presentation build was 45 MB, and 42 MB of it was the
+long-format `pair_site` table: one row per pair and site, with the site
+name and the status text repeated.  The `pair` table now stores one row
+per unordered pair with five status codes (0 agrees, 1 separates, 2
+undecidable) and five level counts.  Pair storage fell from 42 MB to
+6.4 MB.  The `site_level` table now stores a reference into
+`site_value`, which holds the 1353 unique `(site, signature, payload)`
+triples instead of 11760 repeated rows; `site_level` plus `site_value`
+is 2.2 MB against 2.9 MB.  The final 561-presentation database is 9.6
+MB, a 4.7x reduction, and builds in 2.2 seconds including VACUUM.  The
+views `v_site_separation` and `v_pair_summary` unpack the packed pair
+table, so the query interface is unchanged.  The remaining large
+objects are the pair table (6.4 MB) and the site value/level pair (2.2
+MB).  Packing the five statuses and level counts into bitfields could
+halve the pair table, and normalizing the `site_summary` signatures
+would save about 0.5 MB, but these are small compared with the first
+4.7x.
 
 The `growth` row stores `order_rate`, `class_rate`, `class_rate_prev`,
-`abelian_rate`, `alpha = log k / log |G'|`, `alpha_trend`, the orbit
-ratio `k |A|^2 / |G|`, the metabelian and finite flags, and the
-prefilter decision.  The three exclusion rules are:
+`abelian_rate`, `alpha = log k / log |G'|`, `alpha_g = log k /
+log |G|`, `alpha_trend`, `abelian_rank` (the number of invariant
+factors of the last abelianization), the orbit ratio `k |A|^2 / |G|`,
+the metabelian and finite flags, and the prefilter decision.  Across
+the 426 presentations with a level exponent, the smallest `alpha_g` at
+depth at least two is 0.351 (the A4 tower), and only the finite class
+has an order rate at most 0.02.  The correlation of `alpha_g` with the
+order rate is -0.67 and with the abelian rank is -0.57, so faster order
+growth and a larger abelianization both lower the exponent without
+producing a slow-order-growth group with growing classes.  The three
+exclusion rules are:
 
 - `finite`: the order and the class number are constant in the last
   two levels.
@@ -304,7 +366,12 @@ their common levels and every other site agrees.  A witness is
 **full** when all five sites are populated for both presentations.  It
 is **provisional** when some site is unpopulated, because a missing
 site might also separate the pair.  Only a full witness of a
-group-level site certifies non-isomorphism.
+group-level site certifies non-isomorphism.  Comparisons are made only
+between presentations over the same tree degree (`presentation.degree`).
+The orbital rank is an invariant of the action on the level points, so
+a binary and a ternary presentation at the same level index are not
+comparable.  Cross-degree pairs are marked undecidable and never
+produce witnesses.
 
 The views are:
 
@@ -344,7 +411,8 @@ WHERE status = 'separates';
 
 SELECT * FROM v_pair_summary WHERE separating_sites = 1;
 
-SELECT * FROM v_pair_summary WHERE separating_sites = 0;
+SELECT * FROM v_pair_summary WHERE separating_sites = 0
+AND undecidable_sites = 0;
 ```
 
 The last two queries are the search interface.  A pair with exactly
@@ -580,15 +648,103 @@ witnesses, for example `a3_0692245f3f` against the metabelian
 Grigorchuk class and `a3_d6047acb3c` against `basilica`.  In those
 pairs the four group-level sites agree and the barcode differs, so the
 first full site-necessity witnesses are presentation-level.  The
-strict view `v_all_sites_necessary` remains empty because no
-group-level site is ever the unique separator.
+strict view `v_all_sites_necessary` remains empty at this horizon.
 
-The same counting gives 64 two-state binary automata, 2304 two-state
-ternary automata, 1,048,576 four-state binary automata and 4,251,528
-three-state ternary automata.  The three-state binary universe is the
-cheapest complete one.  The two-state ternary and four-state binary
-universes are the next exhaustive targets, with a level-1/2
-fingerprint dedupe in the C core before the GAP pass.
+`automata_scan.py` generalizes the sweep to any `n`-state, `d`-letter
+universe, with the count `(d! n^d)^n`.  The 2-state ternary universe is
+complete: 2304 automata, 34 unique fingerprints, 20 heuristic_rate, 9
+finite and 5 orbit_bound, no candidates, in 42 seconds.  The 4-state
+binary universe (1,048,576 automata) is complete at levels 1 to 3 with
+a level-4 pass on the shortlist: 25 unique fingerprints, 0 candidates,
+in 35 seconds.  The lowest class rates are 0.534, 0.545, 0.552 and
+0.640, all heuristic_rate.  The remaining small space is the 4,251,528
+three-state ternary automata, which needs symmetry reduction before a
+full pass.
+
+`automata_scan_c.py` is the fast path for the large universes.  It uses
+the C core of the search (`automata_core.c`), which enumerates the level
+groups and counts conjugacy classes with an orbit method and OpenMP.  On
+the same 2000 four-state automata the C core reproduces the GAP level
+data exactly, with 0 mismatches over 83,681 checked level rows, and
+takes about one second at level 4 instead of 107 seconds.  The screen
+evaluates levels 1 to 3 for every automaton and level 4 only for the
+shortlist whose three-level class rate is at most 0.8 or is decaying.
+That flagged 162,192 of the 1,048,576 automata, 15.5 percent, and cut
+the full universe from a projected three hours of GAP work to 35
+seconds.  The spectrum, abelianization and derived data are not
+computed at the screen stage; they are left to a GAP pass on the
+shortlist and the unique fingerprints.
+
+The 25 four-state fingerprints were enriched with GAP at levels 1 to 4
+and at the orbital and Gibbs sites (`enrich_a4b.py`, 100 level rows and
+100 site rows, 14 seconds).  The enrichment matches the C screen on
+every checked order and class number.  The enriched classes are
+ingested as the source `automata4b`, bringing the database to 561
+presentations.  The Gibbs site then has 250 full witnesses over 106
+presentations, all same-degree; the extension site keeps its
+`tw_8_2`/`tw_8_3` witness and the orbital site has none.  The strict
+all-five view remains empty.
+
+### Phase two: class-poor census and wreath towers
+
+The census `classpoor_census.py` evaluated all 7011 SmallGroups groups
+of order 2 to 255 in 221 seconds and recorded the class exponent
+`alpha = log k / log |G|`.  The class-poor record holders are
+
+| order | SmallGroup | classes | alpha | note |
+|---|---|---|---|---|
+| 168 | (168,42) | 6 | 0.350 | PSL(2,7) |
+| 200 | (200,44) | 8 | 0.392 | second derived order 25 |
+| 60 | (60,5) | 5 | 0.393 | A5 |
+| 168 | (168,43) | 8 | 0.406 | second derived order 8 |
+| 120 | (120,34) | 7 | 0.406 | second derived order 60 |
+
+The p-groups sit higher.  The best order 128 group has alpha 0.544 and
+the best order 243 group has alpha 0.536, so the class-poor seeds are
+the simple and near-simple groups, not the p-groups.
+
+The tower scan `classpoor_towers.py` ran all 86 transitive groups of
+degree 2 to 8 as bases, with `G_n = A wr G_{n-1}` (the level quotients
+of the self-similar closure), levels 1 to 6 and order cap five
+million.  There are no prefilter candidates.  Eleven towers have a
+decreasing class exponent.  The lowest last-level exponents are A4 at
+0.351 (trend -0.207, class rate 2.97), the degree-5 dihedral base at
+0.386 (-0.216, rate 3.95), the degree-6 base of index 2 at 0.411
+(-0.202, rate 4.06) and S3 at 0.431 (-0.182, rate 1.99).  The largest
+drops are C3 at -0.480, C2 at -0.477 and C4 at -0.354, but their last
+exponents are still 0.52 to 0.65.  Every measured tower keeps a
+positive class rate between 1.56 and 7.19, so the class-poor mechanism
+lowers the exponent without reaching subexponential growth at this
+depth.  The seeds with the lowest alpha, PSL(2,7) and A5, have level-2
+orders far beyond the five-million cap and cannot be reached by direct
+class enumeration.
+
+The site pass on the 86 tower representatives (100 level rows, 54
+seconds) completed the five-site data for all 502 presentations.  The
+2-state ternary sweep then added 34 more presentations, and its site
+pass (119 rows, 54 seconds) brought the database to 536 presentations
+with all five sites populated.  Site comparisons are restricted to
+presentations over the same tree degree, because the orbital rank is
+an invariant of the action on the level points: a binary and a ternary
+presentation at the same level index act on different point sets.
+Cross-degree pairs are marked undecidable in `pair_site` and never
+produce witnesses.  The `presentation.degree` column records the tree
+degree.  The
+extension site gained a full group-level witness: `tw_8_2` against
+`tw_8_3`.  Both are order-8 abelian level groups with eight classes,
+the same spectrum, the same orbital rank and the same barcode, but
+their abelian invariants are C2 x C4 against C2^3, so the extension
+site is the unique separator.  The Gibbs site has 124 full witnesses
+over 76 presentations.  The strict `v_all_sites_necessary` view is
+still empty, but the per-site layer now contains both a group-level
+witness (extension) and presentation-level witnesses (Gibbs).
+
+The phase-two conclusion is that class-poor wreath towers reduce the
+class exponent but do not cross into subexponential growth at the
+measured depth.  The next construction step is the extension recursion
+(`ConjugacyLiftProfile`) for the deep class-poor seeds, or a
+growing-rank construction whose level quotients are simple-like groups
+with `k = |G|^{o(1)}`.
 
 ## Provenance
 

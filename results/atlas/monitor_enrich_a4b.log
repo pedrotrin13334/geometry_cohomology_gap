@@ -1,0 +1,9 @@
+# enrich a4b start 2026-12-10T22:57:45.493255+00:00 tasks 25
+2026-12-10T22:57:45.494581+00:00 load 0.44 mem 29168 MB running 4 queue 21
+2026-12-10T22:57:47.500912+00:00 load 0.97 mem 28699 MB running 4 queue 17
+2026-12-10T22:57:49.509630+00:00 load 0.97 mem 28673 MB running 4 queue 13
+2026-12-10T22:57:51.514153+00:00 load 1.29 mem 28651 MB running 4 queue 9
+2026-12-10T22:57:53.518331+00:00 load 1.29 mem 28703 MB running 4 queue 5
+2026-12-10T22:57:55.524678+00:00 load 1.29 mem 28913 MB running 4 queue 1
+2026-12-10T22:57:57.526913+00:00 load 1.51 mem 28839 MB running 1 queue 0
+# enrich a4b done 14 s

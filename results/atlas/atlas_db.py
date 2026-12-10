@@ -74,7 +74,8 @@ CREATE TABLE IF NOT EXISTS presentation(
   params TEXT,
   source TEXT,
   horizon INTEGER,
-  n_levels INTEGER);
+  n_levels INTEGER,
+  degree INTEGER);
 CREATE TABLE IF NOT EXISTS level(
   presentation_id INTEGER NOT NULL,
   n INTEGER NOT NULL,
@@ -110,7 +111,9 @@ CREATE TABLE IF NOT EXISTS growth(
   excluded_reason TEXT,
   may_be_subexponential INTEGER,
   heuristic_label TEXT,
-  confidence REAL);
+  confidence REAL,
+  alpha_g REAL,
+  abelian_rank INTEGER);
 DROP TABLE IF EXISTS prediction;
 CREATE TABLE prediction(
   presentation_id INTEGER PRIMARY KEY,
@@ -139,13 +142,18 @@ CREATE TABLE prediction(
   rate_eventual REAL,
   floor_binds INTEGER,
   confidence REAL);
+CREATE TABLE IF NOT EXISTS site_value(
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  site TEXT NOT NULL,
+  sig TEXT NOT NULL,
+  payload TEXT,
+  digest TEXT NOT NULL,
+  UNIQUE(site, sig, payload));
 CREATE TABLE IF NOT EXISTS site_level(
   presentation_id INTEGER NOT NULL,
   n INTEGER NOT NULL,
   site TEXT NOT NULL,
-  kind TEXT NOT NULL CHECK(kind IN ('group','presentation')),
-  sig TEXT NOT NULL,
-  payload TEXT,
+  value_id INTEGER NOT NULL,
   PRIMARY KEY(presentation_id, n, site));
 CREATE TABLE IF NOT EXISTS site_summary(
   presentation_id INTEGER NOT NULL,
@@ -157,13 +165,20 @@ CREATE TABLE IF NOT EXISTS site_summary(
   signature TEXT,
   digest TEXT,
   PRIMARY KEY(presentation_id, site));
-CREATE TABLE IF NOT EXISTS pair_site(
-  presentation_a INTEGER NOT NULL,
-  presentation_b INTEGER NOT NULL,
-  site TEXT NOT NULL,
-  status TEXT NOT NULL CHECK(status IN ('separates','agrees','undecidable')),
-  n_common INTEGER NOT NULL,
-  PRIMARY KEY(presentation_a, presentation_b, site));
+CREATE TABLE IF NOT EXISTS pair(
+  a INTEGER NOT NULL,
+  b INTEGER NOT NULL,
+  level_growth INTEGER NOT NULL,
+  cloud INTEGER NOT NULL,
+  extension INTEGER NOT NULL,
+  orbital INTEGER NOT NULL,
+  gibbs INTEGER NOT NULL,
+  nc_level_growth INTEGER NOT NULL,
+  nc_cloud INTEGER NOT NULL,
+  nc_extension INTEGER NOT NULL,
+  nc_orbital INTEGER NOT NULL,
+  nc_gibbs INTEGER NOT NULL,
+  PRIMARY KEY(a, b));
 CREATE TABLE IF NOT EXISTS site_necessity(
   presentation_id INTEGER NOT NULL,
   site TEXT NOT NULL,
@@ -237,8 +252,10 @@ CREATE VIEW v_candidates_rates AS
   FROM v_candidates g
   LEFT JOIN prediction pr ON pr.presentation_id = g.presentation_id;
 CREATE VIEW v_site_levels AS
-  SELECT p.name, l.site, l.n, l.sig, l.payload
-  FROM site_level l JOIN presentation p ON p.id = l.presentation_id;
+  SELECT p.name, sl.site, sl.n, sv.sig, sv.payload
+  FROM site_level sl
+  JOIN site_value sv ON sv.id = sl.value_id
+  JOIN presentation p ON p.id = sl.presentation_id;
 CREATE VIEW v_site_summary AS
   SELECT p.name, p.family, s.site, s.kind, s.populated, s.fires,
          s.n_levels
@@ -279,22 +296,52 @@ CREATE VIEW v_all_sites_populated AS
 CREATE VIEW v_all_sites_firing AS
   SELECT * FROM v_group_sites WHERE firing_sites = 5;
 CREATE VIEW v_site_separation AS
-  SELECT pa.name AS name_a, pb.name AS name_b, ps.site, ps.status,
-         ps.n_common
-  FROM pair_site ps
-  JOIN presentation pa ON pa.id = ps.presentation_a
-  JOIN presentation pb ON pb.id = ps.presentation_b;
+  SELECT pa.name AS name_a, pb.name AS name_b, 'level_growth' AS site,
+         CASE p.level_growth WHEN 0 THEN 'agrees'
+              WHEN 1 THEN 'separates' ELSE 'undecidable' END AS status,
+         p.nc_level_growth AS n_common
+  FROM pair p JOIN presentation pa ON pa.id = p.a
+              JOIN presentation pb ON pb.id = p.b
+  UNION ALL
+  SELECT pa.name, pb.name, 'cloud',
+         CASE p.cloud WHEN 0 THEN 'agrees'
+              WHEN 1 THEN 'separates' ELSE 'undecidable' END,
+         p.nc_cloud
+  FROM pair p JOIN presentation pa ON pa.id = p.a
+              JOIN presentation pb ON pb.id = p.b
+  UNION ALL
+  SELECT pa.name, pb.name, 'extension',
+         CASE p.extension WHEN 0 THEN 'agrees'
+              WHEN 1 THEN 'separates' ELSE 'undecidable' END,
+         p.nc_extension
+  FROM pair p JOIN presentation pa ON pa.id = p.a
+              JOIN presentation pb ON pb.id = p.b
+  UNION ALL
+  SELECT pa.name, pb.name, 'orbital',
+         CASE p.orbital WHEN 0 THEN 'agrees'
+              WHEN 1 THEN 'separates' ELSE 'undecidable' END,
+         p.nc_orbital
+  FROM pair p JOIN presentation pa ON pa.id = p.a
+              JOIN presentation pb ON pb.id = p.b
+  UNION ALL
+  SELECT pa.name, pb.name, 'gibbs',
+         CASE p.gibbs WHEN 0 THEN 'agrees'
+              WHEN 1 THEN 'separates' ELSE 'undecidable' END,
+         p.nc_gibbs
+  FROM pair p JOIN presentation pa ON pa.id = p.a
+              JOIN presentation pb ON pb.id = p.b;
 CREATE VIEW v_pair_summary AS
-  SELECT name_a, name_b,
-         SUM(CASE WHEN status = 'separates' THEN 1 ELSE 0 END)
-           AS separating_sites,
-         SUM(CASE WHEN status = 'agrees' THEN 1 ELSE 0 END)
-           AS agreeing_sites,
-         SUM(CASE WHEN status = 'undecidable' THEN 1 ELSE 0 END)
-           AS undecidable_sites,
-         MAX(n_common) AS n_common
-  FROM v_site_separation
-  GROUP BY name_a, name_b;
+  SELECT pa.name AS name_a, pb.name AS name_b,
+         (p.level_growth = 1) + (p.cloud = 1) + (p.extension = 1)
+           + (p.orbital = 1) + (p.gibbs = 1) AS separating_sites,
+         (p.level_growth = 0) + (p.cloud = 0) + (p.extension = 0)
+           + (p.orbital = 0) + (p.gibbs = 0) AS agreeing_sites,
+         (p.level_growth = 2) + (p.cloud = 2) + (p.extension = 2)
+           + (p.orbital = 2) + (p.gibbs = 2) AS undecidable_sites,
+         MAX(p.nc_level_growth, p.nc_cloud, p.nc_extension,
+             p.nc_orbital, p.nc_gibbs) AS n_common
+  FROM pair p JOIN presentation pa ON pa.id = p.a
+              JOIN presentation pb ON pb.id = p.b;
 CREATE VIEW v_group_five_site AS
   SELECT p.name, p.family, COUNT(*) AS five_site_pairs
   FROM presentation p
@@ -472,11 +519,23 @@ def meta_value(conn, key):
 
 def reset(conn):
     for table in ("relation", "presentation_class", "site_necessity",
-                  "pair_site", "site_summary", "site_level", "prediction",
-                  "growth", "level", "presentation", "meta"):
+                  "pair", "site_summary", "site_level", "site_value",
+                  "prediction", "growth", "level", "presentation", "meta"):
         conn.execute("DELETE FROM %s" % table)
     conn.execute("DELETE FROM sqlite_sequence WHERE name='presentation'")
     conn.commit()
+
+
+def tree_degree(name):
+    """The tree degree of the presentation, for same-tree comparisons."""
+    if name.startswith("tw_"):
+        try:
+            return int(name.split("_")[1])
+        except (IndexError, ValueError):
+            return None
+    if name.startswith("a2t_") or name in ("hanoi3", "gs3", "fg"):
+        return 3
+    return 2
 
 
 def ingest_presentations(conn, payload, family_map, source):
@@ -487,14 +546,21 @@ def ingest_presentations(conn, payload, family_map, source):
             fam = "generalized_grigorchuk"
         if name.startswith("a3_"):
             fam = "automata3"
+        if name.startswith("a2t_"):
+            fam = "automata2t"
+        if name.startswith("a4b_"):
+            fam = "automata4b"
+        if name.startswith("tw_"):
+            fam = "wreath_tower"
         params = name
         if name.startswith("grig_"):
             params = name[len("grig_"):]
         conn.execute(
             "INSERT OR IGNORE INTO presentation(name, family, params, source,"
-            " horizon, n_levels) VALUES (?,?,?,?,?,?)",
+            " horizon, n_levels, degree) VALUES (?,?,?,?,?,?,?)",
             (name, fam, params, source,
-             max((r["n"] for r in rows), default=None), len(rows)))
+             max((r["n"] for r in rows), default=None), len(rows),
+             tree_degree(name)))
         pid = conn.execute("SELECT id FROM presentation WHERE name=?",
                            (name,)).fetchone()[0]
         for r in rows:
@@ -525,8 +591,9 @@ def compute_growth(conn):
         if len(rows) < 2:
             conn.execute(
                 "INSERT INTO growth(presentation_id, heuristic_label,"
-                " excluded, may_be_subexponential) VALUES (?,?,?,?)",
-                (pid, "insufficient", 1, 0))
+                " excluded, excluded_reason, may_be_subexponential)"
+                " VALUES (?,?,?,?,?)",
+                (pid, "insufficient", 1, "insufficient", 0))
             continue
         ns = [r[0] for r in rows]
         orders = [int(r[1]) for r in rows]
@@ -576,17 +643,24 @@ def compute_growth(conn):
         if may:
             confidence = 0.2
             label = "slow_or_decaying"
+        alpha_g = None
+        if lo[-1] > 0 and lk[-1] > 0:
+            alpha_g = lk[-1] / lo[-1]
+        ab_factors = [p for p in (rows[-1][3] or "").split(",")
+                      if p.strip()]
+        abelian_rank = len(ab_factors)
         conn.execute(
             "INSERT INTO growth(presentation_id, n_anchor, n_window,"
             " order_rate, class_rate, class_rate_prev, abelian_rate, alpha,"
             " alpha_trend, abelian_order, derived_order, orbit_ratio,"
             " metabelian, finite, excluded, excluded_reason,"
-            " may_be_subexponential, heuristic_label, confidence)"
-            " VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
+            " may_be_subexponential, heuristic_label, confidence,"
+            " alpha_g, abelian_rank)"
+            " VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
             (pid, ns[-1], w, order_rate, class_rate, prev, abelian_rate,
              alpha, alpha_trend, str(abors[-1]), str(ders[-1]), orbit_ratio,
              1 if metabelian else 0, 1 if finite else 0, excluded, reason,
-             may, label, confidence))
+             may, label, confidence, alpha_g, abelian_rank))
     conn.commit()
 
 
@@ -766,7 +840,9 @@ def load_site_tsv(path):
 def extra_sites():
     """Merge the site-pass TSVs into {name: {level: row}}."""
     data = {}
-    for fname in ("sites_v0.tsv", "sites_family.tsv", "sites_automata3.tsv"):
+    for fname in ("sites_v0.tsv", "sites_family.tsv", "sites_automata3.tsv",
+                  "sites_automata2t.tsv", "sites_automata4b.tsv",
+                  "sites_towers.tsv"):
         path = os.path.join(HERE, fname)
         if os.path.exists(path):
             for name, rows in load_site_tsv(path).items():
@@ -809,9 +885,11 @@ def site_fires(site, per_site, levels, extra_rows):
 
 
 def populate_sites(conn):
-    """Fill site_level and site_summary from levels and the site TSVs."""
+    """Fill site_value, site_level and site_summary from levels and TSVs."""
     conn.execute("DELETE FROM site_level")
+    conn.execute("DELETE FROM site_value")
     conn.execute("DELETE FROM site_summary")
+    value_ids = {}
     extra = extra_sites()
     names = {r[0]: r[1] for r in conn.execute(
         "SELECT id, name FROM presentation")}
@@ -850,23 +928,38 @@ def populate_sites(conn):
                 detail = payload[n]
                 if site in ("orbital", "gibbs") and n in extras:
                     detail = json.dumps(extras[n], sort_keys=True)
+                key = (site, payload[n], detail)
+                if key not in value_ids:
+                    conn.execute(
+                        "INSERT OR IGNORE INTO site_value(site, sig,"
+                        " payload, digest) VALUES (?,?,?,?)",
+                        (site, payload[n], detail,
+                         hashlib.sha1(payload[n].encode()).hexdigest()))
+                    value_ids[key] = conn.execute(
+                        "SELECT id FROM site_value WHERE site=? AND sig=?"
+                        " AND payload IS ?",
+                        (site, payload[n], detail)).fetchone()[0]
                 conn.execute(
-                    "INSERT INTO site_level(presentation_id, n, site, kind,"
-                    " sig, payload) VALUES (?,?,?,?,?,?)",
-                    (pid, n, site, SITE_KIND[site], payload[n], detail))
+                    "INSERT INTO site_level(presentation_id, n, site,"
+                    " value_id) VALUES (?,?,?,?)",
+                    (pid, n, site, value_ids[key]))
     conn.commit()
 
 
 def compute_site_necessity(conn):
     """Pairwise site separation and unique-separator witnesses."""
-    conn.execute("DELETE FROM pair_site")
+    conn.execute("DELETE FROM pair")
     conn.execute("DELETE FROM site_necessity")
     pids = [r[0] for r in conn.execute(
         "SELECT id FROM presentation ORDER BY id")]
+    degree = {pid: deg for pid, deg in conn.execute(
+        "SELECT id, degree FROM presentation")}
     level_sig = {pid: {site: {} for site in SITES} for pid in pids}
     pop = {pid: {site: 0 for site in SITES} for pid in pids}
     for pid, site, n, sig in conn.execute(
-            "SELECT presentation_id, site, n, sig FROM site_level"):
+            "SELECT sl.presentation_id, sl.site, sl.n, sv.sig"
+            " FROM site_level sl JOIN site_value sv"
+            " ON sv.id = sl.value_id"):
         level_sig[pid][site][n] = sig
     for pid, site, populated in conn.execute(
             "SELECT presentation_id, site, populated FROM site_summary"):
@@ -876,19 +969,26 @@ def compute_site_necessity(conn):
     witness = {pid: {site: dict(full=0, prov=0, ex_full=None, ex_prov=None)
                      for site in SITES} for pid in pids}
     pair_rows = []
+    CODE = {"agrees": 0, "separates": 1, "undecidable": 2}
     for i, a in enumerate(pids):
         for b in pids[i + 1:]:
+            if degree.get(a) != degree.get(b):
+                pair_rows.append((a, b, 2, 2, 2, 2, 2,
+                                  0, 0, 0, 0, 0))
+                continue
             n_sep = 0
             sep_site = None
             all_dec = True
             blocked_prov = False
-            statuses = []
+            st = {}
+            nc = {}
             for site in SITES:
                 da = level_sig[a][site]
                 db = level_sig[b][site]
                 common = levsets[a][site] & levsets[b][site]
                 if not common:
-                    statuses.append((b, site, "undecidable", 0))
+                    st[site] = "undecidable"
+                    nc[site] = 0
                     all_dec = False
                     if pop[a][site] or pop[b][site]:
                         blocked_prov = True
@@ -896,11 +996,17 @@ def compute_site_necessity(conn):
                 if any(da[n] != db[n] for n in common):
                     n_sep += 1
                     sep_site = site
-                    statuses.append((b, site, "separates", len(common)))
+                    st[site] = "separates"
                 else:
-                    statuses.append((b, site, "agrees", len(common)))
-            for bb, site, st, nc in statuses:
-                pair_rows.append((a, bb, site, st, nc))
+                    st[site] = "agrees"
+                nc[site] = len(common)
+            pair_rows.append((
+                a, b,
+                CODE[st["level_growth"]], CODE[st["cloud"]],
+                CODE[st["extension"]], CODE[st["orbital"]],
+                CODE[st["gibbs"]],
+                nc["level_growth"], nc["cloud"], nc["extension"],
+                nc["orbital"], nc["gibbs"]))
             if n_sep == 1:
                 if all_dec:
                     for pid in (a, b):
@@ -918,8 +1024,9 @@ def compute_site_necessity(conn):
                         if w["ex_prov"] is None:
                             w["ex_prov"] = (a, b)
     conn.executemany(
-        "INSERT INTO pair_site(presentation_a, presentation_b, site,"
-        " status, n_common) VALUES (?,?,?,?,?)", pair_rows)
+        "INSERT INTO pair(a, b, level_growth, cloud, extension, orbital,"
+        " gibbs, nc_level_growth, nc_cloud, nc_extension, nc_orbital,"
+        " nc_gibbs) VALUES (?,?,?,?,?,?,?,?,?,?,?,?)", pair_rows)
     for pid in pids:
         for site in SITES:
             w = witness[pid][site]
@@ -1079,9 +1186,8 @@ def compute_classes(conn, plausible_only=True):
 
     parent = {pid: pid for pid in allowed}
     for a, b in conn.execute(
-            "SELECT presentation_a, presentation_b FROM pair_site"
-            " GROUP BY presentation_a, presentation_b"
-            " HAVING SUM(CASE WHEN status='agrees' THEN 1 ELSE 0 END)=5"):
+            "SELECT a, b FROM pair WHERE level_growth=0 AND cloud=0"
+            " AND extension=0 AND orbital=0 AND gibbs=0"):
         if a in allowed and b in allowed:
             uf_union(parent, a, b)
     assign("site", parent)
@@ -1210,9 +1316,10 @@ def report_sites(conn):
             names = conn.execute("SELECT name FROM %s LIMIT 12" % view
                                  ).fetchall()
             print("  %s" % ", ".join(r[0] for r in names))
-    print("site levels stored: %d, pair comparisons: %d"
+    n_pairs = conn.execute("SELECT COUNT(*) FROM pair").fetchone()[0]
+    print("site levels stored: %d, pairs: %d, site comparisons: %d"
           % (conn.execute("SELECT COUNT(*) FROM site_level").fetchone()[0],
-             conn.execute("SELECT COUNT(*) FROM pair_site").fetchone()[0]))
+             n_pairs, 5 * n_pairs))
     n5 = conn.execute("SELECT COUNT(*) FROM v_group_five_site"
                       " WHERE five_site_pairs > 0").fetchone()[0]
     print("groups with a pair where all five sites separate: %d" % n5)
@@ -1220,7 +1327,21 @@ def report_sites(conn):
 
 def main():
     conn = sqlite3.connect(DB)
+    # Migrate the old site_level shape: sig and payload move to site_value.
+    cols = {r[1] for r in conn.execute("PRAGMA table_info(site_level)")}
+    if "sig" in cols and "value_id" not in cols:
+        conn.execute("DROP VIEW IF EXISTS v_site_levels")
+        conn.execute("DROP TABLE site_level")
     conn.executescript(SCHEMA)
+    # Add the derived growth columns on databases created before them.
+    cols = {r[1] for r in conn.execute("PRAGMA table_info(growth)")}
+    if "alpha_g" not in cols:
+        conn.execute("ALTER TABLE growth ADD COLUMN alpha_g REAL")
+    if "abelian_rank" not in cols:
+        conn.execute("ALTER TABLE growth ADD COLUMN abelian_rank INTEGER")
+    cols = {r[1] for r in conn.execute("PRAGMA table_info(presentation)")}
+    if "degree" not in cols:
+        conn.execute("ALTER TABLE presentation ADD COLUMN degree INTEGER")
     conn.execute("DROP TABLE IF EXISTS site")
     reset(conn)
     conn.execute("INSERT OR REPLACE INTO meta VALUES ('schema','2')")
@@ -1257,6 +1378,8 @@ def main():
     report_predictions(conn)
     report_sites(conn)
     report_relations(conn)
+    conn.execute("DROP TABLE IF EXISTS pair_site")
+    conn.execute("VACUUM")
     conn.close()
 
 

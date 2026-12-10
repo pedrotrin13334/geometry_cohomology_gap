@@ -1,0 +1,23 @@
+# scan automata2t start 2026-12-10T22:42:29.427051+00:00 total 2304 batches 12 states 2 alph 3
+2026-12-10T22:42:29.428469+00:00 load 0.80 mem 29395 MB running 4 queue 8 done 0
+2026-12-10T22:42:31.428702+00:00 load 1.05 mem 28840 MB running 4 queue 8 done 0
+2026-12-10T22:42:33.428949+00:00 load 1.05 mem 28723 MB running 4 queue 8 done 0
+2026-12-10T22:42:35.429762+00:00 load 1.05 mem 28721 MB running 4 queue 7 done 1
+2026-12-10T22:42:37.430895+00:00 load 1.37 mem 28674 MB running 4 queue 5 done 3
+2026-12-10T22:42:39.431695+00:00 load 1.37 mem 28415 MB running 4 queue 4 done 4
+2026-12-10T22:42:41.431902+00:00 load 1.66 mem 28169 MB running 4 queue 4 done 4
+2026-12-10T22:42:43.436816+00:00 load 1.66 mem 28045 MB running 4 queue 4 done 4
+2026-12-10T22:42:45.437084+00:00 load 1.66 mem 27976 MB running 4 queue 4 done 4
+2026-12-10T22:42:47.438760+00:00 load 2.01 mem 28149 MB running 4 queue 2 done 6
+2026-12-10T22:42:49.441195+00:00 load 2.01 mem 28069 MB running 4 queue 1 done 7
+2026-12-10T22:42:51.445435+00:00 load 2.41 mem 27789 MB running 4 queue 1 done 7
+2026-12-10T22:42:53.445979+00:00 load 2.41 mem 27404 MB running 4 queue 1 done 7
+2026-12-10T22:42:55.448476+00:00 load 2.41 mem 27134 MB running 4 queue 0 done 8
+2026-12-10T22:42:57.451438+00:00 load 3.26 mem 27016 MB running 4 queue 0 done 8
+2026-12-10T22:42:59.451791+00:00 load 3.26 mem 27042 MB running 4 queue 0 done 8
+2026-12-10T22:43:01.460451+00:00 load 3.88 mem 27010 MB running 4 queue 0 done 8
+2026-12-10T22:43:03.460778+00:00 load 3.88 mem 27021 MB running 4 queue 0 done 8
+2026-12-10T22:43:05.461161+00:00 load 3.88 mem 27048 MB running 4 queue 0 done 8
+2026-12-10T22:43:07.461672+00:00 load 4.37 mem 27345 MB running 2 queue 0 done 10
+2026-12-10T22:43:09.462070+00:00 load 4.37 mem 27502 MB running 1 queue 0 done 11
+# scan automata2t done 42 s

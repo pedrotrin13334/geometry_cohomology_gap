@@ -3064,3 +3064,192 @@ GB of memory available.  The GAP processes were reniced to priority 10
 when the load reached eight, and the machine did not halt.  The whole
 sweep took 72 seconds, the site pass 22 seconds and the database
 rebuild 3.7 seconds.
+
+## Phase two: class-poor census and wreath towers
+
+The class-poor census ran every SmallGroups group of order 2 to 255,
+7011 groups, and recorded the class number, abelianization, second
+derived order, center, spectrum and the class exponent
+`alpha = log k / log |G|`.  The run took 221 seconds with eight niced
+workers.  The class-poor record holders are PSL(2,7) at order 168 with
+six classes and alpha 0.350, the order-200 group (200,44) with eight
+classes and alpha 0.392, A5 at order 60 with five classes and alpha
+0.393, and two order-168/120 near-simple groups at alpha 0.406.  The
+p-groups are not class-poor: the best order-128 group has alpha 0.544
+and the best order-243 group has alpha 0.536.  The seeds are the
+simple and near-simple groups.
+
+The tower scan used all 86 transitive groups of degree 2 to 8 as bases
+and built the iterated wreath product `G_n = A wr G_{n-1}`, the level
+quotients of the self-similar closure.  It evaluated levels 1 to 6
+with the five-million order cap, in 136 seconds.  There are no
+prefilter candidates.  Eleven towers have a decreasing class exponent.
+The lowest last-level exponents are A4 at 0.351 (trend -0.207, class
+rate 2.97), the degree-5 dihedral base at 0.386 (-0.216, rate 3.95),
+the degree-6 base of index 2 at 0.411 (-0.202, rate 4.06) and S3 at
+0.431 (-0.182, rate 1.99).  The largest exponent drops are C3 at
+-0.480, C2 at -0.477 and C4 at -0.354, but their last exponents remain
+0.52 to 0.65.  Every measured tower keeps a positive class rate
+between 1.56 and 7.19, so the class-poor mechanism lowers the exponent
+without producing a subexponential candidate at this depth.  The
+lowest-alpha seeds, PSL(2,7) and A5, have level-2 orders far beyond
+the cap: A5 wr A5 has order 60^6 about 4.7e10.
+
+The tower collector first crashed because the failure dictionary used
+tuple keys and `json.dump` requires string keys.  The fix converts the
+keys with `name_of` and reruns the collector on the completed shard
+TSVs, so nothing was recomputed.  The census collector completed
+normally.
+
+A site pass on the 86 tower representatives (100 level rows, 54
+seconds, four workers) completed the five-site data for all 502
+presentations.  The extension site gained a full group-level witness:
+`tw_8_2` against `tw_8_3`.  Both are order-8 abelian level groups with
+eight classes, the same spectrum, the same orbital rank and the same
+barcode, but their abelian invariants are C2 x C4 against C2^3, so the
+extension site is the unique separator.  The Gibbs site has 124 full
+witnesses over 76 presentations.  The strict all-five view is still
+empty, but the per-site layer now has both a group-level witness
+(extension) and presentation-level witnesses (Gibbs).
+
+The phase-two conclusion is that class-poor wreath towers reduce the
+class exponent but do not cross into subexponential growth at the
+measured depth.  The next step is the extension recursion
+(`ConjugacyLiftProfile`) for the deep class-poor seeds, or a
+growing-rank construction whose level quotients are simple-like groups
+with `k = |G|^{o(1)}`.
+
+The database now has 502 presentations, 10,665 site-level rows and
+628,755 pair comparisons, and builds in 5 seconds.  The candidate set
+is still empty, so the relation layer remains gated and empty.  The
+census and tower runs overlapped at the end; the load average briefly
+reached about 11 on the eight cores, with about 28 GB of memory
+available, and both runs were under `nice -n 10`.  The load fell back
+to 2.4 once they finished, and the machine did not halt.
+
+## The class exponent, the 2-state ternary universe, and the degree correction
+
+The growth table now stores `alpha_g = log k / log |G|` and
+`abelian_rank`, the number of invariant factors of the last
+abelianization.  Across the 426 presentations with a level exponent,
+the smallest `alpha_g` at depth at least two is 0.351 for the A4 tower,
+then 0.386 for the degree-5 dihedral tower and 0.408 for Hanoi.  The
+family classes sit at 0.422 and above and the 3-state binary classes at
+0.482 and above.  Exactly one presentation has an order rate at most
+0.02, and it is the finite class.  The correlation of `alpha_g` with
+the order rate is -0.67 and with the abelian rank is -0.57.  Faster
+order growth and a larger abelianization lower the exponent, but no
+presentation has slow order growth with growing classes.  This is the
+empirical form of the dichotomy question.
+
+The generalized scanner `automata_scan.py` handles any n-state,
+d-letter Mealy universe with the count (d! n^d)^n.  The 2-state
+ternary universe is complete: 2304 automata at levels 1 to 4, 34
+unique fingerprints, 20 heuristic_rate, 9 finite and 5 orbit_bound,
+zero candidates, in 42 seconds.  The lowest class rates are 0.693 for
+two classes, one metabelian and one non-metabelian, then 0.771.  The
+2-state ternary universe is exponential at this horizon, like the
+3-state binary one.  The 4-state binary universe (1,048,576 automata)
+was launched with 525 batches, six niced workers, an order cap of one
+million and a two-hour deadline; it is still running.
+
+The first 2-state ternary site pass exposed a methodological error.
+The 3-state binary and 2-state ternary runs share fingerprint hashes
+for presentations with identical level groups, for example the trivial
+and C2 classes, and the orbital site appeared to be a unique separator
+between `a3_*` and `a2t_*` pairs.  The orbital rank is an invariant of
+the action on the level points, and a binary presentation acts on 2^n
+points while a ternary presentation acts on 3^n points, so the two are
+not comparable at the same level index.  The `presentation` table now
+has a `degree` column, and the pair comparison marks every cross-degree
+pair undecidable.  The artificial orbital witnesses disappeared, and
+the corrected witnesses are the extension pair `tw_8_2` against
+`tw_8_3` and 124 Gibbs pairs over 76 presentations, all same-degree.
+The strict all-five view remains empty.
+
+The database now has 536 presentations (414 binary, 39 ternary, and
+the tower degrees 4 to 8), all five sites populated, 55,762
+cross-degree pairs marked undecidable, and a 13.9 second build.  The
+4-state binary run is the remaining live computation.
+
+## Optimizing the large-universe sweep
+
+The 4-state binary GAP run was profiled and then stopped.  Per batch
+of 2,000 automata the level times were 2.3 seconds at level 1, 7.6 at
+level 2, 11.5 at level 3 and 106.8 at level 4, for 128 seconds per
+batch.  At 525 batches and six workers the projected wall time was
+about three hours, and level 4 alone was 83 percent of it.  The
+bottleneck is `ConjugacyClasses` and `CentralizerSpectrum` on pc
+groups of order up to one million.
+
+The search's C core (`automata_core.c`, wrapped by `automata_c.py`)
+enumerates the level groups and counts conjugacy classes with an orbit
+method and OpenMP.  Its selftest passes.  On the same 2,000 automata it
+reproduced the GAP order and class numbers exactly, with 0 mismatches
+over 83,681 checked level rows from the partial GAP batches.  Level 4
+took about one second with two threads instead of 107 seconds.
+
+The fast scan `automata_scan_c.py` uses the C core and a two-stage
+screen: levels 1 to 3 for every automaton, then level 4 only for the
+shortlist whose three-level class rate is at most 0.8, whose step rate
+is decaying, or which has too few levels to decide.  The screen flagged
+162,192 of the 1,048,576 automata, 15.5 percent.  The full universe
+took 35 seconds with eight threads against the projected three hours,
+a factor of about 300.  The levels 1-3 pass costs 0.2, 0.2 and 0.4
+seconds per 50,000 automata; the flagged level-4 pass costs 0.1 to 0.2
+seconds per 50,000.
+
+The 4-state binary result is 25 unique fingerprints by the level order
+and class sequences, zero candidates, and lowest class rates 0.534,
+0.545, 0.552, 0.640, 0.657 and 0.693, all heuristic_rate.  The universe
+is exponential at levels 1 to 3, with level 4 checked on the slow-rate
+shortlist.  The level-4 data for the non-flagged exponential majority
+is intentionally absent: the screen exists to find slow growth, not to
+fingerprint every fast group.
+
+The remaining optimization is the GAP enrichment of the shortlist and
+the unique fingerprints for the spectrum, abelianization and derived
+data, which the C core does not provide.  The other code-level
+improvements are lazy batch decoding (the GAP driver decoded and held
+the whole universe), skipping the spectrum and center at the screening
+stage, using OpenMP instead of many GAP processes, and the class-rate
+screen itself.
+
+## Compression and the four-state enrichment
+
+The database audit found 45 MB, of which 42 MB was the long-format
+`pair_site` table: 23.9 MB of rows and 18.1 MB of primary-key index,
+one row per pair and site with the site name and the status text
+repeated.  The `site_level` table was 2.65 MB and the `site_summary`
+0.62 MB; the 11,260 site-level rows held only 689 distinct signatures
+and 1,201 distinct signature-payload pairs.
+
+The packed `pair` table now stores one row per unordered pair with five
+small status codes (0 agrees, 1 separates, 2 undecidable) and five
+level counts.  Pair storage fell from 42 MB to 6.4 MB.  The
+`site_level` table now stores a reference into `site_value`, which
+holds the 1,353 unique site-signature-payload triples; the two tables
+total 2.2 MB against 2.9 MB.  `VACUUM` at the end of the build
+compacts the file.  The 561-presentation database is 9.6 MB, a 4.7x
+reduction, and builds in 2.2 seconds.  The views `v_site_separation`
+and `v_pair_summary` unpack the packed pair table, so the query
+interface is unchanged.  The remaining large objects are the pair
+table at 6.4 MB and the site value/level pair at 2.2 MB.  A bitfield
+packing of the five statuses and level counts could halve the pair
+table, and normalizing the 619 distinct `site_summary` signatures would
+save about 0.5 MB, but the first 4.7x is the significant gain.
+
+In parallel with the compression work the 25 four-state fingerprints
+were enriched with GAP at levels 1 to 4 and at the orbital and Gibbs
+sites.  The enrichment ran four niced workers for 14 seconds and wrote
+100 level rows and 100 site rows.  It matches the C screen on every
+checked order and class number: 91 checked rows, 0 mismatches, with
+the remaining nine level-4 rows belonging to representatives the C
+screen did not flag.  The enriched classes are ingested as the source
+`automata4b`, bringing the database to 561 presentations.  The Gibbs
+site now has 250 full witnesses over 106 presentations, all
+same-degree; the extension site keeps its `tw_8_2`/`tw_8_3` witness and
+the orbital site has none.  The strict all-five view remains empty and
+the candidate and relation layers remain empty.  The enrichment used
+four workers under `nice -n 10`; the database build used 2.2 seconds;
+the machine did not halt.

@@ -129,3 +129,61 @@
 2026-12-10T22:16:38.856331+00:00 load 3.26 mem 28822 MB running 4 queue 2 done 36
 2026-12-10T22:16:40.860354+00:00 load 3.40 mem 28682 MB running 2 queue 0 done 40
 # site pass automata3 done 22 s
+# site pass towers start 2026-12-10T22:26:10.345826+00:00 tasks 86
+2026-12-10T22:26:10.347321+00:00 load 4.14 mem 29263 MB running 4 queue 82 done 0
+2026-12-10T22:26:12.354158+00:00 load 4.29 mem 29030 MB running 4 queue 78 done 4
+2026-12-10T22:26:14.361741+00:00 load 4.29 mem 28779 MB running 4 queue 74 done 8
+2026-12-10T22:26:16.368362+00:00 load 4.34 mem 28849 MB running 4 queue 70 done 12
+2026-12-10T22:26:18.375321+00:00 load 4.34 mem 28846 MB running 4 queue 66 done 16
+2026-12-10T22:26:20.382755+00:00 load 4.34 mem 29005 MB running 4 queue 62 done 20
+2026-12-10T22:26:22.388783+00:00 load 4.48 mem 28869 MB running 4 queue 58 done 24
+2026-12-10T22:26:24.395418+00:00 load 4.48 mem 28855 MB running 4 queue 54 done 28
+2026-12-10T22:26:26.402527+00:00 load 4.44 mem 28775 MB running 4 queue 50 done 32
+2026-12-10T22:26:28.410852+00:00 load 4.44 mem 28831 MB running 4 queue 46 done 36
+2026-12-10T22:26:30.419484+00:00 load 4.44 mem 28909 MB running 4 queue 42 done 40
+2026-12-10T22:26:32.422696+00:00 load 4.56 mem 28914 MB running 4 queue 38 done 44
+2026-12-10T22:26:34.422976+00:00 load 4.56 mem 28684 MB running 4 queue 38 done 44
+2026-12-10T22:26:36.429614+00:00 load 4.20 mem 28978 MB running 4 queue 34 done 48
+2026-12-10T22:26:38.436574+00:00 load 4.20 mem 28918 MB running 4 queue 30 done 52
+2026-12-10T22:26:40.437105+00:00 load 4.20 mem 28679 MB running 4 queue 30 done 52
+2026-12-10T22:26:42.442938+00:00 load 4.18 mem 28980 MB running 4 queue 26 done 56
+2026-12-10T22:26:44.449637+00:00 load 4.18 mem 28748 MB running 4 queue 22 done 60
+2026-12-10T22:26:46.450237+00:00 load 4.25 mem 28630 MB running 4 queue 22 done 60
+2026-12-10T22:26:48.457405+00:00 load 4.25 mem 28896 MB running 4 queue 18 done 64
+2026-12-10T22:26:50.464517+00:00 load 3.91 mem 28895 MB running 4 queue 14 done 68
+2026-12-10T22:26:52.465056+00:00 load 3.91 mem 28700 MB running 4 queue 14 done 68
+2026-12-10T22:26:54.471679+00:00 load 3.91 mem 28977 MB running 4 queue 10 done 72
+2026-12-10T22:26:56.477487+00:00 load 3.92 mem 28854 MB running 4 queue 6 done 76
+2026-12-10T22:26:58.478049+00:00 load 3.92 mem 28693 MB running 4 queue 6 done 76
+2026-12-10T22:27:00.485242+00:00 load 3.68 mem 29044 MB running 4 queue 2 done 80
+2026-12-10T22:27:02.489506+00:00 load 3.68 mem 28985 MB running 2 queue 0 done 84
+# site pass towers done 54 s
+# site pass automata2t start 2026-12-10T22:43:35.387255+00:00 tasks 34
+2026-12-10T22:43:35.396472+00:00 load 5.53 mem 27525 MB running 4 queue 30 done 0
+2026-12-10T22:43:37.396787+00:00 load 6.05 mem 26992 MB running 4 queue 30 done 0
+2026-12-10T22:43:39.398436+00:00 load 6.05 mem 26959 MB running 4 queue 30 done 0
+2026-12-10T22:43:41.403118+00:00 load 6.20 mem 27416 MB running 4 queue 26 done 4
+2026-12-10T22:43:43.405677+00:00 load 6.20 mem 26985 MB running 4 queue 26 done 4
+2026-12-10T22:43:45.406024+00:00 load 6.20 mem 26990 MB running 4 queue 26 done 4
+2026-12-10T22:43:47.417199+00:00 load 6.67 mem 27403 MB running 4 queue 22 done 8
+2026-12-10T22:43:49.420442+00:00 load 6.67 mem 27093 MB running 4 queue 22 done 8
+2026-12-10T22:43:51.420812+00:00 load 7.01 mem 27043 MB running 4 queue 22 done 8
+2026-12-10T22:43:53.430706+00:00 load 7.01 mem 27444 MB running 4 queue 18 done 12
+2026-12-10T22:43:55.431005+00:00 load 7.01 mem 27038 MB running 4 queue 18 done 12
+2026-12-10T22:43:57.431615+00:00 load 7.33 mem 27004 MB running 4 queue 18 done 12
+2026-12-10T22:43:59.437301+00:00 load 7.33 mem 27429 MB running 4 queue 14 done 16
+2026-12-10T22:44:01.440242+00:00 load 7.55 mem 27004 MB running 4 queue 14 done 16
+2026-12-10T22:44:03.440596+00:00 load 7.55 mem 27014 MB running 4 queue 14 done 16
+2026-12-10T22:44:05.449250+00:00 load 7.55 mem 27424 MB running 4 queue 10 done 20
+2026-12-10T22:44:07.449648+00:00 load 7.82 mem 27052 MB running 4 queue 10 done 20
+2026-12-10T22:44:09.456519+00:00 load 7.82 mem 27035 MB running 4 queue 10 done 20
+2026-12-10T22:44:11.465290+00:00 load 8.00 mem 27427 MB running 4 queue 6 done 24
+2026-12-10T22:44:13.467804+00:00 load 8.00 mem 27116 MB running 4 queue 6 done 24
+2026-12-10T22:44:15.470676+00:00 load 8.00 mem 27053 MB running 4 queue 6 done 24
+2026-12-10T22:44:17.475595+00:00 load 8.40 mem 27414 MB running 4 queue 2 done 28
+2026-12-10T22:44:19.475881+00:00 load 8.40 mem 27093 MB running 4 queue 2 done 28
+2026-12-10T22:44:21.476240+00:00 load 8.53 mem 27047 MB running 4 queue 2 done 28
+2026-12-10T22:44:23.483029+00:00 load 8.53 mem 27409 MB running 2 queue 0 done 32
+2026-12-10T22:44:25.483298+00:00 load 8.53 mem 27251 MB running 2 queue 0 done 32
+2026-12-10T22:44:27.483643+00:00 load 8.65 mem 27280 MB running 2 queue 0 done 32
+# site pass automata2t done 54 s

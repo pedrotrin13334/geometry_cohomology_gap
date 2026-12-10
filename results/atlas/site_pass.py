@@ -91,6 +91,18 @@ def source_records():
             payload = json.load(fh)
         records = payload["presentations"]
         return sorted(records), records
+    if SOURCE == "automata2t":
+        path = os.path.join(HERE, "automata2t_sweep.json")
+        with open(path) as fh:
+            payload = json.load(fh)
+        records = payload["presentations"]
+        return sorted(records), records
+    if SOURCE == "towers":
+        path = os.path.join(HERE, "classpoor_towers.json")
+        with open(path) as fh:
+            payload = json.load(fh)
+        records = payload["presentations"]
+        return sorted(records), records
     path = os.path.join(HERE, "family_sweep.json")
     with open(path) as fh:
         payload = json.load(fh)
@@ -123,6 +135,26 @@ def setup_for(name):
                  + "g2 := MealyElement(trans, outs, 2);;\n"
                  + "g3 := MealyElement(trans, outs, 3);;\n")
         return setup, "mealy3", 2
+    if name.startswith("a2t_"):
+        path = os.path.join(HERE, "automata2t_sweep.json")
+        with open(path) as fh:
+            payload = json.load(fh)
+        rep = payload["representatives"][name]
+        trans = rep["trans"]
+        outs = rep["outs"]
+        tr = "[" + ",".join(
+            "[" + ",".join(str(v) for v in row) + "]" for row in trans) + "];;\n"
+        ou = "[" + ",".join(outs) + "];;\n"
+        setup = ("trans := " + tr + "outs := " + ou
+                 + "g1 := MealyElement(trans, outs, 1);;\n"
+                 + "g2 := MealyElement(trans, outs, 2);;\n")
+        return setup, "mealy", 3
+    if name.startswith("tw_"):
+        parts = name.split("_")
+        d = int(parts[1])
+        i = int(parts[2])
+        return ("A := TransitiveGroup(%d, %d);;\n" % (d, i),
+                "tower", d)
     raise KeyError("unknown presentation %s" % name)
 
 
@@ -133,7 +165,15 @@ def max_ok_level(rows):
 
 def make_script(name, max_level):
     setup, mode, degree = setup_for(name)
-    if mode == "fr":
+    pre = ""
+    post = ""
+    if mode == "tower":
+        action = ("  P := G;;\n"
+                  "  gens := GeneratorsOfGroup(P);;\n")
+        pre = "G := A;;\n"
+        post = ("  if n < %d then G := WreathProduct(A, G);; fi;\n"
+                % max_level)
+    elif mode == "fr":
         action = ("  P := PermGroup(G, n);;\n"
                   "  gens := GeneratorsOfGroup(P);;\n")
     elif mode == "mealy3":
@@ -150,10 +190,11 @@ def make_script(name, max_level):
     path = os.path.join(SHARDS, name + ".tsv")
     script = ("LoadPackage(\"fr\");;\n"
               "LoadPackage(\"geometry_cohomology_gap\");;\n"
-              + ar.JOIN + "\n" + setup
+              + ar.JOIN + "\n" + setup + pre
               + "\nfor n in [1..%d] do\n" % max_level
               + action
               + BODY % dict(name=name, path=path, degree=degree)
+              + post
               + "od;\nQUIT;\n")
     out = os.path.join(HERE, "scripts", "sites_" + name + ".g")
     with open(out, "w") as fh:
