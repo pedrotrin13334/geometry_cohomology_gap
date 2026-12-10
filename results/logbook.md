@@ -2265,6 +2265,18 @@ relaunched with the GAP flags -o 26g -K 28g.  The generators
 gate `validate_proposals.py`, now use those flags by default, with
 `GAP_WORKSPACE_FLAGS` as the override.
 
+Level 25 gave order 65536 and 352 classes, so the winner stays below
+the champion's 131072 and 608.  Pointwise, the winner has at most as
+many classes as the champion at every level from 16 to 25, with strict
+inequality at eight of the ten levels.  The aligned rates are -0.1243
+against -0.1129 over levels 10 to 25, with the winner better, -0.1090
+against -0.1390 over 16 to 25, with the champion better, and -0.1342
+against -0.0850 over 20 to 25, with the winner better.  Under the
+longest-window rule the winner passes, so it is the first evolutionary
+champion, with the caveat that its catch-up could resume and its order
+is in a plateau at levels 24 and 25.  Its a[1][3] = 1 means it does not
+lift exactly into m=5.
+
 Gate test.  The two proposals were run through the gate.  The m=5
 winner had relative rate -0.1990 over levels 10 to 20, a passing
 certificate and a tail plateau of 3, so it was rejected.  The m=4

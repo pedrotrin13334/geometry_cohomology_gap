@@ -182,3 +182,5 @@ i:1199
 eThrough("dot",["-Tsvg"],MM2DOT@(M))),rec());
                                                                         ^^^^^^\
 ^^^^^^^^
+level 25 order 65536 size_time 317496
+level 25 classes 352 trivial_kernel true
