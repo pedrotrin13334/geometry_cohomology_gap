@@ -16,10 +16,10 @@ import json
 
 import large_search as ls
 
-OUT = "champion_fast2.g"
-LEVELS = [24, 25]
-PREV_ORDER = 65536
-PREV_CLASSES = 352
+OUT = "champion_fast3.g"
+LEVELS = [26]
+PREV_ORDER = 131072
+PREV_CLASSES = 608
 
 
 def gap_tables(params, m=3):

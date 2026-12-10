@@ -132,6 +132,12 @@ the three-level growth certificate.
   `seed_m13_from_m10.json`: the zero-filled cross-size seeds.
 - `champion_fast.log`, `champion_fast2.log`: the order-first,
   pc-group champion profile at levels 21 to 25.
+- `champion_m3.json`: the self-contained champion record with the
+  parameter point, the state table, the affine data and the exact
+  level orders and class numbers.
+- `champion_structure.py`, `gap_champion_invariants.py`,
+  `champion_invariants.log`: the automaton structure and the
+  metabelian level-group invariants at levels 8 to 18.
 - `seed_m3_activity.log`, `seed_m3_activity2.log`: the champion
   ActivityPerm profile at levels 16 to 21.
 - `split_val_10_11_v2.log`: the split-test validation at levels 10 to
@@ -196,12 +202,41 @@ the three-level growth certificate.
   because levels 9 to 12 are 256, 512, 512, 512, while the six-level
   window over 7 to 12 accepts it.
 - The champion is infinite.  The order is 16384 at levels 18 to 20,
-  32768 at 21, and 65536 at 22 to 24, with classes 160, 160, 160,
-  224 and 352.  The level-23 and level-24 kernels are trivial, so
-  k23 = k24 = k22.  The class rate over 16 to 24 is 0.143 per level
-  against the tower's 0.316, and the relative slope is -0.151 over 17
-  to 24, -0.121 over 19 to 24, and -0.179 over 21 to 24.  It was
-  wrongly called a finite trap earlier.
+  32768 at 21, 65536 at 22 to 24 and 131072 at 25, with classes 160,
+  160, 160, 224, 352 and 608.  The level-23 and level-24 kernels are
+  trivial.  The class rate over 16 to 25 is 0.188 per level against
+  the tower's 0.316, and the relative slope is -0.150 over 22 to 25,
+  -0.085 over 20 to 25, and -0.123 over 18 to 25.  It was wrongly
+  called a finite trap earlier.
+- The champion automaton is affine over F_2^3.  The state maps
+  p_x(s) = t_x XOR L_x s have linear parts that generate a Sylow
+  2-subgroup of GL(3,2), the state permutation group has order 8, and
+  the output is the linear form s_0 XOR s_1.  The level groups at 8
+  to 24 are metabelian with G/G' = C_2 x C_8 at levels 8 to 14 and
+  C_2 x C_16 at levels 16 to 24, so the abelianization has rank two
+  and is constant at order 32 for the last nine levels.  The derived
+  subgroup orders are 8, 32, 32, 128, 128, 512, 512, 2048, 2048 at
+  levels 8 to 24, so its exponent gains 2 every four levels.  The
+  class/derived exponent alpha = log k / log |G'| falls from 0.97 at
+  level 16 to 0.77 and stays there through level 25.  The record is
+  `champion_m3.json`.
+- The order exponent power-law fit is most likely distorted by the
+  early transient.  With the derived subgroup growing at about the
+  square root of 2 per level and alpha at 0.77, the class growth is
+  exponential at about 0.27 per level, below the tower's 0.32 but not
+  subexponential.  The subexponential reading requires alpha to keep
+  falling as |G'| grows, which levels 22 to 25 do not show.  The
+  module orbit structure is the next test.
+- Level 26 could not be computed.  GAP reached its workspace limit
+  in StabChainRandomPermGroup at degree 67108864, after 22.5 GB
+  resident, so the level-26 point remains open.
+- The abelianization acts on the derived subgroup with orbit sizes
+  bounded by 16.  At |A| = 512 there are 52 orbits, and at |A| = 2048
+  there are 148, so the orbit count grows like |A|^0.75.  The class
+  number grows like |A|^0.6 to 0.8, exponential at about 0.19 to 0.27
+  per level.  The module structure is regular but does not supply a
+  slowdown.  The script is `gap_champion_module.py` and the log is
+  `champion_module.log`.
 - The long-window certificate is implemented in `automaton_action.py`
   and wired into `large_search.py` as `cert_window` and `budget`.
 - The economical 1024-state candidate has k19 = 1552, order 2^24, and

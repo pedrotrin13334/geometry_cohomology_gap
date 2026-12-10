@@ -2167,22 +2167,77 @@ levels the four-level test rejects it, because levels 9 to 12 are 256,
 512, 512, 512.  The six-level window over 7 to 12 sees growth from 64
 to 512 and accepts it.  The champion at level 16 has order 4096, at 18
 order 16384 with 160 classes, at 21 order 32768 with 224 classes, and
-at 22, 23 and 24 order 65536 with 352 classes.  The level-23 and
-level-24 kernels are trivial, since the order did not grow, so
-k23 = k22 and k24 = k23.  It is an
+at 22, 23 and 24 order 65536 with 352 classes, and at 25 order 131072
+with 608 classes.  The level-23 and level-24 kernels are trivial,
+since the order did not grow, so k23 = k22 and k24 = k23.  It is an
 infinite group that grows in steps, with plateaus of two or three
 levels.  Calling it a finite trap was wrong.
 
 The fast profile computes the order first and counts classes only at
 growth levels, in a pc-group image rather than in the degree-2^n
-permutation group.  The size times at levels 21, 22, 23 and 24 were
-25.0, 48.0, 84.1 and 178.2 s, and the pc class count took 5.7 s at
-level 21 and 7.1 s at level 22, against 73.7 s for the direct class
-computation at level 21.  The class rate over levels 16 to 24 is
-log(352/112)/8, about 0.143 per level, against the tower reference
-rate 0.316.  The long-window relative slope is -0.151 over 17 to 24,
--0.121 over 19 to 24, and -0.179 over 21 to 24.  All three windows
-remain negative.
+permutation group.  The size times at levels 21 to 25 were 25.0, 48.0,
+84.1, 178.2 and 360.1 s, and the pc class count took 5.7 s at level
+21, 7.1 s at level 22 and 57.0 s at level 25, against 73.7 s for the
+direct class computation at level 21.  The class rate over levels 16
+to 25 is log(608/112)/9, about 0.188 per level, against the tower
+reference rate 0.316.  The long-window relative slope is -0.150 over
+22 to 25, -0.085 over 20 to 25, and -0.123 over 18 to 25.  All three
+windows remain negative.
+
+Champion structure.  `champion_structure.py` writes the record
+`champion_m3.json` with the parameter point, the full state table, the
+affine description and the exact level data.  The transitions are
+affine over F_2^3, p_x(s) = t_x XOR L_x s, with
+L_0 = [[1,1,0],[0,1,0],[0,0,1]], t_0 = 5 and
+L_1 = [[1,1,0],[0,1,1],[0,0,1]], t_1 = 4.  The two maps generate a
+group of order 8, the linear parts generate a Sylow 2-subgroup of
+GL(3,2) of order 8, and the output is the linear form s_0 XOR s_1.
+
+`gap_champion_invariants.py` gives the level-group structure.  At
+levels 8 to 24 every group is metabelian, and G/G' is C_2 x C_8 at
+levels 8 to 14 and C_2 x C_16 from level 16 to 24, so the
+abelianization has rank two and is constant at order 32 for the last
+nine levels.  The derived subgroup orders are 8, 32, 32, 128, 128,
+512, 512, 2048, 2048 at levels 8, 10, 12, 14, 16, 18, 20, 22 and 24.
+The derived exponent therefore gains 2 every four levels, a steady
+factor of the square root of 2 per level.  The center has order 2 or
+4 and the nilpotency class rises from 4 to 8.  The class count per
+coset of the derived subgroup, k/|G:G'|, rises from about 1.6 to
+about 11 over levels 8 to 24, while |G'| grows by a factor of 256.
+The class/derived exponent alpha = log k / log |G'| falls from 0.97
+at level 16 to 0.77 and stays at 0.77 through level 25.
+
+Level 26 could not be computed.  GAP reached its workspace limit in
+StabChainRandomPermGroup at degree 67108864, after 22.5 GB resident,
+so the level-26 point remains open.
+
+Module orbits.  `gap_champion_module.py` computes the conjugation
+action of G_n on its derived subgroup.  The derived subgroup is
+abelian, so the action factors through G/G'.  At levels 18 and 20,
+with |A| = 512 and |Q| = 32, there are 52 orbits, of sizes 1 (two
+orbits), 2 (one), 4 (three), 8 (thirty) and 16 (sixteen), and the
+fixed subgroup has order 2.  At levels 22 and 24, with |A| = 2048,
+there are 148 orbits, with the same small sizes and 112 orbits of size
+16.  The orbit sizes are bounded by 16, but the orbit count grows from
+52 to 148 as |A| grows by 4, so it grows like |A|^0.75.  The class
+number grows like |A|^0.6 to 0.8 across the windows, exponential at
+about 0.19 to 0.27 per level.  The bounded orbit size is the only hint
+of compression, and it is not enough to bend the class count.
+
+Order growth.  The exponent e_n = log2 |G_n| fits a power law
+e_n = c n^beta better than a linear law by AIC on the full range and
+on most windows, with beta between 0.63 and 0.83.  The derived
+subgroup data settle the question differently.  Its exponent gains
+exactly 2 every four levels from 8 to 24, and |G_n| = 32|G_n'| for
+n at least 16, so the order grows exponentially at about the square
+root of 2 per level.  The power-law fit on e_n is therefore most
+likely distorted by the early transient, when the abelianization
+itself was still growing.  With alpha stable at 0.77 through levels
+22 to 25, the class growth is exponential at about 0.27 per level,
+below the tower's 0.32 but not subexponential.  The subexponential
+reading now requires alpha to keep falling as |G'| grows, which the
+last four levels do not show.  The module orbit structure is the
+test.
 
 The economical candidate passes the long window at levels 14 to 19
 with strict growth, but its relative slope there is +0.067, so it does

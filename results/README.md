@@ -236,9 +236,24 @@ conjugacy classes of the pc group, not element enumeration of the
 - `searches/cloud_selection/gap_champion_fast.py`,
   `gap_seed_m3_activity.py` and `long_window_report.py`: the champion
   profile. The order-first, pc-group version gives the m=3 champion
-  order 65536 and 352 classes at levels 22 and 23, with a relative
-  slope of -0.147 over 16 to 23. The ten-level objective is not a
-  valid selection criterion because the growth is stepwise.
+  order 131072 and 608 classes at level 25, with a relative slope of
+  -0.150 over 22 to 25. The ten-level objective is not a valid
+  selection criterion because the growth is stepwise.
+- `searches/cloud_selection/champion_m3.json` and
+  `champion_structure.py`: the self-contained champion record and its
+  automaton structure. The transitions are affine over F_2^3, the
+  state permutation group has order 8 and the output is the linear
+  form s_0 XOR s_1.
+- `searches/cloud_selection/gap_champion_invariants.py` and
+  `champion_invariants.log`: the level groups at 8 to 24 are
+  metabelian with abelianization C_2 x C_8 or C_2 x C_16 of rank two,
+  constant at order 32 from level 16 to 24. The derived subgroup
+  exponent gains 2 every four levels.
+- `searches/cloud_selection/gap_champion_module.py` and
+  `champion_module.log`: the conjugation action of the abelianization
+  on the derived subgroup has orbit sizes bounded by 16, with 52
+  orbits at |A| = 512 and 148 at |A| = 2048. The orbit count grows
+  like |A|^0.75 and the class number like |A|^0.6 to 0.8.
 - `searches/cloud_selection/search_quick_m4.json` to
   `search_quick_m13.json` and `seed_m11_from_m10.json` to
   `seed_m13_from_m10.json`: the ten-level rungs and the zero-filled

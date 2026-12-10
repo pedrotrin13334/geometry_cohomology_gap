@@ -1,0 +1,221 @@
+{
+ "name": "m=3 champion",
+ "source": "ground_truth_m3.json.gz top[0]",
+ "params": {
+  "a": [
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    1,
+    1,
+    0
+   ]
+  ],
+  "b": [
+   [
+    1,
+    0,
+    1
+   ],
+   [
+    0,
+    0,
+    1
+   ]
+  ],
+  "omask": [
+   1,
+   1,
+   0
+  ]
+ },
+ "rule": "s_j' = s_j XOR (a[x][j] AND s_{j+1 mod 3}) XOR b[x][j]; output swap iff parity(s AND omask) is one",
+ "omask_bits": [
+  0,
+  1
+ ],
+ "trans": [
+  [
+   5,
+   4
+  ],
+  [
+   4,
+   5
+  ],
+  [
+   6,
+   7
+  ],
+  [
+   7,
+   6
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   0,
+   3
+  ],
+  [
+   2,
+   1
+  ],
+  [
+   3,
+   0
+  ]
+ ],
+ "out_swap": [
+  false,
+  true,
+  true,
+  false,
+  false,
+  true,
+  true,
+  false
+ ],
+ "generator_states": [
+  0,
+  1
+ ],
+ "state_perm_group_order": 8,
+ "linear_part_group_order": 8,
+ "affine": {
+  "x0": {
+   "L": [
+    [
+     1,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     1
+    ]
+   ],
+   "t": 5
+  },
+  "x1": {
+   "L": [
+    [
+     1,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     0,
+     1
+    ]
+   ],
+   "t": 4
+  }
+ },
+ "levels": {
+  "ns": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25
+  ],
+  "orders": [
+   2,
+   8,
+   8,
+   16,
+   32,
+   64,
+   64,
+   128,
+   256,
+   512,
+   512,
+   512,
+   1024,
+   2048,
+   2048,
+   4096,
+   8192,
+   16384,
+   16384,
+   16384,
+   32768,
+   65536,
+   65536,
+   65536,
+   131072
+  ],
+  "classes": [
+   2,
+   5,
+   5,
+   10,
+   11,
+   13,
+   13,
+   26,
+   28,
+   32,
+   32,
+   32,
+   40,
+   56,
+   56,
+   112,
+   128,
+   160,
+   160,
+   160,
+   224,
+   352,
+   352,
+   352,
+   608
+  ]
+ },
+ "reproduction": {
+  "python": "large_search.bitwise_automaton(params, 3)",
+  "c_core": "large_search.evaluate_params([params], 3, 15)",
+  "gap": "python3 gap_champion_fast.py and gap -q -b champion_fast.g",
+  "split_test": "python3 gap_split_sweep.py --nq 10 --ne 11 --lo 2 --hi 92 --out split_val_10_11_v2.g"
+ }
+}
