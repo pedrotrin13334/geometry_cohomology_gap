@@ -1,0 +1,29 @@
+{
+ "generated": "2026-12-10T21:40:48.632341+00:00",
+ "cap": 5000000,
+ "elapsed": 6.010422706604004,
+ "status": {
+  "grig012": "exit 0 in 6 s",
+  "grig01": "exit 0 in 4 s",
+  "grig001": "exit 0 in 6 s",
+  "grig002": "exit 0 in 6 s"
+ },
+ "results": {
+  "grig012": [],
+  "grig01": [],
+  "grig001": [],
+  "grig002": []
+ },
+ "expected": {
+  "grig012": 619,
+  "grig01": 700,
+  "grig001": 2708,
+  "grig002": 2708
+ },
+ "certificate": {
+  "grig012": null,
+  "grig01": null,
+  "grig001": null,
+  "grig002": null
+ }
+}

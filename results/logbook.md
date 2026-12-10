@@ -2793,3 +2793,274 @@ neighbor map.
    candidates with the growth certificate.
 4. The certification caveat remains: finite-level data can rank
    candidates but cannot prove subexponentiality.
+
+## Atlas v0: invariant-first database of self-similar presentations
+
+The atlas shifts the programme from searching for a single subexponential
+object to building a reusable, certified database of self-similar
+presentations and their level-wise cohomological invariants.  The design
+rule is that the database stores invariants and generators, never the
+level groups themselves.  A presentation is a recipe (a symbol sequence,
+a template parameter point, a factor product, or a small state table),
+the Mealy automaton is expanded on demand, and the level groups are
+recomputed from it.  The stored data are layered: the sources, the cheap
+growth column (order exponent, class number, abelianization, derived
+length, metabelianity, center), the sparse site data (centralizer
+spectrum, exact cloud kernel, extension profile, twist pair, orbital
+complex, Gibbs barcode), the separation matrix, and the provenance.
+Invariant objects are canonically serialized and content-addressed, so
+repeated spectra and shared factors are stored once.  For p-groups the
+order is stored as its exponent, and rational invariants as integer
+numerators over a shared denominator.
+
+The first hour is the feasibility phase.  `results/atlas/atlas_run.py`
+generates one GAP shard per presentation and runs a pool of eight
+processes, one per core.  Each shard appends a TSV line per completed
+level, so a timeout or crash loses only the running level, and a monitor
+thread records the load average and available memory every ten seconds.
+The presentations are the five generalized Grigorchuk groups
+`(012)^infty`, `(0)^infty`, `(01)^infty`, `(001)^infty`,
+`(002)^infty`, the Basilica group, the Hanoi group on three pegs, the
+Gupta-Sidki group, the Fabrykowski-Gupta group, and the m=3 and m=4
+champions.  The run covers levels 1 to 6 with a class cap of one
+million and a per-shard timeout of 900 seconds.
+
+The first-hour evidence is already positive.  The standard Grigorchuk
+group gives level 4 with order 4096 and exactly 61 classes, matching the
+paper's certificate, with centralizer spectrum
+`16:1792, 32:768, 64:768, 128:608, 256:112, 512:32, 1024:12, 2048:2,
+4096:2`.  The `(001)^infty` and `(002)^infty` presentations agree at
+every computed level, as they must.  Hanoi level 2 gives order 648, 14
+classes and a second derived subgroup of order 108.  Gupta-Sidki level 3
+gives order 2187, 59 classes and a second derived subgroup of order 3.
+Levels whose order exceeds the cap are recorded as `ORDERCAP` (the
+Grigorchuk levels 5 and 6 have orders 2^22 and 2^42, the Hanoi levels 3
+and 4 have orders 8.16e8 and 1.63e27, and Fabrykowski-Gupta level 5 has
+order about 1.33e39), which is itself useful: the order cap is the
+boundary of the cheap region.
+
+Two implementation facts are now documented.  GAP's `Print` wraps very
+long integers across lines, which corrupted the TSV rows for the huge
+orders; every numeric field is now written through `String(...)`.  The
+GAP `Runtime` values are milliseconds and the collector converts them
+to seconds in `atlas_v0.json`.  The first-hour process was launched with
+the pre-fix scripts, so its huge-order `ORDERCAP` rows may be split; the
+rerun with the fixed writer is the clean version, and a targeted class
+cap will compute the Grigorchuk level 5 (order 2^22, the paper's 619
+classes).
+
+The next layers are the site data of the five constructions for the
+presentations that survive the cheap filters, the separation matrix of
+first distinguishing levels, the growth fingerprint
+`(k_n, |G_n'|, |G_n/G_n'|, alpha, k/(|G'|/|A|), derived length)`, and
+the heuristic growth classifier trained on the exhaustive m=2 and m=3
+ground truth.  The full schema, the protocol and the run command are in
+`results/atlas/README.md`.
+
+## The atlas after the family sweep: prediction, site necessity, and the 13 classes
+
+The hour sweep of the generalized Grigorchuk family ran the 363 words
+over `{1,2,3}` of length 1 to 5 at levels 1 to 5 with eight workers and
+a 3600-second deadline.  The queue drained in 460.6 seconds, so the
+deadline never fired.  Every presentation produced all five levels.
+The collector groups the presentations by the tuple of order, class
+number and spectrum at each level and found 13 unique fingerprints,
+with sizes 54, 30, 30, 30, 30, 24, 24, 24, 24, 24, 24, 24, 21.  The
+class names show the letter-relabelling symmetry, and repetitions of a
+period merge because they define the same infinite sequence.  The
+grouping is the cheap fingerprint's equivalence at levels 1 to 5.  All
+five sites agree within each class, which is consistent with the
+classes being isomorphism classes but does not prove it.
+
+The prediction layer fits `log k` against the level over the last up to
+five OK levels with two competing models: a line in the level and a
+line in `log |G'|`, the latter a power of the derived subgroup.  The
+power model is the stable one for the irregular level sequences.  The
+case `grig001` shows why.  The level-linear fit gives 1.71 per level,
+the power fit gives 1.68, and the quadratic next-step forecast gives
+4.35, an overfit of the last jump.  The database stores both model
+rates and selects the one with the higher `R2`.  The quadratic stays
+only as a trend diagnostic.  For metabelian groups the orbit-bound
+floor `derived_rate - abelian_rate` is stored separately and the
+eventual rate is the larger of the forecast and the floor.
+
+The family classes give the following rates per level (natural log,
+one representative per class, lambda the factor per level and doubling
+the number of levels per class-number doubling):
+
+| representative | rate | lambda | doubling | trend | floor | eventual | confidence |
+|---|---|---|---|---|---|---|---|
+| grig_122 | 1.231 | 3.42 | 0.56 | accelerating | - | 1.231 | 0.87 |
+| grig_12 | 1.440 | 4.22 | 0.48 | accelerating | - | 1.440 | 0.92 |
+| grig_112 | 1.678 | 5.36 | 0.41 | accelerating | - | 1.678 | 0.98 |
+| grig_121 | 1.159 | 3.19 | 0.60 | decaying | - | 1.159 | 0.96 |
+| grig_123 | 1.397 | 4.04 | 0.50 | accelerating | - | 1.397 | 0.92 |
+| grig_1112 | 1.452 | 4.27 | 0.48 | accelerating | - | 1.452 | 0.96 |
+| grig_1122 | 1.114 | 3.05 | 0.62 | accelerating | - | 1.114 | 0.95 |
+| grig_1123 | 1.397 | 4.04 | 0.50 | accelerating | - | 1.397 | 0.95 |
+| grig_1213 | 1.415 | 4.12 | 0.49 | accelerating | - | 1.415 | 0.92 |
+| grig_1222 | 0.925 | 2.52 | 0.75 | decaying | - | 0.925 | 0.97 |
+| grig_1232 | 1.422 | 4.14 | 0.49 | accelerating | - | 1.422 | 0.92 |
+| grig_1233 | 1.176 | 3.24 | 0.59 | accelerating | - | 1.176 | 0.97 |
+| grig_1 | 0.529 | 1.70 | 1.31 | decaying | 0.555 | 0.555 | 0.97 |
+
+The strongest class is `grig_112`, the `(001)` class, at 1.678 per
+level, a factor 5.36 per level and a doubling every 0.41 levels, with
+confidence 0.98.  The slowest non-metabelian class is `grig_1222` at
+0.925 per level.  The metabelian class `grig_1` has empirical rate
+0.529 and floor 0.555, which binds: the orbit bound already forces the
+asymptotic rate to exceed the finite-level fit.  The deeper v0 window
+for the same group, `grig0` at levels 1 to 6, gives 0.489 and a floor
+0.693, so the six-level estimate raises the bound.  The champions
+`champ_m3` and `champ_m4` have rates 0.270 and 0.233 per level with
+doubling times 2.57 and 2.98 levels and floors 0.139 and 0.208 that do
+not bind at this horizon.
+
+The site pass computed the orbital rank and the Gibbs barcode at every
+collected level: 50 level rows for the eleven v0 presentations in 6.0
+seconds and 1,815 rows for the 363 family presentations in 222.8
+seconds, with no failed shard.  The full database has 374
+presentations, 9,325 site-level rows and 348,755 pair-site comparisons,
+and builds in 3.0 seconds.  All five sites are populated for all 374
+presentations.
+
+The separation layer answers the site question exactly.  A site is
+necessary for a presentation when another presentation exists that the
+site alone separates, with full witnesses when all five sites are
+populated and provisional witnesses otherwise.  The witness count is
+zero for every site, full and provisional.  The pairwise structure is
+rigid.  No pair is separated by one or three sites.  The counts are
+5,455 pairs with no separating site, 6,001 pairs separated only by
+level growth and cloud, 56,072 pairs separated by growth, cloud,
+extension and orbital, 535 pairs separated by growth, cloud,
+extension and gibbs, and 1,688 pairs separated by all five.  The 5,455
+zero pairs are exactly the within-class pairs of the 13 Grigorchuk
+fingerprint classes: the connected components of the zero graph are
+those 13 classes, with the v0 aliases merged (`grig012 = grig_123`,
+`grig01 = grig_12`, `grig001 = grig_112`, `grig002 = grig_113`,
+`grig0 = grig_1`), plus the six non-family v0 presentations as
+singletons (`basilica`, `hanoi3`, `gs3`, `fg`, `champ_m3`, `champ_m4`).
+Growth and cloud separate exactly the same 64,296 pairs, and no finer
+site splits a growth+cloud tie.  The extension site is the strongest
+refinement with 58,295 pairs, always together with growth and cloud,
+then orbital with 57,760 and gibbs with 2,223.
+
+The empirical answer is therefore precise and negative for the current
+horizon.  At levels 1 to 5 the generalized Grigorchuk family does not
+force the finer sites.  The 13-class partition is already the growth
+partition, so the five-site fingerprint adds redundant evidence, not
+new classes.  The finer sites become necessary only when a pair
+appears with tied growth and spectra but different extension, orbital
+or barcode data.  The view `v_pair_summary` is the detector.  A pair
+with `separating_sites = 0` is a tie to resolve with a deeper level or
+a longer word, and a pair with `separating_sites = 1` names the one
+site doing the work.  The next sweep should search for such ties, for
+example longer words, presentations with the same level orders but
+different subgroups, or the `D8`/`Q8` product family where the
+extension site is known to separate.  The coverage picture is
+different: 350 of the 374 presentations have all five sites firing,
+and the 24 exceptions are the metabelian class (the 21 family names,
+`grig0` and the two champions), where the level kernel is abelian.
+
+The files are `family_sweep.py` and `family_sweep.json`, `site_pass.py`
+and `sites_v0.tsv`/`sites_family.tsv`, `atlas_db.py` and
+`atlas.sqlite`.  The views and the query examples are documented in
+`results/atlas/README.md`.
+
+## Relations between atlas entries, gated to the plausible set
+
+The relation layer stores typed maps between presentations.  The table
+`relation` carries `alias` (same GAP construction, identity map),
+`letter_symmetry` (primitive-period reduction plus a letter
+permutation, with the permutation in the map field), and the kinds
+reserved for the next phases: `level_isomorphic`, `embedding`,
+`quotient` and `direct_product`.  The table `presentation_class`
+carries two partitions: `site` classes are the connected components of
+the zero-separation graph, and `symmetry` classes are the components of
+the alias and letter-symmetry relations.  The views are
+`v_relations`, `v_group_relations`, `v_group_classes`,
+`v_class_members` and `v_group_relation_counts`.
+
+The population is gated on the prefilter.  Only entries with
+`may_be_subexponential = 1` receive relations and class rows.  The
+current atlas has zero candidates, so the relation tables are empty by
+construction.  The machinery was tested on a copy of the database with
+six entries forced plausible (`grig_112`, `grig_113`, `grig012`,
+`grig_123`, `champ_m3`, `basilica`), and it produced the expected
+alias and letter-symmetry maps, the site classes and the symmetry
+classes.  The test copy is `/tmp/atlas_test.sqlite` and does not touch
+the atlas.
+
+The symmetry analysis of the 363 family words is informative even
+though the relation layer is gated.  Period reduction and letter
+relabelling give 58 classes.  The five-site zero graph merges those 58
+classes into the 13 site classes.  The extra merges are empirical, not
+proven isomorphisms, which is why the site class and the symmetry class
+are stored separately.
+
+For the next search the constraint is to spend compute only on
+families that could plausibly have non-exponential level class growth.
+The classical named families are out under that constraint: the
+generalized Grigorchuk family, Basilica, Hanoi, Gupta-Sidki and
+Fabrykowski-Gupta are all level-wise exponential at the computed
+levels, with rates between 0.9 and 2.0 per level.  The plausible
+targets are the small automata universes, which are finite, exhaustive
+and can be screened by the prefilter.  A state of a binary Mealy
+automaton has one root permutation (2 choices) and a transition into
+the n states for each of the 2 letters, so the number of n-state
+binary automata is (2 n^2)^n.  This gives 64 two-state binary
+automata, 5832 three-state binary automata and 1,048,576 four-state
+binary automata.  With a three-letter alphabet the per-state choices
+are (6 n^3), giving 2304 two-state ternary automata and 4,251,528
+three-state ternary automata.  The three-state binary universe is
+small enough to exhaust in one short run, and the two-state ternary
+and four-state binary universes are within reach of the C core with a
+level-1/2 fingerprint dedupe.  The word-length
+conjugacy growth literature is a different metric: Fink proves
+subexponential conjugacy growth for the Grigorchuk group in the
+word-length sense, while the atlas measures the level class numbers,
+which are exponential for that group.
+
+## The exhaustive 3-state binary universe
+
+The 3-state binary sweep in `automata3_sweep.py` enumerated the full
+universe of 5832 invertible automata, evaluated levels 1 to 4 with an
+order cap of one million, and covered all 5832 automata in 72 seconds
+with no missing batch and no ORDERCAP level.  The 23,328 level rows
+collapse to 42 unique level fingerprints.  The prefilter labels 6
+finite, 23 orbit_bound and 13 heuristic_rate, with no candidate.  The
+lowest class rates in the universe are 0.693 for the adding machine
+(classes equal to the group order at every level), then 0.807, 0.837
+and 0.948 for the three non-metabelian classes.  Every 3-state binary
+group is exponential at levels 1 to 4.  The complete universe is
+therefore a negative result for this horizon, not a sampled one.
+
+The collector first crashed with a KeyError because the feature
+function read `d2` while the collected rows use `derived2`.  The fix
+was one key name, and the collector was rerun on the completed batch
+TSVs, so no group was recomputed.
+
+The site pass on the 42 representatives (168 level rows, 22 seconds,
+four workers) completed the five-site data for all 416 presentations.
+The site necessity then changed in an informative way.  The eight
+provisional extension witnesses from the incomplete data disappeared:
+once the Gibbs barcode was computed, the tied pairs were separated by
+both extension and Gibbs, so neither site was the unique separator.
+The Gibbs site became the unique separator for 94 pairs and 49
+presentations, with full witnesses.  The examples are
+`a3_0692245f3f` against the metabelian Grigorchuk class (`grig_1`,
+`grig0` and the rest of that class) and `a3_d6047acb3c` against
+`basilica`.  In those pairs the four group-level sites agree and the
+barcode differs, so the Gibbs site is doing presentation-level work
+that no group-level site can do.  These are the first full
+site-necessity witnesses in the atlas, and they confirm the intended
+role of the Gibbs barcode as a presentation invariant.  The strict
+view `v_all_sites_necessary` remains empty because no group-level site
+is ever the unique separator.
+
+The workload stayed bounded.  The sweep ran at eight workers and the
+load average peaked at about eight on the eight cores, with about 28
+GB of memory available.  The GAP processes were reniced to priority 10
+when the load reached eight, and the machine did not halt.  The whole
+sweep took 72 seconds, the site pass 22 seconds and the database
+rebuild 3.7 seconds.

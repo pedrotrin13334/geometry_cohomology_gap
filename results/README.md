@@ -202,6 +202,15 @@ with `make`.
 The scripts assume the package is installed in `~/.gap/pkg` or otherwise
 visible to GAP.
 
+
+## Atlas (self-similar invariant database)
+
+`atlas/` is the invariant-first database of self-similar presentations:
+the shard driver, the checkpointed level fingerprints, the 363-word
+family sweep, the SQLite atlas with the exponential-growth prefilter,
+the class-growth prediction layer and the five-site necessity layer,
+and the separation certificates.  See `atlas/README.md`.
+
 ## Notes
 
 The level-6 calculation is the first value beyond the earlier paper. It uses

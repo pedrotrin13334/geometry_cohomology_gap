@@ -1,0 +1,17 @@
+{
+ "start": "2026-12-10T21:44:30.731035+00:00",
+ "elapsed": 20.001402854919434,
+ "shards": {
+  "grig012": "exit 0 in 6 s",
+  "grig0": "exit 0 in 4 s",
+  "grig01": "exit 0 in 6 s",
+  "grig001": "exit 0 in 6 s",
+  "grig002": "exit 0 in 6 s",
+  "basilica": "exit 0 in 4 s",
+  "hanoi3": "exit 0 in 4 s",
+  "gs3": "exit 0 in 18 s",
+  "fg": "exit 0 in 4 s",
+  "champ_m3": "exit 0 in 4 s",
+  "champ_m4": "exit 0 in 4 s"
+ }
+}

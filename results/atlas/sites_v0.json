@@ -1,0 +1,22 @@
+{
+ "generated": "2026-12-10T21:53:40.473280+00:00",
+ "source": "v0",
+ "presentations": 11,
+ "rows": 50,
+ "elapsed": 6.014432668685913,
+ "workers": 4,
+ "failures": [],
+ "status": {
+  "grig012": "exit 0 in 2 s",
+  "grig0": "exit 0 in 2 s",
+  "grig01": "exit 0 in 2 s",
+  "grig001": "exit 0 in 2 s",
+  "grig002": "exit 0 in 2 s",
+  "basilica": "exit 0 in 2 s",
+  "hanoi3": "exit 0 in 2 s",
+  "gs3": "exit 0 in 2 s",
+  "fg": "exit 0 in 2 s",
+  "champ_m3": "exit 0 in 2 s",
+  "champ_m4": "exit 0 in 2 s"
+ }
+}
