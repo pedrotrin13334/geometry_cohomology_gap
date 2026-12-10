@@ -2224,6 +2224,54 @@ number grows like |A|^0.6 to 0.8 across the windows, exponential at
 about 0.19 to 0.27 per level.  The bounded orbit size is the only hint
 of compression, and it is not enough to bend the class count.
 
+Evolutionary path, first rung.  The m=3 champion was lifted exactly
+into m=4, since its top coefficients are zero, and used as the seed of
+a long-window search: nmax 15, certificate window 6 over levels 10 to
+15, 24 samples and 10 generations.  The seed key was -0.1742.  The
+search found -0.2255 with
+k = [2, 4, 4, 5, 5, 11, 11, 13, 13, 28, 28, 32, 32, 40, 40] and orders
+[2, 4, 4, 8, 8, 32, 32, 64, 64, 256, 256, 512, 512, 1024, 1024].  The
+four-level test rejects it because the last two orders are equal,
+while the six-level window accepts it.  Extended with the fast method
+the order resumed: 2048 at level 16, 8192 at 18 and 16384 at 20, with
+classes 56, 128 and 160.  At level 20 the winner and the champion have
+the same order, 16384, and the same class number, 160.  Over the
+aligned levels 10 to 20 the winner's relative rate is -0.1294 against
+the champion's -0.1119, so it is better on that window, but the
+catch-up makes the next levels decisive.  The winner has a[1][3] = 1,
+so it does not lift exactly into m=5.
+
+Second rung and the validation gate.  The m=5 search from the same
+exact lift improved the key to -0.2640 with
+k = [2, 2, 2, 2, 5, 5, 5, 5, 11, 11, 11, 11, 13, 13, 13] and orders
+[2, 2, 2, 2, 8, 8, 8, 8, 32, 32, 32, 32, 64, 64, 64].  Extended, the
+order jumps to 256 at level 17 and then remains 256 through level 20,
+with 28 classes.  The four-level test rejects it and the six-level
+window, which includes the jump at 17, accepts it, so the certificate
+alone is not enough.  The gate also requires a tail plateau of at most
+two levels.  `validate_proposals.py` automates it: it takes the top
+proposals recorded by the search, extends each with the fast GAP
+method to the validation depth, and accepts a proposal only if its
+aligned relative rate beats the seed, the certificate passes, and the
+tail plateau is at most two levels.  The search now records the top
+archive points in the output JSON.  The m=4 winner passes the gate at
+level 20 with tail plateau zero and is under extension to level 25.
+
+Extension to level 24 gave orders 16384, 32768, 32768 and 65536 with
+classes 160, 224, 224 and 352 at levels 21 to 24, so at level 24 the
+winner matches the champion again.  The level-25 step was stopped and
+relaunched with the GAP flags -o 26g -K 28g.  The generators
+`gap_fast_profile.py` and `gap_champion_fast.py`, and the validation
+gate `validate_proposals.py`, now use those flags by default, with
+`GAP_WORKSPACE_FLAGS` as the override.
+
+Gate test.  The two proposals were run through the gate.  The m=5
+winner had relative rate -0.1990 over levels 10 to 20, a passing
+certificate and a tail plateau of 3, so it was rejected.  The m=4
+winner had -0.1294, a passing certificate and a tail plateau of 0, so
+it was accepted at depth 20.  The 21-to-25 extension decides whether
+it is a real improvement or another catch-up artifact.
+
 Order growth.  The exponent e_n = log2 |G_n| fits a power law
 e_n = c n^beta better than a linear law by AIC on the full range and
 on most windows, with beta between 0.63 and 0.83.  The derived

@@ -221,7 +221,13 @@ conjugacy classes of the pc group, not element enumeration of the
   search with the elitist archive.
 - `searches/cloud_selection/large_search.py`: the bitwise template
   cross-entropy for large-state machines, with `cert_window` and
-  `budget` for long-window selection.
+  `budget` for long-window selection. It records the top archive
+  proposals in the output JSON.
+- `searches/cloud_selection/validate_proposals.py`: the validation
+  gate for evolutionary proposals. It extends the top proposals with
+  the fast GAP method and accepts one only with a better aligned
+  relative rate, a passing certificate and a tail plateau of at most
+  two levels.
 - `searches/cloud_selection/ground_truth.py` and
   `ground_truth_m2.json.gz`, `ground_truth_m3.json.gz`: the exhaustive
   template ground truths, stored compressed.

@@ -390,9 +390,11 @@ def search(m, k, nmax, samples, generations, threads=0, cap=100000,
                       % (gen, len(scored), scored[0][0], best[0],
                          best[1]["ks"]), flush=True)
             if save_path:
+                top = [dict(key=key, params=p)
+                       for key, p in archive[:6]]
                 with open(save_path, "w") as fh:
                     json.dump(dict(m=m, k=k, nmax=nmax, history=history,
-                                   best=history[-1]), fh, indent=2)
+                                   best=history[-1], top=top), fh, indent=2)
         elif verbose:
             print("gen %d: no growing sample" % gen, flush=True)
     if best is not None:

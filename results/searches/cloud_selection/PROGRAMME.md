@@ -237,6 +237,26 @@ the three-level growth certificate.
   per level.  The module structure is regular but does not supply a
   slowdown.  The script is `gap_champion_module.py` and the log is
   `champion_module.log`.
+- The first evolutionary rung, m=4 from the exact lift of the
+  champion, improved the search key from -0.1742 to -0.2255 with
+  k = [2, 4, 4, 5, 5, 11, 11, 13, 13, 28, 28, 32, 32, 40, 40].
+  Extended, the winner resumes growth to order 16384 and 160 classes
+  at level 20, matching the champion there.  Over the aligned levels
+  10 to 20 its relative rate is -0.1294 against the champion's
+  -0.1119, so the next levels decide.  Its a[1][3] is one, so it does
+  not lift exactly into m=5.
+- The m=5 rung from the same exact lift improved the key to -0.2640
+  with orders flat at 256 and 28 classes from level 17 to 20, a tail
+  plateau of three levels.  The certificate alone would accept it
+  because the window includes the jump at level 17.  The validation
+  gate therefore requires a tail plateau of at most two levels, a
+  passing certificate and a better aligned relative rate.
+  `validate_proposals.py` automates the gate, and the search now
+  records the top archive points in its output.  The gate test rejected
+  the m=5 winner at rate -0.1990 with tail plateau 3 and accepted the
+  m=4 winner at -0.1294 with tail plateau 0.  The m=4 winner is under
+  extension to level 25, which decides whether it is a real
+  improvement or another catch-up artifact.
 - The long-window certificate is implemented in `automaton_action.py`
   and wired into `large_search.py` as `cert_window` and `budget`.
 - The economical 1024-state candidate has k19 = 1552, order 2^24, and

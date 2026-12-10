@@ -1,0 +1,1 @@
+{"m": 4, "source": "exact zero-fill of the m=3 champion", "best": {"best_params": {"a": [[1, 0, 0, 0], [1, 1, 0, 0]], "b": [[1, 0, 1, 0], [0, 0, 1, 0]], "omask": [1, 1, 0, 0]}}}

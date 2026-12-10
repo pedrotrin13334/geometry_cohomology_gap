@@ -13,9 +13,11 @@ classes, level 21 order 32768 and 224 classes.
 
 import gzip
 import json
+import os
 
 import large_search as ls
 
+GAP_FLAGS = os.environ.get("GAP_WORKSPACE_FLAGS", "-o 26g -K 28g")
 OUT = "champion_fast3.g"
 LEVELS = [26]
 PREV_ORDER = 131072
@@ -72,6 +74,7 @@ QUIT;
     with open(OUT, "w") as fh:
         fh.write(script)
     print("wrote", OUT, "levels", LEVELS)
+    print("run: gap %s -q -b %s" % (GAP_FLAGS, OUT))
 
 
 if __name__ == "__main__":
