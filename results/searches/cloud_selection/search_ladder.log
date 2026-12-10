@@ -1,3 +1,64 @@
 ladder seed: m=2 best key -0.1082 ks=[1, 2, 4, 5, 10, 11, 11, 13, 26, 28]
 large search m=4 d=16 k=2 nmax=13 samples=32 generations=15
 gen 0: 4 growing, gen best rho  0.0579, global best rho  0.0579 k=[1, 1, 4, 4, 10, 20, 22, 26, 68, 76, 80, 100]
+gen 1: 1 growing, gen best rho  0.1379, global best rho  0.0579 k=[1, 1, 4, 4, 10, 20, 22, 26, 68, 76, 80, 100]
+gen 2: 4 growing, gen best rho  0.1379, global best rho  0.0579 k=[1, 1, 4, 4, 10, 20, 22, 26, 68, 76, 80, 100]
+gen 3: 2 growing, gen best rho  0.1379, global best rho  0.0579 k=[1, 1, 4, 4, 10, 20, 22, 26, 68, 76, 80, 100]
+gen 4: 4 growing, gen best rho  0.1379, global best rho  0.0579 k=[1, 1, 4, 4, 10, 20, 22, 26, 68, 76, 80, 100]
+gen 5: 4 growing, gen best rho  0.1379, global best rho  0.0579 k=[1, 1, 4, 4, 10, 20, 22, 26, 68, 76, 80, 100]
+gen 6: 2 growing, gen best rho  0.1379, global best rho  0.0579 k=[1, 1, 4, 4, 10, 20, 22, 26, 68, 76, 80, 100]
+gen 7: 8 growing, gen best rho -0.0405, global best rho -0.0405 k=[1, 2, 4, 8, 20, 22, 52, 56, 116, 124, 128, 136]
+gen 8: 7 growing, gen best rho  0.1379, global best rho -0.0405 k=[1, 2, 4, 8, 20, 22, 52, 56, 116, 124, 128, 136]
+gen 9: 4 growing, gen best rho -0.0550, global best rho -0.0550 k=[1, 2, 8, 10, 22, 26, 56, 58, 124, 128, 136]
+gen 10: 4 growing, gen best rho  0.1266, global best rho -0.0550 k=[1, 2, 8, 10, 22, 26, 56, 58, 124, 128, 136]
+gen 11: 7 growing, gen best rho -0.0405, global best rho -0.0550 k=[1, 2, 8, 10, 22, 26, 56, 58, 124, 128, 136]
+gen 12: 4 growing, gen best rho -0.0568, global best rho -0.0568 k=[1, 4, 10, 11, 26, 28, 58, 62, 128, 136, 140]
+gen 13: 7 growing, gen best rho -0.0405, global best rho -0.0568 k=[1, 4, 10, 11, 26, 28, 58, 62, 128, 136, 140]
+gen 14: 2 growing, gen best rho -0.0405, global best rho -0.0568 k=[1, 4, 10, 11, 26, 28, 58, 62, 128, 136, 140]
+
+best rho -0.0568
+template k=[1, 4, 10, 11, 26, 28, 58, 62, 128, 136, 140]
+  rate_n=0.4492 rate_exp=0.4611 rate_inf=0.6561 power_exp=2.114 subexp_d=0.19
+  relative rho=0.0494 (log k_n / k_n^ref slope), last increment -0.1397
+  AIC best M, BIC best M, growing order True
+     model      RSS      AIC      BIC
+         E   1.8931   -15.36   -14.56
+         P   0.4694   -30.70   -29.90
+         M   0.3476   -32.00   -30.81
+         S   0.3574   -31.70   -30.50 d=0.19
+         I   0.3863   -30.84   -29.64 d=1.15
+params {"a": [[0, 1, 1, 1], [0, 1, 1, 0]], "b": [[0, 0, 0, 1], [0, 1, 0, 0]], "omask": [0, 1, 1, 1]}
+LADDER m=4 d=16 best_key=-0.0568 ks=[1, 4, 10, 11, 26, 28, 58, 62, 128, 136, 140]
+large search m=5 d=32 k=2 nmax=13 samples=32 generations=15
+gen 0: 2 growing, gen best rho  0.1266, global best rho  0.1266 k=[1, 4, 10, 11, 26, 28, 32, 40, 112, 128, 160]
+gen 1: 4 growing, gen best rho  0.0345, global best rho  0.0345 k=[1, 4, 10, 11, 26, 28, 32, 40, 88, 104, 112]
+gen 2: 4 growing, gen best rho  0.1266, global best rho  0.0345 k=[1, 4, 10, 11, 26, 28, 32, 40, 88, 104, 112]
+gen 3: 3 growing, gen best rho  0.1266, global best rho  0.0345 k=[1, 4, 10, 11, 26, 28, 32, 40, 88, 104, 112]
+gen 4: 6 growing, gen best rho  0.1266, global best rho  0.0345 k=[1, 4, 10, 11, 26, 28, 32, 40, 88, 104, 112]
+gen 5: 5 growing, gen best rho  0.1167, global best rho  0.0345 k=[1, 4, 10, 11, 26, 28, 32, 40, 88, 104, 112]
+gen 6: 4 growing, gen best rho  0.1266, global best rho  0.0345 k=[1, 4, 10, 11, 26, 28, 32, 40, 88, 104, 112]
+gen 7: 6 growing, gen best rho  0.1266, global best rho  0.0345 k=[1, 4, 10, 11, 26, 28, 32, 40, 88, 104, 112]
+gen 8: 3 growing, gen best rho  0.1266, global best rho  0.0345 k=[1, 4, 10, 11, 26, 28, 32, 40, 88, 104, 112]
+gen 9: 3 growing, gen best rho  0.1379, global best rho  0.0345 k=[1, 4, 10, 11, 26, 28, 32, 40, 88, 104, 112]
+gen 10: 3 growing, gen best rho  0.0490, global best rho  0.0345 k=[1, 4, 10, 11, 26, 28, 32, 40, 88, 104, 112]
+gen 11: 4 growing, gen best rho  0.1266, global best rho  0.0345 k=[1, 4, 10, 11, 26, 28, 32, 40, 88, 104, 112]
+gen 12: 2 growing, gen best rho  0.1266, global best rho  0.0345 k=[1, 4, 10, 11, 26, 28, 32, 40, 88, 104, 112]
+gen 13: 3 growing, gen best rho  0.1167, global best rho  0.0345 k=[1, 4, 10, 11, 26, 28, 32, 40, 88, 104, 112]
+gen 14: 7 growing, gen best rho  0.1266, global best rho  0.0345 k=[1, 4, 10, 11, 26, 28, 32, 40, 88, 104, 112]
+
+best rho  0.0345
+template k=[1, 4, 10, 11, 26, 28, 32, 40, 88, 104, 112]
+  rate_n=0.4290 rate_exp=0.4176 rate_inf=0.6223 power_exp=1.930 subexp_d=0.10
+  relative rho=0.0059 (log k_n / k_n^ref slope), last increment -0.0946
+  AIC best P, BIC best P, growing order True
+     model      RSS      AIC      BIC
+         E   1.9350   -15.12   -14.32
+         P   0.4442   -31.30   -30.51
+         M   0.4005   -30.44   -29.25
+         S   0.4199   -29.92   -28.73 d=0.10
+         I   0.4361   -29.51   -28.31 d=1.05
+params {"a": [[0, 1, 1, 0, 0], [0, 1, 0, 0, 1]], "b": [[0, 0, 1, 0, 0], [0, 0, 0, 0, 1]], "omask": [0, 1, 1, 0, 1]}
+LADDER m=5 d=32 best_key=0.0345 ks=[1, 4, 10, 11, 26, 28, 32, 40, 88, 104, 112]
+large search m=6 d=64 k=2 nmax=13 samples=32 generations=15
+gen 0: 2 growing, gen best rho  0.1379, global best rho  0.1379 k=[2, 5, 11, 13, 28, 32, 40, 56, 128, 160, 224]
+gen 1: 7 growing, gen best rho  0.1379, global best rho  0.1379 k=[2, 5, 11, 13, 28, 32, 40, 56, 128, 160, 224]

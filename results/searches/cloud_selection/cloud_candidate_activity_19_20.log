@@ -183,3 +183,19 @@ eThrough("dot",["-Tsvg"],MM2DOT@(M))),rec());
                                                                         ^^^^^^\
 ^^^^^^^^
 L=19 order=16777216 classes=1552 time=137033
+Error, reached the pre-set memory limit
+(change it with the -o command line option)
+Stack trace:
+*[1] a := list[i];
+   @ /usr/local/share/gap/lib/pcgs.gi:623
+ [2] DoPcElementByExponentsGeneric( pcgs, pcgs, list )
+   @ /usr/local/share/gap/lib/pcgsmodu.gi:620
+ [3] PcElementByExponentsNC( new, e )
+   @ /usr/local/share/gap/lib/pcgs.gi:1645
+ [4] LiftedPcElement( new, old, i )
+   @ /usr/local/share/gap/lib/pcgs.gi:1669
+ [5] LiftedInducedPcgs( fhome, ofhome, i.cengen, N )
+   @ /usr/local/share/gap/lib/claspcgs.gi:810
+...  at cloud_candidate_activity.g:14
+you can 'return;'
+[1m[34m[0m[31m

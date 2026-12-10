@@ -11,6 +11,7 @@ Usage:
     python3 -I ground_truth.py [m ...]
 """
 
+import gzip
 import json
 import os
 import sys
@@ -32,8 +33,18 @@ def decode(val, m):
     return dict(a=a, b=b, omask=omask)
 
 
+def load_ground_truth(m, here=None):
+    """Read a saved ground truth, compressed or plain."""
+    base = os.path.join(here or HERE, "ground_truth_m%d" % m)
+    if os.path.exists(base + ".json.gz"):
+        with gzip.open(base + ".json.gz", "rt") as fh:
+            return json.load(fh)
+    with open(base + ".json") as fh:
+        return json.load(fh)
+
+
 def run(m, top=50, threads=4, nmax=10, cap=20000, kcap=5000):
-    out_path = os.path.join(HERE, "ground_truth_m%d.json" % m)
+    out_path = os.path.join(HERE, "ground_truth_m%d.json.gz" % m)
     params = [decode(v, m) for v in range(1 << (5 * m))]
     print("ground truth m=%d points=%d" % (m, len(params)), flush=True)
     scores = ls._score_all(params, m, 2, nmax, cap, kcap, threads)
@@ -53,7 +64,7 @@ def run(m, top=50, threads=4, nmax=10, cap=20000, kcap=5000):
                    total=len(params), passing=len(passing),
                    best_key=None if not top_rows else top_rows[0]["key"],
                    top=top_rows)
-    with open(out_path, "w") as fh:
+    with gzip.open(out_path, "wt") as fh:
         json.dump(payload, fh, indent=2)
     print("wrote %s" % out_path, flush=True)
 

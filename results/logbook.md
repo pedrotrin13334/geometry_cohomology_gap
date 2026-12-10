@@ -2083,6 +2083,10 @@ of the 1024 m = 2 points but 1.5 percent of the 32768 m = 3 points,
 and the entropy floor gives a distant 15-bit point a probability of
 about 4e-6 per draw.  The search is a local stochastic optimizer, not
 a global one.  This is a caution for all sampled large-state results.
+The ground truths are stored compressed: `ground_truth_m2.json.gz`
+(992 bytes from 52.5 KB) and `ground_truth_m3.json.gz` when ready.
+`ground_truth.py` writes gzip and `load_ground_truth` reads either the
+compressed or the plain form.
 
 ### Scans and status
 

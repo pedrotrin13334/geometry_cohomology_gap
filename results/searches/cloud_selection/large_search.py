@@ -80,8 +80,13 @@ def bitwise_automaton(params, m, k=2):
 
 
 def evaluate_params(params_list, m, nmax, k=2, cap=100000, kcap=5000,
-                    threads=0):
-    """Exact level sequences for a list of template points."""
+                    threads=0, screen_level=None, keep_frac=0.5):
+    """Exact level sequences for a list of template points.
+
+    With screen_level set, every sample is evaluated to that level and
+    only the better keep_frac is extended to nmax.  The high levels
+    dominate the cost, so successive halving cuts the rung time.
+    """
     d = 1 << m
     autos = [bitwise_automaton(p, m, k) for p in params_list]
     res = [dict(ns=[], orders=[], classes=[], central=[], maxclass=[])
@@ -114,6 +119,21 @@ def evaluate_params(params_list, m, nmax, k=2, cap=100000, kcap=5000,
                 res[i]["central"].append(central)
                 res[i]["maxclass"].append(maxclass)
         alive = nxt
+        if (screen_level is not None and n == screen_level
+                and n < nmax and len(alive) > 1):
+            prov = []
+            for i in alive:
+                act = aa.tail_relative_action(
+                    res[i]["ns"], res[i]["classes"], res[i]["orders"])
+                if act is None or not act["growing"]:
+                    key = float("inf")
+                else:
+                    key = (act["tail_rho"] if act["tail_rho"] is not None
+                           else act["rel_rate"])
+                prov.append((key, i))
+            prov.sort(key=lambda t: t[0])
+            keep = max(1, int(keep_frac * len(prov)))
+            alive = [i for _, i in prov[:keep]]
     return res
 
 
@@ -238,10 +258,12 @@ def mutate(p, rng, m, rate):
 
 def _score_all(params, m, k, nmax, cap, kcap, threads,
                min_levels=None, econ_max=0.5, econ_central_max=0.5,
-               econ_penalty=2.0, econ_window=5):
+               econ_penalty=2.0, econ_window=5,
+               screen_level=None, keep_frac=0.5):
     """Score every parameter point.  key is None for rejected points."""
     res = evaluate_params(params, m, nmax, k=k, cap=cap, kcap=kcap,
-                          threads=threads)
+                          threads=threads, screen_level=screen_level,
+                          keep_frac=keep_frac)
     floor = min_levels if min_levels is not None else max(6, nmax - 3)
     out = []
     for p, r in zip(params, res):
@@ -283,7 +305,7 @@ def search(m, k, nmax, samples, generations, threads=0, cap=100000,
            kcap=5000, seed_params=None, seed=0, save_path=None,
            min_levels=None, econ_max=0.5, econ_central_max=0.5,
            econ_penalty=2.0, econ_window=5, uniform_mix=0.2,
-           verbose=True):
+           screen_level=None, keep_frac=0.5, verbose=True):
     rng = random.Random(seed)
     dist = BitDistribution(m, seed_params=seed_params,
                            alpha=0.3 if seed_params is not None else 0.0)
@@ -300,7 +322,9 @@ def search(m, k, nmax, samples, generations, threads=0, cap=100000,
                             min_levels=min_levels, econ_max=econ_max,
                             econ_central_max=econ_central_max,
                             econ_penalty=econ_penalty,
-                            econ_window=econ_window)
+                            econ_window=econ_window,
+                            screen_level=screen_level,
+                            keep_frac=keep_frac)
         scored = [(key, act, p) for key, act, p in scores
                   if key is not None]
         scored.sort(key=lambda t: t[0])
