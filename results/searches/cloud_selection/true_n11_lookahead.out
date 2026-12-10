@@ -208,3 +208,6 @@ BEST so far i 3 code 11 childk 225 nextS 8
 ... 80 of 108
 ... 96 of 108
 CHOSEN N11 S2 child code 11 k 225 nextS 8
+N11 DEV GREEDY level 13 S 8 k 243
+N11 DEV GREEDY level 14 S 218 k 681
+TRUE N11 DEVIATION PATH [ 219, 225, 243, 681 ]

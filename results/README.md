@@ -170,9 +170,16 @@
   8). Two exact central C_p deviations beat the natural tower at
   `3^13`: the true N11 minimal lift gives 225 and 243 at `3^12` and
   `3^13`, and the true N12 minimum split 8 gives 291, against 339. The
-  data are in `searches/cloud_selection/true_quotients.csv`. The C
-  scan's 256-code sample diverges from the full GAP path at level 19,
-  giving 6507 against the headline 4779.
+  data are in `searches/cloud_selection/true_quotients.csv`. The
+  symbolic substitution model then reproduced the GAP class data
+  exactly at orders 729 and 2187, and the N12 arrangement was exported
+  for a continuous relaxation (L-BFGS-B with a smooth mod-p penalty) as
+  the first classical optimization formulation of the split-count
+  problem. The N12 S=8 and S=32 minimal lifts are being swept in
+  parallel shards, with best splits 50 and 26, both giving 393 at
+  `3^14` against the natural 441. The C scan's 256-code sample
+  diverges from the full GAP path at level 19, giving 6507 against the
+  headline 4779.
 - `benchmarks.csv`: wall time, CPU time, and peak RSS for the large
   calculations.
 - `raw/`: raw GAP outputs. The level-6 spectrum took about 111 seconds and

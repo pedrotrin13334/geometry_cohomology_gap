@@ -53,3 +53,6 @@ date,computation,input,implementation,wall_s,cpu_s,maxrss_kb,notes
 2026-12-09,True Nottingham quotient N12,order 3^12=531441 (DEG 13),"GAP permutation group, pc conversion, C scan",120.0,,,"k=273; spectrum [0,48,152,72]; min split 8"
 2026-12-09,N9 minimal-lift lookahead S=2,true N9 k=131; 288 cocycles,"GAP Prepare plus scan_splitting_big per child",780.0,,,"best child k=137 next split 16; path ends 819 at 3^13"
 2026-12-09,N9 minimal-lift lookahead S=10,true N9 k=131; 216 cocycles,"GAP Prepare plus scan_splitting_big per child",660.0,,,"best child k=153 next split 8; path ends 819 at 3^13"
+2026-12-09,Abelian module kernel test,"Q=729,34; unipotent F_3^2 module; H^2 dim 6","GAP TwoCocycles, TwoCohomology, Extension, ConjugacyClasses",60.0,,,"zero and basis cocycles give 225 classes at order 6561; central C3 lift 43; abelian module family dominated by orbit-count bound"
+2026-12-09,Symbolic class model 729,"DEG=7; substitution composition table","Python brute force",60.0,,,"41 classes; class sizes {1:3,3:8,9:6,27:24}; identical to GAP; wall approximate"
+2026-12-09,Symbolic class model 2187,"DEG=8; substitution composition table","Python brute force",200.0,,,"59 classes; class sizes {1:3,3:8,9:6,27:24,81:18}; identical to GAP"

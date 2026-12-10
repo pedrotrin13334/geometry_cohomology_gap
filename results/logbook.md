@@ -858,8 +858,12 @@ the S=2 lookahead gives 225 at `3^12` and a child with next split 8,
 giving 243 at `3^13`, against 273 and 339 for the natural tower. At
 the true N12 the minimum split is 8, giving 291 at `3^13`. Two exact
 central C_p routes therefore beat the Nottingham value at `3^13`. The
-N11 lookahead over all 108 minimal lifts was still running at the
-checkpoint, with best code 11, child 225 and next split 8.
+N11 lookahead over all 108 minimal lifts selected code 11, child 225
+and next split 8. Its greedy continuation gives 243 at `3^13` and 681
+at `3^14`. The N11 route therefore wins at `3^12` and `3^13` and
+loses at `3^14`, where the natural value is 441. The N12 route is the
+open continuation: its 291-class group at `3^13` needs a next split
+below 74 to beat 441 at `3^14`.
 
 The base-12 lookahead tower is a cautionary counterexample. Choosing
 the minimum next split among the top eight BC-tied cocycles improves
@@ -901,19 +905,62 @@ directly; and the Lie, orbit-method and representation-zeta pictures,
 where the class numbers are orbit counts or zeta coefficients. The
 first concrete checks are the arrangement-lattice verification at
 729,34 and the true N9 to N12, the dynamic program over the flat
-menus, and the `F_p^2` unipotent-module scan at the true N11 and N12.
+menus, and the non-abelian kernel tests. The abelian module scan is
+closed by the bound below.
 
-**Running at the time of writing.** The extended C-scan tower has
-reached level 20 with `k=8721`. The true Nottingham quotient
-construction has reached N12 (`3^12`, `k=273`). The N11 minimal-flat
-lookahead is running. The base-12 lookahead tower is at level 16 with
-`k=2241`. The D=6 and D=7 floor scans have finished with best
-two-level values 65 and 97, so the 49-floor is confined to the D≤5
-sector. The false split-target chain completed on the reconstructed
-branch, but its continuation does not reproduce the natural values
-(the observed child had 771 classes), which is one more confirmation
-that the chain reconstruction does not follow the natural groups. All
-runs have wall-time guards and write their output to `cloud_selection/`.
+**Abelian module kernels are dominated.** The module-valued family has
+explicit parameters: a character `chi` in Hom(Q,C_3), the Jordan type
+of the action, and the cocycle class in `H^2(Q,M)`. The test at 729,34
+(elementary abelian `Q/Phi(Q)` of rank 4, unipotent `F_3^2` module,
+`H^2` dimension 6) makes the class-count functional computable on this
+space. It also reveals a uniform obstruction. For an abelian kernel `M`
+of order `p^r` with `r >= 2`, the `E`-classes over a class `C` of `Q`
+are the orbits of an affine action of the centralizer on the coset
+`Mx`. The number of affine orbits is at least the number of linear
+orbits of the centralizer on `M`. The centralizer is a `p`-group, so
+its orbits on `M` have size at most `p^(r-1)`, and the number of
+orbits on `M` is at least `1 + ceil((p^r-1)/p^(r-1)) = p+1`. Summing
+over the `k(Q)` classes gives `k(E) >= (p+1) k(Q)`. The central `C_p`
+extension has `k(E) = k(Q) + (p-1)(1+|S|) <= p k(Q)`. Hence every
+abelian kernel of dimension `r >= 2` has more classes than the central
+`C_p` lift, for every cocycle. The base computation confirms it: the
+unipotent `F_3^2` module at 729,34 gives 225 classes at order 6561 for
+the zero cocycle and for the basis cocycles, against 43 for the
+central `C_p` lift and 49 for the two-step. The abelian module-valued
+space is closed for class-count minimization. The inequality uses
+abelianness through the affine action on the coset, so non-abelian
+kernels are not covered.
+
+**Symbolic class validation and the continuous relaxation.** The
+substitution law alone reproduces the class data used by the scans. At
+degree 7 (order 729, `SmallGroup(729,34)`) `symbolic_classes.py` gives
+41 classes with class-size multiset {1:3, 3:8, 9:6, 27:24}, identical
+to GAP. At degree 8 (order 2187, the true N7) it gives 59 classes with
+{1:3, 3:8, 9:6, 27:24, 81:18}, identical to GAP. The class side of the
+symbolic calculus is therefore validated. The arrangement of a lift can
+be exported as a text file (`export_n12_arrangement.g`) and handed to
+`continuous_opt.py`, which relaxes the cocycle `alpha` to `R^D` with
+the smooth mod-p penalty `e_C(alpha) = sum_w sin^2(pi alpha.w/p)` and
+the objective `F(alpha;T) = sum_C exp(-e_C/T)`, optimises it with
+L-BFGS-B under an annealing schedule, snaps to `F_p^D` and checks the
+exact split count. The transport diagnostic reports the soft class
+number, the Bhattacharyya coefficient and the bound. This is the chain
+from the symbolic class calculus to continuous optimisation. The
+cohomological side, the child's `H^2` via the extension spectral
+sequence, remains to be implemented before the relaxation can replace
+the sweeps at depth.
+
+**Running at the time of writing.** The true N12 S=8 and S=32 minimal
+lifts are being swept in eight parallel shards. The best splits found
+so far are 50 (S=8) and 26 (S=32), both giving 393 at `3^14` against
+the natural 441. The N11 deviation path is 219, 225, 243, 681. The
+N12 lookahead's first S=8 child gives 291, 393 at `3^13`, `3^14`. The
+base-12 lookahead tower reached level 16 with `k=2241` and was
+stopped. The D=6 and D=7 floor scans finished with best two-level
+values 65 and 97, so the 49-floor is confined to the D≤5 sector. The
+N12 arrangement export and the first continuous-optimisation run are
+in progress. All runs have wall-time guards and write their output to
+`cloud_selection/`.
 
 ### Exhaustive 4-state binary automaton screen
 
