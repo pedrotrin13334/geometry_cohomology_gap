@@ -1,0 +1,48 @@
+information_level: 2592
+residual_loss: 7 dist: 34
+site_information: 25
+level_information_content: 12
+orbital_fine: 2478
+pair_fine: 100848
+pattern_fine: 13
+family_five_fine: 36
+views built
+wrote /home/pedro/Documents/code/geometry_cohomology_gap/results/atlas/information/data/atlas_info.sqlite
+extension_action: 8
+extension_level: 8
+residual_loss_families: 3 dist: 11
+section_profile_prefix: 2
+scope and views built
+wrote /home/pedro/Documents/code/geometry_cohomology_gap/results/atlas/information/data/atlas_extended.sqlite
+deep_hubs: 84
+gibbs_entropy: 404
+spectral_eigenvalues: 133
+gibbs views built
+extension_families: 15
+tree_axis: 133
+growing_rank_axis: 19
+mean [0.41000612 0.53580512 0.25830375]
+sigma
+ [[0.0170467  0.00484196 0.00990724]
+ [0.00484196 0.04746988 0.01084766]
+ [0.00990724 0.01084766 0.00826753]]
+diag [0.0170467  0.04746988 0.00826753]
+basilica             levels 2..4 E=0.3584 Fdiag=2.5416 Ffull=2.8695
+fg                   levels 2..3 E=0.2335 Fdiag=1.5417 Ffull=3.1267
+grigorchuk           levels 2..5 E=0.4693 Fdiag=3.1487 Ffull=7.2095
+growing_rank_A5      levels 2..20 E=0.4416 Fdiag=3.6285 Ffull=6.6026
+gs3                  levels 2..3 E=0.2191 Fdiag=1.5737 Ffull=3.0543
+hanoi3               levels 2..2 E=0.0000 Fdiag=0.0000 Ffull=0.0000
+wrote /home/pedro/Documents/code/geometry_cohomology_gap/results/atlas/information/data/fisher_path.tsv
+wrote /home/pedro/Documents/code/geometry_cohomology_gap/results/atlas/information/data/fisher_path.json
+orbital_complex: 4
+computation_log: 22
+== build_information_atlas.py
+== build_extended_atlas.py
+== build_deep_hubs.py
+== build_gibbs_atlas.py
+== build_tree_axis.py
+== build_growing_rank_atlas.py
+== fisher_path.py
+== build_atlas_registry.py
+done

@@ -1,0 +1,505 @@
+> Layout note: this file lives in `results/atlas/information/notes`. The scripts are in `../scripts` and the data in `../data`.
+
+# Theory notes: the three-axis information geometry of self-similar groups
+
+Status: working notes for the computational paper and the geometric-information
+programme. These notes record the definitions, the formal claims, the
+conjectures, the empirical findings, and the atlas tables. They are not a
+polished paper.
+
+## 1. Purpose
+
+The programme has two goals.
+
+1. Give a quantitative information theory of self-similar groups based on
+   computable level-wise invariants.
+2. Use that theory to separate groups and to make statements about class
+   growth, extension structure, and spectral geometry.
+
+The five finite constructions of Papers A and B are the measurement devices.
+The theory has three independent axes. Level growth and orbital rank are
+derived observables.
+
+## 2. The three axes
+
+Let \(G\le\operatorname{Aut}(X^*)\) be a self-similar group with level
+quotients \(G_n=G/\operatorname{Stab}_G(n)\), level kernels
+\(K_n=\ker(G_n\to G_{n-1})\), and \(|G_n|=N_n\).
+
+### 2.1 Cloud axis
+
+The cloud coordinate is the class exponent
+
+\[
+\alpha_n=\frac{\log k(G_n)}{\log|G_n|}.
+\]
+
+The exact anchor is the centralizer kernel
+
+\[
+d_H(\kappa_g,\kappa_h)^2
+=2-2\,\frac{|C_{G_n}(g^{-1}h)|}{|G_n|}.
+\]
+
+The class distribution is \(p_C=|C|/|G_n|\). The class entropy is
+
+\[
+H_{\mathrm{cl}}(G_n)=-\sum_C p_C\log_2 p_C.
+\]
+
+The class exponent and the class entropy are both computable from the
+centralizer spectrum. The class exponent is the primary cloud coordinate.
+\(\alpha_n=1\) iff \(G_n\) is abelian. The quantity \(1-\alpha_n\) is an
+abelian defect.
+
+### 2.2 Extension axis
+
+The level kernel gives an extension
+
+\[
+1\to K_n\to G_n\to G_{n-1}\to 1.
+\]
+
+Let \(A_n\le\operatorname{Aut}(K_n)\) be the image of the conjugation action
+of \(G_{n-1}\) on \(K_n\). The action defect is
+
+\[
+I_\alpha(n)=\log_2|A_n|.
+\]
+
+The extension coordinate is
+
+\[
+\iota_n=\frac{I_\alpha(n)}{\log_2|G_n|}.
+\]
+
+Because \(I_\alpha(n)=\log_2|G_{n-1}|-\log_2|C_{G_{n-1}}(K_n)|\),
+
+\[
+\iota_n
+=1-\frac{\log_2|C_{G_{n-1}}(K_n)|}{\log_2|G_{n-1}|}.
+\]
+
+So \(\iota_n\) is the normalized centralizer defect of the kernel.
+\(\iota_n=0\) iff the extension is central. \(\iota_n=1\) iff the action is
+faithful.
+
+The cocycle defect \(I_c(n)\) is the logarithm of the minimum number of
+distinct cocycle values over normalized sections. It is exact for small
+kernels and out of reach at depth. The action defect is the usable extension
+coordinate at scale.
+
+### 2.3 Gibbs axis
+
+Let \(S\) be a finite generating set and \(\theta\in\Delta_S\). The
+symmetrized Laplacian is
+
+\[
+L_n(\theta)=I-\frac12\sum_{s\in S}\theta_s(A_s+A_s^T),
+\]
+
+where \(A_s\) is the permutation matrix of \(s\) on \(X^n\). The Gibbs state
+is
+
+\[
+\rho_n(\theta)=\frac{e^{-L_n(\theta)}}{\operatorname{tr}e^{-L_n(\theta)}}.
+\]
+
+The Gibbs coordinate is the heat capacity at uniform weights,
+
+\[
+q_n=F_n''(0)=\frac{\operatorname{tr}L_n^2}{N_n}
+-\left(\frac{\operatorname{tr}L_n}{N_n}\right)^2.
+\]
+
+The heat capacity is the variance of the spectral measure of \(L_n\). It is
+in \([0,1]\). The Gibbs relative entropy is
+
+\[
+H_n(\theta)=\frac{1}{\ln2}
+D_{\mathrm{rel}}\bigl(\rho_n(\theta)\,\|\,\rho_n(\theta_{\mathrm{unif}})\bigr).
+\]
+
+The exact second moment \(m_2(n)=\operatorname{tr}L_n^2/N_n\) is the
+spectral anchor. For the standard towers,
+
+\[
+m_2^{\mathrm{Grig}}(n)=\frac78-\frac{3}{2^{n+1}},
+\qquad
+m_2^{\mathrm{Basil}}(n)=\frac{29}{32}.
+\]
+
+The heat capacity separates the two towers: \(5/16\) against \(11/32\).
+
+## 3. The information profile and the index
+
+The normalized profile at level \(n\) is
+
+\[
+\mathcal P_n=(\alpha_n,\iota_n,q_n)\in[0,1]^3.
+\]
+
+The information index is the Euclidean norm
+
+\[
+\mathcal G_n=\|\mathcal P_n\|_2
+=\sqrt{\alpha_n^2+\iota_n^2+q_n^2}.
+\]
+
+The information volume is
+
+\[
+\mathcal V_n=\alpha_n\iota_n q_n.
+\]
+
+The information balance is the entropy of the normalized profile
+
+\[
+\mathcal B_n=-\sum_{i=1}^3 \pi_i\log_2\pi_i,
+\qquad
+\pi_i=\frac{(\mathcal P_n)_i}{\alpha_n+\iota_n+q_n}.
+\]
+
+The rigorous classification is the partial order
+
+\[
+G\preceq H
+\Longleftrightarrow
+\alpha(G)\le\alpha(H),\quad
+\iota(G)\le\iota(H),\quad
+q(G)\le q(H).
+\]
+
+The index is a magnitude. The partial order is the classification. The level
+curve \(n\mapsto\mathcal P_n\) is the object.
+
+## 4. Fisher geometry
+
+The Euclidean norm is a coordinate magnitude, not a Fisher norm. The
+information-geometric object is a curve in a statistical manifold.
+
+### 4.1 The intrinsic product manifold
+
+The three axes have three statistical models.
+
+- Cloud: the simplex of class distributions \(p_C\), with the Fisher metric
+  \(g_{ij}=\delta_{ij}/p_i\).
+- Extension: the simplex of cocycle value distributions over normalized
+  sections, with the simplex Fisher metric.
+- Gibbs: the manifold of Gibbs states \(\rho_n(\theta)\), with the
+  Kubo-Mori metric
+  \[
+  g_{ij}^{\mathrm{Gibbs}}(\theta)
+  =\operatorname{Cov}_{\rho(\theta)}(\partial_i L,\partial_j L).
+  \]
+
+The product metric is
+
+\[
+g=g^{\mathrm{cl}}\oplus g^{\mathrm{ext}}\oplus g^{\mathrm{Gibbs}}.
+\]
+
+If the axes are correlated, the full metric has cross terms. The atlas mutual
+information shows correlations, so the full metric is not block diagonal.
+
+### 4.2 The Gaussian approximation
+
+For a first computable version, embed the profile in the Gaussian statistical
+manifold with mean \(\mu\) and covariance \(\Sigma\) estimated from the atlas.
+The Fisher metric is \(g=\Sigma^{-1}\). The level curve is a polyline. Its
+Fisher length is
+
+\[
+L_F(G)=\sum_n\sqrt{\Delta\mathcal P_n^T\,\Sigma^{-1}\,\Delta\mathcal P_n}.
+\]
+
+The diagonal version uses \(\operatorname{diag}(\Sigma)^{-1}\) and is more
+stable for a small sample. The Euclidean length is the flat reference.
+
+This is an actual Riemannian path in the Gaussian manifold. It is not yet the
+intrinsic product manifold. The next theoretical step is to replace the
+Gaussian metric with the intrinsic product metric.
+
+### 4.3 The path data
+
+The atlas stores the following.
+
+| table | contents |
+|---|---|
+| `fisher_path` | total and per-step lengths for each family |
+| `fisher_path_points` | the profile \((\alpha,\iota,q)\) at every level |
+| `fisher_metric` | mean, covariance, diagonal, reference count |
+| `v_fisher_path`, `v_fisher_path_points`, `v_fisher_metric` | query views |
+
+## 5. Formal bounds and conjectures
+
+### 5.1 Projection bound (theorem)
+
+For any extension \(1\to K\to E\to Q\to1\),
+
+\[
+k(Q)\le k(E)\le |K|\,k(Q).
+\]
+
+The lower bound holds because every class of \(Q\) lifts to at least one class
+of \(E\). The upper bound holds because each class of \(Q\) has at most
+\(|K|\) classes above it.
+
+In the tower,
+
+\[
+\frac{\log k(G_{n-1})}{\log|G_n|}
+\le\alpha_n\le
+\frac{\log k(G_{n-1})+\log|K_n|}{\log|G_n|}.
+\]
+
+This is proved.
+
+### 5.2 Extension-class bound (conjecture)
+
+Let \(A_n\le\operatorname{Aut}(K_n)\) be the action image. Then
+
+\[
+k(G_n)\ \ge\ k(G_{n-1})\,\frac{k(K_n)}{|A_n|}.
+\]
+
+Equivalently,
+
+\[
+\alpha_n\ \ge\
+\frac{\log k(G_{n-1})+\log k(K_n)-I_\alpha(n)}{\log|G_n|}.
+\]
+
+The proof idea is that the classes of \(G_n\) over a class of \(G_{n-1}\) are
+the orbits of the centralizer on the fiber. The \(K_n\)-conjugacy classes in
+the fiber are at most \(k(K_n)\), and the action image \(A_n\) can merge at
+most \(|A_n|\) of them into one orbit. Hence at least \(k(K_n)/|A_n|\) orbits
+per quotient class.
+
+The bound is an equality for the trivial action. It predicts a trade-off: a
+larger action defect lowers the guaranteed class growth. The Hanoi and
+Basilica comparison is consistent with this trade-off.
+
+Status: conjecture. It needs a careful orbit count that includes the
+\(K_n\)-conjugation and the centralizer of the quotient representative.
+
+### 5.3 Cloud-Gibbs domination (conjecture)
+
+\[
+q_n\le\alpha_n.
+\]
+
+Status: empirical. The largest observed ratio is Hanoi at \(0.79\).
+Grigorchuk is \(0.74\), Basilica \(0.69\), growing rank \(0.53\),
+A4 \(0.06\). A proof would need a spectral interpretation of the class
+exponent. A counterexample would also be valuable.
+
+If true,
+
+\[
+\mathcal G_n\le\sqrt{1+2\alpha_n^2},
+\]
+
+so class-poor towers cannot have an arbitrarily large index from the Gibbs
+axis alone. They must use the extension axis.
+
+### 5.4 Information conservation (conjecture)
+
+If \(\alpha_n\to0\), then \(\iota_n+q_n\) cannot tend to zero if
+\(\mathcal G_n\) stays bounded away from zero. Class-poorness forces the
+information into the extension or Gibbs axes.
+
+Status: empirical. The growing-rank family is the proof of concept:
+\(\alpha_{20}=0.134\), \(q_{20}=0.071\), but \(\iota_{20}=0.341\), so
+\(\mathcal G_{20}=0.374\). The A4 tower is the opposite: \(\alpha=0.287\),
+\(\iota\approx0\), \(q=0.018\), so its index is dominated by class
+information.
+
+## 6. Empirical findings
+
+### 6.1 The profile table
+
+Deepest level with all three coordinates:
+
+| family | level | \(\alpha\) | \(\iota\) | \(q\) | \(\mathcal G\) |
+|---|---:|---:|---:|---:|---:|
+| A7 tower | 3 | 0.139 | \(\approx0\) | 0.044 | 0.146 |
+| A6 tower | 3 | 0.164 | \(\approx0\) | 0.040 | 0.169 |
+| A5 tower | 3 | 0.197 | \(\approx0\) | 0.015 | 0.198 |
+| A4 tower | 3 | 0.287 | \(\approx0\) | 0.018 | 0.287 |
+| growing rank \(A_5\wr S_{20}\) | 20 | 0.134 | 0.341 | 0.071 | 0.374 |
+| FG | 3 | 0.467 | 0.400 | 0.242 | 0.661 |
+| GS3 | 3 | 0.530 | 0.429 | 0.261 | 0.730 |
+| Grigorchuk | 5 | 0.422 | 0.545 | 0.312 | 0.757 |
+| Basilica | 4 | 0.500 | 0.500 | 0.344 | 0.786 |
+| Hanoi | 2 | 0.408 | 1.000 | 0.321 | 1.127 |
+
+The A4 to A7 extension coordinate is not exactly zero. By the wreath formula,
+\(I_\alpha(n)=\log_2|G_{n-1}|\), while
+\(\log_2|G_n|\sim|G_{n-1}|\log_2|A|\). The ratio is \(O(1/|G_{n-1}|)\),
+effectively zero.
+
+### 6.2 Fisher path lengths
+
+| family | steps | total Euclidean | Fisher per step |
+|---|---:|---:|---:|
+| GS3 | 1 | 0.219 | 1.574 |
+| FG | 1 | 0.234 | 1.542 |
+| Basilica | 2 | 0.358 | 1.271 |
+| Grigorchuk | 3 | 0.469 | 1.050 |
+| growing rank \(A_5\wr S_{20}\) | 18 | 0.442 | 0.202 |
+| Hanoi | 1 | 0.000 | 0.000 |
+
+The branch groups move fast in the manifold. The growing-rank family moves
+slowly per level but for 18 steps, so its total Fisher length is the largest,
+3.63 against 3.15 for Grigorchuk. This is a fast-branch versus slow-growing
+distinction.
+
+### 6.3 Growing-rank power laws
+
+For the fixed four-generator family \(A_5\wr S_n\), \(n=2,\dots,20\):
+
+\[
+\alpha(n)\sim0.471\,n^{-0.413},\qquad R^2=0.996,
+\]
+\[
+q(n)\sim0.467\,n^{-0.640},\qquad R^2=0.994,
+\]
+\[
+H(n)\sim0.0281\,n^{-0.713},\qquad R^2=0.944.
+\]
+
+The extension coordinate
+
+\[
+\iota(n)=\frac{\log_2 n!}{n\log_2 60+\log_2 n!}
+\]
+
+increases to 1. The three axes decay or grow at different rates. This is the
+quantitative statement that the axes are not redundant.
+
+### 6.4 The five-site hierarchy
+
+The five finite sites are not five independent invariants.
+
+- Level growth is a theorem-level shadow of the cloud spectrum. The spectrum
+  determines the order and the class number.
+- Orbital rank is an empirical shadow of extension or Gibbs. There is no
+  unique orbital-rank witness in the atlas.
+- The fine orbital Betti number `ob1` raises the all-five cover from 27,537
+  to 32,337 pairs, but it is presentation-level because it depends on the
+  generating tuple.
+- The unique information over 100,848 decidable pairs is Gibbs 0.831 bits,
+  extension 0.048, orbital 0.012, growth 0.0008, cloud 0.0002.
+
+The independent triple is cloud, extension, Gibbs. Growth and orbital are
+derived observables.
+
+### 6.5 The class-rich hubs
+
+The top all-five presentations are class-rich finite or slowly growing
+automata, not class-poor towers. The champions stabilize at order 512 with
+32 classes. \(a3\_7797be5f77\) has \(k_n=6+2^{n-2}\) and
+\(|G_n|=2^{n+1}\), so \(\alpha_n\to1\). \(a4b\_742f520864\) has exponent
+rising to 0.875 at level 10. The all-five cover is a fingerprint-richness
+phenomenon, not a class-poorness phenomenon.
+
+### 6.6 The extension split threshold
+
+The action defect grows linearly:
+
+| tower | m=2 | m=3 | m=4 | m=5 |
+|---|---:|---:|---:|---:|
+| Grigorchuk | 1 | 3 | 7 | 12 |
+| Basilica | 1 | 3 | 6 | 12 |
+
+Grigorchuk splits at levels 2 and 3 and stops splitting at level 4.
+Basilica splits at level 2 and stops at level 3. The cocycle defect is out of
+reach after the threshold.
+
+## 7. The atlas
+
+### 7.1 Rebuild
+
+```bash
+python3 scripts/build_all.py
+```
+
+This rebuilds `data/atlas_info.sqlite` and `data/atlas_extended.sqlite` from
+the cached logs in a few seconds. It does not rerun GAP.
+
+### 7.2 Query
+
+```sql
+select * from v_tree_axis;
+select * from v_growing_rank_axis;
+select * from v_fisher_path;
+select * from v_fisher_path_points;
+select * from v_fisher_metric;
+select * from v_computation_log;
+```
+
+### 7.3 Tables
+
+| layer | table |
+|---|---|
+| information level | `information_level` |
+| site information | `site_information` |
+| fine orbital | `orbital_fine`, `pair_fine`, `pattern_fine` |
+| extension action | `extension_action`, `extension_families` |
+| extension cocycle | `extension_level` |
+| section prefix | `section_profile_prefix` |
+| residual loss | `residual_loss`, `residual_loss_families` |
+| deep hubs | `deep_hubs` |
+| Gibbs entropy | `gibbs_entropy`, `spectral_eigenvalues` |
+| three-axis profile | `tree_axis` |
+| growing rank | `growing_rank_axis` |
+| Fisher path | `fisher_path`, `fisher_path_points`, `fisher_metric` |
+| orbital complex | `orbital_complex` |
+| computation registry | `computation_log` |
+
+## 8. Open problems
+
+1. Prove or disprove the extension-class bound.
+2. Prove or disprove \(q_n\le\alpha_n\).
+3. Replace the Gaussian Fisher metric with the intrinsic product Fisher
+   metric.
+4. Make the Gibbs coordinate generating-set-independent, using the canonical
+   Fisher-colored orbital complex or an average over generating sets.
+5. Compute the extension axis for the A4 to A7 towers and the Mealy automata.
+6. Extend the growing-rank family to larger \(n\) to confirm the power laws.
+7. Compute the Fisher path for more families and with a larger reference
+   sample.
+8. Determine whether the fast-branch versus slow-growing distinction is
+   stable and whether it predicts class growth.
+
+## 9. Status ledger
+
+| claim | status |
+|---|---|
+| Centralizer kernel | theorem |
+| Residual loss | theorem |
+| Exact second moment | theorem |
+| Heat capacity separation | theorem |
+| Projection bound | theorem |
+| Level growth is a shadow of cloud | theorem |
+| Orbital rank is a shadow of extension or Gibbs | empirical |
+| Independent axes are cloud, extension, Gibbs | empirical |
+| Extension-class bound | conjecture |
+| Cloud-Gibbs domination | conjecture |
+| Information conservation | conjecture |
+| Growing-rank power laws | empirical fit |
+| Fast-branch versus slow-growing | empirical, small sample |
+| Gibbs coordinate generating-set-independent | open |
+
+## 10. Relation to the papers
+
+Paper A gives the finite constructions and the exact certificates.
+Paper B gives the level-wise transport, the information content, and the
+spectral anchor.
+Paper C, the computational paper, gives the algorithms, the package, the
+atlas, the information calculations, and the three-axis theory.
+
+The theory notes are the bridge between Paper B and Paper C. The exact
+identities are the foundation. The three-axis profile is the empirical
+architecture. The Fisher geometry is the programme.

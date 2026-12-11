@@ -1,0 +1,21 @@
+LoadPackage("FR");;
+LoadPackage("geometry_cohomology_gap");;
+Log2Bits := x -> Log(1.0 * x) / Log(2.0);;
+G := HanoiGroup(3);;
+m := 2;;
+em := EpimorphismPcGroup(G,m);; en := EpimorphismPcGroup(G,m-1);;
+gm := Image(em);; gn := Image(en);;
+Print("orders ", Size(gm), " ", Size(gn), "\n");
+cl := ConjugacyClasses(gm);;
+Print("classes ", Length(cl), "\n");
+total := Size(gm);; expected := 0.0;; maxloss := 0.0;; zero := 0;;
+for c in cl do
+  g := Representative(c);; x := PreImagesRepresentative(em,g);; y := Image(en,x);;
+  sm := Size(c);; sn := Size(ConjugacyClass(gn,y));; r := QuoInt(sm,sn);; loss := Log2Bits(r);;
+  if loss > maxloss then maxloss := loss; fi;
+  if r = 1 then zero := zero + sm; fi;
+  expected := expected + (1.0*sm/total)*loss;;
+  Print("RLD\thanoi\t", m, "\t", r, "\t", loss, "\t", sm, "\t", 1.0*sm/total, "\n");
+od;
+Print("RL\thanoi\t", m, "\t", total, "\t", Length(cl), "\t", expected, "\t", maxloss, "\t", 1.0*zero/total, "\n");
+QUIT;

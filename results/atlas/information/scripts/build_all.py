@@ -1,0 +1,44 @@
+#!/usr/bin/env python3
+"""Rebuild the expanded atlas from the cached logs.
+
+This does not rerun GAP.  It parses the stored raw logs and rebuilds
+data/atlas_info.sqlite and data/atlas_extended.sqlite in a few seconds.
+
+Usage:
+    python3 experiments/build_all.py
+
+To recompute a GAP layer, rerun the corresponding script in experiments/
+and then run this rebuild.
+"""
+
+from __future__ import annotations
+
+import subprocess
+import sys
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+STEPS = [
+    "build_information_atlas.py",
+    "build_extended_atlas.py",
+    "build_deep_hubs.py",
+    "build_gibbs_atlas.py",
+    "build_tree_axis.py",
+    "build_growing_rank_atlas.py",
+    "fisher_path.py",
+    "build_atlas_registry.py",
+]
+
+
+def main():
+    for step in STEPS:
+        path = HERE / step
+        print(f"== {step}")
+        result = subprocess.run([sys.executable, str(path)])
+        if result.returncode != 0:
+            raise SystemExit(f"{step} failed with code {result.returncode}")
+    print("done")
+
+
+if __name__ == "__main__":
+    main()

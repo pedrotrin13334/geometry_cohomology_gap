@@ -1,0 +1,198 @@
+{
+  "theorem": "entropy_and_kubo_mori_sequences",
+  "weights": {
+    "grigorchuk": [
+      0.4,
+      0.3,
+      0.2,
+      0.1
+    ],
+    "grigorchuk_uniform": [
+      0.25,
+      0.25,
+      0.25,
+      0.25
+    ],
+    "basilica": [
+      0.7,
+      0.3
+    ],
+    "basilica_uniform": [
+      0.5,
+      0.5
+    ],
+    "curvature_direction_grigorchuk": [
+      0.7071067811865475,
+      -0.7071067811865475,
+      0.0,
+      0.0
+    ],
+    "curvature_direction_basilica": [
+      0.7071067811865475,
+      -0.7071067811865475
+    ]
+  },
+  "entropy_table": [
+    {
+      "n": 2,
+      "grigorchuk": 0.014010935850617566,
+      "basilica": 0.034956081079045305,
+      "difference": -0.02094514522842774
+    },
+    {
+      "n": 3,
+      "grigorchuk": 0.01598174084347162,
+      "basilica": 0.03193091753325095,
+      "difference": -0.015949176689779333
+    },
+    {
+      "n": 4,
+      "grigorchuk": 0.020317594304954067,
+      "basilica": 0.03022617955457397,
+      "difference": -0.009908585249619902
+    },
+    {
+      "n": 5,
+      "grigorchuk": 0.020463557075971806,
+      "basilica": 0.030090958713871203,
+      "difference": -0.009627401637899397
+    },
+    {
+      "n": 6,
+      "grigorchuk": 0.020733525912519216,
+      "basilica": 0.030070619855856462,
+      "difference": -0.009337093943337246
+    },
+    {
+      "n": 7,
+      "grigorchuk": 0.021284528388077678,
+      "basilica": 0.03007061767920336,
+      "difference": -0.008786089291125683
+    },
+    {
+      "n": 8,
+      "grigorchuk": 0.02130574563684308,
+      "basilica": 0.030070617637675302,
+      "difference": -0.008764872000832223
+    },
+    {
+      "n": 9,
+      "grigorchuk": 0.021339631420658832,
+      "basilica": 0.030070617637674983,
+      "difference": -0.008730986217016151
+    },
+    {
+      "n": 10,
+      "grigorchuk": 0.02140859575376068,
+      "basilica": 0.030070617637674994,
+      "difference": -0.008662021883914312
+    },
+    {
+      "n": 11,
+      "grigorchuk": 0.021411295191402013,
+      "basilica": 0.030070617637674713,
+      "difference": -0.0086593224462727
+    },
+    {
+      "n": 12,
+      "grigorchuk": 0.02141553240596941,
+      "basilica": 0.030070617637675004,
+      "difference": -0.008655085231705596
+    }
+  ],
+  "curvature_table": [
+    {
+      "n": 2,
+      "grigorchuk_nats": 0.674364907120214,
+      "basilica_nats": 0.6170950508550018,
+      "difference_nats": 0.05726985626521219
+    },
+    {
+      "n": 3,
+      "grigorchuk_nats": 0.7777801453237587,
+      "basilica_nats": 0.5392124202849778,
+      "difference_nats": 0.23856772503878088
+    },
+    {
+      "n": 4,
+      "grigorchuk_nats": 0.7875829246104415,
+      "basilica_nats": 0.5211534013467914,
+      "difference_nats": 0.2664295232636501
+    },
+    {
+      "n": 5,
+      "grigorchuk_nats": 0.8139858934218399,
+      "basilica_nats": 0.5195358655035,
+      "difference_nats": 0.29445002791833996
+    },
+    {
+      "n": 6,
+      "grigorchuk_nats": 0.8270087844339388,
+      "basilica_nats": 0.5189680921086721,
+      "difference_nats": 0.30804069232526665
+    },
+    {
+      "n": 7,
+      "grigorchuk_nats": 0.8284292110693412,
+      "basilica_nats": 0.5189681290271113,
+      "difference_nats": 0.3094610820422299
+    },
+    {
+      "n": 8,
+      "grigorchuk_nats": 0.8316720430705319,
+      "basilica_nats": 0.5189680558204254,
+      "difference_nats": 0.3127039872501065
+    },
+    {
+      "n": 9,
+      "grigorchuk_nats": 0.8332894793535708,
+      "basilica_nats": 0.5189680558211031,
+      "difference_nats": 0.3143214235324677
+    },
+    {
+      "n": 10,
+      "grigorchuk_nats": 0.8334697164647495,
+      "basilica_nats": 0.5189680780259023,
+      "difference_nats": 0.31450163843884726
+    },
+    {
+      "n": 11,
+      "grigorchuk_nats": 0.8338738046476812,
+      "basilica_nats": 0.5189680558211031,
+      "difference_nats": 0.3149057488265782
+    },
+    {
+      "n": 12,
+      "grigorchuk_nats": 0.8340757454077343,
+      "basilica_nats": 0.5189680558214418,
+      "difference_nats": 0.31510768958629254
+    }
+  ],
+  "paper_entropy_error": {
+    "grigorchuk": {
+      "2": 6.414938243277934e-08,
+      "3": 2.591565283795172e-07,
+      "4": 4.0569504593246375e-07,
+      "5": 4.4292402819404164e-07,
+      "6": 4.7408748078334173e-07
+    },
+    "basilica": {
+      "2": 8.107904530402221e-08,
+      "3": 8.246674904760498e-08,
+      "4": 1.79554573969537e-07,
+      "5": 4.1286128796974575e-08,
+      "6": 3.801441435385966e-07
+    }
+  },
+  "checks": {
+    "paper_entropy_matches": true,
+    "paper_curvature_level6_matches": true,
+    "basilica_entropy_stabilizes": true,
+    "basilica_curvature_stabilizes": true,
+    "grigorchuk_entropy_increases": true,
+    "grigorchuk_curvature_increases": true,
+    "entropy_separates_final": true,
+    "curvature_separates_final": true
+  },
+  "all_checks_passed": true
+}

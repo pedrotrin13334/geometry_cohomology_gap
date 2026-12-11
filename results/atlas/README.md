@@ -6,6 +6,9 @@ curated set of presentations together with their level-wise invariant
 fingerprints, and it is designed so that every level is written to disk as
 soon as it is computed.
 
+The information-expanded atlas, the three-axis theory, the Gibbs and Fisher
+computations, and the associated scripts live in `information/`.
+
 ## Files
 
 - `atlas_run.py`: the shard driver.  It generates one GAP script per

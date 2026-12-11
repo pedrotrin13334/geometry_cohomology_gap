@@ -1,0 +1,10 @@
+LoadPackage("FR");;
+LoadPackage("geometry_cohomology_gap");;
+JoinL := function(l, sep) local s, i; s := "";; for i in [1..Length(l)] do if i > 1 then s := Concatenation(s, sep); fi; s := Concatenation(s, l[i]); od; return s; end;;
+trans := [[6,5],[5,6],[7,8],[8,7],[2,3],[1,4],[3,2],[4,1]];; outs := [(),(1,2),(1,2),(),(),(1,2),(1,2),()];;
+g1 := MealyElement(trans, outs, 1);; g2 := MealyElement(trans, outs, 2);;
+for n in [1..12] do GG := Group(ActivityPerm(g1,n), ActivityPerm(g2,n));; P := Image(IsomorphismPcGroup(GG));; ord := Size(P);; if ord <= 200000 then k := Length(ConjugacyClasses(P));; ab := AbelianInvariants(P);; d2 := Size(DerivedSubgroup(DerivedSubgroup(P)));; cen := Size(Center(P));; spec := CentralizerSpectrum(P).spectrum;; specstr := JoinL(List(spec, x -> Concatenation(String(x[1]), ":", String(x[2]))), ";");; abstr := JoinL(List(ab, String), ",");; Print("CHAMP\t", "champ_m3", "\t", n, "\t", ord, "\t", k, "\t", abstr, "\t", d2, "\t", cen, "\t", specstr, "\n"); else Print("CHAMP\t", "champ_m3", "\t", n, "\t", ord, "\tCAP\t-\t-\t-\t-\n"); fi; od;
+trans := [[15,15],[16,16],[14,14],[13,13],[11,9],[12,10],[10,12],[9,11],[7,7],[8,8],[6,6],[5,5],[3,1],[4,2],[2,4],[1,3]];; outs := [(),(1,2),(),(1,2),(1,2),(),(1,2),(),(),(1,2),(),(1,2),(1,2),(),(1,2),()];;
+g1 := MealyElement(trans, outs, 1);; g2 := MealyElement(trans, outs, 2);;
+for n in [1..12] do GG := Group(ActivityPerm(g1,n), ActivityPerm(g2,n));; P := Image(IsomorphismPcGroup(GG));; ord := Size(P);; if ord <= 200000 then k := Length(ConjugacyClasses(P));; ab := AbelianInvariants(P);; d2 := Size(DerivedSubgroup(DerivedSubgroup(P)));; cen := Size(Center(P));; spec := CentralizerSpectrum(P).spectrum;; specstr := JoinL(List(spec, x -> Concatenation(String(x[1]), ":", String(x[2]))), ";");; abstr := JoinL(List(ab, String), ",");; Print("CHAMP\t", "champ_m4", "\t", n, "\t", ord, "\t", k, "\t", abstr, "\t", d2, "\t", cen, "\t", specstr, "\n"); else Print("CHAMP\t", "champ_m4", "\t", n, "\t", ord, "\tCAP\t-\t-\t-\t-\n"); fi; od;
+QUIT;

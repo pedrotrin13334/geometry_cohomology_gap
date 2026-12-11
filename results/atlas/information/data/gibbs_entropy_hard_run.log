@@ -1,0 +1,407 @@
+families: 17
+A4_tower             n= 1 uniform  H=-0.00000000 m2=0.87500000
+A4_tower             n= 1 skew     H=0.02491439 m2=0.91500000
+A4_tower             n= 1 kubo_mori 0.6266975676984614
+A4_tower             n= 2 uniform  H=-0.00000000 m2=0.11500000
+A4_tower             n= 2 skew     H=0.02620325 m2=0.12191358
+A4_tower             n= 2 kubo_mori 0.18762450220390178
+A4_tower             n= 3 uniform  H=-0.00000000 m2=0.08398438
+A4_tower             n= 3 skew     H=0.00788628 m2=0.04790806
+A4_tower             n= 3 kubo_mori 0.04331964293149016
+A4_tower             n= 4 uniform  H=0.00000000 m2=0.06269930
+A4_tower             n= 4 skew     H=0.00321893 m2=0.02414247
+A4_tower             n= 4 kubo_mori 0.010173501635176534
+A5_tower             n= 1 uniform  H=-0.00000000 m2=1.00000000
+A5_tower             n= 1 skew     H=0.01394127 m2=1.15200000
+A5_tower             n= 1 kubo_mori 0.36788836455299606
+A5_tower             n= 2 uniform  H=-0.00000000 m2=0.09111111
+A5_tower             n= 2 skew     H=0.02831097 m2=0.11636364
+A5_tower             n= 2 kubo_mori 0.11381075118521321
+A5_tower             n= 3 uniform  H=-0.00000000 m2=0.06906122
+A5_tower             n= 3 skew     H=0.00697209 m2=0.03891124
+A5_tower             n= 3 kubo_mori 0.02201641695270318
+A5_tower             n= 4 uniform  H=-0.00000000 m2=0.05330000
+A5_tower             n= 4 skew     H=0.00263336 m2=0.01909333
+A6_tower             n= 1 uniform  H=0.00000000 m2=0.70833333
+A6_tower             n= 1 skew     H=0.02442151 m2=0.85500000
+A6_tower             n= 1 kubo_mori 0.5958670153115833
+A6_tower             n= 2 uniform  H=-0.00000000 m2=0.23437500
+A6_tower             n= 2 skew     H=0.00952313 m2=0.17361111
+A6_tower             n= 2 kubo_mori 0.10329097120517362
+A6_tower             n= 3 uniform  H=-0.00000000 m2=0.11046811
+A6_tower             n= 3 skew     H=0.00500582 m2=0.05273148
+A6_tower             n= 3 kubo_mori 0.016479249465911075
+A7_tower             n= 1 uniform  H=0.00000000 m2=0.82142857
+A7_tower             n= 1 skew     H=0.01442646 m2=1.03285714
+A7_tower             n= 1 kubo_mori 0.37669976424718005
+A7_tower             n= 2 uniform  H=0.00000000 m2=0.26020408
+A7_tower             n= 2 skew     H=0.01037783 m2=0.18820862
+A7_tower             n= 2 kubo_mori 0.0736757989518068
+A7_tower             n= 3 uniform  H=0.00000000 m2=0.12074830
+A7_tower             n= 3 skew     H=0.00540834 m2=0.05501458
+a3_09103e5838        n= 1 uniform  H=0.00000000 m2=0.22222222
+a3_09103e5838        n= 1 skew     H=0.00464050 m2=0.12500000
+a3_09103e5838        n= 1 kubo_mori 0.6467703545077351
+a3_09103e5838        n= 2 uniform  H=0.00000000 m2=0.66666667
+a3_09103e5838        n= 2 skew     H=0.02117560 m2=0.87500000
+a3_09103e5838        n= 2 kubo_mori 1.2935407090186297
+a3_09103e5838        n= 3 uniform  H=0.00000000 m2=1.33333333
+a3_09103e5838        n= 3 skew     H=0.02581610 m2=1.37500000
+a3_09103e5838        n= 3 kubo_mori 1.2935407090018116
+a3_09103e5838        n= 4 uniform  H=0.00000000 m2=1.33333333
+a3_09103e5838        n= 4 skew     H=0.02581610 m2=1.37500000
+a3_09103e5838        n= 4 kubo_mori 1.29354070900982
+a3_09103e5838        n= 5 uniform  H=-0.00000000 m2=1.33333333
+a3_09103e5838        n= 5 skew     H=0.02581610 m2=1.37500000
+a3_09103e5838        n= 5 kubo_mori 1.2935407090178288
+a3_09103e5838        n= 6 uniform  H=0.00000000 m2=1.33333333
+a3_09103e5838        n= 6 skew     H=0.02581610 m2=1.37500000
+a3_09103e5838        n= 6 kubo_mori 1.29354070900982
+a3_09103e5838        n= 7 uniform  H=-0.00000000 m2=1.33333333
+a3_09103e5838        n= 7 skew     H=0.02581610 m2=1.37500000
+a3_09103e5838        n= 7 kubo_mori 1.2935407090114215
+a3_09103e5838        n= 8 uniform  H=0.00000000 m2=1.33333333
+a3_09103e5838        n= 8 skew     H=0.02581610 m2=1.37500000
+a3_09103e5838        n= 8 kubo_mori 1.293540709011422
+a3_49fac96780        n= 1 uniform  H=0.00000000 m2=0.22222222
+a3_49fac96780        n= 1 skew     H=0.01653510 m2=0.50000000
+a3_49fac96780        n= 1 kubo_mori 0.6467703545077351
+a3_49fac96780        n= 2 uniform  H=-0.00000000 m2=1.11111111
+a3_49fac96780        n= 2 skew     H=0.02618598 m2=1.18750000
+a3_49fac96780        n= 2 kubo_mori 0.9085969469164201
+a3_49fac96780        n= 3 uniform  H=-0.00000000 m2=1.44444444
+a3_49fac96780        n= 3 skew     H=0.02937785 m2=1.43750000
+a3_49fac96780        n= 3 kubo_mori 1.2405387616681152
+a3_49fac96780        n= 4 uniform  H=-0.00000000 m2=1.44444444
+a3_49fac96780        n= 4 skew     H=0.02937785 m2=1.43750000
+a3_49fac96780        n= 4 kubo_mori 1.2405387616504933
+a3_49fac96780        n= 5 uniform  H=0.00000000 m2=1.44444444
+a3_49fac96780        n= 5 skew     H=0.02937785 m2=1.43750000
+a3_49fac96780        n= 5 kubo_mori 1.2405387616633072
+a3_49fac96780        n= 6 uniform  H=-0.00000000 m2=1.44444444
+a3_49fac96780        n= 6 skew     H=0.02937785 m2=1.43750000
+a3_49fac96780        n= 6 kubo_mori 1.2405387616665138
+a3_49fac96780        n= 7 uniform  H=0.00000000 m2=1.44444444
+a3_49fac96780        n= 7 skew     H=0.02937785 m2=1.43750000
+a3_49fac96780        n= 7 kubo_mori 1.240538761648895
+a3_49fac96780        n= 8 uniform  H=-0.00000000 m2=1.44444444
+a3_49fac96780        n= 8 skew     H=0.02937785 m2=1.43750000
+a3_49fac96780        n= 8 kubo_mori 1.2405387616601034
+a3_5cc3f2be66        n= 1 uniform  H=0.00000000 m2=0.22222222
+a3_5cc3f2be66        n= 1 skew     H=0.01653510 m2=0.50000000
+a3_5cc3f2be66        n= 1 kubo_mori 0.6467703545077351
+a3_5cc3f2be66        n= 2 uniform  H=-0.00000000 m2=1.55555556
+a3_5cc3f2be66        n= 2 skew     H=0.03146408 m2=1.50000000
+a3_5cc3f2be66        n= 2 kubo_mori 1.1231225413455574
+a3_5cc3f2be66        n= 3 uniform  H=-0.00000000 m2=1.55555556
+a3_5cc3f2be66        n= 3 skew     H=0.03146408 m2=1.50000000
+a3_5cc3f2be66        n= 3 kubo_mori 1.1231225413407493
+a3_5cc3f2be66        n= 4 uniform  H=-0.00000000 m2=1.55555556
+a3_5cc3f2be66        n= 4 skew     H=0.03146408 m2=1.50000000
+a3_5cc3f2be66        n= 4 kubo_mori 1.123122541343962
+a3_5cc3f2be66        n= 5 uniform  H=-0.00000000 m2=1.55555556
+a3_5cc3f2be66        n= 5 skew     H=0.03146408 m2=1.50000000
+a3_5cc3f2be66        n= 5 kubo_mori 1.123122541343959
+a3_5cc3f2be66        n= 6 uniform  H=0.00000000 m2=1.55555556
+a3_5cc3f2be66        n= 6 skew     H=0.03146408 m2=1.50000000
+a3_5cc3f2be66        n= 6 kubo_mori 1.1231225413343489
+a3_5cc3f2be66        n= 7 uniform  H=-0.00000000 m2=1.55555556
+a3_5cc3f2be66        n= 7 skew     H=0.03146408 m2=1.50000000
+a3_5cc3f2be66        n= 7 kubo_mori 1.123122541339157
+a3_5cc3f2be66        n= 8 uniform  H=-0.00000000 m2=1.55555556
+a3_5cc3f2be66        n= 8 skew     H=0.03146408 m2=1.50000000
+a3_5cc3f2be66        n= 8 kubo_mori 1.1231225413599855
+a3_7797be5f77        n= 1 uniform  H=-0.00000000 m2=0.88888889
+a3_7797be5f77        n= 1 skew     H=0.00309457 m2=1.12500000
+a3_7797be5f77        n= 1 kubo_mori 0.47635218683492875
+a3_7797be5f77        n= 2 uniform  H=-0.00000000 m2=1.33333333
+a3_7797be5f77        n= 2 skew     H=0.01968233 m2=1.37500000
+a3_7797be5f77        n= 2 kubo_mori 0.8494400902211261
+a3_7797be5f77        n= 3 uniform  H=0.00000000 m2=1.33333333
+a3_7797be5f77        n= 3 skew     H=0.02274519 m2=1.37500000
+a3_7797be5f77        n= 3 kubo_mori 1.0818296169132162
+a3_7797be5f77        n= 4 uniform  H=0.00000000 m2=1.33333333
+a3_7797be5f77        n= 4 skew     H=0.02465938 m2=1.37500000
+a3_7797be5f77        n= 4 kubo_mori 1.1837722557685788
+a3_7797be5f77        n= 5 uniform  H=0.00000000 m2=1.33333333
+a3_7797be5f77        n= 5 skew     H=0.02544083 m2=1.37500000
+a3_7797be5f77        n= 5 kubo_mori 1.240594080489927
+a3_7797be5f77        n= 6 uniform  H=0.00000000 m2=1.33333333
+a3_7797be5f77        n= 6 skew     H=0.02583333 m2=1.37500000
+a3_7797be5f77        n= 6 kubo_mori 1.2691816053984009
+a3_7797be5f77        n= 7 uniform  H=0.00000000 m2=1.33333333
+a3_7797be5f77        n= 7 skew     H=0.02603003 m2=1.37500000
+a3_7797be5f77        n= 7 kubo_mori 1.283520199674577
+a3_7797be5f77        n= 8 uniform  H=-0.00000000 m2=1.33333333
+a3_7797be5f77        n= 8 skew     H=0.02612849 m2=1.37500000
+a3_7797be5f77        n= 8 kubo_mori 1.2907006829234922
+a3_7797be5f77        n= 9 uniform  H=0.00000000 m2=1.33333333
+a3_7797be5f77        n= 9 skew     H=0.02617775 m2=1.37500000
+a3_7797be5f77        n=10 uniform  H=0.00000000 m2=1.33333333
+a3_7797be5f77        n=10 skew     H=0.02620238 m2=1.37500000
+a4b_742f520864       n= 1 uniform  H=-0.00000000 m2=0.12500000
+a4b_742f520864       n= 1 skew     H=0.00482299 m2=0.05555556
+a4b_742f520864       n= 1 kubo_mori 0.6780634792406472
+a4b_742f520864       n= 2 uniform  H=0.00000000 m2=0.62500000
+a4b_742f520864       n= 2 skew     H=0.03238896 m2=0.94444444
+a4b_742f520864       n= 2 kubo_mori 1.3063000883418696
+a4b_742f520864       n= 3 uniform  H=-0.00000000 m2=1.34375000
+a4b_742f520864       n= 3 skew     H=0.04135326 m2=1.43055556
+a4b_742f520864       n= 3 kubo_mori 1.1009501633161685
+a4b_742f520864       n= 4 uniform  H=-0.00000000 m2=1.26562500
+a4b_742f520864       n= 4 skew     H=0.02914202 m2=1.25694444
+a4b_742f520864       n= 4 kubo_mori 0.6971527564899516
+a4b_742f520864       n= 5 uniform  H=0.00000000 m2=1.18750000
+a4b_742f520864       n= 5 skew     H=0.02380214 m2=1.22222222
+a4b_742f520864       n= 5 kubo_mori 0.6977063333887218
+a4b_742f520864       n= 6 uniform  H=0.00000000 m2=1.18750000
+a4b_742f520864       n= 6 skew     H=0.02339881 m2=1.22222222
+a4b_742f520864       n= 6 kubo_mori 0.6924807944723967
+a4b_742f520864       n= 7 uniform  H=-0.00000000 m2=1.18750000
+a4b_742f520864       n= 7 skew     H=0.02330375 m2=1.22222222
+a4b_742f520864       n= 7 kubo_mori 0.6925026226053932
+a4b_742f520864       n= 8 uniform  H=-0.00000000 m2=1.18750000
+a4b_742f520864       n= 8 skew     H=0.02330374 m2=1.22222222
+a4b_742f520864       n= 8 kubo_mori 0.6925025695901312
+a4b_742f520864       n= 9 uniform  H=-0.00000000 m2=1.18750000
+a4b_742f520864       n= 9 skew     H=0.02330374 m2=1.22222222
+a4b_742f520864       n=10 uniform  H=0.00000000 m2=1.18750000
+a4b_742f520864       n=10 skew     H=0.02330374 m2=1.22222222
+a4b_896a84ea76       n= 1 uniform  H=-0.00000000 m2=0.12500000
+a4b_896a84ea76       n= 1 skew     H=0.00482299 m2=0.05555556
+a4b_896a84ea76       n= 1 kubo_mori 0.0
+a4b_896a84ea76       n= 2 uniform  H=-0.00000000 m2=0.62500000
+a4b_896a84ea76       n= 2 skew     H=0.03238896 m2=0.94444444
+a4b_896a84ea76       n= 2 kubo_mori 0.4622106392229053
+a4b_896a84ea76       n= 3 uniform  H=-0.00000000 m2=1.06250000
+a4b_896a84ea76       n= 3 skew     H=0.03721195 m2=1.25000000
+a4b_896a84ea76       n= 3 kubo_mori 0.4622106392261087
+a4b_896a84ea76       n= 4 uniform  H=-0.00000000 m2=1.31250000
+a4b_896a84ea76       n= 4 skew     H=0.03744346 m2=1.41666667
+a4b_896a84ea76       n= 4 kubo_mori 0.6520125985530233
+a4b_896a84ea76       n= 5 uniform  H=-0.00000000 m2=1.31250000
+a4b_896a84ea76       n= 5 skew     H=0.03744346 m2=1.41666667
+a4b_896a84ea76       n= 5 kubo_mori 0.6520125985514215
+a4b_896a84ea76       n= 6 uniform  H=-0.00000000 m2=1.31250000
+a4b_896a84ea76       n= 6 skew     H=0.03744346 m2=1.41666667
+a4b_896a84ea76       n= 6 kubo_mori 0.6520125985466163
+a4b_896a84ea76       n= 7 uniform  H=-0.00000000 m2=1.31250000
+a4b_896a84ea76       n= 7 skew     H=0.03744346 m2=1.41666667
+a4b_896a84ea76       n= 7 kubo_mori 0.6520125985466162
+a4b_896a84ea76       n= 8 uniform  H=0.00000000 m2=1.31250000
+a4b_896a84ea76       n= 8 skew     H=0.03744346 m2=1.41666667
+a4b_896a84ea76       n= 8 kubo_mori 0.6520125985418112
+aleshin              n= 1 uniform  H=-0.00000000 m2=0.88888889
+aleshin              n= 1 skew     H=0.00309457 m2=1.12500000
+aleshin              n= 1 kubo_mori 3.203426503814917e-12
+aleshin              n= 2 uniform  H=-0.00000000 m2=1.33333333
+aleshin              n= 2 skew     H=0.00418166 m2=1.34375000
+aleshin              n= 2 kubo_mori 0.0
+aleshin              n= 3 uniform  H=0.00000000 m2=1.22222222
+aleshin              n= 3 skew     H=0.00776725 m2=1.25000000
+aleshin              n= 3 kubo_mori 0.3232572790340076
+aleshin              n= 4 uniform  H=0.00000000 m2=1.16666667
+aleshin              n= 4 skew     H=0.01333151 m2=1.18750000
+aleshin              n= 4 kubo_mori 0.6763953416866276
+aleshin              n= 5 uniform  H=-0.00000000 m2=1.16666667
+aleshin              n= 5 skew     H=0.01380572 m2=1.18750000
+aleshin              n= 5 kubo_mori 0.6836684315214241
+aleshin              n= 6 uniform  H=0.00000000 m2=1.16666667
+aleshin              n= 6 skew     H=0.01404500 m2=1.18750000
+aleshin              n= 6 kubo_mori 0.6885704226369321
+aleshin              n= 7 uniform  H=-0.00000000 m2=1.16666667
+aleshin              n= 7 skew     H=0.01416247 m2=1.18750000
+aleshin              n= 7 kubo_mori 0.6906339563807716
+aleshin              n= 8 uniform  H=0.00000000 m2=1.16666667
+aleshin              n= 8 skew     H=0.01422134 m2=1.18750000
+aleshin              n= 8 kubo_mori 0.6916550123115379
+aleshin              n= 9 uniform  H=0.00000000 m2=1.16666667
+aleshin              n= 9 skew     H=0.01425066 m2=1.18750000
+aleshin              n=10 uniform  H=0.00000000 m2=1.16666667
+aleshin              n=10 skew     H=0.01426539 m2=1.18750000
+basilica             n= 1 uniform  H=-0.00000000 m2=0.50000000
+basilica             n= 1 paper    H=0.01979065 m2=0.98000000
+basilica             n= 1 skew     H=0.01979065 m2=0.98000000
+basilica             n= 1 kubo_mori 0.567297025648834
+basilica             n= 2 uniform  H=0.00000000 m2=1.00000000
+basilica             n= 2 paper    H=0.03495608 m2=1.28000000
+basilica             n= 2 skew     H=0.03495608 m2=1.28000000
+basilica             n= 2 kubo_mori 0.8902662966194137
+basilica             n= 3 uniform  H=0.00000000 m2=0.93750000
+basilica             n= 3 paper    H=0.03193092 m2=1.15750000
+basilica             n= 3 skew     H=0.03193092 m2=1.15750000
+basilica             n= 3 kubo_mori 0.7779104566192045
+basilica             n= 4 uniform  H=-0.00000000 m2=0.90625000
+basilica             n= 4 paper    H=0.03022618 m2=1.14625000
+basilica             n= 4 skew     H=0.03022618 m2=1.14625000
+basilica             n= 4 kubo_mori 0.7518554420966359
+basilica             n= 5 uniform  H=0.00000000 m2=0.90625000
+basilica             n= 5 paper    H=0.03009096 m2=1.14625000
+basilica             n= 5 skew     H=0.03009096 m2=1.14625000
+basilica             n= 5 kubo_mori 0.7495217561505145
+basilica             n= 6 uniform  H=-0.00000000 m2=0.90625000
+basilica             n= 6 paper    H=0.03007062 m2=1.14625000
+basilica             n= 6 skew     H=0.03007062 m2=1.14625000
+basilica             n= 6 kubo_mori 0.748702674494405
+basilica             n= 7 uniform  H=-0.00000000 m2=0.90625000
+basilica             n= 7 paper    H=0.03007062 m2=1.14625000
+basilica             n= 7 skew     H=0.03007062 m2=1.14625000
+basilica             n= 7 kubo_mori 0.7487026614248066
+basilica             n= 8 uniform  H=0.00000000 m2=0.90625000
+basilica             n= 8 paper    H=0.03007062 m2=1.14625000
+basilica             n= 8 skew     H=0.03007062 m2=1.14625000
+basilica             n= 8 kubo_mori 0.7487026565173134
+basilica             n= 9 uniform  H=0.00000000 m2=0.90625000
+basilica             n= 9 paper    H=0.03007062 m2=1.14625000
+basilica             n= 9 skew     H=0.03007062 m2=1.14625000
+basilica             n=10 uniform  H=0.00000000 m2=0.90625000
+basilica             n=10 paper    H=0.03007062 m2=1.14625000
+basilica             n=10 skew     H=0.03007062 m2=1.14625000
+fg                   n= 1 uniform  H=-0.00000000 m2=0.37500000
+fg                   n= 1 skew     H=0.01594647 m2=0.73500000
+fg                   n= 1 kubo_mori 0.4054245922213993
+fg                   n= 2 uniform  H=-0.00000000 m2=0.66666667
+fg                   n= 2 skew     H=0.02432672 m2=0.92000000
+fg                   n= 2 kubo_mori 0.5885218923430807
+fg                   n= 3 uniform  H=-0.00000000 m2=0.76388889
+fg                   n= 3 skew     H=0.02670989 m2=0.98166667
+fg                   n= 3 kubo_mori 0.6452913047915894
+fg                   n= 4 uniform  H=-0.00000000 m2=0.79629630
+fg                   n= 4 skew     H=0.02745263 m2=1.00222222
+fg                   n= 4 kubo_mori 0.6636875008895533
+fg                   n= 5 uniform  H=0.00000000 m2=0.80709877
+fg                   n= 5 skew     H=0.02769366 m2=1.00907407
+fg                   n= 5 kubo_mori 0.6697438323046043
+fg                   n= 6 uniform  H=-0.00000000 m2=0.81069959
+fg                   n= 6 skew     H=0.02777324 m2=1.01135802
+grigorchuk           n= 1 uniform  H=-0.00000000 m2=0.12500000
+grigorchuk           n= 1 paper    H=0.01438174 m2=0.32000000
+grigorchuk           n= 1 skew     H=0.03800720 m2=0.50000000
+grigorchuk           n= 1 kubo_mori 0.6780634792406472
+grigorchuk           n= 2 uniform  H=-0.00000000 m2=0.50000000
+grigorchuk           n= 2 paper    H=0.01401094 m2=0.77000000
+grigorchuk           n= 2 skew     H=0.04835866 m2=0.77777778
+grigorchuk           n= 2 kubo_mori 0.9728843777280208
+grigorchuk           n= 3 uniform  H=0.00000000 m2=0.68750000
+grigorchuk           n= 3 paper    H=0.01598174 m2=0.93000000
+grigorchuk           n= 3 skew     H=0.05281941 m2=0.91666667
+grigorchuk           n= 3 kubo_mori 1.122074902004536
+grigorchuk           n= 4 uniform  H=-0.00000000 m2=0.78125000
+grigorchuk           n= 4 paper    H=0.02031759 m2=0.98250000
+grigorchuk           n= 4 skew     H=0.05485125 m2=0.98611111
+grigorchuk           n= 4 kubo_mori 1.1362163108506362
+grigorchuk           n= 5 uniform  H=-0.00000000 m2=0.82812500
+grigorchuk           n= 5 paper    H=0.02046356 m2=1.03875000
+grigorchuk           n= 5 skew     H=0.05579004 m2=1.02083333
+grigorchuk           n= 5 kubo_mori 1.174305298433523
+grigorchuk           n= 6 uniform  H=-0.00000000 m2=0.85156250
+grigorchuk           n= 6 paper    H=0.02073353 m2=1.05875000
+grigorchuk           n= 6 skew     H=0.05623570 m2=1.03819444
+grigorchuk           n= 6 kubo_mori 1.1930919999191412
+grigorchuk           n= 7 uniform  H=-0.00000000 m2=0.86328125
+grigorchuk           n= 7 paper    H=0.02128453 m2=1.06531250
+grigorchuk           n= 7 skew     H=0.05645196 m2=1.04687500
+grigorchuk           n= 7 kubo_mori 1.1951410238097062
+grigorchuk           n= 8 uniform  H=0.00000000 m2=0.86914063
+grigorchuk           n= 8 paper    H=0.02130575 m2=1.07234375
+grigorchuk           n= 8 skew     H=0.05655836 m2=1.05121528
+grigorchuk           n= 8 kubo_mori 1.1998190546720977
+grigorchuk           n= 9 uniform  H=0.00000000 m2=0.87207031
+grigorchuk           n= 9 paper    H=0.02133963 m2=1.07484375
+grigorchuk           n= 9 skew     H=0.05661112 m2=1.05338542
+grigorchuk           n=10 uniform  H=-0.00000000 m2=0.87353516
+grigorchuk           n=10 paper    H=0.02140860 m2=1.07566406
+grigorchuk           n=10 skew     H=0.05663739 m2=1.05447049
+growing_rank_A5      n= 2 uniform  H=-0.00000000 m2=0.36800000
+growing_rank_A5      n= 2 skew     H=0.03522652 m2=0.40390625
+growing_rank_A5      n= 2 kubo_mori 0.24334542275931775
+growing_rank_A5      n= 3 uniform  H=0.00000000 m2=0.22135417
+growing_rank_A5      n= 3 skew     H=0.03358739 m2=0.25187075
+growing_rank_A5      n= 3 kubo_mori 0.16708557341401317
+growing_rank_A5      n= 4 uniform  H=0.00000000 m2=0.12800000
+growing_rank_A5      n= 4 skew     H=0.02723886 m2=0.16666667
+growing_rank_A5      n= 4 kubo_mori 0.12780710060368478
+growing_rank_A5      n= 5 uniform  H=-0.00000000 m2=0.08319444
+growing_rank_A5      n= 5 skew     H=0.02307138 m2=0.12227273
+growing_rank_A5      n= 5 kubo_mori 0.10384166482465165
+growing_rank_A5      n= 6 uniform  H=-0.00000000 m2=0.30625000
+growing_rank_A5      n= 6 skew     H=0.00776290 m2=0.24351852
+growing_rank_A5      n= 6 kubo_mori 0.05531017535755575
+growing_rank_A5      n= 7 uniform  H=-0.00000000 m2=0.27589286
+growing_rank_A5      n= 7 skew     H=0.00693516 m2=0.21468254
+growing_rank_A5      n= 7 kubo_mori 0.046854344415066695
+growing_rank_A5      n= 8 uniform  H=-0.00000000 m2=0.25312500
+growing_rank_A5      n= 8 skew     H=0.00633128 m2=0.19305556
+growing_rank_A5      n= 8 kubo_mori 0.040640366653481405
+growing_rank_A5      n= 9 uniform  H=-0.00000000 m2=0.23541667
+growing_rank_A5      n= 9 skew     H=0.00587127 m2=0.17623457
+growing_rank_A5      n= 9 kubo_mori 0.03588125206358324
+growing_rank_A5      n=10 uniform  H=0.00000000 m2=0.22125000
+growing_rank_A5      n=10 skew     H=0.00550917 m2=0.16277778
+growing_rank_A5      n=10 kubo_mori 0.032119706554618814
+growing_rank_A5      n=11 uniform  H=-0.00000000 m2=0.20965909
+growing_rank_A5      n=11 skew     H=0.00521674 m2=0.15176768
+growing_rank_A5      n=11 kubo_mori 0.029071879010461536
+growing_rank_A5      n=12 uniform  H=0.00000000 m2=0.20000000
+growing_rank_A5      n=12 skew     H=0.00497563 m2=0.14259259
+growing_rank_A5      n=12 kubo_mori 0.026552264999005034
+growing_rank_A5      n=13 uniform  H=-0.00000000 m2=0.19182692
+growing_rank_A5      n=13 skew     H=0.00477343 m2=0.13482906
+growing_rank_A5      n=13 kubo_mori 0.024434513954244782
+growing_rank_A5      n=14 uniform  H=0.00000000 m2=0.18482143
+growing_rank_A5      n=14 skew     H=0.00460141 m2=0.12817460
+growing_rank_A5      n=14 kubo_mori 0.02262959355709452
+growing_rank_A5      n=15 uniform  H=-0.00000000 m2=0.17875000
+growing_rank_A5      n=15 skew     H=0.00445330 m2=0.12240741
+growing_rank_A5      n=15 kubo_mori 0.021072960707135498
+growing_rank_A5      n=16 uniform  H=0.00000000 m2=0.17343750
+growing_rank_A5      n=16 skew     H=0.00432442 m2=0.11736111
+growing_rank_A5      n=16 kubo_mori 0.0197166837998483
+growing_rank_A5      n=17 uniform  H=-0.00000000 m2=0.16875000
+growing_rank_A5      n=17 skew     H=0.00421127 m2=0.11290850
+growing_rank_A5      n=17 kubo_mori 0.018524422075635413
+growing_rank_A5      n=18 uniform  H=0.00000000 m2=0.16458333
+growing_rank_A5      n=18 skew     H=0.00411112 m2=0.10895062
+growing_rank_A5      n=18 kubo_mori 0.01746812191168192
+growing_rank_A5      n=19 uniform  H=0.00000000 m2=0.16085526
+growing_rank_A5      n=19 skew     H=0.00402187 m2=0.10540936
+growing_rank_A5      n=19 kubo_mori 0.016525782064531765
+growing_rank_A5      n=20 uniform  H=0.00000000 m2=0.15750000
+growing_rank_A5      n=20 skew     H=0.00394181 m2=0.10222222
+growing_rank_A5      n=20 kubo_mori 0.015679905149870357
+gs3                  n= 1 uniform  H=-0.00000000 m2=0.37500000
+gs3                  n= 1 skew     H=0.01594647 m2=0.73500000
+gs3                  n= 1 kubo_mori 0.4054245922213993
+gs3                  n= 2 uniform  H=-0.00000000 m2=0.95833333
+gs3                  n= 2 skew     H=0.03047848 m2=1.10500000
+gs3                  n= 2 kubo_mori 0.7437570687773425
+gs3                  n= 3 uniform  H=0.00000000 m2=1.15277778
+gs3                  n= 3 skew     H=0.03244532 m2=1.22833333
+gs3                  n= 3 kubo_mori 0.8106388059240783
+gs3                  n= 4 uniform  H=-0.00000000 m2=1.21759259
+gs3                  n= 4 skew     H=0.03252700 m2=1.26944444
+gs3                  n= 4 kubo_mori 0.8210492547644589
+gs3                  n= 5 uniform  H=0.00000000 m2=1.23919753
+gs3                  n= 5 skew     H=0.03247342 m2=1.28314815
+gs3                  n= 5 kubo_mori 0.8226717118855301
+gs3                  n= 6 uniform  H=0.00000000 m2=1.24639918
+gs3                  n= 6 skew     H=0.03244582 m2=1.28771605
+hanoi3               n= 1 uniform  H=0.00000000 m2=0.66666667
+hanoi3               n= 1 skew     H=0.01902936 m2=0.70833333
+hanoi3               n= 1 kubo_mori 0.9172917580016419
+hanoi3               n= 2 uniform  H=0.00000000 m2=1.11111111
+hanoi3               n= 2 skew     H=0.02223770 m2=1.15277778
+hanoi3               n= 2 kubo_mori 1.0642003478444133
+hanoi3               n= 3 uniform  H=0.00000000 m2=1.25925926
+hanoi3               n= 3 skew     H=0.02346445 m2=1.30092593
+hanoi3               n= 3 kubo_mori 1.1170277265941277
+hanoi3               n= 4 uniform  H=0.00000000 m2=1.30864198
+hanoi3               n= 4 skew     H=0.02391121 m2=1.35030864
+hanoi3               n= 4 kubo_mori 1.136297868340709
+hanoi3               n= 5 uniform  H=0.00000000 m2=1.32510288
+hanoi3               n= 5 skew     H=0.02406476 m2=1.36676955
+hanoi3               n= 5 kubo_mori 1.1429248278194912
+hanoi3               n= 6 uniform  H=0.00000000 m2=1.33058985
+hanoi3               n= 6 skew     H=0.02411647 m2=1.37225652
+wrote /home/pedro/Documents/code/computational_paper/data/gibbs_entropy.tsv
+wrote /home/pedro/Documents/code/computational_paper/data/gibbs_entropy.json

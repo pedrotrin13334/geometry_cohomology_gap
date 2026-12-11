@@ -8,3 +8,6 @@ doc/manual.six
 doc/chap*.html
 doc/*.aux
 doc/*.log
+
+__pycache__/
+*.pyc
