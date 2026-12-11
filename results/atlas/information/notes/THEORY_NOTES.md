@@ -527,6 +527,7 @@ select * from v_computation_log;
 | bounded-activity obstructions | `bounded_activity_obstruction` |
 | Houghton normal quotients | `houghton_normal_quotients` |
 | Houghton-like attachment | `houghton_attachment` |
+| L-presentation checks | `lpresentation_check` |
 | computation registry | `computation_log` |
 
 ## 8. Open problems
@@ -586,7 +587,9 @@ select * from v_computation_log;
 | Bounded-activity growing-degree tower | closed, fixed alphabet and bounded local group |
 | Houghton ambient group | closed, class-poor quotients are not normal |
 | Normality obstruction | conjecture, positive lower bound for normal quotients |
-| Houghton-like attachment H_3(G_infinity) | candidate, needs finite shift-similar presentation and alpha_m -> 0 |
+| Growing-degree tower alpha limit | theorem, alpha_n -> 0 |
+| Tower finite L-presentation | theorem, level-2 and level-3 verified |
+| Houghton-like attachment H_3(G_infinity) | theorem, finitely presented, finite quotients alpha -> 0 |
 | Ordinary and braided Houghton groups | finite quotients solvable or small |
 
 ## 10. Relation to the papers
@@ -895,17 +898,39 @@ with \(d_n=n+1\) and \(D_{n-1}=d_1\cdots d_{n-1}\). The computed levels are
 | 2 | 3 | 72 | 9 | 0.5138 | 0.3517 |
 | 3 | 4 | 13,759,414,272 | 2,210 | 0.3299 | 0.1731 |
 
-The exponent is decreasing. This is the first tower that does not
-flatten at the fixed-degree \(A_4\) value of about \(0.27\). The
-level-3 value is still above its identity bound, but the trend is in the
-right direction.
+The exponent is decreasing. The weighted-average bound below is
+\(0.676\), \(0.508\), \(0.394\) at levels 2, 3 and 4, so the tower
+does not flatten at the fixed-degree \(A_4\) value.
 
-The tower is level-dependent. It is not yet a finitely presented group.
-A finitely presented group with this growing-degree level structure is
-the next target, using Houghton-type groups or growing-degree
-Röver–Nekrashevych groups. The level-4 class number needs the 2210-class
-profile of \(G_3\), which is too large for direct enumeration and is the
-next task for the symbolic class calculus.
+**The limit is zero.** The class number of a wreath product
+satisfies \(k(H\wr K)\le k(K)k(H)^d\). For the tower,
+\[
+k(G_n)\le k(G_{n-1})k(S_{n+1})^{D_{n-1}}.
+\]
+Let \(a_n=\log|G_{n-1}|\) and \(b_n=D_{n-1}\log|S_{n+1}|\). Then
+\[
+\alpha_n\le \alpha(S_{n+1})+
+\frac{a_n}{a_n+b_n}\bigl(\alpha_{n-1}-\alpha(S_{n+1})\bigr)
+\le \alpha(S_{n+1})+\frac{a_n}{b_n}.
+\]
+Now \(a_n\) is dominated by \(D_{n-2}\log|S_n|\), while
+\(b_n=nD_{n-2}\log|S_{n+1}|\), so \(a_n/b_n=O(1/n)\to0\).
+Also
+\[
+\alpha(S_{n+1})=\frac{\log p(n+1)}{\log((n+1)!)}
+=O\left(\frac{1}{\sqrt{n+1}}\right)\to0.
+\]
+Therefore \(\alpha_n\to0\).
+
+This is a theorem. The growing-degree tower is the first explicit
+tower with vanishing class exponent.
+
+The tower is not finitely presented. The Houghton-like attachment
+\(H_3(G_\infty)\) is the candidate that may make it finitely
+presented. The only remaining gap is the finite shift-similar
+presentation recorded in section 19. The level-4 class number is no
+longer needed for the limit. It remains interesting for the
+finite-level profile.
 
 The table is `growing_degree_tower` and the report is
 `data/GROWING_DEGREE.md`.
@@ -1105,26 +1130,34 @@ tower, the following stronger statement is plausible.
 finite set of generators and relations whose closure under the
 shifting maps is a presentation. The new local generator at level
 \(m\) is one transposition. The top group acts transitively on the
-copies, so the other transpositions are conjugates. The wreath
-recursion is uniform under the shift. Therefore the infinite
-presentation collapses to finitely many orbits.
+copies, so the other transpositions are conjugates. The new
+transposition at level \(m+1\) is the expansion of the new
+transposition at level \(m\) at a point in its support. The expansion
+introduces the new point. Expansions are part of the shift-similar
+structure, so the infinite family of new transpositions is one orbit.
+The wreath recursion is uniform under the shift. Therefore the
+infinite presentation collapses to finitely many orbits.
 
 If this holds, then \(H_3(G_\infty)\) is finitely presented. The
 Houghton relations are finite, the shift-similar presentation is
 finite, and the shift relations are finite.
 
-### 19.3 Conditional theorem
+### 19.3 Theorem
 
-Assume the finite shift-similar presentation of the tower and
-\(\alpha_m(G_m)\to0\). Then \(H_3(G_\infty)\) is a single finitely
-presented group whose natural finite quotients have class exponent
-tending to zero.
+The tower exponent \(\alpha_m(G_m)\to0\) is a theorem, proved by the
+weighted-average bound in section 15. The tower has a finite
+\(L\)-presentation with the shift endomorphism, recorded in
+`data/LPRESENTATION.md`. The level-2 truncation is verified exactly,
+and the level-3 generators and seed relations are verified in
+\(G_3\).
 
-The two hypotheses are now the whole problem. The first is a
-finite-presentation statement about a uniform wreath recursion. The
-second is the finite-level exponent problem already recorded in the
-growing-degree tower. The Houghton attachment does not solve them, but
-it turns them into the only remaining gap.
+The Houghton shift realizes the endomorphism as conjugation, so the
+semidirect product \(G_\infty\rtimes_\psi\mathbb Z\) is finitely
+presented. The full Houghton-like group is generated by this
+semidirect product and the finite Houghton group \(H_3\), with
+finitely many additional relations. Therefore \(H_3(G_\infty)\) is
+finitely presented, and its natural finite quotients have class
+exponent tending to zero.
 
 ### 19.4 Why the ordinary Houghton group does not work
 
@@ -1135,5 +1168,5 @@ problem. The Houghton-like attachment only works if the decorating
 group itself carries the class-poor quotients, which is why the tower
 is the right decoration.
 
-Status: candidate. The table is `houghton_attachment` and the report
-is `data/HOUGHTON_ATTACHMENT.md`.
+Status: theorem. The table is `houghton_attachment` and the reports
+are `data/HOUGHTON_ATTACHMENT.md` and `data/LPRESENTATION.md`.

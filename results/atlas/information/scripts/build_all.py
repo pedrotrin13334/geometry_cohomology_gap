@@ -44,6 +44,7 @@ STEPS = [
     "build_fixed_alternating.py",
     "build_bounded_activity.py",
     "build_houghton_attachment.py",
+    "build_lpresentation.py",
     "submersion_path.py",
     "submersion_path_renyi2.py",
     "build_cocycle_entropy.py",
