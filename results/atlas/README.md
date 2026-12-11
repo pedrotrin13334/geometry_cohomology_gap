@@ -200,12 +200,19 @@ soon as it is computed.
 - `grigorchuk_fiber_family.md`, `grigorchuk_fiber_class.py`,
   `grigorchuk_fiber_recursive_class.py`, `grigorchuk_fiber_check.g`,
   `grigorchuk_fiber_ball.py`, `grigorchuk_tower_orbit.py`,
-  `grigorchuk_contraction_test.py`, `grigorchuk_contraction_test3.py`:
-  the Grigorchuk-fibered alternating family, the non-nested pure-Gamma
+  `grigorchuk_contraction_test.py`, `grigorchuk_contraction_test3.py`,
+  `grigorchuk_sections_to_gap.py`, `grigorchuk_level3_sections.g`,
+  `grigorchuk_six_to_gap.py`, `grigorchuk_six_level3.g`: the
+  Grigorchuk-fibered alternating family, the non-nested pure-Gamma
   sequence, the corrected recursive class exponent, the level-2
   two-generation check and word ball, the recursive fibered tree orbit
-  to six stages, and the level-2 and level-3 contraction and ball
-  tests.
+  to six stages, the level-2 and level-3 contraction and ball tests,
+  the GAP generation correction that shows the four fixed generators
+  miss the new `A_5^2` kernel, and the six-generator check that the
+  extra sequences do not break the graph.
+- `fiber_product_generation_barrier.md`: the graph lemma and the
+  theoretical proof that a graph subgroup of a fiber product misses the
+  new base kernel.
 - `simple_wreath_census.py`, `profiles_census/`,
   `simple_wreath_census.json`: the 18-top, 180-pair census of
   class-poor simple-group wreath products.
@@ -1425,33 +1432,25 @@ ball of 1,062,881, a deficit of 1.6 percent.  The contraction still
 does not show in the word metric.  The note is
 `contracting_top_family.md`.
 
-Another contracting source is the Grigorchuk group.  The first version
-with the pure Grigorchuk level group `Gamma_{d-1}` in the top is not
-nested, because the projection kills the new alternating base and
-lands in `Gamma_{d-2}`.  The recursive tower is
-
-    G_1 = D_8,   G_d = G_{d-1} x_{C_2} (A_{m_d} wr C_2).
-
-The kernel is only `A_{m_d}^2`, so the lamplighter is bounded by
-`C_2 wr C_2`.  With `m_d = |G_{d-1}|` the class exponent is 0.773976,
-0.324092, 2.15185e-6, and `exp(-6.796e10)`.  The level-2 group
-`D_8 x_{C_2} (A_5 wr C_2)` is two-generated with order 28,800.  Its
-word ball matches the free group only to N=3 and saturates at 28,800 by
-N=14, while the free ball at N=14 is 9,563,937.  The level-2 ball is
-far from free, unlike the earlier families.  The recursive fibered tree
-orbit with `m_t = 5` gives zero orbits of 20 and random orbits of 80,
-100, 1,200 and 1,200 for three to six stages, while the trees have 400,
-4,000, 40,000 and 400,000 vertices.  The orbits saturate by R=12.  This
-is the strongest confinement signal in the project, but it is a
-diagnostic rather than an asymptotic proof.  The level-2 contraction
-test is negative: the maximum root-section length follows the word
-length to R=7 and saturates at the section-group diameter 7, while
-elements reach length 12.  The simple halving inequality fails.  The
-level-3 ball saturates at 28,800 by R=11, exactly the level-2 group
-order, against a level-3 group of order 103,680,000.  The free ball at
-R=11 is 354,293, so the level-3 ball is 8.1 percent of free.  The
-level-3 section test needs a GAP-based computation.  The note is
-`grigorchuk_fiber_family.md`.
+Another contracting source was the Grigorchuk group.  The corrected
+tower is `G_1 = D_8` and `G_d = G_{d-1} x_{C_2} (A_{m_d} wr C_2)`, with
+`m_d = |G_{d-1}|`.  The quotient side is strong: the class exponent is
+0.773976, 0.324092, 2.15185e-6 and `exp(-6.796e10)`.  But GAP shows
+that the four fixed generators generate only order 28,800 at level 3,
+not the full level-3 group of order 103,680,000.  The missing index
+3,600 is exactly `|A_5|^2`, the new kernel.  The four sequences
+generate a diagonal copy of `G_2`.  The graph lemma in
+`fiber_product_generation_barrier.md` proves the obstruction: the four
+fixed lifts form a graph of a homomorphism from `G_2` to
+`A_5 wr C_2`, and a graph subgroup misses the new base `A_5^2`.  The
+natural six-generator repair also fails: GAP gives
+`|<A,B,C,D,X,Y>| = 28,800` at level 3, not 103,680,000, so the extra
+sequences do not break the graph.  A general proof that the tower is
+not finitely generated is still open.  The class exponent applies to
+the full level groups, but a finitely generated realization of the
+full tower is missing.  The level-2 and level-3 balls and the
+recursive orbit computed earlier are for the four-generator diagonal
+subgroup.  The note is `grigorchuk_fiber_family.md`.
 
 ### The A5-iterated tower
 

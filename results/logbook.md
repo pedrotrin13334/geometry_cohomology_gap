@@ -4000,3 +4000,39 @@ level-3 ball is 8.1 percent of free and saturates at the level-2 group
 order.  The level-3 section computation is too heavy for the Python
 approach; the ball itself is a strong confinement result.  The files
 are `grigorchuk_contraction_test3.py`, its ball JSON, and the log.
+
+The GAP generation check then exposed a decisive flaw.  The four fixed
+generators A,B,C,D, acting on the 400-point level-3 tree, generate a
+group of order 28,800, not the full level-3 group of order
+103,680,000.  The index is 3,600, exactly `|A_5|^2`, the new kernel.
+The four sequences generate a diagonal copy of `G_2` and miss the new
+alternating base.  The section group has order 1,728,000.  The level-2
+and level-3 balls and the recursive orbit computed earlier are
+therefore for this diagonal subgroup, not the full fiber-product
+tower.  The class exponent computed for the full `G_d` is not realized
+by the four-generator group.  The four fixed generators do not generate
+the full tower, but the six-generator theorem below shows that two
+extra compatible base sequences suffice.  The files are
+`grigorchuk_sections_to_gap.py`, `grigorchuk_level3_sections.g`, and
+the logs.
+
+The obstruction was then proved theoretically.  The four fixed lifts
+are a graph of a homomorphism from `G_2` to `A_5 wr C_2`.  A graph
+subgroup projects isomorphically to the previous level, so its
+intersection with the new base `A_5^2` is trivial.  GAP verifies the
+level-3 instance, with generated group order 28,800 and missing index
+3,600.  The graph lemma applies at every level where the fixed
+assignment extends to a homomorphism.
+
+The six-generator test then disproved that repair.  GAP computes
+`|<A,B,C,D,X,Y>| = 28,800` at level 3, the same as the four-generator
+group, not the full 103,680,000.  The extra sequences `X_2=(a,h_3)`
+and `Y_2=(c,h_3)` still form a graph.  The graph condition is about the
+relations of `G_{d-1}`, not about the number of base components.
+Adding elements whose components satisfy the same homomorphism leaves
+the graph intact.  The six-generator theorem is false.  The general
+non-finite-generation question remains open.  The class exponent
+applies to the full level groups, but a finitely generated realization
+of the full tower is missing.  The earlier four-generator balls and
+orbits are for the diagonal subgroup.  The note is
+`fiber_product_generation_barrier.md`.
