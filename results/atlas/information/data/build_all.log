@@ -35,8 +35,245 @@ gs3                  levels 2..3 E=0.2191 Fdiag=1.5737 Ffull=3.0543
 hanoi3               levels 2..2 E=0.0000 Fdiag=0.0000 Ffull=0.0000
 wrote /home/pedro/Documents/code/geometry_cohomology_gap/results/atlas/information/data/fisher_path.tsv
 wrote /home/pedro/Documents/code/geometry_cohomology_gap/results/atlas/information/data/fisher_path.json
+campaign_level: 278 rows
+campaign_family: 84 families
+  tier 1 (binary automata): 65 families
+  tier 2 (generalized Grigorchuk): 13 families
+  tier 4 (growing rank): 1 families
+  tier 5 (branch groups): 5 families
+{'name': 'fiber_tower_5gen', 'tier': 6, 'tier_label': 'fiber tower', 'n': 3, 'order_text': '103680000', 'log2_order': 26.627562382434075, 'classes': 1325, 'alpha': 0.3895128098988166, 'class_entropy': None, 'expected_defect': None, 'extension_Ialpha': 12.81378119121704, 'iota': 0.4812224644216835, 'm2': 0.8804000000000002, 'gibbs_entropy': 0.03431808041493361, 'heat_capacity': 0.14080000000000026, 'kubo_mori_bits': 0.7503770044137474, 'information_index': 0.6349172618060956, 'information_volume': 0.02639187785390796, 'status': 'complete'}
+{'name': 'fiber_tower_4gen', 'tier': 6, 'tier_label': 'fiber tower', 'n': 3, 'order_text': '28800', 'log2_order': 14.813781191217037, 'classes': 65, 'alpha': 0.40653819138351144, 'class_entropy': None, 'expected_defect': None, 'extension_Ialpha': None, 'iota': None, 'm2': 1.1975, 'gibbs_entropy': 0.025144824103939627, 'heat_capacity': 0.1975, 'kubo_mori_bits': 0.7274698026800376, 'information_index': None, 'information_volume': None, 'status': 'partial'}
+basilica     n=2 q_can=0.333333 q_layers=0.666667 q_gs=0.4374999999999999 colors=2 gap=1.333333
+basilica     n=3 q_can=0.163261 q_layers=0.619048 q_gs=0.3750000000000001 colors=4 gap=0.788732
+basilica     n=4 q_can=0.078582 q_layers=0.439286 q_gs=0.3437499999999999 colors=9 gap=0.677425
+fg           n=2 q_can=0.126667 q_layers=0.388889 q_gs=0.2222222222222222 colors=3 gap=1.100000
+fg           n=3 q_can=0.041946 q_layers=0.293403 q_gs=0.24228395061728425 colors=8 gap=0.858209
+fiber_tower_5gen n=3 q_can=0.013632 q_layers=0.063026 q_gs=0.14080000000000026 colors=51 gap=-0.000000
+grigorchuk   n=2 q_can=0.333333 q_layers=0.666667 q_gs=0.24999999999999994 colors=2 gap=1.333333
+grigorchuk   n=3 q_can=0.143907 q_layers=0.545238 q_gs=0.2968749999999999 colors=5 gap=1.089109
+grigorchuk   n=4 q_can=0.070629 q_layers=0.447354 q_gs=0.3085937500000001 colors=9 gap=0.863669
+gs3          n=2 q_can=0.125000 q_layers=0.312500 q_gs=0.26388888888888906 colors=2 gap=1.125000
+gs3          n=3 q_can=0.043800 q_layers=0.336111 q_gs=0.26080246913580285 colors=5 gap=0.924870
+hanoi3       n=2 q_can=0.137183 q_layers=0.302083 q_gs=0.32098765432098775 colors=8 gap=0.922226
+canonical_gibbs: 12
+campaign_bits: 246
+abelian rows: 43 mean class negentropy: 0.0
+top total bits:
+  branch groups          grigorchuk         n=5 neg=2.09 ext=12.00 gibbs=0.056 total=14.15
+  branch groups          hanoi3             n=2 neg=0.37 ext=9.34 gibbs=0.022 total=9.74
+  binary automata        a4b_60262579db     n=4 neg=0.98 ext=7.00 gibbs=0.029 total=8.01
+  binary automata        a3_094aa47880      n=4 neg=0.93 ext=7.00 gibbs=0.007 total=7.94
+  generalized Grigorchuk grig_12            n=4 neg=0.81 ext=7.00 gibbs=0.055 total=7.86
+  generalized Grigorchuk grig_121           n=4 neg=0.81 ext=7.00 gibbs=0.055 total=7.86
+  generalized Grigorchuk grig_1213          n=4 neg=0.81 ext=7.00 gibbs=0.055 total=7.86
+  binary automata        a3_6ca04abc9f      n=4 neg=0.81 ext=7.00 gibbs=0.015 total=7.83
+  generalized Grigorchuk grig_123           n=4 neg=0.75 ext=7.00 gibbs=0.055 total=7.80
+  generalized Grigorchuk grig_1232          n=4 neg=0.75 ext=7.00 gibbs=0.055 total=7.80
+campaign_renyi2: 246
+branch groups          grigorchuk         n=5 H2=6.144 neg2=3.13 gH2=41617.3 total2=15.19
+branch groups          hanoi3             n=2 H2=3.295 neg2=0.51 gH2=802.5 total2=9.87
+binary automata        a4b_60262579db     n=4 H2=5.358 neg2=1.73 gH2=13995.5 total2=8.76
+binary automata        a3_094aa47880      n=4 H2=5.139 neg2=1.43 gH2=10338.0 total2=8.44
+branch groups          fg                 n=3 H2=5.345 neg2=2.06 gH2=13761.0 total2=8.42
+generalized Grigorchuk grig_12            n=4 H2=4.933 neg2=1.26 gH2=7773.8 total2=8.31
+generalized Grigorchuk grig_121           n=4 H2=4.933 neg2=1.26 gH2=7773.8 total2=8.31
+generalized Grigorchuk grig_1213          n=4 H2=4.933 neg2=1.26 gH2=7773.8 total2=8.31
+binary automata        a3_6ca04abc9f      n=4 H2=4.975 neg2=1.29 gH2=8229.9 total2=8.31
+generalized Grigorchuk grig_123           n=4 H2=4.740 neg2=1.19 gH2=5946.4 total2=8.25
+generalized Grigorchuk grig_1232          n=4 H2=4.740 neg2=1.19 gH2=5946.4 total2=8.25
+generalized Grigorchuk grig_1233          n=4 H2=4.740 neg2=1.19 gH2=5946.4 total2=8.25
+extra bits: 9 extra renyi2: 9
+('fiber_tower_5gen', 6, 'fiber tower', 3, 10.371776644337924, 2.189041007996199, 12.81378119121704, 0.03431808041493361, 15.037140279628172)
+('aleshin', 7, 'free-like', 2, 2.0, 0.0, 0.0, 0.004181659748207653, 0.004181659748207653)
+('aleshin', 7, 'free-like', 3, 3.321928094887362, 0.07192809488736218, 1.0, 0.007767250904064424, 1.0796953457914267)
+('aleshin', 7, 'free-like', 4, 5.0, 0.28125, 2.0, 0.01333151332124645, 2.2945815133212464)
+('aleshin', 7, 'free-like', 5, 6.459431618637297, 0.5258378686372973, 2.0, 0.013805720217661448, 2.539643588854959)
+('A4_tower', 3, 'alternating wreath towers', 3, 21.5663541842859, None, 0.0, 0.007886283248713348, None)
+('A5_tower', 3, 'alternating wreath towers', 3, 36.077721488629244, None, 0.0, 0.00697208795916098, None)
+('A6_tower', 3, 'alternating wreath towers', 3, 60.04059203562853, None, 0.0, 0.005005820869016769, None)
+('A7_tower', 3, 'alternating wreath towers', 3, 89.72081991457723, None, 0.0, 0.005408336395242948, None)
+rows with cloud, extension, Gibbs: 242
+extension variance 0.043795, g_iota 22.8336
+reference profiles: 82
+mean [4.23015118 0.23521472 0.27518376]
+cov
+ [[ 1.07699819e+00  1.46963342e-01  4.08160424e-03]
+ [ 1.46963342e-01  4.37950229e-02 -2.69675275e-04]
+ [ 4.08160424e-03 -2.69675275e-04  1.00340023e-02]]
+a3_0692245f3f          n=2..4 E=0.952 G=3.472 S=0.153
+a3_06e87f49c2          n=2..4 E=2.658 G=4.042 S=0.366
+a3_06f2a7088a          n=2..4 E=2.024 G=3.965 S=0.302
+a3_09103e5838          n=2..4 E=1.006 G=1.663 S=0.215
+a3_094aa47880          n=2..4 E=3.399 G=3.749 S=0.285
+a3_09d69aff3f          n=2..4 E=2.343 G=3.355 S=0.311
+a3_0e5e855f7b          n=2..4 E=2.560 G=3.879 S=0.217
+a3_133b74f455          n=2..4 E=1.609 G=3.652 S=0.163
+a3_14129dfead          n=2..4 E=2.750 G=3.627 S=0.366
+a3_1d2a7bb409          n=2..4 E=2.165 G=3.777 S=0.134
+a3_262437bdc6          n=2..4 E=2.344 G=3.600 S=0.181
+a3_2890e318c6          n=2..4 E=2.830 G=5.228 S=0.234
+a3_49fac96780          n=2..4 E=1.054 G=3.199 S=0.112
+a3_4da8004725          n=2..4 E=2.427 G=5.581 S=0.345
+a3_51cf03e065          n=2..4 E=2.732 G=4.375 S=0.222
+a3_56181e5adb          n=2..4 E=2.656 G=4.328 S=0.243
+a3_5cc3f2be66          n=2..4 E=0.000 G=0.000 S=0.000
+a3_665aee07b2          n=2..4 E=2.432 G=4.399 S=0.310
+a3_6ca04abc9f          n=2..4 E=3.220 G=3.939 S=0.291
+a3_7797be5f77          n=2..4 E=1.725 G=3.302 S=0.283
+a3_7ec096660c          n=2..4 E=1.904 G=3.557 S=0.172
+a3_8217003050          n=2..4 E=3.358 G=3.963 S=0.226
+a3_9038419f01          n=2..4 E=2.269 G=2.813 S=0.288
+a3_9ce9593008          n=2..4 E=2.226 G=3.825 S=0.267
+a3_a662de10f4          n=2..4 E=2.218 G=3.246 S=0.169
+a3_ab7f68f337          n=2..4 E=1.337 G=1.748 S=0.187
+a3_ac45372f74          n=2..4 E=0.333 G=2.166 S=0.070
+a3_af24d37a59          n=2..4 E=2.003 G=2.848 S=0.275
+a3_b6433869c4          n=2..4 E=2.095 G=3.164 S=0.148
+a3_b899518bfb          n=2..4 E=1.814 G=2.567 S=0.257
+a3_bbcd88b285          n=2..4 E=2.436 G=3.630 S=0.215
+a3_bd06bea645          n=2..4 E=2.494 G=2.793 S=0.269
+a3_beaa01f448          n=2..4 E=2.093 G=4.038 S=0.202
+a3_c15a83795b          n=2..4 E=0.000 G=0.000 S=0.000
+a3_cafed8347d          n=2..4 E=2.083 G=5.113 S=0.280
+a3_cc0577ec6c          n=2..4 E=2.690 G=3.742 S=0.151
+a3_ccbad7d87f          n=2..4 E=2.088 G=3.694 S=0.135
+a3_cf9be944d3          n=2..4 E=1.327 G=3.624 S=0.147
+a3_d6047acb3c          n=2..4 E=3.022 G=4.049 S=0.189
+a3_dde4ea49f3          n=2..4 E=2.921 G=3.988 S=0.367
+a3_f9685c39ca          n=2..4 E=1.615 G=3.687 S=0.192
+a4b_014e778d73         n=2..4 E=2.227 G=4.026 S=0.239
+a4b_2d2b9b2c25         n=2..4 E=1.619 G=3.995 S=0.175
+a4b_3d21cab95a         n=2..4 E=1.325 G=3.534 S=0.138
+a4b_5dde7a141a         n=2..4 E=2.833 G=5.357 S=0.215
+a4b_60262579db         n=2..4 E=3.876 G=5.421 S=0.414
+a4b_66d6786e94         n=2..4 E=0.963 G=3.652 S=0.159
+a4b_742f520864         n=2..4 E=2.447 G=4.895 S=0.213
+a4b_75d148b979         n=2..4 E=0.333 G=2.166 S=0.070
+a4b_8670f7e917         n=2..4 E=2.039 G=4.493 S=0.278
+a4b_896a84ea76         n=2..4 E=2.056 G=4.536 S=0.153
+a4b_8eb4c4c33b         n=2..4 E=1.333 G=1.552 S=0.170
+a4b_970c791a4d         n=2..4 E=3.032 G=4.633 S=0.186
+a4b_9d97aadfcf         n=2..4 E=2.097 G=3.334 S=0.165
+a4b_a052a5ce47         n=2..4 E=2.274 G=3.139 S=0.281
+a4b_a07bbb6731         n=2..4 E=1.813 G=2.488 S=0.252
+a4b_a26cb93577         n=2..4 E=2.095 G=4.128 S=0.204
+a4b_a860ea4c74         n=2..4 E=2.529 G=3.661 S=0.151
+a4b_aaf209b8b6         n=2..4 E=0.000 G=0.000 S=0.000
+a4b_aba05e4dbb         n=2..4 E=2.692 G=3.988 S=0.175
+a4b_ad92c77790         n=2..4 E=1.054 G=3.198 S=0.110
+a4b_c5751aa4af         n=2..4 E=2.445 G=6.496 S=0.512
+a4b_d297780862         n=2..4 E=1.031 G=2.748 S=0.330
+a4b_d9452dd887         n=2..4 E=1.252 G=1.817 S=0.201
+a4b_dd72c88e8a         n=2..4 E=0.000 G=0.000 S=0.000
+basilica               n=2..4 E=3.019 G=3.737 S=0.125
+fg                     n=2..3 E=2.218 G=2.350 S=0.035
+grig_1                 n=2..4 E=0.942 G=3.120 S=0.105
+grig_1112              n=2..4 E=0.942 G=3.120 S=0.105
+grig_112               n=2..4 E=3.279 G=5.211 S=0.208
+grig_1122              n=2..4 E=3.279 G=5.211 S=0.208
+grig_1123              n=2..4 E=3.279 G=5.211 S=0.208
+grig_12                n=2..4 E=3.142 G=3.305 S=0.183
+grig_121               n=2..4 E=3.142 G=3.305 S=0.183
+grig_1213              n=2..4 E=3.142 G=3.305 S=0.183
+grig_122               n=2..4 E=2.367 G=4.534 S=0.216
+grig_1222              n=2..4 E=2.367 G=4.534 S=0.216
+grig_123               n=2..4 E=2.944 G=3.096 S=0.183
+grig_1232              n=2..4 E=2.944 G=3.096 S=0.183
+grig_1233              n=2..4 E=2.944 G=3.096 S=0.183
+gs3                    n=2..3 E=2.020 G=2.275 S=0.042
+wrote 81 paths, 241 points
+rows: 247
+reference 84 g_iota 22.43423780399706 g_q_fallback 99.75615335057749
+a3_0692245f3f          E=0.673 G=3.057 S2=0.149
+a3_06e87f49c2          E=2.511 G=3.890 S2=0.262
+a3_06f2a7088a          E=2.024 G=3.945 S2=0.226
+a3_09103e5838          E=1.006 G=1.751 S2=0.133
+a3_094aa47880          E=2.955 G=3.412 S2=0.251
+a3_09d69aff3f          E=2.251 G=3.276 S2=0.185
+a3_0e5e855f7b          E=2.365 G=3.789 S2=0.193
+a3_133b74f455          E=1.492 G=3.507 S2=0.165
+a3_14129dfead          E=2.549 G=3.426 S2=0.261
+a3_1d2a7bb409          E=2.068 G=3.718 S2=0.105
+a3_262437bdc6          E=2.206 G=3.462 S2=0.145
+a3_2890e318c6          E=2.523 G=4.822 S2=0.226
+a3_49fac96780          E=1.054 G=3.194 S2=0.094
+a3_4da8004725          E=2.146 G=5.395 S2=0.328
+a3_51cf03e065          E=2.534 G=4.164 S2=0.201
+a3_56181e5adb          E=2.494 G=4.138 S2=0.215
+a3_5cc3f2be66          E=0.000 G=0.000 S2=0.000
+a3_665aee07b2          E=2.250 G=4.377 S2=0.294
+a3_6ca04abc9f          E=2.798 G=3.722 S2=0.266
+a3_7797be5f77          E=1.597 G=3.174 S2=0.149
+a3_7ec096660c          E=1.695 G=3.387 S2=0.161
+a3_8217003050          E=2.972 G=3.552 S2=0.186
+a3_9038419f01          E=2.212 G=2.784 S2=0.175
+a3_9ce9593008          E=2.106 G=3.676 S2=0.253
+a3_a662de10f4          E=2.098 G=3.184 S2=0.151
+a3_ab7f68f337          E=1.246 G=1.701 S2=0.151
+a3_ac45372f74          E=0.333 G=2.120 S2=0.070
+a3_af24d37a59          E=2.003 G=2.920 S2=0.168
+a3_b6433869c4          E=2.020 G=3.105 S2=0.131
+a3_b899518bfb          E=1.652 G=2.413 S2=0.130
+a3_bbcd88b285          E=2.271 G=3.541 S2=0.192
+a3_bd06bea645          E=2.361 G=2.744 S2=0.143
+a3_beaa01f448          E=2.045 G=3.941 S2=0.189
+a3_c15a83795b          E=0.000 G=0.000 S2=0.000
+a3_cafed8347d          E=1.948 G=4.968 S2=0.252
+a3_cc0577ec6c          E=2.494 G=3.602 S2=0.140
+a3_ccbad7d87f          E=2.040 G=3.690 S2=0.123
+a3_cf9be944d3          E=1.269 G=3.500 S2=0.124
+a3_d6047acb3c          E=2.652 G=3.647 S2=0.190
+a3_dde4ea49f3          E=2.625 G=3.662 S2=0.262
+a3_f9685c39ca          E=1.499 G=3.601 S2=0.198
+a4b_014e778d73         E=2.108 G=3.893 S2=0.217
+a4b_2d2b9b2c25         E=1.503 G=3.794 S2=0.178
+a4b_3d21cab95a         E=1.266 G=3.435 S2=0.114
+a4b_5dde7a141a         E=2.525 G=4.946 S2=0.204
+a4b_60262579db         E=3.188 G=4.946 S2=0.402
+a4b_66d6786e94         E=0.685 G=3.209 S2=0.153
+a4b_742f520864         E=2.357 G=4.857 S2=0.200
+a4b_75d148b979         E=0.333 G=2.120 S2=0.070
+a4b_8670f7e917         E=2.039 G=4.464 S2=0.193
+a4b_896a84ea76         E=2.056 G=4.599 S2=0.140
+a4b_8eb4c4c33b         E=1.240 G=1.495 S2=0.131
+a4b_970c791a4d         E=2.662 G=4.227 S2=0.188
+a4b_9d97aadfcf         E=2.022 G=3.248 S2=0.151
+a4b_a052a5ce47         E=2.217 G=3.085 S2=0.180
+a4b_a07bbb6731         E=1.651 G=2.342 S2=0.120
+a4b_a26cb93577         E=2.047 G=4.025 S2=0.193
+a4b_a860ea4c74         E=2.363 G=3.502 S2=0.136
+a4b_aaf209b8b6         E=0.000 G=0.000 S2=0.000
+a4b_aba05e4dbb         E=2.497 G=3.769 S2=0.160
+a4b_ad92c77790         E=1.054 G=3.187 S2=0.093
+a4b_c5751aa4af         E=2.166 G=6.344 S2=0.503
+a4b_d297780862         E=1.031 G=2.844 S2=0.283
+a4b_d9452dd887         E=1.195 G=1.746 S2=0.091
+a4b_dd72c88e8a         E=0.000 G=0.000 S2=0.000
+basilica               E=2.648 G=3.335 S2=0.115
+fg                     E=1.804 G=1.940 S2=0.050
+grig_1                 E=0.660 G=2.752 S2=0.098
+grig_1112              E=0.660 G=2.752 S2=0.098
+grig_112               E=2.920 G=4.911 S2=0.214
+grig_1122              E=2.920 G=4.911 S2=0.214
+grig_1123              E=2.920 G=4.911 S2=0.214
+grig_12                E=2.754 G=3.020 S2=0.141
+grig_121               E=2.754 G=3.020 S2=0.141
+grig_1213              E=2.754 G=3.020 S2=0.141
+grig_122               E=2.016 G=4.165 S2=0.167
+grig_1222              E=2.016 G=4.165 S2=0.167
+grig_123               E=2.563 G=2.825 S2=0.139
+grig_1232              E=2.563 G=2.825 S2=0.139
+grig_1233              E=2.563 G=2.825 S2=0.139
+grigorchuk             E=3.967 G=4.889 S2=0.144
+gs3                    E=1.856 G=2.147 S2=0.052
+paths 82 points 245
+cocycle_entropy: 2
+growth_bridge: 12
+wrote /home/pedro/Documents/code/geometry_cohomology_gap/results/atlas/information/data/GROWTH_BRIDGE.md
+critique_ledger: 18
+wrote /home/pedro/Documents/code/geometry_cohomology_gap/results/atlas/information/data/CRITIQUE_LEDGER.md
 orbital_complex: 4
-computation_log: 22
+computation_log: 35
 == build_information_atlas.py
 == build_extended_atlas.py
 == build_deep_hubs.py
@@ -44,5 +281,16 @@ computation_log: 22
 == build_tree_axis.py
 == build_growing_rank_atlas.py
 == fisher_path.py
+== build_campaign_atlas.py
+== build_fiber_tower_atlas.py
+== build_canonical_gibbs.py
+== build_information_bits.py
+== build_renyi2_bits.py
+== build_extra_families.py
+== submersion_path.py
+== submersion_path_renyi2.py
+== build_cocycle_entropy.py
+== build_growth_bridge.py
+== build_critique_ledger.py
 == build_atlas_registry.py
 done

@@ -237,9 +237,12 @@ DeclareGlobalFunction( "ResidualLoss" );
 ##  of the fibers. It returns the minimum number of distinct cocycle values,
 ##  the number of minimizing sections among those evaluated, the profile of
 ##  the first minimizing section, the number of sections evaluated, and a
-##  flag <C>complete</C>. The optional <A>limit</A> bounds the number of
-##  sections (default <C>100000000</C>). With a bound below the total number
-##  of sections, the result is a certified lower bound and
+##  flag <C>complete</C>. It also returns <C>cocycleHistogram</C>, the
+##  histogram of cocycle values pooled over all evaluated sections and all
+##  nonidentity pairs, and <C>cocycleEntropy</C>, the base-2 entropy of that
+##  histogram. The optional <A>limit</A> bounds the number of sections
+##  (default <C>100000000</C>). With a bound below the total number of
+##  sections, the result is a certified lower bound and
 ##  <C>complete = false</C>.
 ##  <P/>
 ##  The multiplication table of <A>E</A> is built on the GAP side, so the

@@ -1,0 +1,32 @@
+#I  autpgrp package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  alnuth package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  crisp package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  ctbllib package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  factint package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  irredsol package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  laguna package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  packagemanager package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  polenta package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  resclasses package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  sophus package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  tomlib package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+CH	basilica	3	64	8	8	2097152	true	2.997976997488845	8	14680064	102760448	424
+CHH	basilica	3	1:14680064	5:12582912	6:12582912	7:12582912	20:12582912	21:
+12582912	22:12582912	42:12582912
+CH	grigorchuk	3	128	8	16	2000000	false	3.984102832094472	16	8580560	98000000	
+575
+CHH	grigorchuk	3	1:8580560	2:5511776	4:8003728	6:6017040	8:6492096	10:5500384	
+12:5487616	14:5490736	21:5495408	23:7003712	28:5962752	36:5499520	38:5503344	
+43:5505008	59:6445344	79:5500976

@@ -557,7 +557,8 @@ end );
 InstallGlobalFunction( SectionProfileC, function( arg )
     local E, N, limit, elts, nE, epos, i, x, classes, c, d, csize,
           distinctSizes, cls, pi, Q, qelts, qpos, qmul, fibers, qi,
-          mult, inv, idpos, args, res, profile, filter, t0;
+          mult, inv, idpos, args, res, profile, filter, t0,
+          hist, totalHist, cocycleEntropy;
 
     t0 := Runtime();
     if Length( arg ) < 2 or Length( arg ) > 3 then
@@ -635,6 +636,14 @@ InstallGlobalFunction( SectionProfileC, function( arg )
     args := [ mult, inv, cls, fibers, qmul, idpos, limit,
               nE, Length( qelts ), Length( distinctSizes ), 0 ];
     res := _SectionProfileC( args );
+    hist := res.cocycleHistogram;
+    totalHist := Sum( hist );
+    if totalHist > 0 then
+        cocycleEntropy := -Sum( hist,
+            h -> ( h / totalHist ) * Log( 1.0 * h / totalHist ) / Log( 2.0 ) );
+    else
+        cocycleEntropy := 0.0;
+    fi;
 
     profile := Filtered( List( [ 1 .. Length( distinctSizes ) ],
         i -> [ distinctSizes[ i ], res.bestProfile[ i ] ] ),
@@ -652,6 +661,8 @@ InstallGlobalFunction( SectionProfileC, function( arg )
         profile             := profile,
         sectionsEvaluated   := res.sectionsEvaluated,
         complete            := res.complete,
+        cocycleHistogram    := hist,
+        cocycleEntropy      := cocycleEntropy,
         cpuMilliseconds     := Runtime() - t0
     );
 end );

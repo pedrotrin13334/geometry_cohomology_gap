@@ -71,9 +71,10 @@ def build_tree_axis(con):
           i.class_information AS class_information,
           i.class_entropy AS class_entropy,
           i.log2_order AS log2_order,
-          e.I_alpha AS extension_Ialpha,
+          e.I_alpha_out AS extension_Ialpha,
+          e.I_alpha AS extension_Ialpha_full,
           CASE WHEN i.log2_order > 0
-               THEN e.I_alpha / i.log2_order ELSE NULL END AS iota,
+               THEN e.I_alpha_out / i.log2_order ELSE NULL END AS iota,
           e.I_alpha_out AS extension_Ialpha_out,
           e.kernel_order AS extension_kernel,
           g.entropy_bits AS gibbs_skew_entropy,

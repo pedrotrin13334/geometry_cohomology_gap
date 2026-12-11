@@ -1,0 +1,9 @@
+families: 2
+fiber_tower_4gen     n= 3 uniform  H=0.00000000 m2=1.19750000
+fiber_tower_4gen     n= 3 skew     H=0.02514482 m2=1.24888889
+fiber_tower_4gen     n= 3 kubo_mori 0.7274698026800376
+fiber_tower_5gen     n= 3 uniform  H=0.00000000 m2=0.88040000
+fiber_tower_5gen     n= 3 skew     H=0.03431808 m2=1.05078125
+fiber_tower_5gen     n= 3 kubo_mori 0.7503770044137474
+wrote /home/pedro/Documents/code/geometry_cohomology_gap/results/atlas/information/data/fiber_tower_gibbs.tsv
+wrote /home/pedro/Documents/code/geometry_cohomology_gap/results/atlas/information/data/fiber_tower_gibbs.json

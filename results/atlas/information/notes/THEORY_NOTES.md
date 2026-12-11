@@ -60,29 +60,45 @@ The level kernel gives an extension
 1\to K_n\to G_n\to G_{n-1}\to 1.
 \]
 
-Let \(A_n\le\operatorname{Aut}(K_n)\) be the image of the conjugation action
-of \(G_{n-1}\) on \(K_n\). The action defect is
+Let \(A_n^{\mathrm{out}}\le\operatorname{Out}(K_n)\) be the image of the outer action of
+\(G_{n-1}\) on \(K_n\). The action defect is
 
 \[
-I_\alpha(n)=\log_2|A_n|.
+I_\alpha(n)=\log_2|A_n^{\mathrm{out}}|.
 \]
 
-The extension coordinate is
+The action is only defined modulo the inner automorphisms of \(K_n\), so the
+outer quotient is the intrinsic object. The full image in
+\(\operatorname{Aut}(K_n)\) has order
+
+\[
+|\operatorname{Inn}(K_n)|\,|A_n^{\mathrm{out}}|
+=\frac{|K_n|}{|Z(K_n)|}\,2^{I_\alpha(n)} .
+\]
+
+For abelian kernels the two images agree and this factor is one. The
+extension coordinate is
 
 \[
 \iota_n=\frac{I_\alpha(n)}{\log_2|G_n|}.
 \]
 
-Because \(I_\alpha(n)=\log_2|G_{n-1}|-\log_2|C_{G_{n-1}}(K_n)|\),
+Because \(I_\alpha(n)=\log_2|G_{n-1}|-\log_2|C_{G_{n-1}}(K_n)|\) for the
+outer action,
 
 \[
 \iota_n
 =1-\frac{\log_2|C_{G_{n-1}}(K_n)|}{\log_2|G_{n-1}|}.
 \]
 
-So \(\iota_n\) is the normalized centralizer defect of the kernel.
-\(\iota_n=0\) iff the extension is central. \(\iota_n=1\) iff the action is
-faithful.
+So \(\iota_n\) is the normalized outer centralizer defect of the kernel.
+\(\iota_n=0\) iff the outer action is trivial. \(\iota_n=1\) iff the outer
+action is faithful.
+
+The raw lift-dependent defect is stored separately as
+`extension_Ialpha_full`. It can exceed \(\log_2|G_{n-1}|\) when inner
+automorphisms enter, as for the Hanoi level-2 kernel. The extension
+coordinate uses the outer defect throughout.
 
 The cocycle defect \(I_c(n)\) is the logarithm of the minimum number of
 distinct cocycle values over normalized sections. It is exact for small
@@ -255,33 +271,80 @@ In the tower,
 
 This is proved.
 
-### 5.2 Extension-class bound (conjecture)
+### 5.2 Extension-class bound (theorem and counterexample)
 
-Let \(A_n\le\operatorname{Aut}(K_n)\) be the action image. Then
-
+**Orbit-count lemma.** Let \(1\to K\to E\to Q\to1\) be a finite extension and
+let \(A\le\operatorname{Aut}(K)\) be the image of \(E\) under conjugation. Fix
+a conjugacy class \(C\) of \(Q\) and a lift \(x\in E\) of its representative.
+Put
 \[
-k(G_n)\ \ge\ k(G_{n-1})\,\frac{k(K_n)}{|A_n|}.
+S_C=\{e\in E:\pi(e)\in C_Q(\pi(x))\}.
+\]
+The classes of \(E\) over \(C\) are the orbits of \(S_C\) acting on the coset
+\(xK\) by conjugation. Under the identification \(xk\leftrightarrow k\) this
+is the affine action
+\[
+e\cdot k=\alpha_x(e)\,(e k e^{-1}),\qquad
+\alpha_x(e)=x^{-1}exe^{-1}\in K .
+\]
+Therefore
+\[
+k(E)=\sum_{C\in\operatorname{Cl}(Q)}n_C,
+\]
+where \(n_C\) is the number of orbits of this affine action.
+
+For the identity class, \(x=1\), the action is plain conjugation and the
+orbits are the orbits of \(A\) on \(K\). Hence
+\[
+n_1=\#\{\text{orbits of }A\text{ on }K\}\ge\left\lceil\frac{|K|}{|A|}\right\rceil .
+\]
+Every other class contributes at least one orbit, so
+\[
+k(E)\ \ge\ \left\lceil\frac{|K|}{|A|}\right\rceil+k(Q)-1 .
 \]
 
-Equivalently,
+**The conjectured bound is false.** Take the dihedral group \(D_{10}\), with
+\(K=C_5\), \(Q=C_2\) and \(|A|=2\). Then \(k(E)=4\), while
+\[
+k(Q)\,\frac{k(K)}{|A|}=2\cdot\frac{5}{2}=5 .
+\]
+The same failure occurs for every dihedral group \(D_{2p}\) with an odd prime
+\(p\ge 5\), where \(k(D_{2p})=(p+3)/2\) and
+\(k(C_2)k(C_p)/2=p\). The error in the original proof idea is that the action
+image can fuse classes inside the identity fiber while every other quotient
+class contributes only one class. The class count is additive over quotient
+classes, not multiplicative.
 
+A sharper sufficient condition follows from the correction: the original
+bound holds whenever \(|K|\le |A|\), since then
+\[
+\left\lceil\frac{|K|}{|A|}\right\rceil+k(Q)-1\ \ge\ k(Q)\,\frac{k(K)}{|A|} .
+\]
+It also holds when \(k(Q)=1\).
+
+**Sharpness.** The corrected bound is an equality for every \(D_{2p}\), for
+the Heisenberg group of order \(p^3\), and for \(D_8\) and \(Q_8\) over their
+central \(C_2\). It was checked on every extension pair from groups of order at most 64,
+with no failure (`extension_bound` table).
+
+**Tower form.** The full action image on \(K_n\) has order
+\((|K_n|/|Z(K_n)|)2^{I_\alpha(n)}\), with \(I_\alpha(n)\) the outer defect of
+section 2.2. Therefore
 \[
 \alpha_n\ \ge\
-\frac{\log k(G_{n-1})+\log k(K_n)-I_\alpha(n)}{\log|G_n|}.
+\frac{\log_2\left(\left\lceil
+|Z(K_n)|/2^{I_\alpha(n)}\right\rceil+k(G_{n-1})-1\right)}{\log_2|G_n|}.
 \]
+For abelian kernels this reduces to the form with \(|K_n|\) in place of
+\(|Z(K_n)|\). For the atlas towers the right side is smaller than the
+observed \(\alpha_n\), so this bound is not the mechanism behind the class
+growth. It is a genuine lower bound, and it shows that the extension
+coordinate enters
+the cloud exponent only through the crude ratio between the kernel and its
+full action image, \(|Z(K_n)|/2^{I_\alpha(n)}\).
 
-The proof idea is that the classes of \(G_n\) over a class of \(G_{n-1}\) are
-the orbits of the centralizer on the fiber. The \(K_n\)-conjugacy classes in
-the fiber are at most \(k(K_n)\), and the action image \(A_n\) can merge at
-most \(|A_n|\) of them into one orbit. Hence at least \(k(K_n)/|A_n|\) orbits
-per quotient class.
-
-The bound is an equality for the trivial action. It predicts a trade-off: a
-larger action defect lowers the guaranteed class growth. The Hanoi and
-Basilica comparison is consistent with this trade-off.
-
-Status: conjecture. It needs a careful orbit count that includes the
-\(K_n\)-conjugation and the centralizer of the quotient representative.
+Status: theorem (corrected orbit-count bound) and counterexample (original
+conjecture).
 
 ### 5.3 Cloud-Gibbs domination (conjecture)
 
@@ -328,11 +391,11 @@ Deepest level with all three coordinates:
 | A5 tower | 3 | 0.197 | \(\approx0\) | 0.015 | 0.198 |
 | A4 tower | 3 | 0.287 | \(\approx0\) | 0.018 | 0.287 |
 | growing rank \(A_5\wr S_{20}\) | 20 | 0.134 | 0.341 | 0.071 | 0.374 |
+| Hanoi | 2 | 0.408 | 0.277 | 0.321 | 0.588 |
 | FG | 3 | 0.467 | 0.400 | 0.242 | 0.661 |
 | GS3 | 3 | 0.530 | 0.429 | 0.261 | 0.730 |
 | Grigorchuk | 5 | 0.422 | 0.545 | 0.312 | 0.757 |
 | Basilica | 4 | 0.500 | 0.500 | 0.344 | 0.786 |
-| Hanoi | 2 | 0.408 | 1.000 | 0.321 | 1.127 |
 
 The A4 to A7 extension coordinate is not exactly zero. By the wreath formula,
 \(I_\alpha(n)=\log_2|G_{n-1}|\), while
@@ -485,7 +548,8 @@ select * from v_computation_log;
 | Level growth is a shadow of cloud | theorem |
 | Orbital rank is a shadow of extension or Gibbs | empirical |
 | Independent axes are cloud, extension, Gibbs | empirical |
-| Extension-class bound | conjecture |
+| Extension-class bound | counterexample and corrected theorem |
+| Orbit-count bound | theorem, checked on the small-group atlas to order 64 |
 | Cloud-Gibbs domination | conjecture |
 | Information conservation | conjecture |
 | Growing-rank power laws | empirical fit |
@@ -503,3 +567,54 @@ atlas, the information calculations, and the three-axis theory.
 The theory notes are the bridge between Paper B and Paper C. The exact
 identities are the foundation. The three-axis profile is the empirical
 architecture. The Fisher geometry is the programme.
+
+## 11. Canonical Gibbs coordinate
+
+The generating-set Laplacian is presentation-level. The canonical replacement is
+the color-layer Laplacian. For each centralizer size \(c\) appearing in the
+orbital coloring of \(G_n\curvearrowright X^n\), let \(A_c\) be the adjacency
+matrix of unordered pairs whose color set contains \(c\). Let
+
+\[
+L_c=I-D_c^{-1/2}A_cD_c^{-1/2}.
+\]
+
+The canonical heat capacity is the dimension-weighted average of the layer
+variances,
+
+\[
+q_n^{\mathrm{can}}
+=\frac{1}{\sum_c N}\sum_c N\,\operatorname{Var}\bigl(\operatorname{spec}L_c\bigr).
+\]
+
+The construction uses all group elements and the centralizer-size coloring. It
+does not use a generating set. Therefore it is invariant under changing the
+generating set of the action. This is the invariance proposition for the Gibbs
+axis.
+
+The table `canonical_gibbs` stores the canonical values. The columns are
+`q_canonical` (the union-weight scalarization), `q_layers_mean` (the canonical
+color-layer value), `q_generating_set`, the number of colors, and the mean
+layer gap.
+
+Values at the computed levels:
+
+| family | levels | \(q^{\mathrm{can}}\) | \(q^{\mathrm{gen}}\) |
+|---|---|---|---|
+| Grigorchuk | 2,3,4 | 0.667, 0.545, 0.447 | 0.250, 0.297, 0.309 |
+| Basilica | 2,3,4 | 0.667, 0.619, 0.439 | 0.438, 0.375, 0.344 |
+| FG | 2,3 | 0.389, 0.293 | 0.222, 0.242 |
+| GS3 | 2,3 | 0.313, 0.336 | 0.264, 0.261 |
+| Hanoi | 2 | 0.302 | 0.321 |
+| fiber tower | 3 | 0.063 | 0.141 |
+
+The canonical and generating-set values differ, sometimes by a factor of two.
+The presentation-level heat capacity is not a group invariant. The canonical
+color-layer value is the one to use in the Gibbs axis. The fiber tower has the
+smallest canonical Gibbs value, consistent with its low generating-set value.
+
+The canonical coordinate satisfies the first critique ledger item B1.2. The
+remaining gap is the action-level versus group-level scope: the color-layer
+Laplacian is an invariant of the level action, not of the abstract group alone.
+For a self-similar group with a fixed level action, it is canonical.
+

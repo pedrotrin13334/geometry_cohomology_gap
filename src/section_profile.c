@@ -61,7 +61,7 @@ static Obj Func_SectionProfileC(Obj self, Obj args)
     Int  nE, nQ, nIds, idpos, limit, stopOne;
     Int  nf, i, j, a, b, p, x, y, z, xy, v, c, countD, countP, best;
     Int *mult, *inv, *cls, *qm, *s, *fiblen, *fiboff, *fibs;
-    Int *cnt, *bestCnt, *markE, *touchedE, *touchedC;
+    Int *cnt, *bestCnt, *markE, *touchedE, *touchedC, *hist;
     unsigned long long total, evaluated, cap, countBest;
     Int  complete;
     Obj  res, prof;
@@ -111,9 +111,10 @@ static Obj Func_SectionProfileC(Obj self, Obj args)
     markE    = calloc((size_t)nE, sizeof(Int));
     touchedE = malloc((size_t)nE * sizeof(Int));
     touchedC = malloc((size_t)nIds * sizeof(Int));
+    hist = calloc((size_t)nE, sizeof(Int));
     if (mult == 0 || inv == 0 || cls == 0 || qm == 0 || s == 0 ||
         fiblen == 0 || fiboff == 0 || cnt == 0 || bestCnt == 0 ||
-        markE == 0 || touchedE == 0 || touchedC == 0) {
+        markE == 0 || touchedE == 0 || touchedC == 0 || hist == 0) {
         ErrorMayQuit("SectionProfileC: out of memory", 0, 0);
     }
 
@@ -209,6 +210,7 @@ static Obj Func_SectionProfileC(Obj self, Obj args)
                     z = s[p];
                     xy = mult[x * nE + y];
                     v = mult[xy * nE + inv[z]];
+                    hist[v]++;
                     if (markE[v] == 0) {
                         markE[v] = 1;
                         touchedE[countD++] = v;
@@ -266,7 +268,15 @@ static Obj Func_SectionProfileC(Obj self, Obj args)
         free(digits);
     }
 
-    res = NEW_PREC(0);
+    {
+        Obj histList = NEW_PLIST(T_PLIST_CYC, nE);
+        SET_LEN_PLIST(histList, nE);
+        for (i = 0; i < nE; i++) {
+            SET_ELM_PLIST(histList, i + 1, INTOBJ_INT(hist[i]));
+        }
+        res = NEW_PREC(0);
+        AssPRec(res, RNamName("cocycleHistogram"), histList);
+    }
     AssPRec(res, RNamName("minDistinct"), INTOBJ_INT(best));
     if (countBest > (unsigned long long)1152921504606846976ULL) {
         AssPRec(res, RNamName("minimizingSections"), Fail);
@@ -307,6 +317,7 @@ static Obj Func_SectionProfileC(Obj self, Obj args)
     free(markE);
     free(touchedE);
     free(touchedC);
+    free(hist);
 
     return res;
 }
