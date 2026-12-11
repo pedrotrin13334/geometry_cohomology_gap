@@ -78,15 +78,18 @@ single H-factor can carry an arbitrarily long word in the generators of
 `G`.  The contraction halves the number of H-factors, not their word
 length.  It does not give a word-growth recursion.
 
-The Frattini embedding remains the best hope for a conjugacy lifting
-property.  The word growth and the conjugacy growth of `Gamma_0` are
-open.  The paper does not study them.
+The Frattini embedding remains a strong structural property.  The
+H-norm contraction does not give a word-growth recursion, but it gives
+a logarithmic-depth recursion for conjugacy classes when the base has
+subexponential growth.  The proof is in `infinite_side_theorem.md`.
+The absolute class number obstacle applies to the level injection
+route, not to the recursion, which does not use the level class number.
 
 ## Status
 
 The Bishop-Schesler tower satisfies the level quotient criterion for a
 growing quotient sequence.  It is finitely generated and branch, and
 it has a conjugacy-preserving Frattini embedding of the base `G`.  The
-infinite side is open.  The same obstacle as in the fiber tower
-appears: the level class number is relative, and the absolute class
-number at the separation depth is not bounded by the class exponent.
+infinite side is proved for a base of subexponential growth by the
+H-norm and base-growth recursion.  With the Grigorchuk base the group
+has both required properties.  See `infinite_side_theorem.md`.

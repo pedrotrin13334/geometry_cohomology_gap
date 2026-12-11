@@ -222,6 +222,10 @@ soon as it is computed.
   Bishop-Schesler wreath tower, the decaying class exponent with a
   fixed top degree, the absolute class number growth, and the H-norm
   contraction obstacle.
+- `infinite_side_theorem.md`: the proof that the Bishop-Schesler group
+  with the Grigorchuk base has subexponential conjugacy growth, and the
+  normal-series bound giving class-poor level groups.  This is a
+  finitely generated group with both required properties.
 - `fiber_product_generation_barrier.md`: the graph lemma and the
   theoretical proof that a graph subgroup of a fiber product misses the
   new base kernel, together with the kernel-generator repair.
@@ -1468,6 +1472,29 @@ tower.  The infinite conjugacy growth is open.  The level-2 and
 level-3 balls and the recursive orbit computed earlier are for the
 four-generator diagonal subgroup.  The notes are
 `grigorchuk_fiber_family.md` and `kernel_generator_tower.md`.
+
+### A group with both properties
+
+The Bishop-Schesler construction with the Grigorchuk base gives a
+finitely generated branch group with both required properties.  The
+level groups are iterated wreath products of alternating groups with
+growing degrees.  The normal series gives
+
+    k(W_n) <= prod_i p(d_i)^{N_i},
+
+where `N_i` is the number of level-`i` vertices.  The class exponent is
+a weighted average of the local exponents `log p(d_i)/log|Alt(d_i)|`.
+The weights are dominated by the deepest level, and the local exponents
+tend to zero, so `k(W_n) = |W_n|^{o(1)}`.
+
+The conjugacy growth is subexponential by the H-norm recursion.  The
+H-norm halves at each level, so only `log R` levels recurse.  The
+sections at each level are quotients of the Grigorchuk group, and the
+number of possibilities is controlled by its word growth.  The bound is
+
+    exp(O(R^alpha log R)),   alpha = log 2 / log lambda < 1,
+
+which is subexponential.  The proof is in `infinite_side_theorem.md`.
 
 ### The A5-iterated tower
 

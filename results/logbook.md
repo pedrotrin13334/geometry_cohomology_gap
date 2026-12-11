@@ -4100,3 +4100,31 @@ H-factors, not the word length of an H-factor, so it is not a word
 growth recursion.  The construction is finitely generated and branch
 and has a conjugacy-preserving Frattini embedding, but its infinite
 growth is open.  The note is `bishop_schesler_tower.md`.
+
+The infinite side was then proved for the Bishop-Schesler group with a
+base of subexponential growth.  The proof is in
+`infinite_side_theorem.md`.  The H-norm of an element of word length R
+is at most C R, and Lemma 5.3 of Bishop-Schesler halves the H-norm of
+each section.  The first-level sections are the recursive x-section,
+the rooted y and z sections, and the identity.  The y and z sections
+are images of G x A, and the rigid stabilizer of the x-vertex is a copy
+of the shifted group, so it conjugates the x-section independently.
+The class of an element is determined by the top and y, z data and by
+the class of the x-section.  A word of length R has at most v_G(R)^3
+choices for the top and y, z data at each level, where v_G is the word
+growth of the base.  The recursion is
+
+    F(n,R) <= C v_G(R)^3 F(ceil(n/2),R),
+
+with base F(1,R) <= v_G(R)|A|.  Unrolling over log R levels gives
+
+    F(R) <= exp(O(R^alpha log R)),
+
+which is subexponential for alpha < 1.  The Grigorchuk base has
+alpha = log 2 / log lambda, about 0.767.  The class exponent side is
+proved by the normal series of the iterated wreath product.  The level
+groups satisfy k(W_n) <= prod_i p(d_i)^{N_i}, and the weighted average
+of the local exponents tends to zero because the deepest weight
+dominates and d_i tends to infinity.  Hence k(W_n) = |W_n|^{o(1)}.
+The Bishop-Schesler group with the Grigorchuk base is a finitely
+generated branch group with both required properties.

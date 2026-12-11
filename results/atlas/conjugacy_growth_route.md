@@ -111,7 +111,14 @@ the obstacle are in `bishop_schesler_tower.md`.
 
 The five-generator fiber tower is finitely generated, its level images
 are the full fiber products, and its class exponent decays.  The
-quotient criterion holds.  The conjugacy depth lemma is open.
+quotient criterion holds.  The conjugacy depth lemma is open for the
+fiber tower.
+
+For the Bishop-Schesler group the depth lemma is not needed.  The
+H-norm contraction and the subexponential growth of the base give a
+direct conjugacy growth bound.  The proof is in
+`infinite_side_theorem.md`, and with the Grigorchuk base it gives a
+finitely generated group with both required properties.
 
 ## The level-3 ball census
 
