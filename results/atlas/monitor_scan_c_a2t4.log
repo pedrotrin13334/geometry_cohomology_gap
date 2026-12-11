@@ -1,0 +1,19 @@
+# scan_c a2t4 start 2026-12-10T23:35:34.491820+00:00 total 147456 batches 8 threads 4 screen 0.80
+# scan_c a2t4 start 2026-12-10T23:38:47.053583+00:00 total 147456 batches 8 threads 6 screen 0.80
+# scan_c a2t4 start 2026-12-10T23:41:52.100360+00:00 total 147456 batches 15 threads 6 screen 0.80
+2026-12-10T23:42:17.159160+00:00 batch 1/15 automata 0..10000 L1=0.0s L2=25.0s flagged 0 L3=0.0s
+2026-12-10T23:42:50.802879+00:00 batch 2/15 automata 10000..20000 L1=0.1s L2=33.5s flagged 0 L3=0.0s
+2026-12-10T23:43:23.199480+00:00 batch 3/15 automata 20000..30000 L1=0.1s L2=32.3s flagged 0 L3=0.0s
+2026-12-10T23:43:52.777653+00:00 batch 4/15 automata 30000..40000 L1=0.1s L2=29.5s flagged 0 L3=0.0s
+2026-12-10T23:44:25.342363+00:00 batch 5/15 automata 40000..50000 L1=0.1s L2=32.5s flagged 0 L3=0.0s
+2026-12-10T23:44:54.849556+00:00 batch 6/15 automata 50000..60000 L1=0.1s L2=29.4s flagged 0 L3=0.0s
+2026-12-10T23:45:23.724998+00:00 batch 7/15 automata 60000..70000 L1=0.1s L2=28.8s flagged 0 L3=0.0s
+2026-12-10T23:45:53.909952+00:00 batch 8/15 automata 70000..80000 L1=0.1s L2=30.1s flagged 0 L3=0.0s
+2026-12-10T23:46:24.854311+00:00 batch 9/15 automata 80000..90000 L1=0.1s L2=30.8s flagged 0 L3=0.0s
+2026-12-10T23:46:54.364404+00:00 batch 10/15 automata 90000..100000 L1=0.1s L2=29.4s flagged 0 L3=0.0s
+2026-12-10T23:47:22.822263+00:00 batch 11/15 automata 100000..110000 L1=0.1s L2=28.3s flagged 0 L3=0.0s
+2026-12-10T23:47:50.754751+00:00 batch 12/15 automata 110000..120000 L1=0.1s L2=27.8s flagged 0 L3=0.0s
+2026-12-10T23:48:18.048047+00:00 batch 13/15 automata 120000..130000 L1=0.1s L2=27.2s flagged 0 L3=0.0s
+2026-12-10T23:48:46.398003+00:00 batch 14/15 automata 130000..140000 L1=0.1s L2=28.2s flagged 0 L3=0.0s
+2026-12-10T23:49:08.410266+00:00 batch 15/15 automata 140000..147456 L1=0.0s L2=21.9s flagged 0 L3=0.0s
+# scan_c done 436 s, 15 batches, flagged 0, level3 0

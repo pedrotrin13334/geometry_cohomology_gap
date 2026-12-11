@@ -82,6 +82,20 @@ soon as it is computed.
 - `wreath_rank.py`, `wreath_rank.json`: the growing-rank formula
   `k(A wr S_n) = p_c(n)`, the coloured partition numbers and the
   alpha curves up to `n = 200`.
+- `a5_tower.g`, `a5_tower_profile.tsv`, `a5_tower_results.tsv`,
+  `a5_tower_analyze.py`, `a5_tower.json`: the weighted
+  centralizer-class profile of `A5 wr A5`, the level-3 class number of
+  the A5-iterated tower and the mixed simple-base products.
+- `a6_tower_parallel.py`, `a6_parallel/`: the 8-worker A6 tower
+  profile.  The class representatives are cached in
+  `a6_parallel/classes.tsv`, each worker shard is cached as
+  `a6_parallel/profile_<w>.tsv`, and the merged profile is
+  `a6_parallel/a6_profile.tsv`.  A rerun skips every shard whose
+  `PROFDONE` count is complete, so the expensive scan is never redone
+  from scratch.
+- `simple_wreath_census.py`, `profiles_census/`,
+  `simple_wreath_census.json`: the 18-top, 180-pair census of
+  class-poor simple-group wreath products.
 - `atlas_db.py`: the SQLite build with the growth prefilter, the
   class-growth prediction and the five-site necessity layer.
 - `atlas.sqlite`: the database built from the collected JSON files.
@@ -716,6 +730,19 @@ between the ternary tree and the binary tree are marked undecidable,
 and the 1,462 pairs between the two ternary sources are compared.  The
 database is 11.7 MB and builds in 2.3 seconds.
 
+The 2-state 4-letter universe (147,456 automata on the 4-ary tree)
+was screened at levels 1 and 2 with an order cap of 100,000.  The run
+covered all automata in 436 seconds with six threads and produced 117
+unique fingerprints and 0 candidates.  The lowest two-level class
+rate is 0.223 over the class `a2t4_826bf27d8f`, a class of 1,632
+automata.  The exact depth check refutes it: the level groups have
+order `2^(n+1)` and class numbers 4, 5, 7, 11, 19, 35 and 67 at levels
+1 to 7, so `k_n = 3 + 2^(n-1)` and the class exponent tends to 1.  The
+low two-level rate was a small-order transient, and the class rate per
+level approaches log 2.  The C core stops at level 7 because level 8
+acts on 65,536 points and the point encoding is 16-bit.  The 4-ary
+family is exponential like the binary and ternary universes.
+
 `automata_scan_c.py` is the fast path for the large universes.  It uses
 the C core of the search (`automata_core.c`), which enumerates the level
 groups and counts conjugacy classes with an orbit method and OpenMP.  On
@@ -933,6 +960,85 @@ which is the target the tower searches have not reached at finite
 depth.  The natural next step is a self-similar construction whose
 level quotients contain these growing-rank wreath products as
 sections.
+
+### The A5-iterated tower
+
+The A4 tower ended at level 3 because the next top group has order
+4.6e22 and its centralizers cannot be enumerated.  The A5 tower has
+the same shape, but its level-2 group is only order 4.6656e10 with 337
+classes, so the profile is reachable.  The new engine computes the
+class profile through the conjugacy classes of the centralizers
+instead of enumerating centralizer elements.  For a class of the top
+group `G` with representative `g`, the Burnside average over `C_G(g)`
+is computed as
+
+    (1/|C|) * sum over [c] in Cl(C) of |c^C| * c_A^{n_g(c)},
+
+where `n_g(c)` is the number of cycles of `c` on the cycles of `g`.
+The weighted histogram of `n_g(c)` depends only on `G`, so one profile
+gives the class number of `B wr G` for every base `B`.  The engine
+reproduces `k(A4 wr G2) = 3105414` from the A4 level-2 profile, the
+known A4 tower level 3 value.
+
+The A5 tower is `G_1 = A5`, `G_2 = A5 wr A5` (order 4.6656e10, 337
+classes) and `G_3 = A5 wr G_2` (order 60^31 = 1.3264e55).  The class
+numbers and exponents are
+
+| level | order | classes | alpha |
+|---|---|---|---|
+| 1 | 60 | 5 | 0.3931 |
+| 2 | 4.6656e10 | 337 | 0.2369 |
+| 3 | 1.3264e55 | 72,523,097,253 | 0.1970 |
+
+The same profile gives the mixed products over the A5 level-2 group:
+
+| base | order | classes | alpha |
+|---|---|---|---|
+| A4 | 4.4508e37 | 2,240,356,608 | 0.2484 |
+| A5 | 1.3264e55 | 72,523,097,253 | 0.1970 |
+| PSL(2,7) | 2.0028e66 | 1,431,366,453,288 | 0.1833 |
+| A6 | 3.7711e74 | 19,892,900,712,104 | 0.1783 |
+
+The A5 exponent falls from 0.2369 at level 2 to 0.1970 at level 3,
+against the A4 fall from 0.3507 to 0.2865.  The A5 exponent is lower
+at every level.  Whether it reaches zero remains open, but the level-3
+class number now exists at order 1.3e55.  The profile took 6 minutes
+and 143 MB.  `a5_tower.g` writes the profile and results, and
+`a5_tower_analyze.py` builds `a5_tower.json`.
+
+### Simple-group wreath census
+
+The weighted profile engine also gives a census of finite wreath
+products `A wr B` over class-poor simple tops.  Eighteen tops were
+profiled (S3 to S7, A4 to A10, PSL(2,7), M11, M12, M22, M23, M24) in
+36 seconds, and all 180 base-top pairs were evaluated exactly.  The
+five small validations pass: A4 wr S4 = 105, A4 wr S5 = 252,
+A5 wr S5 = 506, PSL(2,7) wr S7 = 6372 and A6 wr S6 = 4522.
+
+The lowest exponents are
+
+| pair | order | classes | alpha |
+|---|---|---|---|
+| A10 wr A10 | 7.0156e68 | 341,341,920 | 0.1239 |
+| M12 wr A10 | 1.0909e56 | 11,695,749 | 0.1261 |
+| A10 wr A9 | 3.8666e61 | 79,652,928 | 0.1283 |
+| A9 wr A10 | 7.0156e58 | 41,608,476 | 0.1295 |
+| M12 wr A9 | 1.1479e50 | 3,506,320 | 0.1307 |
+| M11 wr A10 | 1.7619e45 | 833,144 | 0.1309 |
+
+The self-wreath sequence falls with the alternating rank: A4 0.3507,
+A5 0.2369, A6 0.1922, A7 0.1597, A8 0.1506, A9 0.1342 and A10 0.1239.
+M11 is 0.1523, M12 0.1414 and PSL(2,7) 0.2116.  The Matthieu groups
+are heavier as tops: the best M23 pair is 0.1639 at order 1e151 and
+the best M24 pair is 0.1531 at order 1e102.
+
+The census is the finite-group shadow of the growing-rank mechanism.
+The exponent falls as the alternating rank grows, and A10 is the best
+top for nearly every base.  The record, A10 wr A10 at order 7.0156e68
+with 341,341,920 classes, has a lower exponent than any level-2 pair in
+the tower families.  The profiles are in `profiles_census/`, the driver
+is `simple_wreath_census.py` and the table is
+`simple_wreath_census.json`.
 
 ## Provenance
 

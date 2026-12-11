@@ -3405,3 +3405,46 @@ keeps its two witnesses and the strict all-five view remains empty.
 The 1806 pairs between the ternary tree and the binary tree are marked
 undecidable, while the 1462 pairs between the two ternary sources are
 compared.  The build takes 2.3 seconds and the file is 11.7 MB.
+
+The A5-iterated tower was then reached at level 3 with a new
+centralizer-class profile.  Instead of enumerating the centralizer of
+each class of the level-2 group, the engine sums over the conjugacy
+classes of the centralizer, weighted by class size, with the number of
+cycles each representative induces on the cycles of the class
+representative.  The profile depends only on the top group, so one
+scan evaluates every base.  It reproduces the A4 tower validation
+`k(G_3) = 3,105,414`.  The A5 tower has `k = 72,523,097,253` at order
+`60^31 = 1.3264e55` and the exponents 0.3931, 0.2369 and 0.1970 at
+levels 1 to 3, against 0.5579, 0.3507 and 0.2865 for A4.  The mixed
+products over the A5 level-2 group give A4 0.2484 at order 4.4508e37,
+PSL(2,7) 0.1833 at 2.0028e66 and A6 0.1783 at 3.7711e74.  The profile
+took 365 seconds and 143 MB.  The A5 exponent is lower at every level
+and still falling at level 3, but the limit remains open.
+
+The simple-group wreath census profiled 18 tops in 36 seconds and
+evaluated 180 base-top pairs exactly.  The five small validations pass.
+The record is `A10 wr A10` at order `7.0156e68` with 341,341,920
+classes and alpha 0.1239, followed by `M12 wr A10` at 0.1261,
+`A10 wr A9` at 0.1283, `A9 wr A10` at 0.1295, `M12 wr A9` at 0.1307
+and `M11 wr A10` at 0.1309.  The self-wreath exponent falls with the
+alternating rank: A4 0.3507, A5 0.2369, A6 0.1922, A7 0.1597, A8
+0.1506, A9 0.1342, A10 0.1239.  M11 is 0.1523, M12 0.1414 and
+PSL(2,7) 0.2116.  The Matthieu tops are heavier, with the best M23
+pair at 0.1639 and order 1e151 and the best M24 pair at 0.1531 and
+order 1e102.  The census is the finite-group shadow of the growing-rank
+effect and gives a target for a self-similar realization.
+
+The third new family was the 2-state 4-letter universe.  The first
+attempt at levels 1 to 3 stalled on the first level-3 batch because
+the 4-ary level groups act on 64 points.  The screen was restarted at
+levels 1 and 2 with an order cap of 100,000.  It covered all 147,456
+automata in 436 seconds with six threads and produced 117 unique
+fingerprints and 0 candidates.  The lowest two-level class rate is
+0.223 over the class `a2t4_826bf27d8f`, a class of 1,632 automata.
+The exact depth check refutes it: the level groups have order
+`2^(n+1)` and class numbers 4, 5, 7, 11, 19, 35 and 67 at levels 1 to
+7, so `k_n = 3 + 2^(n-1)` and the class exponent tends to 1.  The low
+two-level rate was a small-order transient, and the class rate per
+level approaches log 2.  The C core stops at level 7 because level 8
+acts on 65,536 points and the point encoding is 16-bit.  The 4-ary
+family is exponential at the measured depth.

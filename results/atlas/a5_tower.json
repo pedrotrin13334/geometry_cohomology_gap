@@ -1,0 +1,73 @@
+{
+ "generated": "2026-12-10T23:41:40.653470+00:00",
+ "source": "a5_tower",
+ "method": "weighted centralizer-class profile",
+ "validation": [
+  {
+   "pair": "A4_wr_G4",
+   "classes": 3105414,
+   "order": 46005119909369701466112,
+   "log10_order": 22.66,
+   "log10_classes": 6.49,
+   "alpha": 0.28646582681525135
+  }
+ ],
+ "a5_tower": [
+  {
+   "base": "A5",
+   "colors": 5,
+   "classes": 5,
+   "order": 60,
+   "log10_order": 1.78,
+   "log10_classes": 0.7,
+   "alpha": 0.3930880481540662
+  },
+  {
+   "base": "A5_wr_A5",
+   "colors": 5,
+   "classes": 337,
+   "order": 46656000000,
+   "log10_order": 10.67,
+   "log10_classes": 2.53,
+   "alpha": 0.23691553238473495
+  },
+  {
+   "base": "A5_over_A5tower",
+   "colors": 5,
+   "order": 13264435183244001473986560000000000000000000000000000000,
+   "classes": 72523097253,
+   "log10_order": 55.12,
+   "log10_classes": 10.86,
+   "alpha": 0.19702370452575557
+  }
+ ],
+ "mixed": [
+  {
+   "base": "A4_over_A5tower",
+   "colors": 4,
+   "order": 44508058837456838686678179643392000000,
+   "classes": 2240356608,
+   "log10_order": 37.65,
+   "log10_classes": 9.35,
+   "alpha": 0.24835869658688645
+  },
+  {
+   "base": "PSL27_over_A5tower",
+   "colors": 6,
+   "order": 2002809051341405410059615994494933414892725672834818384068608000000,
+   "classes": 1431366453288,
+   "log10_order": 66.3,
+   "log10_classes": 12.16,
+   "alpha": 0.1833401242841474
+  },
+  {
+   "base": "A6_over_A5tower",
+   "colors": 7,
+   "order": 377111712813960320133663211989001573037506560000000000000000000000000000000,
+   "classes": 19892900712104,
+   "log10_order": 74.58,
+   "log10_classes": 13.3,
+   "alpha": 0.1783229765526473
+  }
+ ]
+}
