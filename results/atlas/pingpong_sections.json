@@ -1,0 +1,95 @@
+{
+ "generated": "2026-12-11T11:20:50.211593+00:00",
+ "source": "pingpong_sections",
+ "model": "H section H at 0, r at 1,2; B a 3-cycle; B inverse",
+ "rmax": 8,
+ "rows": [
+  {
+   "length": 1,
+   "ball": 4,
+   "new": 3,
+   "max_h_sections": 1
+  },
+  {
+   "length": 2,
+   "ball": 9,
+   "new": 5,
+   "max_h_sections": 1
+  },
+  {
+   "length": 3,
+   "ball": 20,
+   "new": 11,
+   "max_h_sections": 2
+  },
+  {
+   "length": 4,
+   "ball": 41,
+   "new": 21,
+   "max_h_sections": 2
+  },
+  {
+   "length": 5,
+   "ball": 84,
+   "new": 43,
+   "max_h_sections": 3
+  },
+  {
+   "length": 6,
+   "ball": 169,
+   "new": 85,
+   "max_h_sections": 3
+  },
+  {
+   "length": 7,
+   "ball": 340,
+   "new": 171,
+   "max_h_sections": 3
+  },
+  {
+   "length": 8,
+   "ball": 681,
+   "new": 341,
+   "max_h_sections": 3
+  }
+ ],
+ "examples": {
+  "2": [
+   "HBH",
+   [
+    [
+     "r",
+     "H"
+    ],
+    [
+     "r",
+     "r"
+    ],
+    [
+     "H",
+     "r"
+    ]
+   ]
+  ],
+  "3": [
+   "HBHBH",
+   [
+    [
+     "r",
+     "r",
+     "H"
+    ],
+    [
+     "H",
+     "r",
+     "r"
+    ],
+    [
+     "r",
+     "H",
+     "r"
+    ]
+   ]
+  ]
+ }
+}

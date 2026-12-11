@@ -226,6 +226,9 @@ soon as it is computed.
   with the Grigorchuk base has subexponential conjugacy growth, and the
   normal-series bound giving class-poor level groups.  This is a
   finitely generated group with both required properties.
+- `pingpong_status.md`, `pingpong_sections.py`, `.json`, `.tsv`: the
+  free-subgroup question for the Bishop-Schesler group, the symbolic
+  multi-spine search, and the open ping-pong test.
 - `fiber_product_generation_barrier.md`: the graph lemma and the
   theoretical proof that a graph subgroup of a fiber product misses the
   new base kernel, together with the kernel-generator repair.
@@ -1495,6 +1498,17 @@ number of possibilities is controlled by its word growth.  The bound is
     exp(O(R^alpha log R)),   alpha = log 2 / log lambda < 1,
 
 which is subexponential.  The proof is in `infinite_side_theorem.md`.
+
+### The Guba-Sapir variant
+
+The group is a candidate counterexample to the residually finite branch
+form of Guba-Sapir, provided its word growth is exponential.  The
+missing lemma is a free subgroup.  The symbolic section search in
+`pingpong_status.md` shows that multi-spine words exist, so the
+single-spine obstruction is false, but a ping-pong pair is not yet
+proved.  If the free subgroup exists, the group has exponential word
+growth and subexponential conjugacy growth.  If not, it is probably of
+intermediate growth.
 
 ### The A5-iterated tower
 

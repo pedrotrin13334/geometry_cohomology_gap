@@ -4128,3 +4128,15 @@ of the local exponents tends to zero because the deepest weight
 dominates and d_i tends to infinity.  Hence k(W_n) = |W_n|^{o(1)}.
 The Bishop-Schesler group with the Grigorchuk base is a finitely
 generated branch group with both required properties.
+
+The Guba-Sapir target was then analyzed.  The construction is not
+pro-p and not finitely presented, so it does not address
+Jaikin-Zapirain or the finitely presented Guba-Sapir conjecture.  The
+reasonable variant is the residually finite branch form.  The missing
+lemma is exponential word growth.  A symbolic section search in the
+one-level Bishop-Schesler recursion shows that the word HBH has two
+recursive sections and HBHBH has three, so the single-spine obstruction
+is false.  The ball sizes for words of length 1 to 8 are 4, 9, 20, 41,
+84, 169, 340 and 681, with maximum H-sections 1, 1, 2, 2, 3, 3, 3 and
+3.  A ping-pong pair is not yet found.  The status is in
+`pingpong_status.md`.
