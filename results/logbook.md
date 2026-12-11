@@ -3470,3 +3470,70 @@ which regenerates the class representatives only if missing and
 reruns the formula.  `a6_formula_full.json` and `a6_formula_full.tsv`
 hold the per-class values, and the GAP scripts and shards remain
 independent cross-checks.
+
+The A7 tower was then completed at level 3.  The 22,095 class
+representatives of `A7 wr A7` were generated combinatorially: the
+cycles of `sigma` are decorated by the 9 A7 classes, the decorations
+are encoded in base 9, and the orbits under the centralizer image are
+enumerated with a bitset.  The count matches `k(A7 wr A7) = 22,095`.
+The general sigma-orbit formula evaluated all classes, and the
+`cB = 1` normalization returned exactly 22,095.  The A7 tower has
+`k = 1,020,135,896,696,093,192,851,031,685` at order
+`2520^57 = 7.5828e193` and the exponents 0.2805, 0.1597 and 0.1393 at
+levels 1 to 3.  The pure level-3 sequence is now A4 0.2865, A5 0.1970,
+A6 0.1644, A7 0.1393, with successive drops 0.0642, 0.0399, 0.0326
+and 0.0251.  The mixed products over the A7 level-2 group give A4
+0.2064, A5 0.1679, PSL(2,7) 0.1577, A6 0.1543, A8 0.1413, M11 0.1307
+and M12 0.1282.  The reproducible pipeline is `run_a7_tower.sh`; the
+representatives are cached in `a7_parallel/a7_classes.tsv` and the
+profile in `a7_formula_full.json` and `a7_formula_full.tsv`.  With the
+cache, the formula rerun takes 3.15 seconds and 48 MB.
+
+The A7 tower was then taken to level 4 by a double-wreath reduction.
+The identity `k(A wr (A wr B)) = sum over classes h of B of
+Z(C_B(h); S)`, with `S = sum over classes c of A of M_A(c) = k(A wr A)`,
+was validated on the C2 tower, where the level-4 group has order 32768
+and both sides give 230.  For A7, `S = k(G_2) = 22,095`, and the sum
+over the 22,095 classes of `G_2` gives
+`k(G_4) = 456252931825428457252573999068139464743030848406648545937658739416784192150805654848564974122331999549804147364198631937137592915484670911186431336576860294380750241186869044664657067130`
+at order `2520^400 = 1e1360.56`, with alpha4 = 0.13646.  The A7 tower
+exponents are 0.2805, 0.1597, 0.1393 and 0.1365, with successive drops
+0.1208, 0.0204 and 0.0028.  The near plateau points to a positive
+limit, not subexponential growth.  The pipeline is `run_a7_level4.sh`;
+`a7_level4.py` and `a7_level4.json` hold the computation and the exact
+result, and the timed rerun takes 2.36 seconds and 34 MB.
+
+The full level-4 row was then computed for A4, A5, A6 and A7 with the
+same reduction.  For every base the level-3 class number was recomputed
+from the same `G_2` data and matched the known value exactly: A4
+3,105,414, A5 72,523,097,253, A6 1,185,821,062,914,350,688 and A7
+1,020,135,896,696,093,192,851,031,685.  The identity `S = k(A wr A)` was
+verified against the level-2 class numbers 78, 337, 2744 and 22,095.
+The level-4 class numbers are saved exactly in `level4_row.json`; the
+exponents are 0.27133, 0.18935, 0.15993 and 0.13646 at orders `12^85`,
+`60^156`, `360^259` and `2520^400`.  The level-3-to-4 drops are 0.0152,
+0.0076, 0.0045 and 0.0028, shrinking with `n`, so the finite towers
+point to a positive limit rather than subexponential growth.  The A7
+generic run also reproduced the independent `a7_level4.py` result
+exactly.  The pipeline is `run_level4_row.sh`; `level4_row.py`,
+`level4_row.json` and the A4/A5 `G_2` dumps are cached, and the timed
+rerun takes 4.86 seconds and 36 MB.
+
+The five-site layer was then reframed around its refinement hierarchy.
+The pair table shows that level_growth is a shadow of cloud: there are
+95,210 growth-separating pairs and 0 where cloud agrees, because the
+centralizer spectrum determines both the order and the class number.
+Orbital is a shadow of extension or Gibbs: 83,777 orbital-separating
+pairs and 0 where both extension and Gibbs agree.  Cloud, extension and
+Gibbs are pairwise independent.  The independent-triple witnesses are
+cloud 6,002 pairs over 222 presentations, extension 1 pair
+(`tw_8_2`/`tw_8_3`) over 2 presentations, and Gibbs 149 pairs over 136
+presentations.  The witness presentation sets are disjoint: no
+presentation has two independent witnesses, so the strict all-three
+view is empty, and the strict all-five view is empty for the additional
+reason that level_growth and orbital cannot be unique separators while
+their refiners are populated.  The database now has the tables
+`site_refinement` and `site_necessity_independent` and the views
+`v_site_refinement`, `v_independent_site_witness`,
+`v_independent_site_coverage` and `v_all_independent_sites_necessary`.
+The rebuild takes 3.07 seconds and the file is 11.8 MB.

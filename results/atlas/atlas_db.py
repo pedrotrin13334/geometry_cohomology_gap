@@ -187,6 +187,16 @@ CREATE TABLE IF NOT EXISTS site_necessity(
   example_a INTEGER,
   example_b INTEGER,
   PRIMARY KEY(presentation_id, site));
+CREATE TABLE IF NOT EXISTS site_refinement(
+  metric TEXT PRIMARY KEY,
+  value INTEGER);
+CREATE TABLE IF NOT EXISTS site_necessity_independent(
+  presentation_id INTEGER NOT NULL,
+  site TEXT NOT NULL,
+  witnesses INTEGER NOT NULL,
+  example_a INTEGER,
+  example_b INTEGER,
+  PRIMARY KEY(presentation_id, site));
 CREATE TABLE IF NOT EXISTS presentation_class(
   presentation_id INTEGER NOT NULL,
   kind TEXT NOT NULL,
@@ -211,6 +221,10 @@ DROP VIEW IF EXISTS v_all_group_sites_necessary;
 DROP VIEW IF EXISTS v_all_sites_provisionally_necessary;
 DROP VIEW IF EXISTS v_all_sites_populated;
 DROP VIEW IF EXISTS v_all_sites_firing;
+DROP VIEW IF EXISTS v_all_independent_sites_necessary;
+DROP VIEW IF EXISTS v_independent_site_witness;
+DROP VIEW IF EXISTS v_independent_site_coverage;
+DROP VIEW IF EXISTS v_site_refinement;
 DROP VIEW IF EXISTS v_group_five_site;
 DROP VIEW IF EXISTS v_group_relations;
 DROP VIEW IF EXISTS v_group_relation_counts;
@@ -285,6 +299,35 @@ CREATE VIEW v_group_sites AS
   JOIN site_summary s ON s.presentation_id = p.id
   JOIN site_necessity n ON n.presentation_id = p.id AND n.site = s.site
   GROUP BY p.id;
+CREATE VIEW v_site_refinement AS
+  SELECT metric, value FROM site_refinement;
+CREATE VIEW v_independent_site_witness AS
+  SELECT p.name, p.family, s.site, s.witnesses,
+         ea.name AS example_a, eb.name AS example_b
+  FROM site_necessity_independent s
+  JOIN presentation p ON p.id = s.presentation_id
+  LEFT JOIN presentation ea ON ea.id = s.example_a
+  LEFT JOIN presentation eb ON eb.id = s.example_b
+  WHERE s.witnesses > 0;
+CREATE VIEW v_independent_site_coverage AS
+  SELECT site, COUNT(*) AS presentations, SUM(witnesses) AS pairs
+  FROM site_necessity_independent
+  WHERE witnesses > 0
+  GROUP BY site;
+CREATE VIEW v_all_independent_sites_necessary AS
+  SELECT * FROM (
+    SELECT p.name, p.family,
+           SUM(CASE WHEN s.site = 'cloud' THEN s.witnesses ELSE 0 END)
+             AS cloud_witnesses,
+           SUM(CASE WHEN s.site = 'extension' THEN s.witnesses ELSE 0 END)
+             AS extension_witnesses,
+           SUM(CASE WHEN s.site = 'gibbs' THEN s.witnesses ELSE 0 END)
+             AS gibbs_witnesses
+    FROM presentation p
+    JOIN site_necessity_independent s ON s.presentation_id = p.id
+    GROUP BY p.id
+  ) WHERE cloud_witnesses > 0 AND extension_witnesses > 0
+      AND gibbs_witnesses > 0;
 CREATE VIEW v_all_sites_necessary AS
   SELECT * FROM v_group_sites WHERE necessary_sites = 5;
 CREATE VIEW v_all_group_sites_necessary AS
@@ -519,6 +562,7 @@ def meta_value(conn, key):
 
 def reset(conn):
     for table in ("relation", "presentation_class", "site_necessity",
+                  "site_refinement", "site_necessity_independent",
                   "pair", "site_summary", "site_level", "site_value",
                   "prediction", "growth", "level", "presentation", "meta"):
         conn.execute("DELETE FROM %s" % table)
@@ -1043,6 +1087,77 @@ def compute_site_necessity(conn):
     conn.commit()
 
 
+def compute_site_refinement(conn):
+    """The refinement hierarchy and the independent-triple witnesses."""
+    conn.execute("DELETE FROM site_refinement")
+    conn.execute("DELETE FROM site_necessity_independent")
+    rows = list(conn.execute(
+        "SELECT a, b, level_growth, cloud, extension, orbital, gibbs"
+        " FROM pair"))
+
+    def count(pred):
+        return sum(1 for r in rows if pred(r))
+
+    stats = [
+        ("pairs", len(rows)),
+        ("growth_separates", count(lambda r: r[2] == 1)),
+        ("growth_separates_cloud_agrees",
+         count(lambda r: r[2] == 1 and r[3] == 0)),
+        ("cloud_separates_growth_agrees",
+         count(lambda r: r[3] == 1 and r[2] == 0)),
+        ("orbital_separates", count(lambda r: r[5] == 1)),
+        ("orbital_separates_extension_gibbs_agree",
+         count(lambda r: r[5] == 1 and r[4] == 0 and r[6] == 0)),
+        ("cloud_unique_independent_pairs",
+         count(lambda r: r[3] == 1 and r[4] == 0 and r[6] == 0)),
+        ("extension_unique_independent_pairs",
+         count(lambda r: r[4] == 1 and r[3] == 0 and r[6] == 0)),
+        ("gibbs_unique_independent_pairs",
+         count(lambda r: r[6] == 1 and r[3] == 0 and r[4] == 0)),
+    ]
+    conn.executemany("INSERT INTO site_refinement VALUES (?,?)", stats)
+
+    counts = {}
+    examples = {}
+    for a, b, lg, cl, ex, orb, gi in rows:
+        checks = (
+            ("cloud", cl == 1 and ex == 0 and gi == 0),
+            ("extension", ex == 1 and cl == 0 and gi == 0),
+            ("gibbs", gi == 1 and cl == 0 and ex == 0),
+        )
+        for site, ok in checks:
+            if not ok:
+                continue
+            for pid in (a, b):
+                key = (pid, site)
+                counts[key] = counts.get(key, 0) + 1
+                examples.setdefault(key, (a, b))
+    conn.executemany(
+        "INSERT INTO site_necessity_independent(presentation_id, site,"
+        " witnesses, example_a, example_b) VALUES (?,?,?,?,?)",
+        [(pid, site, w, examples[(pid, site)][0],
+          examples[(pid, site)][1])
+         for (pid, site), w in counts.items()])
+
+    sites_by_pid = {}
+    for pid, site in counts:
+        sites_by_pid.setdefault(pid, set()).add(site)
+    stats2 = [
+        ("presentations_cloud_witness",
+         sum(1 for s in sites_by_pid.values() if "cloud" in s)),
+        ("presentations_extension_witness",
+         sum(1 for s in sites_by_pid.values() if "extension" in s)),
+        ("presentations_gibbs_witness",
+         sum(1 for s in sites_by_pid.values() if "gibbs" in s)),
+        ("presentations_two_independent_witnesses",
+         sum(1 for s in sites_by_pid.values() if len(s) >= 2)),
+        ("presentations_all_independent_witnesses",
+         sum(1 for s in sites_by_pid.values() if len(s) == 3)),
+    ]
+    conn.executemany("INSERT INTO site_refinement VALUES (?,?)", stats2)
+    conn.commit()
+
+
 ALIAS_PAIRS = (
     ("grig012", "grig_123"),
     ("grig01", "grig_12"),
@@ -1322,6 +1437,22 @@ def report_sites(conn):
     print("groups with a pair where all five sites separate: %d" % n5)
 
 
+def report_refinement(conn):
+    print("site refinement:")
+    for metric, value in conn.execute(
+            "SELECT metric, value FROM site_refinement ORDER BY metric"):
+        print("  %-46s %d" % (metric, value))
+    print("independent-site witnesses by presentation:")
+    for site, n, pairs in conn.execute(
+            "SELECT site, COUNT(*), SUM(witnesses)"
+            " FROM site_necessity_independent WHERE witnesses > 0"
+            " GROUP BY site ORDER BY site"):
+        print("  %-13s %d presentations, %d pairs" % (site, n, pairs))
+    n3 = conn.execute("SELECT COUNT(*) FROM"
+                      " v_all_independent_sites_necessary").fetchone()[0]
+    print("presentations with all three independent witnesses: %d" % n3)
+
+
 def main():
     conn = sqlite3.connect(DB)
     # Migrate the old site_level shape: sig and payload move to site_value.
@@ -1369,11 +1500,13 @@ def main():
     compute_predictions(conn)
     populate_sites(conn)
     compute_site_necessity(conn)
+    compute_site_refinement(conn)
     compute_relations(conn, plausible_only=False)
     compute_classes(conn, plausible_only=False)
     report_growth(conn)
     report_predictions(conn)
     report_sites(conn)
+    report_refinement(conn)
     report_relations(conn)
     conn.execute("DROP TABLE IF EXISTS pair_site")
     conn.execute("VACUUM")
