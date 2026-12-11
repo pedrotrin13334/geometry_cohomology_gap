@@ -93,10 +93,30 @@ The multiplicative structure of the rooted sections is finite at each
 level, so the search is feasible. What is not yet known is whether the
 pattern can be made to close at every level.
 
+## The pair search
+
+`pingpong_pair.py` searches the symbolic ball to length 7 for pairs
+with disjoint recursive supports and top-level separation. It finds 794
+candidates. The first is
+
+    u = H,   v = HB.
+
+The sections are H at vertex 0 for u and H at vertex 2 for v. The top
+permutation of HB moves the support from 2 to 1, disjoint from 0.
+
+The candidate is not a free witness. Since HB = H B, the pair (H, HB)
+generates the same subgroup as (H, B), the whole symbolic group. The
+finite conditions cannot distinguish a free pair from a generating
+pair. The exact ping-pong lemma needs boundary sets. On a finite level,
+bijectivity forces the sets to be complementary, so the finite search
+is degenerate.
+
 ## Status
 
 Open. The construction is a candidate for the residually finite branch
 Guba-Sapir counterexample, but the free-subgroup lemma is not proved.
 The intermediate-growth outcome remains equally plausible. The symbolic
-search removes the single-spine objection but does not settle the
-question.
+search removes the single-spine objection and produces candidates, but
+it does not settle the question. The next test is a symbolic boundary
+argument or an identification of a Neumann-Segal subgroup inside the
+Bishop-Schesler group.

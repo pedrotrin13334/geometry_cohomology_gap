@@ -226,9 +226,10 @@ soon as it is computed.
   with the Grigorchuk base has subexponential conjugacy growth, and the
   normal-series bound giving class-poor level groups.  This is a
   finitely generated group with both required properties.
-- `pingpong_status.md`, `pingpong_sections.py`, `.json`, `.tsv`: the
-  free-subgroup question for the Bishop-Schesler group, the symbolic
-  multi-spine search, and the open ping-pong test.
+- `pingpong_status.md`, `pingpong_sections.py`, `.json`, `.tsv`,
+  `pingpong_pair.py`, `.json`, `.tsv`: the free-subgroup question for
+  the Bishop-Schesler group, the symbolic multi-spine search, the pair
+  search, and the open boundary test.
 - `fiber_product_generation_barrier.md`: the graph lemma and the
   theoretical proof that a graph subgroup of a fiber product misses the
   new base kernel, together with the kernel-generator repair.

@@ -4140,3 +4140,15 @@ is false.  The ball sizes for words of length 1 to 8 are 4, 9, 20, 41,
 84, 169, 340 and 681, with maximum H-sections 1, 1, 2, 2, 3, 3, 3 and
 3.  A ping-pong pair is not yet found.  The status is in
 `pingpong_status.md`.
+
+The pair search was then run.  It finds 794 candidate pairs with
+disjoint recursive supports and top-level separation in the symbolic
+ball to length 7.  The first is u=H and v=HB, with H at vertex 0 for u
+and H at vertex 2 for v.  The candidate is not a free witness.  Since
+HB=H B, the pair (H,HB) generates the same subgroup as (H,B), the whole
+symbolic group.  The finite conditions cannot distinguish a free pair
+from a generating pair.  The exact ping-pong lemma needs boundary sets,
+and on a finite level bijectivity forces the sets to be complementary,
+so the finite search is degenerate.  The free-subgroup question remains
+open.  The files are `pingpong_pair.py`, its JSON and TSV, and the
+updated `pingpong_status.md`.

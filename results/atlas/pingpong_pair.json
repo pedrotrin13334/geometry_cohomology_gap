@@ -1,0 +1,525 @@
+{
+ "generated": "2026-12-11T11:23:56.745733+00:00",
+ "source": "pingpong_pair",
+ "model": "one-level symbolic section model",
+ "rmax": 7,
+ "ball": 340,
+ "candidates": 794,
+ "examples": [
+  {
+   "u": "H",
+   "v": "HB",
+   "supp_u": [
+    0
+   ],
+   "supp_v": [
+    2
+   ]
+  },
+  {
+   "u": "H",
+   "v": "Hb",
+   "supp_u": [
+    0
+   ],
+   "supp_v": [
+    1
+   ]
+  },
+  {
+   "u": "H",
+   "v": "HHB",
+   "supp_u": [
+    0
+   ],
+   "supp_v": [
+    2
+   ]
+  },
+  {
+   "u": "H",
+   "v": "HHb",
+   "supp_u": [
+    0
+   ],
+   "supp_v": [
+    1
+   ]
+  },
+  {
+   "u": "H",
+   "v": "BHb",
+   "supp_u": [
+    0
+   ],
+   "supp_v": [
+    1
+   ]
+  },
+  {
+   "u": "H",
+   "v": "bHB",
+   "supp_u": [
+    0
+   ],
+   "supp_v": [
+    2
+   ]
+  },
+  {
+   "u": "H",
+   "v": "HHHB",
+   "supp_u": [
+    0
+   ],
+   "supp_v": [
+    2
+   ]
+  },
+  {
+   "u": "H",
+   "v": "HHHb",
+   "supp_u": [
+    0
+   ],
+   "supp_v": [
+    1
+   ]
+  },
+  {
+   "u": "H",
+   "v": "BHHb",
+   "supp_u": [
+    0
+   ],
+   "supp_v": [
+    1
+   ]
+  },
+  {
+   "u": "H",
+   "v": "bHHB",
+   "supp_u": [
+    0
+   ],
+   "supp_v": [
+    2
+   ]
+  },
+  {
+   "u": "H",
+   "v": "HHHHB",
+   "supp_u": [
+    0
+   ],
+   "supp_v": [
+    2
+   ]
+  },
+  {
+   "u": "H",
+   "v": "HHHHb",
+   "supp_u": [
+    0
+   ],
+   "supp_v": [
+    1
+   ]
+  },
+  {
+   "u": "H",
+   "v": "BHHHb",
+   "supp_u": [
+    0
+   ],
+   "supp_v": [
+    1
+   ]
+  },
+  {
+   "u": "H",
+   "v": "BHBHB",
+   "supp_u": [
+    0
+   ],
+   "supp_v": [
+    1,
+    2
+   ]
+  },
+  {
+   "u": "H",
+   "v": "bHHHB",
+   "supp_u": [
+    0
+   ],
+   "supp_v": [
+    2
+   ]
+  },
+  {
+   "u": "H",
+   "v": "bHbHb",
+   "supp_u": [
+    0
+   ],
+   "supp_v": [
+    1,
+    2
+   ]
+  },
+  {
+   "u": "H",
+   "v": "HHHHHB",
+   "supp_u": [
+    0
+   ],
+   "supp_v": [
+    2
+   ]
+  },
+  {
+   "u": "H",
+   "v": "HHHHHb",
+   "supp_u": [
+    0
+   ],
+   "supp_v": [
+    1
+   ]
+  },
+  {
+   "u": "H",
+   "v": "BHHHHb",
+   "supp_u": [
+    0
+   ],
+   "supp_v": [
+    1
+   ]
+  },
+  {
+   "u": "H",
+   "v": "BHHBHB",
+   "supp_u": [
+    0
+   ],
+   "supp_v": [
+    1,
+    2
+   ]
+  },
+  {
+   "u": "H",
+   "v": "BHBHHB",
+   "supp_u": [
+    0
+   ],
+   "supp_v": [
+    1,
+    2
+   ]
+  },
+  {
+   "u": "H",
+   "v": "bHHHHB",
+   "supp_u": [
+    0
+   ],
+   "supp_v": [
+    2
+   ]
+  },
+  {
+   "u": "H",
+   "v": "bHHbHb",
+   "supp_u": [
+    0
+   ],
+   "supp_v": [
+    1,
+    2
+   ]
+  },
+  {
+   "u": "H",
+   "v": "bHbHHb",
+   "supp_u": [
+    0
+   ],
+   "supp_v": [
+    1,
+    2
+   ]
+  },
+  {
+   "u": "H",
+   "v": "HHHHHHB",
+   "supp_u": [
+    0
+   ],
+   "supp_v": [
+    2
+   ]
+  },
+  {
+   "u": "H",
+   "v": "HHHHHHb",
+   "supp_u": [
+    0
+   ],
+   "supp_v": [
+    1
+   ]
+  },
+  {
+   "u": "H",
+   "v": "BHHHHHb",
+   "supp_u": [
+    0
+   ],
+   "supp_v": [
+    1
+   ]
+  },
+  {
+   "u": "H",
+   "v": "BHHHBHB",
+   "supp_u": [
+    0
+   ],
+   "supp_v": [
+    1,
+    2
+   ]
+  },
+  {
+   "u": "H",
+   "v": "BHHBHHB",
+   "supp_u": [
+    0
+   ],
+   "supp_v": [
+    1,
+    2
+   ]
+  },
+  {
+   "u": "H",
+   "v": "BHBHHHB",
+   "supp_u": [
+    0
+   ],
+   "supp_v": [
+    1,
+    2
+   ]
+  },
+  {
+   "u": "H",
+   "v": "BHBHbHb",
+   "supp_u": [
+    0
+   ],
+   "supp_v": [
+    1,
+    2
+   ]
+  },
+  {
+   "u": "H",
+   "v": "bHHHHHB",
+   "supp_u": [
+    0
+   ],
+   "supp_v": [
+    2
+   ]
+  },
+  {
+   "u": "H",
+   "v": "bHHHbHb",
+   "supp_u": [
+    0
+   ],
+   "supp_v": [
+    1,
+    2
+   ]
+  },
+  {
+   "u": "H",
+   "v": "bHHbHHb",
+   "supp_u": [
+    0
+   ],
+   "supp_v": [
+    1,
+    2
+   ]
+  },
+  {
+   "u": "H",
+   "v": "bHbHHHb",
+   "supp_u": [
+    0
+   ],
+   "supp_v": [
+    1,
+    2
+   ]
+  },
+  {
+   "u": "H",
+   "v": "bHbHBHB",
+   "supp_u": [
+    0
+   ],
+   "supp_v": [
+    1,
+    2
+   ]
+  },
+  {
+   "u": "HH",
+   "v": "HB",
+   "supp_u": [
+    0
+   ],
+   "supp_v": [
+    2
+   ]
+  },
+  {
+   "u": "HH",
+   "v": "Hb",
+   "supp_u": [
+    0
+   ],
+   "supp_v": [
+    1
+   ]
+  },
+  {
+   "u": "HH",
+   "v": "HHB",
+   "supp_u": [
+    0
+   ],
+   "supp_v": [
+    2
+   ]
+  },
+  {
+   "u": "HH",
+   "v": "HHb",
+   "supp_u": [
+    0
+   ],
+   "supp_v": [
+    1
+   ]
+  },
+  {
+   "u": "HH",
+   "v": "BHb",
+   "supp_u": [
+    0
+   ],
+   "supp_v": [
+    1
+   ]
+  },
+  {
+   "u": "HH",
+   "v": "bHB",
+   "supp_u": [
+    0
+   ],
+   "supp_v": [
+    2
+   ]
+  },
+  {
+   "u": "HH",
+   "v": "HHHB",
+   "supp_u": [
+    0
+   ],
+   "supp_v": [
+    2
+   ]
+  },
+  {
+   "u": "HH",
+   "v": "HHHb",
+   "supp_u": [
+    0
+   ],
+   "supp_v": [
+    1
+   ]
+  },
+  {
+   "u": "HH",
+   "v": "BHHb",
+   "supp_u": [
+    0
+   ],
+   "supp_v": [
+    1
+   ]
+  },
+  {
+   "u": "HH",
+   "v": "bHHB",
+   "supp_u": [
+    0
+   ],
+   "supp_v": [
+    2
+   ]
+  },
+  {
+   "u": "HH",
+   "v": "HHHHB",
+   "supp_u": [
+    0
+   ],
+   "supp_v": [
+    2
+   ]
+  },
+  {
+   "u": "HH",
+   "v": "HHHHb",
+   "supp_u": [
+    0
+   ],
+   "supp_v": [
+    1
+   ]
+  },
+  {
+   "u": "HH",
+   "v": "BHHHb",
+   "supp_u": [
+    0
+   ],
+   "supp_v": [
+    1
+   ]
+  },
+  {
+   "u": "HH",
+   "v": "BHBHB",
+   "supp_u": [
+    0
+   ],
+   "supp_v": [
+    1,
+    2
+   ]
+  }
+ ]
+}
