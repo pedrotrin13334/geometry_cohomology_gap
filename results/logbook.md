@@ -3618,3 +3618,45 @@ the larger groups are 105, 65, 190, 88,322 and 6,549,595.  The
 verification takes about 1.2 seconds and 143 MB.  The pipeline is
 `run_growing_root.sh`.  The family tables and the automata check are
 in `growing_root_family.json` and `growing_root_automata.json`.
+
+The decay was then validated in three ways.  The exact level-2 table
+for `A = C2, A4` and `A5`, using `k(A wr S_n) = p_{c_A}(n)`, gives
+alpha 0.042343, 0.044555 and 0.040250 at `n = 200`, with all three
+sequences decreasing from `n = 5`.  The saddle constant was checked by
+exact `p_c(c)` up to `c = 2000`: `log p_c(c)/c` is 1.6413896 at
+`c = 100`, 1.6688457 at `c = 506` and 1.6750427 at `c = 2000`,
+against `kappa = 1.6776014`, with the gap roughly halving as `c`
+doubles.  The level-4 binary automata, with block group `C2 wr C2 wr
+C2` of order 128, pass the order checks at 12,582,912 and
+6,442,450,944, with predicted class numbers 1,960 and 13,685.  The
+validation takes 0.61 seconds and 12 MB.  The files are
+`growing_root_validation.py`, `.json` and `.tsv`.
+
+The full growing-root family was then ruled out as finitely
+generated.  Its level groups `W_d` have `W_d^ab = C2^d`, since each
+`S_{m_d}` contributes a `C2`, so `W_d` needs at least `d` generators
+and the inverse limit has abelianization `C2^N`.  GAP gives
+`W_2^ab = [2,2]` and `W_3^ab = [2,2,2]`.  No finitely generated group
+can have all `W_d` as quotients.
+
+The survivor puts the growing alternating group in the base:
+`G_1 = A_5` and `G_d = A_{m_d} wr G_{d-1}` with `m_d` tending to
+infinity.  Since `A_{m_d}` is perfect, `G_d^ab = 0` at every level.
+With `N_{d-1}` the degree of `G_{d-1}`, the class number satisfies
+`p(m_d)^{N_{d-1}}/|G_{d-1}| <= k(G_d) <= p(m_d)^{N_{d-1}}
+k(G_{d-1})`, so `alpha_d ~ log p(m_d)/log|A_{m_d}|` tends to zero
+when `m_d >= N_{d-1}`.  The level-2 census gives the decreasing
+sequence 0.236916, 0.207104, 0.181478, 0.178992, 0.165360 and
+0.157510 for A5 to A10 wr A5.
+
+The two-generator recursion is `x_d = (a_d,1,...,1)x_{d-1}` and
+`y_d = (b_d,...,b_d)y_{d-1}`.  The projections are compatible, the
+sections at block 1 generate `A_{m_d}`, and the top `G_{d-1}` is
+transitive, so `G_d = <x_d,y_d>`.  The inverse limit contains the two
+compatible sequences, and `G = <x,y>` is a two-generated
+level-transitive group of automorphisms of the spherically
+homogeneous tree with level quotients `G_d`.  GAP verifies
+two-generation for `A6 wr A5`, `A7 wr A5`, the A5-tower level 3 of
+order `60^31`, and `A7 wr (A6 wr A5)` of order `3.9965e116`, and the
+explicit level-2 pair generates `A6 wr A5`.  The construction and
+proof are in `growing_alternating_base.md`.

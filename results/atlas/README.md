@@ -127,12 +127,19 @@ soon as it is computed.
   bounds the alternating degree of a level group by the alphabet size,
   the growing-root construction that escapes it, and the open problem.
 - `growing_root_family.py`, `growing_root_family.json`,
-  `growing_root_family.tsv`: the level degrees `m_d = k_{d-1}`, with
-  exact levels 1 to 4 and the saddle-point asymptotics.
+  `growing_root_family.tsv`, `growing_root_validation.py`,
+  `growing_root_validation.json`, `growing_root_validation.tsv`: the
+  level degrees `m_d = k_{d-1}`, with exact levels 1 to 4, the
+  saddle-point asymptotics and the exact level-2 validation.
 - `growing_root_automata.g`, `growing_root_automata_analyze.py`,
   `growing_root_automata.json`, `growing_root_automata.tsv`,
   `run_growing_root.sh`: the level-2 and level-3 automata
   verification.
+- `growing_alternating_base.md`, `growing_alternating_base.g`,
+  `growing_alternating_base_level3.g`,
+  `growing_alternating_base_g3_trials.g`,
+  `run_growing_alternating_base.sh`: the growing-alternating-base
+  family, its two-generator recursion and the generation tests.
 - `simple_wreath_census.py`, `profiles_census/`,
   `simple_wreath_census.json`: the 18-top, 180-pair census of
   class-poor simple-group wreath products.
@@ -1141,14 +1148,70 @@ exact value `p_{k_4}(k_4)` is beyond exact enumeration, so the higher
 levels use the saved asymptotic instead.  The computation takes 0.08
 seconds and 11 MB.
 
-The level-2 and level-3 quotients are realised by explicit
+The level-2 to level-4 quotients are realised by explicit
 level-dependent automata: the root `n`-cycle, the root transposition,
 and the local lift of the block group into the first block.  The GAP
 verification with `C2`, `A4` and `A5` passes every order check
 `|B|^n n!`, and all five class numbers that are cheap to compute match
-`p_{c_B}(n)`.  The verification takes about 1.2 seconds and 143 MB.
-The pipeline is `run_growing_root.sh`, and the proof and tables are in
-`fixed_alphabet_barrier.md`.
+`p_{c_B}(n)`.  The level-4 binary checks give orders 12,582,912 and
+6,442,450,944, with predicted class numbers 1,960 and 13,685.  The
+verification takes about 1.2 seconds and 143 MB.
+
+The decay is validated at fixed level and in the asymptotic constant.
+The exact level-2 table for `A = C2, A4, A5` gives alpha at `n = 200`
+of 0.0423, 0.0446 and 0.0403, still falling.  The saddle constant is
+confirmed by exact `p_c(c)` up to `c = 2000`, where `log p_c(c)/c` is
+1.67504 against `kappa = 1.67760`.  The level-4 binary checks extend
+the automata pattern one level deeper.  The validation takes 0.61
+seconds.  The pipeline is `run_growing_root.sh`, and the proof and
+tables are in `fixed_alphabet_barrier.md`.
+
+### The growing-alternating-base family
+
+The full growing-root groups are ruled out as finitely generated.
+Their level groups `W_d = W_{d-1} wr S_{m_d}` have
+`W_d^ab = C_2^d`, so `W_d` needs at least `d` generators and the
+inverse limit has abelianization `C_2^N`.  GAP confirms
+`W_2^ab = [2,2]` and `W_3^ab = [2,2,2]`.
+
+The survivor puts the growing alternating group in the base:
+
+    G_1 = A_5,
+    G_d = A_{m_d} wr G_{d-1},    m_d -> infinity.
+
+Since `A_{m_d}` is perfect for `m_d >= 5`, every `G_d` is perfect and
+the abelianization obstruction disappears.  With `N_{d-1}` the degree
+of `G_{d-1}`,
+
+    p(m_d)^{N_{d-1}} / |G_{d-1}|
+      <= k(G_d) <=
+    p(m_d)^{N_{d-1}} k(G_{d-1}),
+
+so `alpha_d ~ log p(m_d)/log|A_{m_d}|` tends to zero when `m_d` grows
+fast enough, for example `m_d >= N_{d-1}`.
+
+The two-generator recursion is explicit.  With
+`A_{m_d} = <a_d,b_d>` and `G_{d-1} = <x_{d-1},y_{d-1}>`,
+
+    x_d = (a_d,1,...,1) x_{d-1},
+    y_d = (b_d,...,b_d) y_{d-1}.
+
+The projections are compatible, the sections at block 1 generate the
+base, and the top is transitive, so `G_d = <x_d,y_d>`.  The inverse
+limit contains the two compatible sequences, and the group
+`G = <x,y>` is two-generated, level-transitive, and has level
+quotients `G_d`.
+
+The level-2 exact alphas from the simple-group census decrease with
+the base: A5 0.236916, A6 0.207104, A7 0.181478, A8 0.178992,
+A9 0.165360, A10 0.157510.  GAP verifies two-generation at level 2
+for `A6 wr A5` and `A7 wr A5`, at level 3 for the `A5`-tower group of
+order `60^31`, and for `A7 wr (A6 wr A5)` of order `3.9965e116`.  The
+explicit level-2 pair generates `A6 wr A5`.
+
+This is a level-dependent self-similar group, not a fixed-alphabet
+one, which the barrier theorem forbids.  The construction, proof and
+tables are in `growing_alternating_base.md`.
 
 ### The A5-iterated tower
 

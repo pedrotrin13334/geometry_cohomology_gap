@@ -1,0 +1,38 @@
+#I  autpgrp package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  alnuth package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  crisp package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  ctbllib package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  factint package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  irredsol package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  laguna package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  packagemanager package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  polenta package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  resclasses package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  sophus package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  tomlib package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+ORDER	A7wrG2	
+399650147568277068966439001400082266964686556445385075328251567267600636674310\
+144000000000000000000000000000000000000
+AB	A7wrG2	[  ]
+TRIAL	1	
+266433431712184712644292667600054844643124370963590050218834378178400424449540\
+09600000000000000000000000000000000000	false
+TRIAL	2	
+799300295136554137932878002800164533929373112890770150656503134535201273348620\
+28800000000000000000000000000000000000	false
+TRIAL	3	
+399650147568277068966439001400082266964686556445385075328251567267600636674310\
+144000000000000000000000000000000000000	true
+GEN2	A7wrG2	3

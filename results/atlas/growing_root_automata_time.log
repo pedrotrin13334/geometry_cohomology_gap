@@ -139,18 +139,18 @@ Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
     PGHybridOrbitStabilizer(A,A.glAutos,A.agAutos,Cimg,OnSubs,true);
     ^^^^^^^^^^^^^^^^^^^^^^^
 	Command being timed: "nice -n 10 gap -q -b growing_root_automata.g"
-	User time (seconds): 1.07
-	System time (seconds): 0.07
-	Percent of CPU this job got: 99%
+	User time (seconds): 1.08
+	System time (seconds): 0.06
+	Percent of CPU this job got: 100%
 	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.14
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 142720
+	Maximum resident set size (kbytes): 142848
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 0
-	Minor (reclaiming a frame) page faults: 37285
+	Minor (reclaiming a frame) page faults: 37282
 	Voluntary context switches: 1
 	Involuntary context switches: 5
 	Swaps: 0

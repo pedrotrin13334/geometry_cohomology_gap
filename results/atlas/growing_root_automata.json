@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-11T01:19:45.881086+00:00",
+ "generated": "2026-12-11T01:25:40.612798+00:00",
  "source": "growing_root_automata",
  "description": "level-2 and level-3 quotients of the growing-root construction, root degree n and block group B",
  "wall_s": 1.14,
- "maxrss_kb": 142720,
+ "maxrss_kb": 142848,
  "results": [
   {
    "label": "C2",
@@ -122,6 +122,30 @@
    "order_ok": true,
    "block_classes": 337,
    "predicted_classes": 6549595,
+   "classes": null,
+   "classes_ok": null
+  },
+  {
+   "label": "C2",
+   "level": 4,
+   "n": 3,
+   "order": 12582912,
+   "expected": 12582912,
+   "order_ok": true,
+   "block_classes": 20,
+   "predicted_classes": 1960,
+   "classes": null,
+   "classes_ok": null
+  },
+  {
+   "label": "C2",
+   "level": 4,
+   "n": 4,
+   "order": 6442450944,
+   "expected": 6442450944,
+   "order_ok": true,
+   "block_classes": 20,
+   "predicted_classes": 13685,
    "classes": null,
    "classes_ok": null
   }

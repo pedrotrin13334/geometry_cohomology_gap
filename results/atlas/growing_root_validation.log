@@ -1,0 +1,25 @@
+c 100 digits 72 ratio 1.641389581 gap 0.036212 0.00 s
+c 200 digits 144 ratio 1.657767307 gap 0.019834 0.00 s
+c 500 digits 363 ratio 1.668752573 gap 0.008849 0.02 s
+c 506 digits 367 ratio 1.668845721 gap 0.008756 0.02 s
+c 1000 digits 727 ratio 1.672830579 gap 0.004771 0.08 s
+c 2000 digits 1455 ratio 1.675042727 gap 0.002559 0.47 s
+C2 n 5 alpha 0.434196
+C2 n 10 alpha 0.280264
+C2 n 20 alpha 0.180081
+C2 n 50 alpha 0.100782
+C2 n 100 alpha 0.065218
+C2 n 200 alpha 0.042343
+A4 n 5 alpha 0.321254
+A4 n 10 alpha 0.230795
+A4 n 20 alpha 0.161217
+A4 n 50 alpha 0.097779
+A4 n 100 alpha 0.066202
+A4 n 200 alpha 0.044555
+A5 n 5 alpha 0.246506
+A5 n 10 alpha 0.184532
+A5 n 20 alpha 0.133692
+A5 n 50 alpha 0.084395
+A5 n 100 alpha 0.058572
+A5 n 200 alpha 0.040250
+wrote /home/pedro/Documents/code/geometry_cohomology_gap/results/atlas/growing_root_validation.json and /home/pedro/Documents/code/geometry_cohomology_gap/results/atlas/growing_root_validation.tsv

@@ -228,6 +228,46 @@ Burnside formula rather than enumerated.  The verification takes about
 `growing_root_automata_analyze.py`, `growing_root_automata.json` and
 `growing_root_automata.tsv`, with the raw log and the timing log.
 
+## Validation of the decay
+
+The level-2 table uses `k(A wr S_n) = p_{c_A}(n)` exactly, with
+`c_C2 = 2`, `c_A4 = 4` and `c_A5 = 5`:
+
+| n | C2 | A4 | A5 |
+|---|---|---|---|
+| 5 | 0.434196 | 0.321254 | 0.246506 |
+| 10 | 0.280264 | 0.230795 | 0.184532 |
+| 20 | 0.180081 | 0.161217 | 0.133692 |
+| 50 | 0.100782 | 0.097779 | 0.084395 |
+| 100 | 0.065218 | 0.066202 | 0.058572 |
+| 200 | 0.042343 | 0.044555 | 0.040250 |
+
+All three sequences are decreasing and still above zero, consistent
+with the `O(1/(sqrt(n) log n))` decay.
+
+The saddle constant is checked by exact `p_c(c)`:
+
+| c | digits | log p_c(c)/c | kappa - ratio |
+|---|---|---|---|
+| 100 | 72 | 1.6413896 | 0.036212 |
+| 200 | 144 | 1.6577673 | 0.019834 |
+| 500 | 363 | 1.6687526 | 0.008849 |
+| 506 | 367 | 1.6688457 | 0.008756 |
+| 1000 | 727 | 1.6728306 | 0.004771 |
+| 2000 | 1455 | 1.6750427 | 0.002559 |
+
+The gap roughly halves as `c` doubles, so the saddle asymptotic used
+for levels 5 to 7 is confirmed.
+
+The level-4 binary automata take `B = C2 wr C2 wr C2` of order 128 and
+the root group `B wr S_n` for `n = 3, 4`.  The orders are 12,582,912
+and 6,442,450,944, both equal to `|B|^n n!`, and the predicted class
+numbers are `p_20(3) = 1,960` and `p_20(4) = 13,685`.  The class
+numbers are not enumerated because the group orders are beyond the
+cheap threshold.  The validation takes 0.61 seconds and 12 MB.  The
+files are `growing_root_validation.py`, `growing_root_validation.json`
+and `growing_root_validation.tsv`.
+
 ## Consequence for the paper
 
 The theorem converts the computational negative into a clean

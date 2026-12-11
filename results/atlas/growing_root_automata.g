@@ -89,4 +89,10 @@ for n in [3] do
     Check("A5", n, B_A5, 3);
 od;
 
+# Level 4 for the binary case: the block group is the level-3 tower.
+B_C2_3 := WreathProduct(B_C2, C2);
+for n in [3, 4] do
+    Check("C2", n, B_C2_3, 4);
+od;
+
 QUIT;
