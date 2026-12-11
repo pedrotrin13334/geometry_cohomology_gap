@@ -4179,3 +4179,15 @@ branch form of Guba-Sapir.  Its conjugacy growth remains open and may
 be exponential, since it contains `F_2`.  The construction does not
 give a finite presentation, so the finitely presented conjecture is not
 addressed, and the group is non-amenable.
+
+The finite-base case was then computed.  Take `G=1`, so `H=A=Alt(6)` and
+`B_l=Alt(6)` at every level.  The group has exponential word growth by
+the Neumann-Segal bounded-degree theorem.  The level-2 tree has 36
+points.  The ball sizes for R=1 to 8 are 9, 53, 289, 1477, 7087, 32555,
+144637 and 300000 (capped).  The numbers of distinct cycle types are 5,
+11, 17, 28, 48, 73, 105 and 151.  The ball grows exponentially, while
+the cycle-type count grows much more slowly.  This is a positive
+diagnostic for subexponential conjugacy growth in the finite-base case,
+but it is not a proof.  The cycle type is coarse, and the number of
+cycle types can saturate while the class count grows.  The files are
+`bishop_g1_ball_classes.py`, its JSON and TSV, and `bishop_g1_case.md`.

@@ -228,6 +228,9 @@ soon as it is computed.
   separate.
 - `formal_conjugacy_growth_proof.md`: the formal proof attempt, the
   failure of the H-conjugacy lemma at the base case, and the correction.
+- `bishop_g1_case.md`, `bishop_g1_ball_classes.py`, `.json`, `.tsv`:
+  the finite-base `G=1` case, its exponential word growth, and the
+  level-2 ball and cycle-type census.
 - `pingpong_status.md`, `pingpong_sections.py`, `.json`, `.tsv`,
   `pingpong_pair.py`, `.json`, `.tsv`: the free-subgroup question for
   the Bishop-Schesler group, the symbolic multi-spine search, the pair
