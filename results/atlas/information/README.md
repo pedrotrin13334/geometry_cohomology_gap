@@ -17,6 +17,15 @@ The paper drafts live in the separate `computational_paper` repository.
   trade-off, the Pareto frontier, and the fiber tower.
 - `data/CRITIQUE_LEDGER.md`: the five-expert critique ledger with priorities,
   statuses, evidence, and completion criteria.
+- `data/OPERATOR_BRIDGE.md`: the KMS/Bernoulli comparison, the C*-algebraic
+  status of the three axes, and the Miller-Steinberg homology/K-theory.
+- `data/SPECTRAL_ATLAS.md`, `data/SPECTRAL_BRIDGE.md`: the KNS level
+  measures, the Kesten gaps and the Gibbs/Kesten and Fisher/Kesten
+  separations.
+- `data/STRUCTURAL_LEDGER.md`, `data/COMPLEXITY.md`: branch and
+  just-infinite status, and the explicit complexity bounds.
+- `data/STRATIFIED_SAMPLE.md`: the balanced sample with 24 infinite families
+  against 13 automata.
 - `data/CACHE.md`: what is cached, how to rebuild, and how to add a layer.
 
 ## Rebuild the atlas
@@ -40,6 +49,13 @@ select * from v_campaign_index limit 20;
 select * from v_campaign_family;
 select * from v_fiber_tower;
 select * from v_cocycle_histogram;
+select * from kms_comparison;
+select * from operator_invariants;
+select * from groupoid_homology;
+select * from spectral_atlas where name='grigorchuk';
+select * from structural_ledger;
+select * from a_tower_spectrum;
+select * from stratified_sample;
 select * from critique_ledger where status != 'satisfied';
 select * from v_computation_log;
 ```
@@ -81,6 +97,15 @@ select * from v_computation_log;
   section-averaged cocycle histogram and entropy.
 - `scripts/extension_bound_search.g`, `scripts/build_extension_bound.py`: the
   small-group search for the extension-class bound and its correction.
+- `scripts/kms_comparison.py`, `scripts/build_operator_bridge.py`: the
+  KMS/Bernoulli comparison, the C*-algebraic status of the axes, and the
+  Miller-Steinberg homology/K-theory.
+- `scripts/spectral_atlas.py`, `scripts/build_spectral_bridge.py`: the KNS
+  level measures, the Kesten gaps and the spectral separations.
+- `scripts/build_complexity.py`, `scripts/build_structural_ledger.py`,
+  `scripts/build_a_tower_spectra.py`, `scripts/build_stratified_sample.py`:
+  the complexity table, the structural ledger, the A4 to A6 level-2 spectra
+  and the balanced sample.
 - `scripts/build_all.py`: rebuild every table from the cached logs.
 
 ## Status
@@ -89,7 +114,11 @@ The exact identities are proved in Papers A and B. The three-axis hierarchy
 and the cloud-Gibbs domination are empirical or conjectural, as recorded in
 `notes/THEORY_NOTES.md`. The original extension-class bound is false, with
 \(D_{10}\) as the smallest counterexample. The corrected orbit-count bound
-\(k(E)\ge\lceil |K|/|A|\rceil+k(Q)-1\) is proved and checked on 7,897 small
-extensions. The Gibbs coordinate has a canonical color-layer version, and the
-generating-set-dependent Laplacian remains as the fast presentation-level
-proxy.
+\(k(E)\ge\lceil |K|/|A|\rceil+k(Q)-1\) is proved and checked on the
+small-group atlas to order 64. The operator bridge shows that the finite-level
+Gibbs state is not the KMS state, but its diagonal restriction approaches the
+Bernoulli KMS state. The cloud axis is C*-algebraic at finite level, while the
+extension and Gibbs axes are action-theoretic. The Gibbs coordinate has a
+canonical color-layer version, and the generating-set-dependent Laplacian
+remains as the fast presentation-level proxy. The critique ledger is complete:
+all 18 rows are satisfied.

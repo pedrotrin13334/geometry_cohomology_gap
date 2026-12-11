@@ -17,8 +17,9 @@ The programme has two goals.
    growth, extension structure, and spectral geometry.
 
 The five finite constructions of Papers A and B are the measurement devices.
-The theory has three independent axes. Level growth and orbital rank are
-derived observables.
+The theory has three distinct axes. They are not statistically independent:
+on the balanced stratified sample the alpha-q correlation is 0.53. Level
+growth and orbital rank are derived observables.
 
 ## 2. The three axes
 
@@ -455,8 +456,9 @@ The five finite sites are not five independent invariants.
 - The unique information over 100,848 decidable pairs is Gibbs 0.831 bits,
   extension 0.048, orbital 0.012, growth 0.0008, cloud 0.0002.
 
-The independent triple is cloud, extension, Gibbs. Growth and orbital are
-derived observables.
+The distinct triple is cloud, extension, Gibbs. They are separate
+invariants, but the balanced sample shows they are statistically coupled.
+Growth and orbital are derived observables.
 
 ### 6.5 The class-rich hubs
 
@@ -523,18 +525,25 @@ select * from v_computation_log;
 
 ## 8. Open problems
 
-1. Prove or disprove the extension-class bound.
+1. Sharpen the corrected orbit-count bound with the affine orbit count of
+   the section cocycle. The original extension-class bound is false, with
+   \(D_{10}\) as the smallest counterexample.
 2. Prove or disprove \(q_n\le\alpha_n\).
 3. Replace the Gaussian Fisher metric with the intrinsic product Fisher
    metric.
-4. Make the Gibbs coordinate generating-set-independent, using the canonical
-   Fisher-colored orbital complex or an average over generating sets.
+4. Prove the observed convergence of the diagonal restriction of the Gibbs
+   state to the Bernoulli KMS state. The numerical decay is clean but not a
+   theorem.
 5. Compute the extension axis for the A4 to A7 towers and the Mealy automata.
 6. Extend the growing-rank family to larger \(n\) to confirm the power laws.
 7. Compute the Fisher path for more families and with a larger reference
    sample.
 8. Determine whether the fast-branch versus slow-growing distinction is
    stable and whether it predicts class growth.
+9. Turn the level-kernel dictionary \(K_n=\bigcap_{|v|=n}G_v\) into a map on
+   the Miller-Steinberg exact sequence.
+10. Prove that the extension class is invisible to K-theory in general, not
+    only for the \(C_4\) and \(V_4\) example.
 
 ## 9. Status ledger
 
@@ -554,7 +563,16 @@ select * from v_computation_log;
 | Information conservation | conjecture |
 | Growing-rank power laws | empirical fit |
 | Fast-branch versus slow-growing | empirical, small sample |
-| Gibbs coordinate generating-set-independent | open |
+| Gibbs coordinate generating-set-independent | canonical color-layer version, action-level |
+| Grigorchuk diagonal Gibbs versus Bernoulli KMS | computed, levels 1 to 10 |
+| Cloud axis is C*-algebraic | theorem at each finite level |
+| Extension axis is C*-algebraic | false, \(C_4\) versus \(V_4\) |
+| Gibbs axis is C*-algebraic | false, action-theoretic |
+| Grigorchuk groupoid homology and K-theory | computed by Miller-Steinberg |
+| Alternating tower level-2 spectra | A4, A5, A6 computed, A7 boundary |
+| Balanced stratified sample | 24 infinite families against 13 automata |
+| Alpha-iota correlation | not universal, 0.04 balanced, stratum-dependent |
+| Gibbs-alpha correlation | 0.53 balanced, axes not independent |
 
 ## 10. Relation to the papers
 
@@ -618,3 +636,105 @@ remaining gap is the action-level versus group-level scope: the color-layer
 Laplacian is an invariant of the level action, not of the abstract group alone.
 For a self-similar group with a fixed level action, it is canonical.
 
+
+## 12. Operator-algebraic bridge
+
+### 12.1 The KMS and Bernoulli states
+
+Nekrashevych's Cuntz-Pimsner algebra \(\mathcal O_{(G,X)}\) carries the gauge
+dynamics. Laca, Raeburn, Ramagge and Whittaker prove that the critical inverse
+temperature is \(\beta_c=\log|X|\), that there are no KMS states below it, and
+that at and above it the KMS states are controlled by traces on \(C^*(G)\).
+For contracting actions, including the Grigorchuk and Basilica actions, there
+is a unique critical KMS state. Yoshida identifies it with the Bernoulli state
+under a genericity hypothesis that contractivity supplies. For the Grigorchuk
+group the GNS von Neumann algebra is an AFD factor of type \(\mathrm{III}_{1/2}\).
+
+The Laplacian Gibbs state \(\rho_n(\theta)\) is a state on the matrix algebra
+of level \(n\), not a state on \(\mathcal O_{(G,X)}\). The KMS state restricts
+to a probability measure on \(X^n\), so the correct comparison is the position
+diagonal of \(\rho_n(\theta)\).
+
+For the Grigorchuk group the diagonal deviation from the Bernoulli measure
+falls by roughly one half at each level:
+
+| \(n\) | vertices | \(D(p_0\|\mu_n)\) | \(D(p_\theta\|\mu_n)\) | Gibbs bits |
+|---:|---:|---:|---:|---:|
+| 2 | 4 | 0.024566 | 0.011885 | 0.048359 |
+| 4 | 16 | 0.013402 | 0.006481 | 0.054851 |
+| 6 | 64 | 0.003929 | 0.001882 | 0.056236 |
+| 8 | 256 | 0.001021 | 0.000488 | 0.056558 |
+| 10 | 1024 | 0.000258 | 0.000123 | 0.056637 |
+
+Here \(p_0\) is the uniform-weight diagonal, \(p_\theta\) the skew-weight
+diagonal, and \(\mu_n\) the Bernoulli measure at level \(n\). The diagonal
+shadow of the Gibbs state approaches the Bernoulli KMS state.
+
+The last column is the density-matrix relative entropy between the skew and
+uniform Gibbs states. It is the Gibbs component of the strict bits vector. It
+measures a finite-level deformation inside the matrix algebra and does not
+decay. It is not the distance to the KMS state.
+
+### 12.2 Which axes are C*-algebraic
+
+The cloud axis is C*-algebraic at each finite level. For a finite group
+\(C^*(G_n)\cong\bigoplus_\pi M_{d_\pi}(\mathbb C)\), and the centralizer size
+of the class dual to \(\pi\) is \(|G_n|/d_\pi^2\). The centralizer spectrum and
+the class distribution are read from the finite-dimensional algebra.
+
+The extension axis is not C*-algebraic. \(C_4\) and \(V_4\) have the same
+C*-algebra \(C^4\) and identical cloud data, but the extension
+\(1\to C_2\to G\to C_2\to1\) is nonsplit for \(C_4\) and split for \(V_4\).
+The cocycle defect is 2 and 1 respectively.
+
+The Gibbs axis is action-theoretic. It depends on the generating set and the
+level action. Its diagonal limit is the KMS/Bernoulli state, but the heat
+capacity and the Gibbs bits are not invariants of \(C^*(G)\).
+
+The strict bits order is therefore a finite-level action-theoretic order, not
+a C*-algebraic invariant.
+
+### 12.3 Miller-Steinberg homology and the level kernels
+
+Miller and Steinberg prove long exact sequences for the homology of
+Nekrashevych's groupoid and the K-theory of \(\mathcal O_{(G,X)}\). The maps
+are
+
+\[
+\Phi_n=\sum_{x\in T} H_n(\sigma_x)\circ\operatorname{tr}^{G}_{G_x},
+\]
+
+with the analogous formula in K-theory. For the Grigorchuk group \(H_0=0\),
+
+\[
+H_n(\mathscr G)=
+\begin{cases}
+(\mathbb Z/2)^{n/3+1}, & n\equiv0\pmod3,\ n\ge1,\\
+(\mathbb Z/2)^{(n-1)/3}, & n\equiv1\pmod3,\\
+(\mathbb Z/2)^{(n+1)/3}, & n\equiv2\pmod3,
+\end{cases}
+\]
+
+and \(K_0(\mathcal O)\cong K_1(\mathcal O)\cong\mathbb Z\).
+
+The level-kernel dictionary connects this sequence to the extension site. For
+\(v\in X^n\) let \(G_v\) be the setwise stabilizer and
+\(\sigma_v:G_v\to G\), \(g\mapsto g|_v\), the virtual endomorphism. Then
+
+\[
+K_n=\bigcap_{|v|=n}G_v,
+\]
+
+the intersection of the domains of the virtual endomorphisms. For a
+level-transitive action \([G:G_v]=|X|^n\). The Grigorchuk action is
+level-transitive at the computed levels 1 to 6, so the transfer indices are
+\(2^n\). These are the finite-index inclusions used by the Miller-Steinberg
+transfer maps and their iterates.
+
+The extension class is invisible to K-theory. \(C_4\) and \(V_4\) both have
+\(K_0=\mathbb Z^4\), but different extension classes. This is why the
+extension coordinate is combinatorial rather than K-theoretic.
+
+The tables are `kms_comparison`, `operator_invariants`, `groupoid_homology`,
+`level_transitivity` and `cstar_extension_example`. The report is
+`data/OPERATOR_BRIDGE.md`. This satisfies ledger items O3.1, O3.2 and O3.3.

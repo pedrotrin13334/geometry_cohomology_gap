@@ -1,8 +1,8 @@
 SetPackageInfo( rec(
   PackageName := "geometry_cohomology_gap",
   Subtitle := "Centralizer cohomology computations for finite and self-similar groups",
-  Version := "0.1.0",
-  Date := "08/12/2026",
+  Version := "0.2.0",
+  Date := "11/12/2026",
   PackageWWWHome := "https://example.invalid/geometry-cohomology-gap",
   PackageInfoURL := "https://example.invalid/geometry-cohomology-gap/PackageInfo.g",
   README_URL := "https://example.invalid/geometry-cohomology-gap/README.md",
@@ -37,5 +37,5 @@ SetPackageInfo( rec(
     return true;
   end,
   Autoload := false,
-  BannerString := "geometry_cohomology_gap 0.1.0"
+  BannerString := "geometry_cohomology_gap 0.2.0"
 ) );

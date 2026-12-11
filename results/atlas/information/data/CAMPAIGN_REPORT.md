@@ -129,13 +129,15 @@ scale. The campaign stores both `log2_order` and the normalized coordinates.
 
 ## Patterns
 
-1. **The alpha-iota trade-off is moderate.** The correlation is \(-0.50\)
-   over the complete profiles. It is the clearest large-sample relation
-   between the cloud and extension axes, but it is not strong enough to
-   support a pointwise bound.
-2. **The Gibbs axis is weakly coupled.** Its correlations with the other
-   axes are \(-0.06\) with iota and \(0.34\) with alpha. It remains a
-   distinct coordinate, but not an uncorrelated one.
+1. **The alpha-iota trade-off is an automaton effect.** The row-level
+   correlation is \(-0.50\), but the balanced stratified sample gives
+   \(0.04\). Within the automata it is \(-0.82\), within the infinite
+   families it is \(0.48\). The sign depends on the stratum, so there is
+   no universal trade-off.
+2. **The Gibbs axis is not independent.** On the balanced sample the
+   alpha-q correlation is \(0.53\) and the iota-q correlation is
+   \(0.27\). The axes are distinct invariants, but they are statistically
+   coupled.
 3. **The branch groups and the automata occupy different faces of the cube.**
    The automata are cloud-rich and extension-poor. The branch groups are
    cloud-poorer and extension-rich. Their mean indices are almost equal.
@@ -157,9 +159,9 @@ scale. The campaign stores both `log2_order` and the normalized coordinates.
 
 ## Open questions
 
-1. Is the alpha-iota correlation universal, or an artifact of the automata
-   sample? The branch groups are only five families. More branch groups are
-   needed.
+1. The alpha-iota correlation is not universal. The next question is which
+   structural classes carry which sign, and whether the within-infinite
+   positive correlation is stable.
 2. Does the frontier persist with more families and deeper levels?
 3. The extension coordinate is now the outer action defect. The full action
    image is recovered as \((|K_n|/|Z(K_n)|)2^{I_\alpha(n)}\). The remaining

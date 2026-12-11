@@ -49,6 +49,18 @@ if IsBound(_SectionProfileC) then
     if sq.minDistinct <> 2 or sq.minDistinct <> rq.minDistinct then
         Error("SectionProfileC(Q8,C4) failed");
     fi;
+    sh := SectionProfileC(G, N, 0);;
+    if Length(sh.cocycleHistogram) <> Size(G) then
+        Error("SectionProfileC histogram length failed");
+    fi;
+    if Sum(sh.cocycleHistogram)
+       <> sh.sectionsEvaluated * (Size(FactorGroup(G,N)) - 1)^2 then
+        Error("SectionProfileC histogram total failed");
+    fi;
+    if sh.cocycleEntropy < 0.0
+       or sh.cocycleEntropy > Log(1.0*Size(N))/Log(2.0) + 1.0e-9 then
+        Error("SectionProfileC cocycle entropy out of range");
+    fi;
 fi;
 
 if IsBound(_GibbsBarcodeC) then
