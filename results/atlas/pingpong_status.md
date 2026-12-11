@@ -113,9 +113,11 @@ is degenerate.
 
 ## Status
 
-Settled by `free_subgroup_theorem.md`. The Bishop-Schesler group
-contains the Neumann-Segal group of its alternating level groups as a
-subgroup. The degrees are unbounded, so the Neumann-Segal theorem gives
-\(F_2\). The free subgroup does not come from a finite ping-pong pair.
-The finite search records the route and its limits. The
-intermediate-growth outcome is excluded.
+The free subgroup is settled by `free_subgroup_theorem.md`.  The
+Bishop-Schesler group contains the Neumann-Segal group of its
+alternating level groups as a subgroup.  The degrees are unbounded, so
+the Neumann-Segal theorem gives `F_2`.  The free subgroup does not come
+from a finite ping-pong pair.  The finite search records the route and
+its limits.  The intermediate-growth outcome for the word growth is
+excluded.  The subexponential conjugacy growth side is separate and is
+not proved; see `formal_conjugacy_growth_proof.md`.

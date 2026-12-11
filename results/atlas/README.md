@@ -222,18 +222,20 @@ soon as it is computed.
   Bishop-Schesler wreath tower, the decaying class exponent with a
   fixed top degree, the absolute class number growth, and the H-norm
   contraction obstacle.
-- `infinite_side_theorem.md`: the proof that the Bishop-Schesler group
-  with the Grigorchuk base has subexponential conjugacy growth, and the
-  normal-series bound giving class-poor level groups.  This is a
-  finitely generated group with both required properties.
+- `infinite_side_theorem.md`: the H-norm argument for subexponential
+  conjugacy growth and its base-case obstruction.  The bound is not
+  proved.  The normal-series bound giving class-poor level groups is
+  separate.
+- `formal_conjugacy_growth_proof.md`: the formal proof attempt, the
+  failure of the H-conjugacy lemma at the base case, and the correction.
 - `pingpong_status.md`, `pingpong_sections.py`, `.json`, `.tsv`,
   `pingpong_pair.py`, `.json`, `.tsv`: the free-subgroup question for
   the Bishop-Schesler group, the symbolic multi-spine search, the pair
   search, and the open boundary test.
 - `free_subgroup_theorem.md`: the Neumann-Segal subgroup inside the
-  Bishop-Schesler group, the free subgroup on two generators, and
-  exponential word growth.  This closes the residually finite branch
-  form of Guba-Sapir negatively.
+  Bishop-Schesler group and the free subgroup on two generators.  This
+  gives exponential word growth.  The subexponential conjugacy growth
+  side is not proved.
 - `fiber_product_generation_barrier.md`: the graph lemma and the
   theoretical proof that a graph subgroup of a fiber product misses the
   new base kernel, together with the kernel-generator repair.
@@ -1481,10 +1483,10 @@ level-3 balls and the recursive orbit computed earlier are for the
 four-generator diagonal subgroup.  The notes are
 `grigorchuk_fiber_family.md` and `kernel_generator_tower.md`.
 
-### A group with both properties
+### The Bishop-Schesler group: what is proved
 
 The Bishop-Schesler construction with the Grigorchuk base gives a
-finitely generated branch group with both required properties.  The
+finitely generated branch group with class-poor level groups.  The
 level groups are iterated wreath products of alternating groups with
 growing degrees.  The normal series gives
 
@@ -1495,26 +1497,23 @@ a weighted average of the local exponents `log p(d_i)/log|Alt(d_i)|`.
 The weights are dominated by the deepest level, and the local exponents
 tend to zero, so `k(W_n) = |W_n|^{o(1)}`.
 
-The conjugacy growth is subexponential by the H-norm recursion.  The
-H-norm halves at each level, so only `log R` levels recurse.  The
-sections at each level are quotients of the Grigorchuk group, and the
-number of possibilities is controlled by its word growth.  The bound is
+The free subgroup proof gives exponential word growth.  The alternating
+level groups contain the Neumann-Segal group, and the Neumann-Segal
+theorem gives `F_2` because the degrees are unbounded.  See
+`free_subgroup_theorem.md`.
 
-    exp(O(R^alpha log R)),   alpha = log 2 / log lambda < 1,
+The subexponential conjugacy growth bound is not proved.  The H-norm
+recursion fails at the base case: the rooted alternating factors mix
+the `A`-part of `H = G x A`, so the H-norm 1 classes are not controlled
+by the base growth.  The formal proof attempt and the obstruction are
+in `formal_conjugacy_growth_proof.md`.  The group is not yet a
+counterexample to the residually finite branch form of Guba-Sapir.  Its
+conjugacy growth remains open and may be exponential, since it contains
+`F_2`.
 
-which is subexponential.  The proof is in `infinite_side_theorem.md`.
-
-### The Guba-Sapir variant
-
-The group is a counterexample to the residually finite branch form of
-Guba-Sapir.  The alternating level groups contain the Neumann-Segal
-group as a subgroup.  The degrees are unbounded, so the Neumann-Segal
-theorem gives a free subgroup on two generators.  Hence the word growth
-is exponential.  With the subexponential conjugacy growth bound, the
-group has exponential word growth and subexponential conjugacy growth.
-The proof is in `free_subgroup_theorem.md`.  The construction does not
-give a finite presentation, so the finitely presented conjecture is not
-addressed.  It contains a free subgroup, so it is non-amenable.
+The construction does not give a finite presentation, so the finitely
+presented Guba-Sapir conjecture is not addressed.  The group is
+non-amenable.
 
 ### The A5-iterated tower
 

@@ -48,20 +48,20 @@ alternating degrees contains a free subgroup on two generators.  Hence
 A group containing `F_2` has exponential word growth.  This proves the
 theorem.
 
-## Corollary
+## What is proved and what is not
 
-The group `Gamma` is a finitely generated residually finite branch
-group with exponential word growth and, by `infinite_side_theorem.md`,
-subexponential conjugacy growth.  It is a counterexample to the
-residually finite branch form of the Guba-Sapir conjecture:
+The group has exponential word growth.  This is proved.
 
-> Every finitely generated residually finite branch group of
-> exponential word growth has exponential conjugacy growth.
+The subexponential conjugacy growth bound is not proved.  The H-norm
+recursion fails at the base case, because the rooted alternating
+factors mix the `A`-part of `H = G x A`.  The failure is recorded in
+`formal_conjugacy_growth_proof.md`.  Therefore the group is not yet a
+counterexample to the residually finite branch form of Guba-Sapir.  Its
+conjugacy growth remains open and may be exponential, since it contains
+`F_2`.
 
-The corollary does not touch the finitely presented Guba-Sapir
-conjecture, because the construction is recursive and does not give a
-finite presentation.  It also does not address the amenable version,
-because `F_2` makes the group non-amenable.
+The construction does not give a finite presentation, so the finitely
+presented conjecture is not addressed.  The group is non-amenable.
 
 ## What this replaces
 

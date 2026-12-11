@@ -114,11 +114,13 @@ are the full fiber products, and its class exponent decays.  The
 quotient criterion holds.  The conjugacy depth lemma is open for the
 fiber tower.
 
-For the Bishop-Schesler group the depth lemma is not needed.  The
-H-norm contraction and the subexponential growth of the base give a
-direct conjugacy growth bound.  The proof is in
-`infinite_side_theorem.md`, and with the Grigorchuk base it gives a
-finitely generated group with both required properties.
+For the Bishop-Schesler group the depth lemma was not needed in the
+original H-norm argument.  The H-norm contraction and the base growth
+gave a direct conjugacy growth bound.  A later formal check shows that
+the base case fails: the rooted alternating factors mix the `A`-part.
+The subexponential conjugacy growth bound is not proved.  The free
+subgroup gives exponential word growth.  The details are in
+`formal_conjugacy_growth_proof.md` and `free_subgroup_theorem.md`.
 
 ## The level-3 ball census
 

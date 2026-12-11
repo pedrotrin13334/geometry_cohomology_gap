@@ -4127,7 +4127,10 @@ groups satisfy k(W_n) <= prod_i p(d_i)^{N_i}, and the weighted average
 of the local exponents tends to zero because the deepest weight
 dominates and d_i tends to infinity.  Hence k(W_n) = |W_n|^{o(1)}.
 The Bishop-Schesler group with the Grigorchuk base is a finitely
-generated branch group with both required properties.
+generated branch group with both required properties.  (This claim was
+later corrected: the H-norm base case fails, and the subexponential
+conjugacy growth bound is not proved.  See the formal proof attempt
+below.)
 
 The Guba-Sapir target was then analyzed.  The construction is not
 pro-p and not finitely presented, so it does not address
@@ -4161,10 +4164,18 @@ conjugate them to all vertices, so the iterated wreath product
 `W_l = B_0 wr ... wr B_l` is a subgroup for every `l`.  The degrees
 `|X_l| = |Q_l| + 5` are unbounded because the Grigorchuk quotients
 grow.  The Neumann-Segal theorem (arXiv:1510.08830, Section 6) then
-gives `F_2`.  Hence the word growth is exponential.  With the H-norm
-and base-growth recursion, the group has exponential word growth and
-subexponential conjugacy growth.  It is a counterexample to the
-residually finite branch form of Guba-Sapir.  The construction does not
+gives `F_2`.  Hence the word growth is exponential.  The free subgroup
+proof is in `free_subgroup_theorem.md`.
+
+The subexponential conjugacy growth bound was then checked formally.
+The attempt is in `formal_conjugacy_growth_proof.md`.  The base case
+fails.  The H-norm 1 elements are `b_1 h b_2` with `b_i` in the rooted
+alternating group `B_l`.  The `B_l` action mixes the `A`-part of
+`H = G x A`, so the `Gamma_l`-classes of these elements are not
+controlled by H-classes.  The base count `F_l(1,R) <= v_G(R)|A|` is
+false.  The H-norm recursion does not prove subexponential conjugacy
+growth.  The group is not yet a counterexample to the residually finite
+branch form of Guba-Sapir.  Its conjugacy growth remains open and may
+be exponential, since it contains `F_2`.  The construction does not
 give a finite presentation, so the finitely presented conjecture is not
-addressed, and the group is non-amenable because it contains `F_2`.
-The proof is in `free_subgroup_theorem.md`.
+addressed, and the group is non-amenable.

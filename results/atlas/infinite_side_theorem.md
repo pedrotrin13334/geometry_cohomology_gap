@@ -1,10 +1,17 @@
 # The infinite side for the Bishop-Schesler group
 
-This note records a proof that the Bishop-Schesler branch group with a
-base of subexponential growth has subexponential conjugacy growth.  The
-proof bypasses the conjugacy depth lemma.  The H-norm contraction makes
-the recursion only logarithmically deep, and the sections at each level
-are quotients of the base group.
+## Correction
+
+The proof below is not complete.  A formal check of the H-norm
+recursion shows that the base case fails.  The H-norm 1 elements are
+`b_1 h b_2` with `b_i` in the rooted alternating group `B_l`.  The
+`B_l` action mixes the `A`-part of `h`, so the `Gamma_l`-classes of
+these elements are not controlled by H-classes.  The base count
+`F_l(1,R) <= v_G(R)|A|` is false.  The subexponential conjugacy growth
+bound is not proved.  The free subgroup proof is independent and
+stands.  See `formal_conjugacy_growth_proof.md`.
+
+This note records the original argument and the point where it fails.
 
 ## Theorem
 
@@ -129,10 +136,12 @@ the conjugacy growth of `Gamma` is subexponential.
 
 ## Conclusion
 
-The Bishop-Schesler group with the Grigorchuk base is a finitely
-generated branch group whose level groups are class-poor and whose
-conjugacy growth is subexponential.  This is a group with both required
-properties.
+The argument above is conditional on Lemma A, and Lemma A fails at the
+base case.  The subexponential conjugacy growth bound is not proved.
+The free subgroup proof is independent.  The group has exponential word
+growth.  Its conjugacy growth remains open and may be exponential,
+since it contains `F_2`.  The group is not yet a counterexample to the
+residually finite branch form of Guba-Sapir.
 
 The proof does not use the fiber tower.  The fiber tower remains a
 second construction with the quotient side and finite generation.  The
@@ -144,11 +153,10 @@ needed for this route.
 The Neumann-Segal subgroup of the alternating level groups gives a free
 subgroup on two generators.  The proof is in
 `free_subgroup_theorem.md`.  Hence the word growth of `Gamma` is
-exponential.  With the subexponential conjugacy growth bound above,
-`Gamma` is a finitely generated residually finite branch group with
-exponential word growth and subexponential conjugacy growth.  It is a
-counterexample to the residually finite branch form of Guba-Sapir.
+exponential.
 
-The construction does not give a finite presentation, so the finitely
-presented conjecture is not addressed.  It contains `F_2`, so it is
-non-amenable and does not address the amenable version.
+The subexponential conjugacy growth bound above is not proved, so the
+group is not yet a counterexample to the residually finite branch form
+of Guba-Sapir.  The construction does not give a finite presentation,
+so the finitely presented conjecture is not addressed.  It contains
+`F_2`, so it is non-amenable and does not address the amenable version.
