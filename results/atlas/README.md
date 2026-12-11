@@ -126,6 +126,13 @@ soon as it is computed.
 - `fixed_alphabet_barrier.md`: the composition-factor theorem that
   bounds the alternating degree of a level group by the alphabet size,
   the growing-root construction that escapes it, and the open problem.
+- `growing_root_family.py`, `growing_root_family.json`,
+  `growing_root_family.tsv`: the level degrees `m_d = k_{d-1}`, with
+  exact levels 1 to 4 and the saddle-point asymptotics.
+- `growing_root_automata.g`, `growing_root_automata_analyze.py`,
+  `growing_root_automata.json`, `growing_root_automata.tsv`,
+  `run_growing_root.sh`: the level-2 and level-3 automata
+  verification.
 - `simple_wreath_census.py`, `profiles_census/`,
   `simple_wreath_census.json`: the 18-top, 180-pair census of
   class-poor simple-group wreath products.
@@ -1107,6 +1114,40 @@ homogeneous tree with root degree `n` and a fixed binary group `A`
 below, the level-2 quotient is `A wr S_n`, with `k = p_{c_A}(n)` and
 `alpha = O(1/(sqrt(n) log n))` tending to zero.  The full proof, the
 growing-root construction and the open problem are in
+`fixed_alphabet_barrier.md`.
+
+### The growing-root family
+
+The self-referential choice `m_1 = 2` and `m_d = k_{d-1}` gives a
+spherically homogeneous tree whose level groups
+
+    W_d = W_{d-1} wr S_{m_d}
+
+have
+
+    k_d = p_{k_{d-1}}(m_d),
+    |W_d| = |W_{d-1}|^{m_d} m_d!.
+
+The exact levels 1 to 4 are 2, 5, 506 and `p_506(506)` (367 digits).
+The saddle point of the coloured partition generating function gives
+`log p_c(c) = kappa c + o(c)` with `kappa = 1.6776014`, and
+
+    alpha_d ~ kappa/(log|W_{d-1}| + log k_{d-1} - 1) -> 0.
+
+The computed sequence is 1, 0.773976, 0.410053, 0.0817292,
+1.50113e-4, 10^-370.56, 10^{-10^366.60}.  The exact level-4 value and
+the saddle data are saved in `growing_root_family.json`.  The next
+exact value `p_{k_4}(k_4)` is beyond exact enumeration, so the higher
+levels use the saved asymptotic instead.  The computation takes 0.08
+seconds and 11 MB.
+
+The level-2 and level-3 quotients are realised by explicit
+level-dependent automata: the root `n`-cycle, the root transposition,
+and the local lift of the block group into the first block.  The GAP
+verification with `C2`, `A4` and `A5` passes every order check
+`|B|^n n!`, and all five class numbers that are cheap to compute match
+`p_{c_B}(n)`.  The verification takes about 1.2 seconds and 143 MB.
+The pipeline is `run_growing_root.sh`, and the proof and tables are in
 `fixed_alphabet_barrier.md`.
 
 ### The A5-iterated tower

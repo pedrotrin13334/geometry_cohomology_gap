@@ -1,0 +1,40 @@
+#I  autpgrp package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  alnuth package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  crisp package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  ctbllib package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  factint package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  irredsol package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  laguna package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  packagemanager package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  polenta package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  resclasses package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  sophus package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  tomlib package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+ROOT	C2	2	3	48	48	true
+CLASSES	C2	2	3	10
+ROOT	C2	2	4	384	384	true
+CLASSES	C2	2	4	20
+ROOT	C2	2	5	3840	3840	true
+CLASSES	C2	2	5	36
+ROOT	A4	2	3	10368	10368	true
+CLASSES	A4	2	3	40
+ROOT	A4	2	4	497664	497664	true
+ROOT	A5	2	3	1296000	1296000	true
+ROOT	C2	3	3	3072	3072	true
+CLASSES	C2	3	3	65
+ROOT	C2	3	4	98304	98304	true
+ROOT	A4	3	3	92442129447518208	92442129447518208	true
+ROOT	A5	3	3	609359740010496000000000000000000	
+609359740010496000000000000000000	true

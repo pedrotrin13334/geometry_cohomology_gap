@@ -1,0 +1,11 @@
+saddle t0 = 1.0749844198335925
+kappa = 1.6776013556246565
+exact ln p_506(506)/506 = 1.668845721295778
+1 2 digits 1 alpha 1
+2 2 digits 1 alpha 0.773976
+3 5 digits 3 alpha 0.410053
+4 506 digits 367 alpha 0.0817292
+5 k4 alpha 0.000150113
+6 k5 alpha 10^-370.56
+7 k6 alpha 10^{-10^366.60}
+wrote /home/pedro/Documents/code/geometry_cohomology_gap/results/atlas/growing_root_family.json and /home/pedro/Documents/code/geometry_cohomology_gap/results/atlas/growing_root_family.tsv

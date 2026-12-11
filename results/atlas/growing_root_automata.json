@@ -1,0 +1,134 @@
+{
+ "generated": "2026-12-11T01:19:45.881086+00:00",
+ "source": "growing_root_automata",
+ "description": "level-2 and level-3 quotients of the growing-root construction, root degree n and block group B",
+ "wall_s": 1.14,
+ "maxrss_kb": 142720,
+ "results": [
+  {
+   "label": "C2",
+   "level": 2,
+   "n": 3,
+   "order": 48,
+   "expected": 48,
+   "order_ok": true,
+   "block_classes": 2,
+   "predicted_classes": 10,
+   "classes": 10,
+   "classes_ok": true
+  },
+  {
+   "label": "C2",
+   "level": 2,
+   "n": 4,
+   "order": 384,
+   "expected": 384,
+   "order_ok": true,
+   "block_classes": 2,
+   "predicted_classes": 20,
+   "classes": 20,
+   "classes_ok": true
+  },
+  {
+   "label": "C2",
+   "level": 2,
+   "n": 5,
+   "order": 3840,
+   "expected": 3840,
+   "order_ok": true,
+   "block_classes": 2,
+   "predicted_classes": 36,
+   "classes": 36,
+   "classes_ok": true
+  },
+  {
+   "label": "A4",
+   "level": 2,
+   "n": 3,
+   "order": 10368,
+   "expected": 10368,
+   "order_ok": true,
+   "block_classes": 4,
+   "predicted_classes": 40,
+   "classes": 40,
+   "classes_ok": true
+  },
+  {
+   "label": "A4",
+   "level": 2,
+   "n": 4,
+   "order": 497664,
+   "expected": 497664,
+   "order_ok": true,
+   "block_classes": 4,
+   "predicted_classes": 105,
+   "classes": null,
+   "classes_ok": null
+  },
+  {
+   "label": "A5",
+   "level": 2,
+   "n": 3,
+   "order": 1296000,
+   "expected": 1296000,
+   "order_ok": true,
+   "block_classes": 5,
+   "predicted_classes": 65,
+   "classes": null,
+   "classes_ok": null
+  },
+  {
+   "label": "C2",
+   "level": 3,
+   "n": 3,
+   "order": 3072,
+   "expected": 3072,
+   "order_ok": true,
+   "block_classes": 5,
+   "predicted_classes": 65,
+   "classes": 65,
+   "classes_ok": true
+  },
+  {
+   "label": "C2",
+   "level": 3,
+   "n": 4,
+   "order": 98304,
+   "expected": 98304,
+   "order_ok": true,
+   "block_classes": 5,
+   "predicted_classes": 190,
+   "classes": null,
+   "classes_ok": null
+  },
+  {
+   "label": "A4",
+   "level": 3,
+   "n": 3,
+   "order": 92442129447518208,
+   "expected": 92442129447518208,
+   "order_ok": true,
+   "block_classes": 78,
+   "predicted_classes": 88322,
+   "classes": null,
+   "classes_ok": null
+  },
+  {
+   "label": "A5",
+   "level": 3,
+   "n": 3,
+   "order": 609359740010496000000000000000000,
+   "expected": 609359740010496000000000000000000,
+   "order_ok": true,
+   "block_classes": 337,
+   "predicted_classes": 6549595,
+   "classes": null,
+   "classes_ok": null
+  }
+ ],
+ "notes": [
+  "the group is <sigma, tau, e1(B)> on n blocks of degree d",
+  "expected order |B|^n n!",
+  "expected class number p_{c_B}(n)"
+ ]
+}

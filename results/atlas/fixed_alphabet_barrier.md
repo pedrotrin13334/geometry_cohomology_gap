@@ -146,6 +146,88 @@ existing profile engine, using the partition and Burnside formula for
 the top `S_{m_d}`.  That is the next computational target and a
 genuine growing-rank family rather than a finite sequence.
 
+## The family at the first levels
+
+Choose the level degrees by self-reference:
+
+    m_1 = 2,    m_d = k_{d-1},
+
+with `W_0` trivial and `W_d = W_{d-1} wr S_{m_d}`.  Then
+
+    k_d = p_{k_{d-1}}(m_d),
+    |W_d| = |W_{d-1}|^{m_d} m_d!,
+
+and `alpha_d = log k_d / log|W_d|`.  The exact levels 1 to 4 give
+
+| d | m_d | k_d | alpha_d |
+|---|---|---|---|
+| 1 | 2 | 2 | 1 |
+| 2 | 2 | 5 | 0.773976 |
+| 3 | 5 | 506 | 0.410053 |
+| 4 | 506 | p_506(506), 367 digits | 0.0817292 |
+| 5 | k_4 | p_{k_4}(k_4) | 1.50113e-4 |
+| 6 | k_5 | p_{k_5}(k_5) | 10^-370.56 |
+| 7 | k_6 | p_{k_6}(k_6) | 10^{-10^366.60} |
+
+The saddle point of `prod_l (1-x^l)^(-c)` at `n=c` solves
+`sum_l l/(e^(lt)-1) = 1` at `t = 1.0749844` and gives
+
+    log p_c(c) = kappa c + o(c),    kappa = 1.6776014.
+
+The exact ratio at `c = 506` is `log p_506(506)/506 = 1.6688457`,
+already close.  The decay comes from
+
+    alpha_d ~ kappa / (log|W_{d-1}| + log k_{d-1} - 1) -> 0.
+
+The exact level-4 value `k_4 = p_506(506)` is saved in
+`growing_root_family.json` together with `kappa` and the table.  The
+next exact value `p_{k_4}(k_4)` is far beyond exact enumeration, so
+levels 5 to 7 use the saved saddle-point asymptotic instead.  The
+computation takes 0.08 seconds and 11 MB.
+The files are `growing_root_family.py`, `growing_root_family.json`,
+`growing_root_family.tsv` and `run_growing_root.sh`.
+
+## The level-dependent automata
+
+The construction is realised at levels 2 and 3 by explicit
+permutations.  The tree has root degree `n` and block degree `d`.  On
+the `n` root blocks the generators are
+
+* `sigma`, the `n`-cycle of the blocks,
+* `tau`, the transposition of blocks 1 and 2,
+* `e1(g)`, the local lift of `g` into block 1, fixing the other blocks.
+
+At level 2 the block group is a finite group `A` acting on `d`
+points, and `<sigma, tau, e1(A)>` is `A wr S_n`.  At level 3 the block
+group is the level-2 tower `A wr A`, acting on `d^2` points, and the
+generated group is `(A wr A) wr S_n`.  The order check is `|B|^n n!`.
+
+The GAP verification, with `A = C2, A4, A5`, gives
+
+| level | block | n | order | order check | GAP classes | predicted |
+|---|---|---|---|---|---|---|
+| 2 | C2 | 3 | 48 | pass | 10 | 10 |
+| 2 | C2 | 4 | 384 | pass | 20 | 20 |
+| 2 | C2 | 5 | 3840 | pass | 36 | 36 |
+| 2 | A4 | 3 | 10,368 | pass | 40 | 40 |
+| 2 | A4 | 4 | 497,664 | pass |  | 105 |
+| 2 | A5 | 3 | 1,296,000 | pass |  | 65 |
+| 3 | C2 wr C2 | 3 | 3,072 | pass | 65 | 65 |
+| 3 | C2 wr C2 | 4 | 98,304 | pass |  | 190 |
+| 3 | A4 wr A4 | 3 | 92,442,129,447,518,208 | pass |  | 88,322 |
+| 3 | A5 wr A5 | 3 | 6.0936e32 | pass |  | 6,549,595 |
+
+The predicted class number is `p_{c_B}(n)`, with `c_B` the class number
+of the block group: `c_C2 = 2`, `c_A4 = 4`, `c_A5 = 5`,
+`c_{C2 wr C2} = 5`, `c_{A4 wr A4} = 78` and `c_{A5 wr A5} = 337`.  The
+five GAP class numbers that are cheap to compute all match.  The
+remaining class numbers would need the full class profile of the
+order `9.2e16` and `6.1e32` groups, so they are predicted from the
+Burnside formula rather than enumerated.  The verification takes about
+1.2 seconds and 143 MB.  The files are `growing_root_automata.g`,
+`growing_root_automata_analyze.py`, `growing_root_automata.json` and
+`growing_root_automata.tsv`, with the raw log and the timing log.
+
 ## Consequence for the paper
 
 The theorem converts the computational negative into a clean

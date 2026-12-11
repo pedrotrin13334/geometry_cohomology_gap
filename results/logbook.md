@@ -3592,3 +3592,29 @@ over `S_n`.  A single-group version uses level degrees `m_d` tending
 to infinity.  This is the growing-root family, a family of automata
 with `n` root letters and a fixed binary automaton below.  It is the
 only place the growing-rank mechanism can live.
+
+The growing-root family was then computed.  The choice `m_1 = 2` and
+`m_d = k_{d-1}` gives `W_d = W_{d-1} wr S_{m_d}`, with
+`k_d = p_{k_{d-1}}(m_d)` and `|W_d| = |W_{d-1}|^{m_d} m_d!`.  The
+exact levels 1 to 4 are 2, 5, 506 and `p_506(506)`, the last with 367
+digits.  The saddle point of the coloured partition generating
+function gives `log p_c(c) = kappa c + o(c)` with `kappa = 1.6776014`,
+and the exact ratio at `c = 506` is 1.6688457.  The alpha sequence is
+1, 0.773976, 0.410053, 0.0817292, 1.50113e-4, 10^-370.56 and
+10^{-10^366.60}, so alpha tends to zero.  The exact level-4 value and
+the saddle data are saved in `growing_root_family.json`.  The next
+exact value `p_{k_4}(k_4)` is beyond exact enumeration, so the higher
+levels use the saved asymptotic instead.  The computation takes 0.08
+seconds and 11 MB.
+
+The level-2 and level-3 quotients were then realized by explicit
+level-dependent automata: the root `n`-cycle, the root transposition,
+and the local lift of the block group into the first block.  With
+`A = C2, A4` and `A5` the GAP check passes every order test `|B|^n
+n!`, and the five class numbers that are cheap to compute match
+`p_{c_B}(n)`: C2 at `n = 3, 4, 5` gives 10, 20 and 36, A4 at `n = 3`
+gives 40, and `(C2 wr C2) wr S_3` gives 65.  The predicted values for
+the larger groups are 105, 65, 190, 88,322 and 6,549,595.  The
+verification takes about 1.2 seconds and 143 MB.  The pipeline is
+`run_growing_root.sh`.  The family tables and the automata check are
+in `growing_root_family.json` and `growing_root_automata.json`.
