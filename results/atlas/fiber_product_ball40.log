@@ -1,0 +1,9 @@
+n 5 free 21 distinct 21
+n 10 free 107 distinct 107
+n 15 free 458 distinct 458
+n 20 free 1890 distinct 1890
+n 25 free 7732 distinct 7732
+n 30 free 31565 distinct 31565
+n 35 free 128794 distinct 128794
+n 40 free 525449 distinct 525449
+final free 525449 distinct 525449 wall 32.34 s

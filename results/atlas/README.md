@@ -185,10 +185,24 @@ soon as it is computed.
   50.
 - `fiber_product_family.md`, `fiber_product_check.g`,
   `fiber_product_orbit.py`, `fiber_product_orbit.json`,
-  `fiber_product_orbit.tsv`: the `A_5`-fibered
-  growing-alternating-base family, with bounded lamplighter,
-  decreasing class bound, the two-generation check at level 3, and the
-  orbit growth to six stages.
+  `fiber_product_orbit.tsv`, `fiber_product_ball.py`,
+  `fiber_product_ball.json`, `fiber_product_ball.tsv`: the
+  `A_5`-fibered growing-alternating-base family, with bounded
+  lamplighter, decreasing class bound, the two-generation check at
+  level 3, the orbit growth to six stages, and the direct ball bound
+  to length 40.
+- `contracting_top_family.md`, `contracting_top_class.py`,
+  `contracting_top_orbit.py`, `contracting_top_ball.py`,
+  `contracting_split_ball.py`: the contracting alternating-top family,
+  the class exponent for linear and fast degrees, the orbit growth
+  with large degrees, and the direct word balls against `C_3 * Z` and
+  `F_2`.
+- `grigorchuk_fiber_family.md`, `grigorchuk_fiber_class.py`,
+  `grigorchuk_fiber_recursive_class.py`, `grigorchuk_fiber_check.g`,
+  `grigorchuk_fiber_ball.py`, `grigorchuk_fiber_level3_orbit.py`: the
+  Grigorchuk-fibered alternating family, the non-nested pure-Gamma
+  sequence, the corrected recursive class exponent, the level-2
+  two-generation check and word ball, and the level-3 product orbit.
 - `simple_wreath_census.py`, `profiles_census/`,
   `simple_wreath_census.json`: the 18-top, 180-pair census of
   class-poor simple-group wreath products.
@@ -1384,9 +1398,47 @@ kernel is only `A_{m_d}^5`, so the finite lamplighter is bounded by
 0.203520, 0.199571, 0.191944, 0.184738 for `m_d = d + 4`), and the
 level-3 fiber product is two-generated with the exact order
 `|G_2||G_3|/60`.  The zero-vertex orbit saturates at 7,875, 86,625 and
-1,126,125 vertices for four, five and six stages, and the saturation
-rate decreases (0.498, 0.455, 0.422), which is the behavior expected
-for subexponential growth.  The note is `fiber_product_family.md`.
+1,126,125 vertices for four, five and six stages, but the level-3
+fiber product separates the entire free-product ball to length 40
+(525,449 distinct elements).  The direct bound is exponential, so the
+word-growth route does not support the family.  The note is
+`fiber_product_family.md`.
+
+The contraction lesson points to the contracting alternating-top
+family: `G_1 = A_5` and `G_d = G_{d-1} wr A_{m_d}`, with
+`x_t = (x_{t-1}, 1, ..., 1) alpha_t` and
+`y_t = (1, y_{t-1}, 1, ..., 1) beta_t`.  The sections are the previous
+generators, so words split among the branches.  With `m_d = d + 4` the
+class exponent stalls at 0.1671.  With `m_d = k_{d-1}` it drops to
+0.0570701 at d=3, 1.6022e-4 at d=4 and 4.737e-250 at d=5.  The orbit
+with degrees 5, 11, 101, 1001 is 145,561 at R=60, rate 0.198, against
+0.422 for the fiber product and 0.363 for the growing base.  This is
+the strongest orbit contraction signal so far, but the direct
+`C_3 * Z` ball at level 2 is nearly free: 501,605 distinct permutations
+against a free ball of 531,097 at length 15.  The split-section
+variant `x = (x_1, y_1, 1, ...)`, `y = (y_1, x_1, 1, ...)` was also
+tested: at level 2 the ball at N=12 is 1,046,327 against a free-group
+ball of 1,062,881, a deficit of 1.6 percent.  The contraction still
+does not show in the word metric.  The note is
+`contracting_top_family.md`.
+
+Another contracting source is the Grigorchuk group.  The first version
+with the pure Grigorchuk level group `Gamma_{d-1}` in the top is not
+nested, because the projection kills the new alternating base and
+lands in `Gamma_{d-2}`.  The recursive tower is
+
+    G_1 = D_8,   G_d = G_{d-1} x_{C_2} (A_{m_d} wr C_2).
+
+The kernel is only `A_{m_d}^2`, so the lamplighter is bounded by
+`C_2 wr C_2`.  With `m_d = |G_{d-1}|` the class exponent is 0.773976,
+0.324092, 2.15185e-6, and `exp(-6.796e10)`.  The level-2 group
+`D_8 x_{C_2} (A_5 wr C_2)` is two-generated with order 28,800.  Its
+word ball matches the free group only to N=3 and saturates at 28,800 by
+N=14, while the free ball at N=14 is 9,563,937.  The level-2 ball is
+far from free, unlike the earlier families.  A first level-3 product
+orbit is 20 of 400 points, saturating at R=4, but the product action is
+not the fibered tree action.  The recursive fibered tree action is the
+next implementation.  The note is `grigorchuk_fiber_family.md`.
 
 ### The A5-iterated tower
 

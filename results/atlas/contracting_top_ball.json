@@ -1,0 +1,87 @@
+{
+ "generated": "2026-12-11T03:39:25.999300+00:00",
+ "source": "contracting_top_ball",
+ "N": 15,
+ "free_ball": 531097,
+ "distinct_perms": 501605,
+ "states": 504526,
+ "rows": [
+  {
+   "length": 1,
+   "free_ball": 4,
+   "states": 3
+  },
+  {
+   "length": 2,
+   "free_ball": 11,
+   "states": 10
+  },
+  {
+   "length": 3,
+   "free_ball": 27,
+   "states": 26
+  },
+  {
+   "length": 4,
+   "free_ball": 63,
+   "states": 62
+  },
+  {
+   "length": 5,
+   "free_ball": 145,
+   "states": 144
+  },
+  {
+   "length": 6,
+   "free_ball": 331,
+   "states": 330
+  },
+  {
+   "length": 7,
+   "free_ball": 753,
+   "states": 752
+  },
+  {
+   "length": 8,
+   "free_ball": 1711,
+   "states": 1708
+  },
+  {
+   "length": 9,
+   "free_ball": 3885,
+   "states": 3866
+  },
+  {
+   "length": 10,
+   "free_ball": 8819,
+   "states": 8731
+  },
+  {
+   "length": 11,
+   "free_ball": 20017,
+   "states": 19691
+  },
+  {
+   "length": 12,
+   "free_ball": 45431,
+   "states": 44347
+  },
+  {
+   "length": 13,
+   "free_ball": 103109,
+   "states": 99778
+  },
+  {
+   "length": 14,
+   "free_ball": 234011,
+   "states": 224393
+  },
+  {
+   "length": 15,
+   "free_ball": 531097,
+   "states": 504526
+  }
+ ],
+ "wall_s": 2.8447048664093018,
+ "note": "level-2 group G_2=A5 wr A7 against the free model C_3*Z"
+}

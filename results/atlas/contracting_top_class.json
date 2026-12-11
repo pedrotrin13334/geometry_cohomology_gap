@@ -1,0 +1,72 @@
+{
+ "generated": "2026-12-11T03:37:25.510309+00:00",
+ "source": "contracting_top_class",
+ "construction": "G_1=A5, G_d=G_{d-1} wr A_{m_d}",
+ "kappa": 1.6776013556246565,
+ "linear": [
+  {
+   "d": 1,
+   "m": 5,
+   "alpha": 0.3930880481540662
+  },
+  {
+   "d": 2,
+   "m": 6,
+   "alpha": 0.2178274365104408
+  },
+  {
+   "d": 3,
+   "m": 7,
+   "alpha": 0.17467300016446038
+  },
+  {
+   "d": 4,
+   "m": 8,
+   "alpha": 0.16812438080178072
+  },
+  {
+   "d": 5,
+   "m": 9,
+   "alpha": 0.1672410768323855
+  },
+  {
+   "d": 6,
+   "m": 10,
+   "alpha": 0.16713603848599945
+  }
+ ],
+ "fast": [
+  {
+   "d": 1,
+   "m": 5,
+   "alpha": 0.3930880481540662,
+   "approx": false
+  },
+  {
+   "d": 2,
+   "m": 5,
+   "alpha": 0.23691553238473495,
+   "approx": false
+  },
+  {
+   "d": 3,
+   "m": 337.0,
+   "alpha": 0.05707009088035175,
+   "approx": true
+  },
+  {
+   "d": 4,
+   "m": 3.3814650487776647e+245,
+   "alpha": 0.00016021986217181652,
+   "approx": true
+  },
+  {
+   "d": 5,
+   "m": null,
+   "m_log": 5.672750349826806e+245,
+   "alpha": 4.7374198333866876e-250,
+   "approx": true
+  }
+ ],
+ "note": "linear m_d uses exact census profiles; fast m_d=k_{d-1} uses the saddle point and is asymptotic"
+}

@@ -1,0 +1,13 @@
+R 5 ball 108 ratio 1.7705
+R 10 ball 885 ratio 1.4025
+R 15 ball 3745 ratio 1.2963
+R 20 ball 11262 ratio 1.2169
+R 25 ball 26423 ratio 1.1709
+R 30 ball 53484 ratio 1.1415
+R 35 ball 98625 ratio 1.1215
+R 40 ball 164229 ratio 1.0973
+R 45 ball 242214 ratio 1.0701
+R 50 ball 318568 ratio 1.0483
+R 55 ball 385881 ratio 1.034
+R 60 ball 445894 ratio 1.0268
+wrote /home/pedro/Documents/code/geometry_cohomology_gap/results/atlas/contracting_top_orbit.json wall 0.86 s

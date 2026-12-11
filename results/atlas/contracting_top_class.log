@@ -1,0 +1,13 @@
+linear
+d=1 m=5 alpha=0.393088048
+d=2 m=6 alpha=0.217827437
+d=3 m=7 alpha=0.174673000
+d=4 m=8 alpha=0.168124381
+d=5 m=9 alpha=0.167241077
+d=6 m=10 alpha=0.167136038
+fast
+d=1 m=5 alpha=0.393088
+d=2 m=5 alpha=0.236916
+d=3 m=337 alpha=0.0570701
+d=4 m=3.38147e+245 alpha=0.00016022
+d=5 m=exp(log k4) alpha=4.73742e-250

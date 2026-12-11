@@ -1,0 +1,159 @@
+{
+ "generated": "2026-12-11T03:32:52.756262+00:00",
+ "source": "fiber_product_ball",
+ "Rmax": 30,
+ "rows": [
+  {
+   "length": 1,
+   "free_ball": 2,
+   "distinct": 2
+  },
+  {
+   "length": 2,
+   "free_ball": 5,
+   "distinct": 5
+  },
+  {
+   "length": 3,
+   "free_ball": 9,
+   "distinct": 9
+  },
+  {
+   "length": 4,
+   "free_ball": 14,
+   "distinct": 14
+  },
+  {
+   "length": 5,
+   "free_ball": 21,
+   "distinct": 21
+  },
+  {
+   "length": 6,
+   "free_ball": 30,
+   "distinct": 30
+  },
+  {
+   "length": 7,
+   "free_ball": 42,
+   "distinct": 42
+  },
+  {
+   "length": 8,
+   "free_ball": 58,
+   "distinct": 58
+  },
+  {
+   "length": 9,
+   "free_ball": 79,
+   "distinct": 79
+  },
+  {
+   "length": 10,
+   "free_ball": 107,
+   "distinct": 107
+  },
+  {
+   "length": 11,
+   "free_ball": 144,
+   "distinct": 144
+  },
+  {
+   "length": 12,
+   "free_ball": 193,
+   "distinct": 193
+  },
+  {
+   "length": 13,
+   "free_ball": 258,
+   "distinct": 258
+  },
+  {
+   "length": 14,
+   "free_ball": 344,
+   "distinct": 344
+  },
+  {
+   "length": 15,
+   "free_ball": 458,
+   "distinct": 458
+  },
+  {
+   "length": 16,
+   "free_ball": 609,
+   "distinct": 609
+  },
+  {
+   "length": 17,
+   "free_ball": 809,
+   "distinct": 809
+  },
+  {
+   "length": 18,
+   "free_ball": 1074,
+   "distinct": 1074
+  },
+  {
+   "length": 19,
+   "free_ball": 1425,
+   "distinct": 1425
+  },
+  {
+   "length": 20,
+   "free_ball": 1890,
+   "distinct": 1890
+  },
+  {
+   "length": 21,
+   "free_ball": 2506,
+   "distinct": 2506
+  },
+  {
+   "length": 22,
+   "free_ball": 3322,
+   "distinct": 3322
+  },
+  {
+   "length": 23,
+   "free_ball": 4403,
+   "distinct": 4403
+  },
+  {
+   "length": 24,
+   "free_ball": 5835,
+   "distinct": 5835
+  },
+  {
+   "length": 25,
+   "free_ball": 7732,
+   "distinct": 7732
+  },
+  {
+   "length": 26,
+   "free_ball": 10245,
+   "distinct": 10245
+  },
+  {
+   "length": 27,
+   "free_ball": 13574,
+   "distinct": 13574
+  },
+  {
+   "length": 28,
+   "free_ball": 17984,
+   "distinct": 17984
+  },
+  {
+   "length": 29,
+   "free_ball": 23826,
+   "distinct": 23826
+  },
+  {
+   "length": 30,
+   "free_ball": 31565,
+   "distinct": 31565
+  }
+ ],
+ "wall_s": 1.5110361576080322,
+ "note": "distinct pairs in G_2 x H_3 give a lower bound on the ball in the fiber product G_3"
+}

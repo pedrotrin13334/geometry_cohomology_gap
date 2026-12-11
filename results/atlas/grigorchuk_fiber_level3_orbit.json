@@ -1,0 +1,9 @@
+{
+ "generated": "2026-12-11T03:56:00.139472+00:00",
+ "source": "grigorchuk_fiber_level3_orbit",
+ "level": 3,
+ "degree": 400,
+ "orbit": 20,
+ "wall_s": 0.00031566619873046875,
+ "note": "zero-vertex orbit on the product action of the corrected level-3 fiber product"
+}

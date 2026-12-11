@@ -1,0 +1,13 @@
+N 1 ball 5 free 5 ratio 5.0
+N 2 ball 17 free 17 ratio 3.4
+N 3 ball 53 free 53 ratio 3.1176
+N 4 ball 161 free 161 ratio 3.0377
+N 5 ball 485 free 485 ratio 3.0124
+N 6 ball 1457 free 1457 ratio 3.0041
+N 7 ball 4373 free 4373 ratio 3.0014
+N 8 ball 13103 free 13121 ratio 2.9963
+N 9 ball 39208 free 39365 ratio 2.9923
+N 10 ball 117235 free 118097 ratio 2.9901
+N 11 ball 350341 free 354293 ratio 2.9884
+N 12 ball 1046327 free 1062881 ratio 2.9866
+final ball 1046327 wall 2.40 s
