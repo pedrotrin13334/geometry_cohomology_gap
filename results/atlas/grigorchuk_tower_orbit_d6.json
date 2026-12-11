@@ -1,0 +1,23 @@
+{
+ "generated": "2026-12-11T03:59:12.524131+00:00",
+ "source": "grigorchuk_tower_orbit",
+ "stages": 6,
+ "m": 5,
+ "Rmax": 60,
+ "balls": [
+  1,
+  8,
+  19,
+  20,
+  20
+ ],
+ "ratios": [
+  null,
+  8.0,
+  2.375,
+  1.0526315789473684,
+  1.0
+ ],
+ "wall_s": 0.0004382133483886719,
+ "note": "recursive fibered tree orbit of the corrected tower"
+}

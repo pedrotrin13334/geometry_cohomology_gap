@@ -1,0 +1,3 @@
+start (1, 0, 0, 1, 1, 0, 0, 1)
+D 4 R 5 orbit 100 ratio 1.0
+final orbit 100 wall 0.00 s

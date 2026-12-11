@@ -1,0 +1,23 @@
+group order 28800
+section group order 480
+R 1 elements 8 max_section 1
+R 2 elements 38 max_section 2
+R 3 elements 132 max_section 3
+R 4 elements 357 max_section 4
+R 5 elements 812 max_section 5
+R 6 elements 1780 max_section 6
+R 7 elements 3648 max_section 7
+R 8 elements 6552 max_section 7
+R 9 elements 8540 max_section 7
+R 10 elements 5724 max_section 7
+R 11 elements 1144 max_section 7
+R 12 elements 64 max_section 6
+R 13 elements 0 max_section 0
+R 14 elements 0 max_section 0
+R 15 elements 0 max_section 0
+R 16 elements 0 max_section 0
+R 17 elements 0 max_section 0
+R 18 elements 0 max_section 0
+R 19 elements 0 max_section 0
+R 20 elements 0 max_section 0
+wall 0.72 s

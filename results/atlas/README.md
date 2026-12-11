@@ -199,10 +199,13 @@ soon as it is computed.
   `F_2`.
 - `grigorchuk_fiber_family.md`, `grigorchuk_fiber_class.py`,
   `grigorchuk_fiber_recursive_class.py`, `grigorchuk_fiber_check.g`,
-  `grigorchuk_fiber_ball.py`, `grigorchuk_fiber_level3_orbit.py`: the
-  Grigorchuk-fibered alternating family, the non-nested pure-Gamma
+  `grigorchuk_fiber_ball.py`, `grigorchuk_tower_orbit.py`,
+  `grigorchuk_contraction_test.py`, `grigorchuk_contraction_test3.py`:
+  the Grigorchuk-fibered alternating family, the non-nested pure-Gamma
   sequence, the corrected recursive class exponent, the level-2
-  two-generation check and word ball, and the level-3 product orbit.
+  two-generation check and word ball, the recursive fibered tree orbit
+  to six stages, and the level-2 and level-3 contraction and ball
+  tests.
 - `simple_wreath_census.py`, `profiles_census/`,
   `simple_wreath_census.json`: the 18-top, 180-pair census of
   class-poor simple-group wreath products.
@@ -1435,10 +1438,20 @@ The kernel is only `A_{m_d}^2`, so the lamplighter is bounded by
 `D_8 x_{C_2} (A_5 wr C_2)` is two-generated with order 28,800.  Its
 word ball matches the free group only to N=3 and saturates at 28,800 by
 N=14, while the free ball at N=14 is 9,563,937.  The level-2 ball is
-far from free, unlike the earlier families.  A first level-3 product
-orbit is 20 of 400 points, saturating at R=4, but the product action is
-not the fibered tree action.  The recursive fibered tree action is the
-next implementation.  The note is `grigorchuk_fiber_family.md`.
+far from free, unlike the earlier families.  The recursive fibered tree
+orbit with `m_t = 5` gives zero orbits of 20 and random orbits of 80,
+100, 1,200 and 1,200 for three to six stages, while the trees have 400,
+4,000, 40,000 and 400,000 vertices.  The orbits saturate by R=12.  This
+is the strongest confinement signal in the project, but it is a
+diagnostic rather than an asymptotic proof.  The level-2 contraction
+test is negative: the maximum root-section length follows the word
+length to R=7 and saturates at the section-group diameter 7, while
+elements reach length 12.  The simple halving inequality fails.  The
+level-3 ball saturates at 28,800 by R=11, exactly the level-2 group
+order, against a level-3 group of order 103,680,000.  The free ball at
+R=11 is 354,293, so the level-3 ball is 8.1 percent of free.  The
+level-3 section test needs a GAP-based computation.  The note is
+`grigorchuk_fiber_family.md`.
 
 ### The A5-iterated tower
 

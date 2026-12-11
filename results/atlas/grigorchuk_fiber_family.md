@@ -76,26 +76,92 @@ The exponent decays extremely fast.  The quotient criterion holds.
 - The level-2 word ball is far from free, unlike the alternating-top
   and fiber-product families.
 
-## Level-3 orbit
+## Recursive fibered tree orbit
 
-The corrected level-3 group is `G_3 = G_2 x_{C_2} (A_5 wr C_2)`.  A
-first orbit check used the product of the two natural actions: `G_2`
-on 40 points and `A_5 wr C_2` on 10 points, for 400 points in total.
-The four matched generators give a zero-vertex orbit of 20 points,
-which saturates at R=4.  The product action is not the fibered tree
-action, so this is only a finite-level data point.  The decisive
-computation is the recursive fibered tree action.
+The recursive action has vertices
+
+    (i_d, j_d, i_{d-1}, j_{d-1}, ..., i_1, k_1),
+
+with `i_t` the `C_2` root at stage `t`, `j_t` the `A_{m_t}` block, and
+`(i_1,k_1)` the bottom `D_8` binary tree.  The four fixed generators are
+the Grigorchuk generators `a,b,c,d`, lifted through the tower with the
+matching alternating base components: `A,C` have sign 1 and base
+`a_{m_t}` in block 0, and `B,D` have sign 0 and base `b_{m_t}` in both
+blocks.  At the bottom they use the standard `D_8` action.
+
+With `m_t = 5` the orbit sizes are
+
+| stages | tree size | zero orbit | random orbit | saturates at R |
+|---|---|---|---|---|
+| 3 | 400 | 20 | 80 | 6 |
+| 4 | 4,000 | 20 | 100 | 5 |
+| 5 | 40,000 | 20 | 1,200 | 12 |
+| 6 | 400,000 | 20 | 1,200 | 10 |
+
+The orbits are far below the tree at every stage and saturate at small
+radius.  The zero vertex lies in a 20-point invariant set.  Generic
+basepoints give 80 to 1,200 points.  This is the strongest confinement
+signal in the project, but the orbit size does not grow monotonically
+with the stage count, so it is a positive diagnostic rather than an
+asymptotic proof.
+
+## Contraction test
+
+A direct word-growth bound needs the root sections to be shorter than
+the element.  At level 2 the group has order 28,800 and the section
+group has order 480.  For every element the maximum root-section word
+length was computed:
+
+| R | elements | max section |
+|---|---|---|
+| 1 | 8 | 1 |
+| 4 | 357 | 4 |
+| 7 | 3,648 | 7 |
+| 8 | 6,552 | 7 |
+| 11 | 1,144 | 7 |
+| 12 | 64 | 6 |
+
+The maximum section length follows the word length up to R=7 and then
+saturates at the section-group diameter 7.  The simple halving
+inequality `section <= R/2` fails at level 2.  The section group is
+finite and small, so this is not decisive for the infinite tower, but
+the direct constant-factor contraction is not supported by this test.
+
+## Level-3 ball
+
+The level-3 group has order 103,680,000 and acts on 400 points.  The
+word ball with the four fixed generators is
+
+| R | ball |
+|---|---|
+| 1 | 9 |
+| 2 | 50 |
+| 3 | 218 |
+| 4 | 788 |
+| 5 | 2,398 |
+| 6 | 6,372 |
+| 7 | 13,984 |
+| 8 | 23,134 |
+| 9 | 27,472 |
+| 10 | 28,588 |
+| 11 | 28,800 |
+
+The ball saturates at 28,800 by R=11, exactly the level-2 group order,
+against a level-3 group of order 103,680,000.  The free group ball at
+R=11 is 354,293, so the level-3 ball is 8.1 percent of free.  The
+level-3 section computation is too heavy for the current Python
+approach, but the ball itself is a strong confinement result.
 
 ## Status
 
-The quotient side is strong, the level-2 fiber product is two-generated,
-and the level-2 word ball is far from free.  The level-3 product orbit
-is small, 20 of 400 points.  The infinite-group growth is still open.
-The next implementation is the recursive fibered tree action, where the
-`C_2` coordinate is shared and the alternating blocks sit at each
-fiber-product stage.
+The quotient side is strong, the level-2 word ball is far from free,
+the recursive fibered tree orbit is strongly confined, and the level-3
+ball saturates at the level-2 group order by R=11.  The simple
+contraction bound fails at level 2.  The level-3 section test needs a
+GAP-based computation.  The both construction remains open.
 
 Files: `grigorchuk_fiber_recursive_class.py`, its JSON and TSV,
 `grigorchuk_fiber_check.g`, `grigorchuk_fiber_ball.py`,
-`grigorchuk_fiber_level3_orbit.py`, their logs, and the earlier
+`grigorchuk_tower_orbit.py`, `grigorchuk_contraction_test.py`,
+`grigorchuk_contraction_test3.py`, their logs, and the earlier
 `grigorchuk_fiber_class.py` for the non-nested pure-Gamma sequence.

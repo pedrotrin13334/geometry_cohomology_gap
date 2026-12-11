@@ -1,0 +1,4 @@
+start (1, 4, 1, 1, 1, 1)
+D 3 R 5 orbit 80 ratio 1.1765
+D 3 R 6 orbit 80 ratio 1.0
+final orbit 80 wall 0.00 s

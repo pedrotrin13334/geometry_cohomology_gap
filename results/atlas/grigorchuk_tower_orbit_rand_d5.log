@@ -1,0 +1,5 @@
+start (1, 3, 1, 4, 1, 2, 0, 3, 0, 1)
+D 5 R 5 orbit 420 ratio 2.234
+D 5 R 10 orbit 1198 ratio 1.0204
+D 5 R 12 orbit 1200 ratio 1.0
+final orbit 1200 wall 0.02 s

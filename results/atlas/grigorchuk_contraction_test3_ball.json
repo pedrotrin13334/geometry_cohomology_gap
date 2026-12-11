@@ -1,0 +1,27 @@
+{
+ "generated": "2026-12-11T04:10:03.093394+00:00",
+ "source": "grigorchuk_contraction_test3_ballonly",
+ "level": 3,
+ "m": 5,
+ "Rmax": 12,
+ "cap": 300000,
+ "vertices": 400,
+ "ball_states": 28800,
+ "balls": [
+  1,
+  9,
+  50,
+  218,
+  788,
+  2398,
+  6372,
+  13984,
+  23134,
+  27472,
+  28588,
+  28800,
+  28800
+ ],
+ "wall_s": 5.639994144439697,
+ "note": "level-3 word ball only; section group not computed"
+}

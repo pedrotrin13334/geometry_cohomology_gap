@@ -3969,3 +3969,34 @@ R=4.  The product action is not the fibered tree action, so this is a
 finite-level data point.  The recursive fibered tree action is the next
 implementation.  The files are `grigorchuk_fiber_level3_orbit.py`, its
 JSON, and the log.
+
+The recursive fibered tree orbit was then computed.  Vertices are
+`(i_d, j_d, i_{d-1}, j_{d-1}, ..., i_1, k_1)`, with the four fixed
+Grigorchuk generators lifted through the tower.  With `m_t = 5`, the
+zero-vertex orbit is 20 for three to six stages, and random-basepoint
+orbits are 80, 100, 1,200 and 1,200, while the trees have 400, 4,000,
+40,000 and 400,000 vertices.  The orbits saturate by R=12.  This is the
+strongest confinement signal in the project.  The orbit size does not
+grow monotonically with the stage count, so it is a diagnostic, not an
+asymptotic proof.  The next step is a direct word or conjugacy growth
+bound.  The files are `grigorchuk_tower_orbit.py`, the stage-3 to
+stage-6 JSON and TSV copies, and the logs.
+
+The level-2 contraction test was then run.  The group has order 28,800
+and the section group 480.  For every element the maximum root-section
+word length was computed.  It follows the word length up to R=7 and
+then saturates at the section-group diameter 7, while elements reach
+word length 12.  The simple halving inequality fails at level 2.  The
+section group is finite and small, so this is not decisive for the
+infinite tower, but the direct constant-factor contraction is not
+supported.  The files are `grigorchuk_contraction_test.py`, its JSON
+and TSV, and the log.
+
+The level-3 ball was then computed on the 400-point tree.  The ball
+sizes for R=1 to 11 are 9, 50, 218, 788, 2,398, 6,372, 13,984, 23,134,
+27,472, 28,588 and 28,800, and it stays at 28,800.  The level-3 group
+has order 103,680,000 and the free ball at R=11 is 354,293, so the
+level-3 ball is 8.1 percent of free and saturates at the level-2 group
+order.  The level-3 section computation is too heavy for the Python
+approach; the ball itself is a strong confinement result.  The files
+are `grigorchuk_contraction_test3.py`, its ball JSON, and the log.
