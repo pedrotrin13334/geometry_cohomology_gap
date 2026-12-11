@@ -1,0 +1,58 @@
+{
+ "generated": "2026-12-11T11:45:54.854334+00:00",
+ "source": "bishop_g1_level3_ball_classes",
+ "model": "G=1 Bishop-Schesler, level 3, 216 points",
+ "cap": 300000,
+ "capped": true,
+ "rows": [
+  {
+   "R": 0,
+   "ball": 1,
+   "types": 1,
+   "new_types": 1
+  },
+  {
+   "R": 1,
+   "ball": 9,
+   "types": 5,
+   "new_types": 4
+  },
+  {
+   "R": 2,
+   "ball": 61,
+   "types": 11,
+   "new_types": 6
+  },
+  {
+   "R": 3,
+   "ball": 397,
+   "types": 21,
+   "new_types": 10
+  },
+  {
+   "R": 4,
+   "ball": 2489,
+   "types": 63,
+   "new_types": 42
+  },
+  {
+   "R": 5,
+   "ball": 15211,
+   "types": 169,
+   "new_types": 106
+  },
+  {
+   "R": 6,
+   "ball": 90859,
+   "types": 427,
+   "new_types": 258
+  },
+  {
+   "R": 7,
+   "ball": 300000,
+   "types": 1013,
+   "new_types": 586
+  }
+ ],
+ "wall_s": 20.331698656082153
+}

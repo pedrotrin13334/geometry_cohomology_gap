@@ -51,14 +51,40 @@ possible cycle types is the number of partitions of 36, which is
 17,977, so the type count can saturate while the class count continues
 to grow.  The data do not settle the growth.
 
+## Level 3
+
+The level-3 tree has 216 points.  The same generating set acts
+recursively: the lifted generator fixes the first level, recurses at
+the x-letter, and applies a rooted `Alt(6)` permutation at the
+z-letter.
+
+| R | ball | cycle types |
+|---|---|---|
+| 1 | 9 | 5 |
+| 2 | 61 | 11 |
+| 3 | 397 | 21 |
+| 4 | 2,489 | 63 |
+| 5 | 15,211 | 169 |
+| 6 | 90,859 | 427 |
+| 7 | 300,000 (cap) | 1,013 |
+
+The type count grows with ratios about 2.2 to 3.0, much faster than at
+level 2.  The level-2 slow growth was an artifact of the coarse
+quotient.  The level-3 data are consistent with exponential conjugacy
+growth, not subexponential.
+
+The type count is a lower bound for the number of conjugacy classes in
+the ball.  Its growth is now steep.  This is a negative diagnostic for
+the finite-base candidate.
+
 ## Status
 
-The G=1 group is a candidate for the residually finite branch form of
-Guba-Sapir.  It has exponential word growth and a slowly growing
-cycle-type count in the ball.  What is missing is an upper bound on the
-number of conjugacy classes, not just on the number of cycle types.
+The `G=1` case is not a promising counterexample to the residually
+finite branch form of Guba-Sapir.  It has exponential word growth, but
+the level-3 cycle-type count grows rapidly.  The theory is still open,
+but the data do not support subexponential conjugacy growth.
 
-The next test is to count the active-vertex configurations at each
-level, or to compute the level-3 ball and see whether the type count
-continues to grow slowly.  The scripts are
-`bishop_g1_ball_classes.py` and its JSON and TSV.
+The next step is a different construction, or a proof that the `G=1`
+group has exponential conjugacy growth.  The scripts are
+`bishop_g1_ball_classes.py`, `bishop_g1_level3_ball_classes.py`, and
+their JSON and TSV files.

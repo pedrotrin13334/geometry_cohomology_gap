@@ -4191,3 +4191,14 @@ diagnostic for subexponential conjugacy growth in the finite-base case,
 but it is not a proof.  The cycle type is coarse, and the number of
 cycle types can saturate while the class count grows.  The files are
 `bishop_g1_ball_classes.py`, its JSON and TSV, and `bishop_g1_case.md`.
+
+The level-3 census was then run.  The tree has 216 points.  The ball
+sizes for R=1 to 7 are 9, 61, 397, 2489, 15211, 90859 and 300000
+(capped).  The numbers of distinct cycle types are 5, 11, 21, 63, 169,
+427 and 1013.  The type count grows with ratios about 2.2 to 3.0, much
+faster than at level 2.  The level-2 slow growth was an artifact of the
+coarse quotient.  The level-3 data are consistent with exponential
+conjugacy growth, not subexponential.  The finite-base case is not a
+promising counterexample.  The files are
+`bishop_g1_level3_ball_classes.py`, its JSON and TSV, and the updated
+`bishop_g1_case.md`.
