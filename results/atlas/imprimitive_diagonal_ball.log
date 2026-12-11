@@ -1,0 +1,11 @@
+degrees [24, 48, 96] Rmax 40
+n 5 free 21 distinct [21, 21, 21] kernel [0, 0, 0]
+n 10 free 107 distinct [107, 107, 107] kernel [0, 0, 0]
+n 15 free 458 distinct [458, 458, 458] kernel [0, 0, 0]
+n 20 free 1890 distinct [1890, 1890, 1890] kernel [0, 0, 0]
+n 25 free 7732 distinct [7732, 7732, 7732] kernel [0, 0, 0]
+n 30 free 31565 distinct [31523, 31565, 31565] kernel [0, 0, 0]
+n 35 free 128794 distinct [128337, 128794, 128794] kernel [0, 0, 0]
+n 40 free 525449 distinct [522418, 525449, 525449] kernel [0, 0, 0]
+final free 525449 distinct [522418, 525449, 525449] kernel [0, 0, 0]
+wall 5.35 s

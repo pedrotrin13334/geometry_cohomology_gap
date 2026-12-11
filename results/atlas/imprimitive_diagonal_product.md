@@ -104,25 +104,64 @@ transpositions).  For each one, the ten conjugates by `w` fail to
 commute pairwise in at least one factor.  So the direct short-base
 lamplighter witness is absent at this depth.
 
-This does not rule out a longer base word or a different shift.  The
-next test is a deeper base search, or a direct bound on the word
-growth of the inverse limit.
+This does not rule out a longer base word or a different shift.  A
+deeper base search remains open.  The direct word-growth bound is
+below.
+
+## Direct word-growth bound
+
+The group is a quotient of the free product `F = C_3 * C_2`.  The
+reduced words of `F` of length at most `R` give a lower bound on the
+ball in `G` whenever their images in the factors are distinct.  The
+ball computation evaluates every reduced word in `A_24 x A_48` and
+counts distinct images:
+
+| R | free ball | distinct in A_24 | distinct in A_24 x A_48 | kernel in the pair |
+|---|---|---|---|---|
+| 30 | 31,565 | 31,523 | 31,565 | 0 |
+| 40 | 525,449 | 522,418 | 525,449 | 0 |
+| 50 | 8,745,210 | 8,655,237 | 8,745,210 | 0 |
+
+At every length up to 50 the pair `A_24 x A_48` separates all reduced
+words.  Therefore the ball of radius 50 in `G` has at least 8,745,210
+elements.  The ratio over each block of five lengths is 4.08, which is
+the plastic constant
+
+    lambda = 1.324718...,   lambda^3 = lambda + 1,
+
+the growth rate of `C_3 * C_2`.  The word growth is exponential over
+the whole computed range.
+
+The computation gives a rigorous finite-radius lower bound, not an
+asymptotic theorem.  The random construction suggests the asymptotic
+answer.  For a fixed nontrivial word `w`, the probability that `w` is
+trivial in every factor is the product of the probabilities in the
+factors, which is zero when the word maps are almost uniform.  A
+countable union of such events is still null, so almost every choice
+of generators should give the free product `C_3 * C_2`.  The fixed seed
+has no relation up to length 50, consistent with that picture.
+
+If the group is the free product, its word growth is exponential and
+its conjugacy growth is exponential as well.  The candidate does not
+pass the word-growth route to the subexponential criterion.
 
 ## Status
 
-The construction satisfies the quotient criterion.  The level groups
-are full products of alternating groups and the exponent tends to
-zero.  The group is infinite, two-generated, and a quotient of
-`C_3 * C_2`.
-
-The infinite-group criterion is open.  The obvious generator-level
-shift is gone, and no short lamplighter base was found.  The remaining
-possibility is that a longer word plays the role of the base, as in
-the original diagonal product where the base `d_0` was an element of
-the stable alternating group rather than a generator.  A direct
-word-growth bound would settle it.
+The construction satisfies the quotient criterion.  The direct ball
+computation gives a rigorous exponential lower bound up to length 50,
+with the full free-product ball separated by `A_24 x A_48`.  The
+random construction suggests the group is almost surely the free
+product `C_3 * C_2`, which has exponential word and conjugacy growth.
+The word-growth route therefore does not support the candidate.  Over
+the computed range the growth is exponential, and the random
+construction suggests the asymptotic growth is exponential as well.
+The conjugacy growth of the fixed group is not formally settled, but
+the construction is much closer to the free product than to a
+Grigorchuk-type group.  The both construction remains open.
 
 Files: `imprimitive_diagonal_product.py`, its log,
 `imprimitive_diagonal_generators.json`, `imprimitive_diagonal_words.json`,
 `.tsv`, `imprimitive_diagonal_product_check.g` and its log,
-`imprimitive_diagonal_lamplighter.py`, `.json`, `.tsv` and its log.
+`imprimitive_diagonal_lamplighter.py`, `.json`, `.tsv` and its log,
+`imprimitive_diagonal_ball.py`, `.json`, `.tsv`, the length-50 copies
+`.json` and `.tsv`, and the logs.

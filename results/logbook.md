@@ -3830,3 +3830,45 @@ the infinite-group criterion remains open.  The files are
 `imprimitive_diagonal_product_check.g`,
 `imprimitive_diagonal_lamplighter.py`, and the note
 `imprimitive_diagonal_product.md`.
+
+The direct word-growth bound was then run.  The reduced words of
+`C_3 * C_2` were evaluated in `A_24 x A_48`.  At R=30 the free ball has
+31,565 words and the pair separates all of them, at R=40 it has
+525,449, and at R=50 it has 8,745,210.  There are no kernel words in
+the pair up to length 50.  The ball in `G` of radius 50 therefore has
+at least 8,745,210 elements.  The ratio over each block of five
+lengths is 4.08, which gives the plastic constant 1.3247.  The word
+growth is exponential over the computed range.  The random
+construction suggests the group is almost surely the free product
+`C_3 * C_2`, which has exponential word and conjugacy growth.  The
+word-growth route therefore does not support the candidate.  The files
+are `imprimitive_diagonal_ball.py`, its JSON and TSV, the length-50
+copies, and the logs.
+
+The next construction was then tested: the `A_5`-fibered
+growing-alternating-base family.  Let `G_1 = A_5` and
+`G_d = G_{d-1} x_{A_5} (A_{m_d} wr A_5)`, the fiber product over the
+fixed `A_5` quotient.  The kernel of `G_d -> G_{d-1}` is `A_{m_d}^5`,
+not `A_{m_d}^{N_{d-1}}`, so the finite lamplighter is bounded by
+`C_2 wr C_5`.  The class-number upper bound with `m_d = d + 4` is
+0.207104, 0.203520, 0.199571, 0.191944, 0.184738, and the weighted
+average tends to zero.  The level-3 fiber product is two-generated:
+with `G_2 = A_6 wr A_5` and `G_3 = A_7 wr A_5`, the matched diagonal
+generators produce the full fiber product of order
+`36869432941283062579200000000000 = |G_2||G_3|/60`.  The group acts on
+the spherically homogeneous tree with level degrees `5, m_d, 5,
+m_{d-1}, ...`, and the fibered recursion is explicit.  The next tests
+are the orbit growth and a direct conjugacy-growth bound.  The note is
+`fiber_product_family.md` and the check is `fiber_product_check.g`.
+
+The orbit growth was then computed.  The zero-vertex orbit in the
+finite-level tree saturates at 7,875 vertices for four stages, 86,625
+for five stages, and 1,126,125 for six stages, at radii 18, 25 and 33.
+The orbit size multiplies by exactly the new base degree at each stage,
+and the saturation rate `log(orbit)/R` decreases from 0.498 to 0.455 to
+0.422.  This is the behavior expected for subexponential growth, in
+contrast with the growing-alternating-base family, whose orbit ratio
+stayed near 1.199 to radius 40.  The orbit diagnostic is positive but
+not a proof.  The next test is a direct conjugacy-growth bound.  The
+files are `fiber_product_orbit.py`, its JSON and TSV, the stage-4,
+stage-5 and stage-6 copies, and the logs.

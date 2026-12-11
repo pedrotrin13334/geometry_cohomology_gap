@@ -151,8 +151,9 @@ mixing.  The generator search opens a different imprimitive route: the
 imprimitive diagonal product, where the conjugating element preserves
 a block system but the level factors remain the full alternating
 groups.  Its word growth is the next test.  The test is recorded in
-`imprimitive_diagonal_product.md`: the quotient exponent decays and a
-fixed shift word exists, but no short lamplighter base was found.
+`imprimitive_diagonal_product.md`: the quotient exponent decays, a
+fixed shift word exists, no short lamplighter base was found, and the
+direct ball bound is exponential to length 50.
 
 Files: `imprimitive_stall.py`, `.json`, `.tsv` and the log, the
 generation check `imprimitive_generation_check.g` and its log, and the

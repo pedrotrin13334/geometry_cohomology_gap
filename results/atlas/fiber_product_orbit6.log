@@ -1,0 +1,9 @@
+degrees [5, 7, 9, 11, 13] depth 11
+R 5 ball 162 ratio 1.7419
+R 10 ball 2059 ratio 1.6905
+R 15 ball 26319 ratio 1.7105
+R 20 ball 301324 ratio 1.525
+R 25 ball 952979 ratio 1.1134
+R 30 ball 1124275 ratio 1.0041
+R 33 ball 1126125 ratio 1.0
+wrote /home/pedro/Documents/code/geometry_cohomology_gap/results/atlas/fiber_product_orbit.json wall 8.57 s

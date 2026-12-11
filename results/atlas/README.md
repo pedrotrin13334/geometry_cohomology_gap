@@ -175,9 +175,20 @@ soon as it is computed.
   `imprimitive_diagonal_product_check.g`,
   `imprimitive_diagonal_generators.json`,
   `imprimitive_diagonal_words.json`, `imprimitive_diagonal_words.tsv`,
-  `imprimitive_diagonal_lamplighter.py`: the imprimitive diagonal
-  product, the full alternating factors, the shift word `(xy)^4 x`,
-  and the short-base lamplighter search.
+  `imprimitive_diagonal_lamplighter.py`,
+  `imprimitive_diagonal_ball.py`, `imprimitive_diagonal_ball.json`,
+  `imprimitive_diagonal_ball.tsv`,
+  `imprimitive_diagonal_ball50.json`,
+  `imprimitive_diagonal_ball50.tsv`: the imprimitive diagonal product,
+  the full alternating factors, the shift word `(xy)^4 x`, the
+  short-base lamplighter search, and the direct ball bound to length
+  50.
+- `fiber_product_family.md`, `fiber_product_check.g`,
+  `fiber_product_orbit.py`, `fiber_product_orbit.json`,
+  `fiber_product_orbit.tsv`: the `A_5`-fibered
+  growing-alternating-base family, with bounded lamplighter,
+  decreasing class bound, the two-generation check at level 3, and the
+  orbit growth to six stages.
 - `simple_wreath_census.py`, `profiles_census/`,
   `simple_wreath_census.json`: the 18-top, 180-pair census of
   class-poor simple-group wreath products.
@@ -1357,8 +1368,25 @@ exponent decreases (0.1361, 0.0993, 0.0703, 0.0487, 0.0333, ...).  The
 word search finds the fixed shift word `(xy)^4 x`, with maximum cycle
 lengths 17, 32, 57, 130 at degrees 24, 48, 96, 192, so the group is
 infinite.  No short involutive base has commuting conjugates under the
-shift, so the obvious lamplighter is absent.  The infinite-group
-criterion remains open.  The note is `imprimitive_diagonal_product.md`.
+shift, so the obvious lamplighter is absent.  The direct word-growth
+bound evaluates all reduced words of `C_3 * C_2` in `A_24 x A_48`.  At
+length 50 the free product ball has 8,745,210 words and the pair
+separates all of them, so the ball in `G` has at least that many
+elements and grows at the plastic constant 1.3247.  The random
+construction suggests the group is almost surely the free product, so
+the word-growth route does not support the candidate.  The note is
+`imprimitive_diagonal_product.md`.
+
+The next construction is the `A_5`-fibered growing-alternating-base
+family: `G_1 = A_5` and `G_d = G_{d-1} x_{A_5} (A_{m_d} wr A_5)`.  The
+kernel is only `A_{m_d}^5`, so the finite lamplighter is bounded by
+`C2 wr C5`.  The class-number upper bound decreases (0.207104,
+0.203520, 0.199571, 0.191944, 0.184738 for `m_d = d + 4`), and the
+level-3 fiber product is two-generated with the exact order
+`|G_2||G_3|/60`.  The zero-vertex orbit saturates at 7,875, 86,625 and
+1,126,125 vertices for four, five and six stages, and the saturation
+rate decreases (0.498, 0.455, 0.422), which is the behavior expected
+for subexponential growth.  The note is `fiber_product_family.md`.
 
 ### The A5-iterated tower
 
