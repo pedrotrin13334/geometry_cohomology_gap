@@ -233,6 +233,10 @@ soon as it is computed.
   `G=1` case, its exponential word growth, and the level-2 and level-3
   ball and cycle-type censuses.  The level-3 type count grows steeply,
   a negative diagnostic for the finite-base candidate.
+- `alt_block_growth.md`, `alt_block_growth.py`, `.json`, `.tsv`: the
+  local alternating block ball growth, the exponential ratios, the
+  linear diameters, and the correction of the quadratic fit.  The fiber
+  tower has exponential word growth.
 - `pingpong_status.md`, `pingpong_sections.py`, `.json`, `.tsv`,
   `pingpong_pair.py`, `.json`, `.tsv`: the free-subgroup question for
   the Bishop-Schesler group, the symbolic multi-spine search, the pair

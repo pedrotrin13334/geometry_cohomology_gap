@@ -4202,3 +4202,13 @@ conjugacy growth, not subexponential.  The finite-base case is not a
 promising counterexample.  The files are
 `bishop_g1_level3_ball_classes.py`, its JSON and TSV, and the updated
 `bishop_g1_case.md`.
+
+The local alternating block was then computed directly.  The ball sizes
+of A_m with a 3-cycle and an m-cycle grow exponentially, with ratios
+about 2.1 in the middle of the range.  The diameters for m=5 to 9 are
+7, 11, 13, 18 and 19, roughly linear, not quadratic.  The earlier
+quadratic fit was wrong.  The top block at depth d is reached with O(d)
+letters, so the fiber tower has exponential word growth.  The
+subexponential word-growth route for the fiber tower is dead.  The
+files are `alt_block_growth.py`, its JSON and TSV, and
+`alt_block_growth.md`.
