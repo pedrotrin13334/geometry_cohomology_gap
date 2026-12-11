@@ -1,0 +1,33 @@
+{
+ "generated": "2026-12-11T02:10:23.631982+00:00",
+ "source": "diagonal_product_words",
+ "description": "kernel words of the diagonal product of alternating groups",
+ "L": 12,
+ "levels": [
+  4,
+  8,
+  16,
+  32,
+  64
+ ],
+ "words": 708588,
+ "kernel": 954,
+ "trivial_c3z": 550,
+ "extra": 404,
+ "first_extra": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  2,
+  0,
+  3,
+  1,
+  2,
+  0,
+  3
+ ],
+ "wall_s": 0.9619350433349609,
+ "note": "x^3=1 in every quotient; the extra words show that the group is a proper quotient of C_3 * Z, not free"
+}

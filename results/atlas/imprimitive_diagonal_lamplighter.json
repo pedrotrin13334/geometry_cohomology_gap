@@ -1,0 +1,1363 @@
+{
+ "generated": "2026-12-11T02:46:53.372265+00:00",
+ "shift": [
+  [
+   0,
+   1
+  ],
+  [
+   1,
+   1
+  ],
+  [
+   0,
+   1
+  ],
+  [
+   1,
+   1
+  ],
+  [
+   0,
+   1
+  ],
+  [
+   1,
+   1
+  ],
+  [
+   0,
+   1
+  ],
+  [
+   1,
+   1
+  ],
+  [
+   0,
+   1
+  ]
+ ],
+ "shift_string": "xyxyxyxyx",
+ "Lbase": 12,
+ "K": 10,
+ "n_candidates": 13,
+ "n_commuting": 0,
+ "candidates": [
+  {
+   "word": [
+    [
+     1,
+     1
+    ]
+   ],
+   "length": 1,
+   "string": "y",
+   "support": [
+    24,
+    48,
+    96,
+    192
+   ],
+   "max_support": 192
+  },
+  {
+   "word": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     2
+    ]
+   ],
+   "length": 4,
+   "string": "xyX",
+   "support": [
+    24,
+    48,
+    96,
+    192
+   ],
+   "max_support": 192
+  },
+  {
+   "word": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "length": 4,
+   "string": "Xyx",
+   "support": [
+    24,
+    48,
+    96,
+    192
+   ],
+   "max_support": 192
+  },
+  {
+   "word": [
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "length": 6,
+   "string": "yxyXy",
+   "support": [
+    24,
+    48,
+    96,
+    192
+   ],
+   "max_support": 192
+  },
+  {
+   "word": [
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "length": 6,
+   "string": "yXyxy",
+   "support": [
+    24,
+    48,
+    96,
+    192
+   ],
+   "max_support": 192
+  },
+  {
+   "word": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     2
+    ]
+   ],
+   "length": 9,
+   "string": "xyxyXyX",
+   "support": [
+    24,
+    48,
+    96,
+    192
+   ],
+   "max_support": 192
+  },
+  {
+   "word": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     2
+    ]
+   ],
+   "length": 9,
+   "string": "xyXyxyX",
+   "support": [
+    24,
+    48,
+    96,
+    192
+   ],
+   "max_support": 192
+  },
+  {
+   "word": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "length": 9,
+   "string": "XyxyXyx",
+   "support": [
+    24,
+    48,
+    96,
+    192
+   ],
+   "max_support": 192
+  },
+  {
+   "word": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "length": 9,
+   "string": "XyXyxyx",
+   "support": [
+    24,
+    48,
+    96,
+    192
+   ],
+   "max_support": 192
+  },
+  {
+   "word": [
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "length": 11,
+   "string": "yxyxyXyXy",
+   "support": [
+    24,
+    48,
+    96,
+    192
+   ],
+   "max_support": 192
+  },
+  {
+   "word": [
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "length": 11,
+   "string": "yxyXyxyXy",
+   "support": [
+    24,
+    48,
+    96,
+    192
+   ],
+   "max_support": 192
+  },
+  {
+   "word": [
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "length": 11,
+   "string": "yXyxyXyxy",
+   "support": [
+    24,
+    48,
+    96,
+    192
+   ],
+   "max_support": 192
+  },
+  {
+   "word": [
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "length": 11,
+   "string": "yXyXyxyxy",
+   "support": [
+    24,
+    48,
+    96,
+    192
+   ],
+   "max_support": 192
+  }
+ ],
+ "results": [
+  {
+   "candidate": {
+    "word": [
+     [
+      1,
+      1
+     ]
+    ],
+    "length": 1,
+    "string": "y",
+    "support": [
+     24,
+     48,
+     96,
+     192
+    ],
+    "max_support": 192
+   },
+   "levels": [
+    {
+     "m": 24,
+     "commute": false,
+     "distinct": true
+    },
+    {
+     "m": 48,
+     "commute": false,
+     "distinct": true
+    },
+    {
+     "m": 96,
+     "commute": false,
+     "distinct": true
+    },
+    {
+     "m": 192,
+     "commute": false,
+     "distinct": true
+    }
+   ],
+   "all_commute": false
+  },
+  {
+   "candidate": {
+    "word": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      2
+     ]
+    ],
+    "length": 4,
+    "string": "xyX",
+    "support": [
+     24,
+     48,
+     96,
+     192
+    ],
+    "max_support": 192
+   },
+   "levels": [
+    {
+     "m": 24,
+     "commute": false,
+     "distinct": true
+    },
+    {
+     "m": 48,
+     "commute": false,
+     "distinct": true
+    },
+    {
+     "m": 96,
+     "commute": false,
+     "distinct": true
+    },
+    {
+     "m": 192,
+     "commute": false,
+     "distinct": true
+    }
+   ],
+   "all_commute": false
+  },
+  {
+   "candidate": {
+    "word": [
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    "length": 4,
+    "string": "Xyx",
+    "support": [
+     24,
+     48,
+     96,
+     192
+    ],
+    "max_support": 192
+   },
+   "levels": [
+    {
+     "m": 24,
+     "commute": false,
+     "distinct": true
+    },
+    {
+     "m": 48,
+     "commute": false,
+     "distinct": true
+    },
+    {
+     "m": 96,
+     "commute": false,
+     "distinct": true
+    },
+    {
+     "m": 192,
+     "commute": false,
+     "distinct": true
+    }
+   ],
+   "all_commute": false
+  },
+  {
+   "candidate": {
+    "word": [
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "length": 6,
+    "string": "yxyXy",
+    "support": [
+     24,
+     48,
+     96,
+     192
+    ],
+    "max_support": 192
+   },
+   "levels": [
+    {
+     "m": 24,
+     "commute": false,
+     "distinct": true
+    },
+    {
+     "m": 48,
+     "commute": false,
+     "distinct": true
+    },
+    {
+     "m": 96,
+     "commute": false,
+     "distinct": true
+    },
+    {
+     "m": 192,
+     "commute": false,
+     "distinct": true
+    }
+   ],
+   "all_commute": false
+  },
+  {
+   "candidate": {
+    "word": [
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "length": 6,
+    "string": "yXyxy",
+    "support": [
+     24,
+     48,
+     96,
+     192
+    ],
+    "max_support": 192
+   },
+   "levels": [
+    {
+     "m": 24,
+     "commute": false,
+     "distinct": true
+    },
+    {
+     "m": 48,
+     "commute": false,
+     "distinct": true
+    },
+    {
+     "m": 96,
+     "commute": false,
+     "distinct": true
+    },
+    {
+     "m": 192,
+     "commute": false,
+     "distinct": true
+    }
+   ],
+   "all_commute": false
+  },
+  {
+   "candidate": {
+    "word": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      2
+     ]
+    ],
+    "length": 9,
+    "string": "xyxyXyX",
+    "support": [
+     24,
+     48,
+     96,
+     192
+    ],
+    "max_support": 192
+   },
+   "levels": [
+    {
+     "m": 24,
+     "commute": false,
+     "distinct": true
+    },
+    {
+     "m": 48,
+     "commute": false,
+     "distinct": true
+    },
+    {
+     "m": 96,
+     "commute": false,
+     "distinct": true
+    },
+    {
+     "m": 192,
+     "commute": false,
+     "distinct": true
+    }
+   ],
+   "all_commute": false
+  },
+  {
+   "candidate": {
+    "word": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      2
+     ]
+    ],
+    "length": 9,
+    "string": "xyXyxyX",
+    "support": [
+     24,
+     48,
+     96,
+     192
+    ],
+    "max_support": 192
+   },
+   "levels": [
+    {
+     "m": 24,
+     "commute": false,
+     "distinct": true
+    },
+    {
+     "m": 48,
+     "commute": false,
+     "distinct": true
+    },
+    {
+     "m": 96,
+     "commute": false,
+     "distinct": true
+    },
+    {
+     "m": 192,
+     "commute": false,
+     "distinct": true
+    }
+   ],
+   "all_commute": false
+  },
+  {
+   "candidate": {
+    "word": [
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    "length": 9,
+    "string": "XyxyXyx",
+    "support": [
+     24,
+     48,
+     96,
+     192
+    ],
+    "max_support": 192
+   },
+   "levels": [
+    {
+     "m": 24,
+     "commute": false,
+     "distinct": true
+    },
+    {
+     "m": 48,
+     "commute": false,
+     "distinct": true
+    },
+    {
+     "m": 96,
+     "commute": false,
+     "distinct": true
+    },
+    {
+     "m": 192,
+     "commute": false,
+     "distinct": true
+    }
+   ],
+   "all_commute": false
+  },
+  {
+   "candidate": {
+    "word": [
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    "length": 9,
+    "string": "XyXyxyx",
+    "support": [
+     24,
+     48,
+     96,
+     192
+    ],
+    "max_support": 192
+   },
+   "levels": [
+    {
+     "m": 24,
+     "commute": false,
+     "distinct": true
+    },
+    {
+     "m": 48,
+     "commute": false,
+     "distinct": true
+    },
+    {
+     "m": 96,
+     "commute": false,
+     "distinct": true
+    },
+    {
+     "m": 192,
+     "commute": false,
+     "distinct": true
+    }
+   ],
+   "all_commute": false
+  },
+  {
+   "candidate": {
+    "word": [
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "length": 11,
+    "string": "yxyxyXyXy",
+    "support": [
+     24,
+     48,
+     96,
+     192
+    ],
+    "max_support": 192
+   },
+   "levels": [
+    {
+     "m": 24,
+     "commute": false,
+     "distinct": true
+    },
+    {
+     "m": 48,
+     "commute": false,
+     "distinct": true
+    },
+    {
+     "m": 96,
+     "commute": false,
+     "distinct": true
+    },
+    {
+     "m": 192,
+     "commute": false,
+     "distinct": true
+    }
+   ],
+   "all_commute": false
+  },
+  {
+   "candidate": {
+    "word": [
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "length": 11,
+    "string": "yxyXyxyXy",
+    "support": [
+     24,
+     48,
+     96,
+     192
+    ],
+    "max_support": 192
+   },
+   "levels": [
+    {
+     "m": 24,
+     "commute": false,
+     "distinct": true
+    },
+    {
+     "m": 48,
+     "commute": false,
+     "distinct": true
+    },
+    {
+     "m": 96,
+     "commute": false,
+     "distinct": true
+    },
+    {
+     "m": 192,
+     "commute": false,
+     "distinct": true
+    }
+   ],
+   "all_commute": false
+  },
+  {
+   "candidate": {
+    "word": [
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "length": 11,
+    "string": "yXyxyXyxy",
+    "support": [
+     24,
+     48,
+     96,
+     192
+    ],
+    "max_support": 192
+   },
+   "levels": [
+    {
+     "m": 24,
+     "commute": false,
+     "distinct": true
+    },
+    {
+     "m": 48,
+     "commute": false,
+     "distinct": true
+    },
+    {
+     "m": 96,
+     "commute": false,
+     "distinct": true
+    },
+    {
+     "m": 192,
+     "commute": false,
+     "distinct": true
+    }
+   ],
+   "all_commute": false
+  },
+  {
+   "candidate": {
+    "word": [
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "length": 11,
+    "string": "yXyXyxyxy",
+    "support": [
+     24,
+     48,
+     96,
+     192
+    ],
+    "max_support": 192
+   },
+   "levels": [
+    {
+     "m": 24,
+     "commute": false,
+     "distinct": true
+    },
+    {
+     "m": 48,
+     "commute": false,
+     "distinct": true
+    },
+    {
+     "m": 96,
+     "commute": false,
+     "distinct": true
+    },
+    {
+     "m": 192,
+     "commute": false,
+     "distinct": true
+    }
+   ],
+   "all_commute": false
+  }
+ ],
+ "wall_s": 1.5635266304016113,
+ "note": "short involutive bases do not give commuting shift conjugates at this depth"
+}

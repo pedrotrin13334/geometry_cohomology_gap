@@ -154,6 +154,30 @@ soon as it is computed.
 - `diagonal_tied_growth.py`, `diagonal_tied_growth.json`,
   `diagonal_tied_growth.tsv`: the diagonal tying, with polynomial
   orbit growth and quotient exponent tending to zero.
+- `diagonal_product.md`, `diagonal_product_words.py`,
+  `diagonal_product_words.json`, `diagonal_product_words.tsv`,
+  `diagonal_product_law.py`, `diagonal_product_law.json`,
+  `diagonal_product_law.tsv`, `diagonal_product_chain.g`: the diagonal
+  product group, its word search, the law
+  `(x^-1 y x y^-1)^2 = 1`, the `A_4`/`A_5` chain, and the open growth
+  bound.
+- `alternating_top.md`, `alternating_top_check.g`: the alternating-top
+  family, perfect at every level, with the finite lamplighter
+  `C_2 wr C_5` witness in `A_5 wr A_6`.
+- `imprimitive_barrier.md`, `imprimitive_stall.py`,
+  `imprimitive_stall.json`, `imprimitive_stall.tsv`,
+  `imprimitive_generation_check.g`, `imprimitive_diagonal_check.g`:
+  the block-diagonal imprimitive fallback and its exact class-number
+  stall, and the block-preserving generator search that reaches the
+  full alternating group from random block systems at degree 24 and
+  above.
+- `imprimitive_diagonal_product.md`, `imprimitive_diagonal_product.py`,
+  `imprimitive_diagonal_product_check.g`,
+  `imprimitive_diagonal_generators.json`,
+  `imprimitive_diagonal_words.json`, `imprimitive_diagonal_words.tsv`,
+  `imprimitive_diagonal_lamplighter.py`: the imprimitive diagonal
+  product, the full alternating factors, the shift word `(xy)^4 x`,
+  and the short-base lamplighter search.
 - `simple_wreath_census.py`, `profiles_census/`,
   `simple_wreath_census.json`: the 18-top, 180-pair census of
   class-poor simple-group wreath products.
@@ -1285,6 +1309,56 @@ from 0.72453 at `d = 2` to 0.06329 at `d = 7`.  This is the first
 construction with both numerical signatures.  The open point is a
 word-growth proof for the inverse limit.  The files are
 `diagonal_tied_growth.py`, `.json` and `.tsv`.
+
+The direct-product diagonal model does not nest, so the valid
+finitely generated version is the diagonal product
+`G = <x,y> <= prod A_{2^i}` with level quotients the full products.
+The quotient exponent falls from 0.648 at `d = 2` to 0.0676 at
+`d = 7`.  A word search at length 12 finds `x^3 = 1` and 404 extra
+kernel words beyond `C_3 * Z`, so `G` is not free.  The first extra
+relation is the law `(x^-1 y x y^-1)^2 = 1`, verified in `A_m` up to
+`m = 1024`.  The law identifies the structure as the lamplighter-type
+extension `A_infinity x| Z`: consecutive conjugates generate `A_4`,
+`A_5`, and so on.  The diameter of the level-`d` product gives a
+subexponential lower bound on the word growth, but the upper bound is
+false.  The group contains `C_2 wr Z`: the disjoint double
+transpositions `(p_(2k) q_(2k))(p_(2k+1) q_(2k+1))` are shifted by
+`y^2`, giving the lamplighter subgroup and exponential word growth.
+The diagonal product is not the both construction; the both
+construction remains open.  The files are `diagonal_product.md`,
+`diagonal_product_words.py`, `.json`, `.tsv`, the law check
+`diagonal_product_law.py`, and the chain check
+`diagonal_product_chain.g`.
+
+The alternating-top family `G_d = G_{d-1} wr A_{m_d}` fixes the
+abelianization obstruction: every level group is perfect.  The
+quotient exponent still decreases (0.2369 at A5, 0.2178 at A6, 0.2037
+at A7, 0.1925 at A8, 0.1831 at A9, 0.1751 at A10).  But the
+lamplighter survives: in `A5 wr A6` the base double transposition and
+a top 5-cycle generate `C2 wr C5` of order 160.  The infinite family
+is expected to have exponential word growth.  The next construction is
+the imprimitive fallback.  The note is `alternating_top.md`.
+
+The imprimitive block-diagonal fallback was then tested:
+`G_d = (G_{d-1} wr A_{b_d})^2`, with the top fixing two orbits of
+`b_d` base blocks.  The class exponent stalls at 0.21443 for fixed
+`b_d = 5`, at 0.19403 for `b_d = d + 4`, and at 0.16505 for the degree
+choice `b_d = N_{d-1}`, while the finite lamplighter size `b_d` grows
+without bound in the last two cases.  The quotient criterion and a
+bounded lamplighter pull in opposite directions.  The note is
+`imprimitive_barrier.md`.
+
+The block-preserving generator search then produced a live candidate.
+Random pairs with `x` a product of disjoint 3-cycles and `y` a product
+of disjoint transpositions generate the full alternating group from
+degree 24 up.  The imprimitive diagonal product uses `m_i = 24 * 2^i`,
+so the level factors are full alternating groups and the quotient
+exponent decreases (0.1361, 0.0993, 0.0703, 0.0487, 0.0333, ...).  The
+word search finds the fixed shift word `(xy)^4 x`, with maximum cycle
+lengths 17, 32, 57, 130 at degrees 24, 48, 96, 192, so the group is
+infinite.  No short involutive base has commuting conjugates under the
+shift, so the obvious lamplighter is absent.  The infinite-group
+criterion remains open.  The note is `imprimitive_diagonal_product.md`.
 
 ### The A5-iterated tower
 

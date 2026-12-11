@@ -1,0 +1,45 @@
+#I  autpgrp package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  alnuth package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  crisp package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  ctbllib package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  factint package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  irredsol package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  laguna package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  packagemanager package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  polenta package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  resclasses package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  sophus package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  tomlib package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+# imprimitive diagonal product checks
+M	24	ORDER	310224200866619719680000	AM	310224200866619719680000	EQ	true
+M	48	ORDER	6206957796268036335431144523686687519260743177338880000000000	AM	
+6206957796268036335431144523686687519260743177338880000000000	EQ	true
+M	96	ORDER	
+495838967435474844604785700770946900579091824325633897722188027419246111404545\
+749993844738018500374491037547369482877152819937280000000000000000000000	AM	
+495838967435474844604785700770946900579091824325633897722188027419246111404545\
+749993844738018500374491037547369482877152819937280000000000000000000000
+ 	EQ	true
+M	192	ORDER	
+177498396573480248526677681691986712982547404871847245942727767492095102375124\
+984415295670295581392546570975762604588998750739042288531756418756552721194051\
+542558474554124109964588833667925112578199562162908736018317326781224832870305\
+016853800921031638549161534507615030513478182623728638296951129429951937249280\
+000000000000000000000000000000000000000000000	AM	
+177498396573480248526677681691986712982547404871847245942727767492095102375124\
+984415295670295581392546570975762604588998750739042288531756418756552721194051\
+542558474554124109964588833667925112578199562162908736018317326781224832870305\
+016853800921031638549161534507615030513478182623728638296951129429951937249280\
+000000000000000000000000000000000000000000000	EQ	true

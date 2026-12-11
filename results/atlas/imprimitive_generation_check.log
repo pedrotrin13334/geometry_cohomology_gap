@@ -1,0 +1,36 @@
+#I  autpgrp package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  alnuth package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  crisp package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  ctbllib package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  factint package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  irredsol package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  laguna package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  packagemanager package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  polenta package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  resclasses package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  sophus package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  tomlib package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+# block-diagonal generation check
+ORDER_W	46656000000
+ORDER_G	2176782336000000000000
+DEGREE_G	50
+TRIAL	1	ORDER	435356467200000000000	EQ	false
+TRIAL	2	ORDER	435356467200000000000	EQ	false
+TRIAL	3	ORDER	181398528000000000000	EQ	false
+TRIAL	4	ORDER	2176782336000000000000	EQ	true
+TRIAL	5	ORDER	217678233600000000000	EQ	false
+TRIAL	6	ORDER	435356467200000000000	EQ	false
+TRIAL	7	ORDER	2176782336000000000000	EQ	true
+TRIAL	8	ORDER	2176782336000000000000	EQ	true

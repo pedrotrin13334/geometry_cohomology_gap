@@ -1,0 +1,10 @@
+m 4 moved 0 identity True
+m 8 moved 0 identity True
+m 16 moved 0 identity True
+m 32 moved 0 identity True
+m 64 moved 0 identity True
+m 128 moved 0 identity True
+m 256 moved 0 identity True
+m 512 moved 0 identity True
+m 1024 moved 0 identity True
+wrote /home/pedro/Documents/code/geometry_cohomology_gap/results/atlas/diagonal_product_law.json and /home/pedro/Documents/code/geometry_cohomology_gap/results/atlas/diagonal_product_law.tsv

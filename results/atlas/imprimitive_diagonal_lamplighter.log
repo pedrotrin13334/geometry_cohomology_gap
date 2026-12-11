@@ -1,0 +1,16 @@
+shift xyxyxyxyx length 9
+involutive candidates 13
+y len 1 support [24, 48, 96, 192] commute False
+xyX len 4 support [24, 48, 96, 192] commute False
+Xyx len 4 support [24, 48, 96, 192] commute False
+yxyXy len 6 support [24, 48, 96, 192] commute False
+yXyxy len 6 support [24, 48, 96, 192] commute False
+xyxyXyX len 9 support [24, 48, 96, 192] commute False
+xyXyxyX len 9 support [24, 48, 96, 192] commute False
+XyxyXyx len 9 support [24, 48, 96, 192] commute False
+XyXyxyx len 9 support [24, 48, 96, 192] commute False
+yxyxyXyXy len 11 support [24, 48, 96, 192] commute False
+yxyXyxyXy len 11 support [24, 48, 96, 192] commute False
+yXyxyXyxy len 11 support [24, 48, 96, 192] commute False
+yXyXyxyxy len 11 support [24, 48, 96, 192] commute False
+wall 1.56 s

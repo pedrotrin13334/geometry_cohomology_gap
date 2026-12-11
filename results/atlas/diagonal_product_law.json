@@ -1,0 +1,67 @@
+{
+ "generated": "2026-12-11T02:12:36.294534+00:00",
+ "source": "diagonal_product_law",
+ "word": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  2,
+  0,
+  3,
+  1,
+  2,
+  0,
+  3
+ ],
+ "law": "(x^-1 y x y^-1)^2 = 1 using x^3 = 1",
+ "rows": [
+  {
+   "m": 4,
+   "moved": 0,
+   "identity": true
+  },
+  {
+   "m": 8,
+   "moved": 0,
+   "identity": true
+  },
+  {
+   "m": 16,
+   "moved": 0,
+   "identity": true
+  },
+  {
+   "m": 32,
+   "moved": 0,
+   "identity": true
+  },
+  {
+   "m": 64,
+   "moved": 0,
+   "identity": true
+  },
+  {
+   "m": 128,
+   "moved": 0,
+   "identity": true
+  },
+  {
+   "m": 256,
+   "moved": 0,
+   "identity": true
+  },
+  {
+   "m": 512,
+   "moved": 0,
+   "identity": true
+  },
+  {
+   "m": 1024,
+   "moved": 0,
+   "identity": true
+  }
+ ],
+ "wall_s": 0.0014834403991699219
+}

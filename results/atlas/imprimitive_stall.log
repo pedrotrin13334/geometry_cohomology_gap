@@ -1,0 +1,28 @@
+fixed blocks (b=5)
+d= 1  b= 5  alpha=0.393088048  lamplighter=0
+d= 2  b= 5  alpha=0.236915532  lamplighter=5
+d= 3  b= 5  alpha=0.216638229  lamplighter=5
+d= 4  b= 5  alpha=0.214647004  lamplighter=5
+d= 5  b= 5  alpha=0.214448240  lamplighter=5
+d= 6  b= 5  alpha=0.214428367  lamplighter=5
+d= 7  b= 5  alpha=0.214426380  lamplighter=5
+d= 8  b= 5  alpha=0.214426181  lamplighter=5
+d= 9  b= 5  alpha=0.214426161  lamplighter=5
+d=10  b= 5  alpha=0.214426159  lamplighter=5
+growing blocks (b=d+4)
+d= 1  b= 5  alpha=0.393088048  lamplighter=0
+d= 2  b= 6  alpha=0.217827437  lamplighter=5
+d= 3  b= 7  alpha=0.195858603  lamplighter=7
+d= 4  b= 8  alpha=0.194154775  lamplighter=7
+d= 5  b= 9  alpha=0.194039309  lamplighter=9
+d= 6  b=10  alpha=0.194032439  lamplighter=9
+degree blocks (b=N_{d-1})
+d= 1  b=5  alpha=0.393088048  lamplighter=0
+d= 2  b=5  alpha=0.236915532  lamplighter=5
+d= 3  b=50  alpha=0.166727505  lamplighter=49
+d= 4  b=5000  alpha=0.165045937  lamplighter=4999
+d= 5  b=50000000  alpha=0.165045564  lamplighter=49999999
+d= 6  b=5000000000000000  alpha=0.165045564  lamplighter=4999999999999999
+d= 7  b=50000000000000000000000000000000  alpha=0.165045564  lamplighter=49999999999999999999999999999999
+d= 8  b=5000000000000000000000000000000000000000000000000000000000000000  alpha=0.165045564  lamplighter=4999999999999999999999999999999999999999999999999999999999999999
+wall 0.774 s
