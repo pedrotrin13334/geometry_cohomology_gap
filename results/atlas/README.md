@@ -202,17 +202,29 @@ soon as it is computed.
   `grigorchuk_fiber_ball.py`, `grigorchuk_tower_orbit.py`,
   `grigorchuk_contraction_test.py`, `grigorchuk_contraction_test3.py`,
   `grigorchuk_sections_to_gap.py`, `grigorchuk_level3_sections.g`,
-  `grigorchuk_six_to_gap.py`, `grigorchuk_six_level3.g`: the
-  Grigorchuk-fibered alternating family, the non-nested pure-Gamma
-  sequence, the corrected recursive class exponent, the level-2
-  two-generation check and word ball, the recursive fibered tree orbit
-  to six stages, the level-2 and level-3 contraction and ball tests,
-  the GAP generation correction that shows the four fixed generators
-  miss the new `A_5^2` kernel, and the six-generator check that the
-  extra sequences do not break the graph.
+  `grigorchuk_six_to_gap.py`, `grigorchuk_six_level3.g`,
+  `grigorchuk_kernel_generator_to_gap.py`,
+  `grigorchuk_kernel_level3.g`: the Grigorchuk-fibered alternating
+  family, the non-nested pure-Gamma sequence, the corrected recursive
+  class exponent, the level-2 two-generation check and word ball, the
+  recursive fibered tree orbit to six stages, the level-2 and level-3
+  contraction and ball tests, the GAP generation correction that shows
+  the four fixed generators miss the new `A_5^2` kernel, the
+  six-generator check that the extra sequences do not break the graph,
+  and the kernel-generator check that repairs the generation.
+- `kernel_generator_tower.md`: the five-generator finite generation of
+  the full fibered tower, the level-3 GAP orders and class numbers, the
+  class exponent trade-off, and the open infinite-growth step.
+- `conjugacy_growth_route.md`, `grigorchuk_five_ball_classes.py`: the
+  conjugacy depth route, the Osin quotient construction, and the
+  five-generator level-3 ball and cycle-type census.
+- `bishop_schesler_tower.md`, `bishop_schesler_class.py`: the
+  Bishop-Schesler wreath tower, the decaying class exponent with a
+  fixed top degree, the absolute class number growth, and the H-norm
+  contraction obstacle.
 - `fiber_product_generation_barrier.md`: the graph lemma and the
   theoretical proof that a graph subgroup of a fiber product misses the
-  new base kernel.
+  new base kernel, together with the kernel-generator repair.
 - `simple_wreath_census.py`, `profiles_census/`,
   `simple_wreath_census.json`: the 18-top, 180-pair census of
   class-poor simple-group wreath products.
@@ -1445,12 +1457,17 @@ fixed lifts form a graph of a homomorphism from `G_2` to
 `A_5 wr C_2`, and a graph subgroup misses the new base `A_5^2`.  The
 natural six-generator repair also fails: GAP gives
 `|<A,B,C,D,X,Y>| = 28,800` at level 3, not 103,680,000, so the extra
-sequences do not break the graph.  A general proof that the tower is
-not finitely generated is still open.  The class exponent applies to
-the full level groups, but a finitely generated realization of the
-full tower is missing.  The level-2 and level-3 balls and the
-recursive orbit computed earlier are for the four-generator diagonal
-subgroup.  The note is `grigorchuk_fiber_family.md`.
+sequences do not break the graph.  A kernel generator does break it.
+A compatible sequence whose new top section is a kernel element joins
+the four lifts.  GAP gives order 103,680,000 for the full level-3
+group for each of four kernel choices.  The full group has 1,325
+classes against 65 for the graph.  The five compatible sequences
+generate the full tower at every level.  The class exponent of the
+growing tower decays, so the quotient criterion holds for the full
+tower.  The infinite conjugacy growth is open.  The level-2 and
+level-3 balls and the recursive orbit computed earlier are for the
+four-generator diagonal subgroup.  The notes are
+`grigorchuk_fiber_family.md` and `kernel_generator_tower.md`.
 
 ### The A5-iterated tower
 

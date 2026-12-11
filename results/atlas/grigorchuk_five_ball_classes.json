@@ -1,0 +1,64 @@
+{
+ "generated": "2026-12-11T05:01:54.954789+00:00",
+ "source": "grigorchuk_five_ball_classes",
+ "generators": "A,B,C,D,W0 and inverses",
+ "cap": 300000,
+ "capped": true,
+ "rows": [
+  {
+   "R": 0,
+   "ball": 1,
+   "types": 1,
+   "new_types": 1
+  },
+  {
+   "R": 1,
+   "ball": 11,
+   "types": 6,
+   "new_types": 5
+  },
+  {
+   "R": 2,
+   "ball": 81,
+   "types": 17,
+   "new_types": 11
+  },
+  {
+   "R": 3,
+   "ball": 463,
+   "types": 27,
+   "new_types": 10
+  },
+  {
+   "R": 4,
+   "ball": 2264,
+   "types": 41,
+   "new_types": 14
+  },
+  {
+   "R": 5,
+   "ball": 10112,
+   "types": 57,
+   "new_types": 16
+  },
+  {
+   "R": 6,
+   "ball": 41388,
+   "types": 84,
+   "new_types": 27
+  },
+  {
+   "R": 7,
+   "ball": 156224,
+   "types": 105,
+   "new_types": 21
+  },
+  {
+   "R": 8,
+   "ball": 300000,
+   "types": 119,
+   "new_types": 14
+  }
+ ],
+ "wall_s": 38.7760055065155
+}

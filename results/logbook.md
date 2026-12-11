@@ -4036,3 +4036,67 @@ applies to the full level groups, but a finitely generated realization
 of the full tower is missing.  The earlier four-generator balls and
 orbits are for the diagonal subgroup.  The note is
 `fiber_product_generation_barrier.md`.
+
+The kernel generator then repaired the obstruction.  A compatible
+sequence W whose new top section is a kernel element breaks the graph.
+At level 3 the four lifts plus W generate the full group of order
+103,680,000, not the graph of order 28,800.  GAP checks four kernel
+choices (3-cycle in one block, 3-cycle in both, 3-cycle and inverse,
+5-cycle) and all four give the full order.  The full group has 1,325
+conjugacy classes, the graph has 65.  The exact exponents in the fixed
+m=5 model are 0.4065 and 0.3895, so the fixed tower does not decay.
+The growing tower with m_d=|G_{d-1}| has the class bound 0.773976,
+0.324092, 2.15185e-6 and exp(-6.796e10), so the quotient criterion
+holds.  The decay requires m_d log m_d to dominate the accumulated log
+order, which ties it to super-exponential local degrees.  The five
+compatible sequences generate the full tower at every level, so the
+full tower is finitely generated and residually finite.  The infinite
+conjugacy growth is open.  The files are
+`grigorchuk_kernel_generator_to_gap.py`, `grigorchuk_kernel_level3.g`,
+and `kernel_generator_tower.md`.
+
+The five-generator level-3 ball was then censused.  The symmetric
+closure of A,B,C,D,W0 acts on 400 points.  The ball sizes for R=1 to 8
+are 11, 81, 463, 2,264, 10,112, 41,388, 156,224 and 300,000 (capped).
+The numbers of distinct cycle types are 6, 17, 27, 41, 57, 84, 105 and
+119.  The full level-3 group has 1,325 classes, so the cycle-type count
+is a lower bound for the ball class count and the ball class count is
+at most 1,325.  The type count grows far slower than the ball.  The
+ball is far from free, since ten symmetric generators would give about
+10^8 words at R=8.  The census is a diagnostic for the conjugacy depth
+route, not a proof.  The files are `grigorchuk_five_ball_classes.py`
+and its JSON.
+
+The conjugacy growth route was then written down.  The level class
+number is a lower bound for the ball class count, not an upper bound,
+because the quotient map sends G-classes onto G_d-classes.  The upper
+bound needs a conjugacy depth lemma: at a level d(R) the G_d-classes on
+the ball must equal the profinite classes.  If the depth is at most a
+doubly exponential function of R, the super-exponential decay of the
+class exponent makes k(G_{d(R)}) subexponential.  The Osin
+construction over the profinite completion would then give a finitely
+generated group with the same level quotients and conjugacy classes
+equal to the profinite classes.  The construction adds relations in
+the residual, which are trivial in every G_d.  The local block A_m has
+diameter 6, 10, 12, 17, 21 for m=5 to 9 with a 3-cycle and an m-cycle,
+consistent with a quadratic diameter, so the blocks do not force
+super-exponential word growth.  The note is `conjugacy_growth_route.md`.
+
+The Bishop-Schesler wreath tower was then tested on the quotient side.
+Its level groups are iterated wreath products with the top degree fixed
+and the deeper degrees growing.  Using the exact Burnside profile for
+degrees at most 10 and the leading identity term for larger degrees,
+the class exponent decays.  With top degree 5 and fast deeper degrees
+5, 10, 100, 1000, 10^4, 10^5, 10^6, 10^7 the exponents are 0.201112,
+0.0482411, 0.011602, 0.00291605, 0.000750966, 0.000198106 and
+5.34504e-05.  The linear sequence 5 to 10, 20, 100, 1000 gives 0.257137
+down to 0.0116009.  The exponent decays even with a fixed top degree,
+because the base is repeated and the deeper degrees grow.  The absolute
+class number at the separation depth still grows.  At depth 2 to 4 of
+the fast sequence the log class numbers are 8.08e9, 8.08e14 and
+8.08e18, and at depth log R the level class number can exceed any
+polynomial in R.  The H-norm contraction halves the number of
+H-factors, not the word length of an H-factor, so it is not a word
+growth recursion.  The construction is finitely generated and branch
+and has a conjugacy-preserving Frattini embedding, but its infinite
+growth is open.  The note is `bishop_schesler_tower.md`.
