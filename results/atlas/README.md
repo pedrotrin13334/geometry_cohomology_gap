@@ -230,6 +230,10 @@ soon as it is computed.
   `pingpong_pair.py`, `.json`, `.tsv`: the free-subgroup question for
   the Bishop-Schesler group, the symbolic multi-spine search, the pair
   search, and the open boundary test.
+- `free_subgroup_theorem.md`: the Neumann-Segal subgroup inside the
+  Bishop-Schesler group, the free subgroup on two generators, and
+  exponential word growth.  This closes the residually finite branch
+  form of Guba-Sapir negatively.
 - `fiber_product_generation_barrier.md`: the graph lemma and the
   theoretical proof that a graph subgroup of a fiber product misses the
   new base kernel, together with the kernel-generator repair.
@@ -1502,14 +1506,15 @@ which is subexponential.  The proof is in `infinite_side_theorem.md`.
 
 ### The Guba-Sapir variant
 
-The group is a candidate counterexample to the residually finite branch
-form of Guba-Sapir, provided its word growth is exponential.  The
-missing lemma is a free subgroup.  The symbolic section search in
-`pingpong_status.md` shows that multi-spine words exist, so the
-single-spine obstruction is false, but a ping-pong pair is not yet
-proved.  If the free subgroup exists, the group has exponential word
-growth and subexponential conjugacy growth.  If not, it is probably of
-intermediate growth.
+The group is a counterexample to the residually finite branch form of
+Guba-Sapir.  The alternating level groups contain the Neumann-Segal
+group as a subgroup.  The degrees are unbounded, so the Neumann-Segal
+theorem gives a free subgroup on two generators.  Hence the word growth
+is exponential.  With the subexponential conjugacy growth bound, the
+group has exponential word growth and subexponential conjugacy growth.
+The proof is in `free_subgroup_theorem.md`.  The construction does not
+give a finite presentation, so the finitely presented conjecture is not
+addressed.  It contains a free subgroup, so it is non-amenable.
 
 ### The A5-iterated tower
 

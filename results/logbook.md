@@ -4152,3 +4152,19 @@ and on a finite level bijectivity forces the sets to be complementary,
 so the finite search is degenerate.  The free-subgroup question remains
 open.  The files are `pingpong_pair.py`, its JSON and TSV, and the
 updated `pingpong_status.md`.
+
+The free subgroup was then proved structurally.  The Bishop-Schesler
+group contains the Neumann-Segal group of its alternating level groups.
+Lemma 4.3 gives the first-level decomposition, and the rigid
+stabilizers contain the rooted alternating groups.  The top groups
+conjugate them to all vertices, so the iterated wreath product
+`W_l = B_0 wr ... wr B_l` is a subgroup for every `l`.  The degrees
+`|X_l| = |Q_l| + 5` are unbounded because the Grigorchuk quotients
+grow.  The Neumann-Segal theorem (arXiv:1510.08830, Section 6) then
+gives `F_2`.  Hence the word growth is exponential.  With the H-norm
+and base-growth recursion, the group has exponential word growth and
+subexponential conjugacy growth.  It is a counterexample to the
+residually finite branch form of Guba-Sapir.  The construction does not
+give a finite presentation, so the finitely presented conjecture is not
+addressed, and the group is non-amenable because it contains `F_2`.
+The proof is in `free_subgroup_theorem.md`.

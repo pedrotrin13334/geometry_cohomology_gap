@@ -91,5 +91,8 @@ The Bishop-Schesler tower satisfies the level quotient criterion for a
 growing quotient sequence.  It is finitely generated and branch, and
 it has a conjugacy-preserving Frattini embedding of the base `G`.  The
 infinite side is proved for a base of subexponential growth by the
-H-norm and base-growth recursion.  With the Grigorchuk base the group
-has both required properties.  See `infinite_side_theorem.md`.
+H-norm and base-growth recursion.  The word growth is exponential by
+the Neumann-Segal subgroup in `free_subgroup_theorem.md`.  With the
+Grigorchuk base the group has both required properties and is a
+counterexample to the residually finite branch form of Guba-Sapir.
+See `infinite_side_theorem.md` and `free_subgroup_theorem.md`.

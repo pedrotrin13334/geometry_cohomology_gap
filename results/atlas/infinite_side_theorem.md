@@ -138,3 +138,17 @@ The proof does not use the fiber tower.  The fiber tower remains a
 second construction with the quotient side and finite generation.  The
 conjugacy depth lemma stated in `conjugacy_growth_route.md` is not
 needed for this route.
+
+## Exponential word growth
+
+The Neumann-Segal subgroup of the alternating level groups gives a free
+subgroup on two generators.  The proof is in
+`free_subgroup_theorem.md`.  Hence the word growth of `Gamma` is
+exponential.  With the subexponential conjugacy growth bound above,
+`Gamma` is a finitely generated residually finite branch group with
+exponential word growth and subexponential conjugacy growth.  It is a
+counterexample to the residually finite branch form of Guba-Sapir.
+
+The construction does not give a finite presentation, so the finitely
+presented conjecture is not addressed.  It contains `F_2`, so it is
+non-amenable and does not address the amenable version.

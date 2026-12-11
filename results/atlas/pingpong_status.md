@@ -113,10 +113,9 @@ is degenerate.
 
 ## Status
 
-Open. The construction is a candidate for the residually finite branch
-Guba-Sapir counterexample, but the free-subgroup lemma is not proved.
-The intermediate-growth outcome remains equally plausible. The symbolic
-search removes the single-spine objection and produces candidates, but
-it does not settle the question. The next test is a symbolic boundary
-argument or an identification of a Neumann-Segal subgroup inside the
-Bishop-Schesler group.
+Settled by `free_subgroup_theorem.md`. The Bishop-Schesler group
+contains the Neumann-Segal group of its alternating level groups as a
+subgroup. The degrees are unbounded, so the Neumann-Segal theorem gives
+\(F_2\). The free subgroup does not come from a finite ping-pong pair.
+The finite search records the route and its limits. The
+intermediate-growth outcome is excluded.
