@@ -140,6 +140,20 @@ soon as it is computed.
   `growing_alternating_base_g3_trials.g`,
   `run_growing_alternating_base.sh`: the growing-alternating-base
   family, its two-generator recursion and the generation tests.
+- `infinite_group_growth.py`, `infinite_group_growth.json`,
+  `infinite_group_growth.tsv`, `run_infinite_group_growth.sh`: the
+  inverse-limit orbit growth of the same family, showing exponential
+  word growth.
+- `grigorchuk_infinite_growth.md`: the infinite-group subexponential
+  conjugacy growth theorem for the standard Grigorchuk group, its
+  level-quotient cube-root contrast, and the five-site records.
+- `hybrid_both.md`, `hybrid_orbit_growth.py`,
+  `hybrid_orbit_growth.json`, `hybrid_orbit_growth.tsv`: the
+  Grigorchuk-alternating hybrid, its polynomial orbit growth, and the
+  lamplighter obstruction.
+- `diagonal_tied_growth.py`, `diagonal_tied_growth.json`,
+  `diagonal_tied_growth.tsv`: the diagonal tying, with polynomial
+  orbit growth and quotient exponent tending to zero.
 - `simple_wreath_census.py`, `profiles_census/`,
   `simple_wreath_census.json`: the 18-top, 180-pair census of
   class-poor simple-group wreath products.
@@ -1209,9 +1223,68 @@ for `A6 wr A5` and `A7 wr A5`, at level 3 for the `A5`-tower group of
 order `60^31`, and for `A7 wr (A6 wr A5)` of order `3.9965e116`.  The
 explicit level-2 pair generates `A6 wr A5`.
 
+The infinite orbit of the zero vertex was computed directly in the
+inverse limit for `m_d = d+4`.  At word radius 40 the ball has
+2,072,450 vertices, and the ratio `B(R)/B(R-1)` stays between 1.198
+and 1.201 from `R = 35` to `39`.  The orbit growth is exponential, so
+the word growth of `G` is exponential.  The easy bound conjugacy
+growth `<=` word growth gives nothing, and subexponential conjugacy
+growth of the infinite group needs a direct class bound.  The
+computation takes 111 seconds and 1.0 GB.
+
 This is a level-dependent self-similar group, not a fixed-alphabet
 one, which the barrier theorem forbids.  The construction, proof and
 tables are in `growing_alternating_base.md`.
+
+### The Grigorchuk group and the infinite-group target
+
+The infinite-group version of the target is met by the standard
+Grigorchuk group, the 4-state binary self-similar group (`grig012`,
+`GrigorchukGroups([1,2,3])`).  Its conjugacy growth is intermediate,
+with
+
+    (1/n) exp(n^0.5) < f(n) < (1/n) exp(n^0.767)
+
+up to constants, so `f(n) = exp(o(n))`.  The lower bound is the
+branch-group estimate and the upper bound uses Bartholdi's
+word-growth bound (arXiv:1409.8222).
+
+The quotient is different.  The level class numbers of `grig012` are
+2, 5, 20, 61, 619 and 61,216 at orders 2, 8, 128, 4096, `2^22` and
+`2^42`.  The ratio `k(G_n)/|G_n|^{1/3}` is nearly constant near 3.8,
+and the cube-root conjecture gives `k(G_n) = Theta(|G_n|^{1/3})`, so
+the level-quotient exponent tends to 1/3, not 0.  The Grigorchuk
+group is subexponential for the infinite group, not at the quotient.
+
+The two targets are therefore genuinely different.  The
+growing-alternating-base family is the quotient candidate and has
+exponential word growth.  The Grigorchuk group is the infinite-group
+example and has a positive quotient exponent.  The paper should state
+both measures and use the Grigorchuk group for the infinite-group
+claim and the level-wise five-site data for the atlas.  The full note
+is `grigorchuk_infinite_growth.md`.
+
+The Grigorchuk-alternating hybrid `G_d = A_{m_d} wr Gamma_{d-1}` was
+the first attempt at both properties at once.  Its orbit growth is
+polynomial: at `d = 18` the ball at radius 120 is 7,249 with ratio
+1.009, and the ball grows by about 660 vertices per 10 steps after
+radius 50.  But the hybrid is a full wreath product, so the
+alternating base is an independent lamplighter layer.  The number of
+base configurations grows like `(m!)^B(R)` with `B(R)` polynomial,
+which is exponential in the word length.  The hybrid therefore fails
+the infinite-group criterion.  The both construction remains open: the
+alternating action must be tied to the self-similar structure, not an
+independent base.  The note is `hybrid_both.md`.
+
+The diagonal tying removes the lamplighter.  Let `A_{m_d}` act by the
+same element in every Grigorchuk block, with `m_d = 2^d`.  The level
+group is `A_{m_d} x Gamma_{d-1}`, a single diagonal copy of the
+alternating group.  The orbit growth is polynomial (ball 20,201 at
+`d = 11`, radius 100, ratio 1.020), and the quotient exponent falls
+from 0.72453 at `d = 2` to 0.06329 at `d = 7`.  This is the first
+construction with both numerical signatures.  The open point is a
+word-growth proof for the inverse limit.  The files are
+`diagonal_tied_growth.py`, `.json` and `.tsv`.
 
 ### The A5-iterated tower
 

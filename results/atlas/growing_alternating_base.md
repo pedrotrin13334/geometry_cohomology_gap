@@ -119,14 +119,45 @@ The files are `growing_alternating_base.g`,
 `growing_alternating_base_g3_trials.g`, their logs and timing logs,
 and the reproduction script `run_growing_alternating_base.sh`.
 
+## Word growth of the infinite group
+
+The infinite orbit of the zero vertex was computed directly in the
+inverse limit for `m_d = d+4`, with level `D = 50` and word radius 40.
+The ball sizes are
+
+| R | ball | ratio |
+|---|---|---|
+| 20 | 44,191 | 1.3005 |
+| 25 | 135,518 | 1.2227 |
+| 30 | 340,199 | 1.1952 |
+| 35 | 833,699 | 1.1989 |
+| 40 | 2,072,450 | 1.1984 |
+
+The ratio `B(R)/B(R-1)` stays between 1.198 and 1.201 from `R = 35`
+to `39`.  The orbit growth is exponential, and the word growth of
+`G` is at least the orbit growth, so `G` has exponential word
+growth.
+
+The easy bound `conjugacy growth <= word growth` therefore gives
+nothing.  Subexponential conjugacy growth of the infinite group would
+need a direct bound on conjugacy classes.  The level-quotient result
+does not supply it.
+
+The computation takes 111 seconds and 1.0 GB.  The files are
+`infinite_group_growth.py`, `.json`, `.tsv` and the logs.
+
 ## Status
 
-The family is a two-generated, level-transitive group of automorphisms
-of a spherically homogeneous tree with perfect level groups and
+The family is a two-generated group with perfect, two-generated level
+quotients and
 
     k(G_d) = |G_d|^{o(1)}.
 
-It is the candidate.  The remaining work for the paper is to fix the
-definition of level-dependent self-similarity, state the exact growth
-condition on `m_d`, and present the two-generator theorem and the
-class-number bound as the main construction.
+That is the level-quotient candidate.  The infinite group has
+exponential word growth, so it is not a Grigorchuk-type
+intermediate-growth group.  Whether its conjugacy growth is
+subexponential remains open and requires a direct class bound.  The
+remaining work for the paper is to fix the definition of
+level-dependent self-similarity, state the exact growth condition on
+`m_d`, and present the two-generator theorem and the class-number
+bound as the main construction.
