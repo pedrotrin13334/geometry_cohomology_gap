@@ -114,6 +114,18 @@ soon as it is computed.
   `a4_g2_classes.tsv`, `a5_g2_classes.tsv`, `run_level4_row.sh`: the
   full level-4 row for A4, A5, A6 and A7, with level-3 and `S`
   validations for every base.
+- `growing_rank_census.py`, `growing_rank_census.json`,
+  `growing_rank_census.tsv`, `run_growing_rank_census.sh`: the
+  composition-factor census of the 529 level groups of the 144
+  representatives of the four small universes, levels 1 to 4, order
+  cap `1e16`.
+- `aleshin/aleshin_levels.g`, `aleshin/aleshin_levels.json`,
+  `aleshin/aleshin_levels.tsv`, `aleshin/run_aleshin_levels.sh`: the
+  level-group test of the 3-state binary Aleshin automaton, levels 1
+  to 8, all 2-groups.
+- `fixed_alphabet_barrier.md`: the composition-factor theorem that
+  bounds the alternating degree of a level group by the alphabet size,
+  the growing-root construction that escapes it, and the open problem.
 - `simple_wreath_census.py`, `profiles_census/`,
   `simple_wreath_census.json`: the 18-top, 180-pair census of
   class-poor simple-group wreath products.
@@ -1023,6 +1035,79 @@ which is the target the tower searches have not reached at finite
 depth.  The natural next step is a self-similar construction whose
 level quotients contain these growing-rank wreath products as
 sections.
+
+### Growing-rank census of the level groups
+
+The growing-rank formula is a finite-group theorem.  A self-similar
+realization would need level groups whose sections contain `A_k wr S_m`
+with `k` growing with the level.  A necessary condition is a
+nonabelian simple alternating composition factor `A_k` whose degree
+grows with the level.
+
+The census factors the exact level groups of all 144 representatives
+of the four exhaustive small universes: 42 three-state binary
+automata, 34 two-state ternary, 43 three-state ternary and 25
+four-state binary.  The level actions are computed by FR's
+`ActivityPerm` and GAP's `CompositionSeries` gives the factor orders,
+at an order cap of `1e16`.  The 529 level groups run to level 4,
+except four two-state ternary representatives and the three-state
+ternary universe, which stop at level 3.  All are within the cap.  The
+largest has order 7,412,080,755,407,364.
+
+Every composition factor has order 2 or 3.  There are 1,458 factors of
+order 2 and 759 of order 3 among the 514 nontrivial level groups, and
+15 level groups are trivial.  No level group has a nonabelian simple
+factor, so no level group has an `A_k` section with `k >= 5`, and the
+maximum alternating degree is 0 in every one of the 529 rows.  The
+screened universes are solvable at these depths.
+
+The deep towers give the constant-degree controls: the `A5` tower has
+an `A5` factor at degree 5, the `A6` tower `A6` at 6 and the `A7`
+tower `A7` at 7, each fixed at every level.  The `A4` tower is
+solvable, like the screened universes.  The census is negative at the
+computed depth: the growing-rank mechanism is not realized by any
+representative of the four exhaustive small universes.  A realization
+with a larger alphabet, more states or deeper levels is not excluded,
+but the natural small candidates are ruled out as sections of their
+level groups.
+
+The computation takes 82 seconds with 8 niced GAP workers.
+`run_growing_rank_census.sh` reproduces it, and
+`growing_rank_census.py` writes `growing_rank_census.json` and
+`growing_rank_census.tsv`, with one row per level group.
+
+### The fixed-alphabet barrier
+
+The negative census is a special case of a structural theorem.  Let
+`G` act on the rooted `m`-ary tree and let `G_n` be its level-`n`
+quotient.  Then `G_n` is a subgroup of the `n`-fold wreath product of
+`S_m`.  A subgroup of a wreath product has composition factors of
+subgroups of the two factors, and a subgroup of a direct product has
+factors of subgroups of the factors.  Hence every composition factor
+of `G_n` is a factor of a subgroup of `S_m`.  If `A_k` is a factor,
+then `k <= m`, independent of the level and the number of states.  For
+`m <= 4` every level group is solvable.
+
+The growing-rank wreath `A wr S_n` has an `A_n` factor, so it cannot
+be a section of an `m`-ary level group once `n > m`.  No
+fixed-alphabet self-similar group can realize the `|G|^{o(1)}`
+mechanism through growing alternating factors.  The census's factors
+of order 2 and 3 are the factors of `S_2` and `S_3`.  The A5, A6 and
+A7 towers attain the bound at degrees 5, 6 and 7, and the A4 tower is
+the solvable `m = 4` case.
+
+The Aleshin automaton, the 3-state binary automaton generating the
+free group `F3`, confirms the binary case.  Its level groups at levels
+1 to 8 are all 2-groups, with orders 2, 4, 16, 128, 1024, 16384,
+2097152 and 17179869184.  The test takes about 1.4 seconds and is in
+`aleshin/`.
+
+The escape is to grow the alphabet with the level.  On a spherically
+homogeneous tree with root degree `n` and a fixed binary group `A`
+below, the level-2 quotient is `A wr S_n`, with `k = p_{c_A}(n)` and
+`alpha = O(1/(sqrt(n) log n))` tending to zero.  The full proof, the
+growing-root construction and the open problem are in
+`fixed_alphabet_barrier.md`.
 
 ### The A5-iterated tower
 

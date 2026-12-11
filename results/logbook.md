@@ -3537,3 +3537,58 @@ their refiners are populated.  The database now has the tables
 `v_site_refinement`, `v_independent_site_witness`,
 `v_independent_site_coverage` and `v_all_independent_sites_necessary`.
 The rebuild takes 3.07 seconds and the file is 11.8 MB.
+
+The growing-rank census then tested whether the mechanism is realized
+by the small automata.  For each of the 144 representatives of the four
+exhaustive small universes (42 three-state binary, 34 two-state
+ternary, 43 three-state ternary and 25 four-state binary) the exact
+level groups were computed with FR's `ActivityPerm`, and their
+composition factors were read from GAP's `CompositionSeries` at an
+order cap of `1e16`.  The 529 level groups run to level 4, except four
+two-state ternary representatives and the three-state ternary universe,
+which stop at level 3.  All fit under the cap, the largest with order
+7,412,080,755,407,364.  Every factor has order 2 or
+3: 1,458 factors of order 2 and 759 of order 3 over 514 nontrivial
+groups, with 15 trivial level groups.  No nonabelian simple factor
+occurs, so no level group has an `A_k` section with `k >= 5` and the
+maximum alternating degree is 0 in every row.  The deep towers give
+the constant controls, `A5` at degree 5, `A6` at 6 and `A7` at 7,
+fixed at every level, while the `A4` tower is solvable.  The census is
+negative at the computed depth, so the growing-rank mechanism is not
+realized by any of the screened automata.  The computation takes 82
+seconds with 8 niced GAP workers; `growing_rank_census.py` writes
+`growing_rank_census.json` and `growing_rank_census.tsv`.
+
+The Aleshin automaton was then tested as the natural free candidate
+outside the screened set.  It is the 3-state binary automaton
+generating `F3` (Vorobets and Vorobets, 2007), with transition table
+`[[3,2],[2,3],[1,1]]` and outputs `[(1,2),(1,2),()]`.  Its level
+groups at levels 1 to 8 are all 2-groups, with orders 2, 4, 16, 128,
+1024, 16384, 2097152 and 17179869184, and every one is solvable.  The
+test takes about 1.4 seconds and is saved in `aleshin/`.
+
+The negative is in fact a structural theorem.  A level group of a
+self-similar group on the rooted `m`-ary tree is a subgroup of the
+`n`-fold wreath product of `S_m`.  A subgroup of a wreath product has
+composition factors of subgroups of the factors, and a subgroup of a
+direct product has factors of subgroups of the factors.  Hence every
+composition factor of a level group is a factor of a subgroup of
+`S_m`, and an alternating factor `A_k` satisfies `k <= m`.  For
+`m <= 4` every level group is solvable.  The growing-rank wreath
+`A wr S_n` has an `A_n` factor, so it cannot be a section of an
+`m`-ary level group once `n > m`, and no fixed-alphabet self-similar
+group can realize the `k = |G|^{o(1)}` mechanism through growing
+alternating factors.  The census's factors of order 2 and 3 are the
+factors of `S_2` and `S_3`.  The A5, A6 and A7 towers attain the bound
+at degrees 5, 6 and 7, and the A4 tower is the solvable `m = 4` case.
+The proof and the consequences are in `fixed_alphabet_barrier.md`.
+
+The escape is to grow the alphabet with the level.  A spherically
+homogeneous tree with root degree `n` and a fixed binary group `A`
+below has level-2 quotient `A wr S_n`, with `k = p_{c_A}(n)` and
+`alpha = O(1/(sqrt(n) log n))` tending to zero.  The level-1 quotient
+is `S_n`, with `k = p(n)`.  Deeper levels are the iterated `A`-wreath
+over `S_n`.  A single-group version uses level degrees `m_d` tending
+to infinity.  This is the growing-root family, a family of automata
+with `n` root letters and a fixed binary automaton below.  It is the
+only place the growing-rank mechanism can live.

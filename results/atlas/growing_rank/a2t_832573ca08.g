@@ -1,0 +1,22 @@
+LoadPackage("fr");;
+trans := [[2, 2, 2], [1, 1, 1]];;
+outs := [(1,2,3),(2,3)];;
+g1 := MealyElement(trans, outs, 1);;
+g2 := MealyElement(trans, outs, 2);;
+for n in [1..4] do
+  G1 := ActivityPerm(g1, n);;
+  G2 := ActivityPerm(g2, n);;
+  P := Group(G1,G2);;
+  sz := Size(P);;
+  if sz <= 10000000000000000 then
+    s := CompositionSeries(P);;
+    orders := List([1..Length(s)-1],
+                   i -> Size(s[i]) / Size(s[i+1]));;
+    Print("RANK\ta2t_832573ca08\t", String(n), "\t", String(sz), "\t", orders,
+          "\n");;
+  else
+    Print("RANK\ta2t_832573ca08\t", String(n), "\t", String(sz), "\tCAP\n");;
+    break;;
+  fi;;
+od;;
+QUIT;

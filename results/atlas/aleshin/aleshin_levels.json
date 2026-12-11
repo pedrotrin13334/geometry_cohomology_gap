@@ -1,0 +1,98 @@
+{
+ "generated": "2026-12-11T01:08:20.280561+00:00",
+ "source": "aleshin_levels",
+ "automaton": "Aleshin, 3 states a,b,c over {0,1}, free group F3",
+ "references": [
+  "M. Vorobets and Ya. Vorobets, On a series of finite automata defining free transformation groups, 2007",
+  "arXiv:2405.17695, the Aleshin automaton is the smallest binary automaton generating a free nonabelian group"
+ ],
+ "trans": [
+  [
+   3,
+   2
+  ],
+  [
+   2,
+   3
+  ],
+  [
+   1,
+   1
+  ]
+ ],
+ "outs": [
+  "(1,2)",
+  "(1,2)",
+  "()"
+ ],
+ "wreath_recursion": "a=(01)(c,b), b=(01)(b,c), c=(a,a)",
+ "method": "FR ActivityPerm and GAP Size/IsSolvable",
+ "wall_s": 1.38,
+ "maxrss_kb": 142720,
+ "levels": [
+  {
+   "n": 1,
+   "order": 2,
+   "solvable": true,
+   "factorization": {
+    "2": 1
+   }
+  },
+  {
+   "n": 2,
+   "order": 4,
+   "solvable": true,
+   "factorization": {
+    "2": 2
+   }
+  },
+  {
+   "n": 3,
+   "order": 16,
+   "solvable": true,
+   "factorization": {
+    "2": 4
+   }
+  },
+  {
+   "n": 4,
+   "order": 128,
+   "solvable": true,
+   "factorization": {
+    "2": 7
+   }
+  },
+  {
+   "n": 5,
+   "order": 1024,
+   "solvable": true,
+   "factorization": {
+    "2": 10
+   }
+  },
+  {
+   "n": 6,
+   "order": 16384,
+   "solvable": true,
+   "factorization": {
+    "2": 14
+   }
+  },
+  {
+   "n": 7,
+   "order": 2097152,
+   "solvable": true,
+   "factorization": {
+    "2": 21
+   }
+  },
+  {
+   "n": 8,
+   "order": 17179869184,
+   "solvable": true,
+   "factorization": {
+    "2": 34
+   }
+  }
+ ]
+}
