@@ -1,0 +1,22 @@
+{
+ "generated": "2026-12-11T00:17:45.639274+00:00",
+ "source": "a6_base_formula",
+ "method": "base-element cycle-index formula",
+ "base_classes": 931,
+ "totals": {
+  "A4": "4606382548048",
+  "A5": "535356351621840",
+  "PSL27": "32151470139337984",
+  "A6": "1185787981097921488",
+  "A7": "568653045258203529372",
+  "A8": "75889576223661001831240960",
+  "M11": "8461681520987727647440",
+  "M12": "539092152885063139586534415"
+ },
+ "validation": {
+  "checked": 215,
+  "mismatches": 0,
+  "examples": []
+ },
+ "per_class_file": "/home/pedro/Documents/code/geometry_cohomology_gap/results/atlas/a6_base_formula.tsv"
+}

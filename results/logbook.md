@@ -3448,3 +3448,25 @@ two-level rate was a small-order transient, and the class rate per
 level approaches log 2.  The C core stops at level 7 because level 8
 acts on 65,536 points and the point encoding is 16-bit.  The 4-ary
 family is exponential at the measured depth.
+
+The A6 tower was then completed at level 3 by a general sigma-orbit
+cycle-index formula.  For `g = (a; sigma)`, the cycles of `sigma`
+replace the blocks and the products `P_C` of the `a`'s around each
+cycle replace the `a_i`.  The centralizer is an extension of
+`prod C(P_C)` by the stabilizer `T` of the `P_C` conjugacy decoration,
+and the Burnside average factorizes over the `tau`-orbits of
+`sigma`-cycles.  The formula reduces to the base-element formula when
+`sigma = id`, and it was validated against all 267 cached GAP rows at
+the first full run and 282 at the timed rerun, with 0 mismatches in
+both.  It then computed all 2,744 classes in one Python pass, and the
+full pass takes 11 seconds and 17 MB.  The A6 tower has
+`k = 1,185,821,062,914,350,688` at order `360^43 = 8.3370e109` and the
+exponents 0.3306, 0.1922 and 0.1644 at levels 1 to 3.  The mixed
+products over the A6 level-2 group give A4 0.2232, A5 0.1798,
+PSL(2,7) 0.1684, A6 0.1644, A7 0.1479, A8 0.1497, M11 0.1386 and
+M12 0.1356.  The pure tower level-3 sequence is A4 0.2865, A5 0.1970,
+A6 0.1644.  The pipeline is reproducible with `./run_a6_tower.sh`,
+which regenerates the class representatives only if missing and
+reruns the formula.  `a6_formula_full.json` and `a6_formula_full.tsv`
+hold the per-class values, and the GAP scripts and shards remain
+independent cross-checks.

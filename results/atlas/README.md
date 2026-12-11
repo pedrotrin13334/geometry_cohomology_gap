@@ -93,6 +93,14 @@ soon as it is computed.
   `a6_parallel/a6_profile.tsv`.  A rerun skips every shard whose
   `PROFDONE` count is complete, so the expensive scan is never redone
   from scratch.
+- `a6_classgen.py`, `a6_base_formula.py`, `structural_base_formula.py`,
+  `structural_general_formula.py`, `a6_hybrid_parallel.py`,
+  `a6_final_combine.py`, `a6_formula_full.json`,
+  `a6_formula_full.tsv`, `run_a6_tower.sh`: the reproducible A6
+  structural pipeline.  The general sigma-orbit formula computes all
+  2,744 classes; the base formula and the parallel hybrid profile are
+  independent cross-checks.  A rerun through `run_a6_tower.sh` reuses
+  the class representatives and every cached shard.
 - `simple_wreath_census.py`, `profiles_census/`,
   `simple_wreath_census.json`: the 18-top, 180-pair census of
   class-poor simple-group wreath products.
@@ -1039,6 +1047,67 @@ with 341,341,920 classes, has a lower exponent than any level-2 pair in
 the tower families.  The profiles are in `profiles_census/`, the driver
 is `simple_wreath_census.py` and the table is
 `simple_wreath_census.json`.
+
+### The A6 tower pipeline
+
+The A6 tower level 3 is the profile of `A6 wr A6` (2,744 classes,
+degree 36).  The general sigma-orbit formula computes every class
+without GAP's centralizer class enumeration.  For `g = (a; sigma)`,
+let `C` run over the cycles of `sigma` and let `P_C` be the product of
+the `a`'s around `C`.  The centralizer is an extension of
+`K = prod C(P_C)` by
+`T = {tau in C_A(sigma) : P_{tau(C)} conjugate to P_C}`.  Along a
+`tau`-orbit of sigma-cycles the conjugating products give `q` in
+`C(P_C)`, so
+
+    N(g) = (1/|T|) sum_{tau in T}
+              prod_{cycles of tau on sigma-cycles} M(P_C),
+    M(P) = (1/|C(P)|) sum_{q in C(P)}
+              c_B^(cycles of q on cycles of P).
+
+For `sigma = id` this reduces to the base-element formula.  The general
+formula was validated against all cached GAP rows (267 at the first
+full run and 282 at the timed rerun) with 0 mismatches.  The full
+2,744-class pass takes 11 seconds and 17 MB.
+
+The pipeline is reproducible with `./run_a6_tower.sh`:
+
+1. `a6_classgen.py` writes `a6_parallel/classes.tsv` with the 2,744
+   representatives, once.
+2. `structural_general_formula.py` computes all 2,744 classes, checks
+   them against every cached GAP shard row, and writes
+   `a6_formula_full.json` and `a6_formula_full.tsv`.
+
+The GAP scripts `a6_tower_parallel.py`, `a6_base_formula.py` and
+`a6_hybrid_parallel.py` remain independent cross-checks, with their
+class representatives and shards cached under `a6_parallel/` and
+`a6_hybrid/`.
+
+The resulting A6 tower is
+
+| level | order | classes | alpha |
+|---|---|---|---|
+| 1 | 360 | 7 | 0.3306 |
+| 2 | 7.8364e17 (360^7) | 2744 | 0.1922 |
+| 3 | 8.3370e109 (360^43) | 1,185,821,062,914,350,688 | 0.1644 |
+
+and the mixed products over the A6 level-2 group are
+
+| base | order | classes | alpha |
+|---|---|---|---|
+| A4 | 5.50e56 | 4.57e12 | 0.2232 |
+| A5 | 8.16e81 | 5.37e14 | 0.1798 |
+| PSL(2,7) | 1.02e98 | 3.24e16 | 0.1684 |
+| A6 | 8.34e109 | 1.19e18 | 0.1644 |
+| A7 | 2.19e140 | 5.62e20 | 0.1479 |
+| A8 | 7.24e172 | 7.59e25 | 0.1497 |
+| M11 | 1.78e158 | 8.46e21 | 0.1386 |
+| M12 | 1.26e197 | 5.39e26 | 0.1356 |
+
+The A6 exponent is lower than A5 at every level (0.3306 against
+0.3931, 0.1922 against 0.2369, 0.1644 against 0.1970), and the level-3
+fall A6 to A5 is from 0.1970 to 0.1644.  The pure tower sequence
+A4, A5, A6 at level 3 is 0.2865, 0.1970, 0.1644.
 
 ## Provenance
 

@@ -1,0 +1,22 @@
+{
+ "generated": "2026-12-11T00:06:42.823082+00:00",
+ "source": "structural_profile",
+ "results": {
+  "A4wrA4": {
+   "rows": 78,
+   "complete": true,
+   "cA": 4,
+   "k": "3105414",
+   "expected": 3105414,
+   "ok": true
+  },
+  "A5wrA5": {
+   "rows": 337,
+   "complete": true,
+   "cA": 5,
+   "k": "72523097253",
+   "expected": 72523097253,
+   "ok": true
+  }
+ }
+}
