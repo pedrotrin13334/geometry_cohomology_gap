@@ -237,6 +237,9 @@ soon as it is computed.
   local alternating block ball growth, the exponential ratios, the
   linear diameters, and the correction of the quadratic fit.  The fiber
   tower has exponential word growth.
+- `construction_inventory.md`: the inventory of constructions since
+  2026-12-10, what is proved, what was killed, and what each is
+  meaningful for.
 - `pingpong_status.md`, `pingpong_sections.py`, `.json`, `.tsv`,
   `pingpong_pair.py`, `.json`, `.tsv`: the free-subgroup question for
   the Bishop-Schesler group, the symbolic multi-spine search, the pair

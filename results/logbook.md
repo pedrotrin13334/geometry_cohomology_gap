@@ -4212,3 +4212,10 @@ letters, so the fiber tower has exponential word growth.  The
 subexponential word-growth route for the fiber tower is dead.  The
 files are `alt_block_growth.py`, its JSON and TSV, and
 `alt_block_growth.md`.
+
+The construction inventory was then written to
+`construction_inventory.md`.  It records the five-generator fiber
+tower, the Bishop-Schesler group with the Grigorchuk base, the
+Bishop-Schesler wreath class exponent, and the local block growth
+correction, together with the killed constructions and what each
+surviving object is meaningful for.
