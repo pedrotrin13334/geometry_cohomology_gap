@@ -1,0 +1,299 @@
+#I  autpgrp package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  alnuth package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  crisp package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  ctbllib package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  factint package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  irredsol package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  laguna package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  packagemanager package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  polenta package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/kernels.gi:262
+        F := FieldByMatricesNC( mats );
+             ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/kernels.gi:265
+        rels := RelationLatticeOfTFUnits( F, mats );
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/kernels.gi:288
+            F := FieldByMatricesNC( mats );
+                 ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/kernels.gi:293
+            rels := RelationLatticeOfTFUnits( F, imats );
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/kernels.gi:338
+    F := FieldByMatricesNC( mats );
+         ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/kernels.gi:341
+    if not IsUnitOfNumberField( F, m ) then return false; fi;
+           ^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/kernels.gi:344
+    r := RelationLatticeOfUnits( F, Concatenation( [m], mats ) )[1];
+         ^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:94
+    K := FieldByMatricesNC( linG );
+         ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:99
+    L := FieldByMatrixBasisNC( baseL );
+         ^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:100
+    U := UnitGroup( L );
+         ^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:104
+    exp := IntersectionOfUnitSubgroups( K, linG, linU );
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:155
+    K := FieldByMatricesNC( linG );
+         ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:156
+    baseK := BasisVectors( MaximalOrderBasis( K ) );
+                           ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:165
+    L := FieldByMatrixBasisNC( baseL );
+         ^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:174
+    C := NormCosetsOfNumberField( L, b );
+         ^^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:176
+    C := Filtered( C, x -> IsUnitOfNumberField( K, x ) );
+                           ^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:180
+    U := GeneratorsOfGroup(UnitGroup(L));
+                           ^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/action/orbnorm.gi:184
+    h := IntersectionOfTFUnitsByCosets( K, linG, C );
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/exam/generic.gi:175
+    F := FieldByMatricesNC([m]);
+         ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/exam/generic.gi:178
+    O := MaximalOrderBasis(F);
+         ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/exam/generic.gi:179
+    U := UnitGroup(F);
+         ^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:51
+    chars := TwoStepCentralizersByLcs(G); Add(chars, C);
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:52
+    bases := List( chars, x -> FrattiniQuotientBase( pcgs, x ) ) * One(f);
+                               ^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:55
+    S := StabilizingMatrixGroup( bases, r, p );
+         ^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:58
+    H := FrattiniQuotientPGroup( G );
+         ^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:59
+    kern := InitAgAutos( H, p );
+            ^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:63
+    A.glAutos := InitGlAutos( H, GeneratorsOfGroup(S) );
+                 ^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:68
+    A.one     := IdentityPGAutomorphism( H );
+                 ^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:76
+    TrySolvableSubgroup(A);
+    ^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:93
+        AddInfoCover( Q, P, M, U );
+        ^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:96
+        LinearActionAutGrp( A, P, M );
+        ^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:103
+        baseU := EcheloniseMat( baseU );
+                 ^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:104
+        PGOrbitStabilizer( A, baseU, baseN, false );
+        ^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:111
+        A := InduceAutGroup( A, Q, P, M, U );
+             ^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\
+/cover/const/aut.gi:125
+    PGHybridOrbitStabilizer(A,A.glAutos,A.agAutos,Cimg,OnSubs,true);
+    ^^^^^^^^^^^^^^^^^^^^^^^
+#I  resclasses package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  sophus package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  tomlib package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+PLOCAL_GROUP	2	4	4	8	5
+PLOCAL	2	UT3_Q	2	5	2	20	128	0.6174182992696232	1
+PLOCAL	2	SylowA5_Q	2	4	2	14	32	0.7614709844115207	0
+PLOCAL	2	UT3_S	2	5	2	20	128	0.6174182992696232	0
+PLOCAL	2	A5_S	2	5	2	20	7200	0.3372874899603987	0
+PLOCAL	2	UT3_Q	3	5	2	100	1024	0.6643856189774725	0
+PLOCAL	2	SylowA5_Q	3	4	2	56	128	0.829622131722515	1
+PLOCAL	2	UT3_S	3	5	3	65	3072	0.5198435310130323	1
+PLOCAL	2	A5_S	3	5	3	65	1296000	0.2965860473869524	1
+PLOCAL	2	UT3_Q	4	5	5	230	32768	0.5230326700629584	3
+PLOCAL	2	SylowA5_Q	4	4	5	119	2048	0.6268016148461767	2
+PLOCAL	2	UT3_S	4	5	5	190	98304	0.4564288648829801	17
+PLOCAL	2	A5_S	4	5	5	190	311040000	0.2683154251412166	2
+PLOCAL	2	UT3_Q	5	5	5	1150	262144	0.5648565636573188	3
+PLOCAL	2	SylowA5_Q	5	4	5	476	8192	0.6842167510236881	2
+PLOCAL	2	UT3_S	5	5	7	506	3932160	0.4100533362089758	3
+PLOCAL	2	A5_S	5	5	7	506	93312000000	0.2465055536862658	3
+PLOCAL	2	UT3_Q	6	5	10	4600	4194304	0.55306446117417	6
+PLOCAL	2	SylowA5_Q	6	4	10	1666	65536	0.6688857928353467	5
+PLOCAL	2	UT3_S	6	5	11	1265	188743680	0.3748354697471245	8
+PLOCAL	2	A5_S	6	5	11	1265	33592320000000	0.2293387168793677	8
+PLOCAL	2	UT3_Q	7	5	10	23000	33554432	0.579573849628764	6
+PLOCAL	2	SylowA5_Q	7	4	10	6664	262144	0.7056762602980859	5
+PLOCAL	2	UT3_S	7	5	15	2990	10569646080	0.3467328641182695	149
+PLOCAL	2	A5_S	7	5	15	2990	14108774400000000	0.215218644137783	146
+PLOCAL	2	UT3_Q	8	5	20	26795	2147483648	0.4745056837289888	21
+PLOCAL	2	SylowA5_Q	8	4	20	7259	8388608	0.5576328304726448	20
+PLOCAL	2	UT3_S	8	5	22	6765	676457349120	0.323769227433557	250
+PLOCAL	2	A5_S	8	5	22	6765	6772211712000000000	0.2034051624041913	259
+PLOCAL	2	UT3_Q	9	5	20	133975	17179869184	0.5009295379554711	21
+PLOCAL	2	SylowA5_Q	9	4	20	29036	33554432	0.5930222040348332	21
+PLOCAL	2	UT3_S	9	5	30	14725	48704929136640	0.3045138337598564	571
+PLOCAL	2	A5_S	9	5	30	14725	3656994324480000000000	0.19329551915172	624
+PLOCAL	2	UT3_Q	10	5	40	535900	274877906944	0.5008316918548952	72
+PLOCAL	2	SylowA5_Q	10	4	40	101626	268435456	0.5940325008188727	57
+PLOCAL	2	UT3_S	10	5	42	31027	3896394330931200	0.2881044772563129	1376
+PLOCAL	2	A5_S	10	5	42	31027	2194196594688000000000000	0.1845318162934698	1294
+PLOCAL	2	UT3_Q	11	5	40	2679500	2199023255552	0.5208178630578874	70
+PLOCAL	2	SylowA5_Q	11	4	40	406504	1073741824	0.6210970007642812	69
+PLOCAL	2	UT3_S	11	5	56	63505	342882701121945600	0.2738960962618818	2845
+PLOCAL	2	A5_S	11	5	56	63505	1448169752494080000000000000	0.1768285351356103	2720
+PLOCAL	2	UT3_Q	12	5	100	6162850	70368744177664	0.490329701011805	532
+PLOCAL	2	SylowA5_Q	12	4	100	863821	17179869184	0.5800109665934934	489
+PLOCAL	2	UT3_S	12	5	77	126730	32916739307706777600	0.2614526033374164	4679
+PLOCAL	2	A5_S	12	5	77	126730	1042682221795737600000000000000	0.1699931241667535	5555
+PLOCAL_GROUP	3	3	3	27	11
+PLOCAL	3	UT3_Q	2	11	1	121	729	0.7275527795480461	0
+PLOCAL	3	SylowA5_Q	2	3	1	9	9	1.	0
+PLOCAL	3	UT3_S	2	11	2	77	1458	0.596281703282404	0
+PLOCAL	3	A5_S	2	5	2	20	7200	0.3372874899603987	0
+PLOCAL	3	UT3_Q	3	11	3	473	59049	0.5606250223141818	1
+PLOCAL	3	SylowA5_Q	3	3	3	17	81	0.6447254807906414	1
+PLOCAL	3	UT3_S	3	11	3	418	118098	0.5167687190874677	1
+PLOCAL	3	A5_S	3	5	3	65	1296000	0.2965860473869524	1
+PLOCAL	3	UT3_Q	4	11	3	5203	1594323	0.5991468124450735	1
+PLOCAL	3	SylowA5_Q	4	3	3	51	243	0.7157803846325131	1
+PLOCAL	3	UT3_S	4	11	5	1925	12754584	0.4622269884258882	2
+PLOCAL	3	A5_S	4	5	5	190	311040000	0.2683154251412166	1
+PLOCAL	3	UT3_Q	5	11	3	57233	43046721	0.6232229312768808	1
+PLOCAL	3	SylowA5_Q	5	3	3	153	729	0.7631503205270943	1
+PLOCAL	3	UT3_S	5	11	7	7854	1721868840	0.4217291975687462	3
+PLOCAL	3	A5_S	5	5	7	506	93312000000	0.2465055536862658	3
+PLOCAL	3	UT3_Q	6	11	9	223729	3486784401	0.5606250223141818	1
+PLOCAL	3	SylowA5_Q	6	3	9	289	6561	0.6447254807906414	0
+PLOCAL	3	UT3_S	6	11	11	29183	278942752080	0.3901204885398799	7
+PLOCAL	3	A5_S	6	5	11	1265	33592320000000	0.2293387168793677	8
+PLOCAL	3	UT3_Q	7	11	9	2461019	94143178827	0.5823982080403379	1
+PLOCAL	3	SylowA5_Q	7	3	9	867	19683	0.6842004273694591	0
+PLOCAL	3	UT3_S	7	11	15	100529	52720180143120	0.3645459691562008	113
+PLOCAL	3	A5_S	7	5	15	2990	14108774400000000	0.215218644137783	118
+PLOCAL	3	UT3_Q	8	11	9	27071209	2541865828329	0.5991468124450735	1
+PLOCAL	3	SylowA5_Q	8	3	9	2601	59049	0.7157803846325131	1
+PLOCAL	3	UT3_S	8	11	22	325193	11387558910913920	0.3432980413428223	250
+PLOCAL	3	A5_S	8	5	22	6765	6772211712000000000	0.2034051624041913	297
+PLOCAL	3	UT3_Q	9	11	17	35275867	617673396283947	0.5102833295730493	17
+PLOCAL	3	SylowA5_Q	9	3	17	1683	1594323	0.5201200201389773	20
+PLOCAL	3	UT3_S	9	11	30	997150	2767176815352082560	0.3252764606623744	637
+PLOCAL	3	A5_S	9	5	30	14725	3656994324480000000000	0.19329551915172	634
+PLOCAL	3	UT3_Q	10	11	17	388034537	16677181699666569	0.5294541633943727	20
+PLOCAL	3	SylowA5_Q	10	3	17	5049	4782969	0.5543971615576216	21
+PLOCAL	3	UT3_S	10	11	42	2919411	747137740145062291200	0.3097384724650695	1572
+PLOCAL	3	A5_S	10	5	42	31027	2194196594688000000000000	0.1845318162934698	1413
+PLOCAL	3	UT3_Q	11	11	17	4268379907	450283905890997363	0.5455162133527786	19
+PLOCAL	3	SylowA5_Q	11	3	17	15147	14348907	0.5841040174537803	18
+PLOCAL	3	UT3_S	11	11	56	8207563	221899908823083500486400	0.2961606995246525	2580
+PLOCAL	3	A5_S	11	5	56	63505	1448169752494080000000000000	0.1768285351356103	2435
+PLOCAL	3	UT3_Q	12	11	51	16685485091	36472996377170786403	0.522561791217228	112
+PLOCAL	3	SylowA5_Q	12	3	51	28611	129140163	0.5494389520570159	110
+PLOCAL	3	UT3_S	12	11	77	22259237	71895570458679054157593600	0.2841626993061201	5147
+PLOCAL	3	A5_S	12	5	77	126730	1042682221795737600000000000000	0.1699931241667535	5051
+PLOCAL_GROUP	5	5	5	125	29
+PLOCAL	5	UT3_Q	2	29	1	841	15625	0.6974061780558332	0
+PLOCAL	5	SylowA5_Q	2	5	1	25	25	1.	0
+PLOCAL	5	UT3_S	2	29	2	464	31250	0.5932384768553822	0
+PLOCAL	5	A5_S	2	5	2	20	7200	0.3372874899603987	0
+PLOCAL	5	UT3_Q	3	29	1	24389	1953125	0.6974061780558332	0
+PLOCAL	5	SylowA5_Q	3	5	1	125	125	1.	0
+PLOCAL	5	UT3_S	3	29	3	5365	11718750	0.527603955082744	1
+PLOCAL	5	A5_S	3	5	3	65	1296000	0.2965860473869524	1
+PLOCAL	5	UT3_Q	4	29	1	707281	244140625	0.6974061780558332	0
+PLOCAL	5	SylowA5_Q	4	5	1	625	625	1.	0
+PLOCAL	5	UT3_S	4	29	5	49880	5859375000	0.4809580227552664	1
+PLOCAL	5	A5_S	4	5	5	190	311040000	0.2683154251412166	2
+PLOCAL	5	UT3_Q	5	29	5	4102369	152587890625	0.5913196096307592	0
+PLOCAL	5	SylowA5_Q	5	5	5	649	15625	0.6705687605464175	1
+PLOCAL	5	UT3_S	5	29	7	394632	3662109375000	0.4454243854741341	3
+PLOCAL	5	A5_S	5	5	7	506	93312000000	0.2465055536862658	2
+PLOCAL	5	UT3_Q	6	29	5	118968701	19073486328125	0.6080701204347183	1
+PLOCAL	5	SylowA5_Q	6	5	5	3245	78125	0.7176303661826436	0
+PLOCAL	5	UT3_S	6	29	11	2750969	2746582031250000	0.4170977532985941	8
+PLOCAL	5	A5_S	6	5	11	1265	33592320000000	0.2293387168793677	7
+PLOCAL	5	UT3_Q	7	29	5	3450092329	2384185791015625	0.6202523101103249	0
+PLOCAL	5	SylowA5_Q	7	5	5	16225	390625	0.7529265704098131	0
+PLOCAL	5	UT3_S	7	29	15	17296760	2403259277343750000	0.3937785358819114	162
+PLOCAL	5	A5_S	7	5	15	2990	14108774400000000	0.215218644137783	90
+PLOCAL	5	UT3_Q	8	29	5	100052677541	298023223876953125	0.6295107742637859	1
+PLOCAL	5	SylowA5_Q	8	5	5	81125	1953125	0.7803791736976117	0
+PLOCAL	5	UT3_S	8	29	22	99743180	2403259277343750000000	0.3741152330815116	276
+PLOCAL	5	A5_S	8	5	22	6765	6772211712000000000	0.2034051624041913	284
+PLOCAL	5	UT3_Q	9	29	5	2901527648689	37252902984619140625	0.6367852818129338	0
+PLOCAL	5	SylowA5_Q	9	5	5	405625	9765625	0.8023412563278506	1
+PLOCAL	5	UT3_S	9	29	30	534139980	2703666687011718750000000	0.3572229789511893	624
+PLOCAL	5	A5_S	9	5	30	14725	3656994324480000000000	0.19329551915172	617
+PLOCAL	5	UT3_Q	10	29	25	16829431412161	23283064365386962890625	0.5913196096307592	4
+PLOCAL	5	SylowA5_Q	10	5	25	421201	244140625	0.6705687605464175	4
+PLOCAL	5	UT3_S	10	29	42	2682006913	3379583358764648437500000000	0.3424936161409859	1276
+PLOCAL	5	A5_S	10	5	42	31027	2194196594688000000000000	0.1845318162934698	1379
+PLOCAL	5	UT3_Q	11	29	25	488053510952669	2910383045673370361328125	0.6004127440671941	5
+PLOCAL	5	SylowA5_Q	11	5	25	2106005	1220703125	0.6959096251197699	3
+PLOCAL	5	UT3_S	11	29	56	12723629708	4646927118301391601562500000000	0.3294928219723741	2715
+PLOCAL	5	A5_S	11	5	56	63505	1448169752494080000000000000	0.1768285351356103	2814
+PLOCAL	5	UT3_Q	12	29	25	14153551817627401	363797880709171295166015625	0.6080701204347183	9
+PLOCAL	5	SylowA5_Q	12	5	25	10530025	6103515625	0.7176303661826436	11
+PLOCAL	5	UT3_S	12	29	77	57384205648	6970390677452087402343750000000000	0.3179006186079521	5005
+PLOCAL	5	A5_S	12	5	77	126730	1042682221795737600000000000000	0.1699931241667535	5073

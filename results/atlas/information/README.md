@@ -26,6 +26,12 @@ The paper drafts live in the separate `computational_paper` repository.
   just-infinite status, and the explicit complexity bounds.
 - `data/STRATIFIED_SAMPLE.md`: the balanced sample with 24 infinite families
   against 13 automata.
+- `data/P_LOCAL_WREATH.md`: the first pro-p wreath experiment, comparing
+  `UT_3(F_p) wr Q_n` with the symmetric-top and alternating-top variants.
+- `data/PRO_P_IWAHORI_WREATH.md`: the pro-p Iwahori model on the projective
+  line, which is also class-rich.
+- `data/PRO_P_SELF_SIMILAR.md`: the pro-p self-similar unitriangular and
+  congruence families.
 - `data/CACHE.md`: what is cached, how to rebuild, and how to add a layer.
 
 ## Rebuild the atlas
@@ -56,6 +62,9 @@ select * from spectral_atlas where name='grigorchuk';
 select * from structural_ledger;
 select * from a_tower_spectrum;
 select * from stratified_sample;
+select * from p_local_wreath where variant='UT3_Q';
+select * from pro_p_iwahori_wreath;
+select * from pro_p_self_similar;
 select * from critique_ledger where status != 'satisfied';
 select * from v_computation_log;
 ```
@@ -106,6 +115,12 @@ select * from v_computation_log;
   `scripts/build_a_tower_spectra.py`, `scripts/build_stratified_sample.py`:
   the complexity table, the structural ledger, the A4 to A6 level-2 spectra
   and the balanced sample.
+- `scripts/p_local_wreath.g`, `scripts/build_p_local_wreath.py`: the first
+  pro-p wreath experiment.
+- `scripts/pro_p_iwahori_wreath.g`, `scripts/build_pro_p_iwahori_wreath.py`:
+  the pro-p Iwahori projective-line experiment.
+- `scripts/pro_p_self_similar.g`, `scripts/build_pro_p_self_similar.py`:
+  the pro-p self-similar unitriangular and congruence families.
 - `scripts/build_all.py`: rebuild every table from the cached logs.
 
 ## Status

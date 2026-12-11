@@ -521,6 +521,12 @@ select * from v_computation_log;
 | growing rank | `growing_rank_axis` |
 | Fisher path | `fisher_path`, `fisher_path_points`, `fisher_metric` |
 | orbital complex | `orbital_complex` |
+| Rover–Nekrashevych tower | `rover_nekrashevych` |
+| growing-degree tower | `growing_degree_tower` |
+| fixed alternating tower | `fixed_alternating_bounds` |
+| bounded-activity obstructions | `bounded_activity_obstruction` |
+| Houghton normal quotients | `houghton_normal_quotients` |
+| Houghton-like attachment | `houghton_attachment` |
 | computation registry | `computation_log` |
 
 ## 8. Open problems
@@ -573,6 +579,15 @@ select * from v_computation_log;
 | Balanced stratified sample | 24 infinite families against 13 automata |
 | Alpha-iota correlation | not universal, 0.04 balanced, stratum-dependent |
 | Gibbs-alpha correlation | 0.53 balanced, axes not independent |
+| A4 tower class exponent | bounded below by 0.1684 |
+| V_4(A_4) conjugacy growth | exponential, theorem |
+| Fixed alternating tower bound | theorem, alpha_n <= log k(A_d)/log|A_d| |
+| Infimum of alpha over finitely presented groups | theorem, zero |
+| Bounded-activity growing-degree tower | closed, fixed alphabet and bounded local group |
+| Houghton ambient group | closed, class-poor quotients are not normal |
+| Normality obstruction | conjecture, positive lower bound for normal quotients |
+| Houghton-like attachment H_3(G_infinity) | candidate, needs finite shift-similar presentation and alpha_m -> 0 |
+| Ordinary and braided Houghton groups | finite quotients solvable or small |
 
 ## 10. Relation to the papers
 
@@ -738,3 +753,387 @@ extension coordinate is combinatorial rather than K-theoretic.
 The tables are `kms_comparison`, `operator_invariants`, `groupoid_homology`,
 `level_transitivity` and `cstar_extension_example`. The report is
 `data/OPERATOR_BRIDGE.md`. This satisfies ledger items O3.1, O3.2 and O3.3.
+
+## 13. p-local wreath tangent
+
+The growing-rank family \(A_5\wr S_n\) has subexponential quotient classes
+because the class number is polynomial in \(n\) while the order grows like
+\(60^n n!\). The first attempt at a pro-\(p\) analogue replaces \(A_5\) by the
+class-poor unipotent group \(UT_3(\mathbb F_p)\) and \(S_n\) by a Sylow
+\(p\)-subgroup \(Q_n\).
+
+The experiment is in `p_local_wreath` and `data/P_LOCAL_WREATH.md`. The
+symmetric top preserves the decay. For \(p=2\), \(UT_3(\mathbb F_p)\wr S_n\)
+falls from \(0.617\) at \(n=2\) to \(0.262\) at \(n=12\), closely following
+\(A_5\wr S_n\). The pro-\(p\) top does not. \(UT_3(\mathbb F_p)\wr Q_n\) stays
+near \(0.49\) to \(0.66\) for \(p=2\), near \(0.51\) to \(0.56\) for \(p=3\),
+and near \(0.59\) for \(p=5\). The Sylow \(p\)-subgroup of \(S_n\) is too small
+to fuse the decorations.
+
+The construction is a family of ordinary wreath products indexed by \(n\).
+It is not a single infinite wreath product. An inverse limit of compatible
+stages is a pro-\(p\) group with a wreath recursion, not a single wreath
+product. A single pro-\(p\) wreath product requires a fixed pro-\(p\) top
+group, such as a pro-\(p\) Iwahori or a pro-\(p\) branch group.
+
+Status: computed for \(p=2,3,5\) and \(n=2,\dots,12\). The first try is
+negative for the class-poor goal.
+
+The pro-p Iwahori top was tested next. The model is
+\(I_m=\langle u,l,t\rangle\) in \(GL_2(\mathbb Z/p^m)\), with
+\(u=\begin{pmatrix}1&1\\0&1\end{pmatrix}\),
+\(l=\begin{pmatrix}1&0\\p&1\end{pmatrix}\) and
+\(t=\begin{pmatrix}1+p&0\\0&1\end{pmatrix}\), acting on the projective line
+\(\mathbb P^1(\mathbb Z/p^m)\). The class exponent is \(0.570\) at \(p=2,m=2\),
+\(0.545\) at \(p=2,m=3\), \(0.566\) at \(p=3,m=2\) and \(0.629\) at
+\(p=3,m=3\). The pro-p Iwahori is larger than the Sylow p-subgroup, but its
+projective-line action is still too small to fuse the decorations. The
+exponent has a positive limit. The symmetric top remains the only variant
+that decays. The next option is a pro-p branch group as the top.
+
+Status: computed for \(p=2,3\) and \(m=2,3\). The pro-p Iwahori option also
+fails for the class-poor goal.
+
+The two pro-p self-similar routes were then computed. The first is the
+pro-p unitriangular group \(UT_n(\mathbb Z_p)\), acting on the \(p\)-adic flag
+tree. The second is the principal congruence subgroup \(\Gamma(p)\le
+SL_n(\mathbb Z_p)\), acting on the \(p\)-adic lattice tree. Their finite
+quotients are \(UT_n(\mathbb Z/p^m)\) and \(K_{n,m}=\ker(SL_n(\mathbb Z/p^m)\to
+SL_n(\mathbb F_p))\).
+
+The class exponents decrease with \(n\) and \(m\). For \(UT_n(\mathbb Z/p^m)\)
+at \(p=2,m=2\), the values are \(0.743,0.635,0.563\) for \(n=3,4,5\). At
+\(m=3\) they are \(0.725,0.614\) for \(n=3,4\). The finite field baseline is
+\(0.774,0.667,0.593,0.540\) for \(n=3,4,5,6\). For the congruence family at
+\(m=2\) the quotient is abelian and \(\alpha=1\). At \(m=3\) it is \(0.887\) at
+\(p=2,n=2\) and \(0.679\) at \(p=2,n=3\).
+
+Both families are pro-p and self-similar without being wreath products of
+finite groups. Their exponents decrease, unlike the pro-p wreath products,
+but the decrease is slow. The data are consistent with subexponential class
+growth and do not yet prove a zero limit. The table is `pro_p_self_similar`
+and the report is `data/PRO_P_SELF_SIMILAR.md`.
+
+## 14. Finitely presented candidate
+
+The growing-rank family \(A_4\wr S_n\) is finite and cannot be promoted to a
+finitely generated group by a direct wreath product with Thompson's \(V\),
+because \(V\) is a quotient with exponential conjugacy growth. The finitely
+presented candidate is instead the Röver–Nekrashevych group \(V_4(A_4)\).
+
+It is finitely presented, virtually simple, contains \(V_4\), and has
+exponential word growth. Its level quotients are the \(A_4\) iterated wreath
+tower. The finite-level class exponents are
+
+\[
+0.5579,\ 0.3507,\ 0.2865,\ 0.2713
+\]
+
+at levels 1 to 4. They are flattening.
+
+There is a conditional reduction. Every class of the level-\(n\) quotient
+has a preimage class in \(V_4(A_4)\), and a representative of word length
+\(O(4^n)\). Hence
+
+\[
+k_V(C4^n)\ \ge\ k(G_n)\ =\ |G_n|^{\alpha_n}
+=\exp\!\left(\alpha_n\frac{\log 12}{3}4^n\right).
+\]
+
+If \(\alpha_n\) has a positive limit, \(V_4(A_4)\) has exponential
+conjugacy growth and is not a counterexample.
+
+**The positive limit is proved.** The identity class of \(G_{n-1}\)
+contributes to \(k(G_n)\) the number of orbits of \(G_{n-1}\) on the
+4-colourings of its \(4^{n-1}\) leaves. That number is at least the number
+of colourings divided by the group order, so
+\[
+k(G_n)\ \ge\ \frac{4^{4^{n-1}}}{|G_{n-1}|}.
+\]
+Since \(|G_{n-1}|=12^{(4^{n-1}-1)/3}\),
+\[
+\log k(G_n)\ \ge\
+4^{n-1}\log4-\frac{4^{n-1}-1}{3}\log12 .
+\]
+Dividing by \(\log|G_n|=((4^n-1)/3)\log12\) and taking the limit,
+\[
+\alpha_n\ \ge\ \frac{\log(16/3)}{4\log12}+o(1)
+=0.1684+o(1).
+\]
+So \(\alpha_n\) does not tend to zero. The direction \(\alpha_n\to0\) is
+refuted.
+
+Consequently
+\[
+k_V(C4^n)\ \ge\ \exp(0.558\cdot4^{n-1}),
+\]
+which is exponential in the radius. The group \(V_4(A_4)\) has exponential
+conjugacy growth. It satisfies Guba–Sapir and is not a counterexample.
+
+The table is `rover_nekrashevych` and the report is
+`data/ROVER_NEKRASHEVYCH.md`.
+
+## 15. Growing-degree tower
+
+The fixed-degree candidate \(V_4(A_4)\) failed because the identity class
+gives a positive lower bound. The way out is to let the local degree grow
+with the level. The first test is
+
+\[
+G_1=S_2,\qquad G_n=S_{n+1}\wr G_{n-1}.
+\]
+
+The identity-class bound is
+\[
+k(G_n)\ \ge\ \frac{d_n^{D_{n-1}}}{|G_{n-1}|},
+\]
+with \(d_n=n+1\) and \(D_{n-1}=d_1\cdots d_{n-1}\). The computed levels are
+
+| level | \(d_n\) | \(|G_n|\) | \(k(G_n)\) | \(\alpha_n\) | identity bound |
+|---:|---:|---:|---:|---:|---:|
+| 1 | 2 | 2 | 2 | 1.0000 | |
+| 2 | 3 | 72 | 9 | 0.5138 | 0.3517 |
+| 3 | 4 | 13,759,414,272 | 2,210 | 0.3299 | 0.1731 |
+
+The exponent is decreasing. This is the first tower that does not
+flatten at the fixed-degree \(A_4\) value of about \(0.27\). The
+level-3 value is still above its identity bound, but the trend is in the
+right direction.
+
+The tower is level-dependent. It is not yet a finitely presented group.
+A finitely presented group with this growing-degree level structure is
+the next target, using Houghton-type groups or growing-degree
+Röver–Nekrashevych groups. The level-4 class number needs the 2210-class
+profile of \(G_3\), which is too large for direct enumeration and is the
+next task for the symbolic class calculus.
+
+The table is `growing_degree_tower` and the report is
+`data/GROWING_DEGREE.md`.
+
+## 16. Growing-degree cloning obstruction
+
+The direct extension of the Röver–Nekrashevych trick to the
+growing-degree tower fails at the cloning-system axioms. The level
+groups \(G_n=S_{n+1}\wr G_{n-1}\) act on \(D_n=(n+1)!\) points, the
+number of clones \(d_n=n+2\) grows, and the wreath recursion clones
+every point at once. A standard cloning system has groups at contiguous
+degrees, a fixed number of clones, and cloning maps that clone one
+point at a time. The tower violates all three.
+
+The naive level-by-level cloning maps exist and are homomorphisms, but
+the finite-presentation theorem does not apply. A growing cloning
+system theorem is the missing piece. The Houghton groups and the
+finite-germ-extension results for non-uniformly bounded automata are
+the closest frameworks, but neither covers this tower.
+
+The analysis is in `data/GROWING_CLONING.md`. The growing-degree tower
+remains a finite-level construction, not yet a finitely presented group.
+
+## 17. Fixed alternating tower
+
+The growing-degree cloning obstruction is bypassed by fixing the local
+degree and taking the local group large. For fixed \(d\), the group
+\(V_d(A_d)\) is finitely presented. Its level-\(n\) quotient is
+
+\[
+G_n=A_d\wr A_d\wr\cdots\wr A_d.
+\]
+
+The class number of a wreath product satisfies
+\[
+k(H\wr K)\ \le\ k(K)\,k(H)^d,
+\]
+where \(d\) is the degree of the action of \(K\). The base has at most
+\(k(H)^d\) classes and the top group can only merge them. For
+\(G_n=H\wr G_{n-1}\) the top group acts on \(d^{n-1}\) leaves, so
+\[
+\log k(G_n)\ \le\ \log k(G_{n-1})+d^{n-1}\log k(H).
+\]
+Unrolling gives the geometric sum
+\[
+\log k(G_n)\ \le\ \frac{d^n-1}{d-1}\log k(H).
+\]
+The order is
+\[
+\log|G_n|=\frac{d^n-1}{d-1}\log|H|.
+\]
+The factors cancel and
+\[
+\alpha_n\ \le\ \frac{\log k(H)}{\log|H|}
+\]
+for every \(n\). The right side tends to \(0\) as \(d\to\infty\) for
+\(H=A_d\). The identity-class bound gives the lower limit
+\[
+\alpha_n\ \ge\
+\frac{(d-1)\log d-\log|A_d|}{d\log|A_d|}.
+\]
+
+The table for \(d=3,\dots,40\) is in `data/FIXED_ALTERNATING.md`. The
+exact level-2 values are
+\[
+k(A_4\wr A_4)=78,\quad \alpha=0.3507,
+\]
+and
+\[
+k(A_5\wr A_5)=337,\quad \alpha=0.2369.
+\]
+The \(A_6\wr A_6\) computation was stopped after 60 seconds.
+
+Consequence: for every \(\epsilon>0\) there is a finitely presented
+self-similar group whose level class exponents are all below
+\(\epsilon\). The infimum of the asymptotic exponent over finitely
+presented self-similar groups is zero. This is the bypass of the
+growing-degree obstruction.
+
+What remains open is a single finitely presented group with
+\(\alpha_n\to0\). For fixed \(d\) both bounds are positive constants,
+so \(V_d(A_d)\) does not do it. A single group still needs the
+growing-degree tower, and that remains outside the standard
+cloning-system theorem.
+
+## 18. Bounded-activity obstructions
+
+The attempt to make the growing-degree tower finitely presented with
+bounded activity fails on two independent grounds.
+
+### 18.1 Finite germ extensions
+
+Belk, Matucci and Zaremsky prove that for a bounded automata group
+\(G\le\mathrm{Aut}(T_d)\), the Röver–Nekrashevych group \(V_{d,r}G\)
+has type \(F_\infty\). The tree is a fixed \(d\)-ary tree, and the
+local group at a rational point is virtually cyclic.
+
+The growing-degree tower has local groups \(S_{n+1}\) along a path.
+Their inverse limit is infinite and is not virtually cyclic. The
+alphabet is unbounded, so the tower does not act on a fixed \(T_d\).
+The theorem does not apply.
+
+The activity filtration \(G_i\) allows polynomial activity growth, but
+it still acts on a fixed \(d\)-ary tree. The local group at a vertex
+is a subgroup of \(S_d\), hence bounded. Unbounded activity is allowed.
+Unbounded local degree is not. This closes the bounded-activity route
+to a growing local degree.
+
+### 18.2 Houghton ambient group
+
+Houghton's group \(H_3\) is finitely presented and fits in
+\[
+1\to\mathrm{FSym}(X_3)\to H_3\to\mathbb Z^2\to1,
+\]
+with \(\mathrm{FSym}(X_3)\) the finitary symmetric group on the three
+rays. The finitary subgroup has class-poor finite quotients
+\(S_{3m}\), with
+\[
+\alpha_m=\frac{\log p(3m)}{\log((3m)!)}\to0.
+\]
+
+The obstruction is normality. The normal subgroups of
+\(\mathrm{FSym}(X_3)\) are \(1\), \(\mathrm{FAlt}(X_3)\) and
+\(\mathrm{FSym}(X_3)\). A finite-index normal subgroup of \(H_3\)
+therefore meets \(\mathrm{FSym}(X_3)\) in \(\mathrm{FAlt}(X_3)\) or
+\(\mathrm{FSym}(X_3)\). In the first case the quotient is a metabelian
+extension of \(\mathbb Z^2\) by \(C_2\). In the second case the
+quotient is a quotient of \(\mathbb Z^2\). Every finite quotient of
+\(H_3\) is solvable.
+
+The groups \(S_{3m}\) are non-solvable for \(3m\ge5\). They are
+quotients of the non-normal finitary subgroup, not of \(H_3\). The
+Houghton group cannot see them as normal quotients.
+
+### 18.3 The pattern
+
+The normality obstruction is the general lesson. The class-poor finite
+groups built from growing symmetric groups are not normal quotients of
+the finitely presented groups that contain them. The normal quotients
+are solvable, or they have a fixed local exponent.
+
+This suggests the conjecture: a finitely presented group with a family
+of normal finite quotients of growing degree has a positive lower bound
+on the class exponent. The fixed-large-\(A_d\) family has a uniform
+positive lower bound for each \(d\), and the bound goes to zero only as
+\(d\to\infty\). The growing-degree tower reaches zero but is not
+finitely presented.
+
+Status: theorem for the finite germ extension mismatch and for the
+Houghton normal quotient structure. Conjecture for the general
+normality obstruction. The single-group problem \(\alpha_n\to0\)
+remains open.
+
+The tables are `bounded_activity_obstruction` and
+`houghton_normal_quotients`. The report is
+`data/BOUNDED_ACTIVITY.md`.
+
+## 19. Houghton-like attachment
+
+The Houghton group idea can be attached to the growing-degree tower.
+The candidate is \(H_3(G_\infty)\), the Houghton-like group of the
+shift-similar tower. It is the Houghton-world analogue of
+\(V_d(A_d)\).
+
+Mallery and Zaremsky define, for a shift-similar group
+\(G\le\mathrm{Sym}(\mathbb N)\), a Houghton-like group \(H_n(G)\).
+Taking \(G\) trivial gives the Houghton group \(H_n\). The tower
+\(G_\infty\) is strongly shift-similar. Its sections at a vertex are
+either a local symmetric group or the previous tower group, and both
+lie in \(G_\infty\). The shifting maps are surjective because the tower
+is level-transitive and the local groups are full symmetric groups.
+
+### 19.1 Finite quotients
+
+The natural finite quotient at depth \(m\) acts on the first \(m\)
+points of the three rays and the first \(m\) tower levels. It contains
+three copies of \(G_m\) and a symmetric factor \(S_{3m}\). An upper
+bound for its class exponent is the weighted average
+\[
+\frac{3\log k(G_m)+\log k(S_{3m})}
+{3\log|G_m|+\log|S_{3m}|}.
+\]
+The values are
+\[
+0.821,\quad 0.463,\quad 0.320
+\]
+for \(m=1,2,3\). If the tower exponent tends to zero, the quotient
+exponents do too.
+
+### 19.2 Finite presentability
+
+The finite presentability of \(H_n(G)\) is Question 5.14 of
+Mallery–Zaremsky, open even for finitely presented \(G\). For the
+tower, the following stronger statement is plausible.
+
+**Finite shift-similar presentation.** The tower \(G_\infty\) has a
+finite set of generators and relations whose closure under the
+shifting maps is a presentation. The new local generator at level
+\(m\) is one transposition. The top group acts transitively on the
+copies, so the other transpositions are conjugates. The wreath
+recursion is uniform under the shift. Therefore the infinite
+presentation collapses to finitely many orbits.
+
+If this holds, then \(H_3(G_\infty)\) is finitely presented. The
+Houghton relations are finite, the shift-similar presentation is
+finite, and the shift relations are finite.
+
+### 19.3 Conditional theorem
+
+Assume the finite shift-similar presentation of the tower and
+\(\alpha_m(G_m)\to0\). Then \(H_3(G_\infty)\) is a single finitely
+presented group whose natural finite quotients have class exponent
+tending to zero.
+
+The two hypotheses are now the whole problem. The first is a
+finite-presentation statement about a uniform wreath recursion. The
+second is the finite-level exponent problem already recorded in the
+growing-degree tower. The Houghton attachment does not solve them, but
+it turns them into the only remaining gap.
+
+### 19.4 Why the ordinary Houghton group does not work
+
+The ordinary Houghton group \(H_3\) has only solvable finite
+quotients. The class-poor quotients \(S_{3m}\) of its finitary
+subgroup are not normal. The braided Houghton group has the same
+problem. The Houghton-like attachment only works if the decorating
+group itself carries the class-poor quotients, which is why the tower
+is the right decoration.
+
+Status: candidate. The table is `houghton_attachment` and the report
+is `data/HOUGHTON_ATTACHMENT.md`.
