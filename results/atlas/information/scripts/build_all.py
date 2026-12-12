@@ -105,6 +105,12 @@ STEPS = [
     "build_wreath_template.py",
     "build_clean_test.py",
     "build_q_distortion.py",
+    "build_law_ledger.py",
+    "build_canonical_section.py",
+    "build_expert_literature_critique.py",
+    "build_channel_candidates.py",
+    "build_channel_followup.py",
+    "build_full_tree_resolver.py",
     "build_atlas_registry.py",
 ]
 

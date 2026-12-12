@@ -86,22 +86,31 @@ obstruction sits.
 
 ## The bridge
 
-The bridge `D >= exp(q log |G|)` is the missing theorem. The
-heat capacity is the spectral variance of the orbital graph.
-A high variance forces a spread Laplacian spectrum, hence a
-small spectral gap and a large graph diameter. The distortion
-length is at least the diameter of the support of a class in
-the orbital graph. The proof route is a Cheeger or mixing-time
-inequality from the spectral variance to the diameter, then a
-support-label theorem relating the diameter to the class
-distortion. The second moment of the class-size distribution
-is an alternative route: a high `q` forces a heavy tail, and
-the largest class has length at least `q log |G|`.
+The bridge `D >= exp(q log |G|)` is not a theorem in this
+strong form. It fails for bounded-degree expanders, where
+the gap is constant and the heat capacity is positive. The
+correct form uses the gap exponent
+`g = -log(lambda_1)/log N`. Under the hypothesis that the
+distortion length is at least the mixing time, the spectral
+bound gives `D >= c N^g`. The q-bridge follows when `q <= g`.
+The q pass now records the gap and tests this condition.
+The measured named levels satisfy it. The direction is to
+populate the `q = g` boundary, the `q <= g` side (branch and
+self-similar) and the `q > g` side (expanders and finite
+simple groups). The full argument is in
+`data/Q_DISTORTION_THEOREM.md`.
+
+The heat capacity is the spectral variance of the
+generating-set Laplacian. A high variance alone does not
+force a small gap, which is why the strong form fails. The
+gap is the quantity that controls mixing and distortion.
 
 ## Caveats
 
-* The bridge is a hypothesis, not a theorem. The tier split is
-  empirical.
+* The bridge is conditional, not a theorem. The strong form
+  fails for expanders. The gap form `D >= c N^g` and the
+  condition `q <= g` are in `Q_DISTORTION_THEOREM.md`.
+* The tier split is empirical.
 * The heat capacity depends on the Fisher-colored orbital
   graph. A different coloring or weight changes `q`.
 * `delta > 0` does not prove polynomial conjugacy growth. It

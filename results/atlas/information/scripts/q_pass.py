@@ -153,7 +153,7 @@ QUIT;
 """
 
 
-def heat_capacity(perms, N):
+def spectral_stats(perms, N):
     k = len(perms)
     theta = 1.0 / k
     L = np.eye(N, dtype=np.float64)
@@ -162,7 +162,13 @@ def heat_capacity(perms, N):
         L[p, idx] -= 0.5 * theta
         L[idx, p] -= 0.5 * theta
     vals = np.linalg.eigvalsh(L)
-    return float(np.var(vals))
+    q = float(np.var(vals))
+    gap = float(vals[1]) if N > 1 else 0.0
+    g = (
+        -math.log(gap) / math.log(N)
+        if gap > 0 and N > 1 else None
+    )
+    return q, gap, g
 
 
 def reconstruct(row):
@@ -190,11 +196,14 @@ def run_one(row):
     spec = reconstruct(row)
     if spec is None:
         return {**row, "q": None, "degree": None, "generators": None,
+                "gap": None, "gap_exponent": None, "q_le_g": 0,
                 "status_q": "unsupported"}
     if spec["kind"] == "automaton":
         if spec["d"] ** spec["n"] > MAX_DEGREE:
             return {**row, "q": None, "degree": spec["d"] ** spec["n"],
-                    "generators": spec["s"], "status_q": "degree_cap"}
+                    "generators": spec["s"], "gap": None,
+                    "gap_exponent": None, "q_le_g": 0,
+                    "status_q": "degree_cap"}
         text = gap_automaton(spec)
     else:
         text = gap_fr(spec)
@@ -218,23 +227,30 @@ def run_one(row):
             perms[int(gen)] = [int(x) - 1 for x in images.split(",")]
         if not perms:
             return {**row, "q": None, "degree": degree,
-                    "generators": None,
+                    "generators": None, "gap": None,
+                    "gap_exponent": None, "q_le_g": 0,
                     "status_q": "timeout" if proc.returncode == 124
                     else "no_act"}
         gens = [perms[i] for i in sorted(perms)]
         if any(len(p) != degree for p in gens):
             return {**row, "q": None, "degree": degree,
-                    "generators": len(gens), "status_q": "bad_perm"}
-        q = heat_capacity(gens, degree)
+                    "generators": len(gens), "gap": None,
+                    "gap_exponent": None, "q_le_g": 0,
+                    "status_q": "bad_perm"}
+        q, gap, g = spectral_stats(gens, degree)
         delta = q - row["alpha"] + row["iota"]
+        q_le_g = 1 if (g is not None and q <= g) else 0
         return {**row, "q": q, "degree": degree,
                 "generators": len(gens), "delta": delta,
-                "status_q": "ok"}
+                "gap": gap, "gap_exponent": g,
+                "q_le_g": q_le_g, "status_q": "ok"}
     except subprocess.TimeoutExpired:
         return {**row, "q": None, "degree": None, "generators": None,
+                "gap": None, "gap_exponent": None, "q_le_g": 0,
                 "status_q": "timeout"}
     except Exception as exc:  # noqa: BLE001
         return {**row, "q": None, "degree": None, "generators": None,
+                "gap": None, "gap_exponent": None, "q_le_g": 0,
                 "status_q": f"error:{type(exc).__name__}"}
     finally:
         try:
@@ -290,6 +306,7 @@ def write_outputs(results):
         writer.writerow([
             "name", "kind", "style", "d", "s", "n", "prime",
             "log2_order", "log2_classes", "alpha", "iota", "q",
+            "gap", "gap_exponent", "q_le_g",
             "degree", "generators", "delta", "status_q",
         ])
         for r in results:
@@ -297,7 +314,8 @@ def write_outputs(results):
                 r["name"], r["kind"], r["style"], r["d"], r["s"],
                 r["n"], r["prime"], r.get("log2_order"),
                 r.get("log2_classes"), r.get("alpha"), r.get("iota"),
-                r.get("q"), r.get("degree"), r.get("generators"),
+                r.get("q"), r.get("gap"), r.get("gap_exponent"),
+                r.get("q_le_g"), r.get("degree"), r.get("generators"),
                 r.get("delta"), r.get("status_q"),
             ])
 
@@ -309,18 +327,20 @@ def write_outputs(results):
           name TEXT PRIMARY KEY, kind TEXT, style TEXT,
           d INTEGER, s INTEGER, n INTEGER, prime INTEGER,
           log2_order REAL, log2_classes REAL, alpha REAL, iota REAL,
-          q REAL, degree INTEGER, generators INTEGER, delta REAL,
+          q REAL, gap REAL, gap_exponent REAL, q_le_g INTEGER,
+          degree INTEGER, generators INTEGER, delta REAL,
           status_q TEXT
         )
         """
     )
     con.executemany(
         "INSERT OR REPLACE INTO q_pass VALUES "
-        "(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
+        "(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
         [(
             r["name"], r["kind"], r["style"], r["d"], r["s"], r["n"],
             r["prime"], r.get("log2_order"), r.get("log2_classes"),
             r.get("alpha"), r.get("iota"), r.get("q"),
+            r.get("gap"), r.get("gap_exponent"), r.get("q_le_g"),
             r.get("degree"), r.get("generators"), r.get("delta"),
             r.get("status_q"),
         ) for r in results],
@@ -343,6 +363,17 @@ def write_outputs(results):
             ("delta_mean", f"{float(deltas.mean()):.6f}"),
             ("delta_positive_fraction",
              f"{float(np.mean(deltas > 0)):.6f}"),
+        ]
+        gaps = [r["gap"] for r in ok if r.get("gap") is not None]
+        gs = [r["gap_exponent"] for r in ok
+              if r.get("gap_exponent") is not None]
+        qle = [r["q_le_g"] for r in ok]
+        summary += [
+            ("gap_mean", f"{float(np.mean(gaps)):.6f}" if gaps else "-"),
+            ("gap_exponent_mean",
+             f"{float(np.mean(gs)):.6f}" if gs else "-"),
+            ("q_le_g_fraction",
+             f"{float(np.mean(qle)):.6f}" if qle else "-"),
         ]
     con.executemany("INSERT INTO q_pass_summary VALUES (?,?)", summary)
     con.commit()
@@ -368,17 +399,23 @@ def write_outputs(results):
             f"* q mean {qs.mean():.3f}, median {np.median(qs):.3f}.",
             f"* delta mean {deltas.mean():+.3f}, positive at "
             f"{np.mean(deltas > 0):.0%}.",
+            f"* gap exponent g mean "
+            f"{np.mean([r['gap_exponent'] for r in ok if r.get('gap_exponent') is not None]):.3f}, "
+            f"q <= g at {np.mean([r['q_le_g'] for r in ok]):.0%}.",
             "",
-            "| kind | samples | mean q | mean alpha | mean iota | mean delta | positive |",
-            "|---|---|---|---|---|---|---|",
+            "| kind | samples | mean q | mean gap | mean g | q<=g | mean delta | positive |",
+            "|---|---|---|---|---|---|---|---|",
         ]
         for kind in sorted(by_kind):
             rs = by_kind[kind]
+            gs = [r["gap_exponent"] for r in rs
+                  if r.get("gap_exponent") is not None]
             lines.append(
                 f"| {kind} | {len(rs)} | "
                 f"{np.mean([r['q'] for r in rs]):.3f} | "
-                f"{np.mean([r['alpha'] for r in rs]):.3f} | "
-                f"{np.mean([r['iota'] for r in rs]):.3f} | "
+                f"{np.mean([r['gap'] for r in rs]):.3f} | "
+                f"{np.mean(gs) if gs else float('nan'):.3f} | "
+                f"{np.mean([r['q_le_g'] for r in rs]):.0%} | "
                 f"{np.mean([r['delta'] for r in rs]):+.3f} | "
                 f"{np.mean([r['delta'] > 0 for r in rs]):.0%} |"
             )
@@ -386,14 +423,17 @@ def write_outputs(results):
             "",
             "Top positive margins:",
             "",
-            "| name | kind | alpha | iota | q | delta | degree |",
-            "|---|---|---|---|---|---|---|",
+            "| name | kind | alpha | iota | q | gap | g | delta | degree |",
+            "|---|---|---|---|---|---|---|---|---|",
         ]
         for r in sorted(ok, key=lambda x: x["delta"],
                         reverse=True)[:15]:
+            g = r.get("gap_exponent")
             lines.append(
                 f"| {r['name']} | {r['kind']} | {r['alpha']:.3f} | "
                 f"{r['iota']:.3f} | {r['q']:.3f} | "
+                f"{r.get('gap', float('nan')):.3f} | "
+                f"{g if g is not None else float('nan'):.3f} | "
                 f"{r['delta']:+.3f} | {r['degree']} |"
             )
     lines += [

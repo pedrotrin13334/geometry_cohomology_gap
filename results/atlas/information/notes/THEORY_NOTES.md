@@ -3552,3 +3552,463 @@ compute q for the new Monte Carlo families, so the margin can be tested
 outside the atlas. The tables are `q_distortion_families`,
 `q_distortion_levels`, `q_distortion_tiers` and
 `q_distortion_summary`. The report is `data/Q_DISTORTION.md`.
+
+## 70. The q-distortion theorem: conditional result and counterexample
+
+The strong bridge of Section 69 is \(D\ge N^q\), where
+\(q=\operatorname{Var}(\lambda)\) is the heat capacity of the
+generating-set Laplacian on the level set of size \(N\), and \(D\)
+is the distortion length. The strong bridge is false in general.
+For a bounded-degree expander family the spectral gap is bounded
+below, so the gap exponent
+\[
+g=-\frac{\log\lambda_1}{\log N}
+\]
+tends to zero, while \(q\) is bounded below by a positive constant.
+The mixing time, hence the distortion length, is \(O(\log N)\), but
+\(N^q\) grows polynomially. So \(D\ge N^q\) fails.
+
+The correct spectral statement is conditional.
+
+**Proposition 1.** Assume the distortion length is at least the
+mixing time of the generating-set walk. Then
+\[
+D\ge \frac{c}{\lambda_1}=cN^g
+\]
+for an absolute constant \(c>0\). This is the standard spectral
+lower bound \(t_{\text{mix}}(\epsilon)\ge
+\frac{1}{2\lambda_1}\log\frac{1}{2\epsilon}\) at
+\(\epsilon=1/4\).
+
+**Proposition 2.** Assume Proposition 1 and \(q\le g\). Then
+\(D\ge cN^q\), the class-growth exponent is at most
+\(\alpha-\iota-q\), and the q-margin
+\(\delta=q-\alpha+\iota\) is valid. If \(q>g\), the correct bound
+is \(D\ge cN^g\) and the correct margin is
+\[
+\delta_g=g-\alpha+\iota.
+\]
+The q-margin overestimates the distortion exactly when \(q>g\).
+
+The q pass now records the spectral gap, \(g\), and the flag
+\(q\le g\). On the eight validated named levels, \(q\le g\) holds
+every time. The mean gap exponent is 0.940 against a mean q of
+0.303. The gap-margin is larger than the q-margin in every case.
+For Grigorchuk level 3, \(\delta=0.108\) and \(\delta_g=1.247\).
+
+This changes the atlas direction. The q-margin is only valid on the
+\(q\le g\) side. The branch and self-similar region is on that side,
+with large \(g\) and positive gap-margin, so the Guba-Sapir candidate
+is strengthened. The expander and finite-simple region is on the
+\(q>g\) side, where the q-margin overestimates the distortion and the
+gap-margin is at most \(\iota-\alpha\le0\). That side is safe. The
+boundary \(q=g\) is the phase boundary of the theorem and the most
+informative place to populate.
+
+The next steps are to record the gap for the full Monte Carlo q pass,
+to populate the \(q=g\) boundary and the \(q>g\) expander side, and to
+measure the distortion or mixing time directly on the named groups and
+small automata levels to test the mixing-time hypothesis. The report
+is `data/Q_DISTORTION_THEOREM.md`. The tables are `q_pass` and
+`q_pass_summary` in `data/q_pass.sqlite`.
+
+## 71. Ledger of laws and atlas directions for Guba-Sapir
+
+The ledger in `data/LAW_LEDGER.md` separates the proved, conditional,
+empirical and open statements and tracks two paths.
+
+**Counterexample path.** A finitely presented group with exponential
+word growth, positive gap-margin, and a distortion or support label
+that makes the class-growth rate vanish. The branch region is the
+target. Finite presentability is the barrier.
+
+**Proof path.** A theorem that finite presentability and exponential
+word growth force either a non-positive gap-margin or polynomial
+distortion, so the class count converts to exponential conjugacy
+growth. The contracting route uses Nekrashevych's question. The
+non-contracting route uses the torsion obstruction.
+
+The load-bearing laws are:
+
+* L1, class-growth conversion. If the level classes are distinct in
+  the infinite group and have word length at most \(D_n\), the ball
+  of radius \(D_n\) contains at least \(k(G_n)\) conjugacy classes.
+  Theorem under the distinctness and uniform-distortion hypotheses.
+* L2, uniform distortion bound. Finite local groups give polynomial
+  distortion, or at least subexponential. Known for the torsion-free
+  Baumslag mechanism and torsion lamplighters, open for general
+  self-similar towers.
+* L3, gap exponent and \(q\le g\). Under the mixing-time hypothesis,
+  \(D\ge cN^g\). If \(q\le g\), the q-margin is valid. Verified
+  \(q\le g\) on 8/8 named levels.
+* L4, expander safe side. If \(q>g\) and \(\iota\le\alpha\), then
+  \(\delta_g\le0\) and the bound forces exponential class growth.
+* L5, support-label theorem. The channel cannot change a conserved
+  label. Proved in special cases, open in general.
+* L6, finite presentability of branch groups. Kourovka 15.13, open.
+* L7, torsion obstruction. Known. Exponential distortion needs
+  unbounded torsion-free coefficients.
+* L8, class-information sandwich. Theorem, upper bound 156/156, lower
+  bound unchecked because \(k(N)\) is not stored.
+
+The eight atlas directions are:
+
+* D1, the \(q=g\) boundary, priority P0.
+* D2, the \(q>g\) safe side, P1.
+* D3, the \(q\le g\) branch side, P0.
+* D4, direct distortion and mixing measurements, P0.
+* D5, kernel class counts and the sandwich lower bound, P1.
+* D6, torsion-free self-similar groups, P0.
+* D7, the iterated extension and tower region, P2.
+* D8, the q pass on the Monte Carlo sweep, P0.
+
+The decision tree is: measure q, gap, g, alpha, iota on the branch
+levels. If the branch stays on \(q\le g\) with positive gap-margin,
+the counterexample path needs a finitely presented branch group (L6).
+If it crosses to \(q>g\), the safe-side lemma applies and the proof
+path needs polynomial distortion (L2). If the distortion is polynomial
+and the classes are distinct, L1 converts the exponential class count
+into exponential conjugacy growth.
+
+The missing measurements are D4 and D5. The missing theorems are L2,
+L5 and L6. The immediate priorities are D4, D6, D3/D8, L8/L12 and
+L11. The tables are `law_ledger` and `atlas_directions`. The report
+is `data/LAW_LEDGER.md`.
+
+## 72. A canonical section via generalized wreath products
+
+The inverse map is many-to-one, so a section needs a family and a
+selection rule. The general element is the generalized wreath product
+\[
+G(m,n,Q)=C_m^n\rtimes Q,
+\]
+with \(Q\) a transitive permutation group of degree \(n\). The
+presentation is
+\[
+\langle a_1,\dots,a_n,Q\mid a_i^m,\ [a_i,a_j],\ \mathrm{rel}(Q),\
+t a_i t^{-1}=a_{\sigma_t(i)}\rangle.
+\]
+The family contains the ordinary wreath products at \(Q=S_n\) and
+adds the lower-channel actions. The class number is computed exactly
+in GAP on the natural action on the base. The heat capacity \(q\) is
+the generating-set Laplacian on the base, with a weight split \(t\)
+between the base generators and the \(Q\) generators.
+
+The canonical section is the regularized metric projection
+\[
+s(P)=\arg\min_{G}\left[d((\alpha,\iota),\Phi(G))
++\lambda\log_2|G|\right],
+\]
+with the description length as the tie-breaker. Among near
+minimizers the section picks the smallest order. If the target \(q\)
+lies in the weight range of the chosen group, the weights are tuned
+to it. The fiber is the set of family points within the tolerance.
+
+The grid has 25 generalized points (\(m=2..5\), \(n=2..4\),
+\(Q\in\{C_n,V_4,D_n,A_n,S_n\}\)) and 126 \(S_n\) template points for
+the high-order tail. On the 88 complete families the section has
+median distance 0.038 in \((\alpha,\iota)\), mean 0.049, and 94%
+within 0.10. The \(S_n\)-only median is 0.044. By tier: branch groups
+0.021, generalized Grigorchuk 0.027, binary automata 0.040. The
+exceptional tiers remain far: alternating towers 0.268, fiber tower
+0.293, growing rank 0.221.
+
+The q tuning succeeds for 44 of 88 families. The fiber median is 2,
+the maximum 14. The new points fill the low-channel gaps, for example
+\(G(3,2,C_2)\) at \((0.760,0.240)\), \(G(2,3,C_3)\) at
+\((0.654,0.346)\), and \(G(2,4,D_4)\) at \((0.617,0.429)\).
+
+The limitation is the lexicographic choice. The high-alpha automata
+with \(\iota=0\) are matched exactly by the degenerate level-1 point
+\((1,0)\), which has no q weight curve, so their q is lost even when a
+nearby generalized point could tune it. The next refinement is a
+joint metric on \((\alpha,\iota,q)\), with a q penalty, a full weight
+vector instead of the one-dimensional split, and a larger \(Q\) and
+level grid.
+
+Status: the canonical section is computed and validated on the atlas.
+It is deterministic given the family, the metric and the
+description-length tie-breaker. It is not continuous: the
+discontinuities are the fiber boundaries. The exceptional tiers need
+their own family. The tables are `canonical_grid`,
+`canonical_section` and `canonical_section_summary`. The report is
+`data/CANONICAL_SECTION.md`.
+
+## 73. Second expert critique: literature, usefulness, objectives
+
+The six panels of Section 44 return for a second round. Each of the 18
+sub-lines has a literature analysis, a usefulness verdict for the
+current theory, and a new objective. The theory under review is the
+three-axis atlas, the q-distortion margin, the gap exponent, the wreath
+template, the canonical section and the law ledger.
+
+The verdict is that the theory is a **strong locator and a weak
+resolver**. It maps the candidate region, validates the non-maximal
+template and proves several constraints. It does not yet reach
+conjugacy growth, canonical q, finite presentability or the exceptional
+tiers.
+
+The panel verdicts:
+
+* Branch groups: useful as a locator, not as a resolution. The branch
+  region is a candidate, not a counterexample. The finite-presentation
+  barrier is the gate.
+* Conjugacy growth: useful as input, not as a growth theorem. The
+  level class counts are not conjugacy growth. The growth bridge and
+  the D10 separation are useful checks. The sandwich is one of the
+  strongest pieces.
+* Operator algebras: the KMS comparison and the C*-algebraic
+  separation are useful. q is not the KMS state. The gap exponent is
+  the better candidate for an operator-algebraic invariant.
+* Computational: the package and sweep are useful. The inverse
+  functions are not packaged. The branch levels are blocked by
+  class-number cost.
+* Spectral: the spectral atlas and the Gibbs/Kesten separation are
+  useful. q is one moment, not the full measure. The gap exponent
+  should replace q in the margin.
+* Atlas: the landscape and the canonical section are useful. The
+  atlas is unbalanced. The exceptional tiers are 0.21 to 0.30 away.
+  The finite-simple side is alpha-only.
+
+The new objectives ledger has 22 entries. The P0 path is:
+
+* B2.1, finitely presented branch group with positive gap-margin.
+* B2.2, gap exponent at the highest feasible branch levels.
+* G3.1, class-growth conversion.
+* G3.2, uniform distortion.
+* G3.4, the Guba-Sapir decision.
+* C5.2, scalable class-number and gap computation.
+* S6.1, gap-margin replacing the q-margin.
+* S6.3, the mixing-time hypothesis.
+* A9.1, the \(q=g\) boundary and the \(q>g\) safe side.
+
+The first ledger asked whether the data and methods were sound. Most of
+those demands are satisfied. The second ledger asks the theory to make
+a decision: which branch of the \(q=g\) boundary, which proof of L1 and
+L2, and which finite-presentation result. The tables are
+`expert_literature_v2`, `expert_critique_v2` and `objectives_v2`. The
+report is `data/EXPERT_LITERATURE_CRITIQUE.md`.
+
+## 74. The q pass on the Monte Carlo sweep
+
+The q pass computed the generating-set heat capacity, the spectral
+gap, the gap exponent \(g\) and the margin on 800 samples from the
+sweep: 792 automata and 8 named groups. All 800 had a q value.
+
+Overall the q mean is 0.324 and the median 0.263. The q-margin
+\(\delta=q-\alpha+\iota\) is positive on 9.25% of the 800 samples,
+with mean \(-0.365\). The named branch groups are positive on 50% of
+their levels.
+
+The raw \(q\le g\) fraction is 51.25%, but 372 of the samples have
+gap 0. Those are disconnected level actions, where the spectral gap
+vanishes and the transitivity hypothesis of the gap theorem fails.
+On the 428 connected samples, \(q\le g\) holds on 95.8%, and
+\(\delta_g=g-\alpha+\iota>0\) on 80.4%. The named groups are
+\(q\le g\) and \(\delta_g>0\) on every level. The mean \(\delta_g\)
+is 0.754 for the named groups and 4.14 for the automata.
+
+The gap-margin is too conservative to be a candidate criterion on its
+own. The largest \(\delta_g\) values are the abelian \(a=1,\iota=0\)
+automata with \(g\approx26\), where the q-margin is negative and the
+distortion is trivial. The correlation between q and g is 0.174, so
+q is not a proxy for g.
+
+The result supports the spectral panel's verdict. The q-margin is
+selective and valid on the \(q\le g\) side. The gap-margin is the
+conservative fallback and needs the mixing-time hypothesis. The
+disconnected actions should be excluded from the gap analysis, not
+counted as failures. The tables are `q_pass` and `q_pass_summary` in
+`data/q_pass.sqlite`. The report is `data/Q_PASS.md`.
+
+## 75. The channel-saturated candidate class
+
+The q pass found a positive-margin class: ternary level-2 automata
+with iota near 1, alpha near 0.43 and q near 0.3. Level-2 GAP
+isomorphisms identify the class.
+
+* `auto_025434` is the Hanoi towers group \(H_3\) at level 2.
+* `auto_002498` is \(S_3\wr S_3\) at level 2 and the full
+  \(\operatorname{Aut}(T_3)\) at level 3.
+* `auto_011953` has the same level-order tower as \(H_3\) but 17
+  classes against 14, so it is not \(H_3\).
+
+The level-order towers are super-exponential. The \(H_3\) tower is
+\(6, 648, 8.163\times10^8, 1.632\times10^{27}\). The full-tree dense
+subgroups are \(6, 1296, 1.633\times10^9, 3.264\times10^{27}\) and
+\(6, 1296, 1.306\times10^{10}, 6.684\times10^{30}\). The full ternary
+orders are \(6, 1296, 1.306\times10^{10}, 1.337\times10^{31}\), so
+`auto_002498` is full at level 3 and index 2 at level 4, and
+`auto_015357` is index 8 at level 3.
+
+The level-2 points are the new candidate class:
+
+| name | order | classes | alpha | iota | q | gap | g | delta |
+|---|---|---|---|---|---|---|---|---|
+| auto_025434 (Hanoi3) | 648 | 14 | 0.408 | 1.000 | 0.389 | 0.217 | 0.696 | 0.981 |
+| auto_011953 (648 sibling) | 648 | 17 | 0.438 | 1.000 | 0.427 | 0.138 | 0.903 | 0.990 |
+| auto_002498 (full-tree dense) | 1296 | 22 | 0.431 | 0.903 | 0.386 | 0.229 | 0.671 | 0.858 |
+
+The class is the maximal-channel ternary branch regime, not an unknown
+family. The positive q-margin is automatic at \(\iota=1\): since
+\(\alpha-\iota<0\), any \(q>0\) gives \(\delta>0\). The source-channel
+bound is vacuous. The gap-margin is positive as well, but it is
+conservative and the mixing-time hypothesis is the real issue. The
+word growth is exponential from the large level action. The conjugacy
+growth is unknown. The finite-presentation status is open. \(H_3\) has
+an \(L\)-presentation, not a finite one, and the dense subgroups of the
+full ternary-tree group are not known to be finitely presented.
+
+The genuinely new object is `auto_011953`, the 648-order sibling of
+\(H_3\). It has the same order tower but a different class number at
+level 2. Its conjugacy growth, finite presentability and branch status
+are open.
+
+The eight level-2 points are fed into campaign tier 16, "channel
+saturated". The next steps are the higher-level q and gap from the
+27-point action, the conjugacy growth of the 648 sibling, the search
+for an \(L\)-presentation or finite presentation, and the branch test
+for the 1296-order dense subgroups. The tables are
+`channel_candidates` and `channel_candidate_levels`. The report is
+`data/CHANNEL_CANDIDATES.md`.
+
+## 76. Follow-up on the channel-saturated candidates
+
+The full level-2 group is \(S_3\wr S_3\) of order 1296. Its
+abelianization is \(C_2\times C_2\), so it has three index-2
+subgroups. GAP identifies them:
+
+* Hanoi3 is the alternating index-2 subgroup, order 648, 14 classes.
+* `auto_011953` is one of the two non-Hanoi index-2 subgroups, order
+  648, 17 classes.
+* The third index-2 subgroup also has 17 classes but is not
+  isomorphic to `auto_011953`.
+* The derived subgroup has order 324 and 13 classes, so it is not the
+  sibling.
+
+The sibling is a natural index-2 subgroup of the full group, not an
+isolated unknown group.
+
+The level-3 and level-4 q and gap are computed from the 27-point and
+81-point actions:
+
+| name | level 3 q | level 3 gap | level 3 g | level 4 q | level 4 gap | level 4 g |
+|---|---|---|---|---|---|---|
+| auto_011953 | 0.375 | 0.0256 | 1.112 | 0.350 | 0.0059 | 1.166 |
+| auto_025434 (Hanoi3) | 0.352 | 0.0713 | 0.801 | 0.340 | 0.0146 | 0.961 |
+| auto_002498 (dense) | 0.337 | 0.1359 | 0.606 | 0.306 | 0.0823 | 0.568 |
+
+The sibling has the smallest gap and the largest gap exponent.
+\(q\le g\) holds at every measured level. The q-margin cannot be
+recomputed at levels 3 and 4 because the class numbers are out of
+reach, so \(\alpha\) is unknown. The level-2 margin is the exact
+point.
+
+The level-2 branch check: all three groups are level-transitive. The
+rigid stabilizers of the three level-1 vertices have orders \(3,3,3\)
+with product order 27 and index 24 for the two 648 groups, and
+\(6,6,6\) with product order 216 and index 6 for the full-tree dense
+group. The rigid stabilizers are transitive on their subtrees. This is
+the level-2 branch condition. The sibling and Hanoi3 have the same
+local branch data but different class numbers, so they are different
+branch-like groups.
+
+The level-3 rigid-stabilizer computation through the generic GAP
+stabilizer timed out. The level-3 group has order 816,293,376 and
+degree 27. The section-group or wreath-recursion route is the next
+attempt. The level-3 class number is out of reach, which blocks the
+conjugacy-growth comparison at higher levels.
+
+Finite presentability and conjugacy growth: Hanoi3 has an
+\(L\)-presentation, not a finite one. The 648 sibling is a finitely
+generated index-2 subgroup of the full ternary-tree group, and its
+finite presentability is open. The full ternary-tree group is not
+finitely generated. The 1296-order dense subgroups are finitely
+generated, but their finite presentability is open. The conjugacy
+growth of all three is unknown.
+
+The new candidate class is the maximal-channel ternary branch regime.
+The positive q-margin at \(\iota=1\) is automatic and is not by itself
+evidence of a counterexample. The source-channel bound is vacuous
+there. The genuinely new object is the 648 sibling, a natural index-2
+subgroup distinct from Hanoi3 by its class number and by its faster
+gap decay. It is the best concrete target for an \(L\)-presentation
+search and for a level-3 class-number method. The tables are
+`channel_followup`, `channel_followup_levels` and
+`channel_branch_checks`. The report is `data/CHANNEL_FOLLOWUP.md`.
+
+## 77. Stronger resolver: the full-tree class recursion and maximal branch checks
+
+The channel follow-up left two walls, the level-3 class number and
+the level-3 rigid stabilizer. Both are broken here.
+
+Class recursion. For a group \(G\) with \(k\) classes,
+\[
+k(G\wr S_3)=3k+2k(k-1)+\binom{k}{3}.
+\]
+GAP confirms the formula on \(C_k\wr S_3\) for \(k=1,2,3,4,6\)
+with class numbers \(3,10,22,40,98\). The full ternary level group
+is \(\mathrm{Aut}_n=\mathrm{Aut}_{n-1}\wr S_3\), so
+\[
+k_{n+1}=(k_n^3+9k_n^2+8k_n)/6,\qquad k_1=3.
+\]
+The first class numbers are \(3,22,2530,2{,}708{,}650{,}890\).
+GAP directly confirms the level-3 value: the group of order
+\(13{,}060{,}694{,}016\) has 2530 classes.
+With \(|\mathrm{Aut}_n|=6^{(3^n-1)/2}\) and
+\(\alpha_n=\log_2 k_n/\log_2|\mathrm{Aut}_n|\), the decrement is
+\(O(3^{-n})\), and the level-14 value \(0.28696335\) gives the limit
+\[
+\alpha_\infty=0.286963
+\]
+to six decimals. This is the first exact \(\alpha\) tower in the
+atlas. The infinite full group is profinite, not a finitely
+generated discrete group, so the limit is a benchmark. It is the
+maximal tower into which every ternary automaton group embeds level
+by level.
+
+Dense group. The group `auto_002498` is the full level group through
+level 3, with orders \(6,1296,13{,}060{,}694{,}016\), classes
+\(3,22,2530\), and \(\alpha=0.613147,0.431286,0.336411\). At level
+4 its order is
+\(6{,}683{,}747{,}269{,}421{,}867{,}033{,}919{,}422{,}988{,}288\),
+which is exactly \(|\mathrm{Aut}_4|/2=6^{40}/2\). It is an index-2
+subgroup, and one level-4 generator is odd, so it is not the even
+subgroup. At level 5 it has index 16. The class number at level 4 is
+open, so the recursion does not transfer to the finitely generated
+group beyond level 3.
+
+Branch. The generic `Stabilizer` timed out. The block action on the
+three top-level blocks and the section group work. At level 3 the
+section group orders are \(648=|G_2|\) for `auto_011953` and
+`auto_025434`, and \(1296=|\mathrm{Aut}_2|\) for `auto_002498`. At
+level 4 they are \(816{,}293{,}376=|G_3|\) and
+\(13{,}060{,}694{,}016=|\mathrm{Aut}_3|\). The section group is the
+full level-\((n-1)\) group in every row, so the rigid stabilizer of a
+level-1 vertex is maximal at levels 3 and 4. The branch wall is gone
+at these levels.
+
+Spectral. For `auto_002498`: level 2, \(q=0.3858\), gap
+\(0.2292\), \(g=0.6705\); level 3, \(0.3367\), \(0.1359\),
+\(0.6056\); level 4, \(0.3059\), \(0.0823\), \(0.5683\); level 5,
+\(0.2761\), \(0.0556\), \(0.5260\); level 6, \(0.2572\),
+\(0.0378\), \(0.4969\). \(q\le g\) at all five levels. The q-alpha
+difference is exact only at levels 2 and 3, where the level group is
+full: \(-0.0455\) and \(+0.0003\). The level-3 agreement is a
+coincidence of that level, not a law. The exact level-2 margins are
+\(\delta=0.8578\) and \(\delta_g=1.1425\) with
+\(\iota=0.9033\). The extension information beyond level 2 is open,
+because the extension action enumerates a kernel of order \(2.18e9\)
+already at level 3.
+
+Scorecard. Resolved: the full-tower class axis, the dense group
+through level 3, the exact level-4 and level-5 indices, the maximal
+branch property at levels 3 and 4, and q/gap to level 6. Open: the
+level-4 class number of the index-2 subgroup, the level-3 and
+level-4 class numbers of the 648 sibling and Hanoi3, the extension
+information beyond level 2, finite presentability, and conjugacy
+growth. The 648 sibling remains the best finite-presentation target.
+The tables are `full_tree_resolver_levels`, `full_tree_resolver_rigid`,
+`full_tree_resolver_spectral`, `full_tree_resolver_validation` and
+`full_tree_resolver_summary`. The report is
+`data/FULL_TREE_RESOLVER.md`.
