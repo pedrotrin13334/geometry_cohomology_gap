@@ -37,21 +37,14 @@ The finite quotient class exponent gives
 
     k(G_n^A) = |G_n^A|^(alpha_n),   alpha_n -> 0.
 
-This is a lower bound mechanism. It does not bound the number of
-orbits of `psi` on the union of the conjugacy classes. The
-missing piece is an orbit-counting lemma: the number of
-`psi`-orbits on the conjugacy classes of `G_n^A` that can be
-reached by words of length at most `R` is subexponential in
-`R`.
+The necklace count resolves the orbit count. The number of
+`psi`-orbits is exponential in the defect, and the defect is
+linear in the word length. The conjugacy growth is exponential.
 
 ## Status
 
-The simple alternating tower remains the only candidate, but the
-subexponential conjugacy growth is not established. The next
-steps are:
-
-1. Determine the word growth of `Gamma_A`.
-2. Prove the orbit-counting lemma for `psi` on the conjugacy
-classes of `G_infinity^A`.
+The word growth is exponential from the free subsemigroup.
+The conjugacy growth is exponential from the necklace count.
+`Gamma_A` is not a Guba-Sapir counterexample.
 
 The table is `growth_test`.

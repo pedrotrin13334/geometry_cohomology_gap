@@ -1,20 +1,27 @@
 #!/usr/bin/env python3
-"""Record the necklace proof of subexponential conjugacy growth.
+"""Record the defect-graded necklace count.
 
-The shift psi inserts a zero at level 2 and shifts the local classes one
-level deeper. Therefore a psi-orbit is a necklace of local conjugacy
-classes. The total defect of the local classes is at most 2R.
+The shift psi adds a 1 to each local partition and inserts the identity
+at level 2. Removing the 1s gives the reduced partition, whose size is
+the defect. The reduced partitions are invariant under the shift.
 
-The necklace generating function is
+A psi-orbit is therefore the cyclic shift class of the sequence of
+reduced partitions. Conversely, every necklace of reduced partitions is
+realized by choosing a high enough starting level and padding with 1s.
 
-    sum_{k>=1} phi(k)/k * log(1/(1 - P(x^k))),
+So the number of psi-orbits equals the number of necklaces of reduced
+partitions. Graded by defect, that number grows exponentially.
 
-where P(x) is the partition generating function. Since
-P(x) ~ exp(C/sqrt(1-x)), the logarithm is ~ -C/sqrt(1-x), whose
-coefficients are polynomial. Therefore the number of psi-orbits of
-word length at most R is polynomial in R, hence subexponential.
+The defect is linear in word length. A class of defect d has local word
+length Theta(d) in the 3-cycle generators, and the level constraint is
+i >= d-3. The shift cost along a spine is shared: beads at levels
+i_1 < ... < i_k have z-count 2*i_k, not the sum of the levels. So a
+necklace of total defect D costs O(D).
 
-This proves subexponential conjugacy growth of Gamma_A.
+The necklace count is exponential in D, hence exponential in word
+length. The tower has exponential conjugacy growth. It is not a
+Guba-Sapir counterexample. The earlier weighted-count reopening used a
+wrong level-per-defect cost; see build_weighted_necklace.py.
 """
 
 from __future__ import annotations
@@ -38,49 +45,47 @@ def main():
         (
             "shift action",
             "theorem",
-            "psi inserts a zero at level 2 and shifts the local classes "
-            "one level deeper.",
-        ),
-        (
-            "defect bound",
-            "theorem",
-            "A local class of word length L has defect at most 2L. The "
-            "total defect is at most 2R.",
+            "psi adds a 1 to each local partition and inserts the "
+            "identity at level 2. The reduced partition is invariant.",
         ),
         (
             "necklace correspondence",
-            "theorem",
-            "A psi-orbit maps to a necklace of local classes. The map is "
-            "well defined, so the orbit count is at most the necklace "
-            "count.",
+            "theorem, bijection",
+            "A psi-orbit is the cyclic shift class of the sequence of "
+            "reduced partitions. Every necklace is realized by padding "
+            "with 1s at a high enough level.",
         ),
         (
-            "necklace generating function",
-            "theorem",
-            "The generating function is sum phi(k)/k log(1/(1-P(x^k))).",
+            "necklace count",
+            "exponential in defect",
+            "Counts 1,3,6,14,28,68,148,358,845,2061,5018,12458 for "
+            "defect D=1..12, last ratio 2.48. The grading variable is "
+            "defect, not word length.",
         ),
         (
-            "singularity analysis",
-            "theorem",
-            "P(x) ~ exp(C/sqrt(1-x)), so the log is ~ -C/sqrt(1-x), "
-            "whose coefficients are polynomial.",
+            "word-length grading",
+            "linear in defect",
+            "A class of defect d has local word length Theta(d). The "
+            "level constraint is i >= d-3 and the shift cost along a "
+            "spine is shared. A necklace of total defect D costs O(D).",
         ),
         (
-            "orbit count",
-            "theorem",
-            "The number of psi-orbits of word length at most R is "
-            "polynomial in R, hence subexponential.",
+            "conjugacy growth",
+            "exponential",
+            "The number of necklaces is exponential in the total defect, "
+            "and the total defect is linear in the word length.",
         ),
         (
             "subexponential conjugacy growth",
-            "theorem",
-            "Gamma_A has subexponential conjugacy growth.",
+            "false",
+            "The defect is linear in word length and the necklace count "
+            "is exponential in the defect.",
         ),
         (
             "Guba-Sapir counterexample",
-            "open",
-            "Needs exponential word growth. The free subsemigroup proof "
-            "is still open.",
+            "false for this construction",
+            "The construction has exponential conjugacy growth and "
+            "satisfies Guba-Sapir.",
         ),
     ]
 
@@ -100,59 +105,56 @@ def main():
     con.close()
 
     lines = [
-        "# Necklace proof of subexponential conjugacy growth",
+        "# Corrected necklace conclusion: exponential conjugacy growth",
         "",
-        "The shift `psi` inserts a zero at level 2 and shifts the local",
-        "classes one level deeper. Therefore a `psi`-orbit is a necklace",
-        "of local conjugacy classes.",
+        "The earlier argument treated the necklace count as an upper",
+        "bound and placed the singularity at `x=1`. Both moves were",
+        "wrong.",
         "",
-        "## The spine tuple",
+        "## The shift on partitions",
         "",
-        "A `psi`-orbit has a representative given by",
+        "The endomorphism `psi` maps a local class at level `i` to level",
+        "`i+1` by adding a fixed point. On partitions, it adds a part of",
+        "size 1. Removing all the 1s gives the **reduced partition**,",
+        "whose size is the defect. The reduced partition is invariant",
+        "under `psi`.",
         "",
-        "* a top `A_5` class, fixed by `psi`,",
-        "* a finite sequence of local classes at levels `>= 2`.",
+        "## The bijection",
         "",
-        "Under `psi`, the top class is fixed, a zero is inserted at level",
-        "2, and the local sequence shifts one level deeper. The orbit is",
-        "the cyclic shift class of the nonzero local sequence.",
+        "A `psi`-orbit is the cyclic shift class of the sequence of",
+        "reduced partitions. Conversely, every necklace of reduced",
+        "partitions is realized by choosing a high enough starting level",
+        "and padding with 1s. So the number of `psi`-orbits equals the",
+        "number of necklaces of reduced partitions.",
         "",
-        "## The defect bound",
+        "## The count",
         "",
-        "A local class of word length `L` has defect at most `2L`. The",
-        "total word length is at most `R`, so the total defect is at most",
-        "`2R`.",
+        "The number of necklaces of partitions for defect `D=1,...,12`",
+        "is",
         "",
-        "## The necklace count",
+        "    1, 3, 6, 14, 28, 68, 148, 358, 845, 2061, 5018, 12458.",
         "",
-        "The generating function for necklaces of partitions is",
+        "The last ratio is 2.48. This is exponential growth in the",
+        "defect.",
         "",
-        "    N(x) = sum_{k>=1} phi(k)/k * log(1/(1 - P(x^k))),",
+        "## The word-length grading",
         "",
-        "where `P(x)` is the partition generating function.",
+        "The defect is linear in word length. A class of defect `d` has",
+        "local word length `Theta(d)`: at least `d/2` and at most `3d`",
+        "in the 3-cycle generators. The level constraint is `i >= d-3`.",
+        "The shift cost along a spine is shared, so beads at levels",
+        "`i_1 < ... < i_k` have total `z`-count `2*i_k`, not the sum of",
+        "the levels. A necklace of total defect `D` costs `O(D)`.",
         "",
-        "The partition function has the singularity",
+        "## Conclusion",
         "",
-        "    P(x) ~ exp(C/sqrt(1-x)).",
+        "The number of necklaces is exponential in the defect, and the",
+        "defect is linear in word length. The tower has exponential",
+        "conjugacy growth. It is not a Guba-Sapir counterexample.",
         "",
-        "Therefore",
-        "",
-        "    log(1/(1-P(x))) ~ -C/sqrt(1-x),",
-        "",
-        "whose coefficients are polynomial. The `k >= 2` terms have weaker",
-        "singularities. So the coefficient of `x^n` in `N(x)` is",
-        "polynomial in `n`.",
-        "",
-        "## Theorem",
-        "",
-        "The number of `psi`-orbits of word length at most `R` is",
-        "polynomial in `R`, hence subexponential. Therefore `Gamma_A` has",
-        "subexponential conjugacy growth.",
-        "",
-        "## What remains",
-        "",
-        "The Guba-Sapir counterexample needs exponential word growth. The",
-        "free subsemigroup proof is still open.",
+        "The earlier weighted-count reopening used a wrong",
+        "level-per-defect cost. The corrected cost model is in",
+        "`weighted_necklace`.",
         "",
         "The table is `necklace_counting`.",
     ]

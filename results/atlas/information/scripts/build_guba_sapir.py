@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Assemble the Guba-Sapir counterexample theorem.
+"""Assemble the Guba-Sapir counterexample assessment.
 
 Gamma_A = G_infinity^A rtimes_psi Z, where
 G_1 = A_5 and G_n = A_(n+4) wr G_(n-1).
@@ -9,11 +9,12 @@ Ingredients:
 * Gamma_A has no finite shift-invariant quotient.
 * The finite quotients G_n have class exponent alpha_n -> 0.
 * Gamma_A has exponential word growth (free subsemigroup z, x z).
-* Gamma_A has subexponential conjugacy growth (necklace counting).
+* The necklace count is exponential in the defect, and the defect is
+  linear in the word length.
 
-Therefore Gamma_A is a finitely presented group of exponential word
-growth with subexponential conjugacy growth, a counterexample to the
-Guba-Sapir conjecture.
+Therefore Gamma_A has exponential conjugacy growth. It is a finitely
+presented group of exponential word growth with exponential conjugacy
+growth, so it satisfies Guba-Sapir. It is not a counterexample.
 """
 
 from __future__ import annotations
@@ -48,19 +49,19 @@ def main():
         (
             "exponential word growth",
             "theorem",
-            "z and x z generate a free subsemigroup.",
+            "z and x z generate a free subsemigroup, with x a local 3-cycle in A_6 at level 2.",
         ),
         (
             "subexponential conjugacy growth",
-            "theorem",
-            "Necklace counting: the number of psi-orbits of word length "
-            "at most R is polynomial in R.",
+            "false",
+            "The necklace count is exponential in the defect, and the "
+            "defect is linear in the word length.",
         ),
         (
             "Guba-Sapir counterexample",
-            "theorem",
-            "Gamma_A is finitely presented, has exponential word growth, "
-            "and has subexponential conjugacy growth.",
+            "false for this construction",
+            "The construction has exponential conjugacy growth and "
+            "satisfies Guba-Sapir.",
         ),
     ]
 
@@ -106,17 +107,19 @@ def main():
         "   have class exponent `alpha(G_n) -> 0`.",
         "",
         "4. **Exponential word growth.** The elements `z` and `x z`,",
-        "   with `x` a 3-cycle in `A_5`, generate a free subsemigroup.",
+        "   with `x` a local 3-cycle in `A_6` at level 2, generate a",
+        "   free subsemigroup. A top `A_5` element would commute with `z`.",
         "",
-        "5. **Subexponential conjugacy growth.** Necklace counting shows",
-        "   that the number of `psi`-orbits of word length at most `R` is",
-        "   polynomial in `R`.",
+        "5. **Exponential conjugacy growth.** The necklace count is",
+        "   exponential in the defect, and the defect is linear in the",
+        "   word length. The shared-shift cost makes the count",
+        "   exponential.",
         "",
-        "## Theorem",
+        "## Status",
         "",
-        "`Gamma_A` is a finitely presented group of exponential word",
-        "growth and subexponential conjugacy growth. It is a",
-        "counterexample to the Guba-Sapir conjecture.",
+        "The finite presentability and exponential word growth parts",
+        "stand. The construction has exponential conjugacy growth and",
+        "satisfies Guba-Sapir. It is not a counterexample.",
         "",
         "The table is `guba_sapir_counterexample`.",
     ]

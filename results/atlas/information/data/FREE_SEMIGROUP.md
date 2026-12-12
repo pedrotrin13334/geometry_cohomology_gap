@@ -1,7 +1,9 @@
 # Free subsemigroup in the simple alternating tower
 
-Let `x` be a 3-cycle in `A_5`. The elements `z` and `x z`
-generate a free subsemigroup of `Gamma_A`.
+Let `x` be a local 3-cycle in `A_6` at level 2. The elements `z`
+and `x z` generate a free subsemigroup of `Gamma_A`. A top
+`A_5` element does not work: `psi` fixes it, so it commutes
+with `z`.
 
 ## Normal form
 
@@ -38,6 +40,6 @@ exponential word growth.
 
 Exponential word growth is proved. Combined with the necklace
 theorem, `Gamma_A` is a finitely presented group of exponential
-word growth and subexponential conjugacy growth.
+word growth and exponential conjugacy growth.
 
 The table is `free_subsemigroup`.

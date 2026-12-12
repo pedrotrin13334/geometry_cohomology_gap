@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Record the family of Guba-Sapir counterexamples.
+"""Record the family of tower candidates and why they fail.
 
 The construction is parametric in the base alternating group. For every
 d >= 5, let
@@ -11,16 +11,18 @@ and
 
     Gamma_d = G_infinity^(d) rtimes_psi Z.
 
-The proof for d=5 generalizes verbatim:
+The construction for d=5 generalizes verbatim:
 * A_d is simple non-abelian,
 * the uniform 3-cycle presentation works for all A_m,
-* the defect bound and necklace count are uniform,
+* the defect bound and the shared-shift necklace cost are uniform,
 * the free subsemigroup uses a 3-cycle in A_d,
 * the L-presentation induction is the same.
 
-Therefore every Gamma_d is a finitely presented group of exponential
-word growth and subexponential conjugacy growth. The finite quotient
-A_d distinguishes the groups, so they are pairwise non-isomorphic.
+Every Gamma_d is a finitely presented group of exponential word growth
+and exponential conjugacy growth. The necklace count is exponential in
+the defect, and the defect is linear in the word length. The finite
+quotient A_d distinguishes the groups, so they are pairwise
+non-isomorphic.
 """
 
 from __future__ import annotations
@@ -59,7 +61,7 @@ def main():
         classes = classes_alternating(d)
         alpha = math.log2(classes) / math.log2(order)
         rows.append((d, f"A_{d}", str(order), classes, alpha,
-                     "counterexample"))
+                     "not proved, necklace step fails"))
 
     con = sqlite3.connect(DB)
     con.execute("DROP TABLE IF EXISTS family_counterexamples")
@@ -94,20 +96,23 @@ def main():
         "",
         "    Gamma_d = G_infinity^(d) rtimes_psi Z.",
         "",
-        "The proof for `d=5` generalizes verbatim:",
+        "The construction for `d=5` generalizes verbatim:",
         "",
         "* `A_d` is simple non-abelian for `d >= 5`,",
         "* the uniform 3-cycle presentation works for every `A_m`,",
-        "* the defect bound and necklace count are uniform in `d`,",
+        "* the defect bound and the shared-shift necklace cost are",
+        "  uniform in `d`,",
         "* the free subsemigroup uses a 3-cycle in `A_d`,",
         "* the L-presentation induction is the same wreath-product",
         "  argument.",
         "",
-        "## Theorem",
+        "## Status",
         "",
         "For every `d >= 5`, `Gamma_d` is a finitely presented group of",
-        "exponential word growth and subexponential conjugacy growth.",
-        "Therefore every `Gamma_d` is a Guba-Sapir counterexample.",
+        "exponential word growth and exponential conjugacy growth. The",
+        "defect is linear in the word length and the necklace count is",
+        "exponential in the defect. The Guba-Sapir counterexample claim",
+        "is false for this family.",
         "",
         "The finite quotient `A_d` distinguishes the groups, so the",
         "`Gamma_d` are pairwise non-isomorphic.",

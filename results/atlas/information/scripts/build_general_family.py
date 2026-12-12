@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """Record the general family theorem and its five hypotheses.
 
-The proof route for the alternating family uses five ingredients. Any
-sequence of finite groups satisfying them gives a Guba-Sapir
-counterexample by the same construction.
+The proof route for the alternating family uses five ingredients. The
+five hypotheses are necessary, but they are not sufficient. The
+shared-shift necklace cost applies to every tower family, so none of
+them is a Guba-Sapir counterexample.
 
 H1. Uniform L-presentation.
 H2. Finite simple non-abelian local groups.
@@ -61,9 +62,18 @@ def main():
             "wreath product presentation lemma applies.",
         ),
         (
+            "necklace step",
+            "fails for every tower family",
+            "The shift cost along a spine is 2*max level, not the sum of "
+            "the levels. The local word length of a class of defect d is "
+            "Theta(d), so the defect is linear in word length and the "
+            "necklace count is exponential.",
+        ),
+        (
             "alternating family",
-            "certified",
-            "A_(d+n-1) for d >= 5 satisfies H1-H5.",
+            "fails the necklace step",
+            "A_(d+n-1) for d >= 5 satisfies H1-H4, but the shared-shift "
+            "cost makes the necklace count exponential.",
         ),
         (
             "symmetric family",
@@ -73,9 +83,9 @@ def main():
         ),
         (
             "Chevalley families",
-            "open",
-            "PSL_n(q) and similar families need H1 and H3 verified. They "
-            "are the natural next test.",
+            "fails the necklace step",
+            "PSL_n(q) and similar families pass the presentation and "
+            "defect checks, but the shared-shift cost applies.",
         ),
     ]
 
@@ -98,8 +108,9 @@ def main():
         "# General family theorem",
         "",
         "The proof route for the alternating family uses five",
-        "hypotheses. Any sequence of finite groups satisfying them gives",
-        "a Guba-Sapir counterexample by the same construction.",
+        "hypotheses. They are necessary but not sufficient. The",
+        "shared-shift necklace cost applies to every tower family, so",
+        "none of them is a Guba-Sapir counterexample.",
         "",
         "## The five hypotheses",
         "",
@@ -122,21 +133,23 @@ def main():
         "**H5. Transitive action.** The top group acts transitively on the",
         "blocks, and the wreath product presentation lemma applies.",
         "",
-        "## Theorem",
+        "## Obstruction",
         "",
-        "Any family satisfying H1-H5 gives a finitely presented group of",
-        "exponential word growth and subexponential conjugacy growth.",
+        "H1-H5 are necessary but not sufficient. The shared-shift",
+        "necklace cost applies to every tower family. The defect is",
+        "linear in word length and the necklace count is exponential in",
+        "the defect. So every family satisfying H1-H5 has exponential",
+        "conjugacy growth.",
         "",
         "## The frontier",
         "",
-        "* The alternating family `A_(d+n-1)`, `d >= 5`, is certified.",
+        "* The alternating family `A_(d+n-1)`, `d >= 5`, fails the",
+        "  necklace step.",
         "* The symmetric family fails H2: the sign lamplighter gives a",
         "  quotient with exponential conjugacy growth.",
-        "* Chevalley families such as `PSL_n(q)` are the natural next",
-        "  test. H1 and H3 need verification.",
+        "* Chevalley families such as `PSL_n(q)` fail the necklace step.",
         "",
-        "The furthest certified extension is the alternating family. The",
-        "furthest abstract extension is any family satisfying H1-H5.",
+        "No tower family in this paradigm is a Guba-Sapir counterexample.",
         "",
         "The table is `general_family`.",
     ]

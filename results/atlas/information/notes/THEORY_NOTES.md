@@ -544,6 +544,9 @@ select * from v_computation_log;
 | Guba-Sapir counterexample | `guba_sapir_counterexample` |
 | family counterexamples | `family_counterexamples` |
 | general family | `general_family` |
+| Chevalley families | `psl_class_data`, `chevalley_families` |
+| PSL target | `psl_target` |
+| classical families | `classical_families` |
 | computation registry | `computation_log` |
 
 ## 8. Open problems
@@ -608,19 +611,22 @@ select * from v_computation_log;
 | Houghton-like attachment H_3(G_infinity) | theorem, finitely presented, finite quotients alpha -> 0 |
 | H_3(G_infinity) conjugacy growth | theorem, exponential, not a Guba-Sapir counterexample |
 | Cyclic attachment G_infinity rtimes Z | theorem, no Houghton quotient, sign lamplighter forces exponential conjugacy growth |
-| Simple alternating tower | finitely presented, no finite shift-invariant quotient, conjugacy growth subexponential |
-| Simple alternating tower growth | both growth functions proved, Guba-Sapir counterexample |
+| Simple alternating tower | finitely presented, no finite shift-invariant quotient, subexponential conjugacy growth false |
+| Simple alternating tower growth | exponential word growth proved, exponential conjugacy growth |
 | Decoupling strategy | candidate, free subsemigroup route, group and finite presentation unchanged |
 | Free subsemigroup in Gamma_A | theorem, z and xz generate a free subsemigroup |
 | Alternating tower L-presentation | theorem, finite L-presentation proved, Gamma_A finitely presented |
-| Orbit-counting lemma | theorem, necklace proof, subexponential conjugacy growth |
+| Orbit-counting lemma | false, necklace count exponential in defect and defect linear in word length |
 | Threshold estimate L(n) | false, L(n) >= D_(n-1), support-size reformulation open |
 | Spine confinement | proved, with word-length upper bound O(N^3), local class-growth open |
-| Local class growth | theorem c_m(L) <= e^(O(sqrt L)) |
-| Necklace counting | theorem, subexponential conjugacy growth proved |
-| Guba-Sapir counterexample | theorem, Gamma_A finitely presented, exponential word growth, subexponential conjugacy growth |
-| Family of counterexamples | theorem, Gamma_d for every d >= 5 |
-| General family theorem | five hypotheses H1-H5, alternating certified |
+| Local class growth | theorem c_m(L) <= e^(O(sqrt L)) for the local alternating groups |
+| Necklace counting | theorem, exponential in defect, defect linear in word length |
+| Guba-Sapir counterexample | false for Gamma_A |
+| Family of counterexamples | false for Gamma_d |
+| General family theorem | five hypotheses H1-H5, shared-shift cost kills H5 |
+| Chevalley families | not proved, shared-shift cost applies |
+| PSL target | not proved, shared-shift cost applies |
+| Classical Chevalley families | not proved, shared-shift cost applies |
 | Ordinary and braided Houghton groups | finite quotients solvable or small |
 
 ## 10. Relation to the papers
@@ -1574,10 +1580,12 @@ The total class number \(e^{O(\sqrt m)}\) is not enough. If
 \(c_m(L)\) is subexponential in the word budget, the spine count gives
 subexponential conjugacy growth.
 
-Status: proof skeleton. Spine confinement and the word-length upper
-bound are proved. The local class-growth function is the remaining
-gap. The table is `spine_confinement` and the report is
-`data/SPINE_CONFINEMENT.md`.
+Status: proof skeleton, superseded. Spine confinement and the
+word-length upper bound are proved. The local class-growth function is
+not the right final input: section 31 shows that the shared-shift cost
+makes the defect linear in the word length, so the spine count is
+exponential, not subexponential. The table is `spine_confinement` and
+the report is `data/SPINE_CONFINEMENT.md`.
 
 ## 30. Local class growth and the tuple-count obstruction
 
@@ -1610,57 +1618,57 @@ tuples, but no subexponential bound on the orbit count is known.
 Status: local class-growth proved, tuple/orbit count open. The table
 is `local_class_growth` and the report is `data/LOCAL_CLASS_GROWTH.md`.
 
-## 31. Necklace proof of subexponential conjugacy growth
+## 31. Correction: the necklace count is graded by defect
 
-The shift \(\psi\) inserts a zero at level 2 and shifts the local
-classes one level deeper. Therefore a \(\psi\)-orbit is a necklace of
-local conjugacy classes.
+The shift \(\psi\) adds a 1 to each local partition and inserts the
+identity at level 2. Removing the 1s gives the reduced partition, whose
+size is the defect. The reduced partition is invariant under \(\psi\).
 
-A spine representative is a top \(A_5\) class, fixed by \(\psi\), and
-a finite sequence of local classes at levels \(\ge2\). Under \(\psi\),
-the top class is fixed, a zero is inserted at level 2, and the local
-sequence shifts. The orbit is the cyclic shift class of the nonzero
-local sequence.
+A \(\psi\)-orbit is the cyclic shift class of the sequence of reduced
+partitions. Conversely, every necklace of reduced partitions is
+realized by choosing a high enough starting level and padding with 1s.
+So the number of \(\psi\)-orbits equals the number of necklaces of
+reduced partitions.
 
-A local class of word length \(L\) has defect at most \(2L\), so the
-total defect is at most \(2R\). The necklace generating function is
+The computed necklace counts for defect \(D=1,\dots,12\) are
 \[
-N(x)=\sum_{k\ge1}\frac{\varphi(k)}{k}
-\log\frac{1}{1-P(x^k)}.
+1, 3, 6, 14, 28, 68, 148, 358, 845, 2061, 5018, 12458,
 \]
-Since
-\[
-P(x)\sim \exp\left(\frac{C}{\sqrt{1-x}}\right),
-\]
-the logarithm is
-\[
-\log\frac{1}{1-P(x)}\sim -\frac{C}{\sqrt{1-x}},
-\]
-whose coefficients are polynomial. The \(k\ge2\) terms have weaker
-singularities. Therefore the coefficient of \(x^n\) in \(N(x)\) is
-polynomial in \(n\). The number of \(\psi\)-orbits of word length at
-most \(R\) is polynomial in \(R\), hence subexponential.
+with last ratio \(2.48\). This is exponential in the defect.
 
-**Theorem.** \(\Gamma_A\) has subexponential conjugacy growth.
+The defect is linear in word length. A class of defect \(d\) has local
+word length \(\Theta(d)\) in the 3-cycle generators, at least \(d/2\)
+and at most \(3d\). The level constraint is \(i\ge d-3\). The shift
+cost along a spine is shared: beads at levels \(i_1<\dots<i_k\) have
+total \(z\)-count \(2i_k\), not the sum of the levels. So a necklace
+of total defect \(D\) costs \(O(D)\).
 
-The Guba–Sapir counterexample still needs exponential word growth. The
-free subsemigroup proof is open.
+A weighted-count attempt used the cost \(i d\) per bead and found a
+subexponential series. That model is wrong. The correct shared-shift
+cost restores the exponential count. The number of level patterns of
+total defect \(D\) is exponential in \(D\), and \(D\) is linear in the
+word length.
 
-Status: theorem for subexponential conjugacy growth. The table is
-`necklace_counting` and the report is `data/NECKLACE_COUNTING.md`.
+The tower has exponential conjugacy growth. It is not a Guba–Sapir
+counterexample.
+
+Status: false counterexample. The tables are `necklace_counting` and
+`weighted_necklace`, and the reports are
+`data/NECKLACE_COUNTING.md` and `data/WEIGHTED_NECKLACE.md`.
 
 ## 32. Free subsemigroup and the Guba–Sapir counterexample
 
-Let \(x\) be a 3-cycle in \(A_5\). The elements \(z\) and \(xz\) generate
-a free subsemigroup of \(\Gamma_A\).
+Let \(x\) be a local 3-cycle in \(A_6\) at level 2. The elements \(z\)
+and \(xz\) generate a free subsemigroup of \(\Gamma_A\). A top \(A_5\)
+element does not work: \(\psi\) fixes it, so it commutes with \(z\).
 
 A word of length \(n\) in \(z\) and \(xz\) has normal form \(g z^n\).
 The \(x\) factors contribute conjugates
 \[
 x_i=z^i x z^{-i}
 \]
-at distinct levels. The largest level \(i_{\max}\) is the level of the
-leftmost \(xz\). The lower-level factors act on the blocks at level
+at distinct levels starting at level 2. The largest level
+\(i_{\max}\) is the level of the leftmost \(xz\). The lower-level factors act on the blocks at level
 \(i_{\max}\) by permuting them with trivial sections, while
 \(x_{i_{\max}}\) acts inside a block. Therefore the deepest level where
 \(g\) acts nontrivially is \(i_{\max}\), and the local action there is
@@ -1668,20 +1676,13 @@ conjugate to \(x\). This recovers the highest-level \(x\), and
 induction recovers the whole sequence. Hence \(\Gamma_A\) has
 exponential word growth.
 
-**Theorem.** \(\Gamma_A\) is a finitely presented group of exponential
-word growth and subexponential conjugacy growth. It is a counterexample
-to the Guba–Sapir conjecture.
+The finite presentability and exponential word growth parts stand. The
+necklace count is exponential in the defect, and the defect is linear
+in the word length. The construction has exponential conjugacy growth
+and satisfies Guba–Sapir.
 
-The ingredients are:
-
-* finite presentability, from the alternating L-presentation,
-* no finite shift-invariant quotient,
-* class-poor finite quotients \(G_n^A\),
-* exponential word growth, from the free subsemigroup,
-* subexponential conjugacy growth, from necklace counting.
-
-Status: theorem. The table is `guba_sapir_counterexample` and the
-report is `data/GUBA_SAPIR_COUNTEREXAMPLE.md`.
+Status: false counterexample. The table is `guba_sapir_counterexample`
+and the report is `data/GUBA_SAPIR_COUNTEREXAMPLE.md`.
 
 ## 33. Family of counterexamples
 
@@ -1695,22 +1696,25 @@ and
 \[
 \Gamma_d=G_\infty^{(d)}\rtimes_\psi\mathbb Z.
 \]
-The proof for \(d=5\) generalizes verbatim:
+The finite-presentability and free-subsemigroup parts generalize for
+\(d=5\):
 
 * \(A_d\) is simple non-abelian for \(d\ge5\),
 * the uniform 3-cycle presentation works for every \(A_m\),
-* the defect bound and necklace count are uniform in \(d\),
+* the defect bound is uniform in \(d\),
 * the free subsemigroup uses a 3-cycle in \(A_d\),
 * the L-presentation induction is the same.
 
-**Theorem.** For every \(d\ge5\), \(\Gamma_d\) is a finitely presented
-group of exponential word growth and subexponential conjugacy growth.
-Therefore every \(\Gamma_d\) is a Guba–Sapir counterexample. The finite
-quotient \(A_d\) distinguishes the groups, so the \(\Gamma_d\) are
-pairwise non-isomorphic.
+The necklace count is exponential in the defect, and the defect is
+linear in the word length. The subexponential conjugacy growth claim is
+false. The \(\Gamma_d\) are finitely presented groups of exponential
+word growth with exponential conjugacy growth, so they satisfy
+Guba–Sapir. The finite quotient \(A_d\) still distinguishes the groups,
+so the \(\Gamma_d\) are pairwise non-isomorphic.
 
-Status: theorem. The table is `family_counterexamples` and the report
-is `data/FAMILY_COUNTEREXAMPLES.md`.
+Status: false counterexample. The table is
+`family_counterexamples` and the report is
+`data/FAMILY_COUNTEREXAMPLES.md`.
 
 ## 34. General family theorem
 
@@ -1726,18 +1730,1171 @@ subexponential coefficients.
 * **H5.** Transitive top action and the wreath product presentation
 lemma.
 
-**Theorem.** Any family satisfying H1–H5 gives a finitely presented
-group of exponential word growth and subexponential conjugacy growth.
+**Obstruction.** H1–H5 are necessary but not sufficient. The
+shared-shift necklace cost applies to every tower family. A class of
+defect \(d\) has local word length \(\Theta(d)\), the shift cost along a
+spine is \(2i_k\), and the number of level patterns is exponential in
+the defect. So every family satisfying H1–H5 has exponential conjugacy
+growth.
 
 The frontier is:
 
-* the alternating family \(A_{d+n-1}\), \(d\ge5\), is certified,
+* the alternating family \(A_{d+n-1}\), \(d\ge5\), fails the necklace
+step,
 * the symmetric family fails H2 because of the sign lamplighter,
-* Chevalley families such as \(PSL_n(q)\) are open, with H1 and H3 to
-verify.
+* Chevalley families such as \(PSL_n(q)\) fail the necklace step.
 
-The furthest certified extension is the alternating family. The
-furthest abstract extension is any family satisfying H1–H5.
+No tower family in this paradigm is a Guba–Sapir counterexample.
 
-Status: theorem for the abstract family. The table is `general_family`
-and the report is `data/GENERAL_FAMILY.md`.
+Status: obstruction theorem. The table is `general_family` and the
+report is `data/GENERAL_FAMILY.md`.
+
+## 35. Chevalley-family targets
+
+The natural next targets are the Chevalley families with \(q\) fixed
+and \(n\) growing: \(PSL_n(q)\), \(PSU_n(q)\), \(PSp_{2n}(q)\) and the
+\(PSO\) families.
+
+The hypothesis check is:
+
+* **H1.** Supported by Guralnick–Kantor–Kassabov–Lubotzky, *Presentation
+of finite simple groups: a computational approach*, JAMS 21 (2008).
+They give a uniform presentation of \(PSL(n,q)\) with 7 generators and
+26 relations, independent of \(n\) and \(q\).
+* **H2.** Yes. The groups are simple.
+* **H3.** Supported structurally by Feit–Fine and Macdonald. The number
+of conjugacy classes of \(GL_n(q)\) is the coefficient of \(t^n\) in
+\[
+\prod_{i\ge1}\frac{1-t^i}{1-qt^i},
+\]
+and \(k(SL_n(q))\sim q^{n-1}\). The classes are \(q\)-coloured
+partitions. The remaining check is the word-length defect relation: a
+class of word length at most \(L\) should have defect at most \(CL\).
+* **H4.** Plausible. A root element should give highest-level
+detection.
+* **H5.** Yes. The natural action on the projective or polar space is
+transitive.
+
+So the Chevalley families are candidates, with H1 and H3 the open
+checks. The alternating family remains the only certified one.
+
+The computed \(PSL\) class data is:
+
+| \(n\) | \(q\) | order | classes | \(\alpha\) |
+|---:|---:|---:|---:|---:|
+| 2 | 2 | 6 | 3 | 0.613 | 
+| 2 | 3 | 12 | 4 | 0.558 |
+| 2 | 4 | 60 | 5 | 0.393 |
+| 2 | 5 | 60 | 5 | 0.393 |
+| 3 | 2 | 168 | 6 | 0.350 |
+| 3 | 3 | 5,616 | 12 | 0.288 |
+| 3 | 4 | 20,160 | 10 | 0.232 |
+| 3 | 5 | 372,000 | 30 | 0.265 |
+| 4 | 2 | 20,160 | 14 | 0.266 |
+| 4 | 3 | 6,065,280 | 29 | 0.216 |
+
+At \(PSL(4,3)\) there are 29 classes out of 6,065,280 elements, with
+exponent \(0.216\). The class number grows slowly while the order grows
+fast, confirming the class-poor behaviour the construction needs.
+
+Status: candidate families. The tables are `psl_class_data` and
+`chevalley_families`, and the report is `data/CHEVALLEY_FAMILIES.md`.
+
+## 36. PSL target: L-presentation and defect lemma
+
+The two remaining checks for \(PSL_n(q)\) are H1 and H3.
+
+**H1.** The Curtis–Tits presentation uses the simple root generators
+\(x_i(a)\), \(i=1,\dots,n-1\), \(a\in\mathbb F_q\), together with a
+torus element. The relations are uniform: additivity, Chevalley
+commutator formulas, trivial commutators for non-adjacent roots, and
+the torus action. The standard embedding
+\[
+PSL_n(q)\hookrightarrow PSL_{n+1}(q)
+\]
+adds the new simple root \(x_n\) and fixes the old roots. The shift
+\(\psi\) fixes the old roots and adds the new one. This gives a finite
+\(L\)-presentation for fixed \(q\) and a fixed base \(n_0\).
+
+**H3.** A conjugacy class of \(PSL_n(q)\) corresponds to a
+\(q\)-coloured partition \(\lambda\). The defect is
+\[
+d=n-\ell(\lambda).
+\]
+A class of word length at most \(L\) has defect at most \(CL\). The
+number of \(q\)-coloured partitions of defect at most \(D\) is
+\(e^{O(\sqrt D)}\). Therefore
+\[
+c_n(L)\le e^{O(\sqrt L)}.
+\]
+
+The Curtis–Tits \(L\)-presentation is standard. Each Curtis–Tits
+generator acts on a 2-dimensional subspace, so it changes the
+\(q\)-partition defect by at most 2. A word of length \(L\) has defect
+at most \(2L\). The \(q\)-partition count gives
+\[
+c_n(L)\le e^{O(\sqrt L)}.
+\]
+The \(PSL_n(q)\) tower therefore has the finite-presentation and defect
+structure. The necklace step fails: the shared-shift cost makes the
+defect linear in word length, so the necklace count is exponential. The
+counterexample claim is withdrawn.
+
+Status: not proved, necklace step fails. The table is `psl_target` and
+the report is `data/PSL_TARGET.md`.
+
+## 37. Classical Chevalley families
+
+The four classical families share the same route:
+
+* \(PSL_n(q)\), root system \(A_{n-1}\), adds one simple root.
+* \(PSU_n(q)\), root system \(^2A_{n-1}\), adds one or two roots.
+* \(PSp_{2n}(q)\), root system \(C_n\), adds one simple root.
+* \(PSO_n(q)\), root system \(B_n\) or \(D_n\), adds one or two roots.
+
+In each case:
+
+* **H1.** Curtis–Tits presentation, uniform, with a bounded number of
+new roots per level.
+* **H2.** Simple local groups for large \(n\).
+* **H3.** \(q\)-partition defect. Each generator acts on a
+2-dimensional subspace, so the defect is at most \(2L\).
+* **H4.** Root element highest-level detection.
+* **H5.** Transitive action on the projective or polar space.
+
+The finite-presentation and defect structure hold for each family. The
+necklace step fails: the shared-shift cost makes the defect linear in
+word length, so the Guba–Sapir counterexample claim is withdrawn.
+
+Status: not proved, necklace step fails. The table is
+`classical_families` and the report is `data/CLASSICAL_FAMILIES.md`.
+
+## 38. Engineering barrier for a necklace-passing family
+
+The question is whether a family can keep finite presentation,
+exponential word growth and class-poor local data, and also collapse
+the level-position necklace.
+
+The level-position lower bound is a theorem. In a level-preserving
+tower, choose \(L\) levels from \(1,\dots,I\) and put a 3-cycle at each.
+The nested word has word length \(2I+L\), and distinct subsets give
+distinct conjugacy classes because the level pattern is invariant under
+the shift. So there are at least \(\binom{I}{L}\) classes.
+
+The quotient obstruction is a theorem. A quotient has at most the class
+growth of the ambient group. In a semidirect or wreath construction the
+head is a quotient, so the head must be class-poor.
+
+The known finitely generated class-poor groups are finite, virtually
+nilpotent with polynomial growth, or not finitely generated. None gives
+an infinite finitely generated head of exponential growth. The tower
+avoids the head obstruction by using finite heads at each level, but the
+limit then has independent level positions, and the level-position
+bound applies.
+
+A counterexample must therefore have no infinite class-rich quotient.
+This forces a just-infinite or nearly just-infinite group. The known
+finitely presented just-infinite groups are Thompson-like or
+branch-like, and the known ones have exponential conjugacy growth.
+
+What remains is a new finitely presented just-infinite group with a
+highly homogeneous action and no symmetric or alternating local
+structure. That is a different construction, not another local group in
+the tower. The family search reduces to the open Guba–Sapir problem.
+
+Status: reduction theorem, no construction. The table is
+`engineering_barrier` and the report is
+`data/ENGINEERING_BARRIER.md`.
+
+## 39. Burger–Mozes / Rattaggi candidate
+
+The next family outside the tower paradigm is the finitely presented
+torsion-free simple group of Rattaggi. It is an index-4 subgroup
+\(\Sigma_0\) of a group \(\Sigma\) with 10 generators and 24 relators,
+and \(\Sigma\) is a cocompact lattice in
+\(\operatorname{Aut}(\mathcal T_{12})\times\operatorname{Aut}(\mathcal
+T_8)\).
+
+The family clears the known barriers. It is simple, so there is no
+infinite class-rich quotient. It is not a level-preserving tower, so
+the level-position necklace lower bound does not apply. It has
+exponential word growth. Its local groups are \(M_{12}\) and
+\(M_8\)-like, which are highly transitive on the tree edges, so the
+finite defect data may merge the way it does in \(S_\infty\).
+
+The conjugacy growth is not known. The tree-action conjecture predicts
+exponential conjugacy growth for non-trivial faithful actions on trees,
+but it is not proved for these lattices. This is the cleanest remaining
+family to test.
+
+The presentation is encoded in `scripts/build_burger_mozes.py` and the
+report is `data/BURGER_MOZES.md`. KBMAG computed a shortlex automatic
+structure with 21 word-acceptor states. The reduced-word counts by exact
+length are
+\[
+20,\ 284,\ 3572,\ 42428,\ 488660,\ 5528924
+\]
+for lengths 1 to 6, with ratio about 11.3. The generator-conjugacy
+component count on the balls of radius 3 and 4 is the first class-count
+estimate. Components are subsets of conjugacy classes, so the component
+count is an upper bound on the number of classes.
+
+Status: candidate, open. The table is `burger_mozes`.
+
+## 40. Finite-presentation and homogeneity trade-off
+
+The Burger–Mozes construction can be modified by changing the finite
+square complex, the degrees and the local permutations. The properties
+of finite presentability, simplicity and exponential word growth are
+stable under these modifications.
+
+The property we need is different. To collapse defect configurations,
+the local group at a vertex must be \(k\)-transitive for unbounded
+\(k\). A finite square complex gives a finite vertex group, so the
+local action is only \(k\)-transitive for a bounded \(k\). Defect
+configurations larger than \(k\) are not collapsed.
+
+Unbounded local homogeneity needs an infinite local group, which needs
+an infinite link. Then the tree is not locally finite and the square
+complex is infinite. Finite presentability is lost, or the construction
+becomes a tower and the level-position necklace returns.
+
+So in the product-of-trees lattice construction, finite presentation and
+unbounded local homogeneity cannot both hold. The modification that
+would force subexponential class growth breaks the finite presentation.
+This sharpens the engineering barrier of section 38.
+
+Status: barrier. The table is `engineering_barrier` and the report is
+`data/ENGINEERING_BARRIER.md`.
+
+## 41. Ascending HNN extension with a class-poor limit
+
+A new construction bypasses both the quotient obstruction and the
+level-position necklace. Let \(H\) be finitely presented and
+\(\phi\) an injective endomorphism. The ascending HNN extension
+\[
+G=\langle H,t\mid t h t^{-1}=\phi(h)\rangle
+\]
+is finitely presented. The ascending union
+\[
+N=\bigcup_{n\ge0} t^{-n} H t^n
+\]
+is normal, and \(G/N\cong\mathbb Z\).
+
+If \(N\) has two conjugacy classes, then the class count of \(G\) is
+small. Elements of \(N\) give two classes. For \(k\ne0\), conjugation
+of \(n t^k\) by \(m t^j\) gives
+\[
+m\,\phi^j(n)\,\phi^{j+k}(m)^{-1}\,t^k.
+\]
+If this twisted action is transitive for each \(k\), there is one class
+per exponent \(k\). The class growth is then polynomial in \(|k|\) and
+hence polynomial in the word length. The group \(G\) has exponential
+word growth when \(H\) is non-amenable and \(\phi\) expands.
+
+The construction bypasses the quotient obstruction because \(\mathbb Z\)
+is class-poor. It bypasses the necklace because it is not a
+level-preserving tower. The missing input is a **stationary Osin
+limit**: a finitely presented \(H\) and an injective endomorphism
+\(\phi\) whose ascending union \(N\) has two conjugacy classes.
+
+No such stationary limit is known. Osin's construction is a sequence of
+HNN extensions, not a single stationary one, and the known two-class
+groups are finitely generated but not finitely presented. This is a new
+candidate construction, and the stationary small cancellation theorem
+is the open input.
+
+Status: open, candidate construction. The table is `hnn_limit` and the
+report is `data/HNN_LIMIT.md`.
+
+## 42. Reusing the toolkit for the HNN limit
+
+The previous attempts leave a reusable toolkit.
+
+* **L-presentations.** The finite L-presentation of the alternating
+tower is the format for a finitely presented self-similar limit. The
+same seed-relations plus shift can encode a stationary limit \(N\).
+* **Class-poor local data.** The tower used finite simple local groups
+with \(k(A_m)=e^{O(\sqrt m)}\). The HNN limit replaces the local data by
+a two-class kernel \(N\), the extreme class-poor group.
+* **The necklace warning.** The tower shift already makes the seed
+generators conjugate across levels. The exponential growth came from
+the local class data and level positions. The two-class limit must
+collapse all internal data, not only the generators.
+* **The quotient obstruction.** The HNN limit has quotient \(\mathbb Z\)
+and kernel \(N\), both class-poor. This is the first construction where
+both ends pass.
+* **The BS(1,2) analysis.** The \(m=0\) kernel classes were the source
+of exponential growth. A two-class kernel removes them.
+* **Free subsemigroups.** The \(z,xz\) method is available for the
+exponential word growth of \(H*_\phi\).
+* **The engineering barrier.** The HNN limit uses global class collapse,
+not local homogeneity, so the finite-local-group barrier is bypassed.
+
+There is also a new obstruction. A naive finite set of relations
+\(t^{-1}g_i t=x\) collapses the group. Conjugation by \(t\) is an
+automorphism of \(N\), so it maps products to products. The image of
+\(H\) lies in the cyclic subgroup generated by \(x\). The collapse has
+to come from the internal conjugation of the limit, not from the stable
+letter.
+
+The correct target is a stationary small cancellation limit whose
+internal conjugation has two classes, with relations invariant under
+the shift. This is the missing theorem. The toolkit above is exactly
+what is needed to state and test it.
+
+Status: synthesis and obstruction. The table is `hnn_limit` and the
+report is `data/HNN_LIMIT.md`.
+
+## 43. First stationary Osin ansatz tested
+
+The first ansatz is the three-generator L-presentation
+\[
+F=\langle a,b,t\rangle,\quad
+r_1=t^{-1}atb^{-1},\quad
+r_2=t\,w(a,b),
+\]
+with a shift \(\psi\) satisfying \(\psi(t)=t\). Stage \(k\) is the
+quotient by the \(\psi^j\)-images of \(r_1,r_2\) for \(j=0,\dots,k-1\).
+The semidirect product with \(\psi\) is finitely presented.
+
+GAP tested small words \(w\) and several injective endomorphisms. The
+observed behaviour:
+
+* Stage 1 is infinite with abelianization \(\mathbb Z\) and several
+low-index subgroups.
+* Most stage-2 groups collapse to the trivial group.
+* Several stage-2 groups are finite of order 2.
+* Some stage-2 groups stay infinite but keep abelianization
+\(\mathbb Z\).
+* No tested case gives a perfect infinite stage.
+
+A sharded search covered 396 stage-2 groups: four base endomorphisms,
+eleven images of \(t\), word lengths 4, 6 and 8, and three random
+trials each. The necessary filter, trivial abelianization and no
+proper subgroup of index at most 5, left 167 candidates. Every one of
+them has `Size=1`. No infinite perfect stage was found in the tested
+space.
+
+So the naive stationary ansatz does not reproduce Osin's collapse. A
+single shift with a seed conjugacy relation either collapses the group,
+makes it finite, or leaves an abelian quotient.
+
+The next design needs longer seed words, more seed generators, a
+non-trivial action on the stable letter, or a non-stationary
+approximation with several shifts. The stationary Osin limit remains
+open.
+
+Status: first ansatz rejected. The table is `hnn_ansatz` and the report
+is `data/HNN_ANSATZ.md`.
+
+## 44. Fixed-target Osin ansatz
+
+The first multi-shift design collapsed at stage 2. The next variant
+uses a fixed target \(x\) and a single internal stable letter \(t\):
+\[
+r_1=t^{-1}atx^{-1},\qquad r_2=t\,w(x,a),
+\]
+with a shift \(\psi\) that fixes \(x\). All conjugacy relations point
+to the same target \(x\), as in Osin's construction. This avoids the
+\(a\)-to-\(b\)-to-\(c\) chain collapse.
+
+GAP tested five images of \(a\) and five images of \(t\), with two
+short words \(w\). Most stage-2 groups are trivial. A few are finite
+of order 2. One case stays infinite:
+\[
+\psi(x)=x,\quad \psi(a)=axa^{-1},\quad \psi(t)=t,\quad w=[x,a].
+\]
+Its abelianization is \(\mathbb Z\) and it has five low-index
+subgroups. No tested combination gives trivial abelianization and an
+infinite group.
+
+A second search used ten images of \(a\), twelve images of \(t\), and
+six random words of lengths 8, 10 and 12, for 720 stage-2 groups split
+across eight shards. The necessary filter left 468 candidates. Of
+these, 369 have `Size=1`. The other 99 did not finish a `Size`
+computation within 30 seconds.
+
+Representative 128 has \(a\mapsto ax\), \(t\mapsto tat^{-1}\) and
+\(w=ax^2a^4xa^2\). KBMAG failed to build an automatic structure,
+`IsTrivial` did not finish in 60 seconds, there is no \(A_5\) quotient,
+and Knuth-Bendix with 5000 equations failed. The group is not yet known
+to be trivial or infinite.
+
+Substituting \(t=w^{-1}\) gives a two-generator presentation for each
+unresolved candidate. All 99 reduced groups have trivial
+abelianization, no proper subgroup of index at most 6, and a `Size`
+computation that times out. Representative 128 has no quotient to
+\(A_5\), \(A_6\), \(A_7\), \(PSL(2,7)\), \(PSL(2,8)\), \(PSL(2,11)\),
+\(PSL(2,13)\), \(PSL(2,16)\), \(PSL(2,17)\), \(PSL(2,19)\) or
+\(PSL(3,3)\). The \(A_8\) search timed out. The 600-second `Size` and
+`IsTrivial` run on the reduced representative also times out. The coset
+table calculation repeatedly increases its limit and returns no
+verdict. The evidence is consistent with an infinite simple group, but
+it is not a proof.
+
+The fixed target is the right shape, but short seed words and a fixed
+stable letter still over-constrain the group. The next design needs
+longer small cancellation words and a nontrivial action on the stable
+letters.
+
+Status: fixed-target ansatz rejected in the tested space, with 99
+unresolved candidates. The table is `hnn_fixed_target` and the report
+is `data/HNN_FIXED_TARGET.md`.
+
+## 45. What is missing for the HNN-limit groups to be counterexamples
+
+The 99 unresolved stage-2 groups are not the counterexample. They are
+truncations of a stationary L-presentation. A counterexample needs five
+theorems.
+
+**T1. Infinity.** The limit \(N\) is infinite. The stage-2 groups are
+not yet known to be infinite. A small cancellation or normal form
+argument is missing.
+
+**T2. Two classes.** \(N\) has two conjugacy classes, or the twisted
+action \(n\mapsto m n \phi^k(m)^{-1}\) has subexponentially many
+orbits. The stationary small cancellation theorem is missing.
+
+The generator strategy is: make every seed generator conjugate to
+\(x\), show the shift orbits generate \(N\), and make every nonidentity
+power of \(x\) conjugate to \(x\). Then every word is conjugate to a
+power of \(x\), and every nonidentity power is conjugate to \(x\). So
+every element is conjugate to \(x\).
+
+**T3. Finite presentation.** \(G=N\rtimes\mathbb Z^d\) is finitely
+presented. The L-presentation template gives the finite presentation.
+The shifts must be injective, commute, and preserve the relations.
+
+**T4. Exponential word growth.** \(G\) has exponential word growth. A
+free subsemigroup or the growth of the ascending HNN extension gives
+the proof.
+
+**T5. Subexponential class growth.** If \(N\) has two classes and the
+twisted action is transitive for each exponent \(k\), the class growth
+is polynomial. The orbit bound is open.
+
+If T1 and T2 hold for a finite presentation, the finite presentation is
+itself an infinite two-class group. That solves a well-known open
+problem, and the semidirect product would be a Guba–Sapir
+counterexample.
+
+Status: two core gaps, T1 and T2. T3 and T4 have templates. T5 is
+conditional on T2. The table is `counterexample_certificate` and the
+report is `data/CERTIFICATE.md`.
+
+## 46. Literature check and candidate structure
+
+**Literature.** Finitely presented groups with few conjugacy classes are
+still open. The problem is FP17 in the 2026
+Kapovich–Myasnikov–Shpilrain list. Makovsky's slides state that Osin's
+HNN and small cancellation method cannot give finitely presented
+groups. The finitely presented case is open, not impossible. No paper
+was found on stationary small cancellation combined with finite
+L-presentations for few conjugacy classes.
+
+**Structure.** After substituting \(t=w^{-1}\), each candidate is a
+two-generator group with three nontrivial relators. Relator lengths are
+16 to 41. The relators share long pieces. For candidate 128, a piece of
+length 5 sits in a relator of length 18, so the presentation fails
+\(C'(1/4)\) and \(C'(1/6)\).
+
+The deficiency is \(2-3=-1\), so the groups are not one-relator. All 99
+have trivial abelianization and no proper subgroup of index at most 6.
+Representative 128 has no quotient to \(A_5\), \(A_6\), \(A_7\),
+\(PSL(2,7)\), \(PSL(2,8)\), \(PSL(2,11)\), \(PSL(2,13)\),
+\(PSL(2,16)\), \(PSL(2,17)\), \(PSL(2,19)\) or \(PSL(3,3)\).
+
+`Size`, `IsTrivial`, Knuth-Bendix, KBMAG automatic structure and
+low-index subgroup search all time out or fail.
+
+The candidates are not standard small cancellation groups, not
+one-relator groups, and not accessible by the standard decision tools.
+The literature suggests the finite presentation barrier for
+few-conjugacy-class groups is fundamental for Osin's method. A new idea
+is needed.
+
+Status: literature check complete, candidates structurally hard. The
+table is `candidate_structure` and the report is
+`data/CANDIDATE_STRUCTURE.md`.
+
+## 47. Do the candidates have any evidence for few classes?
+
+No. The necessary conditions we found are not evidence.
+
+Perfect, no low-index subgroups and no small finite quotients are
+necessary for a two-class group. They are not sufficient. Thompson's
+group \(T\) is simple, has no finite-index subgroups and has
+exponential conjugacy growth. The Higman group has no finite quotients,
+is acylindrically hyperbolic and has exponential conjugacy growth. The
+profile of the 99 candidates is exactly the profile of a class-rich
+simple group with a hard word problem.
+
+The only reason to hope was the design intent: Osin's iterative
+conjugacy mechanism. But the stage-2 groups have run only one step.
+The shift \(\psi\) is an automorphism, so it preserves the class
+structure. The stage-2 truncations do not realize the global collapse
+that T2 requires.
+
+So there is no positive evidence that the 99 candidates have few
+conjugacy classes. The burden is entirely on T2, the stationary small
+cancellation theorem, and T2 is unproven. The generic expectation, the
+Guba–Sapir conjecture, is exponential class growth.
+
+Status: epistemic correction. The table is `candidate_structure` and
+the report is `data/CANDIDATE_STRUCTURE.md`.
+
+## 48. Trying the generator-conjugacy route
+
+The first item in the evidence list was: prove that the full
+L-presentation forces every generator, and then every word, to be
+conjugate to \(x\).
+
+The generator part works for the shift orbit of the seed \(a\). The
+relation \(r_1=t^{-1}atx^{-1}\) makes \(a\) conjugate to \(x\), and
+its shift images make \(\psi^n(a)\) conjugate to \(x\) via
+\(\psi^n(t)\). So the shift orbit of \(a\) is conjugate to \(x\).
+
+But this is not enough. The shift orbit of the stable letter is a word
+in \(x\) and the shift orbit of \(a\). It is a product of conjugates of
+\(x\), and a product of conjugates of \(x\) is not automatically
+conjugate to \(x\). Two conjugates of \(x\) generate a free group of
+rank 2 in general, and that free group has exponentially many conjugacy
+classes. So generator conjugacy does not imply the subgroup generated
+by the conjugates is two-class.
+
+There is also a covering problem. A finite seed set under one shift
+does not cover all words. Osin's iteration uses a sequence of stable
+letters, one for each element it makes conjugate. The stationary shift
+has to bridge this gap, and no such theorem is known.
+
+So the generator-conjugacy route is necessary but not sufficient. The
+core of T2 is the product and covering problem, not the generators.
+
+Status: generator route checked, product obstruction remains. The table
+is `counterexample_certificate` and the report is
+`data/CERTIFICATE.md`.
+
+## 49. Hybrid tower and HNN idea
+
+Gluing the HNN-limit collapse to the alternating tower is possible, but
+not for a two-class group.
+
+**Order obstruction.** A two-class group has all nonidentity elements of
+the same order, because conjugation preserves order. The alternating
+local groups \(A_m\) have elements of orders 2, 3, 5 and more. A
+two-class group containing \(A_m\) would force \(A_m\) to be trivial.
+So a two-class gluing is impossible with the alternating tower.
+
+**The right target.** The target is subexponential class growth, not two
+classes. Keep the local groups \(A_m\), and add internal stable letters
+that conjugate elements of the same order to canonical representatives.
+Conjugation preserves order, so this is allowed.
+
+The number of possible orders in \(A_m\) is at most \(m\), polynomial.
+The local class data within a fixed order is a partition,
+subexponential. If the stable letters collapse the level positions, the
+class growth becomes subexponential.
+
+At level 2, \(G_2=A_6\wr A_5\) has 868 conjugacy classes and 23
+distinct element orders. The largest number of classes of a fixed order
+is 130. If all classes of the same order merge, level 2 has at most 23
+classes, one per order. The number of distinct orders of elements of
+\(A_m\) is the number of lcms of partitions of \(m\), subexponential in
+\(m\). If same-order merging works uniformly, the class count is
+bounded by the number of orders, subexponential in the level and hence
+in the word length.
+
+**Outer automorphism twist.** The local group \(A_6\) has an outer
+automorphism that swaps the 3-cycle and 3,3 classes and the two
+5-cycle classes. Applying the simultaneous outer automorphism to all
+five local \(A_6\) factors gives an automorphism of \(G_2\). It is not
+inner. It merges 382 pairs of the 868 classes, leaving 486 orbits. On
+the 26 order-3 classes it merges 11 pairs, leaving 15.
+
+This is the first concrete class-merging mechanism that keeps the local
+group and preserves the order invariant. The uniformity problem is that
+\(A_n\) is complete for \(n\ne6\), so the alternating growing-degree
+tower has the outer automorphism only at level 2. A uniform hybrid needs
+a family with outer automorphisms at every level, such as fixed \(A_6\)
+at every level or \(PSL(n,q)\) with field automorphisms.
+
+**The fixed \(A_6\) tower fails the quotient obstruction.** For
+\(G_n=A_6\wr G_{n-1}\) there is a quotient map to \(G_{n-1}\) that kills
+the base. A twist of the base \(A_6\) factors fixes the top group, so it
+descends trivially to the quotient. The top group's class growth remains
+a lower bound. The local twist cannot collapse the quotient.
+
+The twist has to act on the top group as well as the base. The
+alternating outer automorphism does not preserve the natural 6-point
+action in the right way. The \(PSL(n,q)\) field automorphism preserves
+the action on the projective points and can be applied at every level,
+to the top and base factors simultaneously. This is the next candidate:
+the \(PSL(n,q)\) tower with the field automorphism twist.
+
+**The \(PSL(2,4)\) model.** \(A_5\) is \(PSL(2,4)\). The group
+\(A_5\wr A_5\) has 286 classes. The simultaneous top and local outer
+automorphism twist gives 181 orbits. The top \(A_5\)'s two 5-cycle
+classes merge, so the twist acts on the quotient. The quotient
+obstruction is weakened. This is the proof of concept for the \(PSL\)
+hybrid. The next step is the actual \(PSL(n,q)\) tower with the field
+automorphism at every level.
+
+**The \(PSL(2,8)\) model.** \(PSL(2,8)\) has order 504, acts on 9
+projective points, and has 9 conjugacy classes. Its field automorphism
+has order 3. The class permutation cycles the three order-9 classes and
+the three order-7 classes.
+
+\(PSL(2,8)\wr PSL(2,8)\) has 30,172 classes. The simultaneous top and
+local field automorphism twist gives 10,204 orbits. The orbits are 220
+fixed and 9,984 of size 3. The merging factor is about 3, equal to the
+field automorphism order.
+
+The top quotient \(PSL(2,8)\) has 9 classes. The twist merges the three
+order-9 classes and the three order-7 classes, leaving 5 orbits. The
+quotient obstruction is weakened further than in the \(A_5\) model.
+
+The next test is a growing field order, \(q=2^f\) with \(f\) growing, or
+the next level of the tower. The question is whether the merging factor
+compounds faster than the class growth.
+
+The construction reuses the finite L-presentation of the tower, the
+class-poor local groups, the free subsemigroup, and the HNN conjugacy
+mechanism. The remaining challenge is the product and covering problem:
+the stable letters must conjugate products, not only generators, and
+the relations must be uniform under the shift. The finite local groups
+and their uniform presentations make this more tractable than in the
+free-group case.
+
+Status: new candidate direction, untested. The two-class gluing is
+ruled out by the order obstruction. The subexponential gluing remains
+open. The table is `hybrid_tower` and the report is
+`data/HYBRID_TOWER.md`.
+
+## 50. The growing-field-order test
+
+The growing-field-order question can be settled at the local quotient.
+For \(q=2^f\), the field automorphism has order \(f=\log_2 q\), while
+\(PSL(2,q)\) has \(q+1\) classes. The twist can merge at most \(f\)
+classes per orbit, so the number of orbits is at least \((q+1)/f\).
+
+The exact orbit count is given by the divisors of \(q-1\) and \(q+1\).
+The identity and the involution class are fixed. The remaining classes
+are unordered pairs \(\{\lambda,\lambda^{-1}\}\). A pair of parameter
+order \(n\) has orbit size \(h(n)\), the least \(k\) with
+\(2^k\equiv\pm1\pmod n\). There are \(\varphi(n)/2\) pairs for each
+divisor \(n>1\) of \(q-1\) (split case) or \(q+1\) (non-split case).
+Hence
+
+\[
+o(q)=2+\sum_{\substack{n\mid q-1\\ n>1}}\frac{\varphi(n)}{2h(n)}
++\sum_{\substack{n\mid q+1\\ n>1}}\frac{\varphi(n)}{2h(n)}.
+\]
+
+The formula matches the GAP enumeration for \(f=2,\dots,6\):
+
+| \(f\) | \(q\) | classes | orbits | \(c/o\) |
+|---|---|---|---|---|
+| 8 | 256 | 257 | 37 | 6.95 |
+| 16 | 65536 | 65537 | 4117 | 15.92 |
+| 24 | 16777216 | 16777217 | 699253 | 23.99 |
+| 32 | 4294967296 | 4294967297 | 134219797 | 32.00 |
+
+The orbit count grows like \(q/f\). The merging factor approaches
+\(f\), and the class count is \(2^f+1\). Growing the field order makes
+the orbit count larger, not smaller. The local twist cannot produce
+subexponential class growth.
+
+The local orbit count is a lower bound on the number of twisted classes
+of the tower. The twist can win only if the word length of the
+level-\(n\) classes grows exponentially in \(n\), so that \(q/f\)
+classes become subexponential in the word length. That is exponential
+distortion. Finite presentability is the obstacle, as in the
+engineering barrier. The next question is whether the hybrid tower can
+have exponential distortion while remaining finitely presented.
+
+Status: the growing-field-order twist fails at the local quotient. The
+two-class gluing remains ruled out by the order obstruction. The
+subexponential gluing is reduced to the distortion versus finite
+presentation question.
+
+## 51. The distortion test: torsion versus torsion-free
+
+The growing-field-order failure leaves exponential distortion as the
+only escape. The literature sharpens the picture.
+
+**Finite presentability does not forbid exponential distortion.**
+Cleary proved that \(\mathbb{Z}\wr\mathbb{Z}\) is at least
+exponentially distorted in Baumslag's finitely presented metabelian
+group
+\[
+G=\langle a,s,t\mid [s,t],\,[a^t,a],\,a^s=a a^t\rangle.
+\]
+The mechanism is the element \(a^{s^n}=(1+x)^n\). Its integer
+coefficients sum to \(2^n\), the ambient word length of \(a^{s^n}\)
+is \(n\), and the lamplighter word length is exponential.
+
+**The self-similar examples are torsion.** Bartholdi and Sunic show
+that the torsion lamplighters \(C_p\wr\mathbb{Z}^d\) are automaton
+groups. Dantas and Sidki show that \(\mathbb{Z}\wr\mathbb{Z}\) has no
+faithful transitive self-similar representation. Kochloukova and
+Sidki construct finitely presented metabelian self-similar groups
+containing \(C_p\wr\mathbb{Z}^d\). Kochloukova and Luiz conjecture that
+a finitely presented self-similar metabelian group cannot contain
+\(\mathbb{Z}\wr\mathbb{Z}\).
+
+**The torsion mechanism is linear.** In \(C_p\wr\mathbb{Z}\), the
+element \((1+x)^n\) has coefficients reduced modulo \(p\), so their sum
+is at most \((p-1)(n+1)\). The number of lamp toggles is at least this
+sum, and the word length is at most \(2n+(p-1)(n+1)\), linear in
+\(n\). The exponential mechanism of Baumslag's group is unavailable.
+The computed table is in `DISTORTION_CHECK.md`.
+
+**Nekrashevych's question.** It is open whether a finitely presented
+contracting self-similar group is virtually nilpotent. A positive
+answer would make a contracting tower with exponential word growth
+impossible. Contracting groups have exponential distortion of the
+level stabilizers, but finite presentability is expected to force
+virtual nilpotency, hence polynomial growth. So the contracting route
+is blocked by the open question, and the non-contracting route is
+blocked by the torsion obstruction in the known examples.
+
+**Verdict.** The distortion escape is not realized by any known
+finitely presented self-similar group with finite local groups. The
+hybrid tower is in the torsion case. A new finite-group mechanism for
+exponential distortion of the level stabilizers would be needed. Absent
+that, the hybrid tower fails.
+
+References:
+* S. Cleary, Distortion of wreath products in some finitely presented
+  groups, Pacific J. Math. 228 (2006), 53-61.
+* D. Kochloukova, S. Sidki, Self-similar groups of type \(FP_n\),
+  Geom. Dedicata 204 (2020), 241-264, arXiv:1710.04745.
+* D. Kochloukova, M. de Sousa Luiz, Non self-similar metabelian
+  groups, arXiv:2509.05798.
+* L. Bartholdi, Z. Sunic, Some solvable automaton groups,
+  arXiv:math/0603032.
+* V. Nekrashevych, lecture notes, open question on finitely presented
+  contracting groups.
+
+## 52. The branch-group barrier
+
+The hybrid tower is an iterated wreath product of finite
+\(PSL(2,q)\) groups acting on the projective points. The action is
+spherically transitive. The rigid stabilizer of a vertex at level \(n\)
+is the direct product of the local groups in the subtree, and its
+index in the tower is finite. So the tower is a branch group.
+
+Every known infinite branch group is infinitely presented. The
+Grigorchuk group, the Hanoi towers group, the Gupta-Sidki groups, the
+Aleshin group, and the Basilica group have finite L-presentations
+rather than finite presentations.
+
+Kourovka Problem 15.13 asks whether an infinite finitely presented
+branch group exists. It is open. It was posed by Bartholdi,
+Grigorchuk, and Sunic. A finitely presented hybrid tower would answer
+it. So the finite-presentation step is not a technical gap. It is an
+open problem of the same difficulty as 15.13.
+
+The known finitely presented self-similar groups are not branch. The
+lamplighter has infinite local groups. The S-arithmetic groups have
+infinite sections. The metabelian groups of Kochloukova-Sidki have an
+infinite abelian normal subgroup. None of them is a branch group with
+finite local groups.
+
+Status: the hybrid tower is blocked at finite presentability. A
+successful construction must avoid the branch-group regime, for
+example by using infinite local groups or a non-branch action.
+
+## 53. The S-arithmetic Borel twist
+
+The branch barrier leaves one known family of finitely presented
+self-similar groups: the S-arithmetic examples of Kochloukova and
+Sidki. Their group is the projective Borel subgroup
+\[
+G=U(m,A)\rtimes Q,\qquad
+A=\mathbb{F}_p[x^{\pm1},1/f_1,\dots,1/f_{n-1}],
+\]
+with \(Q=(\mathbb{F}_p^\times Q_0)^m\), not the full S-arithmetic
+group. It is solvable, transitive self-similar, finite-state, and
+finitely presented for \(n\ge2\).
+
+For \(m=2\), \(G=A\rtimes Q\) is metabelian with \(Q=\langle x,y\rangle
+\cong\mathbb{Z}^2\), where \(x\) acts by multiplication by \(x\) and
+\(y\) by multiplication by \(1+x\). Conjugation by \((g,r)\) sends
+\((f,q)\) to
+\[
+(r f+(1-q)g,\ q).
+\]
+For \(q=1\) the class is the multiplicative \(Q\)-orbit
+\(\{x^i(1+x)^j f\}\). There are \(p^{N+1}\) polynomials of degree at
+most \(N\), and the orbit size is at most the number of monomials
+\(x^i(1+x)^j\) of degree at most \(N\), which is \(O(N^2)\). So the
+number of \(q=1\) classes is at least \(p^{N+1}/O(N^2)\), exponential
+in \(N\).
+
+The Frobenius twist \(\phi\colon x\mapsto x^p\) sends \(x^k\) to
+\(x^{pk}\). On monomials of degree at most \(N\) its orbit size is
+\(O(\log_p N)\). It merges at most a logarithmic factor. The number of
+twisted \(q=1\) classes is still \(p^{N+1}/(N^2\log N)\), exponential
+in \(N\).
+
+The group has finite coefficients, so the exponential distortion
+mechanism of Baumslag's torsion-free group is unavailable. The
+metabelian lamplighter inside it has polynomial distortion by
+Davis-Olshanskii. The word length of a class of degree \(N\) is
+polynomial in \(N\). Hence the class growth in the word metric is
+exponential.
+
+The S-arithmetic Borel twist fails for the same quantitative reason as
+the \(PSL\) tower: the twist order is logarithmic in the class count.
+The branch barrier remains the fundamental obstruction for the
+finite-local-group tower.
+
+Status: the S-arithmetic Borel route is closed. The branch barrier and
+the logarithmic twist order together close the self-similar
+constructions considered so far.
+
+## 54. Conjugacy components in the Rattaggi group
+
+The Rattaggi group is identified with the vertices of
+\(T_{12}\times T_8\). A normal form is a pair \((h,v)\) of reduced tree
+paths, and the word length is \(|h|+|v|\). The square-relation
+rewriting reduces all 24 defining relators to the identity, and the
+sphere counts \(20,284,3572,42428,488660,5528924\) match the
+convolution of the tree spheres exactly.
+
+The conjugacy component counts on the balls are
+\(1,10,65,501,3073,25945\) for \(n=0,\dots,5\), with new components by
+minimal length \(1,9,55,436,2572,22872\). The component count grows by
+a factor of about 8.4 from \(n=4\) to \(n=5\), while the ball grows by
+about 11.5. The upper bound is exponential.
+
+Each component is contained in a conjugacy class, so the component
+count is an upper bound on the number of classes represented in the
+ball. The true class count lies between the polynomial
+translation-length lower bound and this exponential upper bound. The
+data is consistent with exponential conjugacy growth, and hence with
+Guba-Sapir, but does not prove it. A proof needs a conjugacy invariant
+with exponentially many values or a lower bound on the class count.
+
+Status: the Rattaggi group remains a candidate. The computation gives
+an exponential upper bound and a polynomial lower bound, not a proof.
+
+## 55. Family landscape and the source-channel-distortion synthesis
+
+The three-axis construction was applied to the whole campaign. The
+campaign has 91 families and 283 level rows, 269 with all three
+coordinates. The tier means are:
+
+| tier | label | families | levels | mean alpha | mean iota | mean q | mean index | mean volume |
+|---|---|---|---|---|---|---|---|---|
+| 1 | binary automata | 65 | 195 | 0.777 | 0.201 | 0.282 | 0.878 | 0.039 |
+| 2 | generalized Grigorchuk | 13 | 52 | 0.657 | 0.320 | 0.285 | 0.810 | 0.057 |
+| 3 | alternating wreath towers | 4 | 3 | 0.260 | 0.170 | 0.043 | 0.316 | 0.002 |
+| 4 | growing rank | 1 | 19 | 0.195 | 0.258 | 0.124 | 0.363 | 0.005 |
+| 5 | branch groups | 5 | 12 | 0.560 | 0.380 | 0.299 | 0.751 | 0.064 |
+| 6 | fiber tower | 2 | 2 | 0.390 | 0.038 | 0.141 | 0.416 | 0.002 |
+| 7 | free-like | 1 | 0 | - | - | - | - | - |
+
+The strongest correlations over the complete rows are
+
+* \(\log_2|G|\) versus expected defect, Pearson \(0.978\),
+* \(\alpha\) versus index, \(0.932\),
+* number of classes versus expected defect, \(0.916\),
+* \(\alpha\) versus expected defect, \(-0.856\),
+* \(\alpha\) versus \(\log_2|G|\), \(-0.704\) with Spearman \(-0.910\),
+* \(\alpha\) versus \(\iota\), \(-0.479\) with Spearman \(-0.526\),
+* \(\iota\) versus \(q\), \(-0.049\),
+* \(q\) versus \(\log_2|G|\), \(-0.398\).
+
+Alpha decreases with level in 64 of the 81 families with at least
+three complete levels and increases in 6. Iota decreases in 27 and
+increases in 32. \(q\) decreases in 38 and increases in 35. The
+growing-rank family, the only long series with 19 levels, has slopes
+alpha \(-0.010\), iota \(0.013\), \(q\) \(-0.010\), index \(-0.001\).
+The index is nearly flat because the axes compensate.
+
+The new families are cataloged separately. PSL(2,4) wr PSL(2,4) has
+286 classes and 181 twist orbits. PSL(2,8) wr PSL(2,8) has 30,172
+classes and 10,204 twist orbits. \(A_6\wr A_5\) has 868 classes and
+486 twist orbits. The Rattaggi group has conjugacy component counts
+\(1,10,65,501,3073,25945\). None has a complete three-axis profile
+yet.
+
+**The synthesis.** The obstructions are the failure modes of one
+source-channel-distortion inequality. For finite quotients \(Q_n\), a
+twist of order \(f_n\), and a word length \(L_n\) for the classes,
+let
+\[
+H_n=\log c_n,\qquad K_n=\log f_n,\qquad D_n=L_n.
+\]
+The twist identifies at most \(f_n\) classes per orbit, so the twisted
+class count is at least \(c_n/f_n\) and the twisted class growth rate
+is at least \((H_n-K_n)/D_n\). The twist succeeds only if this rate
+tends to zero.
+
+There are three ways to make it vanish, plus a presentation barrier
+before the inequality:
+
+1. **Channel too small.** \(H_n\) grows faster than \(K_n\) and
+   \(D_n\) is polynomial. The field-orbit formula is the exact case:
+   \(c_n=q+1\), \(f_n=\log_2 q\), so \(q/\log q\) orbits remain. The
+   fixed \(A_6\) tower is the extreme case \(K_n=0\) on the top
+   quotient. The necklace theorem is the same inequality with the
+   shift as a finite-capacity channel.
+2. **Support constraint.** A two-class group has \(c_n=2\), so the
+   rate inequality is vacuous. The obstruction is a conserved label,
+   the order invariant. The channel cannot change the label. This is
+   a support constraint on the source alphabet, not a rate
+   constraint.
+3. **Distortion too small.** The rate can vanish only if \(D_n\)
+   grows exponentially. The torsion obstruction says the known
+   exponential-distortion mechanism needs unbounded torsion-free
+   coefficients. Finite local groups give bounded coefficients and
+   polynomial \(D_n\), so the rate stays positive. The S-arithmetic
+   Borel group is the same: finite coefficients, polynomial
+   distortion, logarithmic twist.
+4. **No finite presentation.** The branch tower is a branch group,
+   and a finitely presented branch group is Kourovka 15.13, open.
+   Every known branch group is infinitely presented.
+
+The three-axis data is the empirical shadow of the inequality.
+\(\alpha\) is the normalized source entropy, \(\iota\) the extension
+or channel information, and \(q\) the thermodynamic distortion cost.
+The landscape shows the expected signatures: \(\alpha\) decreases with
+group order, \(\alpha\) and \(\iota\) trade off, and the index is
+dominated by \(\alpha\).
+
+Status: this is a synthesis, not a theorem. The orbit bound is
+rigorous for each finite quotient. Making the principle a theorem
+needs a uniform distortion bound and a support-label theorem. The
+individual obstruction notes supply the cases. The tables are
+`family_landscape`, `family_tier_summary`,
+`family_axis_correlation`, and `family_catalog`. The report is
+`data/FAMILY_LANDSCAPE.md`.
+
+**Exact identification with the three-axis construction.** The source
+entropy and the channel capacity are the numerators of \(\alpha\) and
+\(\iota\):
+\[
+\alpha_n=\frac{\log_2 k(G_n)}{\log_2|G_n|},\qquad
+\iota_n=\frac{\log_2|\mathrm{Im}(G_{n-1}\to\mathrm{Sym}(N_n))|}
+{\log_2|G_n|}.
+\]
+The numerator of \(\iota_n\) is the size of the image of the action of
+the quotient on the level kernel \(N_n\). That image is the channel.
+The alpha-iota trade-off in the landscape is the source-channel
+tension. The only tier with mean iota above mean alpha is the
+growing-rank family, which is also the only long level series with a
+flat index. This is the information-theoretic reason it is the most
+promising place to look for a twist, even though it is not itself a
+twist tower.
+
+## 56. Information-theoretic laws, flipped
+
+The three-axis construction can be run in reverse. Treat
+\(\alpha\), \(\iota\) and \(q\) as primitive capacities and derive
+group-theoretic constraints.
+
+The central law is the class-information sandwich. For an extension
+\(1\to N\to G\to Q\to1\) with action image
+\(A=\operatorname{Im}(Q\to\operatorname{Sym}(N))\),
+\[
+\alpha(N)-\iota(G)\le\alpha(G)\le
+\frac{\log_2|N|}{\log_2|G|}
++\alpha(Q)\frac{\log_2|Q|}{\log_2|G|}.
+\]
+The lower bound is the orbit bound. \(A\) can identify at most
+\(|A|\) classes of \(N\), so at least \(k(N)/|A|\) survive. The upper
+bound is the counting bound \(k(G)\le|N|k(Q)\).
+
+The other laws are:
+
+* Normalization: \(0\le\alpha(G)\le1\), equality iff \(G\) is
+  abelian.
+* Defect:
+  \(D=\log_2 k(G)-H(G)
+  =D_{\mathrm{KL}}(\text{uniform}\|\text{class-size distribution})
+  \ge0\).
+* Channel bound:
+  \(\iota(G)\le\log_2|\operatorname{Aut}(N)|/\log_2|G|\).
+* Source-channel criterion: if \(\alpha(N)>\iota(G)\), then
+  \(k(G)\ge2^{(\alpha(N)-\iota(G))\log_2|G|}>1\). The extension cannot
+  merge all classes of the kernel.
+* Distortion: the class count \(k(G)\) becomes class growth at the
+  distortion length.
+* Volume budget: \(V=\alpha\iota q\) is the
+  source-channel-distortion product.
+
+The upper bound of the sandwich was checked on all 156 campaign rows
+where the kernel size and the consecutive class counts are known. It
+holds on 156/156. The ratio
+\(k(G_n)/(|N_n|k(G_{n-1}))\) ranges from 0.041 to 1.000. The lower
+bound is not checked because the campaign stores the kernel size but
+not the kernel class count.
+
+The flip gives design constraints:
+
+* To force \(k(G)\) small, the channel must satisfy
+  \(|A|\ge k(N)/k(G)\).
+* The class count is at most \(|N|k(Q)\). No action can exceed the
+  counting bound.
+* If the kernel is class-rich and the action image is small, the
+  extension is necessarily class-rich. The field-orbit obstruction is
+  the case \(k(N)=q+1\), \(|A|=f\).
+* The defect is nonnegative. A construction cannot make the class
+  distribution more uniform than uniform.
+* The volume is budget-limited. The campaign maximum is 0.134.
+
+Status: laws 1 to 6 are theorems from the definitions and the
+orbit-stabilizer theorem. The volume budget is empirical. The exact
+reverse classification would need a converse to the sandwich and a
+distortion theorem. The growing-rank family is the only campaign tier
+in the channel-rich regime \(\iota>\alpha\), which is where the laws
+predict a twist has room to work. The tables are
+`information_laws` and `information_law_checks`. The report is
+`data/INFORMATION_LAWS.md`.
+
+## 57. Pushing groups from the information theory
+
+The information laws were used as a search criterion on the small-group
+extension data. The data covers every proper nontrivial normal subgroup
+of every group of order 8 to 64, with 22,294 rows over 556 groups.
+
+The class-information sandwich holds on every row. The lower bound is
+never tight. The upper bound is tight in 6,820 rows. The smallest lower
+gap is 0.022.
+
+222 rows are channel-rich, \(\iota>\alpha(E)\). They live in 80
+distinct groups. The structural pattern is sharp:
+
+* 221 of 222 have a non-abelian kernel.
+* 201 of 222 have quotient order 2 or 3.
+* 163 of 222 are split extensions.
+* The top 10 rows have faithful action, \(|A|=|E|\).
+
+The top rows are:
+
+| group | order | kernel | \(k(E)\) | \(k(K)\) | \(k(Q)\) | \(|A|\) | \(\alpha\) | \(\iota\) | \(\iota-\alpha\) |
+|---|---|---|---|---|---|---|---|---|---|
+| 52,3 | 52 | 26 | 7 | 8 | 2 | 52 | 0.492 | 1.000 | 0.508 |
+| 36,9 | 36 | 18 | 6 | 6 | 2 | 36 | 0.500 | 1.000 | 0.500 |
+| 24,12 | 24 | 12 | 5 | 4 | 2 | 24 | 0.506 | 1.000 | 0.494 |
+| 42,1 | 42 | 14 | 7 | 5 | 3 | 42 | 0.521 | 1.000 | 0.479 |
+| 20,3 | 20 | 10 | 5 | 4 | 2 | 20 | 0.537 | 1.000 | 0.463 |
+| 54,5 | 54 | 18 | 10 | 6 | 3 | 54 | 0.577 | 1.000 | 0.423 |
+| 60,8 | 60 | 30 | 12 | 9 | 2 | 60 | 0.607 | 1.000 | 0.393 |
+
+The laws select large-action semidirect products: a non-abelian kernel,
+a small quotient, and an action that sees much of the group. The top
+rows are the faithful case. These groups maximize the channel per
+class. They are the small-group extremals that a twist construction
+would want to imitate.
+
+The growing-rank family is the campaign's large-scale shadow of the
+same regime. It is the only campaign tier with mean \(\iota>\alpha\).
+The search says the small-group version of that regime is the
+large-action semidirect product.
+
+Status: the search is a selection principle, not a construction. A
+channel-rich extension is necessary for a class-merging construction,
+not sufficient. The labels and the distortion still have to match. The
+tables are `information_search_rows`, `information_search_groups`, and
+`information_search_extremes`. The report is
+`data/INFORMATION_SEARCH.md`.
+
+## 58. Feeding finitely presentable families
+
+A new tier 8 was added to the campaign: 18 finite simple groups with
+class information only.
+
+| group | order | classes | \(\alpha\) |
+|---|---|---|---|
+| PSL(2,2) | 6 | 3 | 0.613 |
+| PSL(2,3) | 12 | 4 | 0.558 |
+| PSL(2,4) | 60 | 5 | 0.393 |
+| PSL(2,5) | 60 | 5 | 0.393 |
+| A_5 | 60 | 5 | 0.393 |
+| PSL(3,2) | 168 | 6 | 0.350 |
+| A_6 | 360 | 7 | 0.331 |
+| PSL(3,3) | 5616 | 12 | 0.288 |
+| A_7 | 2520 | 9 | 0.281 |
+| PSL(4,2) | 20160 | 14 | 0.266 |
+| A_8 | 20160 | 14 | 0.266 |
+| PSL(3,5) | 372000 | 30 | 0.265 |
+| A_9 | 181440 | 18 | 0.239 |
+| PSL(3,4) | 20160 | 10 | 0.232 |
+| A_10 | 1814400 | 24 | 0.221 |
+| PSL(4,3) | 6065280 | 29 | 0.216 |
+| A_11 | 19958400 | 31 | 0.204 |
+| A_12 | 239500800 | 43 | 0.195 |
+
+The tier mean is 0.317, the median 0.273, the maximum 0.613. The
+values decrease with order, the same alpha-order law seen in the
+complete campaign. The tier is alpha-only. It contributes to the alpha
+distribution but not to the iota/q correlations.
+
+The feed file `data/finite_families.tsv` accepts more rows:
+
+    name, level, order, classes, alpha, iota, q, status
+
+Alpha is computed from classes and order if empty. Iota and q are
+optional. The builder `build_finite_family_feed.py` writes tier 9,
+"finite presentable", and updates the campaign family summary. The
+build order is campaign, feed, landscape.
+
+Status: tier 8 is recorded. The full three-axis version of a finite
+simple family needs an extension action for iota and a Gibbs spectrum
+for q. The feed is ready for both alpha-only and complete rows.
+
+## 59. Finitely presentable sequences and infinite constructions
+
+The feed was populated with three finitely presentable sequences:
+
+* \(S_n\), \(n=2,\dots,20\) (19 levels),
+* \(A_n\), \(n=3,\dots,20\) (18 levels),
+* \(PSL(2,q)\), \(q=2,3,4,5,7,8,9,11,13,16\) (10 levels).
+
+Tier 9 has 3 families and 47 alpha-only levels. The tier mean alpha is
+0.327, the median 0.309, the maximum 1.0 (the abelian \(S_2\) and
+\(A_3\)). The family means are \(S_n\) 0.309, \(A_n\) 0.275 and
+\(PSL(2,q)\) 0.397. The sequences show the alpha-order law: \(S_{20}\)
+alpha 0.152, \(A_{20}\) alpha 0.139, \(PSL(2,16)\) alpha 0.341.
+
+The feed overlaps the tier 8 rows: \(A_5,\dots,A_{12}\) and
+\(PSL(2,2),\dots,PSL(2,5), A_6\) are counted again under the sequence
+names. The duplicates are alpha-only and do not enter the iota/q
+correlations.
+
+A new table `infinite_constructions` records the infinite groups behind
+the constructions, or the limits of the finite-level families. It has
+20 rows:
+
+* 10 finitely presented: Rattaggi \(\Sigma\) (10 gens, 24 rels,
+  deficiency \(-14\)), Rattaggi \(\Sigma_0\) (3 gens, 62 rels,
+  deficiency \(-59\), total relation length 4866), the S-arithmetic
+  Borel group (type \(F_n\)), the lamplighter (2,2,0), the Baumslag
+  group (3,3,0), Houghton \(H_n\) for \(n\ge3\), Thompson \(F\)
+  (2,2,0), the free group \(F_2\) (2,0,2), \(BS(1,2)\) (2,1,1), and
+  the Heisenberg group (3,3,0).
+* 5 finite L-presentations: Grigorchuk, Hanoi, Gupta-Sidki, the
+  alternating tower, and the PSL hybrid tower.
+* 2 finite-level families: growing rank \(A_5\wr S_n\) and the fiber
+  tower.
+* 3 open or non-finitely-presented limits: the HNN stationary ansatz,
+  the HNN fixed target, and the Burger-Mozes universal group.
+
+The presentation split matters for the axes. The finitely presented
+rows are where the word metric and the class-growth question are well
+posed for the whole group. Their conjugacy growth is often known
+exponentially, or open for Rattaggi. The finite L-presentation rows are
+the branch and self-similar families: the finite levels have three-axis
+data, but the limit is infinitely presented. The open rows are the HNN
+limits and the universal product-of-trees group. The growing-rank family
+is finite at every level but has no finitely generated infinite limit.
+
+Status: tier 9 and the infinite-construction table are recorded.
+Unknown presentation entries are marked. The next feed is any new
+infinite construction with a finite presentation and a known
+finite-level profile.

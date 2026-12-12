@@ -30,6 +30,7 @@ TIER_LABELS = {
     4: "growing rank",
     5: "branch groups",
     6: "fiber tower",
+    8: "finite simple",
 }
 
 
@@ -200,6 +201,39 @@ def main():
             "information_index": index,
             "information_volume": alpha * iota * q,
             "status": "complete",
+        })
+
+    # Tier 8: finite simple groups, alpha only.
+    for n, q, order_text, classes, alpha in con.execute(
+        "SELECT n, q, group_order, classes, alpha FROM psl_class_data"
+    ):
+        out.append({
+            "name": f"PSL({n},{q})", "tier": 8,
+            "tier_label": TIER_LABELS[8], "n": 1,
+            "order_text": order_text,
+            "log2_order": math.log2(int(order_text)),
+            "classes": classes, "alpha": alpha,
+            "class_entropy": None, "expected_defect": None,
+            "extension_Ialpha": None, "iota": None, "m2": None,
+            "gibbs_entropy": None, "heat_capacity": None,
+            "kubo_mori_bits": None, "information_index": None,
+            "information_volume": None, "status": "alpha only",
+        })
+    for d, base, order_text, classes, alpha, status in con.execute(
+        "SELECT d, base_group, base_order, base_classes, base_alpha, status "
+        "FROM family_counterexamples"
+    ):
+        out.append({
+            "name": base, "tier": 8,
+            "tier_label": TIER_LABELS[8], "n": 1,
+            "order_text": order_text,
+            "log2_order": math.log2(int(order_text)),
+            "classes": classes, "alpha": alpha,
+            "class_entropy": None, "expected_defect": None,
+            "extension_Ialpha": None, "iota": None, "m2": None,
+            "gibbs_entropy": None, "heat_capacity": None,
+            "kubo_mori_bits": None, "information_index": None,
+            "information_volume": None, "status": "alpha only",
         })
 
     con.execute("DROP TABLE IF EXISTS campaign_level")

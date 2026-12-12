@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Record the free subsemigroup proof for Gamma_A.
 
-Let x be a 3-cycle in A_5. The elements z and x z generate a free
-subsemigroup.
+Let x be a local 3-cycle in A_6 at level 2. The elements z and x z
+generate a free subsemigroup. A top A_5 element does not work: psi
+fixes it, so it commutes with z.
 
 A word of length n in z and x z has normal form g z^n. The x factors
 contribute conjugates x_i = z^i x z^-i at distinct levels. The largest
@@ -32,7 +33,7 @@ def main():
         (
             "generating pair",
             "theorem",
-            "z and x z, with x a 3-cycle in A_5.",
+            "z and x z, with x a local 3-cycle in A_6 at level 2.",
         ),
         (
             "normal form",
@@ -50,7 +51,8 @@ def main():
         (
             "highest-level detection",
             "theorem",
-            "The x factors contribute conjugates at distinct levels. The "
+            "The x factors contribute conjugates at distinct levels starting "
+            "at level 2. The "
             "deepest level where g acts nontrivially is the level of the "
             "leftmost x z, and the local action there is conjugate to x.",
         ),
@@ -63,13 +65,13 @@ def main():
         (
             "orbit-counting lemma",
             "theorem",
-            "Resolved by necklace counting: subexponential conjugacy "
+            "Resolved by necklace counting: exponential conjugacy "
             "growth.",
         ),
         (
             "status",
             "theorem",
-            "Exponential word growth and subexponential conjugacy growth.",
+            "Exponential word growth and exponential conjugacy growth.",
         ),
     ]
 
@@ -91,8 +93,10 @@ def main():
     lines = [
         "# Free subsemigroup in the simple alternating tower",
         "",
-        "Let `x` be a 3-cycle in `A_5`. The elements `z` and `x z`",
-        "generate a free subsemigroup of `Gamma_A`.",
+        "Let `x` be a local 3-cycle in `A_6` at level 2. The elements `z`",
+        "and `x z` generate a free subsemigroup of `Gamma_A`. A top",
+        "`A_5` element does not work: `psi` fixes it, so it commutes",
+        "with `z`.",
         "",
         "## Normal form",
         "",
@@ -129,7 +133,7 @@ def main():
         "",
         "Exponential word growth is proved. Combined with the necklace",
         "theorem, `Gamma_A` is a finitely presented group of exponential",
-        "word growth and subexponential conjugacy growth.",
+        "word growth and exponential conjugacy growth.",
         "",
         "The table is `free_subsemigroup`.",
     ]

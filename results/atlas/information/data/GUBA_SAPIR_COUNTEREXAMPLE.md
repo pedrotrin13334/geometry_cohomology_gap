@@ -22,16 +22,18 @@ The ingredients are:
    have class exponent `alpha(G_n) -> 0`.
 
 4. **Exponential word growth.** The elements `z` and `x z`,
-   with `x` a 3-cycle in `A_5`, generate a free subsemigroup.
+   with `x` a local 3-cycle in `A_6` at level 2, generate a
+   free subsemigroup. A top `A_5` element would commute with `z`.
 
-5. **Subexponential conjugacy growth.** Necklace counting shows
-   that the number of `psi`-orbits of word length at most `R` is
-   polynomial in `R`.
+5. **Exponential conjugacy growth.** The necklace count is
+   exponential in the defect, and the defect is linear in the
+   word length. The shared-shift cost makes the count
+   exponential.
 
-## Theorem
+## Status
 
-`Gamma_A` is a finitely presented group of exponential word
-growth and subexponential conjugacy growth. It is a
-counterexample to the Guba-Sapir conjecture.
+The finite presentability and exponential word growth parts
+stand. The construction has exponential conjugacy growth and
+satisfies Guba-Sapir. It is not a counterexample.
 
 The table is `guba_sapir_counterexample`.

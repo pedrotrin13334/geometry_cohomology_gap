@@ -1,0 +1,56 @@
+# Finitely presentable family feed.
+# One row per finite group or finite level.
+# Columns: name, level, order, classes, alpha, iota, q, status
+# Leave alpha empty to compute log2(classes)/log2(order).
+# Leave iota and q empty for an alpha-only row.
+# The status column is optional. Lines starting with # are ignored.
+#
+# Example (remove the leading # to use):
+# PSL(2,7)	1	168	6				alpha only
+S_n	2	2	2				alpha only
+S_n	3	6	3				alpha only
+S_n	4	24	5				alpha only
+S_n	5	120	7				alpha only
+S_n	6	720	11				alpha only
+S_n	7	5040	15				alpha only
+S_n	8	40320	22				alpha only
+S_n	9	362880	30				alpha only
+S_n	10	3628800	42				alpha only
+S_n	11	39916800	56				alpha only
+S_n	12	479001600	77				alpha only
+S_n	13	6227020800	101				alpha only
+S_n	14	87178291200	135				alpha only
+S_n	15	1307674368000	176				alpha only
+S_n	16	20922789888000	231				alpha only
+S_n	17	355687428096000	297				alpha only
+S_n	18	6402373705728000	385				alpha only
+S_n	19	121645100408832000	490				alpha only
+S_n	20	2432902008176640000	627				alpha only
+A_n	3	3	3				alpha only
+A_n	4	12	4				alpha only
+A_n	5	60	5				alpha only
+A_n	6	360	7				alpha only
+A_n	7	2520	9				alpha only
+A_n	8	20160	14				alpha only
+A_n	9	181440	18				alpha only
+A_n	10	1814400	24				alpha only
+A_n	11	19958400	31				alpha only
+A_n	12	239500800	43				alpha only
+A_n	13	3113510400	55				alpha only
+A_n	14	43589145600	72				alpha only
+A_n	15	653837184000	94				alpha only
+A_n	16	10461394944000	123				alpha only
+A_n	17	177843714048000	156				alpha only
+A_n	18	3201186852864000	200				alpha only
+A_n	19	60822550204416000	254				alpha only
+A_n	20	1216451004088320000	324				alpha only
+PSL(2,q)	2	6	3				alpha only
+PSL(2,q)	3	12	4				alpha only
+PSL(2,q)	4	60	5				alpha only
+PSL(2,q)	5	60	5				alpha only
+PSL(2,q)	7	168	6				alpha only
+PSL(2,q)	8	504	9				alpha only
+PSL(2,q)	9	360	7				alpha only
+PSL(2,q)	11	660	8				alpha only
+PSL(2,q)	13	1092	9				alpha only
+PSL(2,q)	16	4080	17				alpha only
