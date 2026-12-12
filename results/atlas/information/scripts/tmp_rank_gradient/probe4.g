@@ -1,0 +1,15 @@
+LoadPackage("FR");;
+SetPrintFormattingStatus("*stdout*", false);;
+trans := [[1,2,2],[1,2,2]];;
+outs := [[3,1,2],[2,1,3]];;
+gs := List([1,2], i -> MealyElement(trans, outs, i));;
+g1 := List(gs, g -> ActivityPerm(g,1));;
+G1 := Group(g1);;
+g3 := List(gs, g -> ActivityPerm(g,3));;
+G3 := Group(g3);;
+pi := GroupHomomorphismByImagesNC(G3, G1, g3, g1);;
+H := Kernel(pi);;
+Print("ab\t", AbelianInvariants(H), "\n");
+d := Length(MinimalGeneratingSet(H));;
+Print("dmin\t", d, "\n");
+QUIT;

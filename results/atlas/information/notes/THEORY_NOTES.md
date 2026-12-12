@@ -4538,3 +4538,283 @@ class-growth bound needs all three.
 
 The tables are `sandwich_check` and `sandwich_check_summary`. The
 report is `data/SANDWICH_CHECK.md`.
+
+## 89. Level-4 kernel bounds
+
+C123. The direct conjugacy class counts of the level-4 kernels are
+out of reach. `NrConjugacyClasses` timed out at 300 seconds for both
+the dense and the sibling kernel.
+
+The kernels are subgroups of \(S_3^{27}\). The index is 2 for the
+dense group and 512 for the sibling. The abelianization gives the
+number of linear characters, hence a lower bound on \(k(N_4)\). The
+index gives an upper bound, because each \(S_3^{27}\) class splits
+into at most index classes. The ranks are 26 for the dense group
+(\(C_2^{26}\)) and 18 for the sibling (\(C_2^{18}\)).
+
+The class-number bounds are
+\[
+k(N_4)\in[2^{26},2\cdot3^{27}]
+\quad\text{dense},
+\]
+\[
+k(N_4)\in[2^{18},512\cdot3^{27}]
+\quad\text{sibling}.
+\]
+The corresponding class-information bounds are
+\([0.3779,0.6366]\) for the dense group and
+\([0.2961,0.8520]\) for the sibling. The maximum outer iotas are
+\(0.3282\) and \(0.3275\). The sandwich floors are
+\[
+[0.0498,0.3084]\quad\text{dense},
+\qquad
+[-0.0314,0.5245]\quad\text{sibling}.
+\]
+The dense floor is positive from the rank alone. The sibling's rank
+floor is vacuous, exactly as at level 3 before the exact class count
+3375 turned it positive. The exact level-4 class number is the
+bottleneck.
+
+The level-4 class-growth analysis is correspondingly limited. The
+dense case has a positive sandwich floor and a class-information
+bracket. The sibling has a bracket but no positive lower floor from
+the rank. The finite kernel rank densities at level 4 are
+\(1.9\times10^{-9}\) for the dense group and \(2.1\times10^{-8}\) for
+the sibling. They continue to decay, which is consistent with cost
+near 1 and subexponential orbit growth. The true rank gradient of the
+infinite level stabilizers remains open.
+
+The tables are `level4_bounds` and `level4_bounds_summary`. The
+report is `data/LEVEL4_BOUNDS.md`.
+
+## 90. Index-2 class numbers and the dense level-4 floor
+
+C124. For an index-2 subgroup \(H\) of \(S_3^n\) defined by the
+product of the signs on a support \(S\) of size \(k\),
+\[
+k(H)=\frac{(3^k+3)\,3^{n-k}}{2}.
+\]
+GAP checks the formula on \(S_3^3\): \(k=1\) gives 27 classes, \(k=2\)
+gives 18, and \(k=3\) gives 15.
+
+The dense level-4 kernel \(N_4\) is an index-2 subgroup of
+\(S_3^{27}\). Therefore
+\[
+k(N_4)\in\left[\frac{3^{27}+3}{2},\ 3^{27}\right]
+=[3812798742495,\ 7625597484987].
+\]
+The class information is in \([0.6075,0.6221]\). The maximum outer
+iota is 0.3282. The sandwich floor is
+\[
+[0.2793,0.2939].
+\]
+The rank-based dense floor 0.0498 improves to at least 0.2793. The
+exact value depends on the support size of the sign functional, but
+the floor is positive for every support.
+
+The sibling level-4 kernel has index 512 in \(S_3^{27}\). The
+index-2 formula does not apply, and the exact value needs the
+sibling's matroid. Section 91 gives the general index-\(2^m\)
+formula and a rigorous positive floor.
+
+The dense level-4 floor is now 0.2793 at worst, close to the level-3
+floors 0.3055 (dense) and 0.2628 (sibling). The dense group's class
+information is bounded below at level 4 without knowing its exact
+class number. The sibling remains the bottleneck. The class-growth
+analysis has a strong dense level-4 input and a positive but wide
+sibling level-4 input.
+
+The tables are `index2_class` and `index2_class_summary`. The report
+is `data/INDEX2_CLASS.md`.
+
+## 91. Matroid class formula and the sibling level-4 floor
+
+C125. Let \(N=\ker\phi\) with \(\phi:S_3^{27}\to C_2^m\)
+surjective, so that \(N\) contains \(A_3^{27}\) and has index
+\(2^m\). The conjugacy classes of \(N\) are counted by
+\[
+k(N)=\sum_{T\subseteq[27]}2^{|T|+m-2r(T)},
+\]
+where \(r(T)\) is the rank of the sign vectors \(\phi(e_i)\) for
+\(i\in T\). This is the rank generating function of the binary
+matroid of the \(27\) sign vectors. For \(m=1\) the formula
+reduces to the C124 index-2 formula.
+
+The general-position matroid maximizes every \(r(T)\), so it
+minimizes \(k(N)\). For the sibling, \(m=9\) and
+\[
+k(N_4)\ge 14904823581,\qquad \alpha(N_4)\ge 0.5559.
+\]
+The maximum outer iota is 0.3275, so the sibling level-4 sandwich
+floor is at least
+\[
+0.5559-0.3275=0.2284.
+\]
+This replaces the vacuous rank floor \(-0.0314\).
+
+The concentrated matroid gives \(3.813\times10^{12}\) classes and a
+floor of 0.3600. That is the upper scale, not a proven upper bound.
+The exact sibling matroid is not identified, so the exact class
+number lies between.
+
+Both level-4 kernels now have rigorous positive floors: the dense
+group at least 0.2793 and the sibling at least 0.2284. The sibling
+floor is below its level-3 floor 0.2628, so the finite-level class
+information still weakens with level. The infinite rank gradient is
+the remaining bridge.
+
+The tables are `matroid_class` and `matroid_class_summary`. The
+report is `data/MATROID_CLASS.md`.
+
+## 92. Rank-gradient bracket for the sibling
+
+C126. The infinite sibling \(G\) is 2-generated and acts on the
+ternary tree with level groups of orders
+\(6, 648, 816293376, 1.631774235698698\times10^{27}\). The level
+stabilizers \(\mathrm{St}_G(n)\) form a Farber chain. The rank
+gradient is
+\[
+\mathrm{rg}=\lim_n\frac{d(\mathrm{St}_G(n))-1}{|G_n|}.
+\]
+By Abert-Nikolov it equals \(\mathrm{cost}(E)-1\) for the boundary
+orbit relation. The orbital graphing has two generators, so its
+cost is at most 2. Since cost is at least 1,
+\[
+0\le\mathrm{rg}\le 1.
+\]
+
+The index of \(\mathrm{St}_G(1)\) is 6, so Schreier's lemma gives
+\[
+d(\mathrm{St}_G(1))\le 1+(2-1)6=7.
+\]
+The finite quotients have abelianization \(C_2^2\) at depth 1 for
+levels 2, 3 and 4, and are 2-generated through level 4. At depth 2
+the abelianization is \(C_2^6\) at levels 3 and 4. Hence
+\[
+2\le d(\mathrm{St}_G(1))\le 7,
+\]
+and the first-level ratio lies in \([1/6,1]\). If the observed
+2-generation persists, the sharper bound is \(\mathrm{rg}\le1/6\).
+The exact value is open. It needs the infinite presentation or the
+abelianization recursion with the virtual endomorphism.
+
+The tables are `rank_gradient` and `rank_gradient_summary`. The
+report is `data/RANK_GRADIENT.md`.
+
+## 93. Class fusion and the infinite bridge
+
+C127. The sibling has exact class numbers
+\[
+k(G_1)=3,\qquad k(G_2)=17,\qquad k(G_3)=702.
+\]
+The level-3 number was previously recorded as out of reach. The
+class information is
+\[
+\alpha_1=0.6131,\qquad \alpha_2=0.4376,\qquad \alpha_3=0.3194,
+\]
+so it falls with the level.
+
+The class tower is a channel. For a random element let \(C_n\) be
+its class. The class at level \(n\) determines the class at level
+\(n-1\). The weighted class entropies are
+\[
+H(C_1)=1.459,\quad H(C_2)=3.446,\quad H(C_3)=6.872
+\]
+bits. The added information is
+\[
+H(C_2\mid C_1)=1.987,\qquad H(C_3\mid C_2)=3.426
+\]
+bits, with normalized rates 0.294 and 0.169. The 702 classes of
+\(G_3\) map onto the 17 classes of \(G_2\) with fibers between 3
+and 196. One parent class receives 196 of the 702 classes. The
+tower is coherent rather than product-like.
+
+The counting bound is
+\[
+c_G(R)\le\min_n\left\{k(G_n)\,N_n(R)\right\},
+\]
+where \(N_n(R)\) is the number of class portraits at depth \(n\)
+reachable by words of length at most \(R\). The fusion entropy is
+a diagnostic. Replacing \(k(G_n)\) by \(2^{H(C_n)}\) requires a
+concentration or max-fiber theorem that controls the tail, which
+is not proved. The structural counterpart is the section-coherence
+cocycle: the finite merging schemes must agree on overlaps to
+pass to the infinite group. That obstruction is what the earlier
+constructions kept hitting.
+
+The tables are `class_fusion`, `class_fusion_matrix` and
+`class_fusion_summary`. The report is `data/CLASS_FUSION.md`.
+
+## 94. Fusion family comparison
+
+C128. The class-fusion channel is computed for Hanoi3, the 648
+sibling and the dense group at levels 2 and 3. The exact class
+numbers are
+\[
+\begin{array}{c|ccc}
+ & \text{Hanoi3} & \text{sibling} & \text{dense}\\
+\hline
+k(G_2) & 14 & 17 & 22\\
+k(G_3) & 427 & 702 & 2530
+\end{array}
+\]
+The level-3 class information is \(0.2952, 0.3194, 0.3364\). The
+added entropy at level 3 is \(3.408, 3.426, 4.309\) bits. The
+maximum fiber is \(90, 196, 495\), with max/mean ratios
+\(2.95, 4.75, 4.30\). The effective support share \(2^{H(C_3)}/k_3\)
+is \(0.269, 0.167, 0.116\).
+
+The statistics do not single out the sibling. Hanoi3 has almost
+the same added entropy and a more uniform fiber distribution. The
+dense group has the smallest effective share and the largest class
+count. The sibling is the most skewed by max/mean, but the dense
+group is close. Only that ordering puts the sibling first.
+
+The q ordering is sibling, Hanoi3, dense, with \(q_3=0.3747,
+0.3519, 0.3367\). It matches the max/mean ordering only in the
+sibling's first place. It does not match the effective-share
+ordering. So the finite fusion statistics do not give a clean
+cross-axis law with q.
+
+The negative result is informative. The level-3 fusion matrix is
+not enough to separate the counterexample candidate from the known
+L-presented branch group. The bridge must include the word-length
+distortion and the section-coherence cocycle, not the fusion counts
+alone.
+
+The tables are `fusion_family` and `fusion_family_summary`. The
+report is `data/FUSION_FAMILY.md`.
+
+## 95. Axis separation across the channel family
+
+C129. The class-fusion statistics of C128 do not separate the
+sibling from Hanoi3 or the dense group. The spectral and mixing
+axes do. At level 3:
+\[
+\begin{array}{c|ccc}
+ & \text{Hanoi3} & \text{sibling} & \text{dense}\\
+\hline
+\alpha_3 & 0.2952 & 0.3194 & 0.3364\\
+\text{effective share} & 0.269 & 0.167 & 0.116\\
+q_3 & 0.3519 & 0.3747 & 0.3367\\
+\text{gap}_3 & 0.0713 & 0.0256 & 0.1359\\
+g_3 & 0.801 & 1.112 & 0.606
+\end{array}
+\]
+The sibling is in the middle on both class axes. It is the
+extreme on all three spectral and mixing axes, and the pattern
+holds at levels 2, 3 and 4: the largest \(q\), the smallest gap
+and the largest gap exponent.
+
+The class information and the fusion share are shared family
+properties. The spectral and mixing data are not. The candidate's
+signal is geometric and dynamical, not class-theoretic.
+
+The consequence for the infinite bridge is direct. The
+class-fusion channel is a constraint that all three groups
+satisfy, so it cannot by itself identify the counterexample
+candidate. The distortion and mixing side is where the sibling
+separates, and that side must carry the infinite passage.
+
+The tables are `axis_separation` and `axis_separation_summary`.
+The report is `data/AXIS_SEPARATION.md`.

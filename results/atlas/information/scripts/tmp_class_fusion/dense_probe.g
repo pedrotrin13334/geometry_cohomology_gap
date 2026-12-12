@@ -1,0 +1,15 @@
+LoadPackage("FR");;
+SetPrintFormattingStatus("*stdout*", false);;
+trans := [[4,4,1],[4,4,4],[1,3,1],[1,2,2]];;
+outs := [[2,3,1],[1,3,2],[3,2,1],[1,3,2]];;
+gs := List([1..4], i -> MealyElement(trans,outs,i));;
+g2 := List(gs, g -> ActivityPerm(g,2));;
+G2 := Group(g2);;
+g3 := List(gs, g -> ActivityPerm(g,3));;
+G3 := Group(g3);;
+Print("orders ", Size(G2), " ", Size(G3), "\n");
+cc2 := ConjugacyClasses(G2);;
+Print("k2 ", Length(cc2), "\n");
+cc3 := ConjugacyClasses(G3);;
+Print("k3 ", Length(cc3), "\n");
+QUIT;

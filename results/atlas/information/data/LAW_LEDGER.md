@@ -21,17 +21,17 @@ Two paths are tracked.
 | settled | 4 |
 | conditional | 4 |
 | empirical | 5 |
-| partial | 3 |
+| partial | 4 |
 | open | 3 |
-| total | 19 |
+| total | 20 |
 
 | directions | count |
 |---|---|
 | done | 1 |
 | strong | 2 |
-| partial | 9 |
+| partial | 10 |
 | open | 0 |
-| total | 12 |
+| total | 13 |
 
 The critical path is unchanged in form.
 
@@ -72,6 +72,7 @@ exact composition defect. None of them moved L2, L5, or L6.
 | L17 | KNS spectral bridge | empirical, full spectra on 36 levels, 30 connected | empirical | P1 |
 | L18 | Composition defect curvature | empirical/structural, exact class defect on levels 1 to 5 | partial | P1 |
 | L19 | Outer iota invariance | empirical, 90 variants on two level-2 groups | partial | P0 |
+| L20 | Class-fusion entropy bridge | partial, exact class numbers k(G_1)=3, k(G_2)=17, k(G_3)=702 and the level-3 fusion matrix | partial | P0 |
 
 ## Law-by-law evidence
 
@@ -82,7 +83,7 @@ exact composition defect. None of them moved L2, L5, or L6.
 * **L5 (partial).** Special cases: two-class order invariant, field orbit. C110/C111: the channel class has iota=1 or 0.903. No general support label is proved.
 * **L6 (open).** C111: Hanoi3 has an L-presentation, the 648 sibling is a finitely generated index-2 subgroup with finite presentability open, the dense group is finitely generated with finite presentability open. C112 does not change this. C114: the sibling is a constant two-state automaton with root group S3, full activity, level-2 group 648/17 with abelianization C2 and a recorded seven-relator seed. The FR contracting test does not terminate for the sibling in 60s, unlike Grigorchuk and Hanoi3. The naive section endomorphism collapses to C2, so a cocycle endomorphism is required. Finite presentability remains open.
 * **L7 (settled).** Known literature result. No new atlas work needed.
-* **L8 (conditional).** Upper bound checked 156/156. C112 gives exact kernel class counts for the full tower. C119: the atlas iota is the normalized action image and is gauge-dependent, while the outer iota is invariant at 0.25 and 0.2768. C122: the dense level-3 extension has N=S3^9, alpha(N)=0.6131 and iota_max=0.3077, so the lower bound is 0.3055, below alpha(G_3)=0.3364. This is the first exact level-3 check of the sandwich. The sibling exact kernel class number is 3375, so alpha(N)=0.5783 and iota_max=0.3155, giving a floor of 0.2628. Its actual alpha(G_3) is unknown, so this is a prediction; the dense case is verified.
+* **L8 (conditional).** Upper bound checked 156/156. C112 gives exact kernel class counts for the full tower. C119: the atlas iota is the normalized action image and is gauge-dependent, while the outer iota is invariant at 0.25 and 0.2768. C122: the dense level-3 extension has N=S3^9, alpha(N)=0.6131 and iota_max=0.3077, so the lower bound is 0.3055, below alpha(G_3)=0.3364. This is the first exact level-3 check of the sandwich. The sibling exact kernel class number is 3375, so alpha(N)=0.5783 and iota_max=0.3155, giving a floor of 0.2628. Its actual alpha(G_3) is unknown, so this is a prediction; the dense case is verified. C123: the level-4 kernels are subgroups of S3^27 with index 2 and 512, ranks 26 and 18. The class-number bounds give floors [0.0498,0.3084] for the dense group, positive from the rank, and [-0.0314,0.5245] for the sibling, vacuous without the exact class count. C124: the dense level-4 kernel is index 2 in S3^27. The index-2 class-number formula, validated on S3^3, gives k(N4) in [3.813e12,7.626e12] and a sandwich floor in [0.2793,0.2939]. The dense level-4 floor improves from 0.0498 to at least 0.2793. C125: the index-2^m kernel class number has the matroid formula k(N)=sum_T 2^(|T|+m-2r(T)). The general-position matroid minimizes k(N), so the sibling m=9 kernel has at least 1.49e10 classes, alpha(N4)>=0.5559 and a level-4 sandwich floor of at least 0.2284. The exact sibling matroid is still unidentified, and the upper floor scale is 0.3600.
 * **L9 (settled).** 42% of levels and 27% of families. C110/C111 placed the channel class outside the region with iota=1 or 0.903. C119: that iota is the normalized action image and is gauge-dependent. With the invariant outer iota 0.25 and 0.2768, alpha+2iota is 0.931 and 0.991, inside the maximal-merging region.
 * **L10 (settled).** Clifford theory, GAP 7/7. C112: S3 recursion validated on C_k wr S3 for k=1,2,3,4,6, direct GAP check 2530 at level 3, full-tower alpha limit 0.286963.
 * **L11 (open).** No two-step feasibility derivation. C107 generalized wreath products and C110/C111/C112 populate towers but do not derive the region.
@@ -91,9 +92,10 @@ exact composition defect. None of them moved L2, L5, or L6.
 * **L14 (empirical).** C103: slope MAE 0.045 against persistence 0.072, sign 95.6%. C112: the full-tree alpha decreases monotonically to 0.286963.
 * **L15 (empirical).** C104: 21/88 families and 73/269 levels positive. C109: q pass. C110/C111: channel class positive. C112: exact level-2 delta_g=1.1425 and q-alpha is not a law. C113: D*gap positive on all 30 connected levels, channel rows 1.02 to 2.56. C119: with the outer iota the level-2 q-margins are 0.2045 and 0.2666, positive but smaller than the gauge-inflated 0.8578 and 0.9898.
 * **L16 (empirical).** C115: 24 levels, sum-of-squares check 24/24. Grigorchuk level 4 is 1^8 2^10 4^13 8^20 16^10, matching Bartholdi coefficients 8 and 10 for degrees 1 and 2. Hanoi3 and the sibling have different distributions at order 648. Six 1296 groups share one distribution while q ranges from 0.24 to 0.39, so the distribution is gauge-invariant and q is not.
-* **L17 (empirical).** C116 and C118: 58 levels, 52 connected, full eigenvalue spectra, free energy and heat capacity on a beta grid, spectral dimension peak 0.557 to 3.139. Six 1296 groups with the same representation distribution have q 0.243 to 0.389 and d_s peak 1.207 to 1.690, so the finite-level spectrum is gauge-dependent. The channel levels 3 and 4 validate the channel follow-up exactly. The KNS limit and the spectral type remain open.
+* **L17 (empirical).** C116 and C118: 58 levels, 52 connected, full eigenvalue spectra, free energy and heat capacity on a beta grid, spectral dimension peak 0.557 to 3.139. Six 1296 groups with the same representation distribution have q 0.243 to 0.389 and d_s peak 1.207 to 1.690, so the finite-level spectrum is gauge-dependent. The channel levels 3 and 4 validate the channel follow-up exactly. The KNS limit and the spectral type remain open. C129: across Hanoi3, the sibling and the dense group, the sibling is extreme on q, gap and g at levels 2, 3 and 4 but middle on alpha3 and fusion share, so the spectral and mixing axes carry the candidate signal.
 * **L18 (partial).** C117: full ternary tower levels 1 to 6. The exact class defect ranges 0.1247 to 0.1899. The defect second difference is 0.0058 to 0.0132. The alpha curvature is 0.0072 to 0.0870. The spectral curvature is 0.0053 to 0.0070. The atlas principal curvatures are 0.034, 0.234 and 0.783. The tower curvature is the same order as the smallest atlas curvature, consistent with a real composition effect but not an identity.
 * **L19 (partial).** C119: the action iota ranges 0.4434 to 0.9033 (auto_002498) and 0.7859 to 1.0 (auto_011953), while the outer iota is invariant at 0.25 and 0.2768. The base generating set reproduces the atlas. With the outer iota alpha+2iota is 0.931 and 0.991, inside the maximal-merging region, and the level-2 q-margins are 0.2045 and 0.2666. C120: the naive fixed-set cost bound equals the number of generators (2 for the 648 groups, 3 to 5 for the 1296 groups) and is not the atlas iota, so the cost replacement needs the rank gradient.
+* **L20 (partial).** C127: k(G_1)=3, k(G_2)=17, k(G_3)=702, alpha 0.6131, 0.4376, 0.3194. Weighted class entropies 1.459, 3.446, 6.872 bits, added 1.987 and 3.426 bits, normalized rates 0.294 and 0.169. The level-3 fusion fibers run from 3 to 196, with one parent taking 196 of 702 classes. The tower is coherent rather than product-like. C128: Hanoi3, the sibling and the dense group have added entropy 3.408, 3.426 and 4.309 bits and effective shares 0.269, 0.167 and 0.116. The statistics do not single out the sibling and do not give a clean q correlation. The portrait count and concentration bound remain open.
 
 ## Atlas directions
 
@@ -111,6 +113,7 @@ exact composition defect. None of them moved L2, L5, or L6.
 | D10 | Populate the KNS spectral limit | L17 | partial | P0 |
 | D11 | Composition defect on extension families | L18 | partial | P0 |
 | D12 | Iota gauge orbit and cost replacement | L19 | partial | P0 |
+| D13 | Class-fusion coherence | L20 | partial | P0 |
 
 ## Direction evidence
 
@@ -126,6 +129,7 @@ exact composition defect. None of them moved L2, L5, or L6.
 * **D10 (partial).** C116 computes 36 levels, 30 connected. The six 1296 groups have the same representation distribution and different spectra. The KNS limit and the spectral type are not yet computed.
 * **D11 (partial).** C117 measures the exact class defect and the spectral curvature on the full tower. The tower is one dimensional. The next step is a two-parameter family of extensions where the shape operator can be computed from the defect directly.
 * **D12 (partial).** C119 varies 90 generating set and lift choices on two level-2 groups. The action iota varies from 0.443 to 0.903 and from 0.786 to 1.0. The outer iota is invariant at 0.25 and 0.2768. The cost and L2-Betti computations are the next step. C120: the fixed-set cost bound is the number of generators and does not match the atlas iota. The rank gradient is the next computation.
+* **D13 (partial).** C127 computes k(G_1)=3, k(G_2)=17, k(G_3)=702 and the level-3 fusion. The fibers run from 3 to 196 and one parent takes 196 of 702 classes. The added entropy is 1.987 bits at level 2 and 3.426 at level 3, with normalized rates 0.294 and 0.169. C128 compares Hanoi3, the sibling and the dense group: added entropy 3.408, 3.426, 4.309 bits, max/mean fiber 2.95, 4.75, 4.30, effective shares 0.269, 0.167, 0.116. The fusion does not separate the sibling, so the distortion and the coherence cocycle are the next targets. The level-4 class number, the max-fiber bound and the coherence cocycle are open.
 
 ## The decision tree
 
@@ -148,7 +152,7 @@ exact composition defect. None of them moved L2, L5, or L6.
    the general kernel class counts. The missing theorems are
    L2, L5 and L6.
 
-## What C107 to C122 changed
+## What C107 to C129 changed
 
 * C107, canonical section: generalized wreath products and the
   joint metric. It populates D7 but does not derive L11.
@@ -228,9 +232,59 @@ exact composition defect. None of them moved L2, L5, or L6.
   exact kernel class number is 3375, alpha(N)=0.5783 and
   floor 0.2628 positive; its alpha(G_3) is unknown, so this
   is a prediction.
+* C123, level-4 bounds: NrConjugacyClasses timed out at 300s.
+  The kernels are subgroups of S3^27 of index 2 and 512, with
+  ranks 26 and 18. The class-number bounds give sandwich
+  floors [0.0498,0.3084] for the dense group and
+  [-0.0314,0.5245] for the sibling. The dense floor is
+  positive from the rank; the sibling needs the exact class
+  count.
+* C124, index-2 class formula: for an index-2 subgroup of
+  S3^n with sign support k, k(H)=(3^k+3)3^{n-k}/2. GAP
+  checks on S3^3 give 27, 18, 15 for k=1,2,3. The dense
+  level-4 kernel is index 2 in S3^27, so k(N4) is in
+  [3.813e12,7.626e12], alpha in [0.6075,0.6221], and the
+  sandwich floor in [0.2793,0.2939]. The dense level-4
+  floor improves from 0.0498 to at least 0.2793. The
+  sibling index-512 kernel remains open.
+* C125, matroid class formula: for an index-2^m kernel of
+  S3^27, k(N)=sum_T 2^(|T|+m-2r(T)), where r(T) is the rank
+  of the sign vectors. For m=1 this recovers C124. For the
+  sibling m=9 the general-position matroid minimizes k(N),
+  so k(N4)>=1.49e10, alpha(N4)>=0.5559, and the level-4
+  sandwich floor is at least 0.2284. The concentrated
+  matroid gives the upper scale 3.813e12 and 0.3600 but is
+  not a proven upper bound. Both level-4 floors are now
+  positive without the exact class numbers.
+* C127, class-fusion entropy: exact class numbers k(G_1)=3,
+  k(G_2)=17, k(G_3)=702, alpha 0.6131, 0.4376, 0.3194. The
+  level-3 fusion has fibers 3 to 196, with one parent taking
+  196 of 702 classes. Added entropy 1.987 and 3.426 bits,
+  normalized rates 0.294 and 0.169. The tower is coherent
+  rather than product-like. This is the first measured term
+  of the infinite class-fusion bridge, not a proof of
+  subexponential conjugacy growth.
+* C128, fusion family: Hanoi3, the sibling and the dense
+  group have exact class numbers 14/427, 17/702 and 22/2530.
+  Added entropy 3.408, 3.426 and 4.309 bits. Max/mean fiber
+  2.95, 4.75 and 4.30. Effective shares 0.269, 0.167 and
+  0.116. The fusion does not single out the sibling and does
+  not give a clean q law. The bridge needs the distortion
+  and the coherence cocycle, not the fusion counts alone.
+* C129, axis separation: the sibling is extreme on q, gap
+  and g at levels 2, 3 and 4, with q3 0.3747, gap3 0.0256
+  and g3 1.112. It is in the middle on alpha3 0.3194 and
+  fusion share 0.167. The class axes are shared family
+  properties. The spectral and mixing axes carry the
+  candidate signal, so the infinite bridge must be built
+  on the distortion and mixing side.
 
 ## Immediate priorities
 
+* L20 and D13: the class-fusion bridge. Compute the level-4
+  fusion or a max-fiber bound, then the section-coherence
+  cocycle that would let the finite merging schemes pass to
+  the infinite group.
 * L6: build the cocycle endomorphism for the 648 sibling from
   the level-2 seed, or find an obstruction. This is the
   counterexample barrier.
@@ -240,7 +294,8 @@ exact composition defect. None of them moved L2, L5, or L6.
 * D4 follow-up: push the BFS to larger levels and to the
   torsion-free families. The finite lower bound weakens with
   level, so the infinite distortion is the remaining question.
-* D5: general kernel class counts.
+* D5: identify the exact sibling matroid for the level-4
+  kernel class number, and the infinite rank gradient.
 * D6: populate torsion-free self-similar groups. This is the
   known exponential distortion mechanism.
 * L11: derive the two-step tower feasibility. This is cheap

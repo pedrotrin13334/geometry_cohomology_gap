@@ -1,0 +1,22 @@
+LoadPackage("FR");;
+SetPrintFormattingStatus("*stdout*", false);;
+trans := [[1,2,2],[1,2,2]];;
+outs := [[3,1,2],[2,1,3]];;
+gs := List([1,2], i -> MealyElement(trans, outs, i));;
+g2 := List(gs, g -> ActivityPerm(g,2));;
+G2 := Group(g2);;
+g3 := List(gs, g -> ActivityPerm(g,3));;
+G3 := Group(g3);;
+Print("orders ", Size(G2), " ", Size(G3), "\n");
+pi := GroupHomomorphismByImagesNC(G3, G2, g3, g2);;
+cc2 := ConjugacyClasses(G2);;
+cc3 := ConjugacyClasses(G3);;
+Print("k ", Length(cc2), " ", Length(cc3), "\n");
+fusion := [];;
+for c in cc3 do
+  x := Image(pi, Representative(c));;
+  j := First([1..Length(cc2)], j -> x in cc2[j]);;
+  Add(fusion, j);
+od;
+Print("branch ", Collected(fusion), "\n");
+QUIT;

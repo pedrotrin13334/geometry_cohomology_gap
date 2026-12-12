@@ -120,6 +120,13 @@ STEPS = [
     "build_cost_bound.py",
     "build_kernel_rank.py",
     "build_sandwich_check.py",
+    "build_level4_bounds.py",
+    "build_index2_class.py",
+    "build_matroid_class.py",
+    "build_rank_gradient.py",
+    "build_class_fusion.py",
+    "build_fusion_family.py",
+    "build_axis_separation.py",
     "build_law_ledger.py",
     "build_atlas_registry.py",
 ]
