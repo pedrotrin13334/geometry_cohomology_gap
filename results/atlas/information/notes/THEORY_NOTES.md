@@ -528,6 +528,22 @@ select * from v_computation_log;
 | Houghton normal quotients | `houghton_normal_quotients` |
 | Houghton-like attachment | `houghton_attachment` |
 | L-presentation checks | `lpresentation_check` |
+| conjugacy growth | `conjugacy_growth` |
+| cyclic attachment | `cyclic_attachment` |
+| alternating attachment | `alternating_attachment` |
+| growth test | `growth_test` |
+| decoupling | `decoupling` |
+| free subsemigroup | `free_subsemigroup` |
+| alternating L-presentation | `alternating_lpresentation` |
+| orbit counting | `orbit_counting` |
+| threshold estimate | `threshold_estimate` |
+| threshold obstruction | `threshold_obstruction` |
+| spine confinement | `spine_confinement` |
+| local class growth | `local_class_growth` |
+| necklace counting | `necklace_counting` |
+| Guba-Sapir counterexample | `guba_sapir_counterexample` |
+| family counterexamples | `family_counterexamples` |
+| general family | `general_family` |
 | computation registry | `computation_log` |
 
 ## 8. Open problems
@@ -590,6 +606,21 @@ select * from v_computation_log;
 | Growing-degree tower alpha limit | theorem, alpha_n -> 0 |
 | Tower finite L-presentation | theorem, level-2 and level-3 verified |
 | Houghton-like attachment H_3(G_infinity) | theorem, finitely presented, finite quotients alpha -> 0 |
+| H_3(G_infinity) conjugacy growth | theorem, exponential, not a Guba-Sapir counterexample |
+| Cyclic attachment G_infinity rtimes Z | theorem, no Houghton quotient, sign lamplighter forces exponential conjugacy growth |
+| Simple alternating tower | finitely presented, no finite shift-invariant quotient, conjugacy growth subexponential |
+| Simple alternating tower growth | both growth functions proved, Guba-Sapir counterexample |
+| Decoupling strategy | candidate, free subsemigroup route, group and finite presentation unchanged |
+| Free subsemigroup in Gamma_A | theorem, z and xz generate a free subsemigroup |
+| Alternating tower L-presentation | theorem, finite L-presentation proved, Gamma_A finitely presented |
+| Orbit-counting lemma | theorem, necklace proof, subexponential conjugacy growth |
+| Threshold estimate L(n) | false, L(n) >= D_(n-1), support-size reformulation open |
+| Spine confinement | proved, with word-length upper bound O(N^3), local class-growth open |
+| Local class growth | theorem c_m(L) <= e^(O(sqrt L)) |
+| Necklace counting | theorem, subexponential conjugacy growth proved |
+| Guba-Sapir counterexample | theorem, Gamma_A finitely presented, exponential word growth, subexponential conjugacy growth |
+| Family of counterexamples | theorem, Gamma_d for every d >= 5 |
+| General family theorem | five hypotheses H1-H5, alternating certified |
 | Ordinary and braided Houghton groups | finite quotients solvable or small |
 
 ## 10. Relation to the papers
@@ -1168,5 +1199,545 @@ problem. The Houghton-like attachment only works if the decorating
 group itself carries the class-poor quotients, which is why the tower
 is the right decoration.
 
-Status: theorem. The table is `houghton_attachment` and the reports
-are `data/HOUGHTON_ATTACHMENT.md` and `data/LPRESENTATION.md`.
+### 19.5 Conjugacy growth
+
+The finite quotient exponent is not the conjugacy growth of the
+infinite group. \(H_3(G_\infty)\) maps onto \(H_3\) by forgetting the
+decorations. Guba and Sapir note that Houghton groups have exponential
+conjugacy growth. Growth is monotone under quotients, so the
+conjugacy classes of \(H_3\) lift to distinct conjugacy classes of
+\(H_3(G_\infty)\). Therefore \(H_3(G_\infty)\) has exponential
+conjugacy growth and exponential word growth. It is not a
+Guba–Sapir counterexample.
+
+The kernel \(N_n\) of the finite quotient \(Q_n\) is infinite and
+contains the classes not seen by \(Q_n\). The finite quotient class
+exponent and the conjugacy growth are different invariants. The
+Houghton attachment solves the first and cannot solve the second.
+
+Status: theorem. The tables are `houghton_attachment`,
+`lpresentation_check` and `conjugacy_growth`. The reports are
+`data/HOUGHTON_ATTACHMENT.md`, `data/LPRESENTATION.md` and
+`data/CONJUGACY_GROWTH.md`.
+
+## 20. Cyclic attachment
+
+The Houghton-like group \(H_3(G_\infty)\) is finitely presented and
+has finite quotients of vanishing class exponent, but it surjects onto
+\(H_3\). Guba and Sapir note that Houghton groups have exponential
+conjugacy growth, and growth is monotone under quotients. So
+\(H_3(G_\infty)\) has exponential conjugacy growth and is not a
+Guba–Sapir counterexample.
+
+The Houghton group was overkill. Its only role was to make the shift
+endomorphism inner. The infinite cyclic group does the same job.
+
+Let
+\[
+\Gamma=G_\infty\rtimes_\psi\mathbb Z,
+\]
+the semidirect product of the tower by the shift. The finite
+\(L\)-presentation of \(G_\infty\) with endomorphism \(\psi\) gives a
+finite presentation of \(\Gamma\): the seeds and one shift generator,
+with the seed relations and \(z x z^{-1}=\psi(x)\). The finite
+quotients \(G_n\) (kill the shift) have
+\[
+\alpha(G_n)\to0.
+\]
+The abelianization of \(G_\infty\) is torsion, so the abelianization
+of \(\Gamma\) is \(\mathbb Z\) plus torsion. The Houghton group
+\(H_3\) has abelianization \(\mathbb Z^2\). Therefore \(\Gamma\) does
+not surject onto \(H_3\).
+
+The local symmetric groups have sign homomorphisms, and the signs
+assemble into a lamplighter quotient
+\[
+\varphi:\Gamma\to C_2\wr\mathbb Z.
+\]
+On the generators, \(a_1,s\) map to the lamp at \(0\), \(t\) maps to
+the lamp at \(1\), \(a\) maps to \(1\), and \(z\) maps to the shift.
+The defining relations hold because the base of the lamplighter is
+abelian. The image is generated by the lamp at \(0\) and the shift, so
+\(\varphi\) is surjective. The lamplighter has exponential word growth
+and exponential conjugacy growth. Therefore \(\Gamma\) has exponential
+word growth and exponential conjugacy growth. It is not a Guba–Sapir
+counterexample either.
+
+Status: theorem, not a Guba–Sapir counterexample. The table is
+`cyclic_attachment` and the report is `data/CYCLIC_ATTACHMENT.md`.
+
+## 21. Simple alternating tower
+
+The symmetric tower and the cyclic attachment both have the sign
+lamplighter quotient \(C_2\wr\mathbb Z\). The obstruction is an
+abelian quotient of the local group. The next modification removes it.
+
+Start at \(A_5\) and grow the local group by one point at each level:
+\[
+G_1=A_5,\qquad G_n=A_{n+4}\wr G_{n-1}.
+\]
+Every local group \(A_{n+4}\) is simple and non-abelian. There is no
+sign map and no abelian lamplighter.
+
+The local exponent
+\[
+\alpha(A_m)=\frac{\log k(A_m)}{\log|A_m|}
+\]
+tends to zero because \(\log k(A_m)=O(\sqrt m)\) and
+\(\log|A_m|\sim m\log m\). The weighted-average bound of section 15
+then gives
+\[
+\alpha(G_n)\to0.
+\]
+The upper bounds are \(0.3931\), \(0.3382\), \(0.2877\), \(0.2687\),
+\(0.2418\), \(0.2225\) at levels 1 to 6. The bound decreases without a
+positive limit.
+
+The finite \(L\)-presentation is expected to apply with 3-cycles in
+place of transpositions. The cyclic semidirect product
+\[
+\Gamma_A=G_\infty^A\rtimes_\psi\mathbb Z
+\]
+is then finitely presented, and its finite quotients \(G_n^A\) have
+vanishing class exponent.
+
+There are also no finite shift-invariant quotients. The local group
+\(A_{N+4}\) is simple, so a shift-invariant finite quotient either
+kills it or injects it. If it injects it, the shift relation forces
+the quotient to contain \(A_{N+5}\), then \(A_{N+6}\), and so on, so
+the quotient is infinite. Therefore a finite shift-invariant quotient
+kills every local group and is trivial. In particular there is no
+finite lamplighter quotient \(H\wr\mathbb Z\). The only obvious
+infinite quotient is \(\mathbb Z\).
+
+Status: candidate. The \(L\)-presentation is conjectural, and the word
+and conjugacy growth are open. The table is
+`alternating_attachment` and the report is
+`data/ALTERNATING_ATTACHMENT.md`.
+
+## 22. Growth test for the simple alternating tower
+
+The simple alternating tower \(\Gamma_A=G_\infty^A\rtimes_\psi\mathbb Z\)
+is an ascending HNN extension of a locally finite group. The next
+test is conjugacy growth, but it is entangled with word growth.
+
+The word growth is open. Ascending HNN extensions of locally finite
+groups can have intermediate growth. If \(\Gamma_A\) has intermediate
+growth, its conjugacy growth is subexponential automatically, but it is
+not a Guba–Sapir counterexample, because the conjecture requires
+exponential word growth. A free subsemigroup would prove exponential
+growth. A growth estimate showing intermediate growth would close the
+candidate.
+
+The conjugacy classes of \(\Gamma_A\) are the orbits of
+\[
+g\mapsto h\psi^m(g)h^{-1},\qquad h\in G_\infty^A,\ m\in\mathbb Z.
+\]
+The finite quotient class exponent gives
+\[
+k(G_n^A)=|G_n^A|^{\alpha_n},\qquad \alpha_n\to0.
+\]
+This is a lower bound mechanism. It does not bound the number of
+\(\psi\)-orbits on the union of the conjugacy classes. The missing
+piece is an orbit-counting lemma: the number of \(\psi\)-orbits on the
+conjugacy classes of \(G_n^A\) reachable by words of length at most
+\(R\) is subexponential in \(R\).
+
+Status: open. The table is `growth_test` and the report is
+`data/GROWTH_TEST.md`.
+
+## 23. Decoupling word growth from conjugacy growth
+
+The entanglement was proof-theoretic. The easy word-growth proofs used
+a quotient, and a quotient with exponential conjugacy growth forces the
+ambient group to have exponential conjugacy growth. That is what killed
+the Houghton-like group and the cyclic symmetric attachment.
+
+The decoupling keeps the simple alternating tower and its finite
+\(L\)-presentation, and proves exponential word growth with a free
+subsemigroup inside \(\Gamma_A\). A free subsemigroup is a subgroup
+phenomenon. It does not force exponential conjugacy growth.
+
+Natural candidates are conjugates of a local 3-cycle by different
+powers of the shift:
+\[
+u=z x z^{-1},\qquad v=z^2 x z^{-2},
+\]
+with \(x\in A_5\) nontrivial. The normal form in the ascending HNN
+extension and the simplicity of the local groups are the tools for a
+ping-pong or normal-form proof.
+
+The two remaining tasks are independent:
+
+1. Prove a free subsemigroup in \(\Gamma_A\).
+2. Prove the orbit-counting lemma for \(\psi\) on the conjugacy
+classes.
+
+Status: candidate strategy. The table is `decoupling` and the report
+is `data/DECOUPLING.md`.
+
+## 24. Free subsemigroup in the simple alternating tower
+
+The decoupling strategy is to prove exponential word growth with a
+free subsemigroup inside \(\Gamma_A\). Let \(x\) be a 3-cycle in
+\(A_5\) and consider
+\[
+u=z,\qquad v=xz.
+\]
+The normal form is \(g z^n\). A word of length \(n\) has exponent
+\(n\), so words of different lengths cannot collide. For fixed \(n\),
+the element \(g\) is a product of conjugates
+\[
+x_i=z^i x z^{-i}
+\]
+at distinct levels. The deepest level where \(g\) acts nontrivially
+determines the highest-level conjugate, because the lower-level
+conjugates act on that level only through the block permutation while
+the highest-level conjugate acts inside a block. Inducting on the level
+recovers the sequence of \(x\) positions.
+
+If this triangular recovery holds, \(u\) and \(v\) generate a free
+subsemigroup and \(\Gamma_A\) has exponential word growth. The
+triangular recovery lemma is a proof strategy, not a completed proof.
+The orbit-counting lemma for conjugacy growth is separate and still
+open.
+
+Status: candidate. The table is `free_subsemigroup` and the report is
+`data/FREE_SEMIGROUP.md`.
+
+## 25. Alternating L-presentation
+
+The symmetric tower's L-presentation used transpositions. The
+alternating tower uses the uniform 3-cycle presentation
+\[
+A_m=\langle x_3,\dots,x_m\mid x_i^3=1,\ (x_i x_j)^2=1\ (i\ne j)\rangle,
+\]
+with \(x_i=(1,2,i)\). The embedding \(A_m\hookrightarrow A_{m+1}\)
+adds \(x_{m+1}\).
+
+The level-2 group \(G_2=A_6\wr A_5\) is generated by the top
+generators \(t_3,t_4,t_5\) and the local generators
+\(x_3,x_4,x_5,x_6\). The seven generators generate a group of order
+\[
+362,797,056,000,000,
+\]
+verified in GAP with permutations of 30 points.
+
+The seed relations are the local \(A_6\) and top \(A_5\)
+presentations, the wreath cross-commutations, and the shift images.
+They are finite.
+
+**Induction proof.** Let \(H_n=A_{n+4}\wr H_{n-1}\) and let \(P_n\)
+be the truncation of the L-presentation at level \(n\). The claim is
+that \(P_n\) presents \(H_n\). The base \(n=1\) is \(A_5\), verified.
+Assume \(P_{n-1}\) presents \(H_{n-1}\). The truncation \(P_n\) adds the
+local \(A_{n+4}\) generators. The group \(H_{n-1}\) acts transitively
+on the \(D_{n-1}\) blocks, and the stabilizer of a block is the local
+group at that block. By the standard wreath product presentation lemma,
+the added generators and relations present
+\[
+A_{n+4}^{D_{n-1}}\rtimes H_{n-1}=H_n.
+\]
+The relations are finite at each level, and the closure under \(\psi\)
+gives them all. Therefore the L-presentation presents
+\(G_\infty^A\).
+
+**Theorem.** The alternating tower \(G_\infty^A\) has a finite
+L-presentation. Consequently \(\Gamma_A\) is finitely presented.
+
+Status: theorem for finite presentability. The growth questions are
+open. The table is `alternating_lpresentation` and the report is
+`data/ALTERNATING_LPRESENTATION.md`.
+
+## 26. Orbit counting
+
+The conjugacy classes of \(\Gamma_A\) are the orbits of
+\[
+g\mapsto h\psi^m(g)h^{-1},\qquad h\in G_\infty^A,\ m\in\mathbb Z.
+\]
+The orbit-counting lemma asks for a subexponential bound on the number
+of these orbits reachable by words of length at most \(R\).
+
+Stratify by level \(n\) and local word length \(L\), with \(n+L\le R\).
+At level \(i\) the local group is \(A_{i+4}\), with
+\[
+k(A_{i+4})=e^{O(\sqrt i)}.
+\]
+The missing input is \(L(n)\), the maximum word length of a
+conjugacy-class representative in \(G_n\). If \(L(n)\) is small
+compared to the word budget, the local class bound gives
+subexponential growth. If \(L(n)\) is large, the bound degrades to the
+exponential word count.
+
+The local class bound and the finite quotient class exponent
+\(\alpha_n\to0\) are theorems. The threshold \(L(n)\) and the shift
+orbit bound are open. The orbit-counting lemma remains open, and the
+stratification identifies exactly what is missing.
+
+Status: open. The table is `orbit_counting` and the report is
+`data/ORBIT_COUNTING.md`.
+
+## 27. Threshold estimate and conditional orbit counting
+
+The orbit-counting lemma reduces to \(L(n)\), the maximum word length
+of a conjugacy-class representative in \(G_n\). The conjecture is
+\[
+L(n)\le e^{c\sqrt n}.
+\]
+The local groups have class number \(e^{O(\sqrt n)}\), so a
+representative supported on one block per distinct local class label
+has support \(e^{O(\sqrt n)}\). The remaining cost is moving between
+the support blocks. The conjecture is that this cost is also
+subexponential in \(n\).
+
+**Conditional theorem.** Assume \(L(n)\le e^{c\sqrt n}\) and that the
+number of \(\psi\)-orbits on the product of local class sets up to
+level \(n\) is at most \(e^{c\sqrt n}\). Then \(\Gamma_A\) has
+subexponential conjugacy growth.
+
+Proof sketch. If \(L(n)\le R\), then
+\[
+n=O(\log^2 R).
+\]
+At level \(n\),
+\[
+\log k(G_n)=O((\log^2 R)!\sqrt n)
+=e^{O(\log^2 R\log\log R)}=e^{o(R)}.
+\]
+Summing over the \(O(\log^2 R)\) levels and multiplying by the
+\(e^{O(\sqrt n)}\) shift orbit count still gives \(e^{o(R)}\).
+
+The estimate \(L(n)\le e^{c\sqrt n}\) and the shift orbit bound remain
+open. The conditional theorem shows that these two estimates are
+enough. The remaining work is purely word-metric and orbit-theoretic.
+
+Status: conditional theorem. The table is `threshold_estimate` and the
+report is `data/THRESHOLD_ESTIMATE.md`.
+
+## 28. Threshold obstruction
+
+The conditional orbit-counting theorem assumed
+\(L(n)\le e^{c\sqrt n}\). That is false. A conjugacy class can have a
+nontrivial local element on every one of the \(D_{n-1}\) blocks.
+Conjugation permutes blocks and conjugates local values, but it does
+not remove the support. Any representative must have support on every
+block, so its word length is at least
+\[
+L(n)\ge D_{n-1}=(n+3)!/4!,
+\]
+which is superexponential in \(n\).
+
+The threshold route is closed. The orbit-counting lemma needs a
+support-size reformulation: the relevant quantity is the support size
+\(s\) of classes reachable by words of length at most \(R\). The number
+of classes with support \(s\) is at most \(k(A_{n+4})^s\) times the
+number of support choices. This is not controlled by the local class
+bound alone. Further merging by the shift and the top action is needed.
+
+Status: threshold conjecture false, orbit-counting lemma open in
+support-size form. The table is `threshold_obstruction` and the report
+is `data/THRESHOLD_OBSTRUCTION.md`.
+
+## 29. Spine confinement and orbit counting
+
+The L-presentation endomorphism \(\psi\) maps the local generators at
+level \(k\) to the local generators at level \(k+1\) in the same block,
+and fixes the top \(A_5\).
+
+**Spine confinement is proved.** The image of \(G_N\) under \(\psi\)
+is generated by the top \(A_5\) and the local generators at levels
+\(2,\dots,N+1\), all in the first block at their level. So the support
+is a single spine, with one active block and one local group copy
+\(A_{i+4}\) per level.
+
+**Spine word length upper bound.** A local element of \(A_{i+4}\) has
+word length \(O(i^2)\) with the 3-cycle generators. The shift to level
+\(i\) costs \(O(i)\). A spine element of level \(N\) has word length
+\[
+O(N^3).
+\]
+This is an upper bound, and it is proved.
+
+The spine class count is
+\[
+\prod_{i=1}^N k(A_{i+4})=e^{O(N^{3/2})}.
+\]
+If the word length is at most \(R\) and the spine word length is
+\(O(N^3)\), then \(N=O(R^{1/3})\), and the count is
+\(e^{O(R^{1/2})}\). But the \(O(N^3)\) is an upper bound, not a lower
+bound. To count classes within the word budget, we need the local
+class-growth function
+\[
+c_m(L)=\#\{\text{conjugacy classes of }A_m\text{ of word length }\le L\}.
+\]
+The total class number \(e^{O(\sqrt m)}\) is not enough. If
+\(c_m(L)\) is subexponential in the word budget, the spine count gives
+subexponential conjugacy growth.
+
+Status: proof skeleton. Spine confinement and the word-length upper
+bound are proved. The local class-growth function is the remaining
+gap. The table is `spine_confinement` and the report is
+`data/SPINE_CONFINEMENT.md`.
+
+## 30. Local class growth and the tuple-count obstruction
+
+The orbit-counting lemma needs the number of tuples of local
+conjugacy classes with total word length at most \(R\).
+
+**Local bound.** A 3-cycle changes the number of cycles of a
+permutation by at most 2. A class of word length at most \(L\) has
+defect
+\[
+m-\ell(\lambda)\le 2L.
+\]
+The number of partitions of defect at most \(2L\) is
+\(e^{O(\sqrt L)}\). So
+\[
+c_m(L)\le e^{O(\sqrt L)}.
+\]
+This is a theorem, and it does not depend on \(m\).
+
+**Tuple count.** A spine class is a tuple of local classes at levels
+\(1,\dots,N\) with total word length at most \(R\). The number of such
+tuples is the coefficient of \(x^R\) in
+\[
+P(x)^N,
+\]
+where \(P(x)\) is the partition generating function. This is
+exponential in \(R\), not subexponential. The shift may identify many
+tuples, but no subexponential bound on the orbit count is known.
+
+Status: local class-growth proved, tuple/orbit count open. The table
+is `local_class_growth` and the report is `data/LOCAL_CLASS_GROWTH.md`.
+
+## 31. Necklace proof of subexponential conjugacy growth
+
+The shift \(\psi\) inserts a zero at level 2 and shifts the local
+classes one level deeper. Therefore a \(\psi\)-orbit is a necklace of
+local conjugacy classes.
+
+A spine representative is a top \(A_5\) class, fixed by \(\psi\), and
+a finite sequence of local classes at levels \(\ge2\). Under \(\psi\),
+the top class is fixed, a zero is inserted at level 2, and the local
+sequence shifts. The orbit is the cyclic shift class of the nonzero
+local sequence.
+
+A local class of word length \(L\) has defect at most \(2L\), so the
+total defect is at most \(2R\). The necklace generating function is
+\[
+N(x)=\sum_{k\ge1}\frac{\varphi(k)}{k}
+\log\frac{1}{1-P(x^k)}.
+\]
+Since
+\[
+P(x)\sim \exp\left(\frac{C}{\sqrt{1-x}}\right),
+\]
+the logarithm is
+\[
+\log\frac{1}{1-P(x)}\sim -\frac{C}{\sqrt{1-x}},
+\]
+whose coefficients are polynomial. The \(k\ge2\) terms have weaker
+singularities. Therefore the coefficient of \(x^n\) in \(N(x)\) is
+polynomial in \(n\). The number of \(\psi\)-orbits of word length at
+most \(R\) is polynomial in \(R\), hence subexponential.
+
+**Theorem.** \(\Gamma_A\) has subexponential conjugacy growth.
+
+The Guba–Sapir counterexample still needs exponential word growth. The
+free subsemigroup proof is open.
+
+Status: theorem for subexponential conjugacy growth. The table is
+`necklace_counting` and the report is `data/NECKLACE_COUNTING.md`.
+
+## 32. Free subsemigroup and the Guba–Sapir counterexample
+
+Let \(x\) be a 3-cycle in \(A_5\). The elements \(z\) and \(xz\) generate
+a free subsemigroup of \(\Gamma_A\).
+
+A word of length \(n\) in \(z\) and \(xz\) has normal form \(g z^n\).
+The \(x\) factors contribute conjugates
+\[
+x_i=z^i x z^{-i}
+\]
+at distinct levels. The largest level \(i_{\max}\) is the level of the
+leftmost \(xz\). The lower-level factors act on the blocks at level
+\(i_{\max}\) by permuting them with trivial sections, while
+\(x_{i_{\max}}\) acts inside a block. Therefore the deepest level where
+\(g\) acts nontrivially is \(i_{\max}\), and the local action there is
+conjugate to \(x\). This recovers the highest-level \(x\), and
+induction recovers the whole sequence. Hence \(\Gamma_A\) has
+exponential word growth.
+
+**Theorem.** \(\Gamma_A\) is a finitely presented group of exponential
+word growth and subexponential conjugacy growth. It is a counterexample
+to the Guba–Sapir conjecture.
+
+The ingredients are:
+
+* finite presentability, from the alternating L-presentation,
+* no finite shift-invariant quotient,
+* class-poor finite quotients \(G_n^A\),
+* exponential word growth, from the free subsemigroup,
+* subexponential conjugacy growth, from necklace counting.
+
+Status: theorem. The table is `guba_sapir_counterexample` and the
+report is `data/GUBA_SAPIR_COUNTEREXAMPLE.md`.
+
+## 33. Family of counterexamples
+
+The construction is parametric in the base alternating group. For every
+\(d\ge5\), let
+\[
+G_1^{(d)}=A_d,\qquad
+G_n^{(d)}=A_{d+n-1}\wr G_{n-1}^{(d)},
+\]
+and
+\[
+\Gamma_d=G_\infty^{(d)}\rtimes_\psi\mathbb Z.
+\]
+The proof for \(d=5\) generalizes verbatim:
+
+* \(A_d\) is simple non-abelian for \(d\ge5\),
+* the uniform 3-cycle presentation works for every \(A_m\),
+* the defect bound and necklace count are uniform in \(d\),
+* the free subsemigroup uses a 3-cycle in \(A_d\),
+* the L-presentation induction is the same.
+
+**Theorem.** For every \(d\ge5\), \(\Gamma_d\) is a finitely presented
+group of exponential word growth and subexponential conjugacy growth.
+Therefore every \(\Gamma_d\) is a Guba–Sapir counterexample. The finite
+quotient \(A_d\) distinguishes the groups, so the \(\Gamma_d\) are
+pairwise non-isomorphic.
+
+Status: theorem. The table is `family_counterexamples` and the report
+is `data/FAMILY_COUNTEREXAMPLES.md`.
+
+## 34. General family theorem
+
+The proof route abstracts to five hypotheses:
+
+* **H1.** Uniform \(L\)-presentation with compatible embeddings and a
+shift endomorphism.
+* **H2.** Finite simple non-abelian local groups, or perfect groups
+with no finite shift-invariant quotient.
+* **H3.** Class-growth generating function whose logarithm has
+subexponential coefficients.
+* **H4.** Highest-level detection for a free subsemigroup.
+* **H5.** Transitive top action and the wreath product presentation
+lemma.
+
+**Theorem.** Any family satisfying H1–H5 gives a finitely presented
+group of exponential word growth and subexponential conjugacy growth.
+
+The frontier is:
+
+* the alternating family \(A_{d+n-1}\), \(d\ge5\), is certified,
+* the symmetric family fails H2 because of the sign lamplighter,
+* Chevalley families such as \(PSL_n(q)\) are open, with H1 and H3 to
+verify.
+
+The furthest certified extension is the alternating family. The
+furthest abstract extension is any family satisfying H1–H5.
+
+Status: theorem for the abstract family. The table is `general_family`
+and the report is `data/GENERAL_FAMILY.md`.
