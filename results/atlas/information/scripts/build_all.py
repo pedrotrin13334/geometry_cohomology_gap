@@ -95,6 +95,16 @@ STEPS = [
     "build_information_laws.py",
     "build_information_search.py",
     "build_infinite_constructions.py",
+    "build_reverse_atlas.py",
+    "build_universal_construction.py",
+    "build_mixture_construction.py",
+    "build_manifold_topology.py",
+    "build_local_fisher_curvature.py",
+    "build_shape_operator.py",
+    "build_presentation_group.py",
+    "build_wreath_template.py",
+    "build_clean_test.py",
+    "build_q_distortion.py",
     "build_atlas_registry.py",
 ]
 

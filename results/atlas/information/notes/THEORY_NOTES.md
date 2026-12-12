@@ -2898,3 +2898,657 @@ Status: tier 9 and the infinite-construction table are recorded.
 Unknown presentation entries are marked. The next feed is any new
 infinite construction with a finite presentation and a known
 finite-level profile.
+
+## 60. Reverse maps from the manifold to groups
+
+The forward map \(G\mapsto(\alpha,\iota,q)\) is many-to-one. Three
+inverse layers were built on the 88 families with complete three-axis
+profiles.
+
+The metric is the Gaussian Fisher metric \(\Sigma^{-1}\), estimated
+from the family mean profiles. The mean is \((0.719,0.226,0.271)\),
+the covariance condition number is 6.96.
+
+The tier centroids are:
+
+| tier | label | families | alpha | iota | q | radius |
+|---|---|---|---|---|---|---|
+| 1 | binary automata | 65 | 0.777 | 0.201 | 0.282 | 4.013 |
+| 2 | generalized Grigorchuk | 13 | 0.657 | 0.320 | 0.285 | 1.575 |
+| 3 | alternating wreath towers | 3 | 0.260 | 0.170 | 0.043 | 1.048 |
+| 4 | growing rank | 1 | 0.195 | 0.258 | 0.124 | 0.000 |
+| 5 | branch groups | 5 | 0.560 | 0.380 | 0.299 | 2.081 |
+| 6 | fiber tower | 1 | 0.390 | 0.038 | 0.141 | 0.000 |
+
+The leave-one-out nearest-centroid accuracy is 52/88 (59.1%). Tier 1
+recovers 42/65, tier 2 8/13. Tier 5 is absorbed by tier 2 (0/5). Tier
+4 and tier 6 are absorbed by tier 3. The three axes do not separate
+branch groups from generalized Grigorchuk groups.
+
+The structural regressions are
+\[
+\log_2|G|\approx 62.93-65.99\alpha-35.34\iota-0.06q,\quad R^2=0.618,
+\]
+\[
+\log_2 k\approx 13.72-12.37\alpha-3.09\iota+0.57q,\quad R^2=0.591.
+\]
+The negative alpha coefficient is the alpha-order law in reverse.
+
+The grid has 74 occupied cells out of 1000, with mean fibre
+multiplicity 3.22 families per occupied cell and a largest fibre of 21
+families. The canonical representative is the smallest-order group in
+the cell. It is a section choice, not a canonical inverse.
+
+Demo queries:
+
+* \((0.20,0.26,0.12)\to\) growing_rank_A5, distance 0.005.
+* \((0.80,0.20,0.28)\to\) an automaton, distance 0.199.
+* \((0.56,0.38,0.30)\to\) grig_122, distance 0.742, not a branch group.
+* \((0.20,0.15,0.05)\to\) A6_tower, distance 0.450.
+
+Status: the inverse is a correspondence, not a function. The
+channel-rich point is recovered almost exactly. The branch region
+overlaps the Grigorchuk region, so the branch property is not encoded
+in the three axes alone. The structural regressions are coarse. A true
+inverse would need a classification of the fibres. The tables are
+`reverse_atlas_families`, `reverse_atlas_tiers`, `reverse_atlas_grid`,
+and `reverse_atlas_queries`. The report is `data/REVERSE_ATLAS.md`.
+
+## 61. A universal extension construction and its fitted inverse
+
+The construction is the blueprint behind the sandwich. An object
+\(U(n,x,y)\) is an extension
+\[
+1\to N\to G\to Q\to1
+\]
+with \(n=\log_2|G|\), \(x=\log_2 k(N)\), \(y=\log_2|A|\) for
+\(A=\operatorname{Im}(G\to\operatorname{Aut}(N))\), and the
+maximal-merging section \(k(G)=k(N)/|A|\). The axes are
+\[
+\alpha=(x-y)/n,\qquad \iota=y/n.
+\]
+The inverse fits \(n\) from \((\alpha,\iota,q)\), then sets
+\[
+y=\iota n,\qquad x=\min((\alpha+\iota)n,n).
+\]
+The cap is the feasibility condition \(k(N)\le|N|\le|G|\). When the
+raw value exceeds \(n\), the kernel is abelian and the target class
+count lies above the orbit bound, which the sandwich still allows.
+
+The primary fit is a log-quadratic response surface for
+\(\log_2 n\):
+\[
+\begin{aligned}
+\log_2 n={}&9.202-15.975\alpha-3.748\iota+0.957q
++6.323\alpha^2+1.726\iota^2\\
+&-13.175q^2+7.085\alpha\iota+9.476\alpha q-2.307\iota q.
+\end{aligned}
+\]
+The fit has \(R^2=0.881\) on \(n\), \(R^2=0.956\) on \(\log_2 n\),
+leave-one-out RMSE 6.708 and MAE 1.807 bits. The direct linear,
+quadratic and log-linear fits are in the table for comparison.
+
+Per-tier leave-one-out MAE is 0.417 for tier 1, 0.372 for tier 2,
+15.612 for tier 3, 51.624 for tier 4, 2.765 for tier 5 and 14.749 for
+tier 6. The model is accurate for the large tiers and poor for the
+small and long ones. Tier 4 is the growing-rank family, whose order
+grows without bound with the level, so a family-mean response surface
+cannot capture it.
+
+Demo inverses:
+
+* channel-rich \((0.20,0.26,0.12)\): \(n=59.85\), \(x=27.11\),
+  \(y=15.44\), \(\log_2 k(G)=11.67\), nearest growing_rank_A5.
+* alpha-rich \((0.80,0.20,0.28)\): \(n=4.44\), \(x=4.44\),
+  \(y=0.89\), nearest an automaton.
+* branch \((0.56,0.38,0.30)\): \(n=8.01\), \(x=7.53\), \(y=3.04\),
+  nearest gs3.
+* low-volume \((0.20,0.15,0.05)\): \(n=65.87\), \(x=23.06\),
+  \(y=9.88\), nearest A6_tower.
+* high-alpha \((0.90,0.05,0.60)\): \(n=1.95\), positive, nearest an
+  automaton.
+* infeasible cap \((0.95,0.15,0.30)\): \(x_{\text{raw}}=4.15>n=3.78\),
+  so the cap triggers.
+
+Status: the blueprint is a structural interpolation and extrapolation
+template, not an existence theorem. The log model keeps the predicted
+order positive, but the errors are large for the long and small tiers.
+The \(q\) axis is an input, not predicted by the construction. The
+tables are `universal_construction` and `universal_inverse_demos`.
+
+## 62. The mixture diagnostic
+
+A single response surface is not general enough because the atlas has
+several regimes. The first attempt was a Gaussian mixture over the 88
+family profiles. The number of components was selected by
+leave-one-out error over \(K=2,\dots,6\) and diagonal or tied
+covariance, not by BIC. BIC overfits this small, unbalanced sample.
+
+The selected model is three diagonal components. The components are:
+
+| comp | weight | alpha | iota | q | tiers |
+|---|---|---|---|---|---|
+| 0 | 0.461 | 0.659 | 0.352 | 0.283 | automata 26, Grigorchuk 11, branch 4 |
+| 1 | 0.425 | 0.710 | 0.150 | 0.246 | automata 29, alternating 3, Grigorchuk 2, fiber 1, growing rank 1, branch 1 |
+| 2 | 0.113 | 0.994 | 0.000 | 0.321 | automata 10 |
+
+The component means are broad and they mix tiers. The anchors,
+chosen as the families closest to the component means, are
+\(a3\_51cf03e065\), \(a3\_133b74f455\) and \(a3\_09103e5838\), all
+automata. The anchor assignment is therefore not a meaningful
+constructive mixture. The components do not separate the branch and
+Grigorchuk families, and they do not isolate the growing-rank family.
+
+The mixture's local experts have leave-one-out MAE 1.951 and RMSE
+7.628, slightly worse than the single blueprint's MAE 1.807 and RMSE
+6.708. The structural inverse therefore continues to use the single
+blueprint for the order and class coordinates. The mixture is used
+only as a gating diagnostic.
+
+Status: the data-driven mixture is a diagnostic, not the general
+construction. It shows that the atlas does not decompose into clean
+constructive regimes at the current resolution. A genuinely general
+construction needs explicit components with exact axes, not more
+Gaussian components. The Frobenius-times-cyclic component is the first
+validated piece. The wreath-product component is the next piece, but
+its exact class count and action image need a separate validation,
+especially because the campaign's alternating tower groups are not the
+full wreath products. The tables are `mixture_components`,
+`mixture_family_responsibilities`, `mixture_inverse_demos` and
+`mixture_grid`. The registry status is diagnostic.
+
+## 63. Persistent homology of the family profiles
+
+The 88 family mean profiles were whitened with the Gaussian Fisher
+metric, so the alpha complex of the whitened points is the alpha
+complex in the Mahalanobis metric. The filtration value of a simplex
+is its miniball radius, not its circumradius. The circumradius version
+produced near-degenerate tetrahedra with radii up to \(3.2\times10^7\)
+and a spurious H1 integral of \(3.8\times10^8\). The miniball version
+has a full complex with \(H_1=H_2=0\) and a meaningful scale.
+
+The Delaunay complex has 575 edges, 957 triangles and 469 tetrahedra.
+The Betti curves are:
+
+* \(H_0\) falls from 80 to 1 as \(\alpha\) grows.
+* \(H_1\) is zero at small scales, rises to a maximum of 8 at
+  \(\alpha=0.454\), and returns to zero at the full complex. It is
+  positive roughly between 0.21 and 0.55, with a gap.
+* \(H_2\) is zero except for isolated short-lived bars of 1 at a few
+  scales.
+* At \(\alpha=3.19\), the full complex has \(H_1=H_2=0\).
+
+The bootstrap used 30 runs with Gaussian noise \(\sigma=0.05\) in the
+whitened coordinates. The maximum \(H_1\) is \(7.83\pm1.39\), range 6
+to 11, and \(H_1>0\) in every run. The original 8 is inside the
+distribution. The \(H_1\) integral is 2.861 original versus
+\(2.028\pm0.175\) bootstrap. The loops are stable to noise and more
+persistent in the original than under perturbation.
+
+The loops live at the scale of the family separations,
+\(\alpha\in[0.2,0.55]\). They are the quantitative version of the empty
+regions in the reverse atlas. \(H_2\) is absent, so the data is
+loop-like, not cavity-like. The loops are stable in the current
+88-family sample, but more families could fill them. The noise
+bootstrap does not test new samples, so the holes are missing-regime
+candidates, not proved gaps.
+
+Status: the topology is computed with a correct miniball filtration.
+The next step is to extract cycle representatives and identify the
+families that bound each loop, then match them to the empty regions of
+the reverse atlas. The tables are `manifold_topology_summary`,
+`manifold_topology_betti` and `manifold_topology_bootstrap`. The report
+is `data/MANIFOLD_TOPOLOGY.md`.
+
+## 64. Local Fisher metric and curvature
+
+The global Gaussian Fisher metric is constant across the three-axis
+space, so its curvature is zero. A point-dependent metric is
+\[
+g(P)=\Sigma_h(P)^{-1},
+\]
+where \(\Sigma_h(P)\) is the \(k\)-nearest-neighbour Gaussian kernel
+covariance, with \(k=15\) and bandwidth equal to the 15th distance.
+The manifold is whitened by the global covariance, and the metric is
+evaluated on a \(16^3\) grid, smoothed with Gaussian \(\sigma=0.8\)
+and differentiated by finite differences. The curvature code was
+validated on stereographic \(S^3\): scalar curvature 5.962 and
+\(K_{12}=0.994\).
+
+Of the 4096 grid points, 2744 are valid (67%). The median local
+condition number is 10.6 and the maximum 254. The scalar curvature has
+mean \(-0.454\), median \(-0.154\), range \(-11.33\) to \(3.15\), and
+is positive at 40.6% of the valid points. The sectional curvatures
+are slightly negative on average: \(K_{12}\) (alpha-iota) \(-0.124\),
+\(K_{13}\) (alpha-\(q\)) \(-0.039\), \(K_{23}\) (iota-\(q\))
+\(-0.040\). The positive fractions are 41.6%, 47.8% and 38.8%.
+
+By nearest tier:
+
+| tier | valid points | mean scalar | positive fraction |
+|---|---|---|---|
+| binary automata | 1503 | -0.473 | 0.405 |
+| branch groups | 661 | -0.250 | 0.492 |
+| alternating towers | 340 | -0.440 | 0.321 |
+| fiber tower | 128 | -0.343 | 0.336 |
+| generalized Grigorchuk | 39 | +0.125 | 0.718 |
+| growing rank | 73 | -2.486 | 0.027 |
+
+The manifold is mostly negatively curved, with a strongly saddle-like
+channel-rich/growing-rank pocket and a small positively curved
+Grigorchuk pocket. The branch region is nearly balanced. The automata
+and towers are mildly negative.
+
+The bootstrap used 20 runs with Gaussian noise \(\sigma=0.05\). Mean
+sign agreement with the original is 0.902, 83.9% of the valid points
+have sign agreement at least 0.8, and the median bootstrap standard
+deviation of the scalar is 0.205. The sign map is reliable at most
+points, but the magnitudes are noisy.
+
+Status: the local metric and curvature are computed and validated. The
+global metric is flat; the local metric has genuine curvature. The
+curvature separates the channel-rich region (negative) from the
+Grigorchuk region (positive), with the branch and automata regions near
+zero or mildly negative. The next step is the shape operator in the
+full feature space, which needs the embedding and the normal bundle.
+The tables are `local_fisher_metric`, `local_fisher_curvature` and
+`local_fisher_summary`. The report is
+`data/LOCAL_FISHER_CURVATURE.md`.
+
+## 65. Shape operator in the full information space
+
+The local Fisher metric of Section 64 is intrinsic. The shape operator
+asks how the three-axis manifold bends in the larger information
+space. The ambient space is
+\[
+(\alpha,\iota,q,H_c,D,m_2,H_g,K),
+\]
+the three axes plus class entropy, expected defect, second moment,
+Gibbs entropy and Kubo-Mori bits. Of the 88 families, 78 have all
+eight features. They are 65 binary automata and 13 generalized
+Grigorchuk families, so the embedding describes the automata region of
+the atlas, not all nine tiers.
+
+The five extra coordinates are fitted as quadratic functions of the
+three axes. The quadratic \(R^2\) is 0.870 for \(H_c\), 0.956 for
+\(D\), 0.731 for \(m_2\), 0.392 for \(H_g\) and 0.320 for \(K\). The
+fit residual is 0.55 standard deviations on average and 1.23 at the
+worst family. The ambient metric is the regularized inverse
+correlation matrix of the eight standardized features, with ridge
+\(0.01\). Its condition number is 98.45. The tangent space is spanned
+by the three derivatives of the embedding, and the normal space is
+its orthogonal complement in this metric.
+
+On a \(24^3\) grid inside the convex hull, 1468 points are valid. The
+second fundamental form has
+\[
+|II|^2=1.295\ (1.067),\qquad |H|^2=0.137\ (0.120),
+\]
+with medians in parentheses. The trace part \(3|H|^2\) is 0.411 and
+the trace-free part \(|II|^2-3|H|^2\) is 0.884. The Gauss scalar
+\(R=9|H|^2-|II|^2\) has mean \(-0.064\), range \(-1.202\) to
+\(0.709\), and is positive at 52% of the points. The induced scalar
+curvature has mean \(-0.063\).
+
+The mean-direction principal curvatures are 0.034, 0.234 and 0.783.
+The smallest is positive at 77% of the points. The middle and largest
+are positive at every point. All three are positive at 77% of the
+points. The manifold bends toward the mean normal along two principal
+directions and is nearly flat along the third.
+
+The Gauss equation is the consistency check. The absolute error
+between the induced scalar curvature and \(9|H|^2-|II|^2\) is 0.010
+on average and 0.083 at the worst point. This validates the second
+fundamental form, the normal bundle and the sign convention.
+
+Two sensitivity checks were run. First, with the standardized
+Euclidean ambient metric the bending is weaker, with
+\(|II|^2=0.497\), \(|H|^2=0.046\), and the principal curvatures
+\(-0.037, 0.135, 0.525\). The middle and largest remain positive at
+98% and 100% of the points. The smallest is positive at 53.5%. The
+pointwise pattern changes, with Spearman correlation \(-0.374\) for
+\(|H|^2\) and 0.008 for \(|II|^2\). The sign pattern of the two larger
+curvatures is robust, the magnitudes and the spatial ranking are not.
+The shape operator is metric-dependent.
+
+Second, dropping \(H_g\) and \(K\) leaves a six-dimensional ambient
+space with only the three coordinates of quadratic \(R^2\) above 0.7.
+The result is \(|II|^2=1.117\), \(|H|^2=0.141\), with Spearman
+correlation 0.963 for \(|II|^2\) and 0.946 for \(|H|^2\) against the
+eight-dimensional computation. The two weak coordinates add noise,
+not structure.
+
+At the family points, the binary automata have mean \(|II|^2=1.014\),
+\(|H|^2=0.112\), principal curvatures \(0.022, 0.250, 0.655\), and
+all three positive at 60% of the families. The generalized Grigorchuk
+families have \(|II|^2=0.682\), \(|H|^2=0.069\), principal curvatures
+\(-0.019, 0.198, 0.575\), and all three positive at 23%. The
+Grigorchuk pocket is the least bent and the only one where the
+smallest principal curvature is negative on average.
+
+The manifold is extrinsically bent but nearly intrinsically flat. The
+total bending is order one and its trace-free part is about twice the
+trace part, but the Gauss scalar is small because the two
+contributions nearly cancel. Two principal curvatures are positive at
+essentially every point and the third mixes sign. The local Fisher
+curvature of Section 64 was negative on average under a different
+metric, with mean \(-0.454\). The induced scalar curvature here is
+near zero and changes sign. The two metrics do not give comparable
+magnitudes. They agree only that the automata bulk has no large,
+stable positive scalar curvature.
+
+Status: the shape operator is computed and validated by the Gauss
+equation. The main limitation is coverage. Only the automata and
+Grigorchuk tiers have all eight features, so the computation is a
+two-tier embedding, and the quadratic fit has a sizable residual. The
+next step is to extend the full-feature coverage, either by computing
+the missing features for the tower, fiber and finite tiers, or by
+using a reduced embedding on the tiers where only the three axes are
+present. The tables are `shape_operator_embedding`,
+`shape_operator_families`, `shape_operator_grid` and
+`shape_operator_summary`. The report is `data/SHAPE_OPERATOR.md`.
+
+## 66. The universal presentation group and the meaning of the map
+
+The ambient object is the free group
+\[
+F_r=\langle s_1,\dots,s_r\mid\ \rangle
+\]
+of rank \(r=10\). It is finitely presented and it is the initial
+object of the category of \(r\)-marked groups. Every group generated
+by at most \(r\) elements is a quotient \(F_r\to G\). A quotient is
+determined by a normal subgroup \(N\triangleleft F_r\), so the set of
+\(r\)-marked groups is the set of normal subgroups of \(F_r\) with the
+Chabauty topology, the space of marked groups. The unbounded version
+\(F_\infty\) is the universal presentation group for all countable
+groups, at the price of not being finitely presented.
+
+A manifold point \(P\) maps to the marked quotient
+\[
+\Phi(P)=[F_r/N_P],
+\]
+where \(N_P\) is the normal closure of the presentation of the group
+at \(P\). The map is defined on marked presentations. The three-axis
+data is recovered from the quotient through the atlas profile. The
+plain presentation does not determine \(q\), which needs a generating
+set and a Gibbs potential, so the full object is a weighted marked
+quotient \((F_r/N_P,S_P,w_P)\).
+
+The interpretation has four layers. First, \(F_r\) is syntax and
+\(N_P\) is semantics. The free group is the space of words with no
+relations, and the normal subgroup is the set of relations that turns
+a word into the group at the point. Second, the three axes are
+functionals on the quotient, not coordinates inside the group. They
+measure how the relations merge conjugacy classes, how large the
+extension image is, and how the Gibbs measure spreads. Third, the map
+is a section of the invariant map. It chooses one presentation with
+the given invariant profile. It is not a bijection. Different points
+can share a presentation, and different presentations can share a
+point. Fourth, the map is discontinuous on the continuous manifold,
+because the space of marked groups is totally disconnected. The
+manifold is a discrete or dense chart of the marked-group space, and
+the atlas is a finite sample of that chart.
+
+The single-extension blueprint is the simplest three-axis-aware
+section. For an extension \(1\to N\to G\to Q\to1\),
+\[
+x=\log_2 k(N)\le\log_2|N|,\qquad
+y=\log_2|A|\le\log_2|Q|,
+\]
+with \(A=\operatorname{Im}(Q\to\operatorname{Sym}(N))\), so
+\(x+y\le n\). In axis coordinates this is
+\[
+\alpha+2\iota\le1.
+\]
+This is the feasibility region of the maximal-merging section. It
+holds for 113 of the 269 level rows (42.0%) and 24 of the 88 families
+(27.3%). The alternating towers, the growing-rank family and the
+fiber tower are fully feasible. The binary automata are feasible on
+41% of the levels and 25% of the families, the generalized Grigorchuk
+on 23% and 15%, the branch groups on 8% and 20%.
+
+The boundary \(\alpha+2\iota=1\) is a phase boundary of the
+presentation template, not of group existence. Points outside it have
+class information above the maximal-merging lower bound. They need
+non-maximal merging, an iterated extension, or a branch
+\(L\)-presentation. The free group still presents them, but the
+three-axis-aware section does not factor through a single
+maximal-merging extension. A single extension with a non-maximal
+action, such as a wreath product, can reach them.
+The atlas splits into the single-extension region, which contains the
+towers, and the non-maximal region, which contains the automata,
+branch and Grigorchuk bulk. The branch part is the hardest, because
+finitely presented branch groups are open (Kourovka 15.13).
+
+Status: the universal presentation group, the marked-quotient map and
+the feasibility classification are computed. The map is an
+interpretation of the atlas as a chart of the marked-group space, with
+the normal subgroup as the hidden variable. Section 67 builds the
+non-maximal wreath-product template, which covers the rest of the
+atlas on the two axes alpha and iota. The tables are
+`presentation_group`, `presentation_feasibility` and
+`presentation_summary`. The report is
+`data/PRESENTATION_GROUP.md`.
+
+## 67. The non-maximal wreath-product template
+
+The single-extension blueprint of Section 66 assumes maximal merging,
+\(k(G)=k(N)/|A|\). The feasibility line \(\alpha+2\iota=1\) is the
+boundary of that assumption, not of single-extension existence. The
+natural non-maximal template is the finite wreath product
+\[
+W(m,n)=C_m\wr S_n=C_m^n\rtimes S_n,
+\]
+with presentation
+\[
+\langle a_1,\dots,a_n,t_1,\dots,t_{n-1}\mid
+a_i^m,\ [a_i,a_j],\ t_k^2,\ (t_kt_{k+1})^3,\ [t_k,t_l]\ (|k-l|>1),\
+t_ka_kt_k^{-1}=a_{k+1},\ t_ka_{k+1}t_k^{-1}=a_k,\
+t_ka_it_k^{-1}=a_i\ (i\notin\{k,k+1\})\rangle.
+\]
+The group has order \(m^nn!\), so it is finite and finitely presented
+at every \((m,n)\), with \(2n-1\) generators and \(O(n^2)\) relators.
+
+The class number follows from Clifford theory. The characters of the
+abelian base are the multisets of \(n\) values in \(C_m\). The
+stabilizer of a multiset with multiplicities \(c_1,\dots,c_m\) is a
+product of symmetric groups, so
+\[
+k(m,n)=\sum_{c_1+\dots+c_m=n}\prod_i p(c_i),
+\]
+the coefficient of \(x^n\) in \((\sum_j p(j)x^j)^m\). The formula
+matches GAP at \((2,1),(2,2),(2,3),(2,4),(2,5),(3,2)\) and \((4,2)\).
+The coordinates are
+\[
+\log_2|W|=n\log_2 m+\log_2(n!),\qquad
+\iota=\frac{\log_2(n!)}{\log_2|W|},\qquad
+\alpha=\frac{\log_2 k(m,n)}{\log_2|W|}.
+\]
+The action image is \(S_n\), faithful for \(n\ge2\).
+
+The grid \(2\le m\le12\), \(1\le n\le12\) has 132 points. Of these,
+92% have \(\alpha+2\iota>1\), so the template lives mostly in the
+region that the maximal-merging blueprint cannot reach. The nearest
+grid point to the 88 atlas family means has median distance 0.044 in
+\((\alpha,\iota)\), and 94% of the families lie within 0.10. On the
+269 individual level rows the median distance is 0.022, with 78%
+within 0.10.
+
+By tier, the family-mean median distances are 0.047 for the binary
+automata, 0.036 for the branch groups and 0.037 for the generalized
+Grigorchuk families. On the level rows the medians are 0.017, 0.036
+and 0.041, with 86%, 100% and 77% within 0.10. The alternating
+towers, the fiber tower and the growing-rank family are not on the
+grid, with distances 0.21 to 0.28. They have different fibers or a
+growing rank and need their own level templates.
+
+The result corrects the reading of Section 66. The maximal-merging
+line is not an existence boundary for single extensions. A
+non-maximal action merges fewer classes than the maximal bound, so
+the class number stays high while the extension image is large. The
+wreath products are single extensions with non-maximal action, and
+they cross the line. The automata, branch and Grigorchuk level means
+are close to the wreath grid, so their finite-level invariants are
+wreath-product-like. The sequence over \(n\) is the level family. Its
+inverse limit is \(C_m\wr S_\infty\), which is not finitely
+presented. The finite levels are finitely presented, but the branch
+limit is not. This is consistent with the open status of finitely
+presented branch groups (Kourovka 15.13).
+
+Status: the non-maximal template and its two-axis coverage are
+computed and validated. The Gibbs coordinate \(q\) is not computed.
+It needs the weighted orbital graph of the wreath product action, not
+just the class number. The next step is to build that graph and
+extend the coverage to \((alpha,iota,q)\). The exceptional tower and
+growing-rank tiers also need their own level templates. The tables
+are `wreath_template`, `wreath_coverage`, `wreath_level_coverage`,
+`wreath_validation` and `wreath_summary`. The report is
+`data/WREATH_TEMPLATE.md`.
+
+## 68. The clean hold-out test
+
+The clean test holds each of the 88 complete families out in turn and
+refits the fitted models on the remaining 87. The wreath grid is not
+refitted, because it comes from the class-number formula of Section
+67. The sandwich is a theorem and is checked on the held-out levels.
+The next-level alpha is fitted on the earlier levels of the same
+family and tested on the last level, with a persistence baseline.
+
+The order model is the log-quadratic fit of Section 66. The class
+model uses the same features. The tier model is the nearest centroid
+in the training Mahalanobis metric.
+
+Results:
+
+* Order: LOO MAE \(1.807\) bits, median absolute error \(0.458\),
+  RMSE \(6.708\), LOO \(R^2=0.667\), bias \(-0.187\). Within 1 bit
+  86%, within 2 bits 91%.
+* Class count: LOO MAE \(0.552\) bits, median \(0.254\), \(R^2=0.593\).
+  Within 1 bit 90%, within 2 bits 94%.
+* Tier: exact 53.4%, coarse 63.6%.
+* Wreath template: median distance \(0.044\), 94% within 0.10.
+* Last-level alpha: MAE \(0.045\), persistence \(0.072\), sign
+  accuracy 95.6%, slope model better than persistence on 58% of the
+  families.
+* Sandwich: 165 consecutive level pairs, zero upper-bound violations,
+  ratio range 0.001 to 1.000.
+
+The per-tier order errors explain the aggregate. The binary automata
+have order MAE \(0.417\) bits and the generalized Grigorchuk families
+\(0.372\), both with 100% within 2 bits and class MAE below 0.3 bits.
+The branch groups have order MAE \(2.765\). The alternating towers,
+the fiber tower and the growing-rank family have order errors 15.6,
+14.7 and 51.6 bits. The aggregate 1.8-bit MAE is carried by these
+outliers. The median 0.46 bits is the typical core error.
+
+The tier confusion is mostly automata against Grigorchuk. The branch
+tier overlaps both. The coarse grouping merges branch with Grigorchuk
+and the fiber tower with the alternating towers, which raises the
+exact 53.4% to 63.6%, but it does not fix the automata/Grigorchuk
+confusion. The reverse atlas reports 59.1% with a slightly different
+LOO scheme, so the two numbers are consistent within the protocol
+difference.
+
+The class result is partly algebraic. Since
+\(\log_2 k(G)=\alpha\log_2|G|\) and \(\alpha\) is an input, the class
+forecast mostly tests the order forecast. It is not an independent
+class law. The order forecast and the wreath distance are the
+independent tests.
+
+The clean test passes the order, wreath, slope and sandwich
+predictions. The tier forecast is partial. The test also makes the
+boundary of the theory explicit: the core automata and Grigorchuk
+tiers are predicted at about 0.4 bits, while the tower, fiber and
+growing-rank tiers are not predicted by the current models. The
+wreath template has the same boundary, with 100% within 0.10 on the
+core and 0% on the exceptional tiers.
+
+Status: the clean test is computed and the scorecard is stored. The
+theory is a core theory with a validated order forecast, a
+theory-derived wreath template, a strong within-family level-slope
+law, and theorem-backed sandwich constraints. It does not yet predict
+the exceptional tiers or the Gibbs axis. The next steps are the
+weighted orbital graph for \(q\), and separate templates for the
+alternating, fiber and growing-rank tiers. The tables are
+`clean_test_predictions`, `clean_test_summary` and
+`clean_test_scorecard`. The report is `data/CLEAN_TEST.md`.
+
+## 69. The q-distortion margin and the Guba-Sapir candidate region
+
+The source-channel-distortion synthesis of Section 55 gives the
+twisted class growth lower bound
+\[
+\text{rate}\ge \frac{\alpha-\iota}{D},
+\]
+where \(D\) is the distortion length in units of \(\log_2|G|\). The
+Gibbs coordinate \(q\) is the heat capacity of the Fisher-colored
+orbital graph. The bridge hypothesis is
+\[
+D\ge \exp(q\log|G|),
+\]
+that is, the distortion exponent is at least \(q\). If the bridge
+holds, the lower bound carries the exponent \(\alpha-\iota-q\). The
+distortion margin is
+\[
+\delta=q-\alpha+\iota.
+\]
+When \(\delta>0\) the standard lower bound decays, so exponential word
+growth does not force exponential conjugacy growth through this route.
+When \(\delta\le0\) the bound still forces it.
+
+The atlas splits sharply. Of the 88 complete families, 21 (24%) have
+\(\delta>0\), and 73 of 269 levels (27%) do.
+
+| tier | families | alpha | iota | q | delta | positive | min rate |
+|---|---|---|---|---|---|---|---|
+| alternating wreath towers | 3 | 0.260 | 0.170 | 0.043 | -0.047 | 33% | 0.593 |
+| binary automata | 65 | 0.777 | 0.201 | 0.282 | -0.295 | 12% | 0.473 |
+| branch groups | 5 | 0.560 | 0.380 | 0.299 | +0.119 | 100% | 0.408 |
+| fiber tower | 1 | 0.390 | 0.038 | 0.141 | -0.211 | 0% | 2.500 |
+| generalized Grigorchuk | 13 | 0.657 | 0.320 | 0.285 | -0.051 | 46% | 0.703 |
+| growing rank | 1 | 0.195 | 0.258 | 0.124 | +0.187 | 100% | -1.019 |
+
+The branch groups are positive on every family. Basilica
+\(\delta=+0.200\), Hanoi3 \(+0.190\) and Grigorchuk \(+0.188\) have the
+largest margins, followed by the growing-rank family \(+0.187\). The
+negative side is the abelian and high-alpha automata, where
+\(\alpha\approx1\) and \(\iota=0\).
+
+The Guba-Sapir criterion is: a finitely presented group with
+exponential word growth, \(\delta>0\), and a distortion exponent at
+least \(q\) is a counterexample candidate. The first two conditions
+are met by the branch region. The third is the bridge hypothesis.
+Finite presentability is the missing piece.
+
+The branch region is exactly where finitely presented branch groups
+are open (Kourovka 15.13). Every known branch group is infinitely
+presented. The growing-rank family also has \(\delta>0\), but it is a
+sequence of finite wreath products, not one finitely presented
+infinite group. The automata, Grigorchuk and towers are mostly
+\(\delta\le0\), where the standard bound still forces exponential
+conjugacy growth, consistent with the known cases.
+
+The branch groups are the sharp test. Their known conjugacy growth is
+exponential or unknown, so \(\delta>0\) is not sufficient for failure.
+It is the region where the standard lower bound stops working and
+where the finite-presentation obstruction sits.
+
+The bridge is the missing theorem. The heat capacity is the spectral
+variance of the orbital graph. A high variance forces a spread
+Laplacian spectrum, hence a small spectral gap and a large graph
+diameter. The distortion length is at least the diameter of the support
+of a class in the orbital graph. The proof route is a Cheeger or
+mixing-time inequality from the spectral variance to the diameter,
+then a support-label theorem relating the diameter to the class
+distortion. The second moment of the class-size distribution is an
+alternative route: a high \(q\) forces a heavy tail, and the largest
+class has length at least \(q\log|G|\).
+
+Status: the margin is computed and the tier split is clean, but the
+bridge is a hypothesis, not a theorem. The heat capacity depends on
+the Fisher coloring. \(\delta>0\) does not prove polynomial conjugacy
+growth. The next step is to prove a q-to-diameter inequality and to
+compute q for the new Monte Carlo families, so the margin can be tested
+outside the atlas. The tables are `q_distortion_families`,
+`q_distortion_levels`, `q_distortion_tiers` and
+`q_distortion_summary`. The report is `data/Q_DISTORTION.md`.
