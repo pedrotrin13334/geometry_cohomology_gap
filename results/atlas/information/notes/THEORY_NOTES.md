@@ -4012,3 +4012,529 @@ The tables are `full_tree_resolver_levels`, `full_tree_resolver_rigid`,
 `full_tree_resolver_spectral`, `full_tree_resolver_validation` and
 `full_tree_resolver_summary`. The report is
 `data/FULL_TREE_RESOLVER.md`.
+
+## 78. Direct distortion and mixing: D4
+
+The ledger's D4 is now measured on the finite levels where the BFS
+is exact. The sample has 36 levels: 16 named FR levels (Grigorchuk
+and Basilica to level 4, FG3 and GS3 to level 3, Hanoi3 to level 2),
+the 8 channel candidates at level 2, and 12 stratified small
+automata. For each level the script builds the level group, exports
+the generator images and the conjugacy classes from GAP, runs BFS on
+the symmetric generating set, and checks the reached order against
+the group order. The class entry diameter is the largest over
+classes of the minimum word length of a class element. The gap is
+the second eigenvalue of the same normalized Laplacian used in the q
+pass. Since \(N^g=1/\mathrm{gap}\), the mixing-time hypothesis
+\(D\ge cN^g\) is tested as \(D\cdot\mathrm{gap}\ge c\).
+
+Of the 36 levels, 30 are connected and 6 random actions are
+disconnected. Over the connected levels, \(D\cdot\mathrm{gap}\)
+ranges from 0.061 to 2.556 with median 0.927. It is at least 1 on
+half of the sample and at least 0.1 on 29 of 30 levels. The class
+entry diameter times gap has median 0.809, and the median ratio of
+the diameter to the mixing bound \(\log|P|/\mathrm{gap}\) is 0.213.
+The channel class is uniformly strong: the eight level-2 rows have
+\(D\cdot\mathrm{gap}\) from 1.02 to 2.56. The 648 sibling gives
+1.514, Hanoi3 gives 2.385, and the dense group gives 1.375.
+
+The named families show the direction of the trend. The diameters
+are Grigorchuk \(1,4,8,24\), Basilica \(1,4,8,16\), FG3
+\(1,6,20\), GS3 \(1,4,12\), and Hanoi3 \(2,10\). The corresponding
+\(D\cdot\mathrm{gap}\) sequences are Grigorchuk
+\(0.500,0.764,0.404,0.307\), Basilica
+\(1.000,1.172,0.792,0.583\), FG3 \(0.750,0.826,0.466\), GS3
+\(0.750,1.268,0.854\), and Hanoi3 \(2.000,2.324\). On the deepest
+measured level of Grigorchuk, Basilica, FG3 and GS3 the diameter
+exponent \(\log D/\log N\) is below \(g\): 1.15 against 1.57, 1.00
+against 1.20, 0.91 against 1.14, and 0.75 against 0.80. Hanoi3 at
+level 2 is the exception, 1.05 against 0.66. In the four families
+with a level trend, the finite lower bound does not track \(N^g\)
+and the margin shrinks with level.
+
+This is a positive lower-bound test and a negative trend. The
+level diameter is a lower bound for the word length of the level
+classes in the infinite group, so a positive \(D\cdot\mathrm{gap}\)
+passes the mixing-time test on the lower-bound side. But the finite
+bound does not grow like \(N^g\) in the four families with a trend,
+so the test weakens with level. The infinite distortion can exceed
+the level diameter, so the hypothesis is not refuted and L2 remains
+open. The class entry diameter is close to the full diameter, so
+the ball that contains one representative of every class is only
+slightly smaller than the ball that contains every element.
+
+The ledger now has D4 at partial, directions 1 done, 2 strong,
+5 partial and 0 open. L3 and L15 are strengthened, L2 stays open,
+and L6 remains the counterexample barrier. The tables are
+`distortion_mixing` and `distortion_mixing_summary`. The report is
+`data/DISTORTION_MIXING.md`.
+
+## 79. Finite-presentation probe for the 648 sibling
+
+The 648 sibling `auto_011953` is the constant two-state ternary
+automaton with transition table `[[1,2,2],[1,2,2]]` and root
+permutations \(a=(1\,3\,2)\), \(b=(1\,2)\). The root group is
+\(S_3\). The level orders are \(6, 648, 816293376,
+1.631774235698698e27\), and the level-2 group has 648 elements and
+17 classes, against 14 for Hanoi3. The activity is full at each
+measured level: \(a\) moves \(3^n\) points and \(b\) moves
+\(3^n-1\), through level 10.
+
+The FR `IsContracting` test returns true for the Grigorchuk group
+and for Hanoi3, but it does not terminate on the sibling within 900
+seconds. A slow or absent nucleus is consistent with a large or
+infinite section set. This is evidence against quick
+contractibility, not a proof of non-contraction.
+
+The level-2 group has abelianization \(C_2\) and a two-generator
+presentation with seven relators:
+\[
+(ab^{-1})^2,\ b^4,\ (ab)^4,\ a^9,\
+a^{-2}bab^{-1}a^{-1}(bab)^2,\ (aba^2)^4,\ (a^{-1}b^{-1}a^{-1})^6.
+\]
+This is the natural seed for an L-presentation.
+
+The naive section endomorphism maps both generators to \(ab^2\),
+because both have sections \((a,b,b)\). With the level-1 seed
+\(a^3\), \(b^2\), \((ba)^2\), the level-2 truncation contains
+\((ab^2)^2\) and \((ab^2)^3\), hence \(ab^2=1\), and the quotient
+collapses to \(C_2\). The collapse is a failure of the naive
+level-1 seed, not of the group. The section map is a cocycle, so a
+correct L-presentation needs an endomorphism carrying the root
+permutation action, as the Hanoi3 construction does with \(b^c\)
+and \(c^b\). The level-2 seed is the input for that construction.
+
+Finite presentability remains open. L6 stays open. The probe
+removes the naive route and records the level-2 seed for the
+correct one. The tables are `finite_presentation_probe`,
+`finite_presentation_levels` and `finite_presentation_checks`. The
+report is `data/FINITE_PRESENTATION_PROBE.md`.
+
+## 80. Making the manifold structural: literature review and program
+
+The atlas is a chart, not a moduli space. The coordinates alpha, iota
+and q are finite-level statistics. The metric is estimated. The
+curvature is metric-dependent. The q-alpha coincidence at level 3 is a
+warning that the coordinates are not independent. A coordinate becomes
+structural when it is a limit object, is invariant under the natural
+equivalence, has a composition law, and is tied to a theorem.
+
+Four bridges supply the invariants.
+
+Representation growth. For a finite group, the number of classes is
+the number of irreducible representations. The structural alpha is the
+abscissa of the representation zeta function. Bartholdi (Groups Geom.
+Dyn. 11 (2017) 29-56, arXiv:1303.1805) proves polynomial
+representation growth, algebraic zeta functions and functional
+equations for self-similar branched groups. The Grigorchuk abscissa is
+3.293330470. The level alpha is a truncation. The q coordinate is the
+second moment of the Plancherel measure of the Laplacian. The iota
+coordinate is the induction and restriction structure.
+
+Spectral measures. The level Schreier graphs form a covering tower.
+The Benjamini-Schramm limit is an orbital Schreier graph. The spectral
+measures converge to the KNS measure (Grigorchuk-Zuk, Bartholdi-
+Grigorchuk, Grigorchuk-Sunic, Nagnibeda, Dang-Grigorchuk-Nagnibeda).
+The q coordinate is the variance. The free energy is
+\(F(\beta)=\log\mathrm{Tr}(e^{-\beta L})\), and q is the heat
+capacity \(\beta^2 F''(\beta)\). The Ruppeiner geometry of the free
+energy (Ruppeiner, Rev. Mod. Phys. 67 (1995) 605) has curvature
+singularities at phase transitions. The KMS states of the self-similar
+groupoid (Laca-Raeburn-Ramagge-Whittaker, Adv. Math. 331 (2018);
+Laca-Larsen-Neshveyev, J. Geom. Phys. 136 (2019)) give the rigorous
+operator-algebraic version.
+
+Cost and L2-Betti. The extension information iota is a finite-level
+shadow of the cost defect of the boundary action. Gaboriau's cost and
+L2-Betti numbers are orbit equivalence and measure equivalence
+invariants. Grigorchuk-Sunic connect the cost of the boundary
+representation to the rank growth and the first L2-Betti number.
+Carderi-Gaboriau-de la Salle give the non-standard limit version. The
+cost-Betti inequality is the composition law.
+
+The space. The space of marked groups is the Grigorchuk space, compact
+and totally disconnected (Grigorchuk, Gromov, de la Harpe,
+Champetier, Minasyan-Osin-Witzel). The information map is a function
+on it. The boundary of the tree carries a self-similar Dirichlet form
+(Kigami, Lau-Wang, Kaimanovich). The spectral dimension, the walk
+dimension and the Hausdorff dimension satisfy the Einstein relation.
+Nekrashevych's iterated monodromy groups identify many self-similar
+groups with monodromy groups of rational maps, whose Julia sets are
+the boundaries.
+
+The unifying thesis is that the manifold is the thermodynamic geometry
+of group extensions. The coordinates are extensive variables. The
+curvature is the failure of extensivity, that is, the second
+derivative of the composition defect. The flat core is the ideal gas.
+The curved branch region is the interacting regime. The curvature
+singularities are phase transitions of representation growth or of the
+spectral measure. The conjecture is testable: vary N and Q in an
+extension, compute the class numbers, spectra and costs, and measure
+the curvature.
+
+The five operations on the manifold are gauge (generating set), limit
+(level to infinity), deformation (automaton or group), duality
+(Legendre and Fisher-Rao), and composition (extension and wreath
+product). Each turns a choice into an invariant or a defect.
+
+The program is staged. Phase 0, feasible now: representation degree
+distributions, full spectral measures, continuity tests on small
+perturbations, and composition defects on metabelian extensions.
+Phase 1: the KNS limit and spectral type, KMS states at low levels,
+Ruppeiner curvature, and cost and L2-Betti of the boundary action.
+Phase 2: the Dirichlet form on the boundary and its spectral
+dimension, IMG identification, and the functoriality theorem that the
+shape operator curvature is the second derivative of the composition
+defect.
+
+The literature review is `data/MANIFOLD_STRUCTURE_LITERATURE.md`. The
+key sources are Bartholdi on representation zeta functions,
+Grigorchuk-Zuk and Dang-Grigorchuk-Nagnibeda on KNS measures,
+Grigorchuk-Sunic on cost and branching, Gaboriau and
+Carderi-Gaboriau-de la Salle on orbit equivalence, Kigami and
+Lau-Wang on Dirichlet forms, Nekrashevych on iterated monodromy
+groups, Laca et al. on KMS states, Ruppeiner on thermodynamic
+geometry, and Guba-Sapir on conjugacy growth.
+
+## 81. Representation degree distributions: the first structural bridge
+
+The first Phase 0 computation. For 24 named and channel levels, GAP
+computes the irreducible characters and the degree distribution
+\(r_n(d)\). The sum-of-squares check
+\(\sum_d d^2 r_n(d)=|G_n|\) passes on 24 of 24 rows.
+
+Grigorchuk level 4 gives
+\(1^8 2^{10} 4^{13} 8^{20} 16^{10}\). Bartholdi's representation zeta
+function begins
+\[
+f(q)=8+10q+29q^2+100q^3+413q^4+1990q^5+\cdots,
+\]
+with \(q=2^{-s}\). The degree-1 and degree-2 counts are exactly 8 and
+10, matching the first two coefficients. The degree-4 count is 13
+against 29, and the higher counts are much smaller than the infinite
+coefficients. The low-degree representations of the infinite group
+factor through level 4. The higher ones do not. The finite-to-infinite
+bridge is the question of which coefficient first appears at which
+level.
+
+Hanoi3 and the 648 sibling both have order 648 and different degree
+distributions. Hanoi3 is \(1^2 2^1 3^2 6^4 8^3 12^2\) with 14 classes.
+The sibling is \(1^2 2^1 3^2 4^4 6^4 8^2 12^2\) with 17 classes. The
+sibling has four degree-4 representations and one fewer degree-8
+representation. The class-count difference is refined by the degree
+distribution.
+
+The six level-2 groups of order 1296 have the identical distribution
+\(1^4 2^2 3^4 6^4 8^2 12^5 16^1\), with entropy 2.659. Their q values
+range from 0.243 to 0.389. They are the same abstract group at level 2
+with different generating sets. The degree distribution is
+gauge-invariant. q is not. The named Hanoi3 and `auto_025434` also have
+identical distributions, a consistency check between the FR group and
+the automaton.
+
+The degree entropy ranges from 0 at the abelian levels to 2.68. The
+sibling has entropy 2.676, slightly above the 1296 groups at 2.659.
+Hanoi3 has 2.468.
+
+The structural conclusions: alpha is the total representation count,
+and the degree distribution and its entropy are finer invariants that
+do not depend on the generating set. The manifold should carry the
+degree entropy or the zeta polynomial as a coordinate. q must be
+treated as a generating-set-dependent statistic, to be replaced by a
+gauge-invariant spectral object. The ledger has a new law L16 and a new
+direction D9 for this bridge. The next steps are higher levels to
+locate the first appearance of each Bartholdi coefficient, the zeta
+polynomial at each level, and the full spectral measures. The tables
+are `representation_zeta`, `representation_zeta_degrees` and
+`representation_zeta_summary`. The report is
+`data/REPRESENTATION_ZETA.md`.
+
+## 82. Full spectral measures: q is one moment of a gauge-dependent measure
+
+C116 keeps the complete eigenvalue list of the normalized
+generating-set Laplacian for the 36 levels of the D4 sample. It
+computes the free energy
+\(F(\beta)=\log\operatorname{Tr}(e^{-\beta L})\), the heat capacity
+\(C(\beta)=\beta^2\operatorname{Var}_\beta(L)\), the entropy
+\(S=\beta U+F\), and the finite-size spectral dimension
+\(d_s(t)=2t\langle L\rangle_t\). Thirty levels are connected and six
+random actions are disconnected.
+
+The connected spectra give q from the q pass, the gap and gap
+exponent, and a heat capacity peak from 0.017 to 0.254 per vertex.
+The finite-size spectral dimension peak ranges from 0.557 to 2.754.
+
+The gauge test is decisive. The six level-2 groups of order 1296 have
+the same representation degree distribution
+\(1^4 2^2 3^4 6^4 8^2 12^5 16^1\), and different spectra. Their q
+ranges from 0.243 to 0.389, their gap from 0.123 to 0.343, and their
+spectral-dimension peak from 1.207 to 1.690. The finite-level
+spectrum depends on the generating set. The representation
+distribution does not.
+
+The six disconnected random actions have spectral gap zero. Their
+heat capacity and spectral dimension are still computed from the full
+Laplacian, but the mixing interpretation does not apply. They are
+excluded from the gap comparison, as in D4.
+
+The structural conclusion: q is one moment of a much richer
+finite-level measure, and the measure itself is not gauge-invariant.
+The KNS measure of the Benjamini-Schramm limit and the spectral type
+are the candidate replacements. The spectral dimension is a candidate
+geometric coordinate, but it must be compared with the boundary
+Dirichlet form before it can be called structural. The ledger has a
+new law L17 and a new direction D10 for this bridge.
+
+The next steps are the KNS limit, the spectral type, the KMS states of
+the self-similar groupoid, and the Dirichlet form on the boundary. The
+tables are `spectral_measures`, `spectral_measure_thermo` and
+`spectral_measure_summary`. The report is
+`data/SPECTRAL_MEASURES.md`.
+
+## 83. Composition defect and curvature on the full tower
+
+C117. The full level groups \(\mathrm{Aut}_n=\mathrm{Aut}_{n-1}\wr
+S_3\) have the exact class recursion
+\[
+k_{n+1}=3k_n+2k_n(k_n-1)+\binom{k_n}{3}=3k_n+D(k_n).
+\]
+The linear part \(3k_n\) is the non-interacting composition. The
+interaction is \(D(k_n)\). In the information coordinate,
+\[
+\alpha_{n+1}^{\mathrm{lin}}
+=\frac{\log_2(3k_n)}{\log_2|\mathrm{Aut}_{n+1}|},
+\qquad
+\delta_n=\alpha_{n+1}-\alpha_{n+1}^{\mathrm{lin}}.
+\]
+The defect \(\delta_n\) is the information gained by the interaction.
+It ranges from 0.1247 at level 1 to 0.1899 at level 5, with increments
+shrinking from 0.0318 to 0.0029. The second difference of the defect
+is the composition-defect curvature. It ranges from 0.0058 to 0.0132.
+The alpha-sequence curvature ranges from 0.0072 to 0.0870. The
+spectral curvature over levels 4 to 6 is 0.0053 to 0.0070.
+
+The full-tower spectra use the natural wreath product generators.
+q falls from 0.0642 at level 2 to 0.0240 at level 6. The gap exponent
+settles near 1.10, and the spectral-dimension peak rises from 1.629
+to 2.387. The heat-capacity peak per vertex falls from 0.1295 to
+0.0014.
+
+The atlas principal curvatures from C100 are 0.034, 0.234 and 0.783.
+The exact tower curvature is of the same order as the smallest atlas
+curvature. This is the first quantitative evidence that the atlas
+curvature is a real composition effect rather than pure sampling
+noise. It is not an identity. The tower is one dimensional, the atlas
+shape operator is three dimensional, and the generating set changes
+with the level. The next test is a two-parameter family of extensions
+where the shape operator can be computed from the defect directly.
+
+The class defect is the part of the manifold that can be made
+structural immediately. The spectral part needs the KNS limit. The
+ledger has a new law L18 and a new direction D11. The tables are
+`composition_defect`, `composition_defect_curvature` and
+`composition_defect_summary`. The report is
+`data/COMPOSITION_DEFECT.md`.
+
+## 84. Extended spectra: the spectral coverage gap closes
+
+C118 extends the full spectra from 36 to 58 levels. The new rows are
+the eight channel candidates at levels 3 and 4, Grigorchuk and
+Basilica at levels 5 and 6, FG3 at level 4, and GS3 at level 4. The
+channel q and gap values reproduce the channel follow-up exactly, so
+the full spectra are consistent with the earlier q pass.
+
+The channel class keeps its spectral ordering at levels 3 and 4.
+The sibling `auto_011953` has q \(0.4275, 0.3747, 0.3503\), gap
+\(0.1376, 0.0256, 0.0059\), gap exponent \(0.9026, 1.1123, 1.1662\)
+and spectral dimension \(1.298, 1.604, 1.805\) at levels 2, 3, 4.
+Hanoi3 `auto_025434` has q \(0.3889, 0.3519, 0.3395\), gap
+\(0.2168, 0.0713, 0.0146\), exponent \(0.6957, 0.8012, 0.9611\) and
+dimension \(1.460, 1.721, 1.783\). The dense group `auto_002498` has
+q \(0.3858, 0.3367, 0.3059\), gap \(0.2292, 0.1359, 0.0823\),
+exponent \(0.6705, 0.6055, 0.5682\) and dimension
+\(1.418, 1.902, 2.383\). The sibling has the smallest gap and the
+largest exponent. The dense group has the largest gap.
+
+The named trends now run from level 1 to 6. Grigorchuk q goes
+\(0.062, 0.250, 0.297, 0.309, 0.312, 0.312\), the gap exponent
+\(1.00, 1.19, 1.44, 1.57, 1.66, 1.71\), and the spectral dimension
+\(0.56, 0.82, 0.92, 1.00, 1.05, 1.08\). Basilica q goes
+\(0.250, 0.437, 0.375, 0.344, 0.344, 0.344\), the exponent
+\(0.00, 0.89, 1.11, 1.19, 1.27, 1.30\), and the dimension
+\(0.56, 0.84, 1.08, 1.20, 1.27, 1.31\). FG3 and GS3 continue to
+level 4.
+
+The spectral coverage gap for the Guba-Sapir target is closed. The
+finite spectra remain generating-set dependent. The KNS limit and
+the spectral type are still the structural replacements. The tables
+are extended in `spectral_measures`, and the summary is rebuilt.
+The report is `data/SPECTRAL_EXTENSION.md`.
+
+## 85. The iota gauge orbit and the maximal-merging correction
+
+C119 varies the generating set of the quotient and the lifts in the
+extension-action computation, for 90 variants on two level-2 groups.
+
+The atlas iota is the normalized **action image**,
+\(I_\alpha/\log_2|P|\). It varies:
+
+* `auto_002498`: 0.4434 to 0.9033. The base generating set gives
+  0.9033, the atlas value.
+* `auto_011953`: 0.7859 to 1.0. The base set gives 1.0, the atlas
+  value.
+
+The **outer** iota \(I_\alpha^{\mathrm{out}}/\log_2|P|\) is invariant
+in the sample: 0.25 for `auto_002498` and 0.2768 for `auto_011953`.
+The outer action image is \(S_3\) in every variant. The variation of
+the action image is entirely by inner automorphisms.
+
+The channel class therefore has a generator-dependent iota near 1.
+The invariant outer iota is much smaller. The consequences are
+concrete.
+
+* The maximal-merging feasibility changes. With the atlas iota,
+  \(\alpha+2\iota\) is 2.238 and 2.437, outside the feasible region.
+  With the outer iota it is 0.931 and 0.991, inside the region. The
+  channel class is not a non-maximal exception. It is a
+  maximal-merging point once the invariant iota is used.
+* The level-2 q-margins with the outer iota are 0.2045 and 0.2666,
+  against 0.8578 and 0.9898 with the atlas iota. The positive margin
+  survives, but the claim that it is automatic at \(\iota=1\) is a
+  gauge artifact.
+* The sandwich lower bound must use the outer or cost defect, not
+  the action image.
+
+The structural replacement is the cost or the L2-Betti defect of the
+boundary action, which are orbit equivalence and measure equivalence
+invariants. The ledger has a new law L19 and a new direction D12.
+The class defect of C117 does not use iota, so the exact part of the
+composition-defect result is unaffected. The tables are `iota_gauge`
+and `iota_gauge_summary`. The report is `data/IOTA_GAUGE.md`.
+
+## 86. The naive cost bound is not iota
+
+C120 computes the fixed-set measure of each channel generator. For a
+Mealy automorphism with root permutation \(\pi_i\) and transition
+table \(trans(i,a)\),
+\[
+\mu_i=\frac{1}{d}\sum_{a:\ a^{\pi_i}=a}\mu_{trans(i,a)}.
+\]
+The moved set has measure \(1-\mu_i\), and the natural generating set
+gives the cost upper bound \(\sum_i(1-\mu_i)\).
+
+All channel generators have measure-zero fixed sets. They move almost
+every boundary point. The natural cost bound is therefore just the
+number of generators: 2 for the 648 groups, 3 to 5 for the 1296
+groups. The 648 groups give cost minus one equal to 1, which coincides
+with their atlas iota 1.0. The 1296 groups give cost minus one from 2
+to 4, against the atlas iota 0.9033. The sibling match is a
+coincidence of the two-generator set.
+
+The naive fixed-set cost bound is not the atlas iota. The cost is
+still a distinct orbit equivalence invariant, but the bound needs the
+infimum over generating sets, or the rank gradient of the level
+stabilizer chain (Abért-Nikolov: cost equals one plus the rank
+gradient under the chain conditions). The outer iota remains the
+invariant extension datum, and the q-margin and maximal-merging
+correction of C119 stand. The cost replacement is open.
+
+The tables are `cost_bound` and `cost_bound_summary`. The report is
+`data/COST_BOUND.md`.
+
+## 87. Finite kernel ranks and the class-merging density
+
+C121 computes the kernel \(N_n=\ker(G_n\to G_{n-1})\), its abelian
+invariants, its minimal number of generators \(d(N_n)\), and the
+finite kernel rank density
+\[
+\rho_n=\frac{d(N_n)-1}{|G_{n-1}|},
+\]
+for the eight channel candidates at levels 2 and 3 and the dense
+group at level 4.
+
+The kernels are direct products of copies of \(S_3\), with
+abelianization \(C_2^d\). The ranks are \(2\) or \(3\) at level 2, \(6\)
+to \(9\) at level 3, and \(26\) at dense level 4. The densities fall
+from \(0.17\) to \(0.33\) at level 2, to \(0.004\) to \(0.008\) at
+level 3, to \(1.9\times10^{-9}\) at level 4. The dense level-4 kernel
+is an index-two subgroup of \(S_3^{27}\), rank 26, abelianization
+\(C_2^{26}\).
+
+The relation to the subexponential class-growth analysis is exact.
+The orbit-counting lemma needs two inputs. The distortion \(L(n)\)
+controls how far a class representative can be. The kernel rank
+density controls how many classes can merge under the extension. The
+extension builds the classes of \(G_n\) from the classes of \(N_n\)
+and the action of \(G_{n-1}\). The outer iota measures the survival
+and fusion of the classes. The kernel rank \(d(N_n)\) measures the
+number of independent merging directions. The q-margin
+\(\delta=q-\alpha+\iota\) is the finite-level survival margin. The
+density \(\rho_n\) is the per-element merging cost.
+
+The subexponential bound needs both. A small \(\rho_n\) means few
+independent merging directions per group element, which is the
+structural condition behind the subexponential orbit bound. It does
+not replace \(L(n)\).
+
+At the infinite level, the merging count becomes the rank gradient
+of the level stabilizer chain, and the Abért-Nikolov theorem gives
+cost equals one plus the rank gradient. If the rank gradient is
+small, the cost is near one and the orbit count is small. The finite
+kernel densities decay rapidly, which is consistent with this. But
+the finite kernel is a quotient of the infinite level stabilizer.
+The true rank gradient needs the minimal number of generators of the
+infinite level stabilizers, which remains open.
+
+The tables are `kernel_rank` and `kernel_rank_summary`. The report is
+`data/KERNEL_RANK.md`.
+
+## 88. The sandwich lower bound from the kernel ranks
+
+C122. The class-information sandwich (L8) is
+\(\alpha(N)-\iota\le\alpha(G)\). It was previously unchecked because
+the kernel class count \(k(N)\) was missing. C121 supplies the finite
+kernels.
+
+The dense level-3 kernel is exactly \(S_3^9\). Therefore
+\[
+k(N)=3^9=19683,\qquad
+\alpha(N)=\frac{\log_2 3^9}{\log_2 6^9}
+=\frac{\log_2 3}{\log_2 6}=0.613147.
+\]
+The outer action image is a quotient of \(Q\), so
+\(\iota\le\log_2|Q|/\log_2|G|\). For the dense level-3 extension,
+\(Q\) has order 1296 and \(G\) has order 13060694016. Thus
+\[
+\iota_{\max}=\frac{\log_2 1296}{\log_2 13060694016}=0.30769,
+\]
+and the sandwich lower bound is
+\[
+\alpha(N)-\iota_{\max}=0.30546.
+\]
+The exact value is
+\[
+\alpha(G_3)=\frac{\log_2 2530}{\log_2 13060694016}=0.336411.
+\]
+The lower bound holds. This is the first exact level-3 check of the
+sandwich, and it uses the outer iota of C119, not the gauge-inflated
+action image.
+
+The 648 sibling's level-3 kernel has order 1259712. Its exact
+class number is \(k(N_3)=3375=15^3\), so
+\(\alpha(N_3)=\log_2 3375/\log_2 1259712=0.5783\). The maximum outer
+iota is 0.3155. The sandwich floor is 0.2628, positive. The actual
+\(\alpha(G_3)\) is unknown, so this is a prediction. The dense case
+is the verified inequality.
+
+The sandwich is the quantitative bridge between the extension kernel
+and the level class information. The kernel class count and the outer
+iota give a lower bound on \(\alpha(G_n)\). The quotient gives the
+upper bound. The previous orbit-counting lemma uses the class counts
+and \(L(n)\). The sandwich supplies a computable floor when the full
+class count is out of reach, as it is for the sibling. The kernel
+rank density (C121) is the merging side, the outer iota (C119) is the
+survival side, and \(L(n)\) is the distortion side. The subexponential
+class-growth bound needs all three.
+
+The tables are `sandwich_check` and `sandwich_check_summary`. The
+report is `data/SANDWICH_CHECK.md`.
