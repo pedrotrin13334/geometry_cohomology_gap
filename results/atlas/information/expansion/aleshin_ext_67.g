@@ -1,0 +1,33 @@
+LoadPackage("FR");;
+Log2Bits := x -> Log(1.0 * x) / Log(2.0);;
+ActionDefects := function(E, N)
+    local eltsN, posN, pi, Q, perms, q, r, perm, aimg, inn, i;
+    eltsN := Elements(N);;
+    posN := NewDictionary(eltsN, true);;
+    for i in [1..Length(eltsN)] do AddDictionary(posN, eltsN[i], i); od;
+    pi := NaturalHomomorphismByNormalSubgroup(E, N);;
+    Q := Image(pi);;
+    perms := [];;
+    for q in GeneratorsOfGroup(Q) do
+        r := PreImagesRepresentative(pi, q);;
+        perm := PermList(List(eltsN, n -> LookupDictionary(posN, r * n * r^-1)));;
+        Add(perms, perm);
+    od;
+    aimg := Group(perms);;
+    inn := Group(List(GeneratorsOfGroup(N), n -> PermList(List(eltsN, x -> LookupDictionary(posN, n * x * n^-1)))));;
+    return rec(Ialpha := Log2Bits(Size(aimg)), IalphaOut := Log2Bits(Size(aimg) / Size(Intersection(aimg, inn))));
+end;;
+DoMealy := function(name, trans, outs, nmax)
+    local n, gs, gensn, gensn1, pn, pn1, pi, N, d;
+    gs := List([1..Length(trans)], i -> MealyElement(trans, outs, i));;
+    for n in [6..nmax] do
+        gensn := List(gs, g -> ActivityPerm(g, n));;
+        gensn1 := List(gs, g -> ActivityPerm(g, n - 1));;
+        pn := Group(gensn);; pn1 := Group(gensn1);;
+        pi := GroupHomomorphismByImagesNC(pn, pn1, gensn, gensn1);;
+        N := Kernel(pi);; d := ActionDefects(pn, N);;
+        Print("EA\t", name, "\t", n, "\t", Size(pn), "\t", Size(pn1), "\t", Size(N), "\t", d.Ialpha, "\t", d.IalphaOut, "\n");
+    od;
+end;;
+DoMealy("aleshin", [[3,2],[2,3],[1,1]], [(1,2),(1,2),()], 7);;
+QUIT;

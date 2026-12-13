@@ -1,0 +1,35 @@
+families: 16
+V4_T4_L3             n= 3 uniform  H=0.00000000 m2=0.15885417
+V4_T4_L3             n= 3 skew     H=0.03828929 m2=0.41468750
+V6_T13_L3            n= 3 uniform  H=-0.00000000 m2=0.09976566
+V6_T13_L3            n= 3 skew     H=0.04202220 m2=0.27082429
+V6_T16_L3            n= 3 uniform  H=-0.00000000 m2=0.13798868
+V6_T16_L3            n= 3 skew     H=0.03694287 m2=0.47041667
+V6_T4_L3             n= 3 uniform  H=0.00000000 m2=0.17939815
+V6_T4_L3             n= 3 skew     H=0.04984343 m2=0.46384259
+V8_A_min_L3          n= 3 uniform  H=0.00000000 m2=0.09006076
+V8_A_min_L3          n= 3 skew     H=0.04060486 m2=0.38648437
+V8_T13_L3            n= 3 uniform  H=0.00000000 m2=0.18008084
+V8_T13_L3            n= 3 skew     H=0.10840180 m2=0.69520354
+V8_T14_L3            n= 3 uniform  H=-0.00000000 m2=0.18144772
+V8_T14_L3            n= 3 skew     H=0.09300150 m2=0.68012238
+V8_T27_L3            n= 3 uniform  H=-0.00000000 m2=0.09006076
+V8_T27_L3            n= 3 skew     H=0.02219218 m2=0.17242187
+V8_T35_L3            n= 3 uniform  H=0.00000000 m2=0.07687114
+V8_T35_L3            n= 3 skew     H=0.03372013 m2=0.16104126
+V8_T48_L3            n= 3 uniform  H=0.00000000 m2=0.15089398
+V8_T48_L3            n= 3 skew     H=0.12302669 m2=0.68507971
+V8_T7_L3             n= 3 uniform  H=-0.00000000 m2=0.13693576
+V8_T7_L3             n= 3 skew     H=0.04163796 m2=0.46617187
+V8_T9_L3             n= 3 uniform  H=-0.00000000 m2=0.15744358
+V8_T9_L3             n= 3 skew     H=0.10207931 m2=0.68701575
+V9_T12_L3            n= 3 uniform  H=0.00000000 m2=0.12571762
+V9_T12_L3            n= 3 skew     H=0.05617927 m2=0.35878826
+V9_T18_L3            n= 3 uniform  H=0.00000000 m2=0.14133211
+V9_T18_L3            n= 3 skew     H=0.06405241 m2=0.56358742
+V9_T30_L3            n= 3 uniform  H=-0.00000000 m2=0.09484073
+V9_T30_L3            n= 3 skew     H=0.03663282 m2=0.19333628
+V9_T34_L3            n= 3 uniform  H=0.00000000 m2=0.09992760
+V9_T34_L3            n= 3 skew     H=0.03713007 m2=0.43471193
+wrote /home/pedro/Documents/code/geometry_cohomology_gap/results/atlas/information/expansion/l3_gibbs_3.tsv
+wrote /home/pedro/Documents/code/geometry_cohomology_gap/results/atlas/information/expansion/l3_gibbs_3.json

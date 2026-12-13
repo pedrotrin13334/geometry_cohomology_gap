@@ -1,0 +1,12 @@
+Egs := Group(PermList([4, 5, 6, 7, 8, 9, 1, 2, 3]), PermList([2, 3, 1, 4, 5, 6, 7, 8, 9]));;
+blocks := [[1,2,3],[4,5,6],[7,8,9]];;
+act := function(i, e) return First([1..3], j -> OnSets(blocks[i], e) = blocks[j]); end;;
+hom := ActionHomomorphism(Egs, [1..3], act);;
+Ngs := Kernel(hom);;
+aut := AutomorphismGroup(Ngs);;
+imgs := List(GeneratorsOfGroup(Egs), g -> ConjugatorAutomorphism(Ngs, g));;
+homAut := GroupHomomorphismByImages(Egs, aut, GeneratorsOfGroup(Egs), imgs);;
+Ags := Image(homAut);;
+Iout := Log(Float(Size(Ags))) - Log(Float(Size(Ngs)/Size(Center(Ngs))));;
+Print("gs3_std\t2\t", Size(Egs), "\t", Size(Ngs), "\t", Size(Ags), "\t", Iout/Log(2.0), "\t", Iout/Log(Float(Size(Egs))), "\n");
+QUIT;

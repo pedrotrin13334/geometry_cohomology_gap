@@ -448,3 +448,70 @@ Needs a decision:
 8. State the level convention of `stratified_sample` in the column
    names or in the documentation, and report the correlation under the
    chosen convention.
+
+## 7. Expansion run 2026-12-12
+
+The run added 56 records over 27 families and 14 fixed-tower limits.
+Tables written: `tree_axis`, `campaign_bits`, `campaign_family`,
+`fixed_alternating_bounds` (updated), and the new
+`fixed_tower_limits`. The insertion is reproducible from
+`data/family_expansion.json` through
+`scripts/build_family_expansion.py`, now the last step of
+`scripts/build_all.py`.
+
+What was computed:
+
+- \(V_d(G)\) fixed towers at level 2 and level 3 for \(G=A_d,S_d\)
+  with \(d=4,\dots,10\), and for the regular groups \(D_8,Q_8,S_3,V_4,C_4\).
+  Level 2 has class, extension and Gibbs data. Level 3 has class and
+  extension data.
+- Generating-set realizations at level 2: minimal (top generators plus
+  one base block) against all-blocks, for \(A_4,A_5,A_{10},S_4,S_{10}\).
+- The growing alternating tower \(A_6\wr A_5\) at level 2:
+  \(k=1036\), \(\alpha=0.2071\).
+- The 648 sibling, levels 1 to 6.
+- The standard GS(3) recursion \(b=(a,1,b)\), levels 1 to 6.
+
+Findings:
+
+1. The exact fixed-tower limit is now in `fixed_tower_limits`. For
+   \(A_d\) the limits run \(0.2662,0.1874,0.1590,0.1360,0.1326,0.1202,0.1127\)
+   for \(d=4,\dots,10\). For \(S_d\) they run
+   \(0.2471,0.2054,0.1893,0.1673,0.1565,0.1445,0.1369\). Each is
+   stronger than the old `lower_alpha` and below the local exponent
+   \(\alpha(A_d)\) or \(\alpha(S_d)\). The fixed towers are not
+   class-poor for any fixed \(d\).
+2. The cloud-Gibbs domination conjecture fails. The 648 sibling has
+   \(q_3=0.3747\) against \(\alpha_3=0.3194\). This is the first
+   observed violation. The ratio \(q/\alpha\) rises from 0.84 at level
+   1 to 0.98 at level 2 and 1.17 at level 3. The conjecture is false
+   for the atlas's generating-set \(q\).
+3. The Gibbs coordinate is strongly generating-set dependent. At level
+   2 the minimal and all-blocks realizations give \(q=0.1006\) against
+   \(0.0250\) for \(A_4\), \(0.0642\) against \(0.0036\) for \(A_{10}\),
+   \(0.1865\) against \(0.0350\) for \(S_4\), and \(0.0930\) against
+   \(0.0044\) for \(S_{10}\). Group comparisons need the canonical
+   color-layer coordinate, not this heat capacity.
+4. On the 27 complete new profiles the axis correlations are
+   \(\alpha\)-\(\iota=-0.089\), \(\alpha\)-\(q=0.429\),
+   \(\iota\)-\(q=0.031\), and \(\alpha\)-index \(=0.978\). The
+   \(\alpha\)-\(q\) coupling is weaker than the atlas's 0.526 and the
+   \(\alpha\)-\(\iota\) coupling is near zero.
+5. The local group controls the fixed-tower exponent. The regular
+   local groups are class-rich, with
+   \(\alpha_2=0.6459,0.6728,0.5782,0.5772,0.4113\) for
+   \(C_4,V_4,D_8,Q_8,S_3\). The simple groups \(A_d\) and \(S_d\) have
+   \(\alpha_2=0.124\) to \(0.351\). The \(S_d\) towers sit at
+   \(q/\alpha\approx0.62\), while the \(A_d\) ratio rises from 0.29 at
+   \(d=4\) to 0.52 at \(d=10\).
+6. The standard GS(3) recursion \(b=(a,1,b)\) has level orders
+   \(3,81,59049\), distinct from the atlas's FR GS3 orders
+   \(3,27,2187,3^{19}\). This confirms the convention warning in the
+   GS3 audit. The standard family is stored as `gs3_std` and must not
+   be conflated with `gs3`.
+
+Open for the overnight run: the sibling level-3 extension coordinate,
+the standard GS(3) level-2 extension and level-3 class number, the
+all-blocks realizations for the remaining \(V_d(G)\) families, the
+level-3 Gibbs coordinate for the fixed towers, and the canonical
+color-layer Gibbs coordinate for the new families.

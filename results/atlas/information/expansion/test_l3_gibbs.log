@@ -1,0 +1,9 @@
+families: 3
+V4_A_L3              n= 3 uniform  H=0.00000000 m2=0.15885417
+V4_A_L3              n= 3 skew     H=0.03828929 m2=0.41468750
+V4_S_L3              n= 3 uniform  H=0.00000000 m2=0.20833333
+V4_S_L3              n= 3 skew     H=0.03759270 m2=0.53250000
+V5_A_L3              n= 3 uniform  H=0.00000000 m2=0.16266667
+V5_A_L3              n= 3 skew     H=0.03406632 m2=0.51328000
+wrote /home/pedro/Documents/code/geometry_cohomology_gap/results/atlas/information/expansion/test_l3_gibbs.tsv
+wrote /home/pedro/Documents/code/geometry_cohomology_gap/results/atlas/information/expansion/test_l3_gibbs.json

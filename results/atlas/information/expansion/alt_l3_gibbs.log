@@ -1,0 +1,5 @@
+families: 1
+growing_alt_A6_A5_L3 n= 3 uniform  H=0.00000000 m2=0.15000000
+growing_alt_A6_A5_L3 n= 3 skew     H=0.03363396 m2=0.50314286
+wrote /home/pedro/Documents/code/geometry_cohomology_gap/results/atlas/information/expansion/alt_l3_gibbs.tsv
+wrote /home/pedro/Documents/code/geometry_cohomology_gap/results/atlas/information/expansion/alt_l3_gibbs.json

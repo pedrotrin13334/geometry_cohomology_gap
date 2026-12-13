@@ -1,0 +1,32 @@
+#I  autpgrp package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  alnuth package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  crisp package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  ctbllib package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  factint package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  irredsol package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  laguna package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  packagemanager package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  polenta package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  resclasses package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  sophus package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  tomlib package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+CLASS	V3_T1	3	1	3	3	17	1683	0.6447254807906414	0.5201200201389772	0.4619782051472368
+ACT	V3_T1	3	2	1	4,5,6,7,8,9,1,2,3
+ACT	V3_T1	3	2	2	2,3,1,4,5,6,7,8,9
+CLASS	V3_T2	3	2	6	3	22	2530	0.4312859100850785	0.3364108218034054	0.2722541422978476
+ACT	V3_T2	3	2	1	4,5,6,7,8,9,1,2,3
+ACT	V3_T2	3	2	2	4,5,6,1,2,3,7,8,9
+ACT	V3_T2	3	2	3	2,3,1,4,5,6,7,8,9
+ACT	V3_T2	3	2	4	2,1,3,4,5,6,7,8,9

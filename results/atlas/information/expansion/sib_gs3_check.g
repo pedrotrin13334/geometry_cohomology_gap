@@ -1,0 +1,14 @@
+Esib := Group(PermList([9, 7, 8, 2, 1, 3, 5, 4, 6]), PermList([6, 4, 5, 2, 1, 3, 8, 7, 9]));;
+blocks := [[1,2,3],[4,5,6],[7,8,9]];;
+act := function(i, e) return First([1..3], j -> OnSets(blocks[i], e) = blocks[j]); end;;
+hom := ActionHomomorphism(Esib, [1..3], act);;
+Nsib := Kernel(hom);;
+aut := AutomorphismGroup(Nsib);;
+imgs := List(GeneratorsOfGroup(Esib), g -> ConjugatorAutomorphism(Nsib, g));;
+homAut := GroupHomomorphismByImages(Esib, aut, GeneratorsOfGroup(Esib), imgs);;
+Asib := Image(homAut);;
+Iout := Log(Float(Size(Asib))) - Log(Float(Size(Nsib)/Size(Center(Nsib))));;
+Print("sibling648\t2\t", Size(Esib), "\t", Size(Nsib), "\t", Size(Asib), "\t", Iout/Log(2.0), "\t", Iout/Log(Float(Size(Esib))), "\n");
+G2 := Group(PermList([4, 5, 6, 7, 8, 9, 1, 2, 3]), PermList([2, 3, 1, 4, 5, 6, 7, 8, 9]));;
+Print("gs3_std\t2\t", Size(G2), "\t", Length(ConjugacyClasses(G2)), "\n");
+QUIT;

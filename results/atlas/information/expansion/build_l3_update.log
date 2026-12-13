@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/home/pedro/Documents/code/geometry_cohomology_gap/results/atlas/information/expansion/build_l3_update.py", line 17, in <module>
+    con=sqlite3.connect(DB); cur=con.cursor()
+sqlite3.OperationalError: unable to open database file

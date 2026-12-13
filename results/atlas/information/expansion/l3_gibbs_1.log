@@ -1,0 +1,29 @@
+families: 13
+V10_A_min_L3         n= 3 uniform  H=-0.00000000 m2=0.07891667
+V10_A_min_L3         n= 3 skew     H=0.04068507 m2=0.38297000
+V6_T1_L3             n= 3 uniform  H=0.00000000 m2=0.24845679
+V6_T1_L3             n= 3 skew     H=0.01031263 m2=0.44531250
+V8_S_min_L3          n= 3 uniform  H=-0.00000000 m2=0.10883247
+V8_S_min_L3          n= 3 skew     H=0.03707318 m2=0.44324219
+V8_T15_L3            n= 3 uniform  H=0.00000000 m2=0.15567130
+V8_T15_L3            n= 3 skew     H=0.04923896 m2=0.53332520
+V8_T18_L3            n= 3 uniform  H=0.00000000 m2=0.13326389
+V8_T18_L3            n= 3 skew     H=0.11352100 m2=0.67042012
+V8_T19_L3            n= 3 uniform  H=0.00000000 m2=0.18107096
+V8_T19_L3            n= 3 skew     H=0.10853330 m2=0.69549813
+V8_T24_L3            n= 3 uniform  H=-0.00000000 m2=0.15098090
+V8_T24_L3            n= 3 skew     H=0.10846909 m2=0.69325225
+V8_T37_L3            n= 3 uniform  H=-0.00000000 m2=0.17031973
+V8_T37_L3            n= 3 skew     H=0.04366260 m2=0.50645065
+V8_T49_L3            n= 3 uniform  H=0.00000000 m2=0.09006076
+V8_T49_L3            n= 3 skew     H=0.04060486 m2=0.38648437
+V8_T8_L3             n= 3 uniform  H=0.00000000 m2=0.17296007
+V8_T8_L3             n= 3 skew     H=0.04211851 m2=0.50195312
+V9_A_min_L3          n= 3 uniform  H=0.00000000 m2=0.10021338
+V9_A_min_L3          n= 3 skew     H=0.03608409 m2=0.44480110
+V9_T15_L3            n= 3 uniform  H=0.00000000 m2=0.17238226
+V9_T15_L3            n= 3 skew     H=0.06103389 m2=0.55256291
+V9_T31_L3            n= 3 uniform  H=0.00000000 m2=0.07152111
+V9_T31_L3            n= 3 skew     H=0.03347519 m2=0.18413087
+wrote /home/pedro/Documents/code/geometry_cohomology_gap/results/atlas/information/expansion/l3_gibbs_1.tsv
+wrote /home/pedro/Documents/code/geometry_cohomology_gap/results/atlas/information/expansion/l3_gibbs_1.json

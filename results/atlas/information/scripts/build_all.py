@@ -129,6 +129,7 @@ STEPS = [
     "build_axis_separation.py",
     "build_law_ledger.py",
     "build_atlas_registry.py",
+    "build_family_expansion.py",
 ]
 
 

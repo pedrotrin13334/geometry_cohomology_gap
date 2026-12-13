@@ -1,0 +1,201 @@
+families: 66
+grank_A5A10          n= 1 uniform  H=0.00000000 m2=0.18875000
+grank_A5A10          n= 1 skew     H=0.02439948 m2=0.42944444
+grank_A5A10          n= 1 kubo_mori 0.6071438767820108
+grank_A5A11          n= 1 uniform  H=0.00000000 m2=0.20568182
+grank_A5A11          n= 1 skew     H=0.02084982 m2=0.48131313
+grank_A5A11          n= 1 kubo_mori 0.4216142588201379
+grank_A5A12          n= 1 uniform  H=-0.00000000 m2=0.17291667
+grank_A5A12          n= 1 skew     H=0.02416367 m2=0.42037037
+grank_A5A12          n= 1 kubo_mori 0.5739857331386793
+grank_A5A2           n= 1 uniform  H=-0.00000000 m2=0.50000000
+grank_A5A2           n= 1 skew     H=0.00535368 m2=0.57600000
+grank_A5A2           n= 1 kubo_mori 0.1518904803405642
+grank_A5A3           n= 1 uniform  H=0.00000000 m2=0.43333333
+grank_A5A3           n= 1 skew     H=0.01449599 m2=0.59166667
+grank_A5A3           n= 1 kubo_mori 0.5689269548238333
+grank_A5A4           n= 1 uniform  H=0.00000000 m2=0.33125000
+grank_A5A4           n= 1 skew     H=0.02191430 m2=0.51111111
+grank_A5A4           n= 1 kubo_mori 0.6655248966511654
+grank_A5A5           n= 1 uniform  H=0.00000000 m2=0.34000000
+grank_A5A5           n= 1 skew     H=0.01868258 m2=0.60888889
+grank_A5A5           n= 1 kubo_mori 0.41183008757914896
+grank_A5A6           n= 1 uniform  H=0.00000000 m2=0.25208333
+grank_A5A6           n= 1 skew     H=0.02397196 m2=0.46574074
+grank_A5A6           n= 1 kubo_mori 0.691230623381161
+grank_A5A7           n= 1 uniform  H=0.00000000 m2=0.26964286
+grank_A5A7           n= 1 skew     H=0.02010322 m2=0.54206349
+grank_A5A7           n= 1 kubo_mori 0.4333767653178572
+grank_A5A8           n= 1 uniform  H=-0.00000000 m2=0.21250000
+grank_A5A8           n= 1 skew     H=0.02449896 m2=0.44305556
+grank_A5A8           n= 1 kubo_mori 0.6483739384081701
+grank_A5A9           n= 1 uniform  H=-0.00000000 m2=0.23055556
+grank_A5A9           n= 1 skew     H=0.02061872 m2=0.50493827
+grank_A5A9           n= 1 kubo_mori 0.4291500173769182
+grank_A5S10          n= 1 uniform  H=0.00000000 m2=0.22125000
+grank_A5S10          n= 1 skew     H=0.02186253 m2=0.48277778
+grank_A5S10          n= 1 kubo_mori 0.40291201983784014
+grank_A5S11          n= 1 uniform  H=-0.00000000 m2=0.20965909
+grank_A5S11          n= 1 skew     H=0.02181538 m2=0.47297980
+grank_A5S11          n= 1 kubo_mori 0.39886088280033133
+grank_A5S12          n= 1 uniform  H=0.00000000 m2=0.20000000
+grank_A5S12          n= 1 skew     H=0.02177270 m2=0.46481481
+grank_A5S12          n= 1 kubo_mori 0.39539104080491183
+grank_A5S2           n= 1 uniform  H=0.00000000 m2=0.62222222
+grank_A5S2           n= 1 skew     H=0.02154061 m2=0.82500000
+grank_A5S2           n= 1 kubo_mori 0.9019413081036459
+grank_A5S3           n= 1 uniform  H=-0.00000000 m2=0.51875000
+grank_A5S3           n= 1 skew     H=0.02450999 m2=0.73425926
+grank_A5S3           n= 1 kubo_mori 0.45887285134444267
+grank_A5S4           n= 1 uniform  H=-0.00000000 m2=0.41250000
+grank_A5S4           n= 1 skew     H=0.02237025 m2=0.64444444
+grank_A5S4           n= 1 kubo_mori 0.4494431075473822
+grank_A5S5           n= 1 uniform  H=0.00000000 m2=0.34875000
+grank_A5S5           n= 1 skew     H=0.02209174 m2=0.59055556
+grank_A5S5           n= 1 kubo_mori 0.4379313207507491
+grank_A5S6           n= 1 uniform  H=-0.00000000 m2=0.30625000
+grank_A5S6           n= 1 skew     H=0.02206335 m2=0.55462963
+grank_A5S6           n= 1 kubo_mori 0.428364042629674
+grank_A5S7           n= 1 uniform  H=-0.00000000 m2=0.27589286
+grank_A5S7           n= 1 skew     H=0.02202161 m2=0.52896825
+grank_A5S7           n= 1 kubo_mori 0.420199263466896
+grank_A5S8           n= 1 uniform  H=-0.00000000 m2=0.25312500
+grank_A5S8           n= 1 skew     H=0.02196843 m2=0.50972222
+grank_A5S8           n= 1 kubo_mori 0.41337794240168263
+grank_A5S9           n= 1 uniform  H=-0.00000000 m2=0.23541667
+grank_A5S9           n= 1 skew     H=0.02191400 m2=0.49475309
+grank_A5S9           n= 1 kubo_mori 0.40768940165067474
+grank_A6A10          n= 1 uniform  H=0.00000000 m2=0.17812500
+grank_A6A10          n= 1 skew     H=0.02415743 m2=0.42175926
+grank_A6A10          n= 1 kubo_mori 0.6067311725034933
+grank_A6A11          n= 1 uniform  H=-0.00000000 m2=0.19602273
+grank_A6A11          n= 1 skew     H=0.02059494 m2=0.47432660
+grank_A6A11          n= 1 kubo_mori 0.42176991508938233
+grank_A6A12          n= 1 uniform  H=0.00000000 m2=0.16406250
+grank_A6A12          n= 1 skew     H=0.02395153 m2=0.41396605
+grank_A6A12          n= 1 kubo_mori 0.5736761255239902
+grank_A6A2           n= 1 uniform  H=-0.00000000 m2=0.35416667
+grank_A6A2           n= 1 skew     H=0.00901370 m2=0.42750000
+grank_A6A2           n= 1 kubo_mori 0.23314653554600248
+grank_A6A3           n= 1 uniform  H=0.00000000 m2=0.37037037
+grank_A6A3           n= 1 skew     H=0.01369031 m2=0.54513889
+grank_A6A3           n= 1 kubo_mori 0.5538894030090661
+grank_A6A4           n= 1 uniform  H=0.00000000 m2=0.30468750
+grank_A6A4           n= 1 skew     H=0.02176025 m2=0.49189815
+grank_A6A4           n= 1 kubo_mori 0.6706005740220484
+grank_A6A5           n= 1 uniform  H=-0.00000000 m2=0.31875000
+grank_A6A5           n= 1 skew     H=0.01822091 m2=0.59351852
+grank_A6A5           n= 1 kubo_mori 0.41366137009011406
+grank_A6A6           n= 1 uniform  H=-0.00000000 m2=0.23437500
+grank_A6A6           n= 1 skew     H=0.02367385 m2=0.45293210
+grank_A6A6           n= 1 kubo_mori 0.6910671031073231
+grank_A6A7           n= 1 uniform  H=-0.00000000 m2=0.25446429
+grank_A6A7           n= 1 skew     H=0.01973027 m2=0.53108466
+grank_A6A7           n= 1 kubo_mori 0.4338699926150761
+grank_A6A8           n= 1 uniform  H=0.00000000 m2=0.19921875
+grank_A6A8           n= 1 skew     H=0.02422283 m2=0.43344907
+grank_A6A8           n= 1 kubo_mori 0.6478829372080359
+grank_A6A9           n= 1 uniform  H=0.00000000 m2=0.21875000
+grank_A6A9           n= 1 skew     H=0.02031466 m2=0.49639918
+grank_A6A9           n= 1 kubo_mori 0.4293816346956439
+grank_A6S10          n= 1 uniform  H=0.00000000 m2=0.20729167
+grank_A6S10          n= 1 skew     H=0.02149757 m2=0.47361111
+grank_A6S10          n= 1 kubo_mori 0.4038015147623435
+grank_A6S11          n= 1 uniform  H=0.00000000 m2=0.19696970
+grank_A6S11          n= 1 skew     H=0.02148362 m2=0.46464646
+grank_A6S11          n= 1 kubo_mori 0.3997092990078777
+grank_A6S12          n= 1 uniform  H=0.00000000 m2=0.18836806
+grank_A6S12          n= 1 skew     H=0.02146864 m2=0.45717593
+grank_A6S12          n= 1 kubo_mori 0.3961992518530158
+grank_A6S2           n= 1 uniform  H=0.00000000 m2=0.52777778
+grank_A6S2           n= 1 skew     H=0.02022696 m2=0.75520833
+grank_A6S2           n= 1 kubo_mori 0.8776453482742642
+grank_A6S3           n= 1 uniform  H=-0.00000000 m2=0.47222222
+grank_A6S3           n= 1 skew     H=0.02334635 m2=0.70370370
+grank_A6S3           n= 1 kubo_mori 0.45883800599176083
+grank_A6S4           n= 1 uniform  H=-0.00000000 m2=0.37760417
+grank_A6S4           n= 1 skew     H=0.02147497 m2=0.62152778
+grank_A6S4           n= 1 kubo_mori 0.4500273274194031
+grank_A6S5           n= 1 uniform  H=-0.00000000 m2=0.32083333
+grank_A6S5           n= 1 skew     H=0.02136745 m2=0.57222222
+grank_A6S5           n= 1 kubo_mori 0.43879245032721137
+grank_A6S6           n= 1 uniform  H=-0.00000000 m2=0.28298611
+grank_A6S6           n= 1 skew     H=0.02145700 m2=0.53935185
+grank_A6S6           n= 1 kubo_mori 0.42932596827020786
+grank_A6S7           n= 1 uniform  H=0.00000000 m2=0.25595238
+grank_A6S7           n= 1 skew     H=0.02150086 m2=0.51587302
+grank_A6S7           n= 1 kubo_mori 0.421179948653799
+grank_A6S8           n= 1 uniform  H=-0.00000000 m2=0.23567708
+grank_A6S8           n= 1 skew     H=0.02151238 m2=0.49826389
+grank_A6S8           n= 1 kubo_mori 0.41434078964148074
+grank_A6S9           n= 1 uniform  H=-0.00000000 m2=0.21990741
+grank_A6S9           n= 1 skew     H=0.02150849 m2=0.48456790
+grank_A6S9           n= 1 kubo_mori 0.40861860087026475
+grank_S5S10          n= 1 uniform  H=0.00000000 m2=0.21312500
+grank_S5S10          n= 1 skew     H=0.02159366 m2=0.47694444
+grank_S5S10          n= 1 kubo_mori 0.40368139165607575
+grank_S5S11          n= 1 uniform  H=-0.00000000 m2=0.20227273
+grank_S5S11          n= 1 skew     H=0.02157038 m2=0.46767677
+grank_S5S11          n= 1 kubo_mori 0.3995973418610981
+grank_S5S12          n= 1 uniform  H=0.00000000 m2=0.19322917
+grank_S5S12          n= 1 skew     H=0.02154772 m2=0.45995370
+grank_S5S12          n= 1 kubo_mori 0.39609450211997826
+grank_S5S2           n= 1 uniform  H=0.00000000 m2=0.57222222
+grank_S5S2           n= 1 skew     H=0.02066304 m2=0.78437500
+grank_S5S2           n= 1 kubo_mori 0.9068217401772681
+grank_S5S3           n= 1 uniform  H=0.00000000 m2=0.49166667
+grank_S5S3           n= 1 skew     H=0.02373191 m2=0.71481481
+grank_S5S3           n= 1 kubo_mori 0.4585892219596631
+grank_S5S4           n= 1 uniform  H=0.00000000 m2=0.39218750
+grank_S5S4           n= 1 skew     H=0.02174390 m2=0.62986111
+grank_S5S4           n= 1 kubo_mori 0.4498280445334737
+grank_S5S5           n= 1 uniform  H=0.00000000 m2=0.33250000
+grank_S5S5           n= 1 skew     H=0.02157465 m2=0.57888889
+grank_S5S5           n= 1 kubo_mori 0.4386127431550291
+grank_S5S6           n= 1 uniform  H=0.00000000 m2=0.29270833
+grank_S5S6           n= 1 skew     H=0.02162540 m2=0.54490741
+grank_S5S6           n= 1 kubo_mori 0.4291607797275402
+grank_S5S7           n= 1 uniform  H=0.00000000 m2=0.26428571
+grank_S5S7           n= 1 skew     H=0.02164264 m2=0.52063492
+grank_S5S7           n= 1 kubo_mori 0.42102805428165674
+grank_S5S8           n= 1 uniform  H=-0.00000000 m2=0.24296875
+grank_S5S8           n= 1 skew     H=0.02163478 m2=0.50243056
+grank_S5S8           n= 1 kubo_mori 0.41420083302240196
+grank_S5S9           n= 1 uniform  H=-0.00000000 m2=0.22638889
+grank_S5S9           n= 1 skew     H=0.02161616 m2=0.48827160
+grank_S5S9           n= 1 kubo_mori 0.4084891969393953
+grank_S6S10          n= 1 uniform  H=-0.00000000 m2=0.20937500
+grank_S6S10          n= 1 skew     H=0.02150364 m2=0.47453704
+grank_S6S10          n= 1 kubo_mori 0.4038917746544346
+grank_S6S11          n= 1 uniform  H=0.00000000 m2=0.19886364
+grank_S6S11          n= 1 skew     H=0.02148859 m2=0.46548822
+grank_S6S11          n= 1 kubo_mori 0.3997979194323585
+grank_S6S12          n= 1 uniform  H=0.00000000 m2=0.19010417
+grank_S6S12          n= 1 skew     H=0.02147279 m2=0.45794753
+grank_S6S12          n= 1 kubo_mori 0.39628551654386646
+grank_S6S2           n= 1 uniform  H=0.00000000 m2=0.54629630
+grank_S6S2           n= 1 skew     H=0.02034016 m2=0.76562500
+grank_S6S2           n= 1 kubo_mori 0.9114784848610232
+grank_S6S3           n= 1 uniform  H=-0.00000000 m2=0.47916667
+grank_S6S3           n= 1 skew     H=0.02343825 m2=0.70679012
+grank_S6S3           n= 1 kubo_mori 0.4586024155487341
+grank_S6S4           n= 1 uniform  H=0.00000000 m2=0.38281250
+grank_S6S4           n= 1 skew     H=0.02152047 m2=0.62384259
+grank_S6S4           n= 1 kubo_mori 0.44997444863026376
+grank_S6S5           n= 1 uniform  H=0.00000000 m2=0.32500000
+grank_S6S5           n= 1 skew     H=0.02139476 m2=0.57407407
+grank_S6S5           n= 1 kubo_mori 0.4388200440971813
+grank_S6S6           n= 1 uniform  H=-0.00000000 m2=0.28645833
+grank_S6S6           n= 1 skew     H=0.02147520 m2=0.54089506
+grank_S6S6           n= 1 kubo_mori 0.429390060198199
+grank_S6S7           n= 1 uniform  H=-0.00000000 m2=0.25892857
+grank_S6S7           n= 1 skew     H=0.02151385 m2=0.51719577
+grank_S6S7           n= 1 kubo_mori 0.4212608817011885
+grank_S6S8           n= 1 uniform  H=0.00000000 m2=0.23828125
+grank_S6S8           n= 1 skew     H=0.02152212 m2=0.49942130
+grank_S6S8           n= 1 kubo_mori 0.4144289750999432
+grank_S6S9           n= 1 uniform  H=0.00000000 m2=0.22222222
+grank_S6S9           n= 1 skew     H=0.02151608 m2=0.48559671
+grank_S6S9           n= 1 kubo_mori 0.4087091211667442
+wrote /home/pedro/Documents/code/geometry_cohomology_gap/results/atlas/information/expansion/grank_gibbs.tsv
+wrote /home/pedro/Documents/code/geometry_cohomology_gap/results/atlas/information/expansion/grank_gibbs.json

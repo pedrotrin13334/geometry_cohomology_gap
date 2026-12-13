@@ -1,0 +1,45 @@
+families: 21
+V4_A_min_L3          n= 3 uniform  H=0.00000000 m2=0.15885417
+V4_A_min_L3          n= 3 skew     H=0.03828929 m2=0.41468750
+V4_T2_L3             n= 3 uniform  H=0.00000000 m2=0.30208333
+V4_T2_L3             n= 3 skew     H=0.07653033 m2=0.71875000
+V4_T5_L3             n= 3 uniform  H=0.00000000 m2=0.20833333
+V4_T5_L3             n= 3 skew     H=0.03759270 m2=0.53250000
+V4_V4_min_L3         n= 3 uniform  H=0.00000000 m2=0.30208333
+V4_V4_min_L3         n= 3 skew     H=0.07653033 m2=0.71875000
+V5_S_min_L3          n= 3 uniform  H=-0.00000000 m2=0.16411111
+V5_S_min_L3          n= 3 skew     H=0.03692846 m2=0.49396000
+V6_A_min_L3          n= 3 uniform  H=-0.00000000 m2=0.11046811
+V6_A_min_L3          n= 3 skew     H=0.03971388 m2=0.39384259
+V6_T5_L3             n= 3 uniform  H=0.00000000 m2=0.14293981
+V6_T5_L3             n= 3 skew     H=0.03951866 m2=0.27145833
+V6_T7_L3             n= 3 uniform  H=0.00000000 m2=0.16866712
+V6_T7_L3             n= 3 skew     H=0.06514212 m2=0.47922092
+V7_T1_L3             n= 3 uniform  H=-0.00000000 m2=0.23469388
+V7_T1_L3             n= 3 skew     H=0.01014847 m2=0.43367347
+V8_Q8_min_L3         n= 3 uniform  H=0.00000000 m2=0.18962191
+V8_Q8_min_L3         n= 3 skew     H=0.05633855 m2=0.56158447
+V8_T11_L3            n= 3 uniform  H=0.00000000 m2=0.14158951
+V8_T11_L3            n= 3 skew     H=0.05083427 m2=0.36480713
+V8_T12_L3            n= 3 uniform  H=0.00000000 m2=0.16899957
+V8_T12_L3            n= 3 skew     H=0.03825179 m2=0.51052734
+V8_T1_L3             n= 3 uniform  H=0.00000000 m2=0.22482639
+V8_T1_L3             n= 3 skew     H=0.01003035 m2=0.42529297
+V8_T34_L3            n= 3 uniform  H=0.00000000 m2=0.13341532
+V8_T34_L3            n= 3 skew     H=0.04988452 m2=0.36029816
+V8_T41_L3            n= 3 uniform  H=-0.00000000 m2=0.16875868
+V8_T41_L3            n= 3 skew     H=0.11337434 m2=0.69952019
+V9_T10_L3            n= 3 uniform  H=0.00000000 m2=0.14976545
+V9_T10_L3            n= 3 skew     H=0.05257452 m2=0.38365108
+V9_T16_L3            n= 3 uniform  H=0.00000000 m2=0.13870790
+V9_T16_L3            n= 3 skew     H=0.06588109 m2=0.54036720
+V9_T1_L3             n= 3 uniform  H=0.00000000 m2=0.21742112
+V9_T1_L3             n= 3 skew     H=0.00994111 m2=0.41898148
+V9_T28_L3            n= 3 uniform  H=0.00000000 m2=0.07420955
+V9_T28_L3            n= 3 skew     H=0.02371233 m2=0.19348798
+V9_T29_L3            n= 3 uniform  H=0.00000000 m2=0.07683661
+V9_T29_L3            n= 3 skew     H=0.04167113 m2=0.17307191
+V9_T33_L3            n= 3 uniform  H=0.00000000 m2=0.10021338
+V9_T33_L3            n= 3 skew     H=0.03608409 m2=0.44480110
+wrote /home/pedro/Documents/code/geometry_cohomology_gap/results/atlas/information/expansion/l3_gibbs_8.tsv
+wrote /home/pedro/Documents/code/geometry_cohomology_gap/results/atlas/information/expansion/l3_gibbs_8.json

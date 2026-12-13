@@ -1,0 +1,33 @@
+families: 15
+V10_S_min_L3         n= 3 uniform  H=-0.00000000 m2=0.09308333
+V10_S_min_L3         n= 3 skew     H=0.03718022 m2=0.42807000
+V4_T1_L3             n= 3 uniform  H=0.00000000 m2=0.30208333
+V4_T1_L3             n= 3 skew     H=0.01116300 m2=0.49023437
+V5_A_min_L3          n= 3 uniform  H=0.00000000 m2=0.16266667
+V5_A_min_L3          n= 3 skew     H=0.03406632 m2=0.51328000
+V5_T2_L3             n= 3 uniform  H=-0.00000000 m2=0.23166667
+V5_T2_L3             n= 3 skew     H=0.03712504 m2=0.55796000
+V8_T10_L3            n= 3 uniform  H=-0.00000000 m2=0.13693576
+V8_T10_L3            n= 3 skew     H=0.03746240 m2=0.34617187
+V8_T21_L3            n= 3 uniform  H=0.00000000 m2=0.15215085
+V8_T21_L3            n= 3 skew     H=0.05273886 m2=0.36814880
+V8_T22_L3            n= 3 uniform  H=0.00000000 m2=0.13326389
+V8_T22_L3            n= 3 skew     H=0.10253654 m2=0.68700175
+V8_T25_L3            n= 3 uniform  H=-0.00000000 m2=0.18661160
+V8_T25_L3            n= 3 skew     H=0.11155644 m2=0.69787295
+V8_T29_L3            n= 3 uniform  H=0.00000000 m2=0.15751736
+V8_T29_L3            n= 3 skew     H=0.11924231 m2=0.67854652
+V8_T2_L3             n= 3 uniform  H=0.00000000 m2=0.20898437
+V8_T2_L3             n= 3 skew     H=0.04350698 m2=0.53773437
+V8_T38_L3            n= 3 uniform  H=-0.00000000 m2=0.10168306
+V8_T38_L3            n= 3 skew     H=0.03697655 m2=0.16889191
+V8_T50_L3            n= 3 uniform  H=-0.00000000 m2=0.10883247
+V8_T50_L3            n= 3 skew     H=0.03707318 m2=0.44324219
+V9_S_min_L3          n= 3 uniform  H=0.00000000 m2=0.09992760
+V9_S_min_L3          n= 3 skew     H=0.03713007 m2=0.43471193
+V9_T20_L3            n= 3 uniform  H=0.00000000 m2=0.09663161
+V9_T20_L3            n= 3 skew     H=0.03539970 m2=0.18535397
+V9_T32_L3            n= 3 uniform  H=0.00000000 m2=0.12788161
+V9_T32_L3            n= 3 skew     H=0.09631234 m2=0.59167574
+wrote /home/pedro/Documents/code/geometry_cohomology_gap/results/atlas/information/expansion/l3_gibbs_2.tsv
+wrote /home/pedro/Documents/code/geometry_cohomology_gap/results/atlas/information/expansion/l3_gibbs_2.json
