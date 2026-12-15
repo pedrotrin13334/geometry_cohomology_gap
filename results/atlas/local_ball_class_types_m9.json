@@ -1,0 +1,134 @@
+{
+ "m": 9,
+ "cap": 1000000,
+ "capped": false,
+ "rows": [
+  {
+   "R": 0,
+   "ball": 1,
+   "types": 1,
+   "new_types": 1
+  },
+  {
+   "R": 1,
+   "ball": 5,
+   "types": 3,
+   "new_types": 2
+  },
+  {
+   "R": 2,
+   "ball": 15,
+   "types": 4,
+   "new_types": 1
+  },
+  {
+   "R": 3,
+   "ball": 41,
+   "types": 6,
+   "new_types": 2
+  },
+  {
+   "R": 4,
+   "ball": 103,
+   "types": 7,
+   "new_types": 1
+  },
+  {
+   "R": 5,
+   "ball": 245,
+   "types": 10,
+   "new_types": 3
+  },
+  {
+   "R": 6,
+   "ball": 572,
+   "types": 13,
+   "new_types": 3
+  },
+  {
+   "R": 7,
+   "ball": 1270,
+   "types": 13,
+   "new_types": 0
+  },
+  {
+   "R": 8,
+   "ball": 2747,
+   "types": 14,
+   "new_types": 1
+  },
+  {
+   "R": 9,
+   "ball": 5777,
+   "types": 15,
+   "new_types": 1
+  },
+  {
+   "R": 10,
+   "ball": 11585,
+   "types": 15,
+   "new_types": 0
+  },
+  {
+   "R": 11,
+   "ball": 22278,
+   "types": 16,
+   "new_types": 1
+  },
+  {
+   "R": 12,
+   "ball": 40416,
+   "types": 16,
+   "new_types": 0
+  },
+  {
+   "R": 13,
+   "ball": 67477,
+   "types": 16,
+   "new_types": 0
+  },
+  {
+   "R": 14,
+   "ball": 101782,
+   "types": 16,
+   "new_types": 0
+  },
+  {
+   "R": 15,
+   "ball": 138148,
+   "types": 16,
+   "new_types": 0
+  },
+  {
+   "R": 16,
+   "ball": 166270,
+   "types": 16,
+   "new_types": 0
+  },
+  {
+   "R": 17,
+   "ball": 179316,
+   "types": 16,
+   "new_types": 0
+  },
+  {
+   "R": 18,
+   "ball": 181366,
+   "types": 16,
+   "new_types": 0
+  },
+  {
+   "R": 19,
+   "ball": 181435,
+   "types": 16,
+   "new_types": 0
+  },
+  {
+   "R": 20,
+   "ball": 181439,
+   "types": 16,
+   "new_types": 0
+  }
+ ],
+ "wall_s": 1.21547532081604
+}

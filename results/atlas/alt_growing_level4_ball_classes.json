@@ -1,0 +1,82 @@
+{
+ "generated": "2026-12-14T00:37:34.530920+00:00",
+ "source": "alt_growing_level_ball_classes",
+ "model": "growing alternating tower, level 4, 1680 points",
+ "degrees": [
+  5,
+  6,
+  7,
+  8
+ ],
+ "cap": 250000,
+ "capped": false,
+ "rows": [
+  {
+   "R": 0,
+   "ball": 1,
+   "types": 1,
+   "new_types": 1
+  },
+  {
+   "R": 1,
+   "ball": 5,
+   "types": 3,
+   "new_types": 2
+  },
+  {
+   "R": 2,
+   "ball": 17,
+   "types": 5,
+   "new_types": 2
+  },
+  {
+   "R": 3,
+   "ball": 53,
+   "types": 9,
+   "new_types": 4
+  },
+  {
+   "R": 4,
+   "ball": 161,
+   "types": 19,
+   "new_types": 10
+  },
+  {
+   "R": 5,
+   "ball": 485,
+   "types": 40,
+   "new_types": 21
+  },
+  {
+   "R": 6,
+   "ball": 1457,
+   "types": 94,
+   "new_types": 54
+  },
+  {
+   "R": 7,
+   "ball": 4373,
+   "types": 217,
+   "new_types": 123
+  },
+  {
+   "R": 8,
+   "ball": 13121,
+   "types": 535,
+   "new_types": 318
+  },
+  {
+   "R": 9,
+   "ball": 39347,
+   "types": 1271,
+   "new_types": 736
+  },
+  {
+   "R": 10,
+   "ball": 117961,
+   "types": 3049,
+   "new_types": 1778
+  }
+ ],
+ "wall_s": 119.41083455085754
+}

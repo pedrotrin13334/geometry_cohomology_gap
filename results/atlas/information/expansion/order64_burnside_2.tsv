@@ -1,0 +1,80 @@
+#I  autpgrp package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  alnuth package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  crisp package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  ctbllib package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  factint package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  irredsol package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  laguna package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  packagemanager package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  polenta package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  resclasses package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  sophus package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  tomlib package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+BURN	135	4	4	16	true
+BURN	140	8	8	8	true
+BURN	141	8	8	8	true
+BURN	144	8	8	8	true
+BURN	149	8	8	8	true
+BURN	150	8	8	8	true
+BURN	150	8	8	8	true
+BURN	157	8	8	8	true
+BURN	158	8	8	8	true
+BURN	159	8	8	8	true
+BURN	162	8	8	8	true
+BURN	163	8	8	8	true
+BURN	165	8	8	8	true
+BURN	170	8	8	8	true
+BURN	171	8	8	8	true
+BURN	171	8	8	8	true
+BURN	177	8	8	8	true
+BURN	177	8	8	8	true
+BURN	182	8	8	8	true
+BURN	190	4	4	16	true
+BURN	215	4	4	16	true
+BURN	215	4	4	16	true
+BURN	215	4	4	16	true
+BURN	215	4	4	16	true
+BURN	216	4	4	16	true
+BURN	216	4	4	16	true
+BURN	216	4	4	16	true
+BURN	216	4	4	16	true
+BURN	219	4	4	16	true
+BURN	219	4	4	16	true
+BURN	241	4	4	16	true
+BURN	241	4	4	16	true
+BURN	241	4	4	16	true
+BURN	241	4	4	16	true
+BURN	241	4	4	16	true
+BURN	241	4	4	16	true
+BURN	242	4	4	16	true
+BURN	242	4	4	16	true
+BURN	242	4	4	16	true
+BURN	242	4	4	16	true
+BURN	242	4	4	16	true
+BURN	242	4	4	16	true
+BURN	242	4	4	16	true
+BURN	242	4	4	16	true
+BURN	242	4	4	16	true
+BURN	242	4	4	16	true
+BURN	242	4	4	16	true
+BURN	242	4	4	16	true
+BURN	254	4	4	16	true
+BURN	254	4	4	16	true
+BURN	254	4	4	16	true
+BURN	254	4	4	16	true
+BURN	254	8	8	8	true
+BURN	254	8	8	8	true
+BURN	256	4	4	16	true
+BURN	256	4	4	16	true

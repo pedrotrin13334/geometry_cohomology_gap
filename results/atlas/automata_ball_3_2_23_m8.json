@@ -1,0 +1,86 @@
+{
+ "source": "automata_ball_census",
+ "states": 3,
+ "alphabet": 2,
+ "index": 23,
+ "level": 8,
+ "cap": 200000,
+ "capped": false,
+ "rows": [
+  {
+   "R": 0,
+   "ball": 1,
+   "types": 1
+  },
+  {
+   "R": 1,
+   "ball": 7,
+   "types": 3
+  },
+  {
+   "R": 2,
+   "ball": 22,
+   "types": 7
+  },
+  {
+   "R": 3,
+   "ball": 43,
+   "types": 8
+  },
+  {
+   "R": 4,
+   "ball": 71,
+   "types": 11
+  },
+  {
+   "R": 5,
+   "ball": 106,
+   "types": 11
+  },
+  {
+   "R": 6,
+   "ball": 148,
+   "types": 13
+  },
+  {
+   "R": 7,
+   "ball": 197,
+   "types": 13
+  },
+  {
+   "R": 8,
+   "ball": 253,
+   "types": 16
+  },
+  {
+   "R": 9,
+   "ball": 316,
+   "types": 16
+  },
+  {
+   "R": 10,
+   "ball": 386,
+   "types": 16
+  },
+  {
+   "R": 11,
+   "ball": 463,
+   "types": 17
+  },
+  {
+   "R": 12,
+   "ball": 547,
+   "types": 19
+  },
+  {
+   "R": 13,
+   "ball": 638,
+   "types": 19
+  },
+  {
+   "R": 14,
+   "ball": 736,
+   "types": 19
+  }
+ ]
+}

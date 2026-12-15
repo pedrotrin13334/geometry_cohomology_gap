@@ -1,0 +1,65 @@
+{
+ "mode": "alt4",
+ "N": 1680,
+ "beta": 1.1852461598882145,
+ "gamma_max": 0.7233621726708385,
+ "gamma_mean": 0.40018715294223567,
+ "rows": [
+  {
+   "R": 1,
+   "ball": 5,
+   "types": 2,
+   "maxfib": 2,
+   "meanfib": 2.0
+  },
+  {
+   "R": 2,
+   "ball": 17,
+   "types": 4,
+   "maxfib": 4,
+   "meanfib": 4.0
+  },
+  {
+   "R": 3,
+   "ball": 53,
+   "types": 8,
+   "maxfib": 10,
+   "meanfib": 6.5
+  },
+  {
+   "R": 4,
+   "ball": 161,
+   "types": 18,
+   "maxfib": 22,
+   "meanfib": 8.88888888888889
+  },
+  {
+   "R": 5,
+   "ball": 485,
+   "types": 39,
+   "maxfib": 34,
+   "meanfib": 12.41025641025641
+  },
+  {
+   "R": 6,
+   "ball": 1457,
+   "types": 93,
+   "maxfib": 72,
+   "meanfib": 15.655913978494624
+  },
+  {
+   "R": 7,
+   "ball": 4373,
+   "types": 216,
+   "maxfib": 150,
+   "meanfib": 20.24074074074074
+  },
+  {
+   "R": 8,
+   "ball": 13121,
+   "types": 534,
+   "maxfib": 326,
+   "meanfib": 24.56928838951311
+  }
+ ]
+}

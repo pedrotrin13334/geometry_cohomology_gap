@@ -1,0 +1,39 @@
+{
+  "group": "alternating tower W_4 = A_8 wr A_7 wr A_6 wr A_5",
+  "generators": "X, Y from build_gens(4) (self-similar 2-generator set)",
+  "point_count": 1680,
+  "invariant": "exact_invariant (recursive split-class data)",
+  "rows": [
+    {"R": 1, "ball": 5,     "invariants": 4,    "max_fiber": 2,   "beta": 1.609, "gamma_max": 0.693, "margin": 0.916},
+    {"R": 2, "ball": 17,    "invariants": 10,   "max_fiber": 4,   "beta": 1.417, "gamma_max": 0.693, "margin": 0.723},
+    {"R": 3, "ball": 53,    "invariants": 17,   "max_fiber": 8,   "beta": 1.323, "gamma_max": 0.693, "margin": 0.630},
+    {"R": 4, "ball": 161,   "invariants": 37,   "max_fiber": 14,  "beta": 1.270, "gamma_max": 0.660, "margin": 0.611},
+    {"R": 5, "ball": 485,   "invariants": 79,   "max_fiber": 28,  "beta": 1.237, "gamma_max": 0.666, "margin": 0.570},
+    {"R": 6, "ball": 1457,  "invariants": 187,  "max_fiber": 44,  "beta": 1.214, "gamma_max": 0.631, "margin": 0.583},
+    {"R": 7, "ball": 4373,  "invariants": 443,  "max_fiber": 86,  "beta": 1.198, "gamma_max": 0.636, "margin": 0.561},
+    {"R": 8, "ball": 13121, "invariants": 1107, "max_fiber": 152, "beta": 1.185, "gamma_max": 0.628, "margin": 0.557}
+  ],
+  "identity_invariant_fiber_at_R8": 1,
+  "top_fibers_at_R8": [
+    {"count": 152, "description": "nontrivial recursive data, top cycle (1,1,3) with repeated sections"},
+    {"count": 112, "description": "top cycle (5,) split 0"},
+    {"count": 108, "description": "top cycle (5,) split 1"},
+    {"count": 99,  "description": "top cycle (5,) split 1, sections (7,)-cycles"},
+    {"count": 99,  "description": "top cycle (5,) split 0, sections (7,)-cycles"}
+  ],
+  "finding": "max-fiber growth rate gamma_max ~ 0.63 stable from R=4 on, ball rate beta ~ 1.19 and falling, margin beta - gamma_max ~ 0.56 positive at every computed radius. The identity invariant has fiber 1, so the extremal fibers are nontrivial repetitive data, not the near-identity class.",
+  "entropy_gap_lemma_F": "#(ball elements sharing one exact invariant) <= e^{gamma R} with gamma < beta implies classes >= e^{(beta-gamma)R} by the transfer principle.",
+  "fiber_distribution": [
+    {"R": 1, "ball": 5,     "invariants": 4,    "median": 1, "mean": 1.2,  "mass_le_8": 1.00, "mass_le_16": 1.00, "mass_le_32": 1.00, "max": 2},
+    {"R": 2, "ball": 17,    "invariants": 10,   "median": 2, "mean": 1.7,  "mass_le_8": 1.00, "mass_le_16": 1.00, "mass_le_32": 1.00, "max": 4},
+    {"R": 3, "ball": 53,    "invariants": 17,   "median": 3, "mean": 3.1,  "mass_le_8": 1.00, "mass_le_16": 1.00, "mass_le_32": 1.00, "max": 8},
+    {"R": 4, "ball": 161,   "invariants": 37,   "median": 4, "mean": 4.4,  "mass_le_8": 0.80, "mass_le_16": 1.00, "mass_le_32": 1.00, "max": 14},
+    {"R": 5, "ball": 485,   "invariants": 79,   "median": 5, "mean": 6.1,  "mass_le_8": 0.56, "mass_le_16": 0.94, "mass_le_32": 1.00, "max": 28},
+    {"R": 6, "ball": 1457,  "invariants": 187,  "median": 6, "mean": 7.8,  "mass_le_8": 0.51, "mass_le_16": 0.83, "mass_le_32": 0.97, "max": 44},
+    {"R": 7, "ball": 4373,  "invariants": 443,  "median": 7, "mean": 9.9,  "mass_le_8": 0.51, "mass_le_16": 0.70, "mass_le_32": 0.90, "max": 86},
+    {"R": 8, "ball": 13121, "invariants": 1107, "median": 8, "mean": 11.9, "mass_le_8": 0.48, "mass_le_16": 0.61, "mass_le_32": 0.80, "max": 152}
+  ],
+  "median_fiber_law": "median fiber = R exactly for R=1..8 (linear, hence e^{o(R)}), while the max fiber grows at rate 0.63.",
+  "mass_concentration_R8": {"le_8": 0.48, "le_16": 0.61, "le_32": 0.80, "le_64": 0.926, "ge_64": 0.0745, "ge_100": 0.0284},
+  "typical_fiber_lemma_T": "there exist delta < beta and R_0 such that for all R >= R_0, at least e^{-delta R} of the radius-R ball has fiber <= poly(R). Then #classes >= e^{-delta R} e^{beta R}/poly(R) = e^{(beta-delta-o(1))R}, exponential at rate beta-delta>0. Measured at R=8: fibers <= 8R hold 0.93 of the ball, so delta ~ 0.01 against beta ~ 1.10. The large fibers may carry almost all the mass; T only asks that the small-fiber mass decay slower than the ball grows. Mechanism: typical recursive data is generic, with a product of small simple-factor centralizers and no repetition to multiply them; the large fibers are the repetitive tail."
+}

@@ -1,0 +1,36 @@
+{
+ "source": "automata_ball_census",
+ "states": 4,
+ "alphabet": 3,
+ "index": 106337,
+ "level": 5,
+ "cap": 200000,
+ "capped": false,
+ "rows": [
+  {
+   "R": 0,
+   "ball": 1,
+   "types": 1
+  },
+  {
+   "R": 1,
+   "ball": 4,
+   "types": 3
+  },
+  {
+   "R": 2,
+   "ball": 7,
+   "types": 6
+  },
+  {
+   "R": 3,
+   "ball": 8,
+   "types": 6
+  },
+  {
+   "R": 4,
+   "ball": 8,
+   "types": 6
+  }
+ ]
+}

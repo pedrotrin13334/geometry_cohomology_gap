@@ -1,0 +1,596 @@
+{
+ "generated": "2026-12-14T02:45:03.017054+00:00",
+ "source": "a5t2_deep",
+ "states": 5,
+ "alphabet": 2,
+ "sample_size": 1993578,
+ "seed": 1,
+ "threads": 8,
+ "tiers": [
+  2,
+  3,
+  4
+ ],
+ "cap": 100000,
+ "class_cap": 2000,
+ "screen_rate": 0.8,
+ "elapsed": 72.5861828327179,
+ "total_automata": 312500000,
+ "covered_automata": 1993578,
+ "unique_fingerprints": 10,
+ "presentations": {
+  "a5t2_39ed3d0150": [
+   {
+    "n": 1,
+    "order": 2,
+    "classes": 2,
+    "status": 0
+   },
+   {
+    "n": 2,
+    "order": 8,
+    "classes": 5,
+    "status": 0
+   }
+  ],
+  "a5t2_48a472f3c0": [
+   {
+    "n": 1,
+    "order": 2,
+    "classes": 2,
+    "status": 0
+   },
+   {
+    "n": 2,
+    "order": 2,
+    "classes": 2,
+    "status": 0
+   }
+  ],
+  "a5t2_a07bbb6731": [
+   {
+    "n": 1,
+    "order": 2,
+    "classes": 2,
+    "status": 0
+   },
+   {
+    "n": 2,
+    "order": 4,
+    "classes": 4,
+    "status": 0
+   },
+   {
+    "n": 3,
+    "order": 16,
+    "classes": 10,
+    "status": 0
+   }
+  ],
+  "a5t2_c1a94be37d": [
+   {
+    "n": 1,
+    "order": 1,
+    "classes": 1,
+    "status": 0
+   },
+   {
+    "n": 2,
+    "order": 1,
+    "classes": 1,
+    "status": 0
+   }
+  ],
+  "a5t2_aaf209b8b6": [
+   {
+    "n": 1,
+    "order": 2,
+    "classes": 2,
+    "status": 0
+   },
+   {
+    "n": 2,
+    "order": 4,
+    "classes": 4,
+    "status": 0
+   },
+   {
+    "n": 3,
+    "order": 4,
+    "classes": 4,
+    "status": 0
+   }
+  ],
+  "a5t2_8670f7e917": [
+   {
+    "n": 1,
+    "order": 2,
+    "classes": 2,
+    "status": 0
+   },
+   {
+    "n": 2,
+    "order": 4,
+    "classes": 4,
+    "status": 0
+   },
+   {
+    "n": 3,
+    "order": 8,
+    "classes": 8,
+    "status": 0
+   },
+   {
+    "n": 4,
+    "order": 16,
+    "classes": 16,
+    "status": 0
+   }
+  ],
+  "a5t2_8eb4c4c33b": [
+   {
+    "n": 1,
+    "order": 2,
+    "classes": 2,
+    "status": 0
+   },
+   {
+    "n": 2,
+    "order": 4,
+    "classes": 4,
+    "status": 0
+   },
+   {
+    "n": 3,
+    "order": 8,
+    "classes": 5,
+    "status": 0
+   },
+   {
+    "n": 4,
+    "order": 32,
+    "classes": 11,
+    "status": 0
+   }
+  ],
+  "a5t2_a052a5ce47": [
+   {
+    "n": 1,
+    "order": 2,
+    "classes": 2,
+    "status": 0
+   },
+   {
+    "n": 2,
+    "order": 4,
+    "classes": 4,
+    "status": 0
+   },
+   {
+    "n": 3,
+    "order": 8,
+    "classes": 8,
+    "status": 0
+   },
+   {
+    "n": 4,
+    "order": 32,
+    "classes": 20,
+    "status": 0
+   }
+  ],
+  "a5t2_d297780862": [
+   {
+    "n": 1,
+    "order": 2,
+    "classes": 2,
+    "status": 0
+   },
+   {
+    "n": 2,
+    "order": 4,
+    "classes": 4,
+    "status": 0
+   },
+   {
+    "n": 3,
+    "order": 8,
+    "classes": 8,
+    "status": 0
+   },
+   {
+    "n": 4,
+    "order": 8,
+    "classes": 8,
+    "status": 0
+   }
+  ],
+  "a5t2_d9452dd887": [
+   {
+    "n": 1,
+    "order": 2,
+    "classes": 2,
+    "status": 0
+   },
+   {
+    "n": 2,
+    "order": 4,
+    "classes": 4,
+    "status": 0
+   },
+   {
+    "n": 3,
+    "order": 8,
+    "classes": 8,
+    "status": 0
+   },
+   {
+    "n": 4,
+    "order": 16,
+    "classes": 10,
+    "status": 0
+   }
+  ]
+ },
+ "representatives": {
+  "a5t2_39ed3d0150": {
+   "autoid": 1164
+  },
+  "a5t2_48a472f3c0": {
+   "autoid": 12258
+  },
+  "a5t2_a07bbb6731": {
+   "autoid": 577
+  },
+  "a5t2_c1a94be37d": {
+   "autoid": 240
+  },
+  "a5t2_aaf209b8b6": {
+   "autoid": 2397
+  },
+  "a5t2_8670f7e917": {
+   "autoid": 1705
+  },
+  "a5t2_8eb4c4c33b": {
+   "autoid": 37556
+  },
+  "a5t2_a052a5ce47": {
+   "autoid": 19935
+  },
+  "a5t2_d297780862": {
+   "autoid": 2447
+  },
+  "a5t2_d9452dd887": {
+   "autoid": 499226
+  }
+ },
+ "fingerprint_groups": [
+  {
+   "name": "a5t2_39ed3d0150",
+   "automata": [
+    1164
+   ],
+   "size": 1668840,
+   "levels": [
+    {
+     "n": 1,
+     "order": 2,
+     "classes": 2,
+     "status": 0
+    },
+    {
+     "n": 2,
+     "order": 8,
+     "classes": 5,
+     "status": 0
+    }
+   ]
+  },
+  {
+   "name": "a5t2_48a472f3c0",
+   "automata": [
+    12258
+   ],
+   "size": 104769,
+   "levels": [
+    {
+     "n": 1,
+     "order": 2,
+     "classes": 2,
+     "status": 0
+    },
+    {
+     "n": 2,
+     "order": 2,
+     "classes": 2,
+     "status": 0
+    }
+   ]
+  },
+  {
+   "name": "a5t2_a07bbb6731",
+   "automata": [
+    577
+   ],
+   "size": 74750,
+   "levels": [
+    {
+     "n": 1,
+     "order": 2,
+     "classes": 2,
+     "status": 0
+    },
+    {
+     "n": 2,
+     "order": 4,
+     "classes": 4,
+     "status": 0
+    },
+    {
+     "n": 3,
+     "order": 16,
+     "classes": 10,
+     "status": 0
+    }
+   ]
+  },
+  {
+   "name": "a5t2_c1a94be37d",
+   "automata": [
+    240
+   ],
+   "size": 62285,
+   "levels": [
+    {
+     "n": 1,
+     "order": 1,
+     "classes": 1,
+     "status": 0
+    },
+    {
+     "n": 2,
+     "order": 1,
+     "classes": 1,
+     "status": 0
+    }
+   ]
+  },
+  {
+   "name": "a5t2_aaf209b8b6",
+   "automata": [
+    2397
+   ],
+   "size": 43016,
+   "levels": [
+    {
+     "n": 1,
+     "order": 2,
+     "classes": 2,
+     "status": 0
+    },
+    {
+     "n": 2,
+     "order": 4,
+     "classes": 4,
+     "status": 0
+    },
+    {
+     "n": 3,
+     "order": 4,
+     "classes": 4,
+     "status": 0
+    }
+   ]
+  },
+  {
+   "name": "a5t2_8670f7e917",
+   "automata": [
+    1705
+   ],
+   "size": 29749,
+   "levels": [
+    {
+     "n": 1,
+     "order": 2,
+     "classes": 2,
+     "status": 0
+    },
+    {
+     "n": 2,
+     "order": 4,
+     "classes": 4,
+     "status": 0
+    },
+    {
+     "n": 3,
+     "order": 8,
+     "classes": 8,
+     "status": 0
+    },
+    {
+     "n": 4,
+     "order": 16,
+     "classes": 16,
+     "status": 0
+    }
+   ]
+  },
+  {
+   "name": "a5t2_8eb4c4c33b",
+   "automata": [
+    37556
+   ],
+   "size": 3665,
+   "levels": [
+    {
+     "n": 1,
+     "order": 2,
+     "classes": 2,
+     "status": 0
+    },
+    {
+     "n": 2,
+     "order": 4,
+     "classes": 4,
+     "status": 0
+    },
+    {
+     "n": 3,
+     "order": 8,
+     "classes": 5,
+     "status": 0
+    },
+    {
+     "n": 4,
+     "order": 32,
+     "classes": 11,
+     "status": 0
+    }
+   ]
+  },
+  {
+   "name": "a5t2_a052a5ce47",
+   "automata": [
+    19935
+   ],
+   "size": 3147,
+   "levels": [
+    {
+     "n": 1,
+     "order": 2,
+     "classes": 2,
+     "status": 0
+    },
+    {
+     "n": 2,
+     "order": 4,
+     "classes": 4,
+     "status": 0
+    },
+    {
+     "n": 3,
+     "order": 8,
+     "classes": 8,
+     "status": 0
+    },
+    {
+     "n": 4,
+     "order": 32,
+     "classes": 20,
+     "status": 0
+    }
+   ]
+  },
+  {
+   "name": "a5t2_d297780862",
+   "automata": [
+    2447
+   ],
+   "size": 3024,
+   "levels": [
+    {
+     "n": 1,
+     "order": 2,
+     "classes": 2,
+     "status": 0
+    },
+    {
+     "n": 2,
+     "order": 4,
+     "classes": 4,
+     "status": 0
+    },
+    {
+     "n": 3,
+     "order": 8,
+     "classes": 8,
+     "status": 0
+    },
+    {
+     "n": 4,
+     "order": 8,
+     "classes": 8,
+     "status": 0
+    }
+   ]
+  },
+  {
+   "name": "a5t2_d9452dd887",
+   "automata": [
+    499226
+   ],
+   "size": 333,
+   "levels": [
+    {
+     "n": 1,
+     "order": 2,
+     "classes": 2,
+     "status": 0
+    },
+    {
+     "n": 2,
+     "order": 4,
+     "classes": 4,
+     "status": 0
+    },
+    {
+     "n": 3,
+     "order": 8,
+     "classes": 8,
+     "status": 0
+    },
+    {
+     "n": 4,
+     "order": 16,
+     "classes": 10,
+     "status": 0
+    }
+   ]
+  }
+ ],
+ "candidates": [],
+ "near_misses": [
+  {
+   "name": "a5t2_8eb4c4c33b",
+   "label": "heuristic_rate",
+   "class_rate": 0.5337387828029486,
+   "order_rate": 0.901091334727929,
+   "finite": false
+  },
+  {
+   "name": "a5t2_d9452dd887",
+   "label": "heuristic_rate",
+   "class_rate": 0.5521460917862246,
+   "order_rate": 0.6931471805599453,
+   "finite": false
+  },
+  {
+   "name": "a5t2_8670f7e917",
+   "label": "heuristic_rate",
+   "class_rate": 0.6931471805599453,
+   "order_rate": 0.6931471805599453,
+   "finite": false
+  },
+  {
+   "name": "a5t2_a052a5ce47",
+   "label": "heuristic_rate",
+   "class_rate": 0.7600902459542082,
+   "order_rate": 0.901091334727929,
+   "finite": false
+  },
+  {
+   "name": "a5t2_a07bbb6731",
+   "label": "heuristic_rate",
+   "class_rate": 0.8047189562170503,
+   "order_rate": 1.0397207708399179,
+   "finite": false
+  },
+  {
+   "name": "a5t2_39ed3d0150",
+   "label": "heuristic_rate",
+   "class_rate": 0.916290731874155,
+   "order_rate": 1.3862943611198904,
+   "finite": false
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "source": "alt_growing_exact_classes_d",
+ "model": "W_3 with degrees [5, 6, 7], 210 points",
+ "dims": [
+  5,
+  6,
+  7
+ ],
+ "log_order": 268.48529013463695,
+ "alpha": 0.194067,
+ "log_k": 52.10413480055859,
+ "kappa_final": 0.09901431659813725,
+ "rows": [
+  {
+   "R": 0,
+   "ball": 1,
+   "exact_invariants": 1,
+   "cycle_types": 1
+  },
+  {
+   "R": 1,
+   "ball": 5,
+   "exact_invariants": 4,
+   "cycle_types": 3
+  },
+  {
+   "R": 2,
+   "ball": 17,
+   "exact_invariants": 10,
+   "cycle_types": 5
+  },
+  {
+   "R": 3,
+   "ball": 53,
+   "exact_invariants": 17,
+   "cycle_types": 9
+  },
+  {
+   "R": 4,
+   "ball": 161,
+   "exact_invariants": 37,
+   "cycle_types": 18
+  },
+  {
+   "R": 5,
+   "ball": 485,
+   "exact_invariants": 75,
+   "cycle_types": 36
+  },
+  {
+   "R": 6,
+   "ball": 1457,
+   "exact_invariants": 174,
+   "cycle_types": 79
+  }
+ ]
+}

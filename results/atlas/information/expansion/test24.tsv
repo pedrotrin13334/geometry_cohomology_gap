@@ -1,0 +1,35 @@
+#I  autpgrp package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  alnuth package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  crisp package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  ctbllib package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  factint package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  irredsol package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  laguna package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  packagemanager package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  polenta package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  resclasses package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  sophus package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  tomlib package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+O32	24	8	2	4	1	true	0	16:4,32:12x128|16:6,32:10x256|32:16x128	<identity> of ...,f2,f3,f4,f2*f3,f2*f4,f3*f4,f2*f3*f4|<identity> of ...,f2,f4,f2*f4,f3*f5,f2*f3*f5,f3*f4*f5,f2*f3*f4*f5|<identity> of ...,f3,f4,f2*f5,f3*f4,f2*f3*f5,f2*f4*f5,f2*f3*f4*f5|<identity> of ...,f4,f2*f3,f2*f5,f3*f5,f2*f3*f4,f2*f4*f5,f3*f4*f5
+O32	24	8	2	4	1	true	0	16:4,32:12x128|16:6,32:10x256|32:16x128	<identity> of ...,f2,f3,f4,f2*f3,f2*f4,f3*f4,f2*f3*f4|<identity> of ...,f2,f4,f2*f4,f3*f5,f2*f3*f5,f3*f4*f5,f2*f3*f4*f5|<identity> of ...,f3,f4,f2*f5,f3*f4,f2*f3*f5,f2*f4*f5,f2*f3*f4*f5|<identity> of ...,f4,f2*f3,f2*f5,f3*f5,f2*f3*f4,f2*f4*f5,f3*f4*f5
+O32	24	8	2	4	1	true	0	16:4,32:12x128|16:6,32:10x256|32:16x128	<identity> of ...,f2,f3,f4,f2*f3,f2*f4,f3*f4,f2*f3*f4|<identity> of ...,f2,f4,f2*f4,f3*f5,f2*f3*f5,f3*f4*f5,f2*f3*f4*f5|<identity> of ...,f3,f4,f2*f5,f3*f4,f2*f3*f5,f2*f4*f5,f2*f3*f4*f5|<identity> of ...,f4,f2*f3,f2*f5,f3*f5,f2*f3*f4,f2*f4*f5,f3*f4*f5
+O32	24	8	2	4	1	true	0	16:4,32:12x128|16:6,32:10x256|32:16x128	<identity> of ...,f2,f3,f4,f2*f3,f2*f4,f3*f4,f2*f3*f4|<identity> of ...,f2,f4,f2*f4,f3*f5,f2*f3*f5,f3*f4*f5,f2*f3*f4*f5|<identity> of ...,f3,f4,f2*f5,f3*f4,f2*f3*f5,f2*f4*f5,f2*f3*f4*f5|<identity> of ...,f4,f2*f3,f2*f5,f3*f5,f2*f3*f4,f2*f4*f5,f3*f4*f5
+O32	24	8	2	4	2	false	4	16:6,32:10x256|32:16x256	<identity> of ...,f1,f4,f5,f1*f4,f1*f5,f4*f5,f1*f4*f5|<identity> of ...,f4,f5,f1*f2,f4*f5,f1*f2*f4,f1*f2*f5,f1*f2*f4*f5|<identity> of ...,f4,f5,f1*f3,f4*f5,f1*f3*f4,f1*f3*f5,f1*f3*f4*f5|<identity> of ...,f4,f5,f4*f5,f1*f2*f3,f1*f2*f3*f4,f1*f2*f3*f5,f1*f2*f3*f4*f5
+O32	24	8	2	4	2	false	4	16:6,32:10x256|32:16x256	<identity> of ...,f1,f4,f5,f1*f4,f1*f5,f4*f5,f1*f4*f5|<identity> of ...,f4,f5,f1*f2,f4*f5,f1*f2*f4,f1*f2*f5,f1*f2*f4*f5|<identity> of ...,f4,f5,f1*f3,f4*f5,f1*f3*f4,f1*f3*f5,f1*f3*f4*f5|<identity> of ...,f4,f5,f4*f5,f1*f2*f3,f1*f2*f3*f4,f1*f2*f3*f5,f1*f2*f3*f4*f5
+O32	24	8	2	4	2	false	4	16:6,32:10x256|32:16x256	<identity> of ...,f1,f4,f5,f1*f4,f1*f5,f4*f5,f1*f4*f5|<identity> of ...,f4,f5,f1*f2,f4*f5,f1*f2*f4,f1*f2*f5,f1*f2*f4*f5|<identity> of ...,f4,f5,f1*f3,f4*f5,f1*f3*f4,f1*f3*f5,f1*f3*f4*f5|<identity> of ...,f4,f5,f4*f5,f1*f2*f3,f1*f2*f3*f4,f1*f2*f3*f5,f1*f2*f3*f4*f5
+O32	24	8	2	4	2	false	4	16:6,32:10x256|32:16x256	<identity> of ...,f1,f4,f5,f1*f4,f1*f5,f4*f5,f1*f4*f5|<identity> of ...,f4,f5,f1*f2,f4*f5,f1*f2*f4,f1*f2*f5,f1*f2*f4*f5|<identity> of ...,f4,f5,f1*f3,f4*f5,f1*f3*f4,f1*f3*f5,f1*f3*f4*f5|<identity> of ...,f4,f5,f4*f5,f1*f2*f3,f1*f2*f3*f4,f1*f2*f3*f5,f1*f2*f3*f4*f5
+O32	24	8	2	4	2	false	6	16:6,32:10x256|32:16x256	<identity> of ...,f4,f5,f2*f3,f4*f5,f2*f3*f4,f2*f3*f5,f2*f3*f4*f5
+O32	24	8	5	4	2	false	7	16:6,32:10x256|32:16x256	<identity> of ...,f2,f4,f5,f2*f4,f2*f5,f4*f5,f2*f4*f5
+O32	24	8	2	4	2	false	6	32:16x512	<identity> of ...,f3,f4,f5,f3*f4,f3*f5,f4*f5,f3*f4*f5

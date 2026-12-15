@@ -1,0 +1,75 @@
+#I  autpgrp package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  alnuth package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  crisp package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  ctbllib package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  factint package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  irredsol package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  laguna package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  packagemanager package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  polenta package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  resclasses package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  sophus package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+#I  tomlib package is not available. Check that the name is correct
+#I  and it is present in one of the GAP root directories (see '??RootPaths')
+SPEC	1	32:32
+SPEC	2	16:24,32:8
+SPEC	3	32:32
+SPEC	4	16:24,32:8
+SPEC	5	16:24,32:8
+SPEC	6	8:24,16:6,32:2
+SPEC	7	8:24,16:6,32:2
+SPEC	8	8:24,16:6,32:2
+SPEC	9	8:16,16:12,32:4
+SPEC	10	8:16,16:12,32:4
+SPEC	11	8:16,16:12,32:4
+SPEC	12	16:24,32:8
+SPEC	13	8:16,16:12,32:4
+SPEC	14	8:16,16:12,32:4
+SPEC	15	8:16,16:12,32:4
+SPEC	16	32:32
+SPEC	17	16:24,32:8
+SPEC	18	4:16,16:14,32:2
+SPEC	19	4:16,16:14,32:2
+SPEC	20	4:16,16:14,32:2
+SPEC	21	32:32
+SPEC	22	16:24,32:8
+SPEC	23	16:24,32:8
+SPEC	24	16:24,32:8
+SPEC	25	16:24,32:8
+SPEC	26	16:24,32:8
+SPEC	27	8:16,16:12,32:4
+SPEC	28	8:16,16:12,32:4
+SPEC	29	8:16,16:12,32:4
+SPEC	30	8:16,16:12,32:4
+SPEC	31	8:16,16:12,32:4
+SPEC	32	8:16,16:12,32:4
+SPEC	33	8:16,16:12,32:4
+SPEC	34	8:16,16:12,32:4
+SPEC	35	8:16,16:12,32:4
+SPEC	36	32:32
+SPEC	37	16:24,32:8
+SPEC	38	16:24,32:8
+SPEC	39	8:16,16:12,32:4
+SPEC	40	8:16,16:12,32:4
+SPEC	41	8:16,16:12,32:4
+SPEC	42	8:16,16:12,32:4
+SPEC	43	8:24,16:6,32:2
+SPEC	44	8:24,16:6,32:2
+SPEC	45	32:32
+SPEC	46	16:24,32:8
+SPEC	47	16:24,32:8
+SPEC	48	16:24,32:8
+SPEC	49	16:30,32:2
+SPEC	50	16:30,32:2
+SPEC	51	32:32
