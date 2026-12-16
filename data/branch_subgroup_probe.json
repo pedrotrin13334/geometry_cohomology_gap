@@ -1,0 +1,42 @@
+{
+ "note": "FR BranchingSubgroup availability probe; atlas schema still stores no K, so branch_depth/extension_index remain null (not guessed)",
+ "gap_exit": 0,
+ "rows": [
+  {
+   "construction": "GrigorchukGroups([1,2,3])",
+   "branching_subgroup_in_FR": "absent",
+   "index_in_group": null,
+   "generator_count": null
+  },
+  {
+   "construction": "BasilicaGroup",
+   "branching_subgroup_in_FR": "absent",
+   "index_in_group": null,
+   "generator_count": null
+  },
+  {
+   "construction": "HanoiGroup(3)",
+   "branching_subgroup_in_FR": "absent",
+   "index_in_group": null,
+   "generator_count": null
+  },
+  {
+   "construction": "GuptaSidkiGroups(3)",
+   "branching_subgroup_in_FR": "available",
+   "index_in_group": 9,
+   "generator_count": 9
+  },
+  {
+   "construction": "FabrykowskiGuptaGroups(3)",
+   "branching_subgroup_in_FR": "absent",
+   "index_in_group": null,
+   "generator_count": null
+  },
+  {
+   "construction": "GrigorchukGroup(global standard)",
+   "branching_subgroup_in_FR": "available",
+   "index_in_group": 16,
+   "generator_count": 3
+  }
+ ]
+}

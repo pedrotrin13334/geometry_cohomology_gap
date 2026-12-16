@@ -1,0 +1,7 @@
+=============== DIRECTION EXTRAPOLATION PILOT SUMMARY ===============
+EXP_SIMPLE_A: p1=(2,0.104901) p2=(2,0.072146) -> target=(2,0.039392) realized=extrap_A15 profile=(2,0.038216) residual=0.001175 preserved=True outside_seed_pilot=True gap_verify=True/True
+EXP_PRODUCT_AxC2: p1=(3,0.145936) p2=(4,0.172763) -> target=(5,0.199591) realized=extrap_A12_x_C2^5 profile=(5,0.197957) residual=0.001634 preserved=True outside_seed_pilot=True gap_verify=True/True
+New groups: 2; both outside atlas seed and prior pilots; GAP verification rows=2 all_order_ok=True all_mingen_ok=True
+Language: effective profile-space affine direction/realization pilot; not a manifold/connection; not unique recovery
+Write-back: status=success tables=extrapolation_directions=2,extrapolation_direction_groups=2 modified_sha256=26e11622681c734aab6cd8ece75b1349c03ab5b7b10fee4e9584457f2a660f01
+=====================================================================

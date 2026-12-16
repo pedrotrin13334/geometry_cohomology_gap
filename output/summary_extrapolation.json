@@ -1,0 +1,176 @@
+{
+ "generated_at": "2026-12-15T16:01:16.329867+00:00",
+ "experiments": [
+  {
+   "experiment_id": "EXP_SIMPLE_A",
+   "chart": "simple_A (A_n trivial-section automata)",
+   "p1_name": "extrap_A8",
+   "p1_k1": 2,
+   "p1_k2": 0.10490091465703259,
+   "p2_name": "extrap_A10",
+   "p2_k1": 2,
+   "p2_k2": 0.07214638982222148,
+   "direction_dk1": 0,
+   "direction_dk2": -0.032754524834811116,
+   "target_k1": 2,
+   "target_k2": 0.03939186498741036,
+   "datum_chart_family": "simple_alternating_trivial_sections",
+   "datum_params": "{\"n\": 15}",
+   "realized_name": "extrap_A15",
+   "realized_degree": 15,
+   "realized_states": 2,
+   "realized_order_text": "653837184000",
+   "realized_k1": 2,
+   "realized_k2_theta0": 0.025477615825790965,
+   "realized_k2_theta05": 0.03821642373868645,
+   "realized_k2_theta1": 0.05095523165158193,
+   "k2_residual": 0.0011754412487239088,
+   "profile_preserved_tol_0.01": true,
+   "in_atlas_seed_set": false,
+   "in_pilot_set": false,
+   "image_outside_seed_and_pilots": true,
+   "defined_on_chart_region": true,
+   "notes": "Linear extrapolation p3 = p2 + (p2-p1) along the simple chart; realized by smallest |k2-target| A_n datum in n=5..120.",
+   "gap_order_verified": true,
+   "gap_mingen_verified": true
+  },
+  {
+   "experiment_id": "EXP_PRODUCT_AxC2",
+   "chart": "product_AxC2 (A_n x C2^k trivial-section automata at fixed n, varying k)",
+   "p1_name": "extrap_A12_x_C2^3",
+   "p1_k1": 3,
+   "p1_k2": 0.14593590287025096,
+   "p2_name": "extrap_A12_x_C2^4",
+   "p2_k1": 4,
+   "p2_k2": 0.17276335329777281,
+   "direction_dk1": 1,
+   "direction_dk2": 0.026827450427521854,
+   "target_k1": 5,
+   "target_k2": 0.19959080372529467,
+   "datum_chart_family": "finite_direct_product_trivial_sections",
+   "datum_params": "{\"n\": 12, \"k\": 5}",
+   "realized_name": "extrap_A12_x_C2^5",
+   "realized_degree": 22,
+   "realized_states": 5,
+   "realized_order_text": "7664025600",
+   "realized_k1": 5,
+   "realized_k2_theta0": 0.18272930761055578,
+   "realized_k2_theta05": 0.19795674991143544,
+   "realized_k2_theta1": 0.21318419221231508,
+   "k2_residual": 0.0016340538138592264,
+   "profile_preserved_tol_0.01": true,
+   "in_atlas_seed_set": false,
+   "in_pilot_set": false,
+   "image_outside_seed_and_pilots": true,
+   "defined_on_chart_region": true,
+   "notes": "Linear extrapolation p3 = p2 + (p2-p1) from k=3,4 at n=12 to k1=5; realized by A_n x C2^5 datum in n=5..120 (selected n should be 12).",
+   "gap_order_verified": true,
+   "gap_mingen_verified": true
+  }
+ ],
+ "groups": [
+  {
+   "family": "simple_alternating_trivial_sections",
+   "name": "extrap_A15",
+   "params": {
+    "n": 15
+   },
+   "degree": 15,
+   "states": 2,
+   "k1_v2": 2,
+   "order_text": "653837184000",
+   "group_order_log2": 39.25014046988262,
+   "root_permutations": [
+    "(1,2,3)",
+    "(1,2,3,4,5,6,7,8,9,10,11,12,13,14,15)"
+   ],
+   "sections": "identity word for every generator state",
+   "k2_v2_theta0": 0.025477615825790965,
+   "k2_v2_theta05": 0.03821642373868645,
+   "k2_v2_theta1": 0.05095523165158193,
+   "structural_label": "simple",
+   "notes": "A_15 trivial-section automaton, 2 generator states, degree 15",
+   "experiment_id": "EXP_SIMPLE_A",
+   "target_k1": 2,
+   "target_k2": 0.03939186498741036,
+   "residual": 0.0011754412487239088,
+   "in_atlas_seed_set": false,
+   "in_pilot_set": false
+  },
+  {
+   "family": "finite_direct_product_trivial_sections",
+   "name": "extrap_A12_x_C2^5",
+   "params": {
+    "n": 12,
+    "k": 5
+   },
+   "degree": 22,
+   "states": 5,
+   "k1_v2": 5,
+   "order_text": "7664025600",
+   "group_order_log2": 32.83545523407541,
+   "root_permutations": [
+    "(1,2,3)(13,14)",
+    "(1,3,4,5,6,7,8,9,10,11,12)(15,16)",
+    "(17,18)",
+    "(19,20)",
+    "(21,22)"
+   ],
+   "sections": "identity word for every generator state",
+   "k2_v2_theta0": 0.18272930761055578,
+   "k2_v2_theta05": 0.19795674991143544,
+   "k2_v2_theta1": 0.21318419221231508,
+   "structural_label": "finite-other",
+   "notes": "A_12 x C_2^5 trivial-section automaton, 5 generator states, degree 22",
+   "experiment_id": "EXP_PRODUCT_AxC2",
+   "target_k1": 5,
+   "target_k2": 0.19959080372529467,
+   "residual": 0.0016340538138592264,
+   "in_atlas_seed_set": false,
+   "in_pilot_set": false
+  }
+ ],
+ "verification": {
+  "gap_exit": 0,
+  "gap_stderr_tail": "g,OnSubs,true);\n    ^^^^^^^^^^^^^^^^^^^^^^^\nSyntax warning: Unbound global variable in /home/pedro/.gap/pkg/FR/gap/helpers\\\n.gi:70\n        command := IO_FindExecutable(prog);\n                   ^^^^^^^^^^^^^^^^^\nSyntax warning: Unbound global variable in /home/pedro/.gap/pkg/FR/gap/helpers\\\n.gi:74\n            command := IO_FindExecutable(a[1]);\n                       ^^^^^^^^^^^^^^^^^\nSyntax warning: Unbound global variable in /home/pedro/.gap/pkg/FR/gap/helpers\\\n.gi:488\n                return ValueGlobal(\"JupyterRenderable\")(rec((\"image/svg+xml\") \\\n:=IO_PipeThrough(\"dot\",[\"-Tsvg\"],S)),rec());\n                                                                              \\\n  ^^^^^^^^^^^^^^\nSyntax warning: Unbound global variable in /home/pedro/.gap/pkg/FR/gap/mealy.g\\\ni:1199\n        return ValueGlobal(\"JupyterRenderable\")(rec((\"image/svg+xml\") :=IO_Pip\\\neThrough(\"dot\",[\"-Tsvg\"],MM2DOT@(M))),rec());\n                                                                        ^^^^^^\\\n^^^^^^^^\n",
+  "rows": [
+   {
+    "name": "extrap_A15",
+    "size_gap": "653837184000",
+    "size_expected": "653837184000",
+    "mingen_gap": 2,
+    "k1_expected": 2,
+    "order_ok": true,
+    "mingen_ok": true
+   },
+   {
+    "name": "extrap_A12_x_C2^5",
+    "size_gap": "7664025600",
+    "size_expected": "7664025600",
+    "mingen_gap": 5,
+    "k1_expected": 5,
+    "order_ok": true,
+    "mingen_ok": true
+   }
+  ]
+ },
+ "writeback": {
+  "timestamp": "2026-12-15T16:01:13.821213+00:00",
+  "status": "success",
+  "target": "results/atlas/atlas.sqlite",
+  "backup_path": "atlas_backup/atlas.sqlite",
+  "original_sha256": "192184bfd5b441471403fcb146000a24d70f02172de335b726a037b06bb18555",
+  "pre_write_sha256": "156a886260b9d342175a4d850eae9a489ef450a7d15b0deb965107b7ee273fe7",
+  "modified_sha256": "26e11622681c734aab6cd8ece75b1349c03ab5b7b10fee4e9584457f2a660f01",
+  "tables_added": {
+   "extrapolation_directions": 2,
+   "extrapolation_direction_groups": 2
+  },
+  "existing_tables_verified_unchanged": 42,
+  "meta_intact": true,
+  "framework_notes_intact": true,
+  "meta_status": "meta key framework_notes_extrapolation_direction_v1 already present; left unchanged",
+  "framework_notes_status": "appended new framework_notes row",
+  "script_version": "complexity-profile-framework-v2.1-extrapolation"
+ }
+}

@@ -1,0 +1,4198 @@
+{
+ "description": "Raw candidate seeds selected from data/counterexample_search_targeted10m.json; 55 records; category-prioritized (stage1&2, stage2, stage1&3, then closest-profile).",
+ "seeds": [
+  {
+   "seed_id": "CEXTRAP_01",
+   "name": "counterex_01_b4b718cd",
+   "family": "counterexample_extrapolation_mut_s3a4",
+   "kind": "mealy",
+   "degree": 4,
+   "states": 3,
+   "alphabet": 4,
+   "transitions": [
+    [
+     1,
+     1,
+     2,
+     2
+    ],
+    [
+     1,
+     1,
+     2,
+     2
+    ],
+    [
+     3,
+     2,
+     3,
+     3
+    ]
+   ],
+   "outputs": [
+    "(1,4,2,3)",
+    "(1,4,2,3)",
+    "(1,3)"
+   ],
+   "horizon": 4,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "extrapolated counterexample-search candidate; source=data/counterexample_search_targeted10m.json; hash=b4b718cd1a91eb609ba60fec29b5b1b5dec48535; config=mut_s3a4; shard=3; target_id=TARGET_K1_2; target_distance=0.640597; sieve_score=2.253388; stage_flags={\"stage1_exponential_word_growth\": true, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true}; four_axis_estimate={\"axis1_comp_rate\": 1.9068905956085187, \"axis2_alpha_class\": 0.24072257221951998, \"axis3_states\": 2, \"axis4_ball_generator_rank\": null, \"axis4_note\": \"GAP d(G_n) computed for finalists at report time\"}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 3,
+    "ball_R": 8,
+    "ball": 3361,
+    "types": 56,
+    "max_fiber": 848,
+    "mean_fiber": 61.09090909090909,
+    "beta": 1.0149992284656382,
+    "gamma_max": 0.8428600794739879,
+    "gamma_mean": 0.5140453834655974,
+    "margin": 0.17213914899165028,
+    "h_type": 0.5031689613418937,
+    "ball_last_ratio": 2.416247304097771,
+    "ball_capped": false,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_counterexample_extrapolation": true,
+    "target_id": "TARGET_K1_2",
+    "stage_flags": {
+     "stage1_exponential_word_growth": true,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "CEXTRAP_02",
+   "name": "counterex_02_1999c776",
+   "family": "counterexample_extrapolation_mut_s4a3",
+   "kind": "mealy",
+   "degree": 3,
+   "states": 4,
+   "alphabet": 3,
+   "transitions": [
+    [
+     1,
+     1,
+     4
+    ],
+    [
+     2,
+     1,
+     4
+    ],
+    [
+     4,
+     3,
+     1
+    ],
+    [
+     1,
+     4,
+     4
+    ]
+   ],
+   "outputs": [
+    "(2,3)",
+    "()",
+    "(1,2,3)",
+    "(2,3)"
+   ],
+   "horizon": 4,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "extrapolated counterexample-search candidate; source=data/counterexample_search_targeted10m.json; hash=1999c776cbc120c034fd36443076717fa57a7bcd; config=mut_s4a3; shard=4; target_id=TARGET_K1_3; target_distance=1.027906; sieve_score=1.569083; stage_flags={\"stage1_exponential_word_growth\": true, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true}; four_axis_estimate={\"axis1_comp_rate\": 1.8073549220576042, \"axis2_alpha_class\": 0.32900509751267587, \"axis3_states\": 3, \"axis4_ball_generator_rank\": 2, \"axis4_note\": \"GAP d(G_n) computed for finalists at report time\"}; stage4_exact={\"status\": \"OK\", \"level\": 2, \"order\": 648, \"final\": {\"R\": 8, \"ball\": 596, \"exact_classes\": 14, \"h_exact\": 0.3298821662019073}}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 3,
+    "ball_R": 8,
+    "ball": 1148,
+    "types": 24,
+    "max_fiber": 346,
+    "mean_fiber": 49.869565217391305,
+    "beta": 0.8807220721099389,
+    "gamma_max": 0.7308048468822156,
+    "gamma_mean": 0.4886763626500276,
+    "margin": 0.14991722522772333,
+    "h_type": 0.3972567287934932,
+    "ball_last_ratio": 2.006993006993007,
+    "ball_capped": false,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_counterexample_extrapolation": true,
+    "target_id": "TARGET_K1_3",
+    "stage_flags": {
+     "stage1_exponential_word_growth": true,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true
+    },
+    "stage4_exact": {
+     "status": "OK",
+     "level": 2,
+     "order": 648,
+     "classes_total": 14,
+     "ball_cap": 12000,
+     "rows": [
+      {
+       "R": 1,
+       "ball": 5,
+       "exact_classes": 4,
+       "h_exact": 1.3862943611198906
+      },
+      {
+       "R": 2,
+       "ball": 14,
+       "exact_classes": 4,
+       "h_exact": 0.6931471805599453
+      },
+      {
+       "R": 3,
+       "ball": 32,
+       "exact_classes": 7,
+       "h_exact": 0.6486367163517711
+      },
+      {
+       "R": 4,
+       "ball": 68,
+       "exact_classes": 9,
+       "h_exact": 0.5493061443340549
+      },
+      {
+       "R": 5,
+       "ball": 138,
+       "exact_classes": 11,
+       "h_exact": 0.47957905455967414
+      },
+      {
+       "R": 6,
+       "ball": 271,
+       "exact_classes": 12,
+       "h_exact": 0.41415110829800006
+      },
+      {
+       "R": 7,
+       "ball": 455,
+       "exact_classes": 13,
+       "h_exact": 0.36642133678021954
+      },
+      {
+       "R": 8,
+       "ball": 596,
+       "exact_classes": 14,
+       "h_exact": 0.3298821662019073
+      }
+     ],
+     "final": {
+      "R": 8,
+      "ball": 596,
+      "exact_classes": 14,
+      "h_exact": 0.3298821662019073
+     },
+     "stage4_exact_class_poor": true,
+     "stage4_reject_class_rich": false
+    },
+    "axis4_gap_rows": [
+     {
+      "n": 1,
+      "order": 6,
+      "mingens": 2
+     },
+     {
+      "n": 2,
+      "order": 648,
+      "mingens": 2
+     },
+     {
+      "n": 3,
+      "order": 816293376,
+      "mingens": -1
+     }
+    ]
+   }
+  },
+  {
+   "seed_id": "CEXTRAP_03",
+   "name": "counterex_03_27537034",
+   "family": "counterexample_extrapolation_mut_s4a3",
+   "kind": "mealy",
+   "degree": 3,
+   "states": 4,
+   "alphabet": 3,
+   "transitions": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     2,
+     1,
+     1
+    ],
+    [
+     1,
+     3,
+     1
+    ],
+    [
+     2,
+     1,
+     1
+    ]
+   ],
+   "outputs": [
+    "()",
+    "(2,3)",
+    "(1,3)",
+    "(1,2)"
+   ],
+   "horizon": 4,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "extrapolated counterexample-search candidate; source=data/counterexample_search_targeted10m.json; hash=27537034a5a436f1c6f1a76da46cd5357412ea6f; config=mut_s4a3; shard=4; target_id=TARGET_K1_2; target_distance=1.397164; sieve_score=1.387119; stage_flags={\"stage1_exponential_word_growth\": true, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true}; four_axis_estimate={\"axis1_comp_rate\": 1.160964047443681, \"axis2_alpha_class\": 0.389332257846222, \"axis3_states\": 3, \"axis4_ball_generator_rank\": 2, \"axis4_note\": \"GAP d(G_n) computed for finalists at report time\"}; stage4_exact={\"status\": \"OK\", \"level\": 2, \"order\": 648, \"final\": {\"R\": 8, \"ball\": 633, \"exact_classes\": 14, \"h_exact\": 0.3298821662019073}}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 3,
+    "ball_R": 8,
+    "ball": 1137,
+    "types": 12,
+    "max_fiber": 300,
+    "mean_fiber": 103.27272727272727,
+    "beta": 0.879518561718817,
+    "gamma_max": 0.7129728093320251,
+    "gamma_mean": 0.5796716658103408,
+    "margin": 0.16654575238679192,
+    "h_type": 0.31061333122350004,
+    "ball_last_ratio": 1.546938775510204,
+    "ball_capped": false,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_counterexample_extrapolation": true,
+    "target_id": "TARGET_K1_2",
+    "stage_flags": {
+     "stage1_exponential_word_growth": true,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true
+    },
+    "stage4_exact": {
+     "status": "OK",
+     "level": 2,
+     "order": 648,
+     "classes_total": 14,
+     "ball_cap": 12000,
+     "rows": [
+      {
+       "R": 1,
+       "ball": 5,
+       "exact_classes": 3,
+       "h_exact": 1.0986122886681098
+      },
+      {
+       "R": 2,
+       "ball": 16,
+       "exact_classes": 6,
+       "h_exact": 0.8958797346140275
+      },
+      {
+       "R": 3,
+       "ball": 44,
+       "exact_classes": 8,
+       "h_exact": 0.6931471805599453
+      },
+      {
+       "R": 4,
+       "ball": 104,
+       "exact_classes": 11,
+       "h_exact": 0.5994738181995927
+      },
+      {
+       "R": 5,
+       "ball": 221,
+       "exact_classes": 12,
+       "h_exact": 0.4969813299576001
+      },
+      {
+       "R": 6,
+       "ball": 393,
+       "exact_classes": 14,
+       "h_exact": 0.43984288826920975
+      },
+      {
+       "R": 7,
+       "ball": 553,
+       "exact_classes": 14,
+       "h_exact": 0.37700818994503693
+      },
+      {
+       "R": 8,
+       "ball": 633,
+       "exact_classes": 14,
+       "h_exact": 0.3298821662019073
+      }
+     ],
+     "final": {
+      "R": 8,
+      "ball": 633,
+      "exact_classes": 14,
+      "h_exact": 0.3298821662019073
+     },
+     "stage4_exact_class_poor": true,
+     "stage4_reject_class_rich": false
+    },
+    "axis4_gap_rows": [
+     {
+      "n": 1,
+      "order": 6,
+      "mingens": 2
+     },
+     {
+      "n": 2,
+      "order": 648,
+      "mingens": 2
+     },
+     {
+      "n": 3,
+      "order": 17496,
+      "mingens": -1
+     }
+    ]
+   }
+  },
+  {
+   "seed_id": "CEXTRAP_04",
+   "name": "counterex_04_306d1453",
+   "family": "counterexample_extrapolation_rand_s3a2",
+   "kind": "mealy",
+   "degree": 2,
+   "states": 3,
+   "alphabet": 2,
+   "transitions": [
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "outputs": [
+    "(1,2)",
+    "()",
+    "()"
+   ],
+   "horizon": 4,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "extrapolated counterexample-search candidate; source=data/counterexample_search_targeted10m.json; hash=306d1453771e1a143399fa5c742d0da89694897f; config=rand_s3a2; shard=7; target_id=TARGET_K1_2; target_distance=1.528927; sieve_score=2.060522; stage_flags={\"stage1_exponential_word_growth\": true, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true}; four_axis_estimate={\"axis1_comp_rate\": 1.175488750216347, \"axis2_alpha_class\": 0.4549586562014925, \"axis3_states\": 2, \"axis4_ball_generator_rank\": null, \"axis4_note\": \"GAP d(G_n) computed for finalists at report time\"}; stage4_exact={\"status\": \"OK\", \"level\": 2, \"order\": 8, \"final\": {\"R\": 5, \"ball\": 8, \"exact_classes\": 5, \"h_exact\": 0.32188758248682003}}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 8,
+    "ball_R": 8,
+    "ball": 7543,
+    "types": 58,
+    "max_fiber": 2736,
+    "mean_fiber": 132.31578947368422,
+    "beta": 1.1160469074817039,
+    "gamma_max": 0.9892815348428051,
+    "gamma_mean": 0.6106489262479691,
+    "margin": 0.12676537263889875,
+    "h_type": 0.5075553763183024,
+    "ball_last_ratio": 2.5612903225806454,
+    "ball_capped": false,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_counterexample_extrapolation": true,
+    "target_id": "TARGET_K1_2",
+    "stage_flags": {
+     "stage1_exponential_word_growth": true,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true
+    },
+    "stage4_exact": {
+     "status": "OK",
+     "level": 2,
+     "order": 8,
+     "classes_total": 5,
+     "ball_cap": 12000,
+     "rows": [
+      {
+       "R": 1,
+       "ball": 3,
+       "exact_classes": 3,
+       "h_exact": 1.0986122886681098
+      },
+      {
+       "R": 2,
+       "ball": 5,
+       "exact_classes": 4,
+       "h_exact": 0.6931471805599453
+      },
+      {
+       "R": 3,
+       "ball": 7,
+       "exact_classes": 4,
+       "h_exact": 0.46209812037329684
+      },
+      {
+       "R": 4,
+       "ball": 8,
+       "exact_classes": 5,
+       "h_exact": 0.40235947810852507
+      },
+      {
+       "R": 5,
+       "ball": 8,
+       "exact_classes": 5,
+       "h_exact": 0.32188758248682003
+      }
+     ],
+     "final": {
+      "R": 5,
+      "ball": 8,
+      "exact_classes": 5,
+      "h_exact": 0.32188758248682003
+     },
+     "stage4_exact_class_poor": true,
+     "stage4_reject_class_rich": false
+    },
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "CEXTRAP_05",
+   "name": "counterex_05_84e2d032",
+   "family": "counterexample_extrapolation_rand_s3a2",
+   "kind": "mealy",
+   "degree": 2,
+   "states": 3,
+   "alphabet": 2,
+   "transitions": [
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   "outputs": [
+    "()",
+    "(1,2)",
+    "()"
+   ],
+   "horizon": 4,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "extrapolated counterexample-search candidate; source=data/counterexample_search_targeted10m.json; hash=84e2d032db1dfa39f82d6812465fb4d3a8832e38; config=rand_s3a2; shard=7; target_id=TARGET_K1_2; target_distance=1.693399; sieve_score=2.358430; stage_flags={\"stage1_exponential_word_growth\": true, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true}; four_axis_estimate={\"axis1_comp_rate\": 1.2323711575759726, \"axis2_alpha_class\": 0.4450089905521177, \"axis3_states\": 3, \"axis4_ball_generator_rank\": null, \"axis4_note\": \"GAP d(G_n) computed for finalists at report time\"}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 8,
+    "ball_R": 8,
+    "ball": 664,
+    "types": 32,
+    "max_fiber": 112,
+    "mean_fiber": 21.387096774193548,
+    "beta": 0.8122852686845542,
+    "gamma_max": 0.5898123589118868,
+    "gamma_mean": 0.3828484732125895,
+    "margin": 0.22247290977266743,
+    "h_type": 0.4332169878499658,
+    "ball_last_ratio": 1.8863636363636365,
+    "ball_capped": false,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_counterexample_extrapolation": true,
+    "target_id": "TARGET_K1_2",
+    "stage_flags": {
+     "stage1_exponential_word_growth": true,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "CEXTRAP_06",
+   "name": "counterex_06_d5fad1a5",
+   "family": "counterexample_extrapolation_rand_s3a2",
+   "kind": "mealy",
+   "degree": 2,
+   "states": 3,
+   "alphabet": 2,
+   "transitions": [
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     2
+    ]
+   ],
+   "outputs": [
+    "(1,2)",
+    "(1,2)",
+    "()"
+   ],
+   "horizon": 4,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "extrapolated counterexample-search candidate; source=data/counterexample_search_targeted10m.json; hash=d5fad1a58dc3bdc2de703bfee242e133fb51f914; config=rand_s3a2; shard=7; target_id=TARGET_K1_2; target_distance=1.955982; sieve_score=1.600899; stage_flags={\"stage1_exponential_word_growth\": true, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true}; four_axis_estimate={\"axis1_comp_rate\": 1.0509775004326936, \"axis2_alpha_class\": 0.5065952557449126, \"axis3_states\": 3, \"axis4_ball_generator_rank\": 3, \"axis4_note\": \"GAP d(G_n) computed for finalists at report time\"}; stage4_exact={\"status\": \"OK\", \"level\": 2, \"order\": 8, \"final\": {\"R\": 3, \"ball\": 8, \"exact_classes\": 5, \"h_exact\": 0.5364793041447001}}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 8,
+    "ball_R": 8,
+    "ball": 1106,
+    "types": 21,
+    "max_fiber": 370,
+    "mean_fiber": 55.25,
+    "beta": 0.876063147760285,
+    "gamma_max": 0.7391878757047837,
+    "gamma_mean": 0.5014835425497328,
+    "margin": 0.13687527205550132,
+    "h_type": 0.3805653047154279,
+    "ball_last_ratio": 1.9575221238938052,
+    "ball_capped": false,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_counterexample_extrapolation": true,
+    "target_id": "TARGET_K1_2",
+    "stage_flags": {
+     "stage1_exponential_word_growth": true,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true
+    },
+    "stage4_exact": {
+     "status": "OK",
+     "level": 2,
+     "order": 8,
+     "classes_total": 5,
+     "ball_cap": 12000,
+     "rows": [
+      {
+       "R": 1,
+       "ball": 5,
+       "exact_classes": 4,
+       "h_exact": 1.3862943611198906
+      },
+      {
+       "R": 2,
+       "ball": 8,
+       "exact_classes": 5,
+       "h_exact": 0.8047189562170501
+      },
+      {
+       "R": 3,
+       "ball": 8,
+       "exact_classes": 5,
+       "h_exact": 0.5364793041447001
+      }
+     ],
+     "final": {
+      "R": 3,
+      "ball": 8,
+      "exact_classes": 5,
+      "h_exact": 0.5364793041447001
+     },
+     "stage4_exact_class_poor": false,
+     "stage4_reject_class_rich": true
+    },
+    "axis4_gap_rows": [
+     {
+      "n": 1,
+      "order": 2,
+      "mingens": 1
+     },
+     {
+      "n": 2,
+      "order": 8,
+      "mingens": 2
+     },
+     {
+      "n": 3,
+      "order": 64,
+      "mingens": 3
+     }
+    ]
+   }
+  },
+  {
+   "seed_id": "CEXTRAP_07",
+   "name": "counterex_07_55344649",
+   "family": "counterexample_extrapolation_rand_s3a2",
+   "kind": "mealy",
+   "degree": 2,
+   "states": 3,
+   "alphabet": 2,
+   "transitions": [
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "outputs": [
+    "(1,2)",
+    "()",
+    "()"
+   ],
+   "horizon": 4,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "extrapolated counterexample-search candidate; source=data/counterexample_search_targeted10m.json; hash=5534464984216f4dfeaf77d04e261b3c29e7527e; config=rand_s3a2; shard=7; target_id=TARGET_K1_2; target_distance=1.965266; sieve_score=1.268518; stage_flags={\"stage1_exponential_word_growth\": true, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true}; four_axis_estimate={\"axis1_comp_rate\": 0.8491853096329673, \"axis2_alpha_class\": 0.5434601575396009, \"axis3_states\": 2, \"axis4_ball_generator_rank\": 2, \"axis4_note\": \"GAP d(G_n) computed for finalists at report time\"}; stage4_exact={\"status\": \"OK\", \"level\": 2, \"order\": 8, \"final\": {\"R\": 4, \"ball\": 8, \"exact_classes\": 5, \"h_exact\": 0.40235947810852507}}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 8,
+    "ball_R": 8,
+    "ball": 1440,
+    "types": 8,
+    "max_fiber": 318,
+    "mean_fiber": 205.57142857142858,
+    "beta": 0.9090497990712558,
+    "gamma_max": 0.7202564228475221,
+    "gamma_mean": 0.6657241947290068,
+    "margin": 0.1887933762237337,
+    "h_type": 0.25993019270997947,
+    "ball_last_ratio": 1.6921269095182139,
+    "ball_capped": false,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_counterexample_extrapolation": true,
+    "target_id": "TARGET_K1_2",
+    "stage_flags": {
+     "stage1_exponential_word_growth": true,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true
+    },
+    "stage4_exact": {
+     "status": "OK",
+     "level": 2,
+     "order": 8,
+     "classes_total": 5,
+     "ball_cap": 12000,
+     "rows": [
+      {
+       "R": 1,
+       "ball": 4,
+       "exact_classes": 3,
+       "h_exact": 1.0986122886681098
+      },
+      {
+       "R": 2,
+       "ball": 7,
+       "exact_classes": 5,
+       "h_exact": 0.8047189562170501
+      },
+      {
+       "R": 3,
+       "ball": 8,
+       "exact_classes": 5,
+       "h_exact": 0.5364793041447001
+      },
+      {
+       "R": 4,
+       "ball": 8,
+       "exact_classes": 5,
+       "h_exact": 0.40235947810852507
+      }
+     ],
+     "final": {
+      "R": 4,
+      "ball": 8,
+      "exact_classes": 5,
+      "h_exact": 0.40235947810852507
+     },
+     "stage4_exact_class_poor": false,
+     "stage4_reject_class_rich": true
+    },
+    "axis4_gap_rows": [
+     {
+      "n": 1,
+      "order": 2,
+      "mingens": 1
+     },
+     {
+      "n": 2,
+      "order": 8,
+      "mingens": 2
+     },
+     {
+      "n": 3,
+      "order": 32,
+      "mingens": 2
+     }
+    ]
+   }
+  },
+  {
+   "seed_id": "CEXTRAP_08",
+   "name": "counterex_08_00ef2b66",
+   "family": "counterexample_extrapolation_mut_s3a4",
+   "kind": "mealy",
+   "degree": 4,
+   "states": 3,
+   "alphabet": 4,
+   "transitions": [
+    [
+     1,
+     1,
+     3,
+     2
+    ],
+    [
+     1,
+     1,
+     2,
+     3
+    ],
+    [
+     3,
+     2,
+     2,
+     3
+    ]
+   ],
+   "outputs": [
+    "(1,4,2,3)",
+    "(1,4,2,3)",
+    "(1,2,3,4)"
+   ],
+   "horizon": 4,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "extrapolated counterexample-search candidate; source=data/counterexample_search_targeted10m.json; hash=00ef2b6689f26020e3496a7771648435f0527f98; config=mut_s3a4; shard=3; target_id=TARGET_K1_3; target_distance=0.554776; sieve_score=5.304571; stage_flags={\"stage1_exponential_word_growth\": false, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true}; four_axis_estimate={\"axis1_comp_rate\": 1.9068905956085187, \"axis2_alpha_class\": 0.2294022129211189, \"axis3_states\": 3, \"axis4_ball_generator_rank\": null, \"axis4_note\": \"GAP d(G_n) computed for finalists at report time\"}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 3,
+    "ball_R": 8,
+    "ball": 4000,
+    "types": 144,
+    "max_fiber": 501,
+    "mean_fiber": 27.965034965034967,
+    "beta": 1.0367562050127535,
+    "gamma_max": 0.7770757626356081,
+    "gamma_mean": 0.4163693723233639,
+    "margin": 0.2596804423771454,
+    "h_type": 0.6212266624470001,
+    "ball_last_ratio": 4.3057050592034445,
+    "ball_capped": true,
+    "ball_reached": 5
+   },
+   "provided_certificates": {
+    "ball_census_from_counterexample_extrapolation": true,
+    "target_id": "TARGET_K1_3",
+    "stage_flags": {
+     "stage1_exponential_word_growth": false,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "CEXTRAP_09",
+   "name": "counterex_09_3a3f5fbd",
+   "family": "counterexample_extrapolation_mut_s3a4",
+   "kind": "mealy",
+   "degree": 4,
+   "states": 3,
+   "alphabet": 4,
+   "transitions": [
+    [
+     1,
+     1,
+     1,
+     2
+    ],
+    [
+     2,
+     2,
+     2,
+     1
+    ],
+    [
+     2,
+     3,
+     2,
+     1
+    ]
+   ],
+   "outputs": [
+    "(1,4,2)",
+    "(1,2,4)",
+    "(2,3,4)"
+   ],
+   "horizon": 4,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "extrapolated counterexample-search candidate; source=data/counterexample_search_targeted10m.json; hash=3a3f5fbd2aeee352efd0f21afec5c5d052fa64e9; config=mut_s3a4; shard=3; target_id=TARGET_K1_3; target_distance=0.696946; sieve_score=4.946149; stage_flags={\"stage1_exponential_word_growth\": false, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true}; four_axis_estimate={\"axis1_comp_rate\": 2.222392421336448, \"axis2_alpha_class\": 0.24206115818164978, \"axis3_states\": 3, \"axis4_ball_generator_rank\": null, \"axis4_note\": \"GAP d(G_n) computed for finalists at report time\"}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 3,
+    "ball_R": 8,
+    "ball": 4000,
+    "types": 77,
+    "max_fiber": 541,
+    "mean_fiber": 52.61842105263158,
+    "beta": 1.0367562050127535,
+    "gamma_max": 0.7866774098558101,
+    "gamma_mean": 0.4953832835700609,
+    "margin": 0.2500787951569433,
+    "h_type": 0.5429756777317105,
+    "ball_last_ratio": 4.61361014994233,
+    "ball_capped": true,
+    "ball_reached": 5
+   },
+   "provided_certificates": {
+    "ball_census_from_counterexample_extrapolation": true,
+    "target_id": "TARGET_K1_3",
+    "stage_flags": {
+     "stage1_exponential_word_growth": false,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "CEXTRAP_10",
+   "name": "counterex_10_41fd1da6",
+   "family": "counterexample_extrapolation_mut_s3a4",
+   "kind": "mealy",
+   "degree": 4,
+   "states": 3,
+   "alphabet": 4,
+   "transitions": [
+    [
+     2,
+     1,
+     1,
+     1
+    ],
+    [
+     3,
+     2,
+     3,
+     1
+    ],
+    [
+     3,
+     1,
+     2,
+     3
+    ]
+   ],
+   "outputs": [
+    "(1,4,2)",
+    "(1,2)(3,4)",
+    "(1,2,3)"
+   ],
+   "horizon": 4,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "extrapolated counterexample-search candidate; source=data/counterexample_search_targeted10m.json; hash=41fd1da6b0120918bf7afcc4a2c3dccd20c55207; config=mut_s3a4; shard=3; target_id=TARGET_K1_3; target_distance=0.816451; sieve_score=4.756574; stage_flags={\"stage1_exponential_word_growth\": false, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true}; four_axis_estimate={\"axis1_comp_rate\": 2.222392421336448, \"axis2_alpha_class\": 0.26596215938426426, \"axis3_states\": 3, \"axis4_ball_generator_rank\": null, \"axis4_note\": \"GAP d(G_n) computed for finalists at report time\"}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 3,
+    "ball_R": 8,
+    "ball": 4000,
+    "types": 88,
+    "max_fiber": 903,
+    "mean_fiber": 45.96551724137931,
+    "beta": 1.0367562050127535,
+    "gamma_max": 0.8507153191771232,
+    "gamma_mean": 0.4784864362740293,
+    "margin": 0.18604088583563028,
+    "h_type": 0.5596671018097759,
+    "ball_last_ratio": 4.371584699453552,
+    "ball_capped": true,
+    "ball_reached": 5
+   },
+   "provided_certificates": {
+    "ball_census_from_counterexample_extrapolation": true,
+    "target_id": "TARGET_K1_3",
+    "stage_flags": {
+     "stage1_exponential_word_growth": false,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "CEXTRAP_11",
+   "name": "counterex_11_08fa78f2",
+   "family": "counterexample_extrapolation_mut_s4a3",
+   "kind": "mealy",
+   "degree": 3,
+   "states": 4,
+   "alphabet": 3,
+   "transitions": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     2,
+     1,
+     1
+    ],
+    [
+     1,
+     4,
+     1
+    ],
+    [
+     2,
+     1,
+     1
+    ]
+   ],
+   "outputs": [
+    "()",
+    "(1,3)",
+    "(1,3)",
+    "(1,2)"
+   ],
+   "horizon": 4,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "extrapolated counterexample-search candidate; source=data/counterexample_search_targeted10m.json; hash=08fa78f2aa62bcb6282c8f31d37da61bdd93d627; config=mut_s4a3; shard=4; target_id=TARGET_K1_3; target_distance=0.917989; sieve_score=3.629983; stage_flags={\"stage1_exponential_word_growth\": false, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true}; four_axis_estimate={\"axis1_comp_rate\": 1.350219859070546, \"axis2_alpha_class\": 0.2841648634135747, \"axis3_states\": 3, \"axis4_ball_generator_rank\": null, \"axis4_note\": \"GAP d(G_n) computed for finalists at report time\"}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 3,
+    "ball_R": 8,
+    "ball": 4000,
+    "types": 31,
+    "max_fiber": 1158,
+    "mean_fiber": 133.3,
+    "beta": 1.0367562050127535,
+    "gamma_max": 0.8818062072666175,
+    "gamma_mean": 0.6115752783980829,
+    "margin": 0.15494999774613594,
+    "h_type": 0.4292484005606433,
+    "ball_last_ratio": 1.9559902200488997,
+    "ball_capped": true,
+    "ball_reached": 6
+   },
+   "provided_certificates": {
+    "ball_census_from_counterexample_extrapolation": true,
+    "target_id": "TARGET_K1_3",
+    "stage_flags": {
+     "stage1_exponential_word_growth": false,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "CEXTRAP_12",
+   "name": "counterex_12_077346d6",
+   "family": "counterexample_extrapolation_rand_a3",
+   "kind": "mealy",
+   "degree": 3,
+   "states": 3,
+   "alphabet": 3,
+   "transitions": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     2,
+     2,
+     1
+    ],
+    [
+     1,
+     1,
+     1
+    ]
+   ],
+   "outputs": [
+    "(1,3,2)",
+    "(2,3)",
+    "(1,2,3)"
+   ],
+   "horizon": 4,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "extrapolated counterexample-search candidate; source=data/counterexample_search_targeted10m.json; hash=077346d63719e1d24e61a6961e077befdf9ce372; config=rand_a3; shard=5; target_id=TARGET_K1_3; target_distance=0.962079; sieve_score=4.088133; stage_flags={\"stage1_exponential_word_growth\": false, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true}; four_axis_estimate={\"axis1_comp_rate\": 1.350219859070546, \"axis2_alpha_class\": 0.29298303050750907, \"axis3_states\": 3, \"axis4_ball_generator_rank\": null, \"axis4_note\": \"GAP d(G_n) computed for finalists at report time\"}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 4,
+    "ball_R": 8,
+    "ball": 8000,
+    "types": 52,
+    "max_fiber": 2012,
+    "mean_fiber": 156.84313725490196,
+    "beta": 1.1233996025827466,
+    "gamma_max": 0.9508605664024538,
+    "gamma_mean": 0.631905772515562,
+    "margin": 0.17253903618029287,
+    "h_type": 0.49390546482267844,
+    "ball_last_ratio": 1.233235702173578,
+    "ball_capped": true,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_counterexample_extrapolation": true,
+    "target_id": "TARGET_K1_3",
+    "stage_flags": {
+     "stage1_exponential_word_growth": false,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "CEXTRAP_13",
+   "name": "counterex_13_85ea89e5",
+   "family": "counterexample_extrapolation_mut_a3t2",
+   "kind": "mealy",
+   "degree": 3,
+   "states": 3,
+   "alphabet": 3,
+   "transitions": [
+    [
+     1,
+     3,
+     3
+    ],
+    [
+     1,
+     3,
+     1
+    ],
+    [
+     1,
+     3,
+     1
+    ]
+   ],
+   "outputs": [
+    "(1,2,3)",
+    "(1,2)",
+    "(1,3)"
+   ],
+   "horizon": 4,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "extrapolated counterexample-search candidate; source=data/counterexample_search_targeted10m.json; hash=85ea89e5ae1b650a5ed784291a283abd2dec6d4b; config=mut_a3t2; shard=2; target_id=TARGET_K1_2; target_distance=1.162037; sieve_score=3.997718; stage_flags={\"stage1_exponential_word_growth\": false, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true}; four_axis_estimate={\"axis1_comp_rate\": 1.2297158093186487, \"axis2_alpha_class\": 0.33886935958789965, \"axis3_states\": 3, \"axis4_ball_generator_rank\": null, \"axis4_note\": \"GAP d(G_n) computed for finalists at report time\"}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 4,
+    "ball_R": 8,
+    "ball": 8000,
+    "types": 33,
+    "max_fiber": 1905,
+    "mean_fiber": 249.96875,
+    "beta": 1.1233996025827466,
+    "gamma_max": 0.9440296609451002,
+    "gamma_mean": 0.6901669887561369,
+    "margin": 0.1793699416376464,
+    "h_type": 0.43706344518331003,
+    "ball_last_ratio": 2.7913468248429867,
+    "ball_capped": true,
+    "ball_reached": 6
+   },
+   "provided_certificates": {
+    "ball_census_from_counterexample_extrapolation": true,
+    "target_id": "TARGET_K1_2",
+    "stage_flags": {
+     "stage1_exponential_word_growth": false,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "CEXTRAP_14",
+   "name": "counterex_14_4b106533",
+   "family": "counterexample_extrapolation_mut_s4a3",
+   "kind": "mealy",
+   "degree": 3,
+   "states": 4,
+   "alphabet": 3,
+   "transitions": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     2,
+     2,
+     2
+    ],
+    [
+     3,
+     1,
+     2
+    ],
+    [
+     2,
+     3,
+     3
+    ]
+   ],
+   "outputs": [
+    "(2,3)",
+    "(1,3)",
+    "(1,2,3)",
+    "(1,2)"
+   ],
+   "horizon": 4,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "extrapolated counterexample-search candidate; source=data/counterexample_search_targeted10m.json; hash=4b1065337d0949e9906c78370e4f187234ecb579; config=mut_s4a3; shard=4; target_id=TARGET_K1_2; target_distance=1.243344; sieve_score=3.922416; stage_flags={\"stage1_exponential_word_growth\": false, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true}; four_axis_estimate={\"axis1_comp_rate\": 0.93151495622563, \"axis2_alpha_class\": 0.32319221651476043, \"axis3_states\": 4, \"axis4_ball_generator_rank\": null, \"axis4_note\": \"GAP d(G_n) computed for finalists at report time\"}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 3,
+    "ball_R": 8,
+    "ball": 4000,
+    "types": 32,
+    "max_fiber": 885,
+    "mean_fiber": 129.0,
+    "beta": 1.0367562050127535,
+    "gamma_max": 0.8481984556259912,
+    "gamma_mean": 0.607476550545209,
+    "margin": 0.18855774938676229,
+    "h_type": 0.4332169878499658,
+    "ball_last_ratio": 1.5273004963726613,
+    "ball_capped": true,
+    "ball_reached": 6
+   },
+   "provided_certificates": {
+    "ball_census_from_counterexample_extrapolation": true,
+    "target_id": "TARGET_K1_2",
+    "stage_flags": {
+     "stage1_exponential_word_growth": false,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "CEXTRAP_15",
+   "name": "counterex_15_e6e64a24",
+   "family": "counterexample_extrapolation_rand_s3a2",
+   "kind": "mealy",
+   "degree": 2,
+   "states": 3,
+   "alphabet": 2,
+   "transitions": [
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "outputs": [
+    "(1,2)",
+    "()",
+    "()"
+   ],
+   "horizon": 4,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "extrapolated counterexample-search candidate; source=data/counterexample_search_targeted10m.json; hash=e6e64a245612f3343741e0d31867c2da0a09920a; config=rand_s3a2; shard=7; target_id=TARGET_K1_2; target_distance=1.733994; sieve_score=5.368939; stage_flags={\"stage1_exponential_word_growth\": false, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true}; four_axis_estimate={\"axis1_comp_rate\": 1.2323711575759726, \"axis2_alpha_class\": 0.4531279573510194, \"axis3_states\": 3, \"axis4_ball_generator_rank\": null, \"axis4_note\": \"GAP d(G_n) computed for finalists at report time\"}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 8,
+    "ball_R": 8,
+    "ball": 8000,
+    "types": 174,
+    "max_fiber": 1483,
+    "mean_fiber": 46.23699421965318,
+    "beta": 1.1233996025827466,
+    "gamma_max": 0.9127277927672415,
+    "gamma_mean": 0.4792225272938804,
+    "margin": 0.21067180981550515,
+    "h_type": 0.6448819124018161,
+    "ball_last_ratio": 3.2480714575720664,
+    "ball_capped": true,
+    "ball_reached": 6
+   },
+   "provided_certificates": {
+    "ball_census_from_counterexample_extrapolation": true,
+    "target_id": "TARGET_K1_2",
+    "stage_flags": {
+     "stage1_exponential_word_growth": false,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "CEXTRAP_16",
+   "name": "counterex_16_fb03d654",
+   "family": "counterexample_extrapolation_rand_s3a2",
+   "kind": "mealy",
+   "degree": 2,
+   "states": 3,
+   "alphabet": 2,
+   "transitions": [
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "outputs": [
+    "()",
+    "()",
+    "(1,2)"
+   ],
+   "horizon": 4,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "extrapolated counterexample-search candidate; source=data/counterexample_search_targeted10m.json; hash=fb03d65417b0220e14d69d4bf4b31daf9fc9d860; config=rand_s3a2; shard=7; target_id=TARGET_K1_2; target_distance=1.807050; sieve_score=5.410590; stage_flags={\"stage1_exponential_word_growth\": false, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true}; four_axis_estimate={\"axis1_comp_rate\": 1.2323711575759726, \"axis2_alpha_class\": 0.46773917062482107, \"axis3_states\": 3, \"axis4_ball_generator_rank\": null, \"axis4_note\": \"GAP d(G_n) computed for finalists at report time\"}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 8,
+    "ball_R": 8,
+    "ball": 8000,
+    "types": 87,
+    "max_fiber": 832,
+    "mean_fiber": 93.01162790697674,
+    "beta": 1.1233996025827466,
+    "gamma_max": 0.8404790551026511,
+    "gamma_mean": 0.5665905645744143,
+    "margin": 0.28292054748009554,
+    "h_type": 0.558238514831823,
+    "ball_last_ratio": 1.2015620306398318,
+    "ball_capped": true,
+    "ball_reached": 7
+   },
+   "provided_certificates": {
+    "ball_census_from_counterexample_extrapolation": true,
+    "target_id": "TARGET_K1_2",
+    "stage_flags": {
+     "stage1_exponential_word_growth": false,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "CEXTRAP_17",
+   "name": "counterex_17_26766ffb",
+   "family": "counterexample_extrapolation_mut_s3a4",
+   "kind": "mealy",
+   "degree": 4,
+   "states": 3,
+   "alphabet": 4,
+   "transitions": [
+    [
+     1,
+     1,
+     3,
+     2
+    ],
+    [
+     1,
+     1,
+     2,
+     3
+    ],
+    [
+     3,
+     2,
+     2,
+     2
+    ]
+   ],
+   "outputs": [
+    "(1,4,2,3)",
+    "(1,4,2,3)",
+    "(1,2,3,4)"
+   ],
+   "horizon": 4,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "extrapolated counterexample-search candidate; source=data/counterexample_search_targeted10m.json; hash=26766ffbee90cbf43a9cff84a081acc8c0896fb8; config=mut_s3a4; shard=3; target_id=TARGET_K1_3; target_distance=0.611377; sieve_score=4.721600; stage_flags={\"stage1_exponential_word_growth\": false, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true}; four_axis_estimate={\"axis1_comp_rate\": 1.9068905956085187, \"axis2_alpha_class\": 0.24072257221951998, \"axis3_states\": 3, \"axis4_ball_generator_rank\": null, \"axis4_note\": \"GAP d(G_n) computed for finalists at report time\"}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 3,
+    "ball_R": 8,
+    "ball": 4000,
+    "types": 96,
+    "max_fiber": 834,
+    "mean_fiber": 42.09473684210526,
+    "beta": 1.0367562050127535,
+    "gamma_max": 0.8407791752948434,
+    "gamma_mean": 0.4674903396557847,
+    "margin": 0.1959770297179101,
+    "h_type": 0.5705435239334795,
+    "ball_last_ratio": 4.410143329658214,
+    "ball_capped": true,
+    "ball_reached": 5
+   },
+   "provided_certificates": {
+    "ball_census_from_counterexample_extrapolation": true,
+    "target_id": "TARGET_K1_3",
+    "stage_flags": {
+     "stage1_exponential_word_growth": false,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "CEXTRAP_18",
+   "name": "counterex_18_6fdea22e",
+   "family": "counterexample_extrapolation_rand_a3",
+   "kind": "mealy",
+   "degree": 3,
+   "states": 3,
+   "alphabet": 3,
+   "transitions": [
+    [
+     2,
+     2,
+     3
+    ],
+    [
+     3,
+     2,
+     3
+    ],
+    [
+     3,
+     1,
+     3
+    ]
+   ],
+   "outputs": [
+    "(1,2)",
+    "()",
+    "(1,3)"
+   ],
+   "horizon": 4,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "extrapolated counterexample-search candidate; source=data/counterexample_search_targeted10m.json; hash=6fdea22eec3d1744b26fd59d8ee5df3f2ef6834b; config=rand_a3; shard=5; target_id=TARGET_K1_3; target_distance=1.027906; sieve_score=1.775258; stage_flags={\"stage1_exponential_word_growth\": true, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true}; four_axis_estimate={\"axis1_comp_rate\": 1.8073549220576042, \"axis2_alpha_class\": 0.32900509751267587, \"axis3_states\": 3, \"axis4_ball_generator_rank\": null, \"axis4_note\": \"GAP d(G_n) computed for finalists at report time\"}; stage4_exact={\"status\": \"OK\", \"level\": 2, \"order\": 648, \"final\": {\"R\": 8, \"ball\": 155, \"exact_classes\": 12, \"h_exact\": 0.31061333122350004}}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 4,
+    "ball_R": 8,
+    "ball": 653,
+    "types": 28,
+    "max_fiber": 170,
+    "mean_fiber": 24.14814814814815,
+    "beta": 0.8101971411595539,
+    "gamma_max": 0.6419748046312828,
+    "gamma_mean": 0.3980259619902905,
+    "margin": 0.16822233652827112,
+    "h_type": 0.4165255637719005,
+    "ball_last_ratio": 1.9319526627218935,
+    "ball_capped": false,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_counterexample_extrapolation": true,
+    "target_id": "TARGET_K1_3",
+    "stage_flags": {
+     "stage1_exponential_word_growth": true,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true
+    },
+    "stage4_exact": {
+     "status": "OK",
+     "level": 2,
+     "order": 648,
+     "classes_total": 14,
+     "ball_cap": 12000,
+     "rows": [
+      {
+       "R": 1,
+       "ball": 4,
+       "exact_classes": 3,
+       "h_exact": 1.0986122886681098
+      },
+      {
+       "R": 2,
+       "ball": 9,
+       "exact_classes": 5,
+       "h_exact": 0.8047189562170501
+      },
+      {
+       "R": 3,
+       "ball": 17,
+       "exact_classes": 6,
+       "h_exact": 0.5972531564093516
+      },
+      {
+       "R": 4,
+       "ball": 29,
+       "exact_classes": 7,
+       "h_exact": 0.4864775372638283
+      },
+      {
+       "R": 5,
+       "ball": 46,
+       "exact_classes": 9,
+       "h_exact": 0.4394449154672439
+      },
+      {
+       "R": 6,
+       "ball": 71,
+       "exact_classes": 11,
+       "h_exact": 0.39964921213306176
+      },
+      {
+       "R": 7,
+       "ball": 108,
+       "exact_classes": 12,
+       "h_exact": 0.35498666425542863
+      },
+      {
+       "R": 8,
+       "ball": 155,
+       "exact_classes": 12,
+       "h_exact": 0.31061333122350004
+      }
+     ],
+     "final": {
+      "R": 8,
+      "ball": 155,
+      "exact_classes": 12,
+      "h_exact": 0.31061333122350004
+     },
+     "stage4_exact_class_poor": true,
+     "stage4_reject_class_rich": false
+    },
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "CEXTRAP_19",
+   "name": "counterex_19_f8945264",
+   "family": "counterexample_extrapolation_mut_s4a3",
+   "kind": "mealy",
+   "degree": 3,
+   "states": 4,
+   "alphabet": 3,
+   "transitions": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     3,
+     1,
+     1
+    ],
+    [
+     1,
+     2,
+     1
+    ],
+    [
+     2,
+     1,
+     1
+    ]
+   ],
+   "outputs": [
+    "()",
+    "(2,3)",
+    "(1,3)",
+    "(1,2)"
+   ],
+   "horizon": 4,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "extrapolated counterexample-search candidate; source=data/counterexample_search_targeted10m.json; hash=f89452642351280db34c860d8810c0e5fed36d30; config=mut_s4a3; shard=4; target_id=TARGET_K1_2; target_distance=1.397164; sieve_score=1.387119; stage_flags={\"stage1_exponential_word_growth\": true, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true}; four_axis_estimate={\"axis1_comp_rate\": 1.160964047443681, \"axis2_alpha_class\": 0.389332257846222, \"axis3_states\": 3, \"axis4_ball_generator_rank\": 2, \"axis4_note\": \"GAP d(G_n) computed for finalists at report time\"}; stage4_exact={\"status\": \"OK\", \"level\": 2, \"order\": 648, \"final\": {\"R\": 8, \"ball\": 633, \"exact_classes\": 14, \"h_exact\": 0.3298821662019073}}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 3,
+    "ball_R": 8,
+    "ball": 1137,
+    "types": 12,
+    "max_fiber": 300,
+    "mean_fiber": 103.27272727272727,
+    "beta": 0.879518561718817,
+    "gamma_max": 0.7129728093320251,
+    "gamma_mean": 0.5796716658103408,
+    "margin": 0.16654575238679192,
+    "h_type": 0.31061333122350004,
+    "ball_last_ratio": 1.546938775510204,
+    "ball_capped": false,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_counterexample_extrapolation": true,
+    "target_id": "TARGET_K1_2",
+    "stage_flags": {
+     "stage1_exponential_word_growth": true,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true
+    },
+    "stage4_exact": {
+     "status": "OK",
+     "level": 2,
+     "order": 648,
+     "classes_total": 14,
+     "ball_cap": 12000,
+     "rows": [
+      {
+       "R": 1,
+       "ball": 5,
+       "exact_classes": 3,
+       "h_exact": 1.0986122886681098
+      },
+      {
+       "R": 2,
+       "ball": 16,
+       "exact_classes": 6,
+       "h_exact": 0.8958797346140275
+      },
+      {
+       "R": 3,
+       "ball": 44,
+       "exact_classes": 8,
+       "h_exact": 0.6931471805599453
+      },
+      {
+       "R": 4,
+       "ball": 104,
+       "exact_classes": 11,
+       "h_exact": 0.5994738181995927
+      },
+      {
+       "R": 5,
+       "ball": 221,
+       "exact_classes": 12,
+       "h_exact": 0.4969813299576001
+      },
+      {
+       "R": 6,
+       "ball": 393,
+       "exact_classes": 14,
+       "h_exact": 0.43984288826920975
+      },
+      {
+       "R": 7,
+       "ball": 553,
+       "exact_classes": 14,
+       "h_exact": 0.37700818994503693
+      },
+      {
+       "R": 8,
+       "ball": 633,
+       "exact_classes": 14,
+       "h_exact": 0.3298821662019073
+      }
+     ],
+     "final": {
+      "R": 8,
+      "ball": 633,
+      "exact_classes": 14,
+      "h_exact": 0.3298821662019073
+     },
+     "stage4_exact_class_poor": true,
+     "stage4_reject_class_rich": false
+    },
+    "axis4_gap_rows": [
+     {
+      "n": 1,
+      "order": 6,
+      "mingens": 2
+     },
+     {
+      "n": 2,
+      "order": 648,
+      "mingens": 2
+     },
+     {
+      "n": 3,
+      "order": 17496,
+      "mingens": -1
+     }
+    ]
+   }
+  },
+  {
+   "seed_id": "CEXTRAP_20",
+   "name": "counterex_20_a2675164",
+   "family": "counterexample_extrapolation_rand_s3a2",
+   "kind": "mealy",
+   "degree": 2,
+   "states": 3,
+   "alphabet": 2,
+   "transitions": [
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "outputs": [
+    "()",
+    "()",
+    "(1,2)"
+   ],
+   "horizon": 4,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "extrapolated counterexample-search candidate; source=data/counterexample_search_targeted10m.json; hash=a26751640da3fbc0ca4f3a74e3c6b5e17bed922d; config=rand_s3a2; shard=7; target_id=TARGET_K1_2; target_distance=1.528927; sieve_score=2.060522; stage_flags={\"stage1_exponential_word_growth\": true, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true}; four_axis_estimate={\"axis1_comp_rate\": 1.175488750216347, \"axis2_alpha_class\": 0.4549586562014925, \"axis3_states\": 2, \"axis4_ball_generator_rank\": null, \"axis4_note\": \"GAP d(G_n) computed for finalists at report time\"}; stage4_exact={\"status\": \"OK\", \"level\": 2, \"order\": 8, \"final\": {\"R\": 5, \"ball\": 8, \"exact_classes\": 5, \"h_exact\": 0.32188758248682003}}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 8,
+    "ball_R": 8,
+    "ball": 7543,
+    "types": 58,
+    "max_fiber": 2736,
+    "mean_fiber": 132.31578947368422,
+    "beta": 1.1160469074817039,
+    "gamma_max": 0.9892815348428051,
+    "gamma_mean": 0.6106489262479691,
+    "margin": 0.12676537263889875,
+    "h_type": 0.5075553763183024,
+    "ball_last_ratio": 2.5612903225806454,
+    "ball_capped": false,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_counterexample_extrapolation": true,
+    "target_id": "TARGET_K1_2",
+    "stage_flags": {
+     "stage1_exponential_word_growth": true,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true
+    },
+    "stage4_exact": {
+     "status": "OK",
+     "level": 2,
+     "order": 8,
+     "classes_total": 5,
+     "ball_cap": 12000,
+     "rows": [
+      {
+       "R": 1,
+       "ball": 3,
+       "exact_classes": 3,
+       "h_exact": 1.0986122886681098
+      },
+      {
+       "R": 2,
+       "ball": 5,
+       "exact_classes": 4,
+       "h_exact": 0.6931471805599453
+      },
+      {
+       "R": 3,
+       "ball": 7,
+       "exact_classes": 4,
+       "h_exact": 0.46209812037329684
+      },
+      {
+       "R": 4,
+       "ball": 8,
+       "exact_classes": 5,
+       "h_exact": 0.40235947810852507
+      },
+      {
+       "R": 5,
+       "ball": 8,
+       "exact_classes": 5,
+       "h_exact": 0.32188758248682003
+      }
+     ],
+     "final": {
+      "R": 5,
+      "ball": 8,
+      "exact_classes": 5,
+      "h_exact": 0.32188758248682003
+     },
+     "stage4_exact_class_poor": true,
+     "stage4_reject_class_rich": false
+    },
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "CEXTRAP_21",
+   "name": "counterex_21_223b5256",
+   "family": "counterexample_extrapolation_rand_s3a2",
+   "kind": "mealy",
+   "degree": 2,
+   "states": 3,
+   "alphabet": 2,
+   "transitions": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     2,
+     2
+    ]
+   ],
+   "outputs": [
+    "()",
+    "()",
+    "(1,2)"
+   ],
+   "horizon": 4,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "extrapolated counterexample-search candidate; source=data/counterexample_search_targeted10m.json; hash=223b52561bf3d65bacd918e2ffb934208969b1b0; config=rand_s3a2; shard=7; target_id=TARGET_K1_2; target_distance=1.693399; sieve_score=2.358430; stage_flags={\"stage1_exponential_word_growth\": true, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true}; four_axis_estimate={\"axis1_comp_rate\": 1.2323711575759726, \"axis2_alpha_class\": 0.4450089905521177, \"axis3_states\": 3, \"axis4_ball_generator_rank\": null, \"axis4_note\": \"GAP d(G_n) computed for finalists at report time\"}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 8,
+    "ball_R": 8,
+    "ball": 664,
+    "types": 32,
+    "max_fiber": 112,
+    "mean_fiber": 21.387096774193548,
+    "beta": 0.8122852686845542,
+    "gamma_max": 0.5898123589118868,
+    "gamma_mean": 0.3828484732125895,
+    "margin": 0.22247290977266743,
+    "h_type": 0.4332169878499658,
+    "ball_last_ratio": 1.8863636363636365,
+    "ball_capped": false,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_counterexample_extrapolation": true,
+    "target_id": "TARGET_K1_2",
+    "stage_flags": {
+     "stage1_exponential_word_growth": true,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "CEXTRAP_22",
+   "name": "counterex_22_53fb6cd5",
+   "family": "counterexample_extrapolation_rand_s3a2",
+   "kind": "mealy",
+   "degree": 2,
+   "states": 3,
+   "alphabet": 2,
+   "transitions": [
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "outputs": [
+    "(1,2)",
+    "(1,2)",
+    "()"
+   ],
+   "horizon": 4,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "extrapolated counterexample-search candidate; source=data/counterexample_search_targeted10m.json; hash=53fb6cd535f3889c359d9fe6e13bcbeccc458069; config=rand_s3a2; shard=7; target_id=TARGET_K1_2; target_distance=1.965266; sieve_score=1.268518; stage_flags={\"stage1_exponential_word_growth\": true, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true}; four_axis_estimate={\"axis1_comp_rate\": 0.8491853096329673, \"axis2_alpha_class\": 0.5434601575396009, \"axis3_states\": 2, \"axis4_ball_generator_rank\": 2, \"axis4_note\": \"GAP d(G_n) computed for finalists at report time\"}; stage4_exact={\"status\": \"OK\", \"level\": 2, \"order\": 8, \"final\": {\"R\": 4, \"ball\": 8, \"exact_classes\": 5, \"h_exact\": 0.40235947810852507}}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 8,
+    "ball_R": 8,
+    "ball": 1440,
+    "types": 8,
+    "max_fiber": 318,
+    "mean_fiber": 205.57142857142858,
+    "beta": 0.9090497990712558,
+    "gamma_max": 0.7202564228475221,
+    "gamma_mean": 0.6657241947290068,
+    "margin": 0.1887933762237337,
+    "h_type": 0.25993019270997947,
+    "ball_last_ratio": 1.6921269095182139,
+    "ball_capped": false,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_counterexample_extrapolation": true,
+    "target_id": "TARGET_K1_2",
+    "stage_flags": {
+     "stage1_exponential_word_growth": true,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true
+    },
+    "stage4_exact": {
+     "status": "OK",
+     "level": 2,
+     "order": 8,
+     "classes_total": 5,
+     "ball_cap": 12000,
+     "rows": [
+      {
+       "R": 1,
+       "ball": 4,
+       "exact_classes": 3,
+       "h_exact": 1.0986122886681098
+      },
+      {
+       "R": 2,
+       "ball": 7,
+       "exact_classes": 5,
+       "h_exact": 0.8047189562170501
+      },
+      {
+       "R": 3,
+       "ball": 8,
+       "exact_classes": 5,
+       "h_exact": 0.5364793041447001
+      },
+      {
+       "R": 4,
+       "ball": 8,
+       "exact_classes": 5,
+       "h_exact": 0.40235947810852507
+      }
+     ],
+     "final": {
+      "R": 4,
+      "ball": 8,
+      "exact_classes": 5,
+      "h_exact": 0.40235947810852507
+     },
+     "stage4_exact_class_poor": false,
+     "stage4_reject_class_rich": true
+    },
+    "axis4_gap_rows": [
+     {
+      "n": 1,
+      "order": 2,
+      "mingens": 1
+     },
+     {
+      "n": 2,
+      "order": 8,
+      "mingens": 2
+     },
+     {
+      "n": 3,
+      "order": 32,
+      "mingens": 2
+     }
+    ]
+   }
+  },
+  {
+   "seed_id": "CEXTRAP_23",
+   "name": "counterex_23_53be0c7f",
+   "family": "counterexample_extrapolation_mut_s3a4",
+   "kind": "mealy",
+   "degree": 4,
+   "states": 3,
+   "alphabet": 4,
+   "transitions": [
+    [
+     1,
+     3,
+     3,
+     1
+    ],
+    [
+     3,
+     2,
+     2,
+     1
+    ],
+    [
+     2,
+     1,
+     2,
+     3
+    ]
+   ],
+   "outputs": [
+    "(1,3,2,4)",
+    "(1,3)",
+    "(1,3)"
+   ],
+   "horizon": 4,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "extrapolated counterexample-search candidate; source=data/counterexample_search_targeted10m.json; hash=53be0c7f9c306f005a3d8e76dca924f2f568f1d6; config=mut_s3a4; shard=3; target_id=TARGET_K1_3; target_distance=0.554776; sieve_score=5.337558; stage_flags={\"stage1_exponential_word_growth\": false, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true}; four_axis_estimate={\"axis1_comp_rate\": 1.9068905956085187, \"axis2_alpha_class\": 0.2294022129211189, \"axis3_states\": 3, \"axis4_ball_generator_rank\": null, \"axis4_note\": \"GAP d(G_n) computed for finalists at report time\"}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 3,
+    "ball_R": 8,
+    "ball": 4000,
+    "types": 119,
+    "max_fiber": 409,
+    "mean_fiber": 33.889830508474574,
+    "beta": 1.0367562050127535,
+    "gamma_max": 0.7517143945053503,
+    "gamma_mean": 0.4403893730476442,
+    "margin": 0.2850418105074032,
+    "h_type": 0.5973904366389412,
+    "ball_last_ratio": 4.3763676148796495,
+    "ball_capped": true,
+    "ball_reached": 5
+   },
+   "provided_certificates": {
+    "ball_census_from_counterexample_extrapolation": true,
+    "target_id": "TARGET_K1_3",
+    "stage_flags": {
+     "stage1_exponential_word_growth": false,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "CEXTRAP_24",
+   "name": "counterex_24_ddba8801",
+   "family": "counterexample_extrapolation_mut_s3a4",
+   "kind": "mealy",
+   "degree": 4,
+   "states": 3,
+   "alphabet": 4,
+   "transitions": [
+    [
+     1,
+     1,
+     1,
+     2
+    ],
+    [
+     2,
+     3,
+     2,
+     1
+    ],
+    [
+     2,
+     2,
+     2,
+     1
+    ]
+   ],
+   "outputs": [
+    "(1,4,2)",
+    "(1,2,4)",
+    "(2,3,4)"
+   ],
+   "horizon": 4,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "extrapolated counterexample-search candidate; source=data/counterexample_search_targeted10m.json; hash=ddba880129a5e23c83d2410fab2bf0c824414f43; config=mut_s3a4; shard=3; target_id=TARGET_K1_3; target_distance=0.696946; sieve_score=5.366599; stage_flags={\"stage1_exponential_word_growth\": false, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true}; four_axis_estimate={\"axis1_comp_rate\": 2.222392421336448, \"axis2_alpha_class\": 0.24206115818164978, \"axis3_states\": 3, \"axis4_ball_generator_rank\": null, \"axis4_note\": \"GAP d(G_n) computed for finalists at report time\"}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 3,
+    "ball_R": 8,
+    "ball": 4000,
+    "types": 120,
+    "max_fiber": 447,
+    "mean_fiber": 33.60504201680672,
+    "beta": 1.0367562050127535,
+    "gamma_max": 0.7628198243266961,
+    "gamma_mean": 0.43933451446691113,
+    "margin": 0.2739363806860573,
+    "h_type": 0.5984364678477557,
+    "ball_last_ratio": 4.268943436499466,
+    "ball_capped": true,
+    "ball_reached": 5
+   },
+   "provided_certificates": {
+    "ball_census_from_counterexample_extrapolation": true,
+    "target_id": "TARGET_K1_3",
+    "stage_flags": {
+     "stage1_exponential_word_growth": false,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "CEXTRAP_25",
+   "name": "counterex_25_c9bb0bcf",
+   "family": "counterexample_extrapolation_mut_s4a3",
+   "kind": "mealy",
+   "degree": 3,
+   "states": 4,
+   "alphabet": 3,
+   "transitions": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     2,
+     1,
+     1
+    ],
+    [
+     1,
+     4,
+     1
+    ],
+    [
+     2,
+     1,
+     1
+    ]
+   ],
+   "outputs": [
+    "()",
+    "(1,3)",
+    "(1,2)",
+    "(1,2)"
+   ],
+   "horizon": 4,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "extrapolated counterexample-search candidate; source=data/counterexample_search_targeted10m.json; hash=c9bb0bcf0dca7e7d973dfb4665c4585ad43be7e1; config=mut_s4a3; shard=4; target_id=TARGET_K1_3; target_distance=0.917989; sieve_score=3.777685; stage_flags={\"stage1_exponential_word_growth\": false, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true}; four_axis_estimate={\"axis1_comp_rate\": 1.350219859070546, \"axis2_alpha_class\": 0.2841648634135747, \"axis3_states\": 3, \"axis4_ball_generator_rank\": null, \"axis4_note\": \"GAP d(G_n) computed for finalists at report time\"}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 3,
+    "ball_R": 8,
+    "ball": 4000,
+    "types": 31,
+    "max_fiber": 951,
+    "mean_fiber": 133.3,
+    "beta": 1.0367562050127535,
+    "gamma_max": 0.8571892578181738,
+    "gamma_mean": 0.6115752783980829,
+    "margin": 0.17956694719457966,
+    "h_type": 0.4292484005606433,
+    "ball_last_ratio": 1.6625103906899419,
+    "ball_capped": true,
+    "ball_reached": 6
+   },
+   "provided_certificates": {
+    "ball_census_from_counterexample_extrapolation": true,
+    "target_id": "TARGET_K1_3",
+    "stage_flags": {
+     "stage1_exponential_word_growth": false,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "CEXTRAP_26",
+   "name": "counterex_26_b31d1391",
+   "family": "counterexample_extrapolation_mut_a3t",
+   "kind": "mealy",
+   "degree": 3,
+   "states": 3,
+   "alphabet": 3,
+   "transitions": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     2,
+     2,
+     1
+    ],
+    [
+     1,
+     1,
+     1
+    ]
+   ],
+   "outputs": [
+    "(1,3,2)",
+    "(2,3)",
+    "()"
+   ],
+   "horizon": 4,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "extrapolated counterexample-search candidate; source=data/counterexample_search_targeted10m.json; hash=b31d139156c05e069ec99d0f12c9a2604e9ebe4f; config=mut_a3t; shard=1; target_id=TARGET_K1_3; target_distance=0.962079; sieve_score=4.099896; stage_flags={\"stage1_exponential_word_growth\": false, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true}; four_axis_estimate={\"axis1_comp_rate\": 1.350219859070546, \"axis2_alpha_class\": 0.29298303050750907, \"axis3_states\": 3, \"axis4_ball_generator_rank\": null, \"axis4_note\": \"GAP d(G_n) computed for finalists at report time\"}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 4,
+    "ball_R": 8,
+    "ball": 8000,
+    "types": 50,
+    "max_fiber": 1917,
+    "mean_fiber": 163.24489795918367,
+    "beta": 1.1233996025827466,
+    "gamma_max": 0.9448145928807056,
+    "gamma_mean": 0.6369064393422744,
+    "margin": 0.17858500970204105,
+    "h_type": 0.48900287567851825,
+    "ball_last_ratio": 1.2336160370084812,
+    "ball_capped": true,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_counterexample_extrapolation": true,
+    "target_id": "TARGET_K1_3",
+    "stage_flags": {
+     "stage1_exponential_word_growth": false,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "CEXTRAP_27",
+   "name": "counterex_27_13f0e576",
+   "family": "counterexample_extrapolation_mut_a3t2",
+   "kind": "mealy",
+   "degree": 3,
+   "states": 3,
+   "alphabet": 3,
+   "transitions": [
+    [
+     2,
+     3,
+     3
+    ],
+    [
+     3,
+     2,
+     3
+    ],
+    [
+     2,
+     2,
+     3
+    ]
+   ],
+   "outputs": [
+    "()",
+    "(1,2,3)",
+    "(1,2)"
+   ],
+   "horizon": 4,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "extrapolated counterexample-search candidate; source=data/counterexample_search_targeted10m.json; hash=13f0e57642f62de291b9a014475aced614007d8a; config=mut_a3t2; shard=2; target_id=TARGET_K1_2; target_distance=1.162037; sieve_score=4.111330; stage_flags={\"stage1_exponential_word_growth\": false, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true}; four_axis_estimate={\"axis1_comp_rate\": 1.2297158093186487, \"axis2_alpha_class\": 0.33886935958789965, \"axis3_states\": 3, \"axis4_ball_generator_rank\": null, \"axis4_note\": \"GAP d(G_n) computed for finalists at report time\"}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 4,
+    "ball_R": 8,
+    "ball": 8000,
+    "types": 37,
+    "max_fiber": 1801,
+    "mean_fiber": 222.19444444444446,
+    "beta": 1.1233996025827466,
+    "gamma_max": 0.9370121681469945,
+    "gamma_mean": 0.675444109299089,
+    "margin": 0.18638743443575212,
+    "h_type": 0.45136473908052804,
+    "ball_last_ratio": 2.486788933789245,
+    "ball_capped": true,
+    "ball_reached": 6
+   },
+   "provided_certificates": {
+    "ball_census_from_counterexample_extrapolation": true,
+    "target_id": "TARGET_K1_2",
+    "stage_flags": {
+     "stage1_exponential_word_growth": false,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "CEXTRAP_28",
+   "name": "counterex_28_3db1307a",
+   "family": "counterexample_extrapolation_rand_s3a2",
+   "kind": "mealy",
+   "degree": 2,
+   "states": 3,
+   "alphabet": 2,
+   "transitions": [
+    [
+     1,
+     3
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "outputs": [
+    "(1,2)",
+    "()",
+    "()"
+   ],
+   "horizon": 4,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "extrapolated counterexample-search candidate; source=data/counterexample_search_targeted10m.json; hash=3db1307a7d6588f723e4f486fcdd2a8f68f18ddd; config=rand_s3a2; shard=7; target_id=TARGET_K1_2; target_distance=1.733994; sieve_score=5.370458; stage_flags={\"stage1_exponential_word_growth\": false, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true}; four_axis_estimate={\"axis1_comp_rate\": 1.2323711575759726, \"axis2_alpha_class\": 0.4531279573510194, \"axis3_states\": 3, \"axis4_ball_generator_rank\": null, \"axis4_note\": \"GAP d(G_n) computed for finalists at report time\"}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 8,
+    "ball_R": 8,
+    "ball": 8000,
+    "types": 174,
+    "max_fiber": 1480,
+    "mean_fiber": 46.23699421965318,
+    "beta": 1.1233996025827466,
+    "gamma_max": 0.9124746708447701,
+    "gamma_mean": 0.4792225272938804,
+    "margin": 0.21092493173797655,
+    "h_type": 0.6448819124018161,
+    "ball_last_ratio": 3.2480714575720664,
+    "ball_capped": true,
+    "ball_reached": 6
+   },
+   "provided_certificates": {
+    "ball_census_from_counterexample_extrapolation": true,
+    "target_id": "TARGET_K1_2",
+    "stage_flags": {
+     "stage1_exponential_word_growth": false,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "CEXTRAP_29",
+   "name": "counterex_29_e925d93c",
+   "family": "counterexample_extrapolation_rand_s3a2",
+   "kind": "mealy",
+   "degree": 2,
+   "states": 3,
+   "alphabet": 2,
+   "transitions": [
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   "outputs": [
+    "(1,2)",
+    "()",
+    "()"
+   ],
+   "horizon": 4,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "extrapolated counterexample-search candidate; source=data/counterexample_search_targeted10m.json; hash=e925d93c6aeaf35c57b093620b1f71d2d259a91c; config=rand_s3a2; shard=7; target_id=TARGET_K1_2; target_distance=1.807050; sieve_score=5.465571; stage_flags={\"stage1_exponential_word_growth\": false, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true}; four_axis_estimate={\"axis1_comp_rate\": 1.2323711575759726, \"axis2_alpha_class\": 0.46773917062482107, \"axis3_states\": 3, \"axis4_ball_generator_rank\": null, \"axis4_note\": \"GAP d(G_n) computed for finalists at report time\"}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 8,
+    "ball_R": 8,
+    "ball": 8000,
+    "types": 95,
+    "max_fiber": 832,
+    "mean_fiber": 85.09574468085107,
+    "beta": 1.1233996025827466,
+    "gamma_max": 0.8404790551026511,
+    "gamma_mean": 0.5554721288223523,
+    "margin": 0.28292054748009554,
+    "h_type": 0.5692346114500676,
+    "ball_last_ratio": 1.2015620306398318,
+    "ball_capped": true,
+    "ball_reached": 7
+   },
+   "provided_certificates": {
+    "ball_census_from_counterexample_extrapolation": true,
+    "target_id": "TARGET_K1_2",
+    "stage_flags": {
+     "stage1_exponential_word_growth": false,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "CEXTRAP_30",
+   "name": "counterex_30_18353d87",
+   "family": "counterexample_extrapolation_mut_s3a4",
+   "kind": "mealy",
+   "degree": 4,
+   "states": 3,
+   "alphabet": 4,
+   "transitions": [
+    [
+     1,
+     2,
+     2,
+     3
+    ],
+    [
+     2,
+     3,
+     2,
+     1
+    ],
+    [
+     3,
+     2,
+     2,
+     2
+    ]
+   ],
+   "outputs": [
+    "(1,2,4,3)",
+    "(1,2,4,3)",
+    "(1,4,3,2)"
+   ],
+   "horizon": 4,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "extrapolated counterexample-search candidate; source=data/counterexample_search_targeted10m.json; hash=18353d87bb5266fd4ca25374aaafc6706b48aed7; config=mut_s3a4; shard=3; target_id=TARGET_K1_3; target_distance=0.611377; sieve_score=4.778186; stage_flags={\"stage1_exponential_word_growth\": false, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true}; four_axis_estimate={\"axis1_comp_rate\": 1.9068905956085187, \"axis2_alpha_class\": 0.24072257221951998, \"axis3_states\": 3, \"axis4_ball_generator_rank\": null, \"axis4_note\": \"GAP d(G_n) computed for finalists at report time\"}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 3,
+    "ball_R": 8,
+    "ball": 4000,
+    "types": 117,
+    "max_fiber": 912,
+    "mean_fiber": 34.474137931034484,
+    "beta": 1.0367562050127535,
+    "gamma_max": 0.8519549987592914,
+    "gamma_mean": 0.4425261772175567,
+    "margin": 0.18480120625346208,
+    "h_type": 0.5952717418497195,
+    "ball_last_ratio": 4.371584699453552,
+    "ball_capped": true,
+    "ball_reached": 5
+   },
+   "provided_certificates": {
+    "ball_census_from_counterexample_extrapolation": true,
+    "target_id": "TARGET_K1_3",
+    "stage_flags": {
+     "stage1_exponential_word_growth": false,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "CEXTRAP_31",
+   "name": "counterex_31_1de1e453",
+   "family": "counterexample_extrapolation_rand_a3",
+   "kind": "mealy",
+   "degree": 3,
+   "states": 3,
+   "alphabet": 3,
+   "transitions": [
+    [
+     3,
+     3,
+     3
+    ],
+    [
+     2,
+     1,
+     1
+    ],
+    [
+     3,
+     1,
+     1
+    ]
+   ],
+   "outputs": [
+    "(1,2)",
+    "()",
+    "(2,3)"
+   ],
+   "horizon": 4,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "extrapolated counterexample-search candidate; source=data/counterexample_search_targeted10m.json; hash=1de1e4534b3d315f9367587d39521d5924986ee7; config=rand_a3; shard=5; target_id=TARGET_K1_3; target_distance=1.027906; sieve_score=1.792778; stage_flags={\"stage1_exponential_word_growth\": true, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true}; four_axis_estimate={\"axis1_comp_rate\": 1.8073549220576042, \"axis2_alpha_class\": 0.32900509751267587, \"axis3_states\": 3, \"axis4_ball_generator_rank\": null, \"axis4_note\": \"GAP d(G_n) computed for finalists at report time\"}; stage4_exact={\"status\": \"OK\", \"level\": 2, \"order\": 648, \"final\": {\"R\": 8, \"ball\": 152, \"exact_classes\": 13, \"h_exact\": 0.3206186696826921}}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 4,
+    "ball_R": 8,
+    "ball": 229,
+    "types": 20,
+    "max_fiber": 44,
+    "mean_fiber": 12.0,
+    "beta": 0.67921525044428,
+    "gamma_max": 0.4730237042397826,
+    "gamma_mean": 0.31061333122350004,
+    "margin": 0.20619154620449737,
+    "h_type": 0.37446653419424886,
+    "ball_last_ratio": 1.6357142857142857,
+    "ball_capped": false,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_counterexample_extrapolation": true,
+    "target_id": "TARGET_K1_3",
+    "stage_flags": {
+     "stage1_exponential_word_growth": true,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true
+    },
+    "stage4_exact": {
+     "status": "OK",
+     "level": 2,
+     "order": 648,
+     "classes_total": 14,
+     "ball_cap": 12000,
+     "rows": [
+      {
+       "R": 1,
+       "ball": 4,
+       "exact_classes": 3,
+       "h_exact": 1.0986122886681098
+      },
+      {
+       "R": 2,
+       "ball": 9,
+       "exact_classes": 5,
+       "h_exact": 0.8047189562170501
+      },
+      {
+       "R": 3,
+       "ball": 17,
+       "exact_classes": 6,
+       "h_exact": 0.5972531564093516
+      },
+      {
+       "R": 4,
+       "ball": 30,
+       "exact_classes": 8,
+       "h_exact": 0.5198603854199589
+      },
+      {
+       "R": 5,
+       "ball": 46,
+       "exact_classes": 8,
+       "h_exact": 0.4158883083359671
+      },
+      {
+       "R": 6,
+       "ball": 70,
+       "exact_classes": 12,
+       "h_exact": 0.41415110829800006
+      },
+      {
+       "R": 7,
+       "ball": 104,
+       "exact_classes": 12,
+       "h_exact": 0.35498666425542863
+      },
+      {
+       "R": 8,
+       "ball": 152,
+       "exact_classes": 13,
+       "h_exact": 0.3206186696826921
+      }
+     ],
+     "final": {
+      "R": 8,
+      "ball": 152,
+      "exact_classes": 13,
+      "h_exact": 0.3206186696826921
+     },
+     "stage4_exact_class_poor": true,
+     "stage4_reject_class_rich": false
+    },
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "CEXTRAP_32",
+   "name": "counterex_32_2dd481b3",
+   "family": "counterexample_extrapolation_rand_s3a2",
+   "kind": "mealy",
+   "degree": 2,
+   "states": 3,
+   "alphabet": 2,
+   "transitions": [
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     3
+    ]
+   ],
+   "outputs": [
+    "(1,2)",
+    "()",
+    "()"
+   ],
+   "horizon": 4,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "extrapolated counterexample-search candidate; source=data/counterexample_search_targeted10m.json; hash=2dd481b31e5169256be58ee4f3f7be8d8932f105; config=rand_s3a2; shard=7; target_id=TARGET_K1_2; target_distance=1.528927; sieve_score=4.452107; stage_flags={\"stage1_exponential_word_growth\": true, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true}; four_axis_estimate={\"axis1_comp_rate\": 1.175488750216347, \"axis2_alpha_class\": 0.4549586562014925, \"axis3_states\": 2, \"axis4_ball_generator_rank\": null, \"axis4_note\": \"GAP d(G_n) computed for finalists at report time\"}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 8,
+    "ball_R": 8,
+    "ball": 7588,
+    "types": 154,
+    "max_fiber": 256,
+    "mean_fiber": 49.588235294117645,
+    "beta": 1.1167904163818632,
+    "gamma_max": 0.6931471805599453,
+    "gamma_mean": 0.4879692017432049,
+    "margin": 0.4236432358219179,
+    "h_type": 0.6296190753017037,
+    "ball_last_ratio": 2.5765704584040745,
+    "ball_capped": false,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_counterexample_extrapolation": true,
+    "target_id": "TARGET_K1_2",
+    "stage_flags": {
+     "stage1_exponential_word_growth": true,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "CEXTRAP_33",
+   "name": "counterex_33_25807203",
+   "family": "counterexample_extrapolation_rand_s3a2",
+   "kind": "mealy",
+   "degree": 2,
+   "states": 3,
+   "alphabet": 2,
+   "transitions": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "outputs": [
+    "(1,2)",
+    "()",
+    "()"
+   ],
+   "horizon": 4,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "extrapolated counterexample-search candidate; source=data/counterexample_search_targeted10m.json; hash=258072034d60c382327c5f7db3971cff441e984a; config=rand_s3a2; shard=7; target_id=TARGET_K1_2; target_distance=1.693399; sieve_score=2.414438; stage_flags={\"stage1_exponential_word_growth\": true, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true}; four_axis_estimate={\"axis1_comp_rate\": 1.2323711575759726, \"axis2_alpha_class\": 0.4450089905521177, \"axis3_states\": 3, \"axis4_ball_generator_rank\": null, \"axis4_note\": \"GAP d(G_n) computed for finalists at report time\"}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 8,
+    "ball_R": 8,
+    "ball": 664,
+    "types": 35,
+    "max_fiber": 112,
+    "mean_fiber": 19.5,
+    "beta": 0.8122852686845542,
+    "gamma_max": 0.5898123589118868,
+    "gamma_mean": 0.3713018081962126,
+    "margin": 0.22247290977266743,
+    "h_type": 0.4444185076861767,
+    "ball_last_ratio": 1.8863636363636365,
+    "ball_capped": false,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_counterexample_extrapolation": true,
+    "target_id": "TARGET_K1_2",
+    "stage_flags": {
+     "stage1_exponential_word_growth": true,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "CEXTRAP_34",
+   "name": "counterex_34_0cc12ffe",
+   "family": "counterexample_extrapolation_mut_s3a4",
+   "kind": "mealy",
+   "degree": 4,
+   "states": 3,
+   "alphabet": 4,
+   "transitions": [
+    [
+     1,
+     1,
+     2,
+     2
+    ],
+    [
+     1,
+     2,
+     2,
+     2
+    ],
+    [
+     3,
+     2,
+     3,
+     3
+    ]
+   ],
+   "outputs": [
+    "(1,4,2,3)",
+    "(1,4)",
+    "(1,2,3,4)"
+   ],
+   "horizon": 4,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "extrapolated counterexample-search candidate; source=data/counterexample_search_targeted10m.json; hash=0cc12ffe0fb5f92ff2f5ad6682985f17ed6f1491; config=mut_s3a4; shard=3; target_id=TARGET_K1_3; target_distance=0.554776; sieve_score=5.351782; stage_flags={\"stage1_exponential_word_growth\": false, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true}; four_axis_estimate={\"axis1_comp_rate\": 1.9068905956085187, \"axis2_alpha_class\": 0.2294022129211189, \"axis3_states\": 3, \"axis4_ball_generator_rank\": null, \"axis4_note\": \"GAP d(G_n) computed for finalists at report time\"}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 3,
+    "ball_R": 8,
+    "ball": 4000,
+    "types": 130,
+    "max_fiber": 432,
+    "mean_fiber": 31.0,
+    "beta": 1.0367562050127535,
+    "gamma_max": 0.7585531985305138,
+    "gamma_mean": 0.4292484005606433,
+    "margin": 0.2782030064822396,
+    "h_type": 0.6084418063069478,
+    "ball_last_ratio": 4.268943436499466,
+    "ball_capped": true,
+    "ball_reached": 5
+   },
+   "provided_certificates": {
+    "ball_census_from_counterexample_extrapolation": true,
+    "target_id": "TARGET_K1_3",
+    "stage_flags": {
+     "stage1_exponential_word_growth": false,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "CEXTRAP_35",
+   "name": "counterex_35_d0423a5f",
+   "family": "counterexample_extrapolation_mut_s3a4",
+   "kind": "mealy",
+   "degree": 4,
+   "states": 3,
+   "alphabet": 4,
+   "transitions": [
+    [
+     1,
+     1,
+     1,
+     2
+    ],
+    [
+     2,
+     3,
+     2,
+     1
+    ],
+    [
+     2,
+     2,
+     2,
+     1
+    ]
+   ],
+   "outputs": [
+    "(1,4,2)",
+    "(1,3,2)",
+    "(2,3,4)"
+   ],
+   "horizon": 4,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "extrapolated counterexample-search candidate; source=data/counterexample_search_targeted10m.json; hash=d0423a5f0cfbf4951783c85a4a7eb1634bd92efd; config=mut_s3a4; shard=3; target_id=TARGET_K1_3; target_distance=0.696946; sieve_score=5.633474; stage_flags={\"stage1_exponential_word_growth\": false, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true}; four_axis_estimate={\"axis1_comp_rate\": 2.222392421336448, \"axis2_alpha_class\": 0.24206115818164978, \"axis3_states\": 3, \"axis4_ball_generator_rank\": null, \"axis4_note\": \"GAP d(G_n) computed for finalists at report time\"}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 3,
+    "ball_R": 8,
+    "ball": 4000,
+    "types": 125,
+    "max_fiber": 324,
+    "mean_fiber": 32.25,
+    "beta": 1.0367562050127535,
+    "gamma_max": 0.7225929394740411,
+    "gamma_mean": 0.4341897554052227,
+    "margin": 0.3141632655387123,
+    "h_type": 0.6035392171627877,
+    "ball_last_ratio": 4.268943436499466,
+    "ball_capped": true,
+    "ball_reached": 5
+   },
+   "provided_certificates": {
+    "ball_census_from_counterexample_extrapolation": true,
+    "target_id": "TARGET_K1_3",
+    "stage_flags": {
+     "stage1_exponential_word_growth": false,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "CEXTRAP_36",
+   "name": "counterex_36_3b140c45",
+   "family": "counterexample_extrapolation_mut_s4a3",
+   "kind": "mealy",
+   "degree": 3,
+   "states": 4,
+   "alphabet": 3,
+   "transitions": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     2,
+     1,
+     1
+    ],
+    [
+     1,
+     4,
+     1
+    ],
+    [
+     2,
+     1,
+     1
+    ]
+   ],
+   "outputs": [
+    "()",
+    "(1,3)",
+    "(1,3)",
+    "(2,3)"
+   ],
+   "horizon": 4,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "extrapolated counterexample-search candidate; source=data/counterexample_search_targeted10m.json; hash=3b140c450b0759a3057843d48ffc5c7b743a9ce6; config=mut_s4a3; shard=4; target_id=TARGET_K1_3; target_distance=0.917989; sieve_score=3.859768; stage_flags={\"stage1_exponential_word_growth\": false, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true}; four_axis_estimate={\"axis1_comp_rate\": 1.350219859070546, \"axis2_alpha_class\": 0.2841648634135747, \"axis3_states\": 3, \"axis4_ball_generator_rank\": null, \"axis4_note\": \"GAP d(G_n) computed for finalists at report time\"}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 3,
+    "ball_R": 8,
+    "ball": 4000,
+    "types": 33,
+    "max_fiber": 898,
+    "mean_fiber": 124.96875,
+    "beta": 1.0367562050127535,
+    "gamma_max": 0.850021258537775,
+    "gamma_mean": 0.6035079632558865,
+    "margin": 0.18673494647497846,
+    "h_type": 0.43706344518331003,
+    "ball_last_ratio": 1.4947683109118086,
+    "ball_capped": true,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_counterexample_extrapolation": true,
+    "target_id": "TARGET_K1_3",
+    "stage_flags": {
+     "stage1_exponential_word_growth": false,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "CEXTRAP_37",
+   "name": "counterex_37_5b0626ae",
+   "family": "counterexample_extrapolation_rand_a3",
+   "kind": "mealy",
+   "degree": 3,
+   "states": 3,
+   "alphabet": 3,
+   "transitions": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     2,
+     2,
+     1
+    ],
+    [
+     1,
+     1,
+     1
+    ]
+   ],
+   "outputs": [
+    "(1,3,2)",
+    "(2,3)",
+    "(1,3)"
+   ],
+   "horizon": 4,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "extrapolated counterexample-search candidate; source=data/counterexample_search_targeted10m.json; hash=5b0626ae8fcd5e27a9e721a597d1c1a8895e0057; config=rand_a3; shard=5; target_id=TARGET_K1_3; target_distance=0.962079; sieve_score=4.172957; stage_flags={\"stage1_exponential_word_growth\": false, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true}; four_axis_estimate={\"axis1_comp_rate\": 1.350219859070546, \"axis2_alpha_class\": 0.29298303050750907, \"axis3_states\": 3, \"axis4_ball_generator_rank\": null, \"axis4_note\": \"GAP d(G_n) computed for finalists at report time\"}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 4,
+    "ball_R": 8,
+    "ball": 8000,
+    "types": 51,
+    "max_fiber": 1768,
+    "mean_fiber": 159.98,
+    "beta": 1.1233996025827466,
+    "gamma_max": 0.9347005303996986,
+    "gamma_mean": 0.6343811009275845,
+    "margin": 0.18869907218304804,
+    "h_type": 0.4914782040905407,
+    "ball_last_ratio": 1.2019230769230769,
+    "ball_capped": true,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_counterexample_extrapolation": true,
+    "target_id": "TARGET_K1_3",
+    "stage_flags": {
+     "stage1_exponential_word_growth": false,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "CEXTRAP_38",
+   "name": "counterex_38_7108e41d",
+   "family": "counterexample_extrapolation_rand_a3",
+   "kind": "mealy",
+   "degree": 3,
+   "states": 3,
+   "alphabet": 3,
+   "transitions": [
+    [
+     1,
+     3,
+     3
+    ],
+    [
+     3,
+     1,
+     3
+    ],
+    [
+     1,
+     1,
+     3
+    ]
+   ],
+   "outputs": [
+    "(2,3)",
+    "(1,3)",
+    "(1,2,3)"
+   ],
+   "horizon": 4,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "extrapolated counterexample-search candidate; source=data/counterexample_search_targeted10m.json; hash=7108e41dda3fcb7030b89e202bb1483c55fa3620; config=rand_a3; shard=5; target_id=TARGET_K1_2; target_distance=1.162037; sieve_score=4.173179; stage_flags={\"stage1_exponential_word_growth\": false, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true}; four_axis_estimate={\"axis1_comp_rate\": 1.2297158093186487, \"axis2_alpha_class\": 0.33886935958789965, \"axis3_states\": 3, \"axis4_ball_generator_rank\": null, \"axis4_note\": \"GAP d(G_n) computed for finalists at report time\"}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 4,
+    "ball_R": 8,
+    "ball": 8000,
+    "types": 36,
+    "max_fiber": 1621,
+    "mean_fiber": 228.54285714285714,
+    "beta": 1.1233996025827466,
+    "gamma_max": 0.9238498152169595,
+    "gamma_mean": 0.678965468919926,
+    "margin": 0.1995497873657871,
+    "h_type": 0.44793986730701374,
+    "ball_last_ratio": 2.5188916876574305,
+    "ball_capped": true,
+    "ball_reached": 6
+   },
+   "provided_certificates": {
+    "ball_census_from_counterexample_extrapolation": true,
+    "target_id": "TARGET_K1_2",
+    "stage_flags": {
+     "stage1_exponential_word_growth": false,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "CEXTRAP_39",
+   "name": "counterex_39_7e81295f",
+   "family": "counterexample_extrapolation_rand_s3a2",
+   "kind": "mealy",
+   "degree": 2,
+   "states": 3,
+   "alphabet": 2,
+   "transitions": [
+    [
+     3,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "outputs": [
+    "(1,2)",
+    "()",
+    "()"
+   ],
+   "horizon": 4,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "extrapolated counterexample-search candidate; source=data/counterexample_search_targeted10m.json; hash=7e81295f17805c9ac8970d87a98db547c4d6c3e8; config=rand_s3a2; shard=7; target_id=TARGET_K1_2; target_distance=1.733994; sieve_score=5.584290; stage_flags={\"stage1_exponential_word_growth\": false, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true}; four_axis_estimate={\"axis1_comp_rate\": 1.2323711575759726, \"axis2_alpha_class\": 0.4531279573510194, \"axis3_states\": 3, \"axis4_ball_generator_rank\": null, \"axis4_note\": \"GAP d(G_n) computed for finalists at report time\"}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 8,
+    "ball_R": 8,
+    "ball": 8000,
+    "types": 192,
+    "max_fiber": 1208,
+    "mean_fiber": 41.87958115183246,
+    "beta": 1.1233996025827466,
+    "gamma_max": 0.8870901723118451,
+    "gamma_mean": 0.466849798100274,
+    "margin": 0.23630943027090157,
+    "h_type": 0.6571869215034727,
+    "ball_last_ratio": 1.169248757673195,
+    "ball_capped": true,
+    "ball_reached": 7
+   },
+   "provided_certificates": {
+    "ball_census_from_counterexample_extrapolation": true,
+    "target_id": "TARGET_K1_2",
+    "stage_flags": {
+     "stage1_exponential_word_growth": false,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "CEXTRAP_40",
+   "name": "counterex_40_2b4ff5ae",
+   "family": "counterexample_extrapolation_rand_s3a2",
+   "kind": "mealy",
+   "degree": 2,
+   "states": 3,
+   "alphabet": 2,
+   "transitions": [
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   "outputs": [
+    "()",
+    "()",
+    "(1,2)"
+   ],
+   "horizon": 4,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "extrapolated counterexample-search candidate; source=data/counterexample_search_targeted10m.json; hash=2b4ff5ae023f1dd99cb0f8f30c5676c80d6acbc2; config=rand_s3a2; shard=7; target_id=TARGET_K1_2; target_distance=1.807050; sieve_score=6.431050; stage_flags={\"stage1_exponential_word_growth\": false, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true}; four_axis_estimate={\"axis1_comp_rate\": 1.2323711575759726, \"axis2_alpha_class\": 0.46773917062482107, \"axis3_states\": 3, \"axis4_ball_generator_rank\": null, \"axis4_note\": \"GAP d(G_n) computed for finalists at report time\"}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 8,
+    "ball_R": 8,
+    "ball": 8000,
+    "types": 268,
+    "max_fiber": 545,
+    "mean_fiber": 29.95880149812734,
+    "beta": 1.1233996025827466,
+    "gamma_max": 0.7875982243329055,
+    "gamma_mean": 0.4249778943060715,
+    "margin": 0.33580137824984113,
+    "h_type": 0.6988733725638571,
+    "ball_last_ratio": 3.1213421771361687,
+    "ball_capped": true,
+    "ball_reached": 6
+   },
+   "provided_certificates": {
+    "ball_census_from_counterexample_extrapolation": true,
+    "target_id": "TARGET_K1_2",
+    "stage_flags": {
+     "stage1_exponential_word_growth": false,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "CEXTRAP_41",
+   "name": "counterex_41_d05830a4",
+   "family": "counterexample_extrapolation_mut_s3a4",
+   "kind": "mealy",
+   "degree": 4,
+   "states": 3,
+   "alphabet": 4,
+   "transitions": [
+    [
+     1,
+     1,
+     2,
+     2
+    ],
+    [
+     1,
+     1,
+     2,
+     2
+    ],
+    [
+     3,
+     2,
+     1,
+     3
+    ]
+   ],
+   "outputs": [
+    "(1,4,2,3)",
+    "(1,3,4,2)",
+    "(1,2,3,4)"
+   ],
+   "horizon": 4,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "extrapolated counterexample-search candidate; source=data/counterexample_search_targeted10m.json; hash=d05830a479de86c9c8a470957d2e736a54683ca4; config=mut_s3a4; shard=3; target_id=TARGET_K1_3; target_distance=0.611377; sieve_score=4.921118; stage_flags={\"stage1_exponential_word_growth\": false, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true}; four_axis_estimate={\"axis1_comp_rate\": 1.9068905956085187, \"axis2_alpha_class\": 0.24072257221951998, \"axis3_states\": 3, \"axis4_ball_generator_rank\": null, \"axis4_note\": \"GAP d(G_n) computed for finalists at report time\"}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 3,
+    "ball_R": 8,
+    "ball": 4000,
+    "types": 115,
+    "max_fiber": 743,
+    "mean_fiber": 35.078947368421055,
+    "beta": 1.0367562050127535,
+    "gamma_max": 0.8263370055897199,
+    "gamma_mean": 0.4447001450565404,
+    "margin": 0.21041919942303355,
+    "h_type": 0.5931165160454063,
+    "ball_last_ratio": 4.371584699453552,
+    "ball_capped": true,
+    "ball_reached": 5
+   },
+   "provided_certificates": {
+    "ball_census_from_counterexample_extrapolation": true,
+    "target_id": "TARGET_K1_3",
+    "stage_flags": {
+     "stage1_exponential_word_growth": false,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "CEXTRAP_42",
+   "name": "counterex_42_722717f0",
+   "family": "counterexample_extrapolation_rand_a3",
+   "kind": "mealy",
+   "degree": 3,
+   "states": 3,
+   "alphabet": 3,
+   "transitions": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     2,
+     1,
+     1
+    ],
+    [
+     3,
+     3,
+     3
+    ]
+   ],
+   "outputs": [
+    "(1,2,3)",
+    "(1,2)",
+    "(1,2)"
+   ],
+   "horizon": 4,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "extrapolated counterexample-search candidate; source=data/counterexample_search_targeted10m.json; hash=722717f09cfbaecfd587ac84c510440c2110379d; config=rand_a3; shard=5; target_id=TARGET_K1_3; target_distance=1.027906; sieve_score=1.821012; stage_flags={\"stage1_exponential_word_growth\": true, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true}; four_axis_estimate={\"axis1_comp_rate\": 1.8073549220576042, \"axis2_alpha_class\": 0.32900509751267587, \"axis3_states\": 3, \"axis4_ball_generator_rank\": null, \"axis4_note\": \"GAP d(G_n) computed for finalists at report time\"}; stage4_exact={\"status\": \"OK\", \"level\": 2, \"order\": 648, \"final\": {\"R\": 8, \"ball\": 534, \"exact_classes\": 14, \"h_exact\": 0.3298821662019073}}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 4,
+    "ball_R": 8,
+    "ball": 700,
+    "types": 25,
+    "max_fiber": 156,
+    "mean_fiber": 29.125,
+    "beta": 0.8188850418804255,
+    "gamma_max": 0.6312320009061921,
+    "gamma_mean": 0.4214496139857331,
+    "margin": 0.1876530409742334,
+    "h_type": 0.40235947810852507,
+    "ball_last_ratio": 1.7156862745098038,
+    "ball_capped": false,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_counterexample_extrapolation": true,
+    "target_id": "TARGET_K1_3",
+    "stage_flags": {
+     "stage1_exponential_word_growth": true,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true
+    },
+    "stage4_exact": {
+     "status": "OK",
+     "level": 2,
+     "order": 648,
+     "classes_total": 14,
+     "ball_cap": 12000,
+     "rows": [
+      {
+       "R": 1,
+       "ball": 6,
+       "exact_classes": 4,
+       "h_exact": 1.3862943611198906
+      },
+      {
+       "R": 2,
+       "ball": 18,
+       "exact_classes": 6,
+       "h_exact": 0.8958797346140275
+      },
+      {
+       "R": 3,
+       "ball": 39,
+       "exact_classes": 8,
+       "h_exact": 0.6931471805599453
+      },
+      {
+       "R": 4,
+       "ball": 74,
+       "exact_classes": 11,
+       "h_exact": 0.5994738181995927
+      },
+      {
+       "R": 5,
+       "ball": 134,
+       "exact_classes": 12,
+       "h_exact": 0.4969813299576001
+      },
+      {
+       "R": 6,
+       "ball": 235,
+       "exact_classes": 13,
+       "h_exact": 0.4274915595769228
+      },
+      {
+       "R": 7,
+       "ball": 381,
+       "exact_classes": 13,
+       "h_exact": 0.36642133678021954
+      },
+      {
+       "R": 8,
+       "ball": 534,
+       "exact_classes": 14,
+       "h_exact": 0.3298821662019073
+      }
+     ],
+     "final": {
+      "R": 8,
+      "ball": 534,
+      "exact_classes": 14,
+      "h_exact": 0.3298821662019073
+     },
+     "stage4_exact_class_poor": true,
+     "stage4_reject_class_rich": false
+    },
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "CEXTRAP_43",
+   "name": "counterex_43_d10cf852",
+   "family": "counterexample_extrapolation_rand_s3a2",
+   "kind": "mealy",
+   "degree": 2,
+   "states": 3,
+   "alphabet": 2,
+   "transitions": [
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "outputs": [
+    "(1,2)",
+    "()",
+    "()"
+   ],
+   "horizon": 4,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "extrapolated counterexample-search candidate; source=data/counterexample_search_targeted10m.json; hash=d10cf8526c6655b3c4627164f0b155524b07363f; config=rand_s3a2; shard=7; target_id=TARGET_K1_2; target_distance=1.528927; sieve_score=4.452107; stage_flags={\"stage1_exponential_word_growth\": true, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true}; four_axis_estimate={\"axis1_comp_rate\": 1.175488750216347, \"axis2_alpha_class\": 0.4549586562014925, \"axis3_states\": 2, \"axis4_ball_generator_rank\": null, \"axis4_note\": \"GAP d(G_n) computed for finalists at report time\"}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 8,
+    "ball_R": 8,
+    "ball": 7588,
+    "types": 154,
+    "max_fiber": 256,
+    "mean_fiber": 49.588235294117645,
+    "beta": 1.1167904163818632,
+    "gamma_max": 0.6931471805599453,
+    "gamma_mean": 0.4879692017432049,
+    "margin": 0.4236432358219179,
+    "h_type": 0.6296190753017037,
+    "ball_last_ratio": 2.5765704584040745,
+    "ball_capped": false,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_counterexample_extrapolation": true,
+    "target_id": "TARGET_K1_2",
+    "stage_flags": {
+     "stage1_exponential_word_growth": true,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "CEXTRAP_44",
+   "name": "counterex_44_ae810122",
+   "family": "counterexample_extrapolation_rand_s3a2",
+   "kind": "mealy",
+   "degree": 2,
+   "states": 3,
+   "alphabet": 2,
+   "transitions": [
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "outputs": [
+    "()",
+    "(1,2)",
+    "()"
+   ],
+   "horizon": 4,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "extrapolated counterexample-search candidate; source=data/counterexample_search_targeted10m.json; hash=ae810122ea9cf06635e8961d31bc3006c89d6bb4; config=rand_s3a2; shard=7; target_id=TARGET_K1_2; target_distance=1.693399; sieve_score=2.473794; stage_flags={\"stage1_exponential_word_growth\": true, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true}; four_axis_estimate={\"axis1_comp_rate\": 1.2323711575759726, \"axis2_alpha_class\": 0.4450089905521177, \"axis3_states\": 3, \"axis4_ball_generator_rank\": null, \"axis4_note\": \"GAP d(G_n) computed for finalists at report time\"}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 8,
+    "ball_R": 8,
+    "ball": 731,
+    "types": 38,
+    "max_fiber": 122,
+    "mean_fiber": 19.72972972972973,
+    "beta": 0.8243016824687223,
+    "gamma_max": 0.6005026305916571,
+    "gamma_mean": 0.37276582768727656,
+    "margin": 0.22379905187706517,
+    "h_type": 0.4546982699657982,
+    "ball_last_ratio": 1.9493333333333334,
+    "ball_capped": false,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_counterexample_extrapolation": true,
+    "target_id": "TARGET_K1_2",
+    "stage_flags": {
+     "stage1_exponential_word_growth": true,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "CEXTRAP_45",
+   "name": "counterex_45_a8f1deb8",
+   "family": "counterexample_extrapolation_mut_s3a4",
+   "kind": "mealy",
+   "degree": 4,
+   "states": 3,
+   "alphabet": 4,
+   "transitions": [
+    [
+     1,
+     3,
+     2,
+     3
+    ],
+    [
+     3,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     2,
+     1
+    ]
+   ],
+   "outputs": [
+    "(1,4)",
+    "(1,2,3,4)",
+    "(2,4)"
+   ],
+   "horizon": 4,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "extrapolated counterexample-search candidate; source=data/counterexample_search_targeted10m.json; hash=a8f1deb8005fb9db056513b77c65c4ba163da76e; config=mut_s3a4; shard=3; target_id=TARGET_K1_3; target_distance=0.554776; sieve_score=5.381847; stage_flags={\"stage1_exponential_word_growth\": false, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true}; four_axis_estimate={\"axis1_comp_rate\": 1.9068905956085187, \"axis2_alpha_class\": 0.2294022129211189, \"axis3_states\": 3, \"axis4_ball_generator_rank\": null, \"axis4_note\": \"GAP d(G_n) computed for finalists at report time\"}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 3,
+    "ball_R": 8,
+    "ball": 4000,
+    "types": 124,
+    "max_fiber": 399,
+    "mean_fiber": 32.51219512195122,
+    "beta": 1.0367562050127535,
+    "gamma_max": 0.748620177111233,
+    "gamma_mean": 0.43520190668430014,
+    "margin": 0.2881360279015205,
+    "h_type": 0.6025351957006296,
+    "ball_last_ratio": 4.268943436499466,
+    "ball_capped": true,
+    "ball_reached": 5
+   },
+   "provided_certificates": {
+    "ball_census_from_counterexample_extrapolation": true,
+    "target_id": "TARGET_K1_3",
+    "stage_flags": {
+     "stage1_exponential_word_growth": false,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "CEXTRAP_46",
+   "name": "counterex_46_5ffa1ce1",
+   "family": "counterexample_extrapolation_mut_s3a4",
+   "kind": "mealy",
+   "degree": 4,
+   "states": 3,
+   "alphabet": 4,
+   "transitions": [
+    [
+     1,
+     1,
+     1,
+     2
+    ],
+    [
+     2,
+     3,
+     2,
+     1
+    ],
+    [
+     2,
+     2,
+     2,
+     1
+    ]
+   ],
+   "outputs": [
+    "(1,4,2)",
+    "(2,3,4)",
+    "(1,3,2)"
+   ],
+   "horizon": 4,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "extrapolated counterexample-search candidate; source=data/counterexample_search_targeted10m.json; hash=5ffa1ce1cb51453afbf0915f50eb93423ac7af65; config=mut_s3a4; shard=3; target_id=TARGET_K1_3; target_distance=0.696946; sieve_score=5.706347; stage_flags={\"stage1_exponential_word_growth\": false, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true}; four_axis_estimate={\"axis1_comp_rate\": 2.222392421336448, \"axis2_alpha_class\": 0.24206115818164978, \"axis3_states\": 3, \"axis4_ball_generator_rank\": null, \"axis4_note\": \"GAP d(G_n) computed for finalists at report time\"}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 3,
+    "ball_R": 8,
+    "ball": 4000,
+    "types": 125,
+    "max_fiber": 294,
+    "mean_fiber": 32.25,
+    "beta": 1.0367562050127535,
+    "gamma_max": 0.7104474709173352,
+    "gamma_mean": 0.4341897554052227,
+    "margin": 0.3263087340954183,
+    "h_type": 0.6035392171627877,
+    "ball_last_ratio": 4.268943436499466,
+    "ball_capped": true,
+    "ball_reached": 5
+   },
+   "provided_certificates": {
+    "ball_census_from_counterexample_extrapolation": true,
+    "target_id": "TARGET_K1_3",
+    "stage_flags": {
+     "stage1_exponential_word_growth": false,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "CEXTRAP_47",
+   "name": "counterex_47_b38d6e8d",
+   "family": "counterexample_extrapolation_mut_s4a3",
+   "kind": "mealy",
+   "degree": 3,
+   "states": 4,
+   "alphabet": 3,
+   "transitions": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     2,
+     1,
+     1
+    ],
+    [
+     1,
+     4,
+     1
+    ],
+    [
+     2,
+     1,
+     1
+    ]
+   ],
+   "outputs": [
+    "()",
+    "(1,2)",
+    "(1,3)",
+    "(2,3)"
+   ],
+   "horizon": 4,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "extrapolated counterexample-search candidate; source=data/counterexample_search_targeted10m.json; hash=b38d6e8d25017264db3ef244fa4f2fc3d9fa18af; config=mut_s4a3; shard=4; target_id=TARGET_K1_3; target_distance=0.917989; sieve_score=3.965425; stage_flags={\"stage1_exponential_word_growth\": false, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true}; four_axis_estimate={\"axis1_comp_rate\": 1.350219859070546, \"axis2_alpha_class\": 0.2841648634135747, \"axis3_states\": 3, \"axis4_ball_generator_rank\": null, \"axis4_note\": \"GAP d(G_n) computed for finalists at report time\"}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 3,
+    "ball_R": 8,
+    "ball": 4000,
+    "types": 33,
+    "max_fiber": 780,
+    "mean_fiber": 124.96875,
+    "beta": 1.0367562050127535,
+    "gamma_max": 0.8324117399604547,
+    "gamma_mean": 0.6035079632558865,
+    "margin": 0.20434446505229875,
+    "h_type": 0.43706344518331003,
+    "ball_last_ratio": 1.7301038062283738,
+    "ball_capped": true,
+    "ball_reached": 7
+   },
+   "provided_certificates": {
+    "ball_census_from_counterexample_extrapolation": true,
+    "target_id": "TARGET_K1_3",
+    "stage_flags": {
+     "stage1_exponential_word_growth": false,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "CEXTRAP_48",
+   "name": "counterex_48_4c2e55b2",
+   "family": "counterexample_extrapolation_rand_a3",
+   "kind": "mealy",
+   "degree": 3,
+   "states": 3,
+   "alphabet": 3,
+   "transitions": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     2,
+     2,
+     1
+    ],
+    [
+     1,
+     1,
+     1
+    ]
+   ],
+   "outputs": [
+    "(1,3,2)",
+    "(2,3)",
+    "(2,3)"
+   ],
+   "horizon": 4,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "extrapolated counterexample-search candidate; source=data/counterexample_search_targeted10m.json; hash=4c2e55b252d4706c7681070bf3dc3d368be1851b; config=rand_a3; shard=5; target_id=TARGET_K1_3; target_distance=0.962079; sieve_score=4.315233; stage_flags={\"stage1_exponential_word_growth\": false, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true}; four_axis_estimate={\"axis1_comp_rate\": 1.350219859070546, \"axis2_alpha_class\": 0.29298303050750907, \"axis3_states\": 3, \"axis4_ball_generator_rank\": null, \"axis4_note\": \"GAP d(G_n) computed for finalists at report time\"}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 4,
+    "ball_R": 8,
+    "ball": 8000,
+    "types": 62,
+    "max_fiber": 1721,
+    "mean_fiber": 131.13114754098362,
+    "beta": 1.1233996025827466,
+    "gamma_max": 0.9313325995264424,
+    "gamma_mean": 0.6095247435844389,
+    "margin": 0.1920670030563042,
+    "h_type": 0.5158917981306365,
+    "ball_last_ratio": 1.6080402010050252,
+    "ball_capped": true,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_counterexample_extrapolation": true,
+    "target_id": "TARGET_K1_3",
+    "stage_flags": {
+     "stage1_exponential_word_growth": false,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "CEXTRAP_49",
+   "name": "counterex_49_8f93a282",
+   "family": "counterexample_extrapolation_rand_a3",
+   "kind": "mealy",
+   "degree": 3,
+   "states": 3,
+   "alphabet": 3,
+   "transitions": [
+    [
+     3,
+     3,
+     3
+    ],
+    [
+     3,
+     3,
+     2
+    ],
+    [
+     2,
+     3,
+     2
+    ]
+   ],
+   "outputs": [
+    "(1,2)",
+    "(1,3,2)",
+    "(1,3)"
+   ],
+   "horizon": 4,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "extrapolated counterexample-search candidate; source=data/counterexample_search_targeted10m.json; hash=8f93a28266e8178e8be3a5cd58ea8ef0dda17855; config=rand_a3; shard=5; target_id=TARGET_K1_2; target_distance=1.162037; sieve_score=4.174656; stage_flags={\"stage1_exponential_word_growth\": false, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true}; four_axis_estimate={\"axis1_comp_rate\": 1.2297158093186487, \"axis2_alpha_class\": 0.33886935958789965, \"axis3_states\": 3, \"axis4_ball_generator_rank\": null, \"axis4_note\": \"GAP d(G_n) computed for finalists at report time\"}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 4,
+    "ball_R": 8,
+    "ball": 8000,
+    "types": 41,
+    "max_fiber": 1803,
+    "mean_fiber": 199.975,
+    "beta": 1.1233996025827466,
+    "gamma_max": 0.9371509029004147,
+    "gamma_mean": 0.6622740448418607,
+    "margin": 0.18624869968233193,
+    "h_type": 0.4641965083380385,
+    "ball_last_ratio": 2.406015037593985,
+    "ball_capped": true,
+    "ball_reached": 6
+   },
+   "provided_certificates": {
+    "ball_census_from_counterexample_extrapolation": true,
+    "target_id": "TARGET_K1_2",
+    "stage_flags": {
+     "stage1_exponential_word_growth": false,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "CEXTRAP_50",
+   "name": "counterex_50_aa78bf3f",
+   "family": "counterexample_extrapolation_rand_s3a2",
+   "kind": "mealy",
+   "degree": 2,
+   "states": 3,
+   "alphabet": 2,
+   "transitions": [
+    [
+     2,
+     3
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "outputs": [
+    "()",
+    "()",
+    "(1,2)"
+   ],
+   "horizon": 4,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "extrapolated counterexample-search candidate; source=data/counterexample_search_targeted10m.json; hash=aa78bf3f0571feb621b9f12dd303a5eb3bed4a47; config=rand_s3a2; shard=7; target_id=TARGET_K1_2; target_distance=1.733994; sieve_score=5.593980; stage_flags={\"stage1_exponential_word_growth\": false, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true}; four_axis_estimate={\"axis1_comp_rate\": 1.2323711575759726, \"axis2_alpha_class\": 0.4531279573510194, \"axis3_states\": 3, \"axis4_ball_generator_rank\": null, \"axis4_note\": \"GAP d(G_n) computed for finalists at report time\"}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 8,
+    "ball_R": 8,
+    "ball": 8000,
+    "types": 195,
+    "max_fiber": 1208,
+    "mean_fiber": 41.2319587628866,
+    "beta": 1.1233996025827466,
+    "gamma_max": 0.8870901723118451,
+    "gamma_mean": 0.4649017067231867,
+    "margin": 0.23630943027090157,
+    "h_type": 0.6591249448204684,
+    "ball_last_ratio": 1.169248757673195,
+    "ball_capped": true,
+    "ball_reached": 7
+   },
+   "provided_certificates": {
+    "ball_census_from_counterexample_extrapolation": true,
+    "target_id": "TARGET_K1_2",
+    "stage_flags": {
+     "stage1_exponential_word_growth": false,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "CEXTRAP_51",
+   "name": "counterex_51_f7be4697",
+   "family": "counterexample_extrapolation_rand_s3a2",
+   "kind": "mealy",
+   "degree": 2,
+   "states": 3,
+   "alphabet": 2,
+   "transitions": [
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   "outputs": [
+    "()",
+    "()",
+    "(1,2)"
+   ],
+   "horizon": 4,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "extrapolated counterexample-search candidate; source=data/counterexample_search_targeted10m.json; hash=f7be4697f241de1b04df02349bba79c18bbd5d5c; config=rand_s3a2; shard=7; target_id=TARGET_K1_2; target_distance=1.807050; sieve_score=6.436575; stage_flags={\"stage1_exponential_word_growth\": false, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true}; four_axis_estimate={\"axis1_comp_rate\": 1.2323711575759726, \"axis2_alpha_class\": 0.46773917062482107, \"axis3_states\": 3, \"axis4_ball_generator_rank\": null, \"axis4_note\": \"GAP d(G_n) computed for finalists at report time\"}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 8,
+    "ball_R": 8,
+    "ball": 8000,
+    "types": 268,
+    "max_fiber": 541,
+    "mean_fiber": 29.95880149812734,
+    "beta": 1.1233996025827466,
+    "gamma_max": 0.7866774098558101,
+    "gamma_mean": 0.4249778943060715,
+    "margin": 0.3367221927269365,
+    "h_type": 0.6988733725638571,
+    "ball_last_ratio": 3.1213421771361687,
+    "ball_capped": true,
+    "ball_reached": 6
+   },
+   "provided_certificates": {
+    "ball_census_from_counterexample_extrapolation": true,
+    "target_id": "TARGET_K1_2",
+    "stage_flags": {
+     "stage1_exponential_word_growth": false,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "CEXTRAP_52",
+   "name": "counterex_52_eaa621e2",
+   "family": "counterexample_extrapolation_mut_s3a4",
+   "kind": "mealy",
+   "degree": 4,
+   "states": 3,
+   "alphabet": 4,
+   "transitions": [
+    [
+     1,
+     1,
+     1,
+     2
+    ],
+    [
+     1,
+     1,
+     2,
+     2
+    ],
+    [
+     3,
+     2,
+     3,
+     1
+    ]
+   ],
+   "outputs": [
+    "(1,4,2,3)",
+    "(1,4,2,3)",
+    "(1,2,3,4)"
+   ],
+   "horizon": 4,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "extrapolated counterexample-search candidate; source=data/counterexample_search_targeted10m.json; hash=eaa621e20c87a8e5a06ea2ba4708830fc8d1d75d; config=mut_s3a4; shard=3; target_id=TARGET_K1_2; target_distance=0.583995; sieve_score=5.627377; stage_flags={\"stage1_exponential_word_growth\": false, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true}; four_axis_estimate={\"axis1_comp_rate\": 1.9068905956085187, \"axis2_alpha_class\": 0.2294022129211189, \"axis3_states\": 2, \"axis4_ball_generator_rank\": null, \"axis4_note\": \"GAP d(G_n) computed for finalists at report time\"}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 3,
+    "ball_R": 8,
+    "ball": 4000,
+    "types": 127,
+    "max_fiber": 298,
+    "mean_fiber": 31.738095238095237,
+    "beta": 1.0367562050127535,
+    "gamma_max": 0.7121366858131756,
+    "gamma_mean": 0.43218971273691753,
+    "margin": 0.3246195191995779,
+    "h_type": 0.6055233858073239,
+    "ball_last_ratio": 1.5384615384615385,
+    "ball_capped": true,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_counterexample_extrapolation": true,
+    "target_id": "TARGET_K1_2",
+    "stage_flags": {
+     "stage1_exponential_word_growth": false,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "CEXTRAP_53",
+   "name": "counterex_53_a5f2f81f",
+   "family": "counterexample_extrapolation_mut_s3a4",
+   "kind": "mealy",
+   "degree": 4,
+   "states": 3,
+   "alphabet": 4,
+   "transitions": [
+    [
+     1,
+     1,
+     2,
+     2
+    ],
+    [
+     1,
+     1,
+     2,
+     2
+    ],
+    [
+     3,
+     2,
+     3,
+     2
+    ]
+   ],
+   "outputs": [
+    "(1,4,2,3)",
+    "(1,4,2,3)",
+    "(1,2,3,4)"
+   ],
+   "horizon": 4,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "extrapolated counterexample-search candidate; source=data/counterexample_search_targeted10m.json; hash=a5f2f81f044a487e9d9f187792a30888e67e2f84; config=mut_s3a4; shard=3; target_id=TARGET_K1_2; target_distance=0.583995; sieve_score=5.627377; stage_flags={\"stage1_exponential_word_growth\": false, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true}; four_axis_estimate={\"axis1_comp_rate\": 1.9068905956085187, \"axis2_alpha_class\": 0.2294022129211189, \"axis3_states\": 2, \"axis4_ball_generator_rank\": null, \"axis4_note\": \"GAP d(G_n) computed for finalists at report time\"}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 3,
+    "ball_R": 8,
+    "ball": 4000,
+    "types": 127,
+    "max_fiber": 298,
+    "mean_fiber": 31.738095238095237,
+    "beta": 1.0367562050127535,
+    "gamma_max": 0.7121366858131756,
+    "gamma_mean": 0.43218971273691753,
+    "margin": 0.3246195191995779,
+    "h_type": 0.6055233858073239,
+    "ball_last_ratio": 1.5384615384615385,
+    "ball_capped": true,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_counterexample_extrapolation": true,
+    "target_id": "TARGET_K1_2",
+    "stage_flags": {
+     "stage1_exponential_word_growth": false,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "CEXTRAP_54",
+   "name": "counterex_54_ab88ccce",
+   "family": "counterexample_extrapolation_mut_s3a4",
+   "kind": "mealy",
+   "degree": 4,
+   "states": 3,
+   "alphabet": 4,
+   "transitions": [
+    [
+     1,
+     1,
+     2,
+     3
+    ],
+    [
+     1,
+     1,
+     2,
+     2
+    ],
+    [
+     3,
+     2,
+     3,
+     3
+    ]
+   ],
+   "outputs": [
+    "(2,4)",
+    "(1,4,2,3)",
+    "(1,2,3,4)"
+   ],
+   "horizon": 4,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "extrapolated counterexample-search candidate; source=data/counterexample_search_targeted10m.json; hash=ab88ccce5ee954824cbc12c1ee999c313f9273a0; config=mut_s3a4; shard=3; target_id=TARGET_K1_3; target_distance=0.554776; sieve_score=5.403634; stage_flags={\"stage1_exponential_word_growth\": false, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true}; four_axis_estimate={\"axis1_comp_rate\": 1.9068905956085187, \"axis2_alpha_class\": 0.2294022129211189, \"axis3_states\": 3, \"axis4_ball_generator_rank\": null, \"axis4_note\": \"GAP d(G_n) computed for finalists at report time\"}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 3,
+    "ball_R": 8,
+    "ball": 4000,
+    "types": 174,
+    "max_fiber": 514,
+    "mean_fiber": 23.115606936416185,
+    "beta": 1.0367562050127535,
+    "gamma_max": 0.7802779081818957,
+    "gamma_mean": 0.3925635017936299,
+    "margin": 0.25647829683085777,
+    "h_type": 0.6448819124018161,
+    "ball_last_ratio": 4.268943436499466,
+    "ball_capped": true,
+    "ball_reached": 5
+   },
+   "provided_certificates": {
+    "ball_census_from_counterexample_extrapolation": true,
+    "target_id": "TARGET_K1_3",
+    "stage_flags": {
+     "stage1_exponential_word_growth": false,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "CEXTRAP_55",
+   "name": "counterex_55_563b24a5",
+   "family": "counterexample_extrapolation_mut_s3a4",
+   "kind": "mealy",
+   "degree": 4,
+   "states": 3,
+   "alphabet": 4,
+   "transitions": [
+    [
+     2,
+     3,
+     2,
+     2
+    ],
+    [
+     3,
+     3,
+     2,
+     3
+    ],
+    [
+     1,
+     1,
+     3,
+     1
+    ]
+   ],
+   "outputs": [
+    "(1,3,4,2)",
+    "(2,4)",
+    "(1,2,4,3)"
+   ],
+   "horizon": 4,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "extrapolated counterexample-search candidate; source=data/counterexample_search_targeted10m.json; hash=563b24a58f4c1d6f7ce8904c491aaa9617255080; config=mut_s3a4; shard=3; target_id=TARGET_K1_3; target_distance=0.554776; sieve_score=5.490885; stage_flags={\"stage1_exponential_word_growth\": false, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true}; four_axis_estimate={\"axis1_comp_rate\": 1.9068905956085187, \"axis2_alpha_class\": 0.2294022129211189, \"axis3_states\": 3, \"axis4_ball_generator_rank\": null, \"axis4_note\": \"GAP d(G_n) computed for finalists at report time\"}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 3,
+    "ball_R": 8,
+    "ball": 4000,
+    "types": 141,
+    "max_fiber": 384,
+    "mean_fiber": 28.564285714285713,
+    "beta": 1.0367562050127535,
+    "gamma_max": 0.7438303190734659,
+    "gamma_mean": 0.41901964827968924,
+    "margin": 0.2929258859392876,
+    "h_type": 0.618594986297271,
+    "ball_last_ratio": 4.273504273504273,
+    "ball_capped": true,
+    "ball_reached": 5
+   },
+   "provided_certificates": {
+    "ball_census_from_counterexample_extrapolation": true,
+    "target_id": "TARGET_K1_3",
+    "stage_flags": {
+     "stage1_exponential_word_growth": false,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  }
+ ]
+}

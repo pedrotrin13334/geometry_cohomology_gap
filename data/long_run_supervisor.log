@@ -1,0 +1,313 @@
+2026-12-15T17:59:25.976339+00:00 [INFO] supervisor start interval=60s
+2026-12-15T17:59:26.021237+00:00 [STATUS] alive parent=2 workers=8 elapsed=8/14400 screened=12050 promising=84 ball=28 alerts=0(novel=0) best_margin=0.0527 best_h=0.1733 best_alpha_class=0.3632 cpu_workers=810% mem_avail=29243MB dir=1MB
+2026-12-15T18:00:26.095145+00:00 [ALERT_NOVEL] NOVEL candidate alert 5e39cb6d789c kind=class_poor universe=a4t3_u h_type=0.4332 margin=0.1854 alpha_class=0.293
+2026-12-15T18:01:26.193384+00:00 [ALERT_NOVEL] NOVEL candidate alert 491ddc6fc297 kind=class_poor universe=a2t_mut h_type=0.4073 margin=0.1973 alpha_class=0.329
+2026-12-15T18:02:26.300904+00:00 [ALERT_NOVEL] NOVEL candidate alert a97891fa6de5 kind=class_poor universe=a4t3_u h_type=0.4292 margin=0.1865 alpha_class=0.2842
+2026-12-15T18:03:26.399110+00:00 [ALERT_NOVEL] NOVEL candidate alert cf50d0da614d kind=class_poor universe=a2t_mut h_type=0.5218 margin=0.1910 alpha_class=0.329
+2026-12-15T18:03:26.399476+00:00 [ALERT_NOVEL] NOVEL candidate alert 741f3b3d0924 kind=class_poor universe=a2t_mut h_type=0.4073 margin=0.1973 alpha_class=0.329
+2026-12-15T18:03:26.399839+00:00 [ALERT_KNOWN] known-fingerprint alert bdcead353a27 universe=a3t_mut h_type=0.6390 margin=0.2499
+2026-12-15T18:03:26.401353+00:00 [STATUS] alive parent=2 workers=8 elapsed=251/14400 screened=259150 promising=1884 ball=660 alerts=6(novel=5) best_margin=0.036 best_h=0.1373 best_alpha_class=0.2842 cpu_workers=789% mem_avail=29054MB dir=4MB
+2026-12-15T18:05:26.610273+00:00 [ALERT_KNOWN] known-fingerprint alert 5790f9d34ff1 universe=a3t_mut h_type=0.5054 margin=0.2008
+2026-12-15T18:06:57.163541+00:00 [INFO] supervisor start interval=60s
+2026-12-15T18:06:57.204470+00:00 [ALERT_NOVEL] NOVEL candidate alert 5e39cb6d789c kind=class_poor universe=a4t3_u h_type=0.4332 margin=0.1854 alpha_class=0.293
+2026-12-15T18:06:57.204679+00:00 [ALERT_NOVEL] NOVEL candidate alert a97891fa6de5 kind=class_poor universe=a4t3_u h_type=0.4292 margin=0.1865 alpha_class=0.2842
+2026-12-15T18:06:57.204868+00:00 [ALERT_NOVEL] NOVEL candidate alert 47276c15bae7 kind=class_poor universe=a3t4_u h_type=0.5898 margin=0.2088 alpha_class=0.329
+2026-12-15T18:06:57.205059+00:00 [ALERT_NOVEL] NOVEL candidate alert 491ddc6fc297 kind=class_poor universe=a2t_mut h_type=0.4073 margin=0.1973 alpha_class=0.329
+2026-12-15T18:06:57.205191+00:00 [ALERT_NOVEL] NOVEL candidate alert cf50d0da614d kind=class_poor universe=a2t_mut h_type=0.5218 margin=0.1910 alpha_class=0.329
+2026-12-15T18:06:57.205318+00:00 [ALERT_NOVEL] NOVEL candidate alert 741f3b3d0924 kind=class_poor universe=a2t_mut h_type=0.4073 margin=0.1973 alpha_class=0.329
+2026-12-15T18:06:57.205471+00:00 [ALERT_KNOWN] known-fingerprint alert bdcead353a27 universe=a3t_mut h_type=0.6390 margin=0.2499
+2026-12-15T18:06:57.205550+00:00 [ALERT_KNOWN] known-fingerprint alert 5790f9d34ff1 universe=a3t_mut h_type=0.5054 margin=0.2008
+2026-12-15T18:06:57.205626+00:00 [ALERT_KNOWN] known-fingerprint alert c3542bf99a4c universe=a3t_mut h_type=0.7645 margin=0.2585
+2026-12-15T18:06:57.206294+00:00 [STATUS] alive parent=1 workers=0 elapsed=430/14400 screened=418600 promising=2793 ball=1032 alerts=8(novel=6) best_margin=0.036 best_h=0.1373 best_alpha_class=0.2842 cpu_workers=0% mem_avail=29549MB dir=5MB
+2026-12-15T18:07:57.307344+00:00 [ALERT_NOVEL] NOVEL candidate alert 6d2a9a65a016 kind=class_poor universe=a4t3_u h_type=0.4332 margin=0.1905 alpha_class=0.293
+2026-12-15T18:07:57.308173+00:00 [ALERT_NOVEL] NOVEL candidate alert 2bb3e244ed6b kind=class_poor universe=a2t_mut h_type=0.5032 margin=0.2174 alpha_class=0.329
+2026-12-15T18:09:57.574375+00:00 [ALERT_NOVEL] NOVEL candidate alert ac0f2e09e14a kind=class_poor universe=a2t_mut h_type=0.7791 margin=0.3506 alpha_class=0.329
+2026-12-15T18:09:57.574808+00:00 [ALERT_NOVEL] NOVEL candidate alert 303f3122db55 kind=class_poor universe=a2t_mut h_type=0.7791 margin=0.3529 alpha_class=0.329
+2026-12-15T18:10:57.679465+00:00 [ALERT_NOVEL] NOVEL candidate alert e78b195aa57f kind=class_poor universe=a4t3_u h_type=0.4332 margin=0.1875 alpha_class=0.2842
+2026-12-15T18:10:57.680455+00:00 [ALERT_NOVEL] NOVEL candidate alert d51f40f9ba69 kind=class_poor universe=a2t_mut h_type=0.7234 margin=0.2594 alpha_class=0.329
+2026-12-15T18:10:57.682247+00:00 [STATUS] alive parent=1 workers=8 elapsed=666/14400 screened=628550 promising=4271 ball=1579 alerts=14(novel=12) best_margin=0.036 best_h=0.1373 best_alpha_class=0.2842 cpu_workers=790% mem_avail=29094MB dir=7MB
+2026-12-15T18:13:58.054945+00:00 [ALERT_NOVEL] NOVEL candidate alert 54183045012b kind=class_poor universe=a4t3_u h_type=0.4371 margin=0.1695 alpha_class=0.293
+2026-12-15T18:13:58.056085+00:00 [ALERT_NOVEL] NOVEL candidate alert 1525e46df9ca kind=class_poor universe=a2t_mut h_type=0.5218 margin=0.1910 alpha_class=0.329
+2026-12-15T18:13:58.056694+00:00 [ALERT_KNOWN] known-fingerprint alert 63f7eaf9fadd universe=a3t_mut h_type=0.7919 margin=0.2451
+2026-12-15T18:14:58.176424+00:00 [ALERT_NOVEL] NOVEL candidate alert dd8f3bb8f06d kind=class_poor universe=a4t3_u h_type=0.4292 margin=0.1947 alpha_class=0.293
+2026-12-15T18:15:58.307302+00:00 [ALERT_NOVEL] NOVEL candidate alert 07b5c300f5b8 kind=class_poor universe=a3t4_u h_type=0.7210 margin=0.3765 alpha_class=0.2294
+2026-12-15T18:15:58.307713+00:00 [ALERT_NOVEL] NOVEL candidate alert 03b63aa93dda kind=class_poor universe=a3t4_u h_type=0.6975 margin=0.3822 alpha_class=0.2294
+2026-12-15T18:15:58.310579+00:00 [STATUS] alive parent=1 workers=8 elapsed=967/14400 screened=912950 promising=5629 ball=2150 alerts=21(novel=17) best_margin=0.0349 best_h=0.1373 best_alpha_class=0.2294 cpu_workers=793% mem_avail=28992MB dir=8MB
+2026-12-15T18:17:58.569248+00:00 [ALERT_KNOWN] known-fingerprint alert 847a133a043d universe=a3t_mut h_type=0.7048 margin=0.3047
+2026-12-15T18:17:58.569508+00:00 [ALERT_KNOWN] known-fingerprint alert 118b3dd2650f universe=a3t_mut h_type=0.6951 margin=0.2556
+2026-12-15T18:18:58.699189+00:00 [ALERT_NOVEL] NOVEL candidate alert 8a2282a1b7cc kind=class_poor universe=a3t4_u h_type=0.7260 margin=0.4024 alpha_class=0.2294
+2026-12-15T18:18:58.703307+00:00 [ALERT_NOVEL] NOVEL candidate alert 20be7a95e7a4 kind=class_poor universe=a2t_mut h_type=0.5397 margin=0.2015 alpha_class=0.329
+2026-12-15T18:19:58.822793+00:00 [ALERT_NOVEL] NOVEL candidate alert 42a261eb2916 kind=class_poor universe=a4t3_u h_type=0.4371 margin=0.1822 alpha_class=0.2842
+2026-12-15T18:19:58.824839+00:00 [ALERT_KNOWN] known-fingerprint alert 99fe0cca64a1 universe=a3t_mut h_type=0.6434 margin=0.2195
+2026-12-15T18:19:58.825054+00:00 [ALERT_KNOWN] known-fingerprint alert 1fd856abd33d universe=a3t_mut h_type=0.7751 margin=0.2434
+2026-12-15T18:20:58.943260+00:00 [ALERT_NOVEL] NOVEL candidate alert 070a2c73cfb8 kind=class_poor universe=a4t3_u h_type=0.4371 margin=0.1902 alpha_class=0.293
+2026-12-15T18:20:58.944813+00:00 [ALERT_NOVEL] NOVEL candidate alert 5663afa8eeb3 kind=class_poor universe=a2t_mut h_type=0.4073 margin=0.1973 alpha_class=0.329
+2026-12-15T18:20:58.945788+00:00 [ALERT_KNOWN] known-fingerprint alert 6c7666da3710 universe=a3t_mut h_type=0.4251 margin=0.2881
+2026-12-15T18:20:58.947356+00:00 [STATUS] alive parent=1 workers=8 elapsed=1269/14400 screened=1258850 promising=6733 ball=2655 alerts=30(novel=22) best_margin=0.0349 best_h=0.1373 best_alpha_class=0.2294 cpu_workers=794% mem_avail=29030MB dir=9MB
+2026-12-15T18:21:59.075847+00:00 [ALERT_KNOWN] known-fingerprint alert 249d51bbf0f0 universe=a3t_mut h_type=0.6765 margin=0.2409
+2026-12-15T18:21:59.076104+00:00 [ALERT_KNOWN] known-fingerprint alert 5a5ebc3494ed universe=a3t_mut h_type=0.7876 margin=0.2490
+2026-12-15T18:21:59.076300+00:00 [ALERT_KNOWN] known-fingerprint alert 7fd11d44bd45 universe=a3t_mut h_type=0.6591 margin=0.2278
+2026-12-15T18:22:59.204195+00:00 [ALERT_KNOWN] known-fingerprint alert e906c5ac9642 universe=a3t_mut h_type=0.7319 margin=0.2412
+2026-12-15T18:23:59.338352+00:00 [ALERT_NOVEL] NOVEL candidate alert 4a5beb4b02c6 kind=class_poor universe=a2t_mut h_type=0.4073 margin=0.1973 alpha_class=0.329
+2026-12-15T18:23:59.339889+00:00 [ALERT_KNOWN] known-fingerprint alert 819547c28bb6 universe=a3t_mut h_type=0.4986 margin=0.2824
+2026-12-15T18:24:59.455228+00:00 [ALERT_NOVEL] NOVEL candidate alert 5223d402b804 kind=class_poor universe=a4t3_u h_type=0.4332 margin=0.1770 alpha_class=0.293
+2026-12-15T18:25:59.576196+00:00 [ALERT_NOVEL] NOVEL candidate alert f48c94e71564 kind=class_poor universe=a4t3_u h_type=0.4292 margin=0.1978 alpha_class=0.293
+2026-12-15T18:25:59.578708+00:00 [ALERT_KNOWN] known-fingerprint alert 9ab3d4265444 universe=a3t_mut h_type=0.4865 margin=0.3143
+2026-12-15T18:25:59.578926+00:00 [ALERT_KNOWN] known-fingerprint alert d94077a94872 universe=a3t_mut h_type=0.7620 margin=0.2422
+2026-12-15T18:25:59.579100+00:00 [ALERT_KNOWN] known-fingerprint alert 5b12e33e259f universe=a3t_mut h_type=0.6113 margin=0.2086
+2026-12-15T18:25:59.580591+00:00 [STATUS] alive parent=1 workers=8 elapsed=1570/14400 screened=1651550 promising=7661 ball=3105 alerts=42(novel=25) best_margin=0.0349 best_h=0.1373 best_alpha_class=0.2294 cpu_workers=794% mem_avail=29023MB dir=11MB
+2026-12-15T18:26:59.695872+00:00 [ALERT_NOVEL] NOVEL candidate alert 8ddbae7d66b6 kind=class_poor universe=a3t4_u h_type=0.5539 margin=0.2915 alpha_class=0.2768
+2026-12-15T18:26:59.698535+00:00 [ALERT_KNOWN] known-fingerprint alert f792d5f953f3 universe=a3t_mut h_type=0.4479 margin=0.2222
+2026-12-15T18:26:59.698783+00:00 [ALERT_KNOWN] known-fingerprint alert 9b58f1d9f1aa universe=a3t_mut h_type=0.6390 margin=0.2499
+2026-12-15T18:27:59.812520+00:00 [ALERT_NOVEL] NOVEL candidate alert b62b12d5172d kind=class_poor universe=a3t4_u h_type=0.4730 margin=0.2165 alpha_class=0.3124
+2026-12-15T18:27:59.814959+00:00 [ALERT_KNOWN] known-fingerprint alert cf4ab600e396 universe=a3t_mut h_type=0.6604 margin=0.1928
+2026-12-15T18:28:59.936172+00:00 [ALERT_KNOWN] known-fingerprint alert 5a74c443bc0d universe=a3t_mut h_type=0.3466 margin=0.1633
+2026-12-15T18:28:59.936453+00:00 [ALERT_KNOWN] known-fingerprint alert 1b262e425ac8 universe=a3t_mut h_type=0.7361 margin=0.2470
+2026-12-15T18:30:00.064495+00:00 [ALERT_NOVEL] NOVEL candidate alert 9c43a29b3eca kind=class_poor universe=a4t3_u h_type=0.4371 margin=0.1856 alpha_class=0.293
+2026-12-15T18:30:00.065424+00:00 [ALERT_NOVEL] NOVEL candidate alert 19ae24edd08e kind=class_poor universe=a3t4_u h_type=0.4251 margin=0.1586 alpha_class=0.3124
+2026-12-15T18:30:00.068252+00:00 [ALERT_KNOWN] known-fingerprint alert 067a68327140 universe=a3t_mut h_type=0.4839 margin=0.2677
+2026-12-15T18:31:00.186286+00:00 [ALERT_NOVEL] NOVEL candidate alert b9d7adee1360 kind=class_poor universe=a3t4_u h_type=0.4514 margin=0.2219 alpha_class=0.3124
+2026-12-15T18:31:00.192185+00:00 [ALERT_KNOWN] known-fingerprint alert d1a3cc496647 universe=a3t_mut h_type=0.6344 margin=0.2139
+2026-12-15T18:31:00.192421+00:00 [ALERT_KNOWN] known-fingerprint alert 51a52c2ab790 universe=a3t_mut h_type=0.7167 margin=0.2371
+2026-12-15T18:31:00.193970+00:00 [STATUS] alive parent=1 workers=8 elapsed=1872/14400 screened=2065900 promising=8449 ball=3490 alerts=54(novel=30) best_margin=0.0349 best_h=0.1373 best_alpha_class=0.2294 cpu_workers=790% mem_avail=29007MB dir=12MB
+2026-12-15T18:32:00.325000+00:00 [ALERT_NOVEL] NOVEL candidate alert af1adee28a51 kind=class_poor universe=a4t3_u h_type=0.4332 margin=0.2068 alpha_class=0.2842
+2026-12-15T18:32:00.329175+00:00 [ALERT_KNOWN] known-fingerprint alert 0edeff3168e0 universe=a3t_mut h_type=0.7026 margin=0.2752
+2026-12-15T18:33:00.462033+00:00 [ALERT_KNOWN] known-fingerprint alert 5240e0f2bc35 universe=a3t_mut h_type=0.5692 margin=0.1799
+2026-12-15T18:34:00.583536+00:00 [ALERT_KNOWN] known-fingerprint alert 5e4c1559830e universe=a3t_mut h_type=0.7214 margin=0.3184
+2026-12-15T18:35:00.713362+00:00 [ALERT_NOVEL] NOVEL candidate alert c8aed7735c84 kind=class_poor universe=a4t3_u h_type=0.4332 margin=0.1902 alpha_class=0.293
+2026-12-15T18:35:00.717861+00:00 [ALERT_KNOWN] known-fingerprint alert 0c0d11545ceb universe=a3t_mut h_type=0.5446 margin=0.1464
+2026-12-15T18:35:00.718114+00:00 [ALERT_KNOWN] known-fingerprint alert 2db7f8641323 universe=a3t_mut h_type=0.7514 margin=0.2338
+2026-12-15T18:35:00.718330+00:00 [ALERT_KNOWN] known-fingerprint alert 6090bf92e7fd universe=a3t_mut h_type=0.7932 margin=0.2808
+2026-12-15T18:36:00.842312+00:00 [ALERT_KNOWN] known-fingerprint alert 0e965fc0e58f universe=a3t_mut h_type=0.5446 margin=0.1464
+2026-12-15T18:36:00.842573+00:00 [ALERT_KNOWN] known-fingerprint alert ffea4a0351ff universe=a3t_mut h_type=0.5692 margin=0.1801
+2026-12-15T18:36:00.844214+00:00 [STATUS] alive parent=1 workers=8 elapsed=2165/14400 screened=2540550 promising=9160 ball=3812 alerts=65(novel=32) best_margin=0.0349 best_h=0.1373 best_alpha_class=0.2294 cpu_workers=791% mem_avail=29011MB dir=12MB
+2026-12-15T18:38:01.090582+00:00 [ALERT_KNOWN] known-fingerprint alert dbe2a40b9bbd universe=a3t_mut h_type=0.7214 margin=0.3179
+2026-12-15T18:38:01.090850+00:00 [ALERT_KNOWN] known-fingerprint alert 522cd6cdce26 universe=a3t_mut h_type=0.7117 margin=0.2287
+2026-12-15T18:39:01.217995+00:00 [ALERT_KNOWN] known-fingerprint alert e154db6c7a4b universe=a3t_mut h_type=0.4209 margin=0.3099
+2026-12-15T18:39:01.218244+00:00 [ALERT_KNOWN] known-fingerprint alert 79915299874e universe=a3t_mut h_type=0.4292 margin=0.1990
+2026-12-15T18:40:01.353740+00:00 [ALERT_KNOWN] known-fingerprint alert 309c8b5b0e19 universe=a3t_mut h_type=0.7271 margin=0.3871
+2026-12-15T18:41:01.482657+00:00 [STATUS] alive parent=1 workers=8 elapsed=2467/14400 screened=3028600 promising=9809 ball=4088 alerts=70(novel=32) best_margin=0.0349 best_h=0.1373 best_alpha_class=0.2294 cpu_workers=792% mem_avail=29002MB dir=13MB
+2026-12-15T18:43:01.745110+00:00 [ALERT_KNOWN] known-fingerprint alert be30e7bb9734 universe=a3t_mut h_type=0.6951 margin=0.2569
+2026-12-15T18:45:02.008139+00:00 [ALERT_KNOWN] known-fingerprint alert 418dd5bd1008 universe=a3t_mut h_type=0.6344 margin=0.2139
+2026-12-15T18:46:02.151621+00:00 [STATUS] alive parent=1 workers=8 elapsed=2768/14400 screened=3532650 promising=10501 ball=4379 alerts=72(novel=32) best_margin=0.0349 best_h=0.1373 best_alpha_class=0.2294 cpu_workers=793% mem_avail=29000MB dir=14MB
+2026-12-15T18:48:02.399778+00:00 [ALERT_NOVEL] NOVEL candidate alert 0d2b4890d7ec kind=class_poor universe=a4t3_u h_type=0.4371 margin=0.2035 alpha_class=0.293
+2026-12-15T18:48:02.407362+00:00 [ALERT_KNOWN] known-fingerprint alert 2cb60d77b0f8 universe=a3t_mut h_type=0.6851 margin=0.2429
+2026-12-15T18:49:02.526296+00:00 [ALERT_NOVEL] NOVEL candidate alert b89c79be5791 kind=class_poor universe=a3t4_u h_type=0.6113 margin=0.2326 alpha_class=0.329
+2026-12-15T18:49:02.530163+00:00 [ALERT_KNOWN] known-fingerprint alert 9c8f31cc6455 universe=a3t_mut h_type=0.6585 margin=0.3747
+2026-12-15T18:50:02.673536+00:00 [ALERT_NOVEL] NOVEL candidate alert 71bfd5328ec1 kind=class_poor universe=a4t3_u h_type=0.4251 margin=0.1850 alpha_class=0.2842
+2026-12-15T18:51:02.808241+00:00 [ALERT_NOVEL] NOVEL candidate alert 5bf0e6a753ce kind=class_poor universe=a4t3_u h_type=0.4371 margin=0.1841 alpha_class=0.2842
+2026-12-15T18:51:02.809473+00:00 [ALERT_NOVEL] NOVEL candidate alert a702391cf8b9 kind=class_poor universe=a3t4_u h_type=0.4730 margin=0.2573 alpha_class=0.3124
+2026-12-15T18:51:02.813882+00:00 [ALERT_KNOWN] known-fingerprint alert d32a34cb0eb7 universe=a3t_mut h_type=0.4642 margin=0.2100
+2026-12-15T18:51:02.815594+00:00 [STATUS] alive parent=1 workers=8 elapsed=3070/14400 screened=4044600 promising=11153 ball=4642 alerts=80(novel=37) best_margin=0.0349 best_h=0.1373 best_alpha_class=0.2294 cpu_workers=793% mem_avail=28989MB dir=15MB
+2026-12-15T18:52:02.945598+00:00 [ALERT_KNOWN] known-fingerprint alert 020d4bc1c227 universe=a3t_mut h_type=0.3542 margin=0.1853
+2026-12-15T18:54:03.204655+00:00 [ALERT_NOVEL] NOVEL candidate alert 2a2384c45e47 kind=class_poor universe=a4t3_u h_type=0.4371 margin=0.1897 alpha_class=0.293
+2026-12-15T18:54:03.210332+00:00 [ALERT_KNOWN] known-fingerprint alert d24eea4d1c66 universe=a3t_mut h_type=0.6470 margin=0.2398
+2026-12-15T18:54:03.210610+00:00 [ALERT_KNOWN] known-fingerprint alert afdc8a368a20 universe=a3t_mut h_type=0.7048 margin=0.3049
+2026-12-15T18:56:03.476518+00:00 [ALERT_KNOWN] known-fingerprint alert df19177700bd universe=a3t_mut h_type=0.7867 margin=0.2700
+2026-12-15T18:56:03.478145+00:00 [STATUS] alive parent=1 workers=8 elapsed=3371/14400 screened=4554900 promising=11808 ball=4892 alerts=85(novel=38) best_margin=0.0349 best_h=0.1373 best_alpha_class=0.2294 cpu_workers=793% mem_avail=28986MB dir=15MB
+2026-12-15T18:57:03.618198+00:00 [ALERT_NOVEL] NOVEL candidate alert 6d11dd292053 kind=class_poor universe=a4t3_u h_type=0.4332 margin=0.1866 alpha_class=0.293
+2026-12-15T18:57:03.619748+00:00 [ALERT_NOVEL] NOVEL candidate alert eb5233128d9b kind=class_poor universe=a3t4_u h_type=0.4611 margin=0.2126 alpha_class=0.3124
+2026-12-15T18:57:03.628431+00:00 [ALERT_KNOWN] known-fingerprint alert a7de9741bf5d universe=a3t_mut h_type=0.4209 margin=0.1855
+2026-12-15T18:59:03.894042+00:00 [ALERT_KNOWN] known-fingerprint alert 0d7cff077f3d universe=a3t_mut h_type=0.4579 margin=0.1931
+2026-12-15T19:00:04.026890+00:00 [ALERT_NOVEL] NOVEL candidate alert 27f62c4c1e4d kind=class_poor universe=a4t3_u h_type=0.4332 margin=0.1903 alpha_class=0.293
+2026-12-15T19:00:04.028309+00:00 [ALERT_NOVEL] NOVEL candidate alert 93939661bb53 kind=class_poor universe=a3t4_u h_type=0.4120 margin=0.1965 alpha_class=0.3124
+2026-12-15T19:00:04.033488+00:00 [ALERT_KNOWN] known-fingerprint alert c936e29d8fd5 universe=a3t_mut h_type=0.8154 margin=0.3173
+2026-12-15T19:01:04.173006+00:00 [ALERT_NOVEL] NOVEL candidate alert 510032c67e4f kind=class_poor universe=a4t3_u h_type=0.4371 margin=0.1833 alpha_class=0.293
+2026-12-15T19:01:04.181665+00:00 [STATUS] alive parent=1 workers=8 elapsed=3673/14400 screened=5069950 promising=12434 ball=5138 alerts=93(novel=43) best_margin=0.0349 best_h=0.1373 best_alpha_class=0.2294 cpu_workers=794% mem_avail=28981MB dir=16MB
+2026-12-15T19:05:04.719627+00:00 [ALERT_KNOWN] known-fingerprint alert d44f60277d15 universe=a3t_mut h_type=0.7876 margin=0.2491
+2026-12-15T19:06:04.845743+00:00 [STATUS] alive parent=1 workers=8 elapsed=3974/14400 screened=5582450 promising=13064 ball=5370 alerts=94(novel=43) best_margin=0.0349 best_h=0.1373 best_alpha_class=0.2294 cpu_workers=794% mem_avail=28977MB dir=17MB
+2026-12-15T19:07:04.970891+00:00 [ALERT_NOVEL] NOVEL candidate alert 0f981de81724 kind=class_poor universe=a3t4_u h_type=0.4408 margin=0.1823 alpha_class=0.3124
+2026-12-15T19:08:05.112174+00:00 [ALERT_KNOWN] known-fingerprint alert 033316478555 universe=a3t_mut h_type=0.4514 margin=0.2534
+2026-12-15T19:09:05.252437+00:00 [ALERT_KNOWN] known-fingerprint alert 7aa0e207d229 universe=a3t_mut h_type=0.7167 margin=0.2368
+2026-12-15T19:10:05.374448+00:00 [ALERT_NOVEL] NOVEL candidate alert e2d07a07a1c9 kind=class_poor universe=a4t3_u h_type=0.4332 margin=0.1901 alpha_class=0.2842
+2026-12-15T19:10:05.374870+00:00 [ALERT_NOVEL] NOVEL candidate alert 39f151bf67b7 kind=class_poor universe=a4t3_u h_type=0.4371 margin=0.2133 alpha_class=0.2842
+2026-12-15T19:11:05.505976+00:00 [STATUS] alive parent=1 workers=8 elapsed=4276/14400 screened=6096850 promising=13684 ball=5596 alerts=99(novel=46) best_margin=0.0349 best_h=0.1373 best_alpha_class=0.2294 cpu_workers=794% mem_avail=28967MB dir=17MB
+2026-12-15T19:12:05.628123+00:00 [ALERT_NOVEL] NOVEL candidate alert 2f42a43c5b65 kind=class_poor universe=a4t3_u h_type=0.4332 margin=0.1996 alpha_class=0.2842
+2026-12-15T19:12:05.629511+00:00 [ALERT_NOVEL] NOVEL candidate alert 75c734f938e9 kind=class_poor universe=a3t4_u h_type=0.4642 margin=0.2333 alpha_class=0.3124
+2026-12-15T19:13:05.754066+00:00 [ALERT_NOVEL] NOVEL candidate alert 46313964cd79 kind=class_poor universe=a4t3_u h_type=0.4371 margin=0.1828 alpha_class=0.2842
+2026-12-15T19:16:06.160122+00:00 [STATUS] alive parent=1 workers=8 elapsed=4577/14400 screened=6613400 promising=14289 ball=5812 alerts=102(novel=49) best_margin=0.0349 best_h=0.1373 best_alpha_class=0.2294 cpu_workers=794% mem_avail=28965MB dir=18MB
+2026-12-15T19:18:06.426553+00:00 [ALERT_KNOWN] known-fingerprint alert 69a3addd3419 universe=a3t_mut h_type=0.6654 margin=0.3230
+2026-12-15T19:20:06.689676+00:00 [ALERT_NOVEL] NOVEL candidate alert 3120f0502327 kind=class_poor universe=a3t4_u h_type=0.6736 margin=0.2696 alpha_class=0.329
+2026-12-15T19:20:06.695171+00:00 [ALERT_KNOWN] known-fingerprint alert 578603fda1b5 universe=a3t_mut h_type=0.6591 margin=0.2278
+2026-12-15T19:21:06.831812+00:00 [STATUS] alive parent=1 workers=8 elapsed=4879/14400 screened=7127750 promising=14875 ball=6015 alerts=105(novel=50) best_margin=0.0349 best_h=0.1373 best_alpha_class=0.2294 cpu_workers=795% mem_avail=28964MB dir=19MB
+2026-12-15T19:23:07.081071+00:00 [ALERT_KNOWN] known-fingerprint alert 85d6b2a26b3a universe=a3t_mut h_type=0.6824 margin=0.2021
+2026-12-15T19:23:07.081364+00:00 [ALERT_KNOWN] known-fingerprint alert dc07bccc9ad7 universe=a3t_mut h_type=0.7577 margin=0.2402
+2026-12-15T19:24:07.209117+00:00 [ALERT_NOVEL] NOVEL candidate alert 58833fa7aab9 kind=class_poor universe=a3t4_u h_type=0.6320 margin=0.3135 alpha_class=0.2294
+2026-12-15T19:26:07.483550+00:00 [ALERT_NOVEL] NOVEL candidate alert c7ea3fde46da kind=class_poor universe=a4t3_u h_type=0.4371 margin=0.1978 alpha_class=0.2842
+2026-12-15T19:26:07.495595+00:00 [STATUS] alive parent=1 workers=8 elapsed=5172/14400 screened=7628500 promising=15466 ball=6227 alerts=109(novel=52) best_margin=0.0349 best_h=0.1373 best_alpha_class=0.2294 cpu_workers=795% mem_avail=28954MB dir=19MB
+2026-12-15T19:27:07.622765+00:00 [ALERT_KNOWN] known-fingerprint alert c0b1532b5651 universe=a3t_mut h_type=0.6585 margin=0.3747
+2026-12-15T19:28:07.745841+00:00 [ALERT_NOVEL] NOVEL candidate alert afe204f48d51 kind=class_poor universe=a4t3_u h_type=0.4371 margin=0.1867 alpha_class=0.2842
+2026-12-15T19:29:07.889163+00:00 [ALERT_KNOWN] known-fingerprint alert ba4e9659100c universe=a3t_mut h_type=0.4890 margin=0.3027
+2026-12-15T19:30:08.027457+00:00 [ALERT_NOVEL] NOVEL candidate alert fcc7576f3004 kind=class_poor universe=a4t3_u h_type=0.4371 margin=0.1948 alpha_class=0.2842
+2026-12-15T19:31:08.152879+00:00 [ALERT_NOVEL] NOVEL candidate alert 09fb8301c3b9 kind=class_poor universe=a4t3_u h_type=0.4371 margin=0.1860 alpha_class=0.2842
+2026-12-15T19:31:08.161112+00:00 [STATUS] alive parent=1 workers=8 elapsed=5474/14400 screened=8146500 promising=16062 ball=6429 alerts=114(novel=55) best_margin=0.0349 best_h=0.1373 best_alpha_class=0.2294 cpu_workers=795% mem_avail=28941MB dir=20MB
+2026-12-15T19:34:08.540196+00:00 [ALERT_KNOWN] known-fingerprint alert cb2001e63254 universe=a3t_mut h_type=0.6604 margin=0.1928
+2026-12-15T19:35:08.667445+00:00 [ALERT_NOVEL] NOVEL candidate alert 0df4059d5034 kind=class_poor universe=a4t3_u h_type=0.4371 margin=0.1817 alpha_class=0.293
+2026-12-15T19:36:08.807560+00:00 [STATUS] alive parent=1 workers=8 elapsed=5775/14400 screened=8660150 promising=16652 ball=6631 alerts=116(novel=56) best_margin=0.0349 best_h=0.1373 best_alpha_class=0.2294 cpu_workers=795% mem_avail=28939MB dir=21MB
+2026-12-15T19:37:08.938413+00:00 [ALERT_NOVEL] NOVEL candidate alert 9555f9366e4c kind=class_poor universe=a3t4_u h_type=0.3206 margin=0.1797 alpha_class=0.3493
+2026-12-15T19:38:09.071891+00:00 [ALERT_NOVEL] NOVEL candidate alert 3678d5b75a97 kind=class_poor universe=a4t3_u h_type=0.4371 margin=0.1782 alpha_class=0.2842
+2026-12-15T19:40:09.368440+00:00 [ALERT_NOVEL] NOVEL candidate alert a1bfbf5f1eab kind=class_poor universe=a4t3_u h_type=0.4371 margin=0.1787 alpha_class=0.293
+2026-12-15T19:40:09.368924+00:00 [ALERT_NOVEL] NOVEL candidate alert 14d9a2abe61d kind=class_poor universe=a4t3_u h_type=0.4332 margin=0.1690 alpha_class=0.293
+2026-12-15T19:41:09.518317+00:00 [STATUS] alive parent=1 workers=8 elapsed=6077/14400 screened=9176100 promising=17231 ball=6822 alerts=120(novel=60) best_margin=0.0349 best_h=0.1373 best_alpha_class=0.2294 cpu_workers=795% mem_avail=28937MB dir=21MB
+2026-12-15T19:42:09.654760+00:00 [ALERT_NOVEL] NOVEL candidate alert 7c4b33d1e36f kind=class_poor universe=a4t3_u h_type=0.4332 margin=0.1875 alpha_class=0.2842
+2026-12-15T19:42:09.655200+00:00 [ALERT_NOVEL] NOVEL candidate alert 20adb83ed67c kind=class_poor universe=a4t3_u h_type=0.4371 margin=0.1791 alpha_class=0.2842
+2026-12-15T19:43:09.783806+00:00 [ALERT_NOVEL] NOVEL candidate alert 2953694764f7 kind=class_poor universe=a4t3_u h_type=0.4371 margin=0.1871 alpha_class=0.2842
+2026-12-15T19:46:10.209498+00:00 [STATUS] alive parent=1 workers=8 elapsed=6379/14400 screened=9693800 promising=17831 ball=7023 alerts=123(novel=63) best_margin=0.0349 best_h=0.1373 best_alpha_class=0.2294 cpu_workers=795% mem_avail=28935MB dir=22MB
+2026-12-15T19:48:10.475335+00:00 [ALERT_NOVEL] NOVEL candidate alert be2989f71405 kind=class_poor universe=a4t3_u h_type=0.4371 margin=0.1825 alpha_class=0.293
+2026-12-15T19:51:10.923174+00:00 [STATUS] alive parent=1 workers=8 elapsed=6680/14400 screened=10210650 promising=18408 ball=7218 alerts=124(novel=64) best_margin=0.0349 best_h=0.1373 best_alpha_class=0.2294 cpu_workers=795% mem_avail=28930MB dir=22MB
+2026-12-15T19:52:11.062254+00:00 [ALERT_NOVEL] NOVEL candidate alert d45d8a8c4ae0 kind=class_poor universe=a4t3_u h_type=0.4332 margin=0.1837 alpha_class=0.293
+2026-12-15T19:52:11.064273+00:00 [ALERT_NOVEL] NOVEL candidate alert 5afc18186da2 kind=class_poor universe=a3t4_u h_type=0.4332 margin=0.2364 alpha_class=0.3124
+2026-12-15T19:54:11.340136+00:00 [ALERT_NOVEL] NOVEL candidate alert f89eefcb60ab kind=class_poor universe=a3t4_u h_type=0.7312 margin=0.3871 alpha_class=0.2294
+2026-12-15T19:54:11.340585+00:00 [ALERT_NOVEL] NOVEL candidate alert d629997a9e7c kind=class_poor universe=a3t4_u h_type=0.7079 margin=0.3725 alpha_class=0.2294
+2026-12-15T19:56:11.610592+00:00 [ALERT_NOVEL] NOVEL candidate alert 1bcc82d68d92 kind=class_poor universe=a3t4_u h_type=0.7109 margin=0.4219 alpha_class=0.2294
+2026-12-15T19:56:11.611023+00:00 [ALERT_NOVEL] NOVEL candidate alert f6a7ab5b6593 kind=class_poor universe=a3t4_u h_type=0.7057 margin=0.4128 alpha_class=0.2294
+2026-12-15T19:56:11.616677+00:00 [ALERT_KNOWN] known-fingerprint alert dd95e53311a1 universe=a3t_mut h_type=0.4371 margin=0.1851
+2026-12-15T19:56:11.621506+00:00 [STATUS] alive parent=1 workers=8 elapsed=6982/14400 screened=10726650 promising=18990 ball=7409 alerts=131(novel=70) best_margin=0.0349 best_h=0.1373 best_alpha_class=0.2294 cpu_workers=795% mem_avail=28924MB dir=23MB
+2026-12-15T19:57:11.788746+00:00 [ALERT_NOVEL] NOVEL candidate alert de5ec37650cf kind=class_poor universe=a4t3_u h_type=0.4371 margin=0.1897 alpha_class=0.2842
+2026-12-15T20:00:12.432692+00:00 [ALERT_KNOWN] known-fingerprint alert e308a16f7f80 universe=a3t_mut h_type=0.6604 margin=0.1929
+2026-12-15T20:01:12.625782+00:00 [STATUS] alive parent=1 workers=8 elapsed=7278/14400 screened=11090600 promising=19420 ball=7551 alerts=133(novel=71) best_margin=0.0349 best_h=0.1373 best_alpha_class=0.2294 cpu_workers=795% mem_avail=28914MB dir=23MB
+2026-12-15T20:03:13.019603+00:00 [ALERT_NOVEL] NOVEL candidate alert 29eb3e752187 kind=class_poor universe=a4t3_u h_type=0.4371 margin=0.1837 alpha_class=0.293
+2026-12-15T20:06:13.479190+00:00 [ALERT_NOVEL] NOVEL candidate alert 1e78bca146ae kind=class_poor universe=a4t3_u h_type=0.4371 margin=0.1895 alpha_class=0.293
+2026-12-15T20:06:13.488064+00:00 [STATUS] alive parent=1 workers=8 elapsed=7581/14400 screened=11490000 promising=19878 ball=7703 alerts=135(novel=73) best_margin=0.0349 best_h=0.1373 best_alpha_class=0.2294 cpu_workers=795% mem_avail=28914MB dir=24MB
+2026-12-15T20:10:14.053142+00:00 [ALERT_NOVEL] NOVEL candidate alert a6d43b0cf024 kind=class_poor universe=a3t4_u h_type=0.5853 margin=0.2166 alpha_class=0.329
+2026-12-15T20:11:14.188051+00:00 [STATUS] alive parent=1 workers=8 elapsed=7883/14400 screened=12013350 promising=20458 ball=7893 alerts=136(novel=74) best_margin=0.0349 best_h=0.1373 best_alpha_class=0.2294 cpu_workers=795% mem_avail=28923MB dir=25MB
+2026-12-15T20:13:14.449023+00:00 [ALERT_NOVEL] NOVEL candidate alert 684750024164 kind=class_poor universe=a4t3_u h_type=0.4332 margin=0.1883 alpha_class=0.2842
+2026-12-15T20:14:14.583100+00:00 [ALERT_NOVEL] NOVEL candidate alert ee3988d8744c kind=class_poor universe=a3t4_u h_type=0.7087 margin=0.3843 alpha_class=0.2294
+2026-12-15T20:14:14.583483+00:00 [ALERT_NOVEL] NOVEL candidate alert 655a8e5c55a1 kind=class_poor universe=a3t4_u h_type=0.7163 margin=0.3534 alpha_class=0.2294
+2026-12-15T20:16:14.856386+00:00 [STATUS] alive parent=1 workers=8 elapsed=8184/14400 screened=12534050 promising=21037 ball=8084 alerts=139(novel=77) best_margin=0.0349 best_h=0.1373 best_alpha_class=0.2294 cpu_workers=795% mem_avail=28922MB dir=25MB
+2026-12-15T20:17:14.989977+00:00 [ALERT_KNOWN] known-fingerprint alert 3f5c0921238d universe=a3t_mut h_type=0.7361 margin=0.2474
+2026-12-15T20:20:15.386646+00:00 [ALERT_NOVEL] NOVEL candidate alert 8693cd74d9c3 kind=class_poor universe=a3t4_u h_type=0.5756 margin=0.2673 alpha_class=0.3161
+2026-12-15T20:21:15.530549+00:00 [ALERT_NOVEL] NOVEL candidate alert 9878c70df42d kind=class_poor universe=a3t4_u h_type=0.7087 margin=0.4194 alpha_class=0.2294
+2026-12-15T20:21:15.542487+00:00 [STATUS] alive parent=1 workers=8 elapsed=8486/14400 screened=13051600 promising=21622 ball=8278 alerts=142(novel=79) best_margin=0.0349 best_h=0.1373 best_alpha_class=0.2294 cpu_workers=795% mem_avail=28919MB dir=26MB
+2026-12-15T20:24:15.932142+00:00 [ALERT_NOVEL] NOVEL candidate alert 629d61b5411e kind=class_poor universe=a4t3_u h_type=0.4332 margin=0.1931 alpha_class=0.293
+2026-12-15T20:24:15.932624+00:00 [ALERT_NOVEL] NOVEL candidate alert 0e6c28eeebbc kind=class_poor universe=a4t3_u h_type=0.4332 margin=0.1890 alpha_class=0.2842
+2026-12-15T20:24:15.935295+00:00 [ALERT_NOVEL] NOVEL candidate alert fce87661d0e8 kind=class_poor universe=a3t4_u h_type=0.6477 margin=0.3322 alpha_class=0.329
+2026-12-15T20:26:16.228701+00:00 [ALERT_NOVEL] NOVEL candidate alert 22cad6ec7890 kind=class_poor universe=a4t3_u h_type=0.4371 margin=0.1864 alpha_class=0.2842
+2026-12-15T20:26:16.229148+00:00 [ALERT_NOVEL] NOVEL candidate alert 22e00d08625f kind=class_poor universe=a4t3_u h_type=0.4371 margin=0.1912 alpha_class=0.293
+2026-12-15T20:26:16.242141+00:00 [STATUS] alive parent=1 workers=8 elapsed=8788/14400 screened=13570700 promising=22201 ball=8466 alerts=147(novel=84) best_margin=0.0349 best_h=0.1373 best_alpha_class=0.2294 cpu_workers=796% mem_avail=28896MB dir=26MB
+2026-12-15T20:28:16.538565+00:00 [ALERT_NOVEL] NOVEL candidate alert 126734cbe06e kind=class_poor universe=a3t4_u h_type=0.4024 margin=0.1470 alpha_class=0.3124
+2026-12-15T20:30:16.827539+00:00 [ALERT_NOVEL] NOVEL candidate alert cdfcd0313dc2 kind=class_poor universe=a3t4_u h_type=0.4642 margin=0.2599 alpha_class=0.3124
+2026-12-15T20:31:16.965918+00:00 [ALERT_NOVEL] NOVEL candidate alert 7b9cd70b13a3 kind=class_poor universe=a4t3_u h_type=0.4371 margin=0.1872 alpha_class=0.293
+2026-12-15T20:31:16.968853+00:00 [ALERT_NOVEL] NOVEL candidate alert ba646799a362 kind=class_poor universe=a3t4_u h_type=0.5413 margin=0.2415 alpha_class=0.3161
+2026-12-15T20:31:16.976398+00:00 [STATUS] alive parent=1 workers=8 elapsed=9089/14400 screened=14093250 promising=22779 ball=8656 alerts=151(novel=88) best_margin=0.0349 best_h=0.1373 best_alpha_class=0.2294 cpu_workers=796% mem_avail=28892MB dir=27MB
+2026-12-15T20:32:17.120473+00:00 [ALERT_NOVEL] NOVEL candidate alert 60cfb8737ef2 kind=class_poor universe=a4t3_u h_type=0.4292 margin=0.1978 alpha_class=0.293
+2026-12-15T20:33:17.245365+00:00 [ALERT_NOVEL] NOVEL candidate alert e04a4689c18a kind=class_poor universe=a4t3_u h_type=0.4292 margin=0.2308 alpha_class=0.2842
+2026-12-15T20:36:17.664464+00:00 [STATUS] alive parent=1 workers=8 elapsed=9382/14400 screened=14595150 promising=23341 ball=8842 alerts=153(novel=90) best_margin=0.0349 best_h=0.1373 best_alpha_class=0.2294 cpu_workers=796% mem_avail=28885MB dir=28MB
+2026-12-15T20:37:17.809330+00:00 [ALERT_NOVEL] NOVEL candidate alert 9d5f4b9420a1 kind=class_poor universe=a4t3_u h_type=0.4332 margin=0.1910 alpha_class=0.293
+2026-12-15T20:37:17.812562+00:00 [ALERT_NOVEL] NOVEL candidate alert e9acdd7469d6 kind=class_poor universe=a3t4_u h_type=0.4813 margin=0.3315 alpha_class=0.329
+2026-12-15T20:40:18.232275+00:00 [ALERT_NOVEL] NOVEL candidate alert 2d732fe0516a kind=class_poor universe=a3t4_u h_type=0.5076 margin=0.2707 alpha_class=0.329
+2026-12-15T20:41:18.361949+00:00 [ALERT_NOVEL] NOVEL candidate alert 66d3e95f015e kind=class_poor universe=a3t4_u h_type=0.6075 margin=0.2495 alpha_class=0.329
+2026-12-15T20:41:18.369284+00:00 [STATUS] alive parent=1 workers=8 elapsed=9684/14400 screened=15120100 promising=23918 ball=9032 alerts=157(novel=94) best_margin=0.0349 best_h=0.1373 best_alpha_class=0.2294 cpu_workers=796% mem_avail=28869MB dir=28MB
+2026-12-15T20:46:19.094651+00:00 [ALERT_NOVEL] NOVEL candidate alert c6ce798c3fb7 kind=class_poor universe=a4t3_u h_type=0.4332 margin=0.1768 alpha_class=0.2842
+2026-12-15T20:46:19.095103+00:00 [ALERT_NOVEL] NOVEL candidate alert 98b5adcc0050 kind=class_poor universe=a4t3_u h_type=0.4371 margin=0.1729 alpha_class=0.2842
+2026-12-15T20:46:19.108453+00:00 [STATUS] alive parent=1 workers=8 elapsed=9986/14400 screened=15633000 promising=24482 ball=9211 alerts=159(novel=96) best_margin=0.0349 best_h=0.1373 best_alpha_class=0.2294 cpu_workers=796% mem_avail=28867MB dir=29MB
+2026-12-15T20:47:19.244091+00:00 [ALERT_NOVEL] NOVEL candidate alert ff42512db86d kind=class_poor universe=a4t3_u h_type=0.4371 margin=0.2035 alpha_class=0.293
+2026-12-15T20:47:19.247363+00:00 [ALERT_NOVEL] NOVEL candidate alert 62b0010a4266 kind=class_poor universe=a3t4_u h_type=0.4514 margin=0.2309 alpha_class=0.3124
+2026-12-15T20:49:19.548971+00:00 [ALERT_NOVEL] NOVEL candidate alert d9807d007174 kind=class_poor universe=a3t4_u h_type=0.6159 margin=0.2446 alpha_class=0.329
+2026-12-15T20:50:19.705978+00:00 [ALERT_NOVEL] NOVEL candidate alert 6d43b029cf0e kind=class_poor universe=a3t4_u h_type=0.4120 margin=0.1970 alpha_class=0.329
+2026-12-15T20:51:19.848626+00:00 [STATUS] alive parent=1 workers=8 elapsed=10288/14400 screened=16147200 promising=25065 ball=9401 alerts=163(novel=100) best_margin=0.0349 best_h=0.1373 best_alpha_class=0.2294 cpu_workers=796% mem_avail=28866MB dir=29MB
+2026-12-15T20:53:20.148528+00:00 [ALERT_NOVEL] NOVEL candidate alert fa300d9de863 kind=class_poor universe=a3t4_u h_type=0.7079 margin=0.3735 alpha_class=0.2294
+2026-12-15T20:55:20.424428+00:00 [ALERT_NOVEL] NOVEL candidate alert 5d5546940f6e kind=class_poor universe=a3t4_u h_type=0.7347 margin=0.3927 alpha_class=0.2294
+2026-12-15T20:56:20.571527+00:00 [STATUS] alive parent=1 workers=8 elapsed=10590/14400 screened=16664250 promising=25629 ball=9584 alerts=165(novel=102) best_margin=0.0349 best_h=0.1373 best_alpha_class=0.2294 cpu_workers=796% mem_avail=28864MB dir=30MB
+2026-12-15T20:59:20.997263+00:00 [ALERT_NOVEL] NOVEL candidate alert 7badac32a0bb kind=class_poor universe=a3t4_u h_type=0.7159 margin=0.3424 alpha_class=0.2294
+2026-12-15T21:01:21.280268+00:00 [STATUS] alive parent=1 workers=8 elapsed=10891/14400 screened=17180550 promising=26200 ball=9770 alerts=166(novel=103) best_margin=0.0349 best_h=0.1373 best_alpha_class=0.2294 cpu_workers=796% mem_avail=28862MB dir=31MB
+2026-12-15T21:04:21.687492+00:00 [ALERT_NOVEL] NOVEL candidate alert 2a1e89ff7d10 kind=class_poor universe=a4t3_u h_type=0.4371 margin=0.1866 alpha_class=0.2842
+2026-12-15T21:04:21.691166+00:00 [ALERT_NOVEL] NOVEL candidate alert 30280aa34860 kind=class_poor universe=a3t4_u h_type=0.4547 margin=0.2221 alpha_class=0.35
+2026-12-15T21:06:21.996251+00:00 [STATUS] alive parent=1 workers=8 elapsed=11193/14400 screened=17703250 promising=26782 ball=9958 alerts=168(novel=105) best_margin=0.0349 best_h=0.1373 best_alpha_class=0.2294 cpu_workers=796% mem_avail=28860MB dir=31MB
+2026-12-15T21:10:22.525122+00:00 [ALERT_NOVEL] NOVEL candidate alert d7a1e5a344af kind=class_poor universe=a4t3_u h_type=0.4332 margin=0.1548 alpha_class=0.2842
+2026-12-15T21:11:22.670676+00:00 [STATUS] alive parent=1 workers=8 elapsed=11495/14400 screened=18219000 promising=27353 ball=10145 alerts=169(novel=106) best_margin=0.0349 best_h=0.1373 best_alpha_class=0.2294 cpu_workers=796% mem_avail=28857MB dir=32MB
+2026-12-15T21:12:22.805401+00:00 [ALERT_NOVEL] NOVEL candidate alert f79d67c08f0e kind=class_poor universe=a3t4_u h_type=0.7210 margin=0.3987 alpha_class=0.2294
+2026-12-15T21:13:22.944842+00:00 [ALERT_NOVEL] NOVEL candidate alert 452fe858b0ce kind=class_poor universe=a4t3_u h_type=0.4332 margin=0.1938 alpha_class=0.2842
+2026-12-15T21:14:23.106931+00:00 [ALERT_NOVEL] NOVEL candidate alert 84e030d630cd kind=class_poor universe=a3t4_u h_type=0.4611 margin=0.2099 alpha_class=0.3124
+2026-12-15T21:16:23.394314+00:00 [STATUS] alive parent=1 workers=8 elapsed=11788/14400 screened=18720100 promising=27911 ball=10328 alerts=172(novel=109) best_margin=0.0349 best_h=0.1373 best_alpha_class=0.2294 cpu_workers=796% mem_avail=28855MB dir=32MB
+2026-12-15T21:21:24.110403+00:00 [ALERT_NOVEL] NOVEL candidate alert 9183f499ddec kind=class_poor universe=a4t3_u h_type=0.4371 margin=0.1865 alpha_class=0.2842
+2026-12-15T21:21:24.114649+00:00 [ALERT_NOVEL] NOVEL candidate alert 106d47188708 kind=class_poor universe=a3t4_u h_type=0.6375 margin=0.3137 alpha_class=0.329
+2026-12-15T21:21:24.125870+00:00 [STATUS] alive parent=1 workers=8 elapsed=12090/14400 screened=19236400 promising=28487 ball=10512 alerts=174(novel=111) best_margin=0.0349 best_h=0.1373 best_alpha_class=0.2294 cpu_workers=796% mem_avail=28854MB dir=33MB
+2026-12-15T21:26:24.837448+00:00 [STATUS] alive parent=1 workers=8 elapsed=12392/14400 screened=19758000 promising=29064 ball=10702 alerts=174(novel=111) best_margin=0.0349 best_h=0.1373 best_alpha_class=0.2294 cpu_workers=796% mem_avail=28852MB dir=34MB
+2026-12-15T21:29:25.259012+00:00 [ALERT_NOVEL] NOVEL candidate alert 43b29e2fd548 kind=class_poor universe=a3t4_u h_type=0.4642 margin=0.2577 alpha_class=0.3124
+2026-12-15T21:31:25.542199+00:00 [STATUS] alive parent=1 workers=8 elapsed=12694/14400 screened=20276000 promising=29640 ball=10890 alerts=175(novel=112) best_margin=0.0349 best_h=0.1373 best_alpha_class=0.2294 cpu_workers=796% mem_avail=28849MB dir=34MB
+2026-12-15T21:35:26.109675+00:00 [ALERT_NOVEL] NOVEL candidate alert bf2bf76374cf kind=class_poor universe=a4t3_u h_type=0.4371 margin=0.1851 alpha_class=0.293
+2026-12-15T21:36:26.257088+00:00 [STATUS] alive parent=1 workers=8 elapsed=12995/14400 screened=20796050 promising=30211 ball=11078 alerts=176(novel=113) best_margin=0.0349 best_h=0.1373 best_alpha_class=0.2294 cpu_workers=796% mem_avail=28842MB dir=35MB
+2026-12-15T21:39:26.698272+00:00 [ALERT_NOVEL] NOVEL candidate alert 874a9c965b20 kind=class_poor universe=a3t4_u h_type=0.7121 margin=0.3677 alpha_class=0.2294
+2026-12-15T21:41:26.984133+00:00 [ALERT_NOVEL] NOVEL candidate alert cfa3b48793ff kind=class_poor universe=a4t3_u h_type=0.4371 margin=0.1860 alpha_class=0.2842
+2026-12-15T21:41:26.998398+00:00 [STATUS] alive parent=1 workers=8 elapsed=13297/14400 screened=21310600 promising=30787 ball=11264 alerts=178(novel=115) best_margin=0.0349 best_h=0.1373 best_alpha_class=0.2294 cpu_workers=796% mem_avail=28840MB dir=35MB
+2026-12-15T21:46:27.712489+00:00 [ALERT_NOVEL] NOVEL candidate alert 404478637a6b kind=class_poor universe=a4t3_u h_type=0.4371 margin=0.1846 alpha_class=0.2842
+2026-12-15T21:46:27.724559+00:00 [STATUS] alive parent=1 workers=8 elapsed=13599/14400 screened=21825350 promising=31381 ball=11454 alerts=179(novel=116) best_margin=0.0349 best_h=0.1373 best_alpha_class=0.2294 cpu_workers=796% mem_avail=28837MB dir=36MB
+2026-12-15T21:51:28.440179+00:00 [STATUS] alive parent=1 workers=8 elapsed=13893/14400 screened=22326050 promising=31933 ball=11635 alerts=179(novel=116) best_margin=0.0349 best_h=0.1373 best_alpha_class=0.2294 cpu_workers=796% mem_avail=28812MB dir=37MB
+2026-12-15T21:52:28.582442+00:00 [ALERT_NOVEL] NOVEL candidate alert c4e0353d1772 kind=class_poor universe=a3t4_u h_type=0.7113 margin=0.3987 alpha_class=0.2294
+2026-12-15T21:52:28.582913+00:00 [ALERT_NOVEL] NOVEL candidate alert 5c25380faab5 kind=class_poor universe=a3t4_u h_type=0.7218 margin=0.3899 alpha_class=0.2294
+2026-12-15T21:56:29.078590+00:00 [INFO] search finished; verifying batch/ingestion
+2026-12-15T21:56:29.079363+00:00 [INFO] ingestion check: batch seeds=4 missing_from_registry=0
+2026-12-15T21:56:29.109318+00:00 [FINAL] supervisor finalized: seeds=4 in_registry=4 alerts_novel=118 alerts_known=63 writeback=success
+{
+ "time": "2026-12-15T21:56:29.109167+00:00",
+ "run_id": "20261215T175911Z",
+ "cumulative_elapsed": 14168.29445886612,
+ "totals": {
+  "batches": 28075,
+  "automata_screened": 22790300,
+  "promising_records": 32479,
+  "ball_censuses": 11801,
+  "alerts": 181,
+  "novel_alerts": 118,
+  "known_alerts": 63,
+  "elapsed_total": 109860.95731067657,
+  "next_iter": 28075
+ },
+ "all_shards_run": 28075,
+ "novel_alerts": 118,
+ "known_alerts": 63,
+ "seed_batch_exists": true,
+ "seed_batch_count": 4,
+ "seed_batch_names": [
+  "longrun_01_9555f936",
+  "longrun_02_126734cb",
+  "longrun_03_d7a1e5a3",
+  "longrun_04_14d9a2ab"
+ ],
+ "batch_seeds_in_registry": 4,
+ "registry_total": 12,
+ "writeback_status": "success",
+ "writeback_modified_sha256": "ff0f298b600dd7d52ce0cf4c8e85806d4bdd47b050a391846f59de77b62204fa",
+ "backup_hash_ok": true,
+ "data_stats": {
+  "shard_top_records": 1280,
+  "bad_tables": 0,
+  "bad_ball": 0,
+  "alert_records": 181,
+  "novel_alerts": 118,
+  "known_alerts": 63,
+  "new_novel_alerts": []
+ },
+ "ingestion_logs": [
+  "already_ingested"
+ ],
+ "best_margin": {
+  "margin": 0.034914644515019244,
+  "h_type": 0.40726206725268527,
+  "hash": "f5ea26f7b2e1b30c8e39da4c1f26711d665ea19b",
+  "universe": "a4b_mut"
+ },
+ "best_h_type": {
+  "h_type": 0.13732653608351372,
+  "margin": 0.08664339756999312,
+  "hash": "0e255624c530b6f44c5ac4a53b46f2e8552a4949",
+  "universe": "a3t_mut"
+ },
+ "best_alpha_class": {
+  "alpha_class": 0.2294022129211189,
+  "hash": "07b5c300f5b8d57a257d2e89fd772f876397ed45",
+  "universe": "a3t4_u",
+  "comp_rate": 1.9068905956085187,
+  "k1_v2": 3
+ },
+ "post_run_filter": {
+  "input_seeds": 48,
+  "kept_seeds": 4,
+  "dropped_seeds": 44,
+  "atlas_profiles_compared": 604,
+  "registry_profiles_compared": 8,
+  "atlas_representatives_canonicalized": 122,
+  "caveat": "Invariant-based novelty filter (canonical reduced automaton + level order/class profile + k1_v2); not a general abstract group-isomorphism decision procedure for infinite groups."
+ }
+}

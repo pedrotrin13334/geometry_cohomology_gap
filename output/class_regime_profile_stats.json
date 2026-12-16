@@ -1,0 +1,136 @@
+{
+ "records": [
+  {
+   "cohort": "atlas_automaton",
+   "class_regime": "class_rich",
+   "structural_label": "other",
+   "count": 391,
+   "mean_k1": 9.649616368286445,
+   "median_k1": 11.0,
+   "mean_k2": 0.9881467351809405,
+   "median_k2": 1.0,
+   "min_k2": 0.8154648767857287,
+   "max_k2": 1.0
+  },
+  {
+   "cohort": "atlas_automaton",
+   "class_regime": "class_rich",
+   "structural_label": "self-similar-branch",
+   "count": 10,
+   "mean_k1": 3.6,
+   "median_k1": 4.0,
+   "mean_k2": 0.9501511123719304,
+   "median_k2": 1.0,
+   "min_k2": 0.8154648767857287,
+   "max_k2": 1.0
+  },
+  {
+   "cohort": "atlas_automaton",
+   "class_regime": "class_rich",
+   "structural_label": "self-similar-nonbranch",
+   "count": 1,
+   "mean_k1": 2.0,
+   "median_k1": 2.0,
+   "mean_k2": 1.0,
+   "median_k2": 1.0,
+   "min_k2": 1.0,
+   "max_k2": 1.0
+  },
+  {
+   "cohort": "atlas_automaton",
+   "class_regime": "class_rich",
+   "structural_label": "solvable",
+   "count": 84,
+   "mean_k1": 3.4523809523809526,
+   "median_k1": 3.0,
+   "mean_k2": 0.987221478612985,
+   "median_k2": 1.0,
+   "min_k2": 0.8154648767857288,
+   "max_k2": 1.0
+  },
+  {
+   "cohort": "atlas_automaton",
+   "class_regime": "finite",
+   "structural_label": "finite-other",
+   "count": 28,
+   "mean_k1": 2.0714285714285716,
+   "median_k1": 2.0,
+   "mean_k2": 0.9343380091629331,
+   "median_k2": 1.0,
+   "min_k2": 0.8154648767857288,
+   "max_k2": 1.0
+  },
+  {
+   "cohort": "ingested_seed",
+   "class_regime": "class_rich",
+   "structural_label": "other",
+   "count": 24,
+   "mean_k1": 2.9583333333333335,
+   "median_k1": 3.0,
+   "mean_k2": 0.8682940371995677,
+   "median_k2": 0.8747383522132605,
+   "min_k2": 0.8154648767857288,
+   "max_k2": 0.9184144184766948
+  },
+  {
+   "cohort": "ingested_seed",
+   "class_regime": "class_rich",
+   "structural_label": "solvable",
+   "count": 10,
+   "mean_k1": 2.8,
+   "median_k1": 2.0,
+   "mean_k2": 0.8523719014285829,
+   "median_k2": 0.8154648767857288,
+   "min_k2": 0.8154648767857287,
+   "max_k2": 1.0
+  },
+  {
+   "cohort": "ingested_seed",
+   "class_regime": "finite",
+   "structural_label": "finite-other",
+   "count": 1,
+   "mean_k1": 3.0,
+   "median_k1": 3.0,
+   "mean_k2": 0.5052268186856022,
+   "median_k2": 0.5052268186856022,
+   "min_k2": 0.5052268186856022,
+   "max_k2": 0.5052268186856022
+  },
+  {
+   "cohort": "ingested_seed",
+   "class_regime": "finite",
+   "structural_label": "simple",
+   "count": 3,
+   "mean_k1": 2.0,
+   "median_k1": 2.0,
+   "mean_k2": 0.1877777562739389,
+   "median_k2": 0.1766398903730831,
+   "min_k2": 0.13275266705056138,
+   "max_k2": 0.25394071139817215
+  },
+  {
+   "cohort": "ingested_seed",
+   "class_regime": "finite",
+   "structural_label": "solvable",
+   "count": 2,
+   "mean_k1": 1.5,
+   "median_k1": 2.0,
+   "mean_k2": 0.7824782003942763,
+   "median_k2": 0.8868528072345416,
+   "min_k2": 0.6781035935540111,
+   "max_k2": 0.8868528072345416
+  },
+  {
+   "cohort": "ingested_seed",
+   "class_regime": "insufficient",
+   "structural_label": "other",
+   "count": 6,
+   "mean_k1": 2.8333333333333335,
+   "median_k1": 3.0,
+   "mean_k2": 0.9362085839710631,
+   "median_k2": 0.9362085839710631,
+   "min_k2": 0.9362085839710631,
+   "max_k2": 0.9362085839710631
+  }
+ ]
+}

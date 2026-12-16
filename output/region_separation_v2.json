@@ -1,0 +1,70 @@
+{
+ "schema": [
+  "label_a",
+  "label_b",
+  "min_distance",
+  "overlap_flag"
+ ],
+ "records": [
+  {
+   "label_a": "solvable",
+   "label_b": "self-similar-branch",
+   "min_distance": 0.0,
+   "overlap_flag": true
+  },
+  {
+   "label_a": "solvable",
+   "label_b": "self-similar-nonbranch",
+   "min_distance": 0.0,
+   "overlap_flag": true
+  },
+  {
+   "label_a": "solvable",
+   "label_b": "finite-other",
+   "min_distance": 0.0,
+   "overlap_flag": true
+  },
+  {
+   "label_a": "solvable",
+   "label_b": "other",
+   "min_distance": 0.0,
+   "overlap_flag": true
+  },
+  {
+   "label_a": "self-similar-branch",
+   "label_b": "self-similar-nonbranch",
+   "min_distance": 0.0,
+   "overlap_flag": true
+  },
+  {
+   "label_a": "self-similar-branch",
+   "label_b": "finite-other",
+   "min_distance": 0.0,
+   "overlap_flag": true
+  },
+  {
+   "label_a": "self-similar-branch",
+   "label_b": "other",
+   "min_distance": 0.0,
+   "overlap_flag": true
+  },
+  {
+   "label_a": "self-similar-nonbranch",
+   "label_b": "finite-other",
+   "min_distance": 0.0,
+   "overlap_flag": true
+  },
+  {
+   "label_a": "self-similar-nonbranch",
+   "label_b": "other",
+   "min_distance": 0.0,
+   "overlap_flag": true
+  },
+  {
+   "label_a": "finite-other",
+   "label_b": "other",
+   "min_distance": 0.0,
+   "overlap_flag": true
+  }
+ ]
+}

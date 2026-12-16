@@ -1,0 +1,12 @@
+{
+ "timestamp": "2026-12-16T00:48:07.842053+00:00",
+ "status": "success",
+ "pre_write_sha256": "3a39c86334a29537f19e05878b51b5c4e876042468172d0e91cf808e3e2b9b3d",
+ "modified_sha256": "533a5bd57865cc6cabda3c5a5f953ccb333874ad8f047a63ffac8aa3b983529b",
+ "original_sha256": "192184bfd5b441471403fcb146000a24d70f02172de335b726a037b06bb18555",
+ "tables": {
+  "osin_layer_candidates": 79,
+  "osin_ansatz_extrapolation": 6
+ },
+ "script_version": "q-distortion-osin-layer-v1.0"
+}

@@ -1,0 +1,23 @@
+region,parameter_name,parameter_range,profile_changes
+solvable,state_count,"observed k1 in [2, 3, 4, 8, 16]: min=2,max=16,count=84",true
+solvable,recursion_type,84 distinct presentation/transducer parameterizations in atlas cloud (Mealy transition/output tables; finite-state),true
+solvable,level_n,"observed level_n values [3, 4, 5, 6]; level-sequence variation observed",true
+solvable,branch_subgroup_choice,not supplied by atlas schema (K MISSING; branch_depth/extension_index null),unknown
+solvable,cocycle_extension_choice,not represented in the atlas datum (no cocycle/extension parameter stored),unknown
+simple,field_size_q,no simple/Lie-type records in the atlas cloud (count=0); not available,unknown
+self-similar-branch,state_count,"observed k1 in [2, 3, 4]: min=2,max=4,count=10",true
+self-similar-branch,recursion_type,10 distinct presentation/transducer parameterizations in atlas cloud (Mealy transition/output tables; finite-state),true
+self-similar-branch,level_n,"observed level_n values [4, 5, 6]; level-sequence variation observed",true
+self-similar-branch,branch_subgroup_choice,not supplied by atlas schema (K MISSING; branch_depth/extension_index null),unknown
+self-similar-nonbranch,state_count,"observed k1 in [2]: min=2,max=2,count=1",true
+self-similar-nonbranch,recursion_type,1 distinct presentation/transducer parameterizations in atlas cloud (Mealy transition/output tables; finite-state),unknown
+self-similar-nonbranch,level_n,observed level_n values [6]; observed constant k2 across atlas levels,false
+self-similar-nonbranch,branch_subgroup_choice,not supplied by atlas schema (K MISSING; branch_depth/extension_index null),unknown
+finite-other,state_count,"observed k1 in [2, 3, 4]: min=2,max=4,count=28",true
+finite-other,recursion_type,28 distinct presentation/transducer parameterizations in atlas cloud (Mealy transition/output tables; finite-state),true
+finite-other,level_n,"observed level_n values [3, 4]; level-sequence variation observed",true
+finite-other,branch_subgroup_choice,not supplied by atlas schema (K MISSING; branch_depth/extension_index null),unknown
+other,state_count,"observed k1 in [2, 3, 4]: min=2,max=4,count=391",true
+other,recursion_type,391 distinct presentation/transducer parameterizations in atlas cloud (Mealy transition/output tables; finite-state),true
+other,level_n,"observed level_n values [3, 4, 5, 6]; level-sequence variation observed",true
+other,branch_subgroup_choice,not supplied by atlas schema (K MISSING; branch_depth/extension_index null),unknown

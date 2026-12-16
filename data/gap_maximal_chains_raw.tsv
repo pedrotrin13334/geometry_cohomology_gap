@@ -1,0 +1,158 @@
+TASK	505	a2t_04519ae175	automata2t	1	6	4	2,3	[ 2, 1 ],[ 3, 3 ]	2	true	2,3	true	3,2	false
+TASK	505	a2t_04519ae175	automata2t	2	648	35	2,3,4,27	[ 2, 1 ],[ 3, 3 ],[ 4, 4 ],[ 27, 27 ]	2	true	2,3,2,2,3,3,3	true	3,3,9,2,2,2	false
+TASK	511	a2t_0692245f3f	automata2t	1	2	1	2	[ 2, 1 ]	2	false	2	true	2	true
+TASK	523	a2t_06f2a7088a	automata2t	1	2	1	2	[ 2, 1 ]	2	false	2	true	2	true
+TASK	528	a2t_099bd0649e	automata2t	1	6	4	2,3	[ 2, 1 ],[ 3, 3 ]	2	true	2,3	true	3,2	false
+TASK	528	a2t_099bd0649e	automata2t	2	108	9	2,3	[ 2, 3 ],[ 3, 6 ]	2	true	2,2,3,3,3	true	3,3,3,2,2	false
+TASK	533	a2t_0a03c6c6c6	automata2t	1	6	4	2,3	[ 2, 1 ],[ 3, 3 ]	2	true	2,3	true	3,2	false
+TASK	533	a2t_0a03c6c6c6	automata2t	2	24	8	2,3,4	[ 2, 1 ],[ 3, 3 ],[ 4, 4 ]	2	true	2,3,2,2	true	3,2,2,2	false
+TASK	533	a2t_0a03c6c6c6	automata2t	3	96	8	2,3,4	[ 2, 1 ],[ 3, 3 ],[ 4, 4 ]	2	true	2,3,2,2,2,2	true	3,2,2,2,2,2	false
+TASK	533	a2t_0a03c6c6c6	automata2t	4	384	8	2,3,4	[ 2, 1 ],[ 3, 3 ],[ 4, 4 ]	2	true	2,3,2,2,2,2,2,2	true	3,2,2,2,2,2,2,2	false
+TASK	515	a2t_13cc9a649c	automata2t	1	6	4	2,3	[ 2, 1 ],[ 3, 3 ]	2	true	2,3	true	3,2	false
+TASK	515	a2t_13cc9a649c	automata2t	2	54	5	2,3	[ 2, 1 ],[ 3, 4 ]	2,3	true	2,3,3,3	true	3,3,2,3	false
+TASK	531	a2t_263f3d79ab	automata2t	1	3	1	3	[ 3, 1 ]	3	false	3	true	3	true
+TASK	503	a2t_3c712d7da0	automata2t	1	6	4	2,3	[ 2, 1 ],[ 3, 3 ]	2	true	2,3	true	3,2	false
+TASK	503	a2t_3c712d7da0	automata2t	2	1296	37	2,3,4,27	[ 2, 3 ],[ 3, 3 ],[ 4, 4 ],[ 27, 27 ]	2	true	2,2,3,2,2,3,3,3	true	3,3,9,2,2,2,2	false
+TASK	529	a2t_3d40336329	automata2t	1	6	4	2,3	[ 2, 1 ],[ 3, 3 ]	2	true	2,3	true	3,2	false
+TASK	529	a2t_3d40336329	automata2t	2	324	9	2,3	[ 2, 3 ],[ 3, 6 ]	2	true	2,2,3,3,3,3	true	3,3,3,3,2,2	false
+TASK	520	a2t_42bd0fb0b7	automata2t	1	6	4	2,3	[ 2, 1 ],[ 3, 3 ]	2	true	2,3	true	3,2	false
+TASK	520	a2t_42bd0fb0b7	automata2t	2	6	4	2,3	[ 2, 1 ],[ 3, 3 ]	2	true	2,3	true	3,2	false
+TASK	520	a2t_42bd0fb0b7	automata2t	3	6	4	2,3	[ 2, 1 ],[ 3, 3 ]	2	true	2,3	true	3,2	false
+TASK	520	a2t_42bd0fb0b7	automata2t	4	6	4	2,3	[ 2, 1 ],[ 3, 3 ]	2	true	2,3	true	3,2	false
+TASK	509	a2t_4a55975f84	automata2t	1	6	4	2,3	[ 2, 1 ],[ 3, 3 ]	2	true	2,3	true	3,2	false
+TASK	509	a2t_4a55975f84	automata2t	2	54	5	2,3	[ 2, 1 ],[ 3, 4 ]	2,3	true	2,3,3,3	true	3,3,2,3	false
+TASK	513	a2t_5cc3f2be66	automata2t	1	2	1	2	[ 2, 1 ]	2	false	2	true	2	true
+TASK	522	a2t_601a16e657	automata2t	1	6	4	2,3	[ 2, 1 ],[ 3, 3 ]	2	true	2,3	true	3,2	false
+TASK	522	a2t_601a16e657	automata2t	2	54	5	2,3	[ 2, 1 ],[ 3, 4 ]	2,3	true	2,3,3,3	true	3,3,2,3	false
+TASK	514	a2t_6265e2c6a7	automata2t	1	6	4	2,3	[ 2, 1 ],[ 3, 3 ]	2	true	2,3	true	3,2	false
+TASK	514	a2t_6265e2c6a7	automata2t	2	18	4	2,3	[ 2, 1 ],[ 3, 3 ]	2	true	2,3,3	true	3,3,2	false
+TASK	514	a2t_6265e2c6a7	automata2t	3	54	4	2,3	[ 2, 1 ],[ 3, 3 ]	2	true	2,3,3,3	true	3,3,3,2	false
+TASK	514	a2t_6265e2c6a7	automata2t	4	162	4	2,3	[ 2, 1 ],[ 3, 3 ]	2	true	2,3,3,3,3	true	3,3,3,3,2	false
+TASK	510	a2t_702df05bbe	automata2t	1	3	1	3	[ 3, 1 ]	3	false	3	true	3	true
+TASK	508	a2t_78170470ab	automata2t	1	3	1	3	[ 3, 1 ]	3	false	3	true	3	true
+TASK	521	a2t_79bbe62a34	automata2t	1	6	4	2,3	[ 2, 1 ],[ 3, 3 ]	2	true	2,3	true	3,2	false
+TASK	521	a2t_79bbe62a34	automata2t	2	54	5	2,3	[ 2, 1 ],[ 3, 4 ]	2,3	true	2,3,3,3	true	3,3,2,3	false
+TASK	521	a2t_79bbe62a34	automata2t	3	486	5	2,3	[ 2, 1 ],[ 3, 4 ]	2,3	true	2,3,3,3,3,3	true	3,3,3,2,3,3	false
+TASK	521	a2t_79bbe62a34	automata2t	4	4374	5	2,3	[ 2, 1 ],[ 3, 4 ]	2,3	true	2,3,3,3,3,3,3,3	true	3,3,3,3,2,3,3,3	false
+TASK	534	a2t_832573ca08	automata2t	1	6	4	2,3	[ 2, 1 ],[ 3, 3 ]	2	true	2,3	true	3,2	false
+TASK	534	a2t_832573ca08	automata2t	2	36	9	2,3	[ 2, 3 ],[ 3, 6 ]	2	true	2,2,3,3	true	3,3,2,2	false
+TASK	534	a2t_832573ca08	automata2t	3	36	9	2,3	[ 2, 3 ],[ 3, 6 ]	2	true	2,2,3,3	true	3,3,2,2	false
+TASK	534	a2t_832573ca08	automata2t	4	36	9	2,3	[ 2, 3 ],[ 3, 6 ]	2	true	2,2,3,3	true	3,3,2,2	false
+TASK	518	a2t_963ba94b4c	automata2t	1	2	1	2	[ 2, 1 ]	2	false	2	true	2	true
+TASK	532	a2t_9dc6a3e85e	automata2t	1	6	4	2,3	[ 2, 1 ],[ 3, 3 ]	2	true	2,3	true	3,2	false
+TASK	532	a2t_9dc6a3e85e	automata2t	2	18	5	2,3	[ 2, 1 ],[ 3, 4 ]	2,3	true	2,3,3	true	3,2,3	false
+TASK	532	a2t_9dc6a3e85e	automata2t	3	18	5	2,3	[ 2, 1 ],[ 3, 4 ]	2,3	true	2,3,3	true	3,2,3	false
+TASK	532	a2t_9dc6a3e85e	automata2t	4	18	5	2,3	[ 2, 1 ],[ 3, 4 ]	2,3	true	2,3,3	true	3,2,3	false
+TASK	535	a2t_a15d2e5ada	automata2t	1	6	4	2,3	[ 2, 1 ],[ 3, 3 ]	2	true	2,3	true	3,2	false
+TASK	535	a2t_a15d2e5ada	automata2t	2	48	10	2,3,4	[ 2, 3 ],[ 3, 3 ],[ 4, 4 ]	2	true	2,2,3,2,2	true	3,2,2,2,2	false
+TASK	535	a2t_a15d2e5ada	automata2t	3	192	10	2,3,4	[ 2, 3 ],[ 3, 3 ],[ 4, 4 ]	2	true	2,2,3,2,2,2,2	true	3,2,2,2,2,2,2	false
+TASK	535	a2t_a15d2e5ada	automata2t	4	1536	10	2,3,4	[ 2, 3 ],[ 3, 3 ],[ 4, 4 ]	2	true	2,2,3,2,2,2,2,2,2,2	true	3,2,2,2,2,2,2,2,2,2	false
+TASK	530	a2t_c07f1a1f96	automata2t	1	2	1	2	[ 2, 1 ]	2	false	2	true	2	true
+TASK	504	a2t_c15a83795b	automata2t	1	2	1	2	[ 2, 1 ]	2	false	2	true	2	true
+TASK	507	a2t_c4e0162e73	automata2t	1	6	4	2,3	[ 2, 1 ],[ 3, 3 ]	2	true	2,3	true	3,2	false
+TASK	507	a2t_c4e0162e73	automata2t	2	648	35	2,3,4,27	[ 2, 1 ],[ 3, 3 ],[ 4, 4 ],[ 27, 27 ]	2	true	2,3,2,2,3,3,3	true	3,3,9,2,2,2	false
+TASK	517	a2t_caaaf76272	automata2t	1	3	1	3	[ 3, 1 ]	3	false	3	true	3	true
+TASK	512	a2t_cf9be944d3	automata2t	1	2	1	2	[ 2, 1 ]	2	false	2	true	2	true
+TASK	527	a2t_d9454a4d19	automata2t	1	6	4	2,3	[ 2, 1 ],[ 3, 3 ]	2	true	2,3	true	3,2	false
+TASK	527	a2t_d9454a4d19	automata2t	2	54	5	2,3	[ 2, 1 ],[ 3, 4 ]	2,3	true	2,3,3,3	true	3,3,2,3	false
+TASK	527	a2t_d9454a4d19	automata2t	3	486	8	2,3	[ 2, 1 ],[ 3, 7 ]	2,3	true	2,3,3,3,3,3	true	3,3,3,2,3,3	false
+TASK	526	a2t_dc924f78c6	automata2t	1	6	4	2,3	[ 2, 1 ],[ 3, 3 ]	2	true	2,3	true	3,2	false
+TASK	526	a2t_dc924f78c6	automata2t	2	12	6	2,3	[ 2, 3 ],[ 3, 3 ]	2	true	2,2,3	true	3,2,2	false
+TASK	526	a2t_dc924f78c6	automata2t	3	12	6	2,3	[ 2, 3 ],[ 3, 3 ]	2	true	2,2,3	true	3,2,2	false
+TASK	526	a2t_dc924f78c6	automata2t	4	12	6	2,3	[ 2, 3 ],[ 3, 3 ]	2	true	2,2,3	true	3,2,2	false
+TASK	506	a2t_dcae5e31f6	automata2t	1	3	1	3	[ 3, 1 ]	3	false	3	true	3	true
+TASK	536	a2t_e18bc378b8	automata2t	1	6	4	2,3	[ 2, 1 ],[ 3, 3 ]	2	true	2,3	true	3,2	false
+TASK	536	a2t_e18bc378b8	automata2t	2	324	9	2,3	[ 2, 3 ],[ 3, 6 ]	2	true	2,2,3,3,3,3	true	3,3,3,3,2,2	false
+TASK	524	a2t_f06881dafb	automata2t	1	6	4	2,3	[ 2, 1 ],[ 3, 3 ]	2	true	2,3	true	3,2	false
+TASK	524	a2t_f06881dafb	automata2t	2	162	5	2,3	[ 2, 1 ],[ 3, 4 ]	2,3	true	2,3,3,3,3	true	3,3,2,3,3	false
+TASK	604	a3t_046682ba05	automata3t	1	6	4	2,3	[ 2, 1 ],[ 3, 3 ]	2	true	2,3	true	3,2	false
+TASK	604	a3t_046682ba05	automata3t	2	24	8	2,3,4	[ 2, 1 ],[ 3, 3 ],[ 4, 4 ]	2	true	2,3,2,2	true	3,2,2,2	false
+TASK	604	a3t_046682ba05	automata3t	3	768	16	2,3,4	[ 2, 1 ],[ 3, 3 ],[ 4, 12 ]	2	true	2,3,2,2,2,2,2,2,2	true	3,2,2,2,2,2,2,2,2	false
+TASK	576	a3t_0dd18b985d	automata3t	1	3	1	3	[ 3, 1 ]	3	false	3	true	3	true
+TASK	594	a3t_0fef337b22	automata3t	1	6	4	2,3	[ 2, 1 ],[ 3, 3 ]	2	true	2,3	true	3,2	false
+TASK	594	a3t_0fef337b22	automata3t	2	24	8	2,3,4	[ 2, 1 ],[ 3, 3 ],[ 4, 4 ]	2	true	2,3,2,2	true	3,2,2,2	false
+TASK	594	a3t_0fef337b22	automata3t	3	192	8	2,3,4	[ 2, 1 ],[ 3, 3 ],[ 4, 4 ]	2	true	2,2,3,2,2,2,2	true	3,2,2,2,2,2,2	false
+TASK	575	a3t_1b8f9a9b6a	automata3t	1	6	4	2,3	[ 2, 1 ],[ 3, 3 ]	2	true	2,3	true	3,2	false
+TASK	575	a3t_1b8f9a9b6a	automata3t	2	48	10	2,3,4	[ 2, 3 ],[ 3, 3 ],[ 4, 4 ]	2	true	2,2,3,2,2	true	3,2,2,2,2	false
+TASK	575	a3t_1b8f9a9b6a	automata3t	3	768	14	2,3,4	[ 2, 7 ],[ 3, 3 ],[ 4, 4 ]	2	true	2,2,2,2,3,2,2,2,2	true	3,2,2,2,2,2,2,2,2	false
+TASK	596	a3t_22a0fb4116	automata3t	1	6	4	2,3	[ 2, 1 ],[ 3, 3 ]	2	true	2,3	true	3,2	false
+TASK	596	a3t_22a0fb4116	automata3t	2	24	8	2,3,4	[ 2, 1 ],[ 3, 3 ],[ 4, 4 ]	2	true	2,3,2,2	true	3,2,2,2	false
+TASK	596	a3t_22a0fb4116	automata3t	3	48	10	2,3,4	[ 2, 3 ],[ 3, 3 ],[ 4, 4 ]	2	true	2,2,3,2,2	true	3,2,2,2,2	false
+TASK	598	a3t_23245363e4	automata3t	1	6	4	2,3	[ 2, 1 ],[ 3, 3 ]	2	true	2,3	true	3,2	false
+TASK	598	a3t_23245363e4	automata3t	2	24	8	2,3,4	[ 2, 1 ],[ 3, 3 ],[ 4, 4 ]	2	true	2,3,2,2	true	3,2,2,2	false
+TASK	598	a3t_23245363e4	automata3t	3	24	8	2,3,4	[ 2, 1 ],[ 3, 3 ],[ 4, 4 ]	2	true	2,3,2,2	true	3,2,2,2	false
+TASK	593	a3t_23cef0f824	automata3t	1	6	4	2,3	[ 2, 1 ],[ 3, 3 ]	2	true	2,3	true	3,2	false
+TASK	593	a3t_23cef0f824	automata3t	2	24	8	2,3,4	[ 2, 1 ],[ 3, 3 ],[ 4, 4 ]	2	true	2,3,2,2	true	3,2,2,2	false
+TASK	593	a3t_23cef0f824	automata3t	3	192	10	2,3,4	[ 2, 3 ],[ 3, 3 ],[ 4, 4 ]	2	true	2,2,3,2,2,2,2	true	3,2,2,2,2,2,2	false
+TASK	586	a3t_36185a09fa	automata3t	1	6	4	2,3	[ 2, 1 ],[ 3, 3 ]	2	true	2,3	true	3,2	false
+TASK	586	a3t_36185a09fa	automata3t	2	18	5	2,3	[ 2, 1 ],[ 3, 4 ]	2,3	true	2,3,3	true	3,2,3	false
+TASK	586	a3t_36185a09fa	automata3t	3	18	5	2,3	[ 2, 1 ],[ 3, 4 ]	2,3	true	2,3,3	true	3,2,3	false
+TASK	566	a3t_387f365ee5	automata3t	1	6	4	2,3	[ 2, 1 ],[ 3, 3 ]	2	true	2,3	true	3,2	false
+TASK	566	a3t_387f365ee5	automata3t	2	648	35	2,3,4,27	[ 2, 1 ],[ 3, 3 ],[ 4, 4 ],[ 27, 27 ]	2	true	2,3,2,2,3,3,3	true	3,3,9,2,2,2	false
+TASK	568	a3t_39ed3d0150	automata3t	1	2	1	2	[ 2, 1 ]	2	false	2	true	2	true
+TASK	590	a3t_4065336a61	automata3t	1	6	4	2,3	[ 2, 1 ],[ 3, 3 ]	2	true	2,3	true	3,2	false
+TASK	590	a3t_4065336a61	automata3t	2	24	8	2,3,4	[ 2, 1 ],[ 3, 3 ],[ 4, 4 ]	2	true	2,3,2,2	true	3,2,2,2	false
+TASK	590	a3t_4065336a61	automata3t	3	384	10	2,3,4	[ 2, 3 ],[ 3, 3 ],[ 4, 4 ]	2	true	2,2,2,3,2,2,2,2	true	3,2,2,2,2,2,2,2	false
+TASK	571	a3t_48a472f3c0	automata3t	1	2	1	2	[ 2, 1 ]	2	false	2	true	2	true
+TASK	603	a3t_4b5207dd76	automata3t	1	6	4	2,3	[ 2, 1 ],[ 3, 3 ]	2	true	2,3	true	3,2	false
+TASK	603	a3t_4b5207dd76	automata3t	2	24	8	2,3,4	[ 2, 1 ],[ 3, 3 ],[ 4, 4 ]	2	true	2,3,2,2	true	3,2,2,2	false
+TASK	603	a3t_4b5207dd76	automata3t	3	1536	18	2,3,4	[ 2, 3 ],[ 3, 3 ],[ 4, 12 ]	2	true	2,2,3,2,2,2,2,2,2,2	true	3,2,2,2,2,2,2,2,2,2	false
+TASK	582	a3t_4e5f6d7ac9	automata3t	1	6	4	2,3	[ 2, 1 ],[ 3, 3 ]	2	true	2,3	true	3,2	false
+TASK	582	a3t_4e5f6d7ac9	automata3t	2	6	4	2,3	[ 2, 1 ],[ 3, 3 ]	2	true	2,3	true	3,2	false
+TASK	582	a3t_4e5f6d7ac9	automata3t	3	6	4	2,3	[ 2, 1 ],[ 3, 3 ]	2	true	2,3	true	3,2	false
+TASK	567	a3t_61c7e95545	automata3t	1	6	4	2,3	[ 2, 1 ],[ 3, 3 ]	2	true	2,3	true	3,2	false
+TASK	567	a3t_61c7e95545	automata3t	2	54	5	2,3	[ 2, 1 ],[ 3, 4 ]	2,3	true	2,3,3,3	true	3,3,2,3	false
+TASK	584	a3t_682e300674	automata3t	1	6	4	2,3	[ 2, 1 ],[ 3, 3 ]	2	true	2,3	true	3,2	false
+TASK	584	a3t_682e300674	automata3t	2	12	6	2,3	[ 2, 3 ],[ 3, 3 ]	2	true	2,2,3	true	3,2,2	false
+TASK	584	a3t_682e300674	automata3t	3	12	6	2,3	[ 2, 3 ],[ 3, 3 ]	2	true	2,2,3	true	3,2,2	false
+TASK	589	a3t_69c4df08dd	automata3t	1	2	1	2	[ 2, 1 ]	2	false	2	true	2	true
+TASK	570	a3t_6e410d9db1	automata3t	1	2	1	2	[ 2, 1 ]	2	false	2	true	2	true
+TASK	574	a3t_735dd354ca	automata3t	1	6	4	2,3	[ 2, 1 ],[ 3, 3 ]	2	true	2,3	true	3,2	false
+TASK	574	a3t_735dd354ca	automata3t	2	162	5	2,3	[ 2, 1 ],[ 3, 4 ]	2,3	true	2,3,3,3,3	true	3,3,2,3,3	false
+TASK	574	a3t_735dd354ca	automata3t	3	4374	5	2,3	[ 2, 1 ],[ 3, 4 ]	2,3	true	2,3,3,3,3,3,3,3	true	3,3,3,2,3,3,3,3	false
+TASK	564	a3t_74161f1d8a	automata3t	1	6	4	2,3	[ 2, 1 ],[ 3, 3 ]	2	true	2,3	true	3,2	false
+TASK	564	a3t_74161f1d8a	automata3t	2	648	35	2,3,4,27	[ 2, 1 ],[ 3, 3 ],[ 4, 4 ],[ 27, 27 ]	2	true	2,3,2,2,3,3,3	true	3,3,9,2,2,2	false
+TASK	587	a3t_7bee9d4261	automata3t	1	6	4	2,3	[ 2, 1 ],[ 3, 3 ]	2	true	2,3	true	3,2	false
+TASK	587	a3t_7bee9d4261	automata3t	2	36	9	2,3	[ 2, 3 ],[ 3, 6 ]	2	true	2,2,3,3	true	3,3,2,2	false
+TASK	587	a3t_7bee9d4261	automata3t	3	36	9	2,3	[ 2, 3 ],[ 3, 6 ]	2	true	2,2,3,3	true	3,3,2,2	false
+TASK	600	a3t_7ce047316e	automata3t	1	6	4	2,3	[ 2, 1 ],[ 3, 3 ]	2	true	2,3	true	3,2	false
+TASK	600	a3t_7ce047316e	automata3t	2	18	13	2,3	[ 2, 1 ],[ 3, 12 ]	2	true	2,3,3	true	3,3,2	false
+TASK	600	a3t_7ce047316e	automata3t	3	18	13	2,3	[ 2, 1 ],[ 3, 12 ]	2	true	2,3,3	true	3,3,2	false
+TASK	579	a3t_7f5049ac71	automata3t	1	6	4	2,3	[ 2, 1 ],[ 3, 3 ]	2	true	2,3	true	3,2	false
+TASK	579	a3t_7f5049ac71	automata3t	2	18	4	2,3	[ 2, 1 ],[ 3, 3 ]	2	true	2,3,3	true	3,3,2	false
+TASK	579	a3t_7f5049ac71	automata3t	3	54	4	2,3	[ 2, 1 ],[ 3, 3 ]	2	true	2,3,3,3	true	3,3,3,2	false
+TASK	572	a3t_874bab8610	automata3t	1	2	1	2	[ 2, 1 ]	2	false	2	true	2	true
+TASK	599	a3t_87516832c3	automata3t	1	6	4	2,3	[ 2, 1 ],[ 3, 3 ]	2	true	2,3	true	3,2	false
+TASK	599	a3t_87516832c3	automata3t	2	12	6	2,3	[ 2, 3 ],[ 3, 3 ]	2	true	2,2,3	true	3,2,2	false
+TASK	599	a3t_87516832c3	automata3t	3	24	10	2,3	[ 2, 7 ],[ 3, 3 ]	2	true	2,2,2,3	true	3,2,2,2	false
+TASK	601	a3t_8ae46d1b57	automata3t	1	6	4	2,3	[ 2, 1 ],[ 3, 3 ]	2	true	2,3	true	3,2	false
+TASK	601	a3t_8ae46d1b57	automata3t	2	24	8	2,3,4	[ 2, 1 ],[ 3, 3 ],[ 4, 4 ]	2	true	2,3,2,2	true	3,2,2,2	false
+TASK	601	a3t_8ae46d1b57	automata3t	3	384	14	2,3,4	[ 2, 7 ],[ 3, 3 ],[ 4, 4 ]	2	true	2,2,2,3,2,2,2,2	true	3,2,2,2,2,2,2,2	false
+TASK	580	a3t_8fd0445681	automata3t	1	6	4	2,3	[ 2, 1 ],[ 3, 3 ]	2	true	2,3	true	3,2	false
+TASK	580	a3t_8fd0445681	automata3t	2	108	9	2,3	[ 2, 3 ],[ 3, 6 ]	2	true	2,2,3,3,3	true	3,3,3,2,2	false
+TASK	569	a3t_9c31b7224f	automata3t	1	6	4	2,3	[ 2, 1 ],[ 3, 3 ]	2	true	2,3	true	3,2	false
+TASK	569	a3t_9c31b7224f	automata3t	2	324	9	2,3	[ 2, 3 ],[ 3, 6 ]	2	true	2,2,3,3,3,3	true	3,3,3,3,2,2	false
+TASK	565	a3t_9cab89e682	automata3t	1	6	4	2,3	[ 2, 1 ],[ 3, 3 ]	2	true	2,3	true	3,2	false
+TASK	565	a3t_9cab89e682	automata3t	2	162	13	2,3	[ 2, 1 ],[ 3, 12 ]	2	true	2,3,3,3,3	true	3,3,3,2,3	false
+TASK	585	a3t_a07bbb6731	automata3t	1	2	1	2	[ 2, 1 ]	2	false	2	true	2	true
+TASK	581	a3t_aaf209b8b6	automata3t	1	2	1	2	[ 2, 1 ]	2	false	2	true	2	true
+TASK	573	a3t_b60ceee564	automata3t	1	3	1	3	[ 3, 1 ]	3	false	3	true	3	true
+TASK	562	a3t_b7bfdb3d78	automata3t	1	6	4	2,3	[ 2, 1 ],[ 3, 3 ]	2	true	2,3	true	3,2	false
+TASK	562	a3t_b7bfdb3d78	automata3t	2	1296	37	2,3,4,27	[ 2, 3 ],[ 3, 3 ],[ 4, 4 ],[ 27, 27 ]	2	true	2,2,3,2,2,3,3,3	true	3,3,9,2,2,2,2	false
+TASK	592	a3t_cc348c382f	automata3t	1	6	4	2,3	[ 2, 1 ],[ 3, 3 ]	2	true	2,3	true	3,2	false
+TASK	592	a3t_cc348c382f	automata3t	2	18	13	2,3	[ 2, 1 ],[ 3, 12 ]	2	true	2,3,3	true	3,3,2	false
+TASK	592	a3t_cc348c382f	automata3t	3	162	13	2,3	[ 2, 1 ],[ 3, 12 ]	2	true	2,3,3,3,3	true	3,3,3,2,3	false
+TASK	588	a3t_d50e0cd179	automata3t	1	6	4	2,3	[ 2, 1 ],[ 3, 3 ]	2	true	2,3	true	3,2	false
+TASK	588	a3t_d50e0cd179	automata3t	2	24	8	2,3,4	[ 2, 1 ],[ 3, 3 ],[ 4, 4 ]	2	true	2,3,2,2	true	3,2,2,2	false
+TASK	588	a3t_d50e0cd179	automata3t	3	96	8	2,3,4	[ 2, 1 ],[ 3, 3 ],[ 4, 4 ]	2	true	2,3,2,2,2,2	true	3,2,2,2,2,2	false
+TASK	602	a3t_d6898a49ac	automata3t	1	6	4	2,3	[ 2, 1 ],[ 3, 3 ]	2	true	2,3	true	3,2	false
+TASK	602	a3t_d6898a49ac	automata3t	2	18	13	2,3	[ 2, 1 ],[ 3, 12 ]	2	true	2,3,3	true	3,3,2	false
+TASK	602	a3t_d6898a49ac	automata3t	3	162	14	2,3	[ 2, 1 ],[ 3, 13 ]	2,3	true	2,3,3,3,3	true	3,3,3,2,3	false
+TASK	583	a3t_e1caea0d97	automata3t	1	2	1	2	[ 2, 1 ]	2	false	2	true	2	true
+TASK	597	a3t_e37ee12988	automata3t	1	2	1	2	[ 2, 1 ]	2	false	2	true	2	true
+TASK	563	a3t_ec647add67	automata3t	1	3	1	3	[ 3, 1 ]	3	false	3	true	3	true
+TASK	595	a3t_f8b0e37818	automata3t	1	6	4	2,3	[ 2, 1 ],[ 3, 3 ]	2	true	2,3	true	3,2	false
+TASK	595	a3t_f8b0e37818	automata3t	2	18	4	2,3	[ 2, 1 ],[ 3, 3 ]	2	true	2,3,3	true	3,3,2	false
+TASK	595	a3t_f8b0e37818	automata3t	3	486	13	2,3	[ 2, 1 ],[ 3, 12 ]	2	true	2,3,3,3,3,3	true	3,3,3,3,2,3	false
+TASK	7	hanoi3	hanoi	1	6	4	2,3	[ 2, 1 ],[ 3, 3 ]	2	true	2,3	true	3,2	false
+TASK	7	hanoi3	hanoi	2	648	35	2,3,4,27	[ 2, 1 ],[ 3, 3 ],[ 4, 4 ],[ 27, 27 ]	2	true	2,3,2,2,3,3,3	true	3,3,9,2,2,2	false

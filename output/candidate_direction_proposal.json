@@ -1,0 +1,21 @@
+{
+ "note": "supplementary profile-space direction from high-margin to low-margin ball regimes; profile alone does not encode class-poorness",
+ "n_with_ball": 112,
+ "high_margin_group": {
+  "n": 28,
+  "centroid_k1": 2.75,
+  "centroid_k2": 0.9442251245323924,
+  "mean_margin": 0.3276142857142857
+ },
+ "low_margin_group": {
+  "n": 28,
+  "centroid_k1": 2.75,
+  "centroid_k2": 0.9258506149673045,
+  "mean_margin": 0.0888857142857143
+ },
+ "direction_dk1": 0.0,
+ "direction_dk2": -0.018374509565087904,
+ "target_p3_k1": 2.75,
+ "target_p3_k2": 0.9074761054022166,
+ "interpretation": "type-poor/low-margin ball regimes sit at larger profile displacement; target is a candidate-aiming suggestion to test with seed ingestion, not an extrapolated group."
+}

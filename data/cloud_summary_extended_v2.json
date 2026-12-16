@@ -1,0 +1,253 @@
+{
+ "pilot_count": 39,
+ "pilots_in_seed_set": 0,
+ "pilot_structural_counts": {
+  "solvable": 8,
+  "simple": 13,
+  "self-similar-branch": 0,
+  "self-similar-nonbranch": 0,
+  "finite-other": 18,
+  "other": 0
+ },
+ "pilot_k1_values": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "pilot_k2_theta05_min": 0.014056912288371047,
+ "pilot_k2_theta05_max": 0.7153382790366966,
+ "extended_cloud_rows": 553,
+ "extended_distinct_points": 88,
+ "extended_mixed_fibers": 9,
+ "extended_mixed_fiber_list": [
+  {
+   "profile_k1": 2,
+   "profile_k2": 0.815465,
+   "fiber_size": 8,
+   "structural_labels": [
+    "finite-other",
+    "other",
+    "self-similar-branch",
+    "solvable"
+   ]
+  },
+  {
+   "profile_k1": 2,
+   "profile_k2": 1.0,
+   "fiber_size": 35,
+   "structural_labels": [
+    "finite-other",
+    "self-similar-nonbranch",
+    "solvable"
+   ]
+  },
+  {
+   "profile_k1": 3,
+   "profile_k2": 0.815465,
+   "fiber_size": 3,
+   "structural_labels": [
+    "other",
+    "self-similar-branch"
+   ]
+  },
+  {
+   "profile_k1": 3,
+   "profile_k2": 0.840606,
+   "fiber_size": 2,
+   "structural_labels": [
+    "other",
+    "solvable"
+   ]
+  },
+  {
+   "profile_k1": 3,
+   "profile_k2": 0.847531,
+   "fiber_size": 2,
+   "structural_labels": [
+    "other",
+    "solvable"
+   ]
+  },
+  {
+   "profile_k1": 3,
+   "profile_k2": 1.0,
+   "fiber_size": 51,
+   "structural_labels": [
+    "finite-other",
+    "other",
+    "solvable"
+   ]
+  },
+  {
+   "profile_k1": 4,
+   "profile_k2": 1.0,
+   "fiber_size": 29,
+   "structural_labels": [
+    "other",
+    "self-similar-branch",
+    "solvable"
+   ]
+  },
+  {
+   "profile_k1": 8,
+   "profile_k2": 1.0,
+   "fiber_size": 22,
+   "structural_labels": [
+    "other",
+    "solvable"
+   ]
+  },
+  {
+   "profile_k1": 12,
+   "profile_k2": 1.0,
+   "fiber_size": 90,
+   "structural_labels": [
+    "other",
+    "solvable"
+   ]
+  }
+ ],
+ "extended_region_boxes": [
+  {
+   "label": "solvable",
+   "min_k1": 1.0,
+   "max_k1": 12.0,
+   "min_k2": 0.5376258908329657,
+   "max_k2": 1.0,
+   "centroid_k1": 3.239130434782609,
+   "centroid_k2": 0.9548984359874523,
+   "count": 92
+  },
+  {
+   "label": "simple",
+   "min_k1": 2.0,
+   "max_k1": 2.0,
+   "min_k2": 0.014056912288371047,
+   "max_k2": 0.2539407113981721,
+   "centroid_k1": 2.0,
+   "centroid_k2": 0.08027275968450907,
+   "count": 13
+  },
+  {
+   "label": "self-similar-branch",
+   "min_k1": 2.0,
+   "max_k1": 4.0,
+   "min_k2": 0.8154648767857287,
+   "max_k2": 1.0,
+   "centroid_k1": 3.6,
+   "centroid_k2": 0.9501511123719304,
+   "count": 10
+  },
+  {
+   "label": "self-similar-nonbranch",
+   "min_k1": 2.0,
+   "max_k1": 2.0,
+   "min_k2": 1.0,
+   "max_k2": 1.0,
+   "centroid_k1": 2.0,
+   "centroid_k2": 1.0,
+   "count": 1
+  },
+  {
+   "label": "finite-other",
+   "min_k1": 1.0,
+   "max_k1": 4.0,
+   "min_k2": 0.04101757593083057,
+   "max_k2": 1.0,
+   "centroid_k1": 2.630434782608696,
+   "centroid_k2": 0.6504708153890603,
+   "count": 46
+  },
+  {
+   "label": "other",
+   "min_k1": 2.0,
+   "max_k1": 16.0,
+   "min_k2": 0.8154648767857287,
+   "max_k2": 1.0,
+   "centroid_k1": 9.649616368286445,
+   "centroid_k2": 0.9881467351809405,
+   "count": 391
+  }
+ ],
+ "extended_region_overlaps": [
+  {
+   "label_a": "solvable",
+   "label_b": "self-similar-branch",
+   "min_distance": 0.0,
+   "overlap_flag": true
+  },
+  {
+   "label_a": "solvable",
+   "label_b": "self-similar-nonbranch",
+   "min_distance": 0.0,
+   "overlap_flag": true
+  },
+  {
+   "label_a": "solvable",
+   "label_b": "finite-other",
+   "min_distance": 0.0,
+   "overlap_flag": true
+  },
+  {
+   "label_a": "solvable",
+   "label_b": "other",
+   "min_distance": 0.0,
+   "overlap_flag": true
+  },
+  {
+   "label_a": "simple",
+   "label_b": "finite-other",
+   "min_distance": 0.0,
+   "overlap_flag": true
+  },
+  {
+   "label_a": "self-similar-branch",
+   "label_b": "self-similar-nonbranch",
+   "min_distance": 0.0,
+   "overlap_flag": true
+  },
+  {
+   "label_a": "self-similar-branch",
+   "label_b": "finite-other",
+   "min_distance": 0.0,
+   "overlap_flag": true
+  },
+  {
+   "label_a": "self-similar-branch",
+   "label_b": "other",
+   "min_distance": 0.0,
+   "overlap_flag": true
+  },
+  {
+   "label_a": "self-similar-nonbranch",
+   "label_b": "finite-other",
+   "min_distance": 0.0,
+   "overlap_flag": true
+  },
+  {
+   "label_a": "self-similar-nonbranch",
+   "label_b": "other",
+   "min_distance": 0.0,
+   "overlap_flag": true
+  },
+  {
+   "label_a": "finite-other",
+   "label_b": "other",
+   "min_distance": 0.0,
+   "overlap_flag": true
+  }
+ ],
+ "extended_min_box_distance": 0.0,
+ "realization_pilot_summary": {
+  "targets": 23,
+  "profile_preserved_within_0.01": 15,
+  "outside_seed_set": 23,
+  "median_abs_residual": 0.004064097129749034
+ },
+ "gap_verification": {
+  "checked": 25,
+  "order_ok": 25,
+  "mingen_ok": 25
+ }
+}

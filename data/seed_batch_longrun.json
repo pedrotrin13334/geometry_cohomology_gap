@@ -1,0 +1,249 @@
+{
+ "description": "Four-axis v3 post-run filtered seed batch completed 2026-12-15T21:55:55.708489+00:00; raw=data/seed_batch_longrun_raw.json input=48 kept=4; filter report: data/post_run_filter_report.json. Four-axis v3 RAW candidate-aimed seeds discovered by sharded long_candidate_run completed 2026-12-15T21:55:55.643177+00:00; screening: class_rate/alpha/trend + alpha_class=class_rate/order_rate + comp_rate (Omega composition length, A<=4 solvable levels) + minimal reduced state count k1_v2; optional numpy ball census beta/gamma_max/margin/h_type; raw top 48 candidates (ball/class-poor alerts first, diversity across universes) to be filtered by post_run_filter.py before ingestion. Axis4 ball generator rank d(G_n) is computed exactly by GAP at ingestion.",
+ "post_run_filter": {
+  "report": "data/post_run_filter_report.json",
+  "input_seeds": 48,
+  "kept_seeds": 4,
+  "caveat": "Invariant-based novelty filter (canonical reduced automaton + level order/class profile + k1_v2); not a general abstract group-isomorphism decision procedure for infinite groups."
+ },
+ "seeds": [
+  {
+   "seed_id": "LONGRUN_01",
+   "name": "longrun_01_9555f936",
+   "family": "long_run_a3t4_u",
+   "kind": "mealy",
+   "degree": 4,
+   "states": 3,
+   "alphabet": 4,
+   "transitions": [
+    [
+     1,
+     1,
+     1,
+     2
+    ],
+    [
+     2,
+     3,
+     2,
+     1
+    ],
+    [
+     2,
+     2,
+     2,
+     1
+    ]
+   ],
+   "outputs": [
+    "(1,4,2)",
+    "(2,3,4)",
+    "(2,3,4)"
+   ],
+   "horizon": 3,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "discovered by 4h sharded long_candidate_run; universe=a3t4_u; shard=2; screen_features={\"label\": \"heuristic_rate\", \"class_rate\": 1.151292546497023, \"class_rate_prev\": null, \"order_rate\": 3.295836866004329, \"alpha_g\": 0.4064173178603794, \"alpha_class\": 0.3493172123815641, \"alpha_trend\": -0.15146857344188025, \"comp_rate\": 0.792481250360578, \"comp_lengths\": [{\"n\": 1, \"composition_length\": 3}, {\"n\": 2, \"composition_length\": 6}, {\"n\": 3, \"composition_length\": 9}], \"finite\": false, \"decaying\": true, \"n_ok\": 3, \"class_poor_flag\": true, \"class_regime\": \"class_rich\", \"promising_score\": 1.075951152687805, \"k1_v2\": 2, \"axis3_states\": 2, \"axis1_comp_rate\": 0.792481250360578, \"axis2_alpha_class\": 0.3493172123815641}; known_atlas_fingerprint=False; post_run_filter=kept; raw_name=longrun_01_9555f936; reduced_states=2; nontrivial_states=2; filter=canonical-mealy+level-profile-invariants; post_run_filter_report=data/post_run_filter_report.json",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 3,
+    "ball_R": 8,
+    "ball": 1482,
+    "types": 13,
+    "max_fiber": 352,
+    "mean_fiber": 123.41666666666667,
+    "beta": 0.912643475732004,
+    "gamma_max": 0.7329538969497621,
+    "gamma_mean": 0.6019457705599748,
+    "margin": 0.1796895787822419,
+    "h_type": 0.3206186696826921,
+    "ball_last_ratio": 1.9448818897637796,
+    "ball_capped": false,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_long_run": true
+   }
+  },
+  {
+   "seed_id": "LONGRUN_02",
+   "name": "longrun_02_126734cb",
+   "family": "long_run_a3t4_u",
+   "kind": "mealy",
+   "degree": 4,
+   "states": 3,
+   "alphabet": 4,
+   "transitions": [
+    [
+     1,
+     1,
+     2,
+     2
+    ],
+    [
+     1,
+     1,
+     2,
+     2
+    ],
+    [
+     3,
+     2,
+     3,
+     3
+    ]
+   ],
+   "outputs": [
+    "(1,4,2,3)",
+    "(1,4,2,3)",
+    "(1,2,3,4)"
+   ],
+   "horizon": 3,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "discovered by 4h sharded long_candidate_run; universe=a3t4_u; shard=2; screen_features={\"label\": \"heuristic_rate\", \"class_rate\": 1.0296194171811581, \"class_rate_prev\": null, \"order_rate\": 3.2958368660043287, \"alpha_g\": 0.40764625993797515, \"alpha_class\": 0.3123999940049842, \"alpha_trend\": -0.09877622323874707, \"comp_rate\": 0.8073549220576042, \"comp_lengths\": [{\"n\": 1, \"composition_length\": 4}, {\"n\": 2, \"composition_length\": 7}], \"finite\": false, \"decaying\": false, \"n_ok\": 2, \"class_poor_flag\": true, \"class_regime\": \"class_rich\", \"promising_score\": 1.1858194141836502, \"k1_v2\": 2, \"axis3_states\": 2, \"axis1_comp_rate\": 0.8073549220576042, \"axis2_alpha_class\": 0.3123999940049842}; known_atlas_fingerprint=False; post_run_filter=kept; raw_name=longrun_02_126734cb; reduced_states=2; nontrivial_states=2; filter=canonical-mealy+level-profile-invariants; post_run_filter_report=data/post_run_filter_report.json",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 3,
+    "ball_R": 8,
+    "ball": 4630,
+    "types": 25,
+    "max_fiber": 1428,
+    "mean_fiber": 192.875,
+    "beta": 1.0550390183850349,
+    "gamma_max": 0.9080037678624412,
+    "gamma_mean": 0.6577552888354156,
+    "margin": 0.1470352505225937,
+    "h_type": 0.40235947810852507,
+    "ball_last_ratio": 2.51357220412595,
+    "ball_capped": false,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_long_run": true
+   }
+  },
+  {
+   "seed_id": "LONGRUN_03",
+   "name": "longrun_03_d7a1e5a3",
+   "family": "long_run_a4t3_u",
+   "kind": "mealy",
+   "degree": 3,
+   "states": 4,
+   "alphabet": 3,
+   "transitions": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     2,
+     1,
+     1
+    ],
+    [
+     1,
+     4,
+     1
+    ],
+    [
+     2,
+     1,
+     1
+    ]
+   ],
+   "outputs": [
+    "()",
+    "(2,3)",
+    "(1,3)",
+    "(1,2)"
+   ],
+   "horizon": 3,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "discovered by 4h sharded long_candidate_run; universe=a4t3_u; shard=1; screen_features={\"label\": \"heuristic_rate\", \"class_rate\": 1.2561528119880574, \"class_rate_prev\": null, \"order_rate\": 4.420507155241946, \"alpha_g\": 0.33960262744742115, \"alpha_class\": 0.2841648634135747, \"alpha_trend\": -0.27354456531803734, \"comp_rate\": 1.350219859070546, \"comp_lengths\": [{\"n\": 1, \"composition_length\": 2}, {\"n\": 2, \"composition_length\": 7}, {\"n\": 3, \"composition_length\": 13}], \"finite\": false, \"decaying\": true, \"n_ok\": 3, \"class_poor_flag\": true, \"class_regime\": \"class_rich\", \"promising_score\": 1.1482352436948449, \"k1_v2\": 3, \"axis3_states\": 3, \"axis1_comp_rate\": 1.350219859070546, \"axis2_alpha_class\": 0.2841648634135747}; known_atlas_fingerprint=False; post_run_filter=kept; raw_name=longrun_04_d7a1e5a3; reduced_states=4; nontrivial_states=3; filter=canonical-mealy+level-profile-invariants; post_run_filter_report=data/post_run_filter_report.json",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 3,
+    "ball_R": 8,
+    "ball": 8803,
+    "types": 32,
+    "max_fiber": 2552,
+    "mean_fiber": 283.93548387096774,
+    "beta": 1.1353559814326133,
+    "gamma_max": 0.9805790805580851,
+    "gamma_mean": 0.7060933803607363,
+    "margin": 0.15477690087452822,
+    "h_type": 0.4332169878499658,
+    "ball_last_ratio": 1.880581072420423,
+    "ball_capped": false,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_long_run": true
+   }
+  },
+  {
+   "seed_id": "LONGRUN_04",
+   "name": "longrun_04_14d9a2ab",
+   "family": "long_run_a4t3_u",
+   "kind": "mealy",
+   "degree": 3,
+   "states": 4,
+   "alphabet": 3,
+   "transitions": [
+    [
+     4,
+     4,
+     1
+    ],
+    [
+     1,
+     4,
+     4
+    ],
+    [
+     1,
+     3,
+     3
+    ],
+    [
+     4,
+     4,
+     1
+    ]
+   ],
+   "outputs": [
+    "(1,2,3)",
+    "(1,3,2)",
+    "(1,2)",
+    "(1,2,3)"
+   ],
+   "horizon": 3,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "discovered by 4h sharded long_candidate_run; universe=a4t3_u; shard=1; screen_features={\"label\": \"heuristic_rate\", \"class_rate\": 1.2951335827229133, \"class_rate_prev\": null, \"order_rate\": 4.420507155241946, \"alpha_g\": 0.34693481969423334, \"alpha_class\": 0.29298303050750907, \"alpha_trend\": -0.26621237307122514, \"comp_rate\": 1.350219859070546, \"comp_lengths\": [{\"n\": 1, \"composition_length\": 2}, {\"n\": 2, \"composition_length\": 7}, {\"n\": 3, \"composition_length\": 13}], \"finite\": false, \"decaying\": true, \"n_ok\": 3, \"class_poor_flag\": true, \"class_regime\": \"class_rich\", \"promising_score\": 1.1916250979766678, \"k1_v2\": 3, \"axis3_states\": 3, \"axis1_comp_rate\": 1.350219859070546, \"axis2_alpha_class\": 0.29298303050750907}; known_atlas_fingerprint=False; post_run_filter=kept; raw_name=longrun_14_14d9a2ab; reduced_states=3; nontrivial_states=3; filter=canonical-mealy+level-profile-invariants; post_run_filter_report=data/post_run_filter_report.json",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 3,
+    "ball_R": 8,
+    "ball": 10000,
+    "types": 32,
+    "max_fiber": 2588,
+    "mean_fiber": 322.5483870967742,
+    "beta": 1.151292546497023,
+    "gamma_max": 0.9823300819525989,
+    "gamma_mean": 0.7220316453113379,
+    "margin": 0.1689624645444241,
+    "h_type": 0.4332169878499658,
+    "ball_last_ratio": 1.6409583196586808,
+    "ball_capped": true,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_long_run": true
+   }
+  }
+ ]
+}

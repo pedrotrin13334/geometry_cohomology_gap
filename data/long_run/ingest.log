@@ -1,0 +1,27 @@
+$ /home/pedro/anaconda3/bin/python3 scripts/post_run_filter.py /home/pedro/Documents/code/geometry_cohomology_gap/data/seed_batch_longrun_raw.json --out /home/pedro/Documents/code/geometry_cohomology_gap/data/seed_batch_longrun.json --max-seeds 20
+post_run_filter: input=48 kept=4 dropped=44 atlas_profiles=604 registry=8 reps=122 out=/home/pedro/Documents/code/geometry_cohomology_gap/data/seed_batch_longrun.json
+
+
+$ /home/pedro/anaconda3/bin/python3 scripts/seed_ingest.py /home/pedro/Documents/code/geometry_cohomology_gap/data/seed_batch_longrun.json
+seed_ingest: batch=4 total_registry=12; cloud=567 points=92 mixed=12; profiles={'longrun_01_9555f936': [2, 0.8597186998521972], 'longrun_02_126734cb': [2, 0.8747383522132605], 'longrun_03_d7a1e5a3': [3, 0.8747383522132605], 'longrun_04_14d9a2ab': [3, 0.8747383522132605]}; GAP exit=0
+
+
+$ /home/pedro/anaconda3/bin/python3 scripts/candidate_study.py
+candidate_study: rows atlas=518 seeds=12; sweep joined=112; type_poor<=0.35=36; candidate_alerts=2; class_poor_candidates=0
+
+
+$ /home/pedro/anaconda3/bin/python3 scripts/writeback_seeds.py
+writeback_seeds: success tables={'seed_registry': 12, 'seed_cloud': 567, 'cross_study_profiles': 530, 'class_regime_profile_stats': 10, 'prior_candidates_profiles': 14, 'candidate_aim_ranking': 112, 'candidate_direction_proposal': 1} mod_sha=ff0f298b600dd7d52ce0cf4c8e85806d4bdd47b050a391846f59de77b62204fa verified_existing=37
+
+
+$ /home/pedro/anaconda3/bin/python3 scripts/report_seeds.py
+============= SEED INGESTION + CROSS-STUDY SUMMARY =============
+Seed registry: 12 seeds from 1 batch(es); new batch profiles: {'longrun_01_9555f936': [2, 0.8597186998521972], 'longrun_02_126734cb': [2, 0.8747383522132605], 'longrun_03_d7a1e5a3': [3, 0.8747383522132605], 'longrun_04_14d9a2ab': [3, 0.8747383522132605]}
+Seed cloud: rows=567 distinct=92 mixed=12 cohorts={'atlas': 514, 'direction_group': 2, 'ingested_seed': 12, 'pilot': 39}
+Seed regimes: atlas={'class_rich': 486, 'finite': 32} seeds={'class_rich': 6, 'finite': 6}
+Cross-study: atlas_joined=518 sweep_ball=112 type_poor<=0.35=36 alerts=['a3_af24d37a59', 'a2t_ef03468c01'] may_be_subexponential=[]
+Direction validation present/pass: True
+Seed write-back: status=success tables=seed_registry=12,seed_cloud=567,cross_study_profiles=530,class_regime_profile_stats=10,prior_candidates_profiles=14,candidate_aim_ranking=112,candidate_direction_proposal=1 modified_sha256=ff0f298b600dd7d52ce0cf4c8e85806d4bdd47b050a391846f59de77b62204fa
+=================================================================
+
+

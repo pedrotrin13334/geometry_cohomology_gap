@@ -1,0 +1,75 @@
+{
+ "generated_at": "2026-12-16T01:06:35.780358+00:00",
+ "source": "output/osin_extrapolation_results.json",
+ "raw_selected": 40,
+ "filtered_kept": 8,
+ "filtered_names": [
+  "osin_01_4e11231e",
+  "osin_02_7b2ade7a",
+  "osin_03_6ccf71fc",
+  "osin_04_49a8115a",
+  "osin_05_7ecf8567",
+  "osin_06_658d1b44",
+  "osin_07_6819746a",
+  "osin_08_6fa2d888"
+ ],
+ "logs": [
+  {
+   "cmd": [
+    "/home/pedro/anaconda3/bin/python3",
+    "scripts/seed_ingest.py",
+    "/home/pedro/Documents/code/geometry_cohomology_gap/data/osin_seed_batch.json"
+   ],
+   "exit": 0,
+   "tail": "seed_ingest: batch=8 total_registry=39; cloud=594 points=93 mixed=15; profiles={'osin_01_4e11231e': [2, 0.8154648767857288], 'osin_02_7b2ade7a': [2, 0.8154648767857288], 'osin_03_6ccf71fc': [2, 0.8154648767857288], 'osin_04_49a8115a': [2, 0.8154648767857287], 'osin_05_7ecf8567': [3, 0.8406064155285842], 'osin_06_658d1b44': [2, 0.8154648767857288], 'osin_07_6819746a': [2, 0.8154648767857288], 'osin_08_6fa2d888': [2, 0.8154648767857288]}; GAP exit=0\n"
+  },
+  {
+   "cmd": [
+    "/home/pedro/anaconda3/bin/python3",
+    "scripts/candidate_study.py"
+   ],
+   "exit": 0,
+   "tail": "candidate_study: rows atlas=518 seeds=39; sweep joined=112; type_poor<=0.35=36; candidate_alerts=2; class_poor_candidates=0\n"
+  },
+  {
+   "cmd": [
+    "/home/pedro/anaconda3/bin/python3",
+    "scripts/writeback_seeds.py"
+   ],
+   "exit": 0,
+   "tail": "writeback_seeds: success tables={'seed_registry': 39, 'seed_cloud': 594, 'cross_study_profiles': 557, 'class_regime_profile_stats': 11, 'prior_candidates_profiles': 14, 'candidate_aim_ranking': 112, 'candidate_direction_proposal': 1} mod_sha=6bf4ac3e59ff3153c97b5db4609b38bc66ec644d8d4f4d9b098924bc09115045 verified_existing=40\n"
+  },
+  {
+   "cmd": [
+    "/home/pedro/anaconda3/bin/python3",
+    "scripts/report_seeds.py"
+   ],
+   "exit": 0,
+   "tail": "============= SEED INGESTION + CROSS-STUDY SUMMARY =============\nSeed registry: 39 seeds from 1 batch(es); new batch profiles: {'osin_01_4e11231e': [2, 0.8154648767857288], 'osin_02_7b2ade7a': [2, 0.8154648767857288], 'osin_03_6ccf71fc': [2, 0.8154648767857288], 'osin_04_49a8115a': [2, 0.8154648767857287], 'osin_05_7ecf8567': [3, 0.8406064155285842], 'osin_06_658d1b44': [2, 0.8154648767857288], 'osin_07_6819746a': [2, 0.8154648767857288], 'osin_08_6fa2d888': [2, 0.8154648767857288]}\nSeed cloud: rows=594 distinct=93 mixed=15 cohorts={'atlas': 514, 'direction_group': 2, 'ingested_seed': 39, 'pilot': 39}\nSeed regimes: atlas={'class_rich': 486, 'finite': 32} seeds={'class_rich': 27, 'finite': 6, 'insufficient': 6}\nCross-study: atlas_joined=518 sweep_ball=112 type_poor<=0.35=36 alerts=['a3_af24d37a59', 'a2t_ef03468c01'] may_be_subexponential=[]\nDirection validation present/pass: True\nSeed write-back: status=success tables=seed_registry=39,seed_cloud=594,cross_study_profiles=557,class_regime_profile_stats=11,prior_candidates_profiles=14,candidate_aim_ranking=112,candidate_direction_proposal=1 modified_sha256=6bf4ac3e59ff3153c97b5db4609b38bc66ec644d8d4f4d9b098924bc09115045\n=================================================================\n"
+  }
+ ],
+ "writeback": {
+  "timestamp": "2026-12-16T01:06:33.132603+00:00",
+  "status": "success",
+  "target": "results/atlas/atlas.sqlite",
+  "backup_path": "atlas_backup/atlas.sqlite",
+  "original_sha256": "192184bfd5b441471403fcb146000a24d70f02172de335b726a037b06bb18555",
+  "pre_write_sha256": "533a5bd57865cc6cabda3c5a5f953ccb333874ad8f047a63ffac8aa3b983529b",
+  "modified_sha256": "6bf4ac3e59ff3153c97b5db4609b38bc66ec644d8d4f4d9b098924bc09115045",
+  "tables_added": {
+   "seed_registry": 39,
+   "seed_cloud": 594,
+   "cross_study_profiles": 557,
+   "class_regime_profile_stats": 11,
+   "prior_candidates_profiles": 14,
+   "candidate_aim_ranking": 112,
+   "candidate_direction_proposal": 1
+  },
+  "existing_tables_verified_unchanged": 40,
+  "meta_intact": true,
+  "framework_notes_intact": true,
+  "meta_status": "meta key framework_notes_four_axis_v3 already present; left unchanged",
+  "framework_notes_status": "row already present; left unchanged",
+  "script_version": "seed-ingestion-v3.0-four-axis"
+ }
+}

@@ -1,0 +1,444 @@
+{
+ "schema": [
+  "group_id",
+  "reason",
+  "handling"
+ ],
+ "records": [
+  {
+   "group_id": 417,
+   "reason": "tw_2_1: iterated wreath-product tower recipe G_1=TransitiveGroup(2,1), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 418,
+   "reason": "tw_3_1: iterated wreath-product tower recipe G_1=TransitiveGroup(3,1), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 419,
+   "reason": "tw_3_2: iterated wreath-product tower recipe G_1=TransitiveGroup(3,2), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 420,
+   "reason": "tw_4_1: iterated wreath-product tower recipe G_1=TransitiveGroup(4,1), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 421,
+   "reason": "tw_4_2: iterated wreath-product tower recipe G_1=TransitiveGroup(4,2), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 422,
+   "reason": "tw_4_3: iterated wreath-product tower recipe G_1=TransitiveGroup(4,3), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 423,
+   "reason": "tw_4_4: iterated wreath-product tower recipe G_1=TransitiveGroup(4,4), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 424,
+   "reason": "tw_4_5: iterated wreath-product tower recipe G_1=TransitiveGroup(4,5), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 425,
+   "reason": "tw_5_1: iterated wreath-product tower recipe G_1=TransitiveGroup(5,1), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 426,
+   "reason": "tw_5_2: iterated wreath-product tower recipe G_1=TransitiveGroup(5,2), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 427,
+   "reason": "tw_5_3: iterated wreath-product tower recipe G_1=TransitiveGroup(5,3), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 428,
+   "reason": "tw_5_4: iterated wreath-product tower recipe G_1=TransitiveGroup(5,4), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 429,
+   "reason": "tw_5_5: iterated wreath-product tower recipe G_1=TransitiveGroup(5,5), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 430,
+   "reason": "tw_6_1: iterated wreath-product tower recipe G_1=TransitiveGroup(6,1), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 431,
+   "reason": "tw_6_2: iterated wreath-product tower recipe G_1=TransitiveGroup(6,2), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 432,
+   "reason": "tw_6_3: iterated wreath-product tower recipe G_1=TransitiveGroup(6,3), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 433,
+   "reason": "tw_6_4: iterated wreath-product tower recipe G_1=TransitiveGroup(6,4), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 434,
+   "reason": "tw_6_5: iterated wreath-product tower recipe G_1=TransitiveGroup(6,5), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 435,
+   "reason": "tw_6_6: iterated wreath-product tower recipe G_1=TransitiveGroup(6,6), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 436,
+   "reason": "tw_6_7: iterated wreath-product tower recipe G_1=TransitiveGroup(6,7), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 437,
+   "reason": "tw_6_8: iterated wreath-product tower recipe G_1=TransitiveGroup(6,8), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 438,
+   "reason": "tw_6_9: iterated wreath-product tower recipe G_1=TransitiveGroup(6,9), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 439,
+   "reason": "tw_6_10: iterated wreath-product tower recipe G_1=TransitiveGroup(6,10), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 440,
+   "reason": "tw_6_11: iterated wreath-product tower recipe G_1=TransitiveGroup(6,11), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 441,
+   "reason": "tw_6_12: iterated wreath-product tower recipe G_1=TransitiveGroup(6,12), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 442,
+   "reason": "tw_6_13: iterated wreath-product tower recipe G_1=TransitiveGroup(6,13), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 443,
+   "reason": "tw_6_14: iterated wreath-product tower recipe G_1=TransitiveGroup(6,14), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 444,
+   "reason": "tw_6_15: iterated wreath-product tower recipe G_1=TransitiveGroup(6,15), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 445,
+   "reason": "tw_6_16: iterated wreath-product tower recipe G_1=TransitiveGroup(6,16), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 446,
+   "reason": "tw_7_1: iterated wreath-product tower recipe G_1=TransitiveGroup(7,1), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 447,
+   "reason": "tw_7_2: iterated wreath-product tower recipe G_1=TransitiveGroup(7,2), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 448,
+   "reason": "tw_7_3: iterated wreath-product tower recipe G_1=TransitiveGroup(7,3), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 449,
+   "reason": "tw_7_4: iterated wreath-product tower recipe G_1=TransitiveGroup(7,4), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 450,
+   "reason": "tw_7_5: iterated wreath-product tower recipe G_1=TransitiveGroup(7,5), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 451,
+   "reason": "tw_7_6: iterated wreath-product tower recipe G_1=TransitiveGroup(7,6), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 452,
+   "reason": "tw_7_7: iterated wreath-product tower recipe G_1=TransitiveGroup(7,7), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 453,
+   "reason": "tw_8_1: iterated wreath-product tower recipe G_1=TransitiveGroup(8,1), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 454,
+   "reason": "tw_8_2: iterated wreath-product tower recipe G_1=TransitiveGroup(8,2), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 455,
+   "reason": "tw_8_3: iterated wreath-product tower recipe G_1=TransitiveGroup(8,3), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 456,
+   "reason": "tw_8_4: iterated wreath-product tower recipe G_1=TransitiveGroup(8,4), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 457,
+   "reason": "tw_8_5: iterated wreath-product tower recipe G_1=TransitiveGroup(8,5), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 458,
+   "reason": "tw_8_6: iterated wreath-product tower recipe G_1=TransitiveGroup(8,6), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 459,
+   "reason": "tw_8_7: iterated wreath-product tower recipe G_1=TransitiveGroup(8,7), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 460,
+   "reason": "tw_8_8: iterated wreath-product tower recipe G_1=TransitiveGroup(8,8), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 461,
+   "reason": "tw_8_9: iterated wreath-product tower recipe G_1=TransitiveGroup(8,9), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 462,
+   "reason": "tw_8_10: iterated wreath-product tower recipe G_1=TransitiveGroup(8,10), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 463,
+   "reason": "tw_8_11: iterated wreath-product tower recipe G_1=TransitiveGroup(8,11), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 464,
+   "reason": "tw_8_12: iterated wreath-product tower recipe G_1=TransitiveGroup(8,12), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 465,
+   "reason": "tw_8_13: iterated wreath-product tower recipe G_1=TransitiveGroup(8,13), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 466,
+   "reason": "tw_8_14: iterated wreath-product tower recipe G_1=TransitiveGroup(8,14), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 467,
+   "reason": "tw_8_15: iterated wreath-product tower recipe G_1=TransitiveGroup(8,15), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 468,
+   "reason": "tw_8_16: iterated wreath-product tower recipe G_1=TransitiveGroup(8,16), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 469,
+   "reason": "tw_8_17: iterated wreath-product tower recipe G_1=TransitiveGroup(8,17), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 470,
+   "reason": "tw_8_18: iterated wreath-product tower recipe G_1=TransitiveGroup(8,18), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 471,
+   "reason": "tw_8_19: iterated wreath-product tower recipe G_1=TransitiveGroup(8,19), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 472,
+   "reason": "tw_8_20: iterated wreath-product tower recipe G_1=TransitiveGroup(8,20), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 473,
+   "reason": "tw_8_21: iterated wreath-product tower recipe G_1=TransitiveGroup(8,21), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 474,
+   "reason": "tw_8_22: iterated wreath-product tower recipe G_1=TransitiveGroup(8,22), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 475,
+   "reason": "tw_8_23: iterated wreath-product tower recipe G_1=TransitiveGroup(8,23), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 476,
+   "reason": "tw_8_24: iterated wreath-product tower recipe G_1=TransitiveGroup(8,24), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 477,
+   "reason": "tw_8_25: iterated wreath-product tower recipe G_1=TransitiveGroup(8,25), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 478,
+   "reason": "tw_8_26: iterated wreath-product tower recipe G_1=TransitiveGroup(8,26), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 479,
+   "reason": "tw_8_27: iterated wreath-product tower recipe G_1=TransitiveGroup(8,27), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 480,
+   "reason": "tw_8_28: iterated wreath-product tower recipe G_1=TransitiveGroup(8,28), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 481,
+   "reason": "tw_8_29: iterated wreath-product tower recipe G_1=TransitiveGroup(8,29), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 482,
+   "reason": "tw_8_30: iterated wreath-product tower recipe G_1=TransitiveGroup(8,30), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 483,
+   "reason": "tw_8_31: iterated wreath-product tower recipe G_1=TransitiveGroup(8,31), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 484,
+   "reason": "tw_8_32: iterated wreath-product tower recipe G_1=TransitiveGroup(8,32), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 485,
+   "reason": "tw_8_33: iterated wreath-product tower recipe G_1=TransitiveGroup(8,33), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 486,
+   "reason": "tw_8_34: iterated wreath-product tower recipe G_1=TransitiveGroup(8,34), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 487,
+   "reason": "tw_8_35: iterated wreath-product tower recipe G_1=TransitiveGroup(8,35), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 488,
+   "reason": "tw_8_36: iterated wreath-product tower recipe G_1=TransitiveGroup(8,36), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 489,
+   "reason": "tw_8_37: iterated wreath-product tower recipe G_1=TransitiveGroup(8,37), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 490,
+   "reason": "tw_8_38: iterated wreath-product tower recipe G_1=TransitiveGroup(8,38), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 491,
+   "reason": "tw_8_39: iterated wreath-product tower recipe G_1=TransitiveGroup(8,39), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 492,
+   "reason": "tw_8_40: iterated wreath-product tower recipe G_1=TransitiveGroup(8,40), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 493,
+   "reason": "tw_8_41: iterated wreath-product tower recipe G_1=TransitiveGroup(8,41), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 494,
+   "reason": "tw_8_42: iterated wreath-product tower recipe G_1=TransitiveGroup(8,42), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 495,
+   "reason": "tw_8_43: iterated wreath-product tower recipe G_1=TransitiveGroup(8,43), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 496,
+   "reason": "tw_8_44: iterated wreath-product tower recipe G_1=TransitiveGroup(8,44), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 497,
+   "reason": "tw_8_45: iterated wreath-product tower recipe G_1=TransitiveGroup(8,45), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 498,
+   "reason": "tw_8_46: iterated wreath-product tower recipe G_1=TransitiveGroup(8,46), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 499,
+   "reason": "tw_8_47: iterated wreath-product tower recipe G_1=TransitiveGroup(8,47), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 500,
+   "reason": "tw_8_48: iterated wreath-product tower recipe G_1=TransitiveGroup(8,48), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 501,
+   "reason": "tw_8_49: iterated wreath-product tower recipe G_1=TransitiveGroup(8,49), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 502,
+   "reason": "tw_8_50: iterated wreath-product tower recipe G_1=TransitiveGroup(8,50), G_n=A wr G_{n-1} from classpoor_towers.py; no finite-state wreath recursion (S,Phi) is stored or implied as an automaton-group datum",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  },
+  {
+   "group_id": 605,
+   "reason": "alt_A7A6A5: presentation-only alternating wreath-tower record (params A7wrA6wrA5; level 3 BALLONLY order only); no finite-state wreath recursion (S,Phi) stored in the atlas",
+   "handling": "flagged non-automaton; excluded from 2-axis cloud; retained in profiles_3axis with null k1/k2 and k3_level=unknown"
+  }
+ ]
+}

@@ -1,0 +1,542 @@
+{
+ "script_version": "complexity-profile-framework-v2.0",
+ "cloud_rows": 514,
+ "automaton_records": 518,
+ "non_automaton_records": 87,
+ "excluded_automaton_rows": [
+  {
+   "group_id": 376,
+   "name": "a3_1255ef6a97"
+  },
+  {
+   "group_id": 516,
+   "name": "a2t_1255ef6a97"
+  },
+  {
+   "group_id": 541,
+   "name": "a4b_3ffe1e8301"
+  },
+  {
+   "group_id": 578,
+   "name": "a3t_c1a94be37d"
+  }
+ ],
+ "distinct_profile_points": 49,
+ "fibers_total": 49,
+ "mixed_fiber_count": 9,
+ "mixed_fibers": [
+  {
+   "profile_k1": 2,
+   "profile_k2": 0.815465,
+   "fiber_size": 8,
+   "structural_labels": [
+    "finite-other",
+    "other",
+    "self-similar-branch",
+    "solvable"
+   ],
+   "group_ids": [
+    9,
+    508,
+    510,
+    517,
+    519,
+    525,
+    531,
+    577
+   ]
+  },
+  {
+   "profile_k1": 2,
+   "profile_k2": 1.0,
+   "fiber_size": 35,
+   "structural_labels": [
+    "finite-other",
+    "self-similar-nonbranch",
+    "solvable"
+   ],
+   "group_ids": [
+    2,
+    6,
+    12,
+    13,
+    14,
+    15,
+    19,
+    23,
+    24,
+    37,
+    50,
+    51,
+    91,
+    131,
+    132,
+    253,
+    374,
+    380,
+    381,
+    382,
+    390,
+    396,
+    511,
+    512,
+    513,
+    518,
+    523,
+    530,
+    544,
+    545,
+    548,
+    549,
+    554,
+    572,
+    581
+   ]
+  },
+  {
+   "profile_k1": 3,
+   "profile_k2": 0.815465,
+   "fiber_size": 3,
+   "structural_labels": [
+    "other",
+    "self-similar-branch"
+   ],
+   "group_ids": [
+    8,
+    563,
+    576
+   ]
+  },
+  {
+   "profile_k1": 3,
+   "profile_k2": 0.840606,
+   "fiber_size": 2,
+   "structural_labels": [
+    "other",
+    "solvable"
+   ],
+   "group_ids": [
+    592,
+    602
+   ]
+  },
+  {
+   "profile_k1": 3,
+   "profile_k2": 0.847531,
+   "fiber_size": 2,
+   "structural_labels": [
+    "other",
+    "solvable"
+   ],
+   "group_ids": [
+    579,
+    580
+   ]
+  },
+  {
+   "profile_k1": 3,
+   "profile_k2": 1.0,
+   "fiber_size": 51,
+   "structural_labels": [
+    "finite-other",
+    "other",
+    "solvable"
+   ],
+   "group_ids": [
+    377,
+    378,
+    379,
+    383,
+    384,
+    385,
+    386,
+    387,
+    388,
+    389,
+    391,
+    392,
+    393,
+    394,
+    395,
+    397,
+    398,
+    399,
+    400,
+    401,
+    402,
+    403,
+    404,
+    405,
+    406,
+    407,
+    408,
+    409,
+    410,
+    411,
+    412,
+    413,
+    414,
+    415,
+    416,
+    539,
+    540,
+    542,
+    543,
+    546,
+    551,
+    553,
+    556,
+    557,
+    568,
+    570,
+    583,
+    585,
+    589,
+    591,
+    597
+   ]
+  },
+  {
+   "profile_k1": 4,
+   "profile_k2": 1.0,
+   "fiber_size": 29,
+   "structural_labels": [
+    "other",
+    "self-similar-branch",
+    "solvable"
+   ],
+   "group_ids": [
+    1,
+    3,
+    16,
+    17,
+    18,
+    20,
+    21,
+    22,
+    29,
+    31,
+    35,
+    39,
+    43,
+    45,
+    61,
+    71,
+    81,
+    101,
+    111,
+    121,
+    537,
+    547,
+    550,
+    552,
+    555,
+    558,
+    559,
+    560,
+    561
+   ]
+  },
+  {
+   "profile_k1": 8,
+   "profile_k2": 1.0,
+   "fiber_size": 22,
+   "structural_labels": [
+    "other",
+    "solvable"
+   ],
+   "group_ids": [
+    4,
+    5,
+    10,
+    11,
+    25,
+    26,
+    27,
+    28,
+    30,
+    32,
+    33,
+    34,
+    36,
+    38,
+    40,
+    41,
+    42,
+    44,
+    46,
+    47,
+    48,
+    49
+   ]
+  },
+  {
+   "profile_k1": 12,
+   "profile_k2": 1.0,
+   "fiber_size": 90,
+   "structural_labels": [
+    "other",
+    "solvable"
+   ],
+   "group_ids": [
+    133,
+    134,
+    135,
+    136,
+    138,
+    140,
+    141,
+    142,
+    144,
+    145,
+    150,
+    152,
+    156,
+    158,
+    159,
+    160,
+    162,
+    163,
+    168,
+    169,
+    171,
+    172,
+    186,
+    188,
+    192,
+    194,
+    204,
+    206,
+    210,
+    212,
+    213,
+    214,
+    216,
+    217,
+    222,
+    223,
+    225,
+    226,
+    240,
+    241,
+    243,
+    244,
+    249,
+    250,
+    252,
+    254,
+    256,
+    257,
+    262,
+    263,
+    265,
+    266,
+    280,
+    281,
+    283,
+    284,
+    289,
+    290,
+    292,
+    293,
+    294,
+    296,
+    300,
+    302,
+    312,
+    314,
+    318,
+    320,
+    334,
+    335,
+    337,
+    338,
+    343,
+    344,
+    346,
+    347,
+    348,
+    350,
+    354,
+    356,
+    361,
+    362,
+    364,
+    365,
+    366,
+    368,
+    370,
+    371,
+    372,
+    373
+   ]
+  }
+ ],
+ "region_boxes": [
+  {
+   "label": "solvable",
+   "min_k1": 2.0,
+   "max_k1": 12.0,
+   "min_k2": 0.8154648767857288,
+   "max_k2": 1.0,
+   "centroid_k1": 3.4523809523809526,
+   "centroid_k2": 0.987221478612985,
+   "count": 84
+  },
+  {
+   "label": "self-similar-branch",
+   "min_k1": 2.0,
+   "max_k1": 4.0,
+   "min_k2": 0.8154648767857287,
+   "max_k2": 1.0,
+   "centroid_k1": 3.6,
+   "centroid_k2": 0.9501511123719304,
+   "count": 10
+  },
+  {
+   "label": "self-similar-nonbranch",
+   "min_k1": 2.0,
+   "max_k1": 2.0,
+   "min_k2": 1.0,
+   "max_k2": 1.0,
+   "centroid_k1": 2.0,
+   "centroid_k2": 1.0,
+   "count": 1
+  },
+  {
+   "label": "finite-other",
+   "min_k1": 1.0,
+   "max_k1": 3.0,
+   "min_k2": 0.8154648767857288,
+   "max_k2": 1.0,
+   "centroid_k1": 2.0714285714285716,
+   "centroid_k2": 0.9343380091629331,
+   "count": 28
+  },
+  {
+   "label": "other",
+   "min_k1": 2.0,
+   "max_k1": 16.0,
+   "min_k2": 0.8154648767857287,
+   "max_k2": 1.0,
+   "centroid_k1": 9.649616368286445,
+   "centroid_k2": 0.9881467351809405,
+   "count": 391
+  }
+ ],
+ "absent_labels": [
+  "simple"
+ ],
+ "region_separation_min_distance": 0.0,
+ "region_separation_overlaps": [
+  {
+   "label_a": "solvable",
+   "label_b": "self-similar-branch"
+  },
+  {
+   "label_a": "solvable",
+   "label_b": "self-similar-nonbranch"
+  },
+  {
+   "label_a": "solvable",
+   "label_b": "finite-other"
+  },
+  {
+   "label_a": "solvable",
+   "label_b": "other"
+  },
+  {
+   "label_a": "self-similar-branch",
+   "label_b": "self-similar-nonbranch"
+  },
+  {
+   "label_a": "self-similar-branch",
+   "label_b": "finite-other"
+  },
+  {
+   "label_a": "self-similar-branch",
+   "label_b": "other"
+  },
+  {
+   "label_a": "self-similar-nonbranch",
+   "label_b": "finite-other"
+  },
+  {
+   "label_a": "self-similar-nonbranch",
+   "label_b": "other"
+  },
+  {
+   "label_a": "finite-other",
+   "label_b": "other"
+  }
+ ],
+ "projection_residuals": {
+  "n": 514,
+  "median": 0.0,
+  "mean": 0.0002832051644468396,
+  "min": 0.0,
+  "p95": 0.0,
+  "p99": 0.01142199540654032,
+  "max": 0.017794165494368408,
+  "zero_fraction": 0.953307392996109,
+  "w1": 0.0625,
+  "w2": 1.0,
+  "max_k1": 16
+ },
+ "projection_sensitivity": [
+  {
+   "variant": "v2_primary_raw_w1_1max",
+   "x": "k1_v2",
+   "y": "k2_v2_theta05",
+   "w1": 0.0625,
+   "w2": 1.0,
+   "n": 514,
+   "median": 0.0,
+   "mean": 0.0002832051644468396,
+   "p95": 0.0,
+   "max": 0.017794165494368408,
+   "zero_fraction": 0.953307392996109
+  },
+  {
+   "variant": "v2_unit_weights",
+   "x": "k1_v2",
+   "y": "k2_v2_theta05",
+   "w1": 1.0,
+   "w2": 1.0,
+   "n": 514,
+   "median": 0.0,
+   "mean": 0.0002832051644468396,
+   "p95": 0.0,
+   "max": 0.017794165494368408,
+   "zero_fraction": 0.953307392996109
+  },
+  {
+   "variant": "v2_k2_only",
+   "x": "k1_v2",
+   "y": "k2_v2_theta05",
+   "w1": 0.0,
+   "w2": 1.0,
+   "n": 514,
+   "median": 0.0,
+   "mean": 6.0547107599977425e-05,
+   "p95": 0.0,
+   "max": 0.007952880614986224,
+   "zero_fraction": 0.9747081712062257
+  },
+  {
+   "variant": "v2_k1_norm_unit",
+   "x": "k1_norm_v2",
+   "y": "k2_v2_theta05",
+   "w1": 1.0,
+   "w2": 1.0,
+   "n": 514,
+   "median": 0.0,
+   "mean": 0.002792975664527979,
+   "p95": 0.012733479499763637,
+   "max": 0.26666666666666683,
+   "zero_fraction": 0.9260700389105059
+  }
+ ],
+ "k2_theta_nondegenerate_rows": 61,
+ "fiber_precision_decimals": 6
+}

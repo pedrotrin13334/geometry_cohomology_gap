@@ -1,0 +1,9 @@
+{
+ "timestamp": "2026-12-16T00:48:05.172947+00:00",
+ "status": "success",
+ "pre_write_sha256": "f8163de8808d533f36843b0f61c8facb261bcaa40b07a5281d7e962d9944da6f",
+ "modified_sha256": "3a39c86334a29537f19e05878b51b5c4e876042468172d0e91cf808e3e2b9b3d",
+ "original_sha256": "192184bfd5b441471403fcb146000a24d70f02172de335b726a037b06bb18555",
+ "table_rows": 79,
+ "script_version": "q-distortion-candidates-v1.0"
+}

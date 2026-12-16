@@ -1,0 +1,597 @@
+{
+ "description": "Four-axis v3 post-run filtered seed batch completed 2026-12-16T01:06:30.111976+00:00; raw=data/osin_seed_batch_raw.json input=40 kept=8; filter report: data/post_run_filter_report.json. Raw selected Osin-extrapolation seeds; source=output/osin_extrapolation_results.json; 40 records.",
+ "post_run_filter": {
+  "report": "data/post_run_filter_report.json",
+  "input_seeds": 40,
+  "kept_seeds": 8,
+  "caveat": "Invariant-based novelty filter (canonical reduced automaton + level order/class profile + k1_v2); not a general abstract group-isomorphism decision procedure for infinite groups."
+ },
+ "seeds": [
+  {
+   "seed_id": "OSIN_01",
+   "name": "osin_01_4e11231e",
+   "family": "osin_extrapolation_ab556bc5c08b",
+   "kind": "mealy",
+   "degree": 4,
+   "states": 3,
+   "alphabet": 4,
+   "transitions": [
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     2,
+     1,
+     3,
+     3
+    ],
+    [
+     1,
+     2,
+     2,
+     3
+    ]
+   ],
+   "outputs": [
+    "()",
+    "(1,2,3)",
+    "(1,2,3)"
+   ],
+   "horizon": 3,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "Osin-layer extrapolation best candidate; hash=4e11231eff4b6020c132b5cba3bb73a3cf95343b; parent=ab556bc5c08b; target_flags={\"stage1_exponential_word_growth\": true, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true, \"target_distance\": 0.4602248840022956, \"osin_search_score\": -0.033870027411478765}; four_axis_features={\"k1_v2\": 2, \"comp_rate\": 1.5, \"alpha_class\": 0.42857142857142855, \"alpha_trend\": -0.5, \"class_rate\": 1.6479184330021646}; stage4_exact={\"status\": \"OK\", \"level\": 2, \"order\": 27, \"final\": {\"R\": 4, \"ball\": 27, \"exact_classes\": 11, \"h_exact\": 0.5994738181995927}}; post_run_filter=kept; raw_name=osin_01_4e11231e; reduced_states=3; nontrivial_states=2; filter=canonical-mealy+level-profile-invariants; post_run_filter_report=data/post_run_filter_report.json",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 3,
+    "ball_R": 8,
+    "ball": 5833,
+    "types": 14,
+    "max_fiber": 3906,
+    "mean_fiber": 448.61538461538464,
+    "beta": 1.0839108408442046,
+    "gamma_max": 1.033783638929578,
+    "gamma_mean": 0.7632707395283697,
+    "margin": 0.05012720191462661,
+    "h_type": 0.3298821662019073,
+    "ball_last_ratio": 1.6951467596628886,
+    "ball_capped": false,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_osin_extrapolation": true,
+    "target_flags": {
+     "stage1_exponential_word_growth": true,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true,
+     "target_distance": 0.4602248840022956,
+     "osin_search_score": -0.033870027411478765
+    },
+    "stage4_exact": {
+     "status": "OK",
+     "level": 2,
+     "order": 27,
+     "classes_total": 11,
+     "ball_cap": 12000,
+     "rows": [
+      {
+       "R": 1,
+       "ball": 5,
+       "exact_classes": 5,
+       "h_exact": 1.6094379124341003
+      },
+      {
+       "R": 2,
+       "ball": 17,
+       "exact_classes": 9,
+       "h_exact": 1.0986122886681098
+      },
+      {
+       "R": 3,
+       "ball": 27,
+       "exact_classes": 11,
+       "h_exact": 0.7992984242661235
+      },
+      {
+       "R": 4,
+       "ball": 27,
+       "exact_classes": 11,
+       "h_exact": 0.5994738181995927
+      }
+     ],
+     "final": {
+      "R": 4,
+      "ball": 27,
+      "exact_classes": 11,
+      "h_exact": 0.5994738181995927
+     },
+     "stage4_exact_class_poor": false,
+     "stage4_reject_class_rich": true
+    },
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "OSIN_02",
+   "name": "osin_02_7b2ade7a",
+   "family": "osin_extrapolation_ab556bc5c08b",
+   "kind": "mealy",
+   "degree": 3,
+   "states": 3,
+   "alphabet": 3,
+   "transitions": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     2,
+     1,
+     3
+    ],
+    [
+     1,
+     3,
+     2
+    ]
+   ],
+   "outputs": [
+    "()",
+    "(1,2,3)",
+    "(1,2,3)"
+   ],
+   "horizon": 3,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "Osin-layer extrapolation best candidate; hash=7b2ade7afe09780a303700349b25f1342476a7cd; parent=ab556bc5c08b; target_flags={\"stage1_exponential_word_growth\": true, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true, \"target_distance\": 0.5145709286256751, \"osin_search_score\": 0.04311741983101991}; four_axis_features={\"k1_v2\": 2, \"comp_rate\": 1.292481250360578, \"alpha_class\": 0.536028771849275, \"alpha_trend\": -0.38664269012560415, \"class_rate\": 1.4722194895832201}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}; post_run_filter=kept; raw_name=osin_02_7b2ade7a; reduced_states=3; nontrivial_states=2; filter=canonical-mealy+level-profile-invariants; post_run_filter_report=data/post_run_filter_report.json",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 4,
+    "ball_R": 8,
+    "ball": 8907,
+    "types": 11,
+    "max_fiber": 5928,
+    "mean_fiber": 890.6,
+    "beta": 1.1368240954289837,
+    "gamma_max": 1.0859302708719905,
+    "gamma_mean": 0.8489869241109502,
+    "margin": 0.050893824556993206,
+    "h_type": 0.29973690909979633,
+    "ball_last_ratio": 2.7213565536205317,
+    "ball_capped": false,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_osin_extrapolation": true,
+    "target_flags": {
+     "stage1_exponential_word_growth": true,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true,
+     "target_distance": 0.5145709286256751,
+     "osin_search_score": 0.04311741983101991
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "OSIN_03",
+   "name": "osin_03_6ccf71fc",
+   "family": "osin_extrapolation_daa76b40037d",
+   "kind": "mealy",
+   "degree": 3,
+   "states": 3,
+   "alphabet": 3,
+   "transitions": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     3,
+     2,
+     3
+    ],
+    [
+     1,
+     1,
+     1
+    ]
+   ],
+   "outputs": [
+    "()",
+    "(1,2,3)",
+    "(1,2,3)"
+   ],
+   "horizon": 3,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "Osin-layer extrapolation best candidate; hash=6ccf71fc7fb5a78baffe48d1d6e2283e71768c35; parent=daa76b40037d; target_flags={\"stage1_exponential_word_growth\": true, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true, \"target_distance\": 0.6705238148594101, \"osin_search_score\": 0.19822520977612412}; four_axis_features={\"k1_v2\": 2, \"comp_rate\": 1.0, \"alpha_class\": 0.5263006410541886, \"alpha_trend\": -0.3552745192093586, \"class_rate\": 0.8673005276940532}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}; post_run_filter=kept; raw_name=osin_03_6ccf71fc; reduced_states=3; nontrivial_states=2; filter=canonical-mealy+level-profile-invariants; post_run_filter_report=data/post_run_filter_report.json",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 4,
+    "ball_R": 8,
+    "ball": 2923,
+    "types": 9,
+    "max_fiber": 1934,
+    "mean_fiber": 365.25,
+    "beta": 0.9975457206389058,
+    "gamma_max": 0.945918209501655,
+    "gamma_mean": 0.7375727563288511,
+    "margin": 0.05162751113725084,
+    "h_type": 0.27465307216702745,
+    "ball_last_ratio": 1.9657027572293209,
+    "ball_capped": false,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_osin_extrapolation": true,
+    "target_flags": {
+     "stage1_exponential_word_growth": true,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true,
+     "target_distance": 0.6705238148594101,
+     "osin_search_score": 0.19822520977612412
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "OSIN_04",
+   "name": "osin_04_49a8115a",
+   "family": "osin_extrapolation_ab556bc5c08b",
+   "kind": "mealy",
+   "degree": 3,
+   "states": 5,
+   "alphabet": 3,
+   "transitions": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     4,
+     3,
+     2
+    ],
+    [
+     1,
+     3,
+     3
+    ],
+    [
+     1,
+     3,
+     3
+    ],
+    [
+     1,
+     3,
+     3
+    ]
+   ],
+   "outputs": [
+    "()",
+    "(1,2,3)",
+    "(1,2,3)",
+    "(1,2,3)",
+    "(1,2,3)"
+   ],
+   "horizon": 3,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "Osin-layer extrapolation best candidate; hash=49a8115a0959ef33eb01137939d3012257c28cde; parent=ab556bc5c08b; target_flags={\"stage1_exponential_word_growth\": true, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true, \"target_distance\": 1.5926655922729096, \"osin_search_score\": 1.2103530022979956}; four_axis_features={\"k1_v2\": 2, \"comp_rate\": 2.0, \"alpha_class\": 0.5263006410541886, \"alpha_trend\": -0.3552745192093586, \"class_rate\": 1.7346010553881064}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}; post_run_filter=kept; raw_name=osin_08_49a8115a; reduced_states=3; nontrivial_states=2; filter=canonical-mealy+level-profile-invariants; post_run_filter_report=data/post_run_filter_report.json",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 3,
+    "ball_R": 8,
+    "ball": 7879,
+    "types": 21,
+    "max_fiber": 3500,
+    "mean_fiber": 393.9,
+    "beta": 1.121494533905711,
+    "gamma_max": 1.020064780934688,
+    "gamma_mean": 0.7470121337471075,
+    "margin": 0.10142975297102286,
+    "h_type": 0.3805653047154279,
+    "ball_last_ratio": 2.5148420044685604,
+    "ball_capped": false,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_osin_extrapolation": true,
+    "target_flags": {
+     "stage1_exponential_word_growth": true,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true,
+     "target_distance": 1.5926655922729096,
+     "osin_search_score": 1.2103530022979956
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "OSIN_05",
+   "name": "osin_05_7ecf8567",
+   "family": "osin_extrapolation_5dc7e4fc3c63",
+   "kind": "mealy",
+   "degree": 3,
+   "states": 4,
+   "alphabet": 3,
+   "transitions": [
+    [
+     3,
+     3,
+     2
+    ],
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     4,
+     1,
+     1
+    ],
+    [
+     3,
+     3,
+     2
+    ]
+   ],
+   "outputs": [
+    "(1,2)",
+    "(1,2)",
+    "(2,3)",
+    "(1,2)"
+   ],
+   "horizon": 3,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "Osin-layer extrapolation best candidate; hash=7ecf856771bd64931ce91160adac7e65a7d7c51c; parent=5dc7e4fc3c63; target_flags={\"stage1_exponential_word_growth\": true, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true, \"target_distance\": 1.7525630456879382, \"osin_search_score\": 1.3478764963786243}; four_axis_features={\"k1_v2\": 3, \"comp_rate\": 1.160964047443681, \"alpha_class\": 0.3516985115269494, \"alpha_trend\": -0.2171741984861269, \"class_rate\": 1.5455212266791576}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}; post_run_filter=kept; raw_name=osin_11_7ecf8567; reduced_states=3; nontrivial_states=3; filter=canonical-mealy+level-profile-invariants; post_run_filter_report=data/post_run_filter_report.json",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 3,
+    "ball_R": 8,
+    "ball": 501,
+    "types": 10,
+    "max_fiber": 202,
+    "mean_fiber": 55.55555555555556,
+    "beta": 0.7770757626356081,
+    "gamma_max": 0.6635334621751506,
+    "gamma_mean": 0.5021729401357465,
+    "margin": 0.11354230046045743,
+    "h_type": 0.28782313662425574,
+    "ball_last_ratio": 1.848708487084871,
+    "ball_capped": false,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_osin_extrapolation": true,
+    "target_flags": {
+     "stage1_exponential_word_growth": true,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true,
+     "target_distance": 1.7525630456879382,
+     "osin_search_score": 1.3478764963786243
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "OSIN_06",
+   "name": "osin_06_658d1b44",
+   "family": "osin_extrapolation_ab556bc5c08b",
+   "kind": "mealy",
+   "degree": 4,
+   "states": 3,
+   "alphabet": 4,
+   "transitions": [
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     2,
+     1,
+     3,
+     3
+    ],
+    [
+     1,
+     2,
+     2,
+     2
+    ]
+   ],
+   "outputs": [
+    "()",
+    "(1,2,3)",
+    "(1,2,3)"
+   ],
+   "horizon": 3,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "Osin-layer extrapolation best candidate; hash=658d1b44b096ea661b9d1f52ee5307f9fb9cb791; parent=ab556bc5c08b; target_flags={\"stage1_exponential_word_growth\": true, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true, \"target_distance\": 0.46443561191323635, \"osin_search_score\": -0.029659299500538028}; four_axis_features={\"k1_v2\": 2, \"comp_rate\": 1.5, \"alpha_class\": 0.42857142857142855, \"alpha_trend\": -0.5, \"class_rate\": 1.6479184330021646}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}; post_run_filter=kept; raw_name=osin_12_658d1b44; reduced_states=3; nontrivial_states=2; filter=canonical-mealy+level-profile-invariants; post_run_filter_report=data/post_run_filter_report.json",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 3,
+    "ball_R": 8,
+    "ball": 5833,
+    "types": 12,
+    "max_fiber": 3906,
+    "mean_fiber": 530.1818181818181,
+    "beta": 1.0839108408442046,
+    "gamma_max": 1.033783638929578,
+    "gamma_mean": 0.7841525001112655,
+    "margin": 0.05012720191462661,
+    "h_type": 0.31061333122350004,
+    "ball_last_ratio": 1.6951467596628886,
+    "ball_capped": false,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_osin_extrapolation": true,
+    "target_flags": {
+     "stage1_exponential_word_growth": true,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true,
+     "target_distance": 0.46443561191323635,
+     "osin_search_score": -0.029659299500538028
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "OSIN_07",
+   "name": "osin_07_6819746a",
+   "family": "osin_extrapolation_ab556bc5c08b",
+   "kind": "mealy",
+   "degree": 3,
+   "states": 3,
+   "alphabet": 3,
+   "transitions": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     2,
+     3,
+     2
+    ],
+    [
+     1,
+     1,
+     1
+    ]
+   ],
+   "outputs": [
+    "()",
+    "(1,2,3)",
+    "(1,2,3)"
+   ],
+   "horizon": 3,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "Osin-layer extrapolation best candidate; hash=6819746aab41e4f994a78a348f76b7ecbe3be7d3; parent=ab556bc5c08b; target_flags={\"stage1_exponential_word_growth\": true, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true, \"target_distance\": 0.7737356687561266, \"osin_search_score\": 0.3006630687657098}; four_axis_features={\"k1_v2\": 2, \"comp_rate\": 1.0, \"alpha_class\": 0.5263006410541886, \"alpha_trend\": -0.3552745192093586, \"class_rate\": 0.8673005276940532}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}; post_run_filter=kept; raw_name=osin_13_6819746a; reduced_states=3; nontrivial_states=2; filter=canonical-mealy+level-profile-invariants; post_run_filter_report=data/post_run_filter_report.json",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 4,
+    "ball_R": 8,
+    "ball": 2923,
+    "types": 8,
+    "max_fiber": 1942,
+    "mean_fiber": 417.42857142857144,
+    "beta": 0.9975457206389058,
+    "gamma_max": 0.9464342061064088,
+    "gamma_mean": 0.7542641804069165,
+    "margin": 0.05111151453249696,
+    "h_type": 0.25993019270997947,
+    "ball_last_ratio": 1.9657027572293209,
+    "ball_capped": false,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_osin_extrapolation": true,
+    "target_flags": {
+     "stage1_exponential_word_growth": true,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true,
+     "target_distance": 0.7737356687561266,
+     "osin_search_score": 0.3006630687657098
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "OSIN_08",
+   "name": "osin_08_6fa2d888",
+   "family": "osin_extrapolation_ab556bc5c08b",
+   "kind": "mealy",
+   "degree": 4,
+   "states": 4,
+   "alphabet": 4,
+   "transitions": [
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     4,
+     1,
+     3,
+     3
+    ],
+    [
+     1,
+     2,
+     2,
+     3
+    ],
+    [
+     1,
+     2,
+     2,
+     3
+    ]
+   ],
+   "outputs": [
+    "()",
+    "(1,2,3)",
+    "(1,2,3)",
+    "(1,2,3)"
+   ],
+   "horizon": 3,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "Osin-layer extrapolation best candidate; hash=6fa2d8884d78ac531a5407fdb048c047e36c45c4; parent=ab556bc5c08b; target_flags={\"stage1_exponential_word_growth\": true, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true, \"target_distance\": 0.4714588537358363, \"osin_search_score\": -0.02118532251157912}; four_axis_features={\"k1_v2\": 2, \"comp_rate\": 1.5, \"alpha_class\": 0.42857142857142855, \"alpha_trend\": -0.5, \"class_rate\": 1.6479184330021646}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}; post_run_filter=kept; raw_name=osin_20_6fa2d888; reduced_states=3; nontrivial_states=2; filter=canonical-mealy+level-profile-invariants; post_run_filter_report=data/post_run_filter_report.json",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 3,
+    "ball_R": 8,
+    "ball": 5785,
+    "types": 13,
+    "max_fiber": 3844,
+    "mean_fiber": 482.0,
+    "beta": 1.0828779549534722,
+    "gamma_max": 1.031783596261273,
+    "gamma_mean": 0.772243014256325,
+    "margin": 0.05109435869219925,
+    "h_type": 0.3206186696826921,
+    "ball_last_ratio": 1.6657068816585086,
+    "ball_capped": false,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_osin_extrapolation": true,
+    "target_flags": {
+     "stage1_exponential_word_growth": true,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true,
+     "target_distance": 0.4714588537358363,
+     "osin_search_score": -0.02118532251157912
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  }
+ ]
+}

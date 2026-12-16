@@ -1,0 +1,59 @@
+{
+ "generated_at": "2026-12-16T01:20:01.327858+00:00",
+ "batch_seed_count": 7,
+ "profiles_recomputed": 7,
+ "profile_missing": [],
+ "name_collisions": {
+  "atlas": [],
+  "pilots": [],
+  "directions": []
+ },
+ "seed_cloud_rows": 601,
+ "seed_cloud_distinct_points": 95,
+ "seed_cloud_mixed_fibers": 15,
+ "new_seed_profiles": {
+  "synth_01_76df65d8": [
+   2,
+   0.8154648767857288
+  ],
+  "synth_02_e7b553b6": [
+   4,
+   0.8406064155285842
+  ],
+  "synth_03_7425d622": [
+   4,
+   0.8406064155285842
+  ],
+  "synth_04_20ef5646": [
+   4,
+   0.8406064155285842
+  ],
+  "synth_05_b96d9a33": [
+   5,
+   0.8154648767857287
+  ],
+  "synth_06_5f29ce83": [
+   5,
+   0.8154648767857287
+  ],
+  "synth_07_d83cc363": [
+   5,
+   0.8154648767857287
+  ]
+ },
+ "new_seed_regimes": {
+  "synth_01_76df65d8": "class_rich",
+  "synth_02_e7b553b6": "class_rich",
+  "synth_03_7425d622": "class_rich",
+  "synth_04_20ef5646": "class_rich",
+  "synth_05_b96d9a33": "class_rich",
+  "synth_06_5f29ce83": "class_rich",
+  "synth_07_d83cc363": "class_rich"
+ },
+ "gap_info": {
+  "gap_exit": 0,
+  "gap_timed_out": false,
+  "gap_stderr_tail": " global variable in /home/pedro/.gap/pkg/Polycyclic/gap\\\n/cover/const/aut.gi:93\n        AddInfoCover( Q, P, M, U );\n        ^^^^^^^^^^^^\nSyntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\\\n/cover/const/aut.gi:96\n        LinearActionAutGrp( A, P, M );\n        ^^^^^^^^^^^^^^^^^^\nSyntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\\\n/cover/const/aut.gi:103\n        baseU := EcheloniseMat( baseU );\n                 ^^^^^^^^^^^^^\nSyntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\\\n/cover/const/aut.gi:104\n        PGOrbitStabilizer( A, baseU, baseN, false );\n        ^^^^^^^^^^^^^^^^^\nSyntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\\\n/cover/const/aut.gi:111\n        A := InduceAutGroup( A, Q, P, M, U );\n             ^^^^^^^^^^^^^^\nSyntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\\\n/cover/const/aut.gi:125\n    PGHybridOrbitStabilizer(A,A.glAutos,A.agAutos,Cimg,OnSubs,true);\n    ^^^^^^^^^^^^^^^^^^^^^^^\nSyntax warning: Unbound global variable in /home/pedro/.gap/pkg/FR/gap/helpers\\\n.gi:70\n        command := IO_FindExecutable(prog);\n                   ^^^^^^^^^^^^^^^^^\nSyntax warning: Unbound global variable in /home/pedro/.gap/pkg/FR/gap/helpers\\\n.gi:74\n            command := IO_FindExecutable(a[1]);\n                       ^^^^^^^^^^^^^^^^^\nSyntax warning: Unbound global variable in /home/pedro/.gap/pkg/FR/gap/helpers\\\n.gi:488\n                return ValueGlobal(\"JupyterRenderable\")(rec((\"image/svg+xml\") \\\n:=IO_PipeThrough(\"dot\",[\"-Tsvg\"],S)),rec());\n                                                                              \\\n  ^^^^^^^^^^^^^^\nSyntax warning: Unbound global variable in /home/pedro/.gap/pkg/FR/gap/mealy.g\\\ni:1199\n        return ValueGlobal(\"JupyterRenderable\")(rec((\"image/svg+xml\") :=IO_Pip\\\neThrough(\"dot\",[\"-Tsvg\"],MM2DOT@(M))),rec());\n                                                                        ^^^^^^\\\n^^^^^^^^\n"
+ },
+ "direction_validation_script": "scripts/extrapolate_directions.py rerun after ingestion in run_all.sh"
+}

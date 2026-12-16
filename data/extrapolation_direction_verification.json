@@ -1,0 +1,24 @@
+{
+ "gap_exit": 0,
+ "gap_stderr_tail": "g,OnSubs,true);\n    ^^^^^^^^^^^^^^^^^^^^^^^\nSyntax warning: Unbound global variable in /home/pedro/.gap/pkg/FR/gap/helpers\\\n.gi:70\n        command := IO_FindExecutable(prog);\n                   ^^^^^^^^^^^^^^^^^\nSyntax warning: Unbound global variable in /home/pedro/.gap/pkg/FR/gap/helpers\\\n.gi:74\n            command := IO_FindExecutable(a[1]);\n                       ^^^^^^^^^^^^^^^^^\nSyntax warning: Unbound global variable in /home/pedro/.gap/pkg/FR/gap/helpers\\\n.gi:488\n                return ValueGlobal(\"JupyterRenderable\")(rec((\"image/svg+xml\") \\\n:=IO_PipeThrough(\"dot\",[\"-Tsvg\"],S)),rec());\n                                                                              \\\n  ^^^^^^^^^^^^^^\nSyntax warning: Unbound global variable in /home/pedro/.gap/pkg/FR/gap/mealy.g\\\ni:1199\n        return ValueGlobal(\"JupyterRenderable\")(rec((\"image/svg+xml\") :=IO_Pip\\\neThrough(\"dot\",[\"-Tsvg\"],MM2DOT@(M))),rec());\n                                                                        ^^^^^^\\\n^^^^^^^^\n",
+ "rows": [
+  {
+   "name": "extrap_A15",
+   "size_gap": "653837184000",
+   "size_expected": "653837184000",
+   "mingen_gap": 2,
+   "k1_expected": 2,
+   "order_ok": true,
+   "mingen_ok": true
+  },
+  {
+   "name": "extrap_A12_x_C2^5",
+   "size_gap": "7664025600",
+   "size_expected": "7664025600",
+   "mingen_gap": 5,
+   "k1_expected": 5,
+   "order_ok": true,
+   "mingen_ok": true
+  }
+ ]
+}

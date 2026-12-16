@@ -1,0 +1,30 @@
+{
+ "timestamp": "2026-12-15T16:01:09.076033+00:00",
+ "status": "success",
+ "target": "results/atlas/atlas.sqlite",
+ "backup_path": "atlas_backup/atlas.sqlite",
+ "original_sha256": "192184bfd5b441471403fcb146000a24d70f02172de335b726a037b06bb18555",
+ "pre_write_sha256": "9d566dcca69d0ae34d32c493713370026dc953afa57d1100a33ef5b679cea2ae",
+ "modified_sha256": "156a886260b9d342175a4d850eae9a489ef450a7d15b0deb965107b7ee273fe7",
+ "tables_added": {
+  "complexity_profiles_v2": 605,
+  "profile_fibers_v2": 49,
+  "region_boxes_v2": 5,
+  "region_separation_v2": 10,
+  "projection_residuals_v2": 514,
+  "generative_parameters_v2": 22,
+  "projection_sensitivity_v2": 4,
+  "extrapolation_pilots": 39,
+  "realization_operator_pilot": 23,
+  "region_boxes_extended_v2": 6,
+  "region_separation_extended_v2": 15,
+  "fibers_extended_v2": 88,
+  "pilot_generator_verification": 25
+ },
+ "existing_tables_verified_unchanged": 31,
+ "meta_intact": true,
+ "framework_notes_intact": true,
+ "meta_status": "meta key framework_notes_complexity_profile_v2 already present; left unchanged",
+ "framework_notes_status": "appended new framework_notes row for v2",
+ "script_version": "complexity-profile-framework-v2.0"
+}

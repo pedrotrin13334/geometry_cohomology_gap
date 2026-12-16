@@ -1,0 +1,1691 @@
+{
+ "schema": [
+  "profile_k1",
+  "profile_k2",
+  "fiber_size",
+  "group_ids",
+  "mixed_label_flag"
+ ],
+ "rounding_precision_decimals": 6,
+ "records": [
+  {
+   "profile_k1": 1,
+   "profile_k2": 0.815465,
+   "fiber_size": 2,
+   "group_ids": [
+    506,
+    573
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "finite-other"
+   ],
+   "names": [
+    "a2t_dcae5e31f6",
+    "a3t_b60ceee564"
+   ]
+  },
+  {
+   "profile_k1": 1,
+   "profile_k2": 1.0,
+   "fiber_size": 4,
+   "group_ids": [
+    375,
+    504,
+    538,
+    571
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "finite-other"
+   ],
+   "names": [
+    "a2t_c15a83795b",
+    "a3_c15a83795b",
+    "a3t_48a472f3c0",
+    "a4b_dd72c88e8a"
+   ]
+  },
+  {
+   "profile_k1": 2,
+   "profile_k2": 0.815465,
+   "fiber_size": 8,
+   "group_ids": [
+    9,
+    508,
+    510,
+    517,
+    519,
+    525,
+    531,
+    577
+   ],
+   "mixed_label_flag": true,
+   "structural_labels": [
+    "finite-other",
+    "other",
+    "self-similar-branch",
+    "solvable"
+   ],
+   "names": [
+    "a2t_263f3d79ab",
+    "a2t_702df05bbe",
+    "a2t_78170470ab",
+    "a2t_caaaf76272",
+    "a2t_ef03468c01",
+    "a2t_fcc0fc2e96",
+    "a3t_fe914b315f",
+    "fg"
+   ]
+  },
+  {
+   "profile_k1": 2,
+   "profile_k2": 0.820192,
+   "fiber_size": 1,
+   "group_ids": [
+    524
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "other"
+   ],
+   "names": [
+    "a2t_f06881dafb"
+   ]
+  },
+  {
+   "profile_k1": 2,
+   "profile_k2": 0.820392,
+   "fiber_size": 2,
+   "group_ids": [
+    515,
+    522
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "other"
+   ],
+   "names": [
+    "a2t_13cc9a649c",
+    "a2t_601a16e657"
+   ]
+  },
+  {
+   "profile_k1": 2,
+   "profile_k2": 0.82061,
+   "fiber_size": 1,
+   "group_ids": [
+    509
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "other"
+   ],
+   "names": [
+    "a2t_4a55975f84"
+   ]
+  },
+  {
+   "profile_k1": 2,
+   "profile_k2": 0.822466,
+   "fiber_size": 1,
+   "group_ids": [
+    536
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "other"
+   ],
+   "names": [
+    "a2t_e18bc378b8"
+   ]
+  },
+  {
+   "profile_k1": 2,
+   "profile_k2": 0.825063,
+   "fiber_size": 1,
+   "group_ids": [
+    528
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "other"
+   ],
+   "names": [
+    "a2t_099bd0649e"
+   ]
+  },
+  {
+   "profile_k1": 2,
+   "profile_k2": 0.827554,
+   "fiber_size": 1,
+   "group_ids": [
+    527
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "other"
+   ],
+   "names": [
+    "a2t_d9454a4d19"
+   ]
+  },
+  {
+   "profile_k1": 2,
+   "profile_k2": 0.830722,
+   "fiber_size": 1,
+   "group_ids": [
+    521
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "solvable"
+   ],
+   "names": [
+    "a2t_79bbe62a34"
+   ]
+  },
+  {
+   "profile_k1": 2,
+   "profile_k2": 0.833023,
+   "fiber_size": 1,
+   "group_ids": [
+    529
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "other"
+   ],
+   "names": [
+    "a2t_3d40336329"
+   ]
+  },
+  {
+   "profile_k1": 2,
+   "profile_k2": 0.840606,
+   "fiber_size": 1,
+   "group_ids": [
+    514
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "solvable"
+   ],
+   "names": [
+    "a2t_6265e2c6a7"
+   ]
+  },
+  {
+   "profile_k1": 2,
+   "profile_k2": 0.859719,
+   "fiber_size": 1,
+   "group_ids": [
+    532
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "finite-other"
+   ],
+   "names": [
+    "a2t_9dc6a3e85e"
+   ]
+  },
+  {
+   "profile_k1": 2,
+   "profile_k2": 0.871565,
+   "fiber_size": 2,
+   "group_ids": [
+    505,
+    507
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "other"
+   ],
+   "names": [
+    "a2t_04519ae175",
+    "a2t_c4e0162e73"
+   ]
+  },
+  {
+   "profile_k1": 2,
+   "profile_k2": 0.875762,
+   "fiber_size": 1,
+   "group_ids": [
+    503
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "other"
+   ],
+   "names": [
+    "a2t_3c712d7da0"
+   ]
+  },
+  {
+   "profile_k1": 2,
+   "profile_k2": 0.886853,
+   "fiber_size": 3,
+   "group_ids": [
+    520,
+    534,
+    582
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "finite-other"
+   ],
+   "names": [
+    "a2t_42bd0fb0b7",
+    "a2t_832573ca08",
+    "a3t_4e5f6d7ac9"
+   ]
+  },
+  {
+   "profile_k1": 2,
+   "profile_k2": 0.918414,
+   "fiber_size": 1,
+   "group_ids": [
+    526
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "finite-other"
+   ],
+   "names": [
+    "a2t_dc924f78c6"
+   ]
+  },
+  {
+   "profile_k1": 2,
+   "profile_k2": 0.936209,
+   "fiber_size": 1,
+   "group_ids": [
+    598
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "finite-other"
+   ],
+   "names": [
+    "a3t_23245363e4"
+   ]
+  },
+  {
+   "profile_k1": 2,
+   "profile_k2": 0.955583,
+   "fiber_size": 1,
+   "group_ids": [
+    588
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "other"
+   ],
+   "names": [
+    "a3t_d50e0cd179"
+   ]
+  },
+  {
+   "profile_k1": 2,
+   "profile_k2": 0.965931,
+   "fiber_size": 1,
+   "group_ids": [
+    533
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "other"
+   ],
+   "names": [
+    "a2t_0a03c6c6c6"
+   ]
+  },
+  {
+   "profile_k1": 2,
+   "profile_k2": 0.972368,
+   "fiber_size": 2,
+   "group_ids": [
+    535,
+    603
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "other"
+   ],
+   "names": [
+    "a2t_a15d2e5ada",
+    "a3t_4b5207dd76"
+   ]
+  },
+  {
+   "profile_k1": 2,
+   "profile_k2": 1.0,
+   "fiber_size": 35,
+   "group_ids": [
+    2,
+    6,
+    12,
+    13,
+    14,
+    15,
+    19,
+    23,
+    24,
+    37,
+    50,
+    51,
+    91,
+    131,
+    132,
+    253,
+    374,
+    380,
+    381,
+    382,
+    390,
+    396,
+    511,
+    512,
+    513,
+    518,
+    523,
+    530,
+    544,
+    545,
+    548,
+    549,
+    554,
+    572,
+    581
+   ],
+   "mixed_label_flag": true,
+   "structural_labels": [
+    "finite-other",
+    "self-similar-nonbranch",
+    "solvable"
+   ],
+   "names": [
+    "a2t_0692245f3f",
+    "a2t_06f2a7088a",
+    "a2t_5cc3f2be66",
+    "a2t_963ba94b4c",
+    "a2t_c07f1a1f96",
+    "a2t_cf9be944d3",
+    "a3_06f2a7088a",
+    "a3_5cc3f2be66",
+    "a3_ab7f68f337",
+    "a3_ac45372f74",
+    "a3_cf9be944d3",
+    "a3t_874bab8610",
+    "a3t_aaf209b8b6",
+    "a4b_3d21cab95a",
+    "a4b_75d148b979",
+    "a4b_8670f7e917",
+    "a4b_8eb4c4c33b",
+    "a4b_aaf209b8b6",
+    "basilica",
+    "grig0",
+    "grig_1",
+    "grig_11",
+    "grig_111",
+    "grig_1111",
+    "grig_11111",
+    "grig_2",
+    "grig_22",
+    "grig_222",
+    "grig_2222",
+    "grig_22222",
+    "grig_3",
+    "grig_33",
+    "grig_333",
+    "grig_3333",
+    "grig_33333"
+   ]
+  },
+  {
+   "profile_k1": 3,
+   "profile_k2": 0.815465,
+   "fiber_size": 3,
+   "group_ids": [
+    8,
+    563,
+    576
+   ],
+   "mixed_label_flag": true,
+   "structural_labels": [
+    "other",
+    "self-similar-branch"
+   ],
+   "names": [
+    "a3t_0dd18b985d",
+    "a3t_ec647add67",
+    "gs3"
+   ]
+  },
+  {
+   "profile_k1": 3,
+   "profile_k2": 0.828955,
+   "fiber_size": 2,
+   "group_ids": [
+    565,
+    567
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "other"
+   ],
+   "names": [
+    "a3t_61c7e95545",
+    "a3t_9cab89e682"
+   ]
+  },
+  {
+   "profile_k1": 3,
+   "profile_k2": 0.830722,
+   "fiber_size": 1,
+   "group_ids": [
+    574
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "other"
+   ],
+   "names": [
+    "a3t_735dd354ca"
+   ]
+  },
+  {
+   "profile_k1": 3,
+   "profile_k2": 0.836142,
+   "fiber_size": 2,
+   "group_ids": [
+    569,
+    595
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "other"
+   ],
+   "names": [
+    "a3t_9c31b7224f",
+    "a3t_f8b0e37818"
+   ]
+  },
+  {
+   "profile_k1": 3,
+   "profile_k2": 0.840606,
+   "fiber_size": 2,
+   "group_ids": [
+    592,
+    602
+   ],
+   "mixed_label_flag": true,
+   "structural_labels": [
+    "other",
+    "solvable"
+   ],
+   "names": [
+    "a3t_cc348c382f",
+    "a3t_d6898a49ac"
+   ]
+  },
+  {
+   "profile_k1": 3,
+   "profile_k2": 0.847531,
+   "fiber_size": 2,
+   "group_ids": [
+    579,
+    580
+   ],
+   "mixed_label_flag": true,
+   "structural_labels": [
+    "other",
+    "solvable"
+   ],
+   "names": [
+    "a3t_7f5049ac71",
+    "a3t_8fd0445681"
+   ]
+  },
+  {
+   "profile_k1": 3,
+   "profile_k2": 0.859719,
+   "fiber_size": 2,
+   "group_ids": [
+    586,
+    600
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "finite-other"
+   ],
+   "names": [
+    "a3t_36185a09fa",
+    "a3t_7ce047316e"
+   ]
+  },
+  {
+   "profile_k1": 3,
+   "profile_k2": 0.870581,
+   "fiber_size": 1,
+   "group_ids": [
+    7
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "self-similar-branch"
+   ],
+   "names": [
+    "hanoi3"
+   ]
+  },
+  {
+   "profile_k1": 3,
+   "profile_k2": 0.871565,
+   "fiber_size": 2,
+   "group_ids": [
+    564,
+    566
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "other"
+   ],
+   "names": [
+    "a3t_387f365ee5",
+    "a3t_74161f1d8a"
+   ]
+  },
+  {
+   "profile_k1": 3,
+   "profile_k2": 0.879693,
+   "fiber_size": 1,
+   "group_ids": [
+    562
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "other"
+   ],
+   "names": [
+    "a3t_b7bfdb3d78"
+   ]
+  },
+  {
+   "profile_k1": 3,
+   "profile_k2": 0.886853,
+   "fiber_size": 1,
+   "group_ids": [
+    587
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "finite-other"
+   ],
+   "names": [
+    "a3t_7bee9d4261"
+   ]
+  },
+  {
+   "profile_k1": 3,
+   "profile_k2": 0.918414,
+   "fiber_size": 1,
+   "group_ids": [
+    584
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "finite-other"
+   ],
+   "names": [
+    "a3t_682e300674"
+   ]
+  },
+  {
+   "profile_k1": 3,
+   "profile_k2": 0.936209,
+   "fiber_size": 1,
+   "group_ids": [
+    599
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "solvable"
+   ],
+   "names": [
+    "a3t_87516832c3"
+   ]
+  },
+  {
+   "profile_k1": 3,
+   "profile_k2": 0.947631,
+   "fiber_size": 1,
+   "group_ids": [
+    596
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "other"
+   ],
+   "names": [
+    "a3t_22a0fb4116"
+   ]
+  },
+  {
+   "profile_k1": 3,
+   "profile_k2": 0.961439,
+   "fiber_size": 2,
+   "group_ids": [
+    593,
+    594
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "other"
+   ],
+   "names": [
+    "a3t_0fef337b22",
+    "a3t_23cef0f824"
+   ]
+  },
+  {
+   "profile_k1": 3,
+   "profile_k2": 0.965931,
+   "fiber_size": 2,
+   "group_ids": [
+    590,
+    601
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "other"
+   ],
+   "names": [
+    "a3t_4065336a61",
+    "a3t_8ae46d1b57"
+   ]
+  },
+  {
+   "profile_k1": 3,
+   "profile_k2": 0.969485,
+   "fiber_size": 2,
+   "group_ids": [
+    575,
+    604
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "other"
+   ],
+   "names": [
+    "a3t_046682ba05",
+    "a3t_1b8f9a9b6a"
+   ]
+  },
+  {
+   "profile_k1": 3,
+   "profile_k2": 1.0,
+   "fiber_size": 51,
+   "group_ids": [
+    377,
+    378,
+    379,
+    383,
+    384,
+    385,
+    386,
+    387,
+    388,
+    389,
+    391,
+    392,
+    393,
+    394,
+    395,
+    397,
+    398,
+    399,
+    400,
+    401,
+    402,
+    403,
+    404,
+    405,
+    406,
+    407,
+    408,
+    409,
+    410,
+    411,
+    412,
+    413,
+    414,
+    415,
+    416,
+    539,
+    540,
+    542,
+    543,
+    546,
+    551,
+    553,
+    556,
+    557,
+    568,
+    570,
+    583,
+    585,
+    589,
+    591,
+    597
+   ],
+   "mixed_label_flag": true,
+   "structural_labels": [
+    "finite-other",
+    "other",
+    "solvable"
+   ],
+   "names": [
+    "a3_0692245f3f",
+    "a3_06e87f49c2",
+    "a3_09103e5838",
+    "a3_094aa47880",
+    "a3_09d69aff3f",
+    "a3_0e5e855f7b",
+    "a3_133b74f455",
+    "a3_14129dfead",
+    "a3_1d2a7bb409",
+    "a3_262437bdc6",
+    "a3_2890e318c6",
+    "a3_49fac96780",
+    "a3_4da8004725",
+    "a3_51cf03e065",
+    "a3_56181e5adb",
+    "a3_665aee07b2",
+    "a3_6ca04abc9f",
+    "a3_7797be5f77",
+    "a3_7ec096660c",
+    "a3_8217003050",
+    "a3_9038419f01",
+    "a3_9ce9593008",
+    "a3_a662de10f4",
+    "a3_af24d37a59",
+    "a3_b6433869c4",
+    "a3_b899518bfb",
+    "a3_bbcd88b285",
+    "a3_bd06bea645",
+    "a3_beaa01f448",
+    "a3_cafed8347d",
+    "a3_cc0577ec6c",
+    "a3_ccbad7d87f",
+    "a3_d6047acb3c",
+    "a3_dde4ea49f3",
+    "a3_f9685c39ca",
+    "a3t_39ed3d0150",
+    "a3t_69c4df08dd",
+    "a3t_6e410d9db1",
+    "a3t_a07bbb6731",
+    "a3t_e1caea0d97",
+    "a3t_e37ee12988",
+    "a3t_f4dd6405e3",
+    "a4b_014e778d73",
+    "a4b_5dde7a141a",
+    "a4b_66d6786e94",
+    "a4b_970c791a4d",
+    "a4b_a052a5ce47",
+    "a4b_a07bbb6731",
+    "a4b_ad92c77790",
+    "a4b_c5751aa4af",
+    "a4b_d297780862"
+   ]
+  },
+  {
+   "profile_k1": 4,
+   "profile_k2": 1.0,
+   "fiber_size": 29,
+   "group_ids": [
+    1,
+    3,
+    16,
+    17,
+    18,
+    20,
+    21,
+    22,
+    29,
+    31,
+    35,
+    39,
+    43,
+    45,
+    61,
+    71,
+    81,
+    101,
+    111,
+    121,
+    537,
+    547,
+    550,
+    552,
+    555,
+    558,
+    559,
+    560,
+    561
+   ],
+   "mixed_label_flag": true,
+   "structural_labels": [
+    "other",
+    "self-similar-branch",
+    "solvable"
+   ],
+   "names": [
+    "a4b_2d2b9b2c25",
+    "a4b_60262579db",
+    "a4b_742f520864",
+    "a4b_896a84ea76",
+    "a4b_9d97aadfcf",
+    "a4b_a26cb93577",
+    "a4b_a860ea4c74",
+    "a4b_aba05e4dbb",
+    "a4b_d9452dd887",
+    "grig01",
+    "grig012",
+    "grig_12",
+    "grig_1212",
+    "grig_123",
+    "grig_13",
+    "grig_1313",
+    "grig_132",
+    "grig_21",
+    "grig_2121",
+    "grig_213",
+    "grig_23",
+    "grig_231",
+    "grig_2323",
+    "grig_31",
+    "grig_312",
+    "grig_3131",
+    "grig_32",
+    "grig_321",
+    "grig_3232"
+   ]
+  },
+  {
+   "profile_k1": 6,
+   "profile_k2": 1.0,
+   "fiber_size": 12,
+   "group_ids": [
+    55,
+    59,
+    63,
+    75,
+    79,
+    87,
+    95,
+    103,
+    107,
+    119,
+    123,
+    127
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "other"
+   ],
+   "names": [
+    "grig_1122",
+    "grig_1133",
+    "grig_1221",
+    "grig_1331",
+    "grig_2112",
+    "grig_2211",
+    "grig_2233",
+    "grig_2332",
+    "grig_3113",
+    "grig_3223",
+    "grig_3311",
+    "grig_3322"
+   ]
+  },
+  {
+   "profile_k1": 7,
+   "profile_k2": 1.0,
+   "fiber_size": 12,
+   "group_ids": [
+    62,
+    67,
+    70,
+    74,
+    83,
+    84,
+    98,
+    99,
+    108,
+    112,
+    115,
+    120
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "other"
+   ],
+   "names": [
+    "grig_1213",
+    "grig_1232",
+    "grig_1312",
+    "grig_1323",
+    "grig_2123",
+    "grig_2131",
+    "grig_2313",
+    "grig_2321",
+    "grig_3121",
+    "grig_3132",
+    "grig_3212",
+    "grig_3231"
+   ]
+  },
+  {
+   "profile_k1": 8,
+   "profile_k2": 1.0,
+   "fiber_size": 22,
+   "group_ids": [
+    4,
+    5,
+    10,
+    11,
+    25,
+    26,
+    27,
+    28,
+    30,
+    32,
+    33,
+    34,
+    36,
+    38,
+    40,
+    41,
+    42,
+    44,
+    46,
+    47,
+    48,
+    49
+   ],
+   "mixed_label_flag": true,
+   "structural_labels": [
+    "other",
+    "solvable"
+   ],
+   "names": [
+    "champ_m3",
+    "champ_m4",
+    "grig001",
+    "grig002",
+    "grig_112",
+    "grig_113",
+    "grig_121",
+    "grig_122",
+    "grig_131",
+    "grig_133",
+    "grig_211",
+    "grig_212",
+    "grig_221",
+    "grig_223",
+    "grig_232",
+    "grig_233",
+    "grig_311",
+    "grig_313",
+    "grig_322",
+    "grig_323",
+    "grig_331",
+    "grig_332"
+   ]
+  },
+  {
+   "profile_k1": 9,
+   "profile_k2": 1.0,
+   "fiber_size": 24,
+   "group_ids": [
+    56,
+    58,
+    65,
+    66,
+    68,
+    72,
+    73,
+    76,
+    80,
+    85,
+    86,
+    89,
+    93,
+    96,
+    97,
+    102,
+    106,
+    109,
+    110,
+    114,
+    116,
+    117,
+    124,
+    126
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "other"
+   ],
+   "names": [
+    "grig_1123",
+    "grig_1132",
+    "grig_1223",
+    "grig_1231",
+    "grig_1233",
+    "grig_1321",
+    "grig_1322",
+    "grig_1332",
+    "grig_2113",
+    "grig_2132",
+    "grig_2133",
+    "grig_2213",
+    "grig_2231",
+    "grig_2311",
+    "grig_2312",
+    "grig_2331",
+    "grig_3112",
+    "grig_3122",
+    "grig_3123",
+    "grig_3211",
+    "grig_3213",
+    "grig_3221",
+    "grig_3312",
+    "grig_3321"
+   ]
+  },
+  {
+   "profile_k1": 10,
+   "profile_k2": 1.0,
+   "fiber_size": 24,
+   "group_ids": [
+    52,
+    53,
+    54,
+    57,
+    60,
+    64,
+    69,
+    77,
+    78,
+    82,
+    88,
+    90,
+    92,
+    94,
+    100,
+    104,
+    105,
+    113,
+    118,
+    122,
+    125,
+    128,
+    129,
+    130
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "other"
+   ],
+   "names": [
+    "grig_1112",
+    "grig_1113",
+    "grig_1121",
+    "grig_1131",
+    "grig_1211",
+    "grig_1222",
+    "grig_1311",
+    "grig_1333",
+    "grig_2111",
+    "grig_2122",
+    "grig_2212",
+    "grig_2221",
+    "grig_2223",
+    "grig_2232",
+    "grig_2322",
+    "grig_2333",
+    "grig_3111",
+    "grig_3133",
+    "grig_3222",
+    "grig_3233",
+    "grig_3313",
+    "grig_3323",
+    "grig_3331",
+    "grig_3332"
+   ]
+  },
+  {
+   "profile_k1": 11,
+   "profile_k2": 1.0,
+   "fiber_size": 120,
+   "group_ids": [
+    137,
+    139,
+    143,
+    146,
+    147,
+    149,
+    151,
+    153,
+    154,
+    157,
+    161,
+    164,
+    165,
+    166,
+    173,
+    174,
+    175,
+    176,
+    177,
+    178,
+    179,
+    181,
+    182,
+    183,
+    185,
+    187,
+    189,
+    191,
+    193,
+    195,
+    196,
+    197,
+    198,
+    199,
+    202,
+    203,
+    207,
+    208,
+    209,
+    211,
+    215,
+    219,
+    220,
+    221,
+    224,
+    227,
+    228,
+    229,
+    231,
+    233,
+    234,
+    235,
+    236,
+    238,
+    239,
+    242,
+    245,
+    247,
+    248,
+    251,
+    255,
+    258,
+    259,
+    261,
+    264,
+    267,
+    268,
+    270,
+    271,
+    272,
+    273,
+    275,
+    277,
+    278,
+    279,
+    282,
+    285,
+    286,
+    287,
+    291,
+    295,
+    297,
+    298,
+    299,
+    303,
+    304,
+    307,
+    308,
+    309,
+    310,
+    311,
+    313,
+    315,
+    317,
+    319,
+    321,
+    323,
+    324,
+    325,
+    327,
+    328,
+    329,
+    330,
+    331,
+    332,
+    333,
+    340,
+    341,
+    342,
+    345,
+    349,
+    352,
+    353,
+    355,
+    357,
+    359,
+    360,
+    363,
+    367,
+    369
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "other"
+   ],
+   "names": [
+    "grig_11123",
+    "grig_11132",
+    "grig_11213",
+    "grig_11223",
+    "grig_11231",
+    "grig_11233",
+    "grig_11312",
+    "grig_11321",
+    "grig_11322",
+    "grig_11332",
+    "grig_12113",
+    "grig_12123",
+    "grig_12131",
+    "grig_12132",
+    "grig_12223",
+    "grig_12231",
+    "grig_12232",
+    "grig_12233",
+    "grig_12311",
+    "grig_12312",
+    "grig_12313",
+    "grig_12322",
+    "grig_12323",
+    "grig_12331",
+    "grig_12333",
+    "grig_13112",
+    "grig_13121",
+    "grig_13123",
+    "grig_13132",
+    "grig_13211",
+    "grig_13212",
+    "grig_13213",
+    "grig_13221",
+    "grig_13222",
+    "grig_13232",
+    "grig_13233",
+    "grig_13321",
+    "grig_13322",
+    "grig_13323",
+    "grig_13332",
+    "grig_21113",
+    "grig_21131",
+    "grig_21132",
+    "grig_21133",
+    "grig_21213",
+    "grig_21223",
+    "grig_21231",
+    "grig_21232",
+    "grig_21311",
+    "grig_21313",
+    "grig_21321",
+    "grig_21322",
+    "grig_21323",
+    "grig_21332",
+    "grig_21333",
+    "grig_22113",
+    "grig_22123",
+    "grig_22132",
+    "grig_22133",
+    "grig_22213",
+    "grig_22231",
+    "grig_22311",
+    "grig_22312",
+    "grig_22321",
+    "grig_22331",
+    "grig_23111",
+    "grig_23112",
+    "grig_23121",
+    "grig_23122",
+    "grig_23123",
+    "grig_23131",
+    "grig_23133",
+    "grig_23212",
+    "grig_23213",
+    "grig_23221",
+    "grig_23231",
+    "grig_23311",
+    "grig_23312",
+    "grig_23313",
+    "grig_23331",
+    "grig_31112",
+    "grig_31121",
+    "grig_31122",
+    "grig_31123",
+    "grig_31211",
+    "grig_31212",
+    "grig_31222",
+    "grig_31223",
+    "grig_31231",
+    "grig_31232",
+    "grig_31233",
+    "grig_31312",
+    "grig_31321",
+    "grig_31323",
+    "grig_31332",
+    "grig_32111",
+    "grig_32113",
+    "grig_32121",
+    "grig_32122",
+    "grig_32131",
+    "grig_32132",
+    "grig_32133",
+    "grig_32211",
+    "grig_32212",
+    "grig_32213",
+    "grig_32221",
+    "grig_32312",
+    "grig_32313",
+    "grig_32321",
+    "grig_32331",
+    "grig_33112",
+    "grig_33122",
+    "grig_33123",
+    "grig_33132",
+    "grig_33211",
+    "grig_33213",
+    "grig_33221",
+    "grig_33231",
+    "grig_33312",
+    "grig_33321"
+   ]
+  },
+  {
+   "profile_k1": 12,
+   "profile_k2": 1.0,
+   "fiber_size": 90,
+   "group_ids": [
+    133,
+    134,
+    135,
+    136,
+    138,
+    140,
+    141,
+    142,
+    144,
+    145,
+    150,
+    152,
+    156,
+    158,
+    159,
+    160,
+    162,
+    163,
+    168,
+    169,
+    171,
+    172,
+    186,
+    188,
+    192,
+    194,
+    204,
+    206,
+    210,
+    212,
+    213,
+    214,
+    216,
+    217,
+    222,
+    223,
+    225,
+    226,
+    240,
+    241,
+    243,
+    244,
+    249,
+    250,
+    252,
+    254,
+    256,
+    257,
+    262,
+    263,
+    265,
+    266,
+    280,
+    281,
+    283,
+    284,
+    289,
+    290,
+    292,
+    293,
+    294,
+    296,
+    300,
+    302,
+    312,
+    314,
+    318,
+    320,
+    334,
+    335,
+    337,
+    338,
+    343,
+    344,
+    346,
+    347,
+    348,
+    350,
+    354,
+    356,
+    361,
+    362,
+    364,
+    365,
+    366,
+    368,
+    370,
+    371,
+    372,
+    373
+   ],
+   "mixed_label_flag": true,
+   "structural_labels": [
+    "other",
+    "solvable"
+   ],
+   "names": [
+    "grig_11112",
+    "grig_11113",
+    "grig_11121",
+    "grig_11122",
+    "grig_11131",
+    "grig_11133",
+    "grig_11211",
+    "grig_11212",
+    "grig_11221",
+    "grig_11222",
+    "grig_11311",
+    "grig_11313",
+    "grig_11331",
+    "grig_11333",
+    "grig_12111",
+    "grig_12112",
+    "grig_12121",
+    "grig_12122",
+    "grig_12211",
+    "grig_12212",
+    "grig_12221",
+    "grig_12222",
+    "grig_13111",
+    "grig_13113",
+    "grig_13131",
+    "grig_13133",
+    "grig_13311",
+    "grig_13313",
+    "grig_13331",
+    "grig_13333",
+    "grig_21111",
+    "grig_21112",
+    "grig_21121",
+    "grig_21122",
+    "grig_21211",
+    "grig_21212",
+    "grig_21221",
+    "grig_21222",
+    "grig_22111",
+    "grig_22112",
+    "grig_22121",
+    "grig_22122",
+    "grig_22211",
+    "grig_22212",
+    "grig_22221",
+    "grig_22223",
+    "grig_22232",
+    "grig_22233",
+    "grig_22322",
+    "grig_22323",
+    "grig_22332",
+    "grig_22333",
+    "grig_23222",
+    "grig_23223",
+    "grig_23232",
+    "grig_23233",
+    "grig_23322",
+    "grig_23323",
+    "grig_23332",
+    "grig_23333",
+    "grig_31111",
+    "grig_31113",
+    "grig_31131",
+    "grig_31133",
+    "grig_31311",
+    "grig_31313",
+    "grig_31331",
+    "grig_31333",
+    "grig_32222",
+    "grig_32223",
+    "grig_32232",
+    "grig_32233",
+    "grig_32322",
+    "grig_32323",
+    "grig_32332",
+    "grig_32333",
+    "grig_33111",
+    "grig_33113",
+    "grig_33131",
+    "grig_33133",
+    "grig_33222",
+    "grig_33223",
+    "grig_33232",
+    "grig_33233",
+    "grig_33311",
+    "grig_33313",
+    "grig_33322",
+    "grig_33323",
+    "grig_33331",
+    "grig_33332"
+   ]
+  },
+  {
+   "profile_k1": 16,
+   "profile_k2": 1.0,
+   "fiber_size": 30,
+   "group_ids": [
+    148,
+    155,
+    167,
+    170,
+    180,
+    184,
+    190,
+    200,
+    201,
+    205,
+    218,
+    230,
+    232,
+    237,
+    246,
+    260,
+    269,
+    274,
+    276,
+    288,
+    301,
+    305,
+    306,
+    316,
+    322,
+    326,
+    336,
+    339,
+    351,
+    358
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "other"
+   ],
+   "names": [
+    "grig_11232",
+    "grig_11323",
+    "grig_12133",
+    "grig_12213",
+    "grig_12321",
+    "grig_12332",
+    "grig_13122",
+    "grig_13223",
+    "grig_13231",
+    "grig_13312",
+    "grig_21123",
+    "grig_21233",
+    "grig_21312",
+    "grig_21331",
+    "grig_22131",
+    "grig_22313",
+    "grig_23113",
+    "grig_23132",
+    "grig_23211",
+    "grig_23321",
+    "grig_31132",
+    "grig_31213",
+    "grig_31221",
+    "grig_31322",
+    "grig_32112",
+    "grig_32123",
+    "grig_32231",
+    "grig_32311",
+    "grig_33121",
+    "grig_33212"
+   ]
+  }
+ ]
+}

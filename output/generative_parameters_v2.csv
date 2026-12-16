@@ -1,0 +1,23 @@
+region,parameter_name,parameter_range,profile_changes
+solvable,state_count,"observed minimal-reduced state counts [2, 3, 4, 8, 12] (min=2 max=12 n=84)",true (k1_v2 is the state count by definition; k1_v2 takes 5 distinct observed values)
+solvable,recursion_type,84 distinct presentation/transducer parameterizations in v2 cloud,true
+solvable,level_n,"observed level_n values [3, 4, 5, 6]; measured k2_v2 variation across atlas levels",true
+solvable,branch_subgroup_choice,not supplied by atlas schema (K MISSING),unknown
+solvable,cocycle_extension_choice,not represented in atlas datum,unknown
+simple,group_order_q,no simple records in original atlas cloud (count=0); populated by extrapolation pilots (see extrapolation_pilots),true (pilot: varying simple group order changes k2=1.5/log2|S|)
+self-similar-branch,state_count,"observed minimal-reduced state counts [2, 3, 4] (min=2 max=4 n=10)",true (k1_v2 is the state count by definition; k1_v2 takes 3 distinct observed values)
+self-similar-branch,recursion_type,10 distinct presentation/transducer parameterizations in v2 cloud,true
+self-similar-branch,level_n,"observed level_n values [4, 5, 6]; measured k2_v2 variation across atlas levels",true
+self-similar-branch,branch_subgroup_choice,not supplied by atlas schema (K MISSING),unknown
+self-similar-nonbranch,state_count,observed minimal-reduced state counts [2] (min=2 max=2 n=1),true (k1_v2 is the state count by definition; k1_v2 takes 1 distinct observed values)
+self-similar-nonbranch,recursion_type,1 distinct presentation/transducer parameterizations in v2 cloud,unknown
+self-similar-nonbranch,level_n,observed level_n values [6]; k2_v2 constant across measured atlas levels,false (on measured atlas levels)
+self-similar-nonbranch,branch_subgroup_choice,not supplied by atlas schema (K MISSING),unknown
+finite-other,state_count,"observed minimal-reduced state counts [1, 2, 3] (min=1 max=3 n=28)",true (k1_v2 is the state count by definition; k1_v2 takes 3 distinct observed values)
+finite-other,recursion_type,28 distinct presentation/transducer parameterizations in v2 cloud,true
+finite-other,level_n,"observed level_n values [3, 4]; measured k2_v2 variation across atlas levels",true
+finite-other,branch_subgroup_choice,not supplied by atlas schema (K MISSING),unknown
+other,state_count,"observed minimal-reduced state counts [2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 16] (min=2 max=16 n=391)",true (k1_v2 is the state count by definition; k1_v2 takes 11 distinct observed values)
+other,recursion_type,391 distinct presentation/transducer parameterizations in v2 cloud,true
+other,level_n,"observed level_n values [3, 4, 5, 6]; measured k2_v2 variation across atlas levels",true
+other,branch_subgroup_choice,not supplied by atlas schema (K MISSING),unknown

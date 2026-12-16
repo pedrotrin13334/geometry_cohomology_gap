@@ -1,0 +1,96 @@
+profile_k1,profile_k2,fiber_size,group_ids,mixed_label_flag
+1,0.537626,1,"[""pilot:P039""]",false
+1,0.550107,1,"[""pilot:P038""]",false
+1,0.575095,1,"[""pilot:P037""]",false
+1,0.600925,1,"[""pilot:P036""]",false
+1,0.622325,1,"[""pilot:P035""]",false
+1,0.644532,1,"[""pilot:P034""]",false
+1,0.678104,2,"[""pilot:P033"", ""seed:seed_C7""]",false
+1,0.715338,1,"[""pilot:P032""]",false
+1,0.815465,2,"[""atlas:506"", ""atlas:573""]",false
+1,1.000000,5,"[""atlas:375"", ""atlas:504"", ""atlas:538"", ""atlas:571"", ""seed:seed_adding_machine_2state""]",true
+2,0.014057,1,"[""pilot:P013""]",false
+2,0.018142,1,"[""pilot:P012""]",false
+2,0.024968,1,"[""pilot:P011""]",false
+2,0.029122,1,"[""pilot:P010""]",false
+2,0.034682,1,"[""pilot:P009""]",false
+2,0.038216,1,"[""direction:extrap_A15""]",false
+2,0.042441,1,"[""pilot:P008""]",false
+2,0.053888,1,"[""pilot:P007""]",false
+2,0.072146,1,"[""pilot:P006""]",false
+2,0.085866,1,"[""pilot:P005""]",false
+2,0.104901,1,"[""pilot:P004""]",false
+2,0.132753,2,"[""pilot:P003"", ""seed:seed_A7""]",false
+2,0.176640,2,"[""pilot:P002"", ""seed:seed_A6""]",false
+2,0.253941,2,"[""pilot:P001"", ""seed:seed_A5""]",false
+2,0.815465,16,"[""atlas:508"", ""atlas:510"", ""atlas:517"", ""atlas:519"", ""atlas:525"", ""atlas:531"", ""atlas:577"", ""atlas:9"", ""seed:osin_01_4e11231e"", ""seed:osin_02_7b2ade7a"", ""seed:osin_03_6ccf71fc"", ""seed:osin_04_49a8115a"", ""seed:osin_06_658d1b44"", ""seed:osin_07_6819746a"", ""seed:osin_08_6fa2d888"", ""seed:synth_01_76df65d8""]",true
+2,0.820192,1,"[""atlas:524""]",false
+2,0.820392,2,"[""atlas:515"", ""atlas:522""]",false
+2,0.820610,1,"[""atlas:509""]",false
+2,0.822466,1,"[""atlas:536""]",false
+2,0.825063,1,"[""atlas:528""]",false
+2,0.827554,1,"[""atlas:527""]",false
+2,0.830722,1,"[""atlas:521""]",false
+2,0.833023,1,"[""atlas:529""]",false
+2,0.840606,1,"[""atlas:514""]",false
+2,0.859719,2,"[""atlas:532"", ""seed:longrun_01_9555f936""]",true
+2,0.871565,2,"[""atlas:505"", ""atlas:507""]",false
+2,0.874738,1,"[""seed:longrun_02_126734cb""]",false
+2,0.875762,1,"[""atlas:503""]",false
+2,0.886853,4,"[""atlas:520"", ""atlas:534"", ""atlas:582"", ""seed:seed_S3_trivial_sections""]",true
+2,0.918414,1,"[""atlas:526""]",false
+2,0.936209,2,"[""atlas:598"", ""seed:counterex_01_b4b718cd""]",true
+2,0.955583,1,"[""atlas:588""]",false
+2,0.965931,1,"[""atlas:533""]",false
+2,0.972368,2,"[""atlas:535"", ""atlas:603""]",false
+2,1.000000,36,"[""atlas:12"", ""atlas:13"", ""atlas:131"", ""atlas:132"", ""atlas:14"", ""atlas:15"", ""atlas:19"", ""atlas:2"", ""atlas:23"", ""atlas:24"", ""atlas:253"", ""atlas:37"", ""atlas:374"", ""atlas:380"", ""atlas:381"", ""atlas:382"", ""atlas:390"", ""atlas:396"", ""atlas:50"", ""atlas:51"", ""atlas:511"", ""atlas:512"", ""atlas:513"", ""atlas:518"", ""atlas:523"", ""atlas:530"", ""atlas:544"", ""atlas:545"", ""atlas:548"", ""atlas:549"", ""atlas:554"", ""atlas:572"", ""atlas:581"", ""atlas:6"", ""atlas:91"", ""seed:seed_lamplighter_2state""]",true
+3,0.041018,1,"[""pilot:P022""]",false
+3,0.052520,1,"[""pilot:P021""]",false
+3,0.071341,1,"[""pilot:P020""]",false
+3,0.097297,1,"[""pilot:P019""]",false
+3,0.145936,1,"[""pilot:P018""]",false
+3,0.189147,1,"[""pilot:P017""]",false
+3,0.260128,1,"[""pilot:P016""]",false
+3,0.391582,1,"[""pilot:P015""]",false
+3,0.505227,2,"[""pilot:P014"", ""seed:seed_A5xC2^3""]",false
+3,0.815465,3,"[""atlas:563"", ""atlas:576"", ""atlas:8""]",true
+3,0.828955,2,"[""atlas:565"", ""atlas:567""]",false
+3,0.830722,1,"[""atlas:574""]",false
+3,0.836142,2,"[""atlas:569"", ""atlas:595""]",false
+3,0.840606,3,"[""atlas:592"", ""atlas:602"", ""seed:osin_05_7ecf8567""]",true
+3,0.847531,2,"[""atlas:579"", ""atlas:580""]",true
+3,0.859719,2,"[""atlas:586"", ""atlas:600""]",false
+3,0.870581,1,"[""atlas:7""]",false
+3,0.871565,2,"[""atlas:564"", ""atlas:566""]",false
+3,0.874738,10,"[""seed:counterex_02_1999c776"", ""seed:counterex_03_27537034"", ""seed:counterex_07_85ea89e5"", ""seed:counterex_10_6fdea22e"", ""seed:counterex_11_f8945264"", ""seed:counterex_14_13f0e576"", ""seed:counterex_16_1de1e453"", ""seed:counterex_19_7108e41d"", ""seed:longrun_03_d7a1e5a3"", ""seed:longrun_04_14d9a2ab""]",false
+3,0.879693,1,"[""atlas:562""]",false
+3,0.886853,1,"[""atlas:587""]",false
+3,0.918414,5,"[""atlas:584"", ""seed:counterex_05_3a3f5fbd"", ""seed:counterex_06_41fd1da6"", ""seed:counterex_13_ddba8801"", ""seed:counterex_18_d0423a5f""]",true
+3,0.936209,6,"[""atlas:599"", ""seed:counterex_04_00ef2b66"", ""seed:counterex_09_26766ffb"", ""seed:counterex_12_53be0c7f"", ""seed:counterex_15_18353d87"", ""seed:counterex_17_0cc12ffe""]",true
+3,0.947631,1,"[""atlas:596""]",false
+3,0.961439,2,"[""atlas:593"", ""atlas:594""]",false
+3,0.965931,2,"[""atlas:590"", ""atlas:601""]",false
+3,0.969485,2,"[""atlas:575"", ""atlas:604""]",false
+3,1.000000,51,"[""atlas:377"", ""atlas:378"", ""atlas:379"", ""atlas:383"", ""atlas:384"", ""atlas:385"", ""atlas:386"", ""atlas:387"", ""atlas:388"", ""atlas:389"", ""atlas:391"", ""atlas:392"", ""atlas:393"", ""atlas:394"", ""atlas:395"", ""atlas:397"", ""atlas:398"", ""atlas:399"", ""atlas:400"", ""atlas:401"", ""atlas:402"", ""atlas:403"", ""atlas:404"", ""atlas:405"", ""atlas:406"", ""atlas:407"", ""atlas:408"", ""atlas:409"", ""atlas:410"", ""atlas:411"", ""atlas:412"", ""atlas:413"", ""atlas:414"", ""atlas:415"", ""atlas:416"", ""atlas:539"", ""atlas:540"", ""atlas:542"", ""atlas:543"", ""atlas:546"", ""atlas:551"", ""atlas:553"", ""atlas:556"", ""atlas:557"", ""atlas:568"", ""atlas:570"", ""atlas:583"", ""atlas:585"", ""atlas:589"", ""atlas:591"", ""atlas:597""]",true
+4,0.049680,1,"[""pilot:P031""]",false
+4,0.063451,1,"[""pilot:P030""]",false
+4,0.085834,1,"[""pilot:P029""]",false
+4,0.116402,1,"[""pilot:P028""]",false
+4,0.172763,1,"[""pilot:P027""]",false
+4,0.221854,1,"[""pilot:P026""]",false
+4,0.300559,1,"[""pilot:P025""]",false
+4,0.440287,1,"[""pilot:P024""]",false
+4,0.555169,1,"[""pilot:P023""]",false
+4,0.840606,3,"[""seed:synth_02_e7b553b6"", ""seed:synth_03_7425d622"", ""seed:synth_04_20ef5646""]",false
+4,0.874738,1,"[""seed:counterex_08_4b106533""]",false
+4,1.000000,29,"[""atlas:1"", ""atlas:101"", ""atlas:111"", ""atlas:121"", ""atlas:16"", ""atlas:17"", ""atlas:18"", ""atlas:20"", ""atlas:21"", ""atlas:22"", ""atlas:29"", ""atlas:3"", ""atlas:31"", ""atlas:35"", ""atlas:39"", ""atlas:43"", ""atlas:45"", ""atlas:537"", ""atlas:547"", ""atlas:550"", ""atlas:552"", ""atlas:555"", ""atlas:558"", ""atlas:559"", ""atlas:560"", ""atlas:561"", ""atlas:61"", ""atlas:71"", ""atlas:81""]",true
+5,0.197957,1,"[""direction:extrap_A12_x_C2^5""]",false
+5,0.815465,3,"[""seed:synth_05_b96d9a33"", ""seed:synth_06_5f29ce83"", ""seed:synth_07_d83cc363""]",false
+6,1.000000,12,"[""atlas:103"", ""atlas:107"", ""atlas:119"", ""atlas:123"", ""atlas:127"", ""atlas:55"", ""atlas:59"", ""atlas:63"", ""atlas:75"", ""atlas:79"", ""atlas:87"", ""atlas:95""]",false
+7,1.000000,12,"[""atlas:108"", ""atlas:112"", ""atlas:115"", ""atlas:120"", ""atlas:62"", ""atlas:67"", ""atlas:70"", ""atlas:74"", ""atlas:83"", ""atlas:84"", ""atlas:98"", ""atlas:99""]",false
+8,1.000000,22,"[""atlas:10"", ""atlas:11"", ""atlas:25"", ""atlas:26"", ""atlas:27"", ""atlas:28"", ""atlas:30"", ""atlas:32"", ""atlas:33"", ""atlas:34"", ""atlas:36"", ""atlas:38"", ""atlas:4"", ""atlas:40"", ""atlas:41"", ""atlas:42"", ""atlas:44"", ""atlas:46"", ""atlas:47"", ""atlas:48"", ""atlas:49"", ""atlas:5""]",true
+9,1.000000,24,"[""atlas:102"", ""atlas:106"", ""atlas:109"", ""atlas:110"", ""atlas:114"", ""atlas:116"", ""atlas:117"", ""atlas:124"", ""atlas:126"", ""atlas:56"", ""atlas:58"", ""atlas:65"", ""atlas:66"", ""atlas:68"", ""atlas:72"", ""atlas:73"", ""atlas:76"", ""atlas:80"", ""atlas:85"", ""atlas:86"", ""atlas:89"", ""atlas:93"", ""atlas:96"", ""atlas:97""]",false
+10,1.000000,24,"[""atlas:100"", ""atlas:104"", ""atlas:105"", ""atlas:113"", ""atlas:118"", ""atlas:122"", ""atlas:125"", ""atlas:128"", ""atlas:129"", ""atlas:130"", ""atlas:52"", ""atlas:53"", ""atlas:54"", ""atlas:57"", ""atlas:60"", ""atlas:64"", ""atlas:69"", ""atlas:77"", ""atlas:78"", ""atlas:82"", ""atlas:88"", ""atlas:90"", ""atlas:92"", ""atlas:94""]",false
+11,1.000000,120,"[""atlas:137"", ""atlas:139"", ""atlas:143"", ""atlas:146"", ""atlas:147"", ""atlas:149"", ""atlas:151"", ""atlas:153"", ""atlas:154"", ""atlas:157"", ""atlas:161"", ""atlas:164"", ""atlas:165"", ""atlas:166"", ""atlas:173"", ""atlas:174"", ""atlas:175"", ""atlas:176"", ""atlas:177"", ""atlas:178"", ""atlas:179"", ""atlas:181"", ""atlas:182"", ""atlas:183"", ""atlas:185"", ""atlas:187"", ""atlas:189"", ""atlas:191"", ""atlas:193"", ""atlas:195"", ""atlas:196"", ""atlas:197"", ""atlas:198"", ""atlas:199"", ""atlas:202"", ""atlas:203"", ""atlas:207"", ""atlas:208"", ""atlas:209"", ""atlas:211"", ""atlas:215"", ""atlas:219"", ""atlas:220"", ""atlas:221"", ""atlas:224"", ""atlas:227"", ""atlas:228"", ""atlas:229"", ""atlas:231"", ""atlas:233"", ""atlas:234"", ""atlas:235"", ""atlas:236"", ""atlas:238"", ""atlas:239"", ""atlas:242"", ""atlas:245"", ""atlas:247"", ""atlas:248"", ""atlas:251"", ""atlas:255"", ""atlas:258"", ""atlas:259"", ""atlas:261"", ""atlas:264"", ""atlas:267"", ""atlas:268"", ""atlas:270"", ""atlas:271"", ""atlas:272"", ""atlas:273"", ""atlas:275"", ""atlas:277"", ""atlas:278"", ""atlas:279"", ""atlas:282"", ""atlas:285"", ""atlas:286"", ""atlas:287"", ""atlas:291"", ""atlas:295"", ""atlas:297"", ""atlas:298"", ""atlas:299"", ""atlas:303"", ""atlas:304"", ""atlas:307"", ""atlas:308"", ""atlas:309"", ""atlas:310"", ""atlas:311"", ""atlas:313"", ""atlas:315"", ""atlas:317"", ""atlas:319"", ""atlas:321"", ""atlas:323"", ""atlas:324"", ""atlas:325"", ""atlas:327"", ""atlas:328"", ""atlas:329"", ""atlas:330"", ""atlas:331"", ""atlas:332"", ""atlas:333"", ""atlas:340"", ""atlas:341"", ""atlas:342"", ""atlas:345"", ""atlas:349"", ""atlas:352"", ""atlas:353"", ""atlas:355"", ""atlas:357"", ""atlas:359"", ""atlas:360"", ""atlas:363"", ""atlas:367"", ""atlas:369""]",false
+12,1.000000,90,"[""atlas:133"", ""atlas:134"", ""atlas:135"", ""atlas:136"", ""atlas:138"", ""atlas:140"", ""atlas:141"", ""atlas:142"", ""atlas:144"", ""atlas:145"", ""atlas:150"", ""atlas:152"", ""atlas:156"", ""atlas:158"", ""atlas:159"", ""atlas:160"", ""atlas:162"", ""atlas:163"", ""atlas:168"", ""atlas:169"", ""atlas:171"", ""atlas:172"", ""atlas:186"", ""atlas:188"", ""atlas:192"", ""atlas:194"", ""atlas:204"", ""atlas:206"", ""atlas:210"", ""atlas:212"", ""atlas:213"", ""atlas:214"", ""atlas:216"", ""atlas:217"", ""atlas:222"", ""atlas:223"", ""atlas:225"", ""atlas:226"", ""atlas:240"", ""atlas:241"", ""atlas:243"", ""atlas:244"", ""atlas:249"", ""atlas:250"", ""atlas:252"", ""atlas:254"", ""atlas:256"", ""atlas:257"", ""atlas:262"", ""atlas:263"", ""atlas:265"", ""atlas:266"", ""atlas:280"", ""atlas:281"", ""atlas:283"", ""atlas:284"", ""atlas:289"", ""atlas:290"", ""atlas:292"", ""atlas:293"", ""atlas:294"", ""atlas:296"", ""atlas:300"", ""atlas:302"", ""atlas:312"", ""atlas:314"", ""atlas:318"", ""atlas:320"", ""atlas:334"", ""atlas:335"", ""atlas:337"", ""atlas:338"", ""atlas:343"", ""atlas:344"", ""atlas:346"", ""atlas:347"", ""atlas:348"", ""atlas:350"", ""atlas:354"", ""atlas:356"", ""atlas:361"", ""atlas:362"", ""atlas:364"", ""atlas:365"", ""atlas:366"", ""atlas:368"", ""atlas:370"", ""atlas:371"", ""atlas:372"", ""atlas:373""]",true
+16,1.000000,30,"[""atlas:148"", ""atlas:155"", ""atlas:167"", ""atlas:170"", ""atlas:180"", ""atlas:184"", ""atlas:190"", ""atlas:200"", ""atlas:201"", ""atlas:205"", ""atlas:218"", ""atlas:230"", ""atlas:232"", ""atlas:237"", ""atlas:246"", ""atlas:260"", ""atlas:269"", ""atlas:274"", ""atlas:276"", ""atlas:288"", ""atlas:301"", ""atlas:305"", ""atlas:306"", ""atlas:316"", ""atlas:322"", ""atlas:326"", ""atlas:336"", ""atlas:339"", ""atlas:351"", ""atlas:358""]",false

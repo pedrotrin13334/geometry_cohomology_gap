@@ -1,0 +1,2169 @@
+{
+ "gap_info": {
+  "gap_exit": 0,
+  "gap_timed_out": false,
+  "gap_stderr_tail": " global variable in /home/pedro/.gap/pkg/Polycyclic/gap\\\n/cover/const/aut.gi:93\n        AddInfoCover( Q, P, M, U );\n        ^^^^^^^^^^^^\nSyntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\\\n/cover/const/aut.gi:96\n        LinearActionAutGrp( A, P, M );\n        ^^^^^^^^^^^^^^^^^^\nSyntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\\\n/cover/const/aut.gi:103\n        baseU := EcheloniseMat( baseU );\n                 ^^^^^^^^^^^^^\nSyntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\\\n/cover/const/aut.gi:104\n        PGOrbitStabilizer( A, baseU, baseN, false );\n        ^^^^^^^^^^^^^^^^^\nSyntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\\\n/cover/const/aut.gi:111\n        A := InduceAutGroup( A, Q, P, M, U );\n             ^^^^^^^^^^^^^^\nSyntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\\\n/cover/const/aut.gi:125\n    PGHybridOrbitStabilizer(A,A.glAutos,A.agAutos,Cimg,OnSubs,true);\n    ^^^^^^^^^^^^^^^^^^^^^^^\nSyntax warning: Unbound global variable in /home/pedro/.gap/pkg/FR/gap/helpers\\\n.gi:70\n        command := IO_FindExecutable(prog);\n                   ^^^^^^^^^^^^^^^^^\nSyntax warning: Unbound global variable in /home/pedro/.gap/pkg/FR/gap/helpers\\\n.gi:74\n            command := IO_FindExecutable(a[1]);\n                       ^^^^^^^^^^^^^^^^^\nSyntax warning: Unbound global variable in /home/pedro/.gap/pkg/FR/gap/helpers\\\n.gi:488\n                return ValueGlobal(\"JupyterRenderable\")(rec((\"image/svg+xml\") \\\n:=IO_PipeThrough(\"dot\",[\"-Tsvg\"],S)),rec());\n                                                                              \\\n  ^^^^^^^^^^^^^^\nSyntax warning: Unbound global variable in /home/pedro/.gap/pkg/FR/gap/mealy.g\\\ni:1199\n        return ValueGlobal(\"JupyterRenderable\")(rec((\"image/svg+xml\") :=IO_Pip\\\neThrough(\"dot\",[\"-Tsvg\"],MM2DOT@(M))),rec());\n                                                                        ^^^^^^\\\n^^^^^^^^\n"
+ },
+ "batch_records": [
+  {
+   "name": "synth_01_76df65d8",
+   "seed_id": "SYNTH_01",
+   "family": "synthetic_best_synthetic_A3",
+   "kind": "mealy",
+   "degree": 3,
+   "states": 3,
+   "k1_v2": 2,
+   "k1_norm_v2": 0.18026564387755928,
+   "k2_v2_theta0": 0.6309297535714575,
+   "k2_v2_theta05": 0.8154648767857288,
+   "k2_v2_theta1": 1.0,
+   "k3_level": 0,
+   "k3": 0.0,
+   "structural_label": "solvable",
+   "label_source": "level-wise metabelian evidence (atlas rule)",
+   "level_n": 3,
+   "level_order_n": 2187,
+   "order_or_growth": "exponential/label=orbit_bound (seed screening)",
+   "finite": false,
+   "simple_nonabelian": false,
+   "solvable": true,
+   "metabelian": true,
+   "order_sequence": [
+    3,
+    81,
+    2187
+   ],
+   "class_sequence": [
+    3,
+    17,
+    267
+   ],
+   "level_profiles": [
+    {
+     "n": 1,
+     "order": 3,
+     "classes": 3,
+     "derived2": 1,
+     "abelian": "3",
+     "simple": true,
+     "solvable": true,
+     "status": "OK",
+     "mingens": 1,
+     "composition_length": 1,
+     "cyclic_prime_factors": 1,
+     "nonabelian_simple_factors": 0,
+     "composition_method": "normal_maximal",
+     "k2_v2_theta0": 0.6309297535714575,
+     "k2_v2_theta05": 0.8154648767857288,
+     "k2_v2_theta1": 1.0,
+     "factors": [
+      3
+     ],
+     "factor_lengths": [
+      1.584962500721156
+     ],
+     "method": "normal_maximal"
+    },
+    {
+     "n": 2,
+     "order": 81,
+     "classes": 17,
+     "derived2": 1,
+     "abelian": "3,3",
+     "simple": false,
+     "solvable": true,
+     "status": "OK",
+     "mingens": 2,
+     "composition_length": 4,
+     "cyclic_prime_factors": 4,
+     "nonabelian_simple_factors": 0,
+     "composition_method": "normal_maximal",
+     "k2_v2_theta0": 0.6309297535714575,
+     "k2_v2_theta05": 0.8154648767857288,
+     "k2_v2_theta1": 1.0,
+     "factors": [
+      3,
+      3,
+      3,
+      3
+     ],
+     "factor_lengths": [
+      1.584962500721156,
+      1.584962500721156,
+      1.584962500721156,
+      1.584962500721156
+     ],
+     "method": "normal_maximal"
+    },
+    {
+     "n": 3,
+     "order": 2187,
+     "classes": 267,
+     "derived2": 1,
+     "abelian": "3,9",
+     "simple": false,
+     "solvable": true,
+     "status": "OK",
+     "mingens": 2,
+     "composition_length": 7,
+     "cyclic_prime_factors": 7,
+     "nonabelian_simple_factors": 0,
+     "composition_method": "normal_maximal",
+     "k2_v2_theta0": 0.6309297535714575,
+     "k2_v2_theta05": 0.8154648767857288,
+     "k2_v2_theta1": 1.0,
+     "factors": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "factor_lengths": [
+      1.584962500721156,
+      1.584962500721156,
+      1.584962500721156,
+      1.584962500721156,
+      1.584962500721156,
+      1.584962500721156,
+      1.584962500721156
+     ],
+     "method": "normal_maximal"
+    }
+   ],
+   "comp_rate": 1.403677461028802,
+   "comp_length_sequence": [
+    {
+     "n": 1,
+     "composition_length": 1,
+     "cyclic_prime_factors": 1,
+     "nonabelian_simple_factors": 0
+    },
+    {
+     "n": 2,
+     "composition_length": 4,
+     "cyclic_prime_factors": 4,
+     "nonabelian_simple_factors": 0
+    },
+    {
+     "n": 3,
+     "composition_length": 7,
+     "cyclic_prime_factors": 7,
+     "nonabelian_simple_factors": 0
+    }
+   ],
+   "alpha_class": 0.6809554829656796,
+   "ball_generator_rank": 3,
+   "ball_generator_rank_level": 2,
+   "ball_generator_rank_sequence": [
+    {
+     "n": 1,
+     "order": 3,
+     "mingens": 1
+    },
+    {
+     "n": 2,
+     "order": 81,
+     "mingens": 2
+    },
+    {
+     "n": 3,
+     "order": 2187,
+     "mingens": 2
+    }
+   ],
+   "axis1_comp_rate": 1.403677461028802,
+   "axis2_alpha_class": 0.6809554829656796,
+   "axis3_states": 2,
+   "axis4_ball_generator_rank": 3,
+   "class_rate": 2.24431818486607,
+   "class_rate_prev": null,
+   "order_rate": 3.295836866004329,
+   "abelian_rate": 1.0986122886681096,
+   "alpha": 1.2714332244485194,
+   "alpha_g": 0.7265332711134397,
+   "alpha_trend": null,
+   "orbit_ratio": 88.9999999999999,
+   "heuristic_label": "exponential",
+   "excluded_reason": "orbit_bound",
+   "may_be_subexponential": 0,
+   "class_regime": "class_rich",
+   "ball_census": {
+    "status": "OK",
+    "ball_level": 4,
+    "ball_R": 8,
+    "ball": 1209,
+    "types": 12,
+    "max_fiber": 548,
+    "mean_fiber": 109.81818181818181,
+    "beta": 0.8871936063268491,
+    "gamma_max": 0.788284410868502,
+    "gamma_mean": 0.5873532632120487,
+    "margin": 0.09890919545834709,
+    "h_type": 0.31061333122350004,
+    "ball_last_ratio": 1.5207547169811322,
+    "ball_capped": false,
+    "ball_reached": 8,
+    "provided": true,
+    "note_provided": "ball census supplied from long-run screening; seed_ingest stored provided metrics"
+   },
+   "provided_certificates": {
+    "source": "synthetic_A3",
+    "flags": {
+     "stage1": true,
+     "stage2": false,
+     "capped": false,
+     "margin": 0.09890919545834709,
+     "h_type": 0.31061333122350004
+    },
+    "stage4_exact": null
+   },
+   "notes": "minimization={\"raw_states\": 3, \"minimized_classes\": 3, \"trivial_classes\": 1, \"nontrivial_states\": 2, \"class_sizes\": [1, 1, 1]}; synthetic/higher-state/round2 near-miss seed; source=synthetic_A3; hash=76df65d87b71beeaa1e39030942bbe226c7f7aba; flags={\"stage1\": true, \"stage2\": false, \"capped\": false, \"margin\": 0.09890919545834709, \"h_type\": 0.31061333122350004}; features={\"k1_v2\": 2, \"alpha_class\": 0.6809554829656796, \"comp_rate\": 1.403677461028802, \"class_rate\": 2.24431818486607, \"alpha_trend\": -0.2734667288865603}; stage4={\"status\": null, \"level\": null, \"order\": null, \"final\": null}; post_run_filter=kept; raw_name=synth_03_76df65d8; reduced_states=3; nontrivial_states=2; filter=canonical-mealy+level-profile-invariants; post_run_filter_report=data/post_run_filter_report.json",
+   "source_batch": "data/synthetic_best_seed_batch.json",
+   "script_version": "seed-ingestion-v1.0",
+   "atlas_name_collision": false,
+   "pilot_name_collision": false,
+   "direction_name_collision": false,
+   "input_spec": {
+    "seed_id": "SYNTH_01",
+    "name": "synth_01_76df65d8",
+    "family": "synthetic_best_synthetic_A3",
+    "kind": "mealy",
+    "degree": 3,
+    "states": 3,
+    "alphabet": 3,
+    "transitions": [
+     [
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      2,
+      1
+     ],
+     [
+      2,
+      2,
+      2
+     ]
+    ],
+    "outputs": [
+     "()",
+     "(1,2,3)",
+     "(1,2,3)"
+    ],
+    "horizon": 3,
+    "class_cap": 100000,
+    "chain_order_cap": 5000,
+    "notes": "synthetic/higher-state/round2 near-miss seed; source=synthetic_A3; hash=76df65d87b71beeaa1e39030942bbe226c7f7aba; flags={\"stage1\": true, \"stage2\": false, \"capped\": false, \"margin\": 0.09890919545834709, \"h_type\": 0.31061333122350004}; features={\"k1_v2\": 2, \"alpha_class\": 0.6809554829656796, \"comp_rate\": 1.403677461028802, \"class_rate\": 2.24431818486607, \"alpha_trend\": -0.2734667288865603}; stage4={\"status\": null, \"level\": null, \"order\": null, \"final\": null}; post_run_filter=kept; raw_name=synth_03_76df65d8; reduced_states=3; nontrivial_states=2; filter=canonical-mealy+level-profile-invariants; post_run_filter_report=data/post_run_filter_report.json",
+    "provided_ball_census": {
+     "status": "OK",
+     "ball_level": 4,
+     "ball_R": 8,
+     "ball": 1209,
+     "types": 12,
+     "max_fiber": 548,
+     "mean_fiber": 109.81818181818181,
+     "beta": 0.8871936063268491,
+     "gamma_max": 0.788284410868502,
+     "gamma_mean": 0.5873532632120487,
+     "margin": 0.09890919545834709,
+     "h_type": 0.31061333122350004,
+     "ball_last_ratio": 1.5207547169811322,
+     "ball_capped": false,
+     "ball_reached": 8
+    },
+    "provided_certificates": {
+     "source": "synthetic_A3",
+     "flags": {
+      "stage1": true,
+      "stage2": false,
+      "capped": false,
+      "margin": 0.09890919545834709,
+      "h_type": 0.31061333122350004
+     },
+     "stage4_exact": null
+    },
+    "_batch": "/home/pedro/Documents/code/geometry_cohomology_gap/data/synthetic_best_seed_batch.json",
+    "max_points": 20000
+   }
+  },
+  {
+   "name": "synth_02_e7b553b6",
+   "seed_id": "SYNTH_02",
+   "family": "synthetic_best_higher_state_synthetic",
+   "kind": "mealy",
+   "degree": 3,
+   "states": 5,
+   "k1_v2": 4,
+   "k1_norm_v2": 0.5449702648457346,
+   "k2_v2_theta0": 0.6812128310571683,
+   "k2_v2_theta05": 0.8406064155285842,
+   "k2_v2_theta1": 1.0,
+   "k3_level": 0,
+   "k3": 0.0,
+   "structural_label": "other",
+   "label_source": "computed from level structure / evidence-only rule",
+   "level_n": 2,
+   "level_order_n": 162,
+   "order_or_growth": "exponential/label=heuristic_rate (seed screening)",
+   "finite": false,
+   "simple_nonabelian": false,
+   "solvable": true,
+   "metabelian": false,
+   "order_sequence": [
+    6,
+    162,
+    354294
+   ],
+   "class_sequence": [
+    3,
+    13,
+    0
+   ],
+   "level_profiles": [
+    {
+     "n": 1,
+     "order": 6,
+     "classes": 3,
+     "derived2": 1,
+     "abelian": "2",
+     "simple": false,
+     "solvable": true,
+     "status": "OK",
+     "mingens": 2,
+     "composition_length": 2,
+     "cyclic_prime_factors": 2,
+     "nonabelian_simple_factors": 0,
+     "composition_method": "normal_maximal",
+     "k2_v2_theta0": 0.7737056144690833,
+     "k2_v2_theta05": 0.8868528072345416,
+     "k2_v2_theta1": 1.0,
+     "factors": [
+      2,
+      3
+     ],
+     "factor_lengths": [
+      1.0,
+      1.584962500721156
+     ],
+     "method": "normal_maximal"
+    },
+    {
+     "n": 2,
+     "order": 162,
+     "classes": 13,
+     "derived2": 9,
+     "abelian": "2",
+     "simple": false,
+     "solvable": true,
+     "status": "OK",
+     "mingens": 3,
+     "composition_length": 5,
+     "cyclic_prime_factors": 5,
+     "nonabelian_simple_factors": 0,
+     "composition_method": "normal_maximal",
+     "k2_v2_theta0": 0.6812128310571683,
+     "k2_v2_theta05": 0.8406064155285842,
+     "k2_v2_theta1": 1.0,
+     "factors": [
+      2,
+      3,
+      3,
+      3,
+      3
+     ],
+     "factor_lengths": [
+      1.0,
+      1.584962500721156,
+      1.584962500721156,
+      1.584962500721156,
+      1.584962500721156
+     ],
+     "method": "normal_maximal"
+    },
+    {
+     "n": 3,
+     "order": 354294,
+     "classes": 0,
+     "derived2": 0,
+     "abelian": "-",
+     "simple": false,
+     "solvable": false,
+     "status": "ORDER_BOUND",
+     "mingens": null,
+     "composition_length": null,
+     "cyclic_prime_factors": null,
+     "nonabelian_simple_factors": null,
+     "composition_method": null,
+     "k2_v2_theta0": null,
+     "k2_v2_theta05": null,
+     "k2_v2_theta1": null,
+     "factors": null,
+     "factor_lengths": null,
+     "method": "AMBIGUOUS/no chain"
+    }
+   ],
+   "comp_rate": 1.3219280948873622,
+   "comp_length_sequence": [
+    {
+     "n": 1,
+     "composition_length": 2,
+     "cyclic_prime_factors": 2,
+     "nonabelian_simple_factors": 0
+    },
+    {
+     "n": 2,
+     "composition_length": 5,
+     "cyclic_prime_factors": 5,
+     "nonabelian_simple_factors": 0
+    },
+    {
+     "n": 3,
+     "composition_length": null,
+     "cyclic_prime_factors": null,
+     "nonabelian_simple_factors": null
+    }
+   ],
+   "alpha_class": 0.44490583982426424,
+   "ball_generator_rank": 2,
+   "ball_generator_rank_level": 3,
+   "ball_generator_rank_sequence": [
+    {
+     "n": 1,
+     "order": 6,
+     "mingens": 2
+    },
+    {
+     "n": 2,
+     "order": 162,
+     "mingens": 3
+    },
+    {
+     "n": 3,
+     "order": 354294,
+     "mingens": null
+    }
+   ],
+   "axis1_comp_rate": 1.3219280948873622,
+   "axis2_alpha_class": 0.44490583982426424,
+   "axis3_states": 4,
+   "axis4_ball_generator_rank": 2,
+   "class_rate": 1.466337068793427,
+   "class_rate_prev": null,
+   "order_rate": 3.2958368660043287,
+   "abelian_rate": 0.0,
+   "alpha": 0.5836793798681982,
+   "alpha_g": 0.5041574033102567,
+   "alpha_trend": -0.4163206201318018,
+   "orbit_ratio": 0.3209876543209877,
+   "heuristic_label": "exponential",
+   "excluded_reason": "heuristic_rate",
+   "may_be_subexponential": 0,
+   "class_regime": "class_rich",
+   "ball_census": {
+    "status": "OK",
+    "ball_level": 4,
+    "ball_R": 8,
+    "ball": 5165,
+    "types": 29,
+    "max_fiber": 1610,
+    "mean_fiber": 184.42857142857142,
+    "beta": 1.0687075476942174,
+    "gamma_max": 0.9229986822473136,
+    "gamma_mean": 0.6521577802239161,
+    "margin": 0.14570886544690376,
+    "h_type": 0.42091197874830927,
+    "ball_last_ratio": 2.4987905176584424,
+    "ball_capped": false,
+    "ball_reached": 8,
+    "provided": true,
+    "note_provided": "ball census supplied from long-run screening; seed_ingest stored provided metrics"
+   },
+   "provided_certificates": {
+    "source": "higher_state_synthetic",
+    "flags": {
+     "stage1": true,
+     "stage2": false,
+     "capped": false
+    },
+    "stage4_exact": {
+     "status": "ORDER_BOUND",
+     "level": 3,
+     "order": 10001,
+     "order_cap": 10000,
+     "note": "group order exceeded cap"
+    }
+   },
+   "notes": "minimization={\"raw_states\": 5, \"minimized_classes\": 4, \"trivial_classes\": 0, \"nontrivial_states\": 4, \"class_sizes\": [1, 1, 1, 2]}; synthetic/higher-state/round2 near-miss seed; source=higher_state_synthetic; hash=e7b553b623ef474c4d76055f9452756ed4b0b3d4; flags={\"stage1\": true, \"stage2\": false, \"capped\": false}; features={\"k1_v2\": 4, \"alpha_class\": 0.44490583982426424, \"comp_rate\": 1.3219280948873622, \"class_rate\": 1.466337068793427, \"alpha_trend\": -0.10898978945520177}; stage4={\"status\": \"ORDER_BOUND\", \"level\": 3, \"order\": 10001, \"final\": null}; post_run_filter=kept; raw_name=synth_04_e7b553b6; reduced_states=4; nontrivial_states=4; filter=canonical-mealy+level-profile-invariants; post_run_filter_report=data/post_run_filter_report.json",
+   "source_batch": "data/synthetic_best_seed_batch.json",
+   "script_version": "seed-ingestion-v1.0",
+   "atlas_name_collision": false,
+   "pilot_name_collision": false,
+   "direction_name_collision": false,
+   "input_spec": {
+    "seed_id": "SYNTH_02",
+    "name": "synth_02_e7b553b6",
+    "family": "synthetic_best_higher_state_synthetic",
+    "kind": "mealy",
+    "degree": 3,
+    "states": 5,
+    "alphabet": 3,
+    "transitions": [
+     [
+      3,
+      3,
+      2
+     ],
+     [
+      1,
+      1,
+      1
+     ],
+     [
+      4,
+      1,
+      1
+     ],
+     [
+      3,
+      3,
+      2
+     ],
+     [
+      2,
+      2,
+      2
+     ]
+    ],
+    "outputs": [
+     "(1,2)",
+     "(1,2)",
+     "(2,3)",
+     "(1,2)",
+     "(1,2)"
+    ],
+    "horizon": 3,
+    "class_cap": 100000,
+    "chain_order_cap": 5000,
+    "notes": "synthetic/higher-state/round2 near-miss seed; source=higher_state_synthetic; hash=e7b553b623ef474c4d76055f9452756ed4b0b3d4; flags={\"stage1\": true, \"stage2\": false, \"capped\": false}; features={\"k1_v2\": 4, \"alpha_class\": 0.44490583982426424, \"comp_rate\": 1.3219280948873622, \"class_rate\": 1.466337068793427, \"alpha_trend\": -0.10898978945520177}; stage4={\"status\": \"ORDER_BOUND\", \"level\": 3, \"order\": 10001, \"final\": null}; post_run_filter=kept; raw_name=synth_04_e7b553b6; reduced_states=4; nontrivial_states=4; filter=canonical-mealy+level-profile-invariants; post_run_filter_report=data/post_run_filter_report.json",
+    "provided_ball_census": {
+     "status": "OK",
+     "ball_level": 4,
+     "ball_R": 8,
+     "ball": 5165,
+     "types": 29,
+     "max_fiber": 1610,
+     "mean_fiber": 184.42857142857142,
+     "beta": 1.0687075476942174,
+     "gamma_max": 0.9229986822473136,
+     "gamma_mean": 0.6521577802239161,
+     "margin": 0.14570886544690376,
+     "h_type": 0.42091197874830927,
+     "ball_last_ratio": 2.4987905176584424,
+     "ball_capped": false,
+     "ball_reached": 8
+    },
+    "provided_certificates": {
+     "source": "higher_state_synthetic",
+     "flags": {
+      "stage1": true,
+      "stage2": false,
+      "capped": false
+     },
+     "stage4_exact": {
+      "status": "ORDER_BOUND",
+      "level": 3,
+      "order": 10001,
+      "order_cap": 10000,
+      "note": "group order exceeded cap"
+     }
+    },
+    "_batch": "/home/pedro/Documents/code/geometry_cohomology_gap/data/synthetic_best_seed_batch.json",
+    "max_points": 20000
+   }
+  },
+  {
+   "name": "synth_03_7425d622",
+   "seed_id": "SYNTH_03",
+   "family": "synthetic_best_higher_state_synthetic",
+   "kind": "mealy",
+   "degree": 3,
+   "states": 5,
+   "k1_v2": 4,
+   "k1_norm_v2": 0.5449702648457346,
+   "k2_v2_theta0": 0.6812128310571683,
+   "k2_v2_theta05": 0.8406064155285842,
+   "k2_v2_theta1": 1.0,
+   "k3_level": 0,
+   "k3": 0.0,
+   "structural_label": "other",
+   "label_source": "computed from level structure / evidence-only rule",
+   "level_n": 2,
+   "level_order_n": 162,
+   "order_or_growth": "exponential/label=heuristic_rate (seed screening)",
+   "finite": false,
+   "simple_nonabelian": false,
+   "solvable": true,
+   "metabelian": false,
+   "order_sequence": [
+    6,
+    162,
+    3188646
+   ],
+   "class_sequence": [
+    3,
+    13,
+    0
+   ],
+   "level_profiles": [
+    {
+     "n": 1,
+     "order": 6,
+     "classes": 3,
+     "derived2": 1,
+     "abelian": "2",
+     "simple": false,
+     "solvable": true,
+     "status": "OK",
+     "mingens": 2,
+     "composition_length": 2,
+     "cyclic_prime_factors": 2,
+     "nonabelian_simple_factors": 0,
+     "composition_method": "normal_maximal",
+     "k2_v2_theta0": 0.7737056144690833,
+     "k2_v2_theta05": 0.8868528072345416,
+     "k2_v2_theta1": 1.0,
+     "factors": [
+      2,
+      3
+     ],
+     "factor_lengths": [
+      1.0,
+      1.584962500721156
+     ],
+     "method": "normal_maximal"
+    },
+    {
+     "n": 2,
+     "order": 162,
+     "classes": 13,
+     "derived2": 9,
+     "abelian": "2",
+     "simple": false,
+     "solvable": true,
+     "status": "OK",
+     "mingens": 3,
+     "composition_length": 5,
+     "cyclic_prime_factors": 5,
+     "nonabelian_simple_factors": 0,
+     "composition_method": "normal_maximal",
+     "k2_v2_theta0": 0.6812128310571683,
+     "k2_v2_theta05": 0.8406064155285842,
+     "k2_v2_theta1": 1.0,
+     "factors": [
+      2,
+      3,
+      3,
+      3,
+      3
+     ],
+     "factor_lengths": [
+      1.0,
+      1.584962500721156,
+      1.584962500721156,
+      1.584962500721156,
+      1.584962500721156
+     ],
+     "method": "normal_maximal"
+    },
+    {
+     "n": 3,
+     "order": 3188646,
+     "classes": 0,
+     "derived2": 0,
+     "abelian": "-",
+     "simple": false,
+     "solvable": false,
+     "status": "ORDER_BOUND",
+     "mingens": null,
+     "composition_length": null,
+     "cyclic_prime_factors": null,
+     "nonabelian_simple_factors": null,
+     "composition_method": null,
+     "k2_v2_theta0": null,
+     "k2_v2_theta05": null,
+     "k2_v2_theta1": null,
+     "factors": null,
+     "factor_lengths": null,
+     "method": "AMBIGUOUS/no chain"
+    }
+   ],
+   "comp_rate": 1.3219280948873622,
+   "comp_length_sequence": [
+    {
+     "n": 1,
+     "composition_length": 2,
+     "cyclic_prime_factors": 2,
+     "nonabelian_simple_factors": 0
+    },
+    {
+     "n": 2,
+     "composition_length": 5,
+     "cyclic_prime_factors": 5,
+     "nonabelian_simple_factors": 0
+    },
+    {
+     "n": 3,
+     "composition_length": null,
+     "cyclic_prime_factors": null,
+     "nonabelian_simple_factors": null
+    }
+   ],
+   "alpha_class": 0.44490583982426424,
+   "ball_generator_rank": 2,
+   "ball_generator_rank_level": 3,
+   "ball_generator_rank_sequence": [
+    {
+     "n": 1,
+     "order": 6,
+     "mingens": 2
+    },
+    {
+     "n": 2,
+     "order": 162,
+     "mingens": 3
+    },
+    {
+     "n": 3,
+     "order": 3188646,
+     "mingens": null
+    }
+   ],
+   "axis1_comp_rate": 1.3219280948873622,
+   "axis2_alpha_class": 0.44490583982426424,
+   "axis3_states": 4,
+   "axis4_ball_generator_rank": 2,
+   "class_rate": 1.466337068793427,
+   "class_rate_prev": null,
+   "order_rate": 3.2958368660043287,
+   "abelian_rate": 0.0,
+   "alpha": 0.5836793798681982,
+   "alpha_g": 0.5041574033102567,
+   "alpha_trend": -0.4163206201318018,
+   "orbit_ratio": 0.3209876543209877,
+   "heuristic_label": "exponential",
+   "excluded_reason": "heuristic_rate",
+   "may_be_subexponential": 0,
+   "class_regime": "class_rich",
+   "ball_census": {
+    "status": "OK",
+    "ball_level": 4,
+    "ball_R": 8,
+    "ball": 5845,
+    "types": 40,
+    "max_fiber": 1792,
+    "mean_fiber": 149.84615384615384,
+    "beta": 1.0841677342382712,
+    "gamma_max": 0.9363859491918595,
+    "gamma_mean": 0.6262011408426179,
+    "margin": 0.1477817850464117,
+    "h_type": 0.46110993176424203,
+    "ball_last_ratio": 2.5118177911474002,
+    "ball_capped": false,
+    "ball_reached": 8,
+    "provided": true,
+    "note_provided": "ball census supplied from long-run screening; seed_ingest stored provided metrics"
+   },
+   "provided_certificates": {
+    "source": "higher_state_synthetic",
+    "flags": {
+     "stage1": true,
+     "stage2": false,
+     "capped": false
+    },
+    "stage4_exact": {
+     "status": "ORDER_BOUND",
+     "level": 3,
+     "order": 10001,
+     "order_cap": 10000,
+     "note": "group order exceeded cap"
+    }
+   },
+   "notes": "minimization={\"raw_states\": 5, \"minimized_classes\": 4, \"trivial_classes\": 0, \"nontrivial_states\": 4, \"class_sizes\": [1, 1, 1, 2]}; synthetic/higher-state/round2 near-miss seed; source=higher_state_synthetic; hash=7425d62227bdaa41ca60e8d5b5816f225abd9bf1; flags={\"stage1\": true, \"stage2\": false, \"capped\": false}; features={\"k1_v2\": 4, \"alpha_class\": 0.44490583982426424, \"comp_rate\": 1.3219280948873622, \"class_rate\": 1.466337068793427, \"alpha_trend\": -0.10898978945520177}; stage4={\"status\": \"ORDER_BOUND\", \"level\": 3, \"order\": 10001, \"final\": null}; post_run_filter=kept; raw_name=synth_05_7425d622; reduced_states=4; nontrivial_states=4; filter=canonical-mealy+level-profile-invariants; post_run_filter_report=data/post_run_filter_report.json",
+   "source_batch": "data/synthetic_best_seed_batch.json",
+   "script_version": "seed-ingestion-v1.0",
+   "atlas_name_collision": false,
+   "pilot_name_collision": false,
+   "direction_name_collision": false,
+   "input_spec": {
+    "seed_id": "SYNTH_03",
+    "name": "synth_03_7425d622",
+    "family": "synthetic_best_higher_state_synthetic",
+    "kind": "mealy",
+    "degree": 3,
+    "states": 5,
+    "alphabet": 3,
+    "transitions": [
+     [
+      3,
+      3,
+      2
+     ],
+     [
+      1,
+      5,
+      5
+     ],
+     [
+      5,
+      1,
+      1
+     ],
+     [
+      3,
+      3,
+      5
+     ],
+     [
+      3,
+      3,
+      2
+     ]
+    ],
+    "outputs": [
+     "(1,2)",
+     "(1,2)",
+     "(2,3)",
+     "(1,2)",
+     "(1,2)"
+    ],
+    "horizon": 3,
+    "class_cap": 100000,
+    "chain_order_cap": 5000,
+    "notes": "synthetic/higher-state/round2 near-miss seed; source=higher_state_synthetic; hash=7425d62227bdaa41ca60e8d5b5816f225abd9bf1; flags={\"stage1\": true, \"stage2\": false, \"capped\": false}; features={\"k1_v2\": 4, \"alpha_class\": 0.44490583982426424, \"comp_rate\": 1.3219280948873622, \"class_rate\": 1.466337068793427, \"alpha_trend\": -0.10898978945520177}; stage4={\"status\": \"ORDER_BOUND\", \"level\": 3, \"order\": 10001, \"final\": null}; post_run_filter=kept; raw_name=synth_05_7425d622; reduced_states=4; nontrivial_states=4; filter=canonical-mealy+level-profile-invariants; post_run_filter_report=data/post_run_filter_report.json",
+    "provided_ball_census": {
+     "status": "OK",
+     "ball_level": 4,
+     "ball_R": 8,
+     "ball": 5845,
+     "types": 40,
+     "max_fiber": 1792,
+     "mean_fiber": 149.84615384615384,
+     "beta": 1.0841677342382712,
+     "gamma_max": 0.9363859491918595,
+     "gamma_mean": 0.6262011408426179,
+     "margin": 0.1477817850464117,
+     "h_type": 0.46110993176424203,
+     "ball_last_ratio": 2.5118177911474002,
+     "ball_capped": false,
+     "ball_reached": 8
+    },
+    "provided_certificates": {
+     "source": "higher_state_synthetic",
+     "flags": {
+      "stage1": true,
+      "stage2": false,
+      "capped": false
+     },
+     "stage4_exact": {
+      "status": "ORDER_BOUND",
+      "level": 3,
+      "order": 10001,
+      "order_cap": 10000,
+      "note": "group order exceeded cap"
+     }
+    },
+    "_batch": "/home/pedro/Documents/code/geometry_cohomology_gap/data/synthetic_best_seed_batch.json",
+    "max_points": 20000
+   }
+  },
+  {
+   "name": "synth_04_20ef5646",
+   "seed_id": "SYNTH_04",
+   "family": "synthetic_best_higher_state_synthetic",
+   "kind": "mealy",
+   "degree": 3,
+   "states": 6,
+   "k1_v2": 4,
+   "k1_norm_v2": 0.5449702648457346,
+   "k2_v2_theta0": 0.6812128310571683,
+   "k2_v2_theta05": 0.8406064155285842,
+   "k2_v2_theta1": 1.0,
+   "k3_level": 0,
+   "k3": 0.0,
+   "structural_label": "other",
+   "label_source": "computed from level structure / evidence-only rule",
+   "level_n": 2,
+   "level_order_n": 162,
+   "order_or_growth": "exponential/label=heuristic_rate (seed screening)",
+   "finite": false,
+   "simple_nonabelian": false,
+   "solvable": true,
+   "metabelian": false,
+   "order_sequence": [
+    6,
+    162,
+    354294
+   ],
+   "class_sequence": [
+    3,
+    13,
+    0
+   ],
+   "level_profiles": [
+    {
+     "n": 1,
+     "order": 6,
+     "classes": 3,
+     "derived2": 1,
+     "abelian": "2",
+     "simple": false,
+     "solvable": true,
+     "status": "OK",
+     "mingens": 2,
+     "composition_length": 2,
+     "cyclic_prime_factors": 2,
+     "nonabelian_simple_factors": 0,
+     "composition_method": "normal_maximal",
+     "k2_v2_theta0": 0.7737056144690833,
+     "k2_v2_theta05": 0.8868528072345416,
+     "k2_v2_theta1": 1.0,
+     "factors": [
+      2,
+      3
+     ],
+     "factor_lengths": [
+      1.0,
+      1.584962500721156
+     ],
+     "method": "normal_maximal"
+    },
+    {
+     "n": 2,
+     "order": 162,
+     "classes": 13,
+     "derived2": 9,
+     "abelian": "2",
+     "simple": false,
+     "solvable": true,
+     "status": "OK",
+     "mingens": 3,
+     "composition_length": 5,
+     "cyclic_prime_factors": 5,
+     "nonabelian_simple_factors": 0,
+     "composition_method": "normal_maximal",
+     "k2_v2_theta0": 0.6812128310571683,
+     "k2_v2_theta05": 0.8406064155285842,
+     "k2_v2_theta1": 1.0,
+     "factors": [
+      2,
+      3,
+      3,
+      3,
+      3
+     ],
+     "factor_lengths": [
+      1.0,
+      1.584962500721156,
+      1.584962500721156,
+      1.584962500721156,
+      1.584962500721156
+     ],
+     "method": "normal_maximal"
+    },
+    {
+     "n": 3,
+     "order": 354294,
+     "classes": 0,
+     "derived2": 0,
+     "abelian": "-",
+     "simple": false,
+     "solvable": false,
+     "status": "ORDER_BOUND",
+     "mingens": null,
+     "composition_length": null,
+     "cyclic_prime_factors": null,
+     "nonabelian_simple_factors": null,
+     "composition_method": null,
+     "k2_v2_theta0": null,
+     "k2_v2_theta05": null,
+     "k2_v2_theta1": null,
+     "factors": null,
+     "factor_lengths": null,
+     "method": "AMBIGUOUS/no chain"
+    }
+   ],
+   "comp_rate": 1.3219280948873622,
+   "comp_length_sequence": [
+    {
+     "n": 1,
+     "composition_length": 2,
+     "cyclic_prime_factors": 2,
+     "nonabelian_simple_factors": 0
+    },
+    {
+     "n": 2,
+     "composition_length": 5,
+     "cyclic_prime_factors": 5,
+     "nonabelian_simple_factors": 0
+    },
+    {
+     "n": 3,
+     "composition_length": null,
+     "cyclic_prime_factors": null,
+     "nonabelian_simple_factors": null
+    }
+   ],
+   "alpha_class": 0.44490583982426424,
+   "ball_generator_rank": 2,
+   "ball_generator_rank_level": 3,
+   "ball_generator_rank_sequence": [
+    {
+     "n": 1,
+     "order": 6,
+     "mingens": 2
+    },
+    {
+     "n": 2,
+     "order": 162,
+     "mingens": 3
+    },
+    {
+     "n": 3,
+     "order": 354294,
+     "mingens": null
+    }
+   ],
+   "axis1_comp_rate": 1.3219280948873622,
+   "axis2_alpha_class": 0.44490583982426424,
+   "axis3_states": 4,
+   "axis4_ball_generator_rank": 2,
+   "class_rate": 1.466337068793427,
+   "class_rate_prev": null,
+   "order_rate": 3.2958368660043287,
+   "abelian_rate": 0.0,
+   "alpha": 0.5836793798681982,
+   "alpha_g": 0.5041574033102567,
+   "alpha_trend": -0.4163206201318018,
+   "orbit_ratio": 0.3209876543209877,
+   "heuristic_label": "exponential",
+   "excluded_reason": "heuristic_rate",
+   "may_be_subexponential": 0,
+   "class_regime": "class_rich",
+   "ball_census": {
+    "status": "OK",
+    "ball_level": 4,
+    "ball_R": 8,
+    "ball": 6379,
+    "types": 38,
+    "max_fiber": 1906,
+    "mean_fiber": 172.3783783783784,
+    "beta": 1.0950958280302445,
+    "gamma_max": 0.9440952605267684,
+    "gamma_mean": 0.6437114918657223,
+    "margin": 0.15100056750347612,
+    "h_type": 0.4546982699657982,
+    "ball_last_ratio": 2.5983706720977597,
+    "ball_capped": false,
+    "ball_reached": 8,
+    "provided": true,
+    "note_provided": "ball census supplied from long-run screening; seed_ingest stored provided metrics"
+   },
+   "provided_certificates": {
+    "source": "higher_state_synthetic",
+    "flags": {
+     "stage1": true,
+     "stage2": false,
+     "capped": false
+    },
+    "stage4_exact": {
+     "status": "ORDER_BOUND",
+     "level": 3,
+     "order": 10001,
+     "order_cap": 10000,
+     "note": "group order exceeded cap"
+    }
+   },
+   "notes": "minimization={\"raw_states\": 6, \"minimized_classes\": 4, \"trivial_classes\": 0, \"nontrivial_states\": 4, \"class_sizes\": [1, 1, 2, 2]}; synthetic/higher-state/round2 near-miss seed; source=higher_state_synthetic; hash=20ef56463e4683a3380e7085dad5efb45404e5e2; flags={\"stage1\": true, \"stage2\": false, \"capped\": false}; features={\"k1_v2\": 4, \"alpha_class\": 0.44490583982426424, \"comp_rate\": 1.3219280948873622, \"class_rate\": 1.466337068793427, \"alpha_trend\": -0.10898978945520177}; stage4={\"status\": \"ORDER_BOUND\", \"level\": 3, \"order\": 10001, \"final\": null}; post_run_filter=kept; raw_name=synth_06_20ef5646; reduced_states=4; nontrivial_states=4; filter=canonical-mealy+level-profile-invariants; post_run_filter_report=data/post_run_filter_report.json",
+   "source_batch": "data/synthetic_best_seed_batch.json",
+   "script_version": "seed-ingestion-v1.0",
+   "atlas_name_collision": false,
+   "pilot_name_collision": false,
+   "direction_name_collision": false,
+   "input_spec": {
+    "seed_id": "SYNTH_04",
+    "name": "synth_04_20ef5646",
+    "family": "synthetic_best_higher_state_synthetic",
+    "kind": "mealy",
+    "degree": 3,
+    "states": 6,
+    "alphabet": 3,
+    "transitions": [
+     [
+      3,
+      3,
+      2
+     ],
+     [
+      1,
+      1,
+      1
+     ],
+     [
+      5,
+      5,
+      5
+     ],
+     [
+      3,
+      3,
+      2
+     ],
+     [
+      4,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1
+     ]
+    ],
+    "outputs": [
+     "(1,2)",
+     "(1,2)",
+     "(2,3)",
+     "(1,2)",
+     "(2,3)",
+     "(1,2)"
+    ],
+    "horizon": 3,
+    "class_cap": 100000,
+    "chain_order_cap": 5000,
+    "notes": "synthetic/higher-state/round2 near-miss seed; source=higher_state_synthetic; hash=20ef56463e4683a3380e7085dad5efb45404e5e2; flags={\"stage1\": true, \"stage2\": false, \"capped\": false}; features={\"k1_v2\": 4, \"alpha_class\": 0.44490583982426424, \"comp_rate\": 1.3219280948873622, \"class_rate\": 1.466337068793427, \"alpha_trend\": -0.10898978945520177}; stage4={\"status\": \"ORDER_BOUND\", \"level\": 3, \"order\": 10001, \"final\": null}; post_run_filter=kept; raw_name=synth_06_20ef5646; reduced_states=4; nontrivial_states=4; filter=canonical-mealy+level-profile-invariants; post_run_filter_report=data/post_run_filter_report.json",
+    "provided_ball_census": {
+     "status": "OK",
+     "ball_level": 4,
+     "ball_R": 8,
+     "ball": 6379,
+     "types": 38,
+     "max_fiber": 1906,
+     "mean_fiber": 172.3783783783784,
+     "beta": 1.0950958280302445,
+     "gamma_max": 0.9440952605267684,
+     "gamma_mean": 0.6437114918657223,
+     "margin": 0.15100056750347612,
+     "h_type": 0.4546982699657982,
+     "ball_last_ratio": 2.5983706720977597,
+     "ball_capped": false,
+     "ball_reached": 8
+    },
+    "provided_certificates": {
+     "source": "higher_state_synthetic",
+     "flags": {
+      "stage1": true,
+      "stage2": false,
+      "capped": false
+     },
+     "stage4_exact": {
+      "status": "ORDER_BOUND",
+      "level": 3,
+      "order": 10001,
+      "order_cap": 10000,
+      "note": "group order exceeded cap"
+     }
+    },
+    "_batch": "/home/pedro/Documents/code/geometry_cohomology_gap/data/synthetic_best_seed_batch.json",
+    "max_points": 20000
+   }
+  },
+  {
+   "name": "synth_05_b96d9a33",
+   "seed_id": "SYNTH_05",
+   "family": "synthetic_best_higher_state_synthetic",
+   "kind": "mealy",
+   "degree": 4,
+   "states": 6,
+   "k1_v2": 5,
+   "k1_norm_v2": 0.2867862516233897,
+   "k2_v2_theta0": 0.6309297535714574,
+   "k2_v2_theta05": 0.8154648767857287,
+   "k2_v2_theta1": 1.0,
+   "k3_level": 0,
+   "k3": 0.0,
+   "structural_label": "solvable",
+   "label_source": "level-wise metabelian evidence (atlas rule)",
+   "level_n": 3,
+   "level_order_n": 177147,
+   "order_or_growth": "exponential/label=orbit_bound (seed screening)",
+   "finite": false,
+   "simple_nonabelian": false,
+   "solvable": false,
+   "metabelian": true,
+   "order_sequence": [
+    3,
+    27,
+    177147
+   ],
+   "class_sequence": [
+    3,
+    11,
+    0
+   ],
+   "level_profiles": [
+    {
+     "n": 1,
+     "order": 3,
+     "classes": 3,
+     "derived2": 1,
+     "abelian": "3",
+     "simple": true,
+     "solvable": true,
+     "status": "OK",
+     "mingens": 1,
+     "composition_length": 1,
+     "cyclic_prime_factors": 1,
+     "nonabelian_simple_factors": 0,
+     "composition_method": "normal_maximal",
+     "k2_v2_theta0": 0.6309297535714575,
+     "k2_v2_theta05": 0.8154648767857288,
+     "k2_v2_theta1": 1.0,
+     "factors": [
+      3
+     ],
+     "factor_lengths": [
+      1.584962500721156
+     ],
+     "method": "normal_maximal"
+    },
+    {
+     "n": 2,
+     "order": 27,
+     "classes": 11,
+     "derived2": 1,
+     "abelian": "3,3",
+     "simple": false,
+     "solvable": true,
+     "status": "OK",
+     "mingens": 2,
+     "composition_length": 3,
+     "cyclic_prime_factors": 3,
+     "nonabelian_simple_factors": 0,
+     "composition_method": "normal_maximal",
+     "k2_v2_theta0": 0.6309297535714575,
+     "k2_v2_theta05": 0.8154648767857288,
+     "k2_v2_theta1": 1.0,
+     "factors": [
+      3,
+      3,
+      3
+     ],
+     "factor_lengths": [
+      1.584962500721156,
+      1.584962500721156,
+      1.584962500721156
+     ],
+     "method": "normal_maximal"
+    },
+    {
+     "n": 3,
+     "order": 177147,
+     "classes": 0,
+     "derived2": 0,
+     "abelian": "-",
+     "simple": false,
+     "solvable": false,
+     "status": "ORDER_BOUND",
+     "mingens": null,
+     "composition_length": 11,
+     "cyclic_prime_factors": 11,
+     "nonabelian_simple_factors": 0,
+     "composition_method": "p_group_theorem (order factorization)",
+     "k2_v2_theta0": 0.6309297535714574,
+     "k2_v2_theta05": 0.8154648767857287,
+     "k2_v2_theta1": 1.0,
+     "factors": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "factor_lengths": [
+      1.584962500721156,
+      1.584962500721156,
+      1.584962500721156,
+      1.584962500721156,
+      1.584962500721156,
+      1.584962500721156,
+      1.584962500721156,
+      1.584962500721156,
+      1.584962500721156,
+      1.584962500721156,
+      1.584962500721156
+     ],
+     "method": "p_group_theorem (GAP chain bound)"
+    }
+   ],
+   "comp_rate": 1.7297158093186487,
+   "comp_length_sequence": [
+    {
+     "n": 1,
+     "composition_length": 1,
+     "cyclic_prime_factors": 1,
+     "nonabelian_simple_factors": 0
+    },
+    {
+     "n": 2,
+     "composition_length": 3,
+     "cyclic_prime_factors": 3,
+     "nonabelian_simple_factors": 0
+    },
+    {
+     "n": 3,
+     "composition_length": 11,
+     "cyclic_prime_factors": 11,
+     "nonabelian_simple_factors": 0
+    }
+   ],
+   "alpha_class": 0.5913291693220691,
+   "ball_generator_rank": 2,
+   "ball_generator_rank_level": 2,
+   "ball_generator_rank_sequence": [
+    {
+     "n": 1,
+     "order": 3,
+     "mingens": 1
+    },
+    {
+     "n": 2,
+     "order": 27,
+     "mingens": 2
+    },
+    {
+     "n": 3,
+     "order": 177147,
+     "mingens": null
+    }
+   ],
+   "axis1_comp_rate": 1.7297158093186487,
+   "axis2_alpha_class": 0.5913291693220691,
+   "axis3_states": 5,
+   "axis4_ball_generator_rank": 2,
+   "class_rate": 1.2992829841302609,
+   "class_rate_prev": null,
+   "order_rate": 2.197224577336219,
+   "abelian_rate": 1.0986122886681098,
+   "alpha": 2.182658338644138,
+   "alpha_g": 0.7275527795480461,
+   "alpha_trend": null,
+   "orbit_ratio": 33.000000000000014,
+   "heuristic_label": "exponential",
+   "excluded_reason": "orbit_bound",
+   "may_be_subexponential": 0,
+   "class_regime": "class_rich",
+   "ball_census": {
+    "status": "OK",
+    "ball_level": 3,
+    "ball_R": 8,
+    "ball": 50000,
+    "types": 21,
+    "max_fiber": 32350,
+    "mean_fiber": 2499.95,
+    "beta": 1.3524722855512854,
+    "gamma_max": 1.2980461624911308,
+    "gamma_mean": 0.9780032513320361,
+    "margin": 0.054426123060154596,
+    "h_type": 0.3805653047154279,
+    "ball_last_ratio": 1.3189480070695614,
+    "ball_capped": true,
+    "ball_reached": 6,
+    "provided": true,
+    "note_provided": "ball census supplied from long-run screening; seed_ingest stored provided metrics"
+   },
+   "provided_certificates": {
+    "source": "higher_state_synthetic",
+    "flags": {
+     "stage1": false,
+     "stage2": false,
+     "capped": true
+    },
+    "stage4_exact": {
+     "status": "ORDER_BOUND",
+     "level": 3,
+     "order": 10001,
+     "order_cap": 10000,
+     "note": "group order exceeded cap"
+    }
+   },
+   "notes": "minimization={\"raw_states\": 6, \"minimized_classes\": 6, \"trivial_classes\": 1, \"nontrivial_states\": 5, \"class_sizes\": [1, 1, 1, 1, 1, 1]}; synthetic/higher-state/round2 near-miss seed; source=higher_state_synthetic; hash=b96d9a33649e4996292cc0dfb791041008349a3d; flags={\"stage1\": false, \"stage2\": false, \"capped\": true}; features={\"k1_v2\": 5, \"alpha_class\": 0.5913291693220691, \"comp_rate\": 1.584962500721156, \"class_rate\": 1.2992829841302609, \"alpha_trend\": -0.2724472204519539}; stage4={\"status\": \"ORDER_BOUND\", \"level\": 3, \"order\": 10001, \"final\": null}; post_run_filter=kept; raw_name=synth_11_b96d9a33; reduced_states=6; nontrivial_states=5; filter=canonical-mealy+level-profile-invariants; post_run_filter_report=data/post_run_filter_report.json",
+   "source_batch": "data/synthetic_best_seed_batch.json",
+   "script_version": "seed-ingestion-v1.0",
+   "atlas_name_collision": false,
+   "pilot_name_collision": false,
+   "direction_name_collision": false,
+   "input_spec": {
+    "seed_id": "SYNTH_05",
+    "name": "synth_05_b96d9a33",
+    "family": "synthetic_best_higher_state_synthetic",
+    "kind": "mealy",
+    "degree": 4,
+    "states": 6,
+    "alphabet": 4,
+    "transitions": [
+     [
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      2,
+      4,
+      5
+     ],
+     [
+      6,
+      1,
+      4,
+      2
+     ],
+     [
+      4,
+      1,
+      5,
+      5
+     ],
+     [
+      1,
+      2,
+      3,
+      4
+     ],
+     [
+      5,
+      1,
+      6,
+      2
+     ]
+    ],
+    "outputs": [
+     "()",
+     "(1,2,3)",
+     "(1,2,3)",
+     "(1,2,3)",
+     "(1,2,3)",
+     "(1,2,3)"
+    ],
+    "horizon": 3,
+    "class_cap": 100000,
+    "chain_order_cap": 5000,
+    "notes": "synthetic/higher-state/round2 near-miss seed; source=higher_state_synthetic; hash=b96d9a33649e4996292cc0dfb791041008349a3d; flags={\"stage1\": false, \"stage2\": false, \"capped\": true}; features={\"k1_v2\": 5, \"alpha_class\": 0.5913291693220691, \"comp_rate\": 1.584962500721156, \"class_rate\": 1.2992829841302609, \"alpha_trend\": -0.2724472204519539}; stage4={\"status\": \"ORDER_BOUND\", \"level\": 3, \"order\": 10001, \"final\": null}; post_run_filter=kept; raw_name=synth_11_b96d9a33; reduced_states=6; nontrivial_states=5; filter=canonical-mealy+level-profile-invariants; post_run_filter_report=data/post_run_filter_report.json",
+    "provided_ball_census": {
+     "status": "OK",
+     "ball_level": 3,
+     "ball_R": 8,
+     "ball": 50000,
+     "types": 21,
+     "max_fiber": 32350,
+     "mean_fiber": 2499.95,
+     "beta": 1.3524722855512854,
+     "gamma_max": 1.2980461624911308,
+     "gamma_mean": 0.9780032513320361,
+     "margin": 0.054426123060154596,
+     "h_type": 0.3805653047154279,
+     "ball_last_ratio": 1.3189480070695614,
+     "ball_capped": true,
+     "ball_reached": 6
+    },
+    "provided_certificates": {
+     "source": "higher_state_synthetic",
+     "flags": {
+      "stage1": false,
+      "stage2": false,
+      "capped": true
+     },
+     "stage4_exact": {
+      "status": "ORDER_BOUND",
+      "level": 3,
+      "order": 10001,
+      "order_cap": 10000,
+      "note": "group order exceeded cap"
+     }
+    },
+    "_batch": "/home/pedro/Documents/code/geometry_cohomology_gap/data/synthetic_best_seed_batch.json",
+    "max_points": 20000
+   }
+  },
+  {
+   "name": "synth_06_5f29ce83",
+   "seed_id": "SYNTH_06",
+   "family": "synthetic_best_higher_state_synthetic",
+   "kind": "mealy",
+   "degree": 4,
+   "states": 7,
+   "k1_v2": 5,
+   "k1_norm_v2": 0.2867862516233897,
+   "k2_v2_theta0": 0.6309297535714574,
+   "k2_v2_theta05": 0.8154648767857287,
+   "k2_v2_theta1": 1.0,
+   "k3_level": 0,
+   "k3": 0.0,
+   "structural_label": "solvable",
+   "label_source": "level-wise metabelian evidence (atlas rule)",
+   "level_n": 3,
+   "level_order_n": 177147,
+   "order_or_growth": "exponential/label=orbit_bound (seed screening)",
+   "finite": false,
+   "simple_nonabelian": false,
+   "solvable": false,
+   "metabelian": true,
+   "order_sequence": [
+    3,
+    27,
+    177147
+   ],
+   "class_sequence": [
+    3,
+    11,
+    0
+   ],
+   "level_profiles": [
+    {
+     "n": 1,
+     "order": 3,
+     "classes": 3,
+     "derived2": 1,
+     "abelian": "3",
+     "simple": true,
+     "solvable": true,
+     "status": "OK",
+     "mingens": 1,
+     "composition_length": 1,
+     "cyclic_prime_factors": 1,
+     "nonabelian_simple_factors": 0,
+     "composition_method": "normal_maximal",
+     "k2_v2_theta0": 0.6309297535714575,
+     "k2_v2_theta05": 0.8154648767857288,
+     "k2_v2_theta1": 1.0,
+     "factors": [
+      3
+     ],
+     "factor_lengths": [
+      1.584962500721156
+     ],
+     "method": "normal_maximal"
+    },
+    {
+     "n": 2,
+     "order": 27,
+     "classes": 11,
+     "derived2": 1,
+     "abelian": "3,3",
+     "simple": false,
+     "solvable": true,
+     "status": "OK",
+     "mingens": 2,
+     "composition_length": 3,
+     "cyclic_prime_factors": 3,
+     "nonabelian_simple_factors": 0,
+     "composition_method": "normal_maximal",
+     "k2_v2_theta0": 0.6309297535714575,
+     "k2_v2_theta05": 0.8154648767857288,
+     "k2_v2_theta1": 1.0,
+     "factors": [
+      3,
+      3,
+      3
+     ],
+     "factor_lengths": [
+      1.584962500721156,
+      1.584962500721156,
+      1.584962500721156
+     ],
+     "method": "normal_maximal"
+    },
+    {
+     "n": 3,
+     "order": 177147,
+     "classes": 0,
+     "derived2": 0,
+     "abelian": "-",
+     "simple": false,
+     "solvable": false,
+     "status": "ORDER_BOUND",
+     "mingens": null,
+     "composition_length": 11,
+     "cyclic_prime_factors": 11,
+     "nonabelian_simple_factors": 0,
+     "composition_method": "p_group_theorem (order factorization)",
+     "k2_v2_theta0": 0.6309297535714574,
+     "k2_v2_theta05": 0.8154648767857287,
+     "k2_v2_theta1": 1.0,
+     "factors": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "factor_lengths": [
+      1.584962500721156,
+      1.584962500721156,
+      1.584962500721156,
+      1.584962500721156,
+      1.584962500721156,
+      1.584962500721156,
+      1.584962500721156,
+      1.584962500721156,
+      1.584962500721156,
+      1.584962500721156,
+      1.584962500721156
+     ],
+     "method": "p_group_theorem (GAP chain bound)"
+    }
+   ],
+   "comp_rate": 1.7297158093186487,
+   "comp_length_sequence": [
+    {
+     "n": 1,
+     "composition_length": 1,
+     "cyclic_prime_factors": 1,
+     "nonabelian_simple_factors": 0
+    },
+    {
+     "n": 2,
+     "composition_length": 3,
+     "cyclic_prime_factors": 3,
+     "nonabelian_simple_factors": 0
+    },
+    {
+     "n": 3,
+     "composition_length": 11,
+     "cyclic_prime_factors": 11,
+     "nonabelian_simple_factors": 0
+    }
+   ],
+   "alpha_class": 0.5913291693220691,
+   "ball_generator_rank": 2,
+   "ball_generator_rank_level": 2,
+   "ball_generator_rank_sequence": [
+    {
+     "n": 1,
+     "order": 3,
+     "mingens": 1
+    },
+    {
+     "n": 2,
+     "order": 27,
+     "mingens": 2
+    },
+    {
+     "n": 3,
+     "order": 177147,
+     "mingens": null
+    }
+   ],
+   "axis1_comp_rate": 1.7297158093186487,
+   "axis2_alpha_class": 0.5913291693220691,
+   "axis3_states": 5,
+   "axis4_ball_generator_rank": 2,
+   "class_rate": 1.2992829841302609,
+   "class_rate_prev": null,
+   "order_rate": 2.197224577336219,
+   "abelian_rate": 1.0986122886681098,
+   "alpha": 2.182658338644138,
+   "alpha_g": 0.7275527795480461,
+   "alpha_trend": null,
+   "orbit_ratio": 33.000000000000014,
+   "heuristic_label": "exponential",
+   "excluded_reason": "orbit_bound",
+   "may_be_subexponential": 0,
+   "class_regime": "class_rich",
+   "ball_census": {
+    "status": "OK",
+    "ball_level": 3,
+    "ball_R": 8,
+    "ball": 50000,
+    "types": 21,
+    "max_fiber": 32400,
+    "mean_fiber": 2499.95,
+    "beta": 1.3524722855512854,
+    "gamma_max": 1.2982392127225526,
+    "gamma_mean": 0.9780032513320361,
+    "margin": 0.0542330728287328,
+    "h_type": 0.3805653047154279,
+    "ball_last_ratio": 1.0912979898291026,
+    "ball_capped": true,
+    "ball_reached": 6,
+    "provided": true,
+    "note_provided": "ball census supplied from long-run screening; seed_ingest stored provided metrics"
+   },
+   "provided_certificates": {
+    "source": "higher_state_synthetic",
+    "flags": {
+     "stage1": false,
+     "stage2": false,
+     "capped": true
+    },
+    "stage4_exact": {
+     "status": "ORDER_BOUND",
+     "level": 3,
+     "order": 10001,
+     "order_cap": 10000,
+     "note": "group order exceeded cap"
+    }
+   },
+   "notes": "minimization={\"raw_states\": 7, \"minimized_classes\": 6, \"trivial_classes\": 1, \"nontrivial_states\": 5, \"class_sizes\": [1, 1, 1, 1, 1, 2]}; synthetic/higher-state/round2 near-miss seed; source=higher_state_synthetic; hash=5f29ce830b4e3ba21d247c8fd422b673ed795020; flags={\"stage1\": false, \"stage2\": false, \"capped\": true}; features={\"k1_v2\": 5, \"alpha_class\": 0.5913291693220691, \"comp_rate\": 1.584962500721156, \"class_rate\": 1.2992829841302609, \"alpha_trend\": -0.2724472204519539}; stage4={\"status\": \"ORDER_BOUND\", \"level\": 3, \"order\": 10001, \"final\": null}; post_run_filter=kept; raw_name=synth_12_5f29ce83; reduced_states=6; nontrivial_states=5; filter=canonical-mealy+level-profile-invariants; post_run_filter_report=data/post_run_filter_report.json",
+   "source_batch": "data/synthetic_best_seed_batch.json",
+   "script_version": "seed-ingestion-v1.0",
+   "atlas_name_collision": false,
+   "pilot_name_collision": false,
+   "direction_name_collision": false,
+   "input_spec": {
+    "seed_id": "SYNTH_06",
+    "name": "synth_06_5f29ce83",
+    "family": "synthetic_best_higher_state_synthetic",
+    "kind": "mealy",
+    "degree": 4,
+    "states": 7,
+    "alphabet": 4,
+    "transitions": [
+     [
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      7,
+      1,
+      3,
+      7
+     ],
+     [
+      1,
+      6,
+      5,
+      6
+     ],
+     [
+      1,
+      2,
+      2,
+      3
+     ],
+     [
+      1,
+      2,
+      2,
+      3
+     ],
+     [
+      5,
+      1,
+      2,
+      5
+     ],
+     [
+      4,
+      1,
+      3,
+      3
+     ]
+    ],
+    "outputs": [
+     "()",
+     "(1,2,3)",
+     "(1,2,3)",
+     "(1,2,3)",
+     "(1,2,3)",
+     "(1,2,3)",
+     "(1,2,3)"
+    ],
+    "horizon": 3,
+    "class_cap": 100000,
+    "chain_order_cap": 5000,
+    "notes": "synthetic/higher-state/round2 near-miss seed; source=higher_state_synthetic; hash=5f29ce830b4e3ba21d247c8fd422b673ed795020; flags={\"stage1\": false, \"stage2\": false, \"capped\": true}; features={\"k1_v2\": 5, \"alpha_class\": 0.5913291693220691, \"comp_rate\": 1.584962500721156, \"class_rate\": 1.2992829841302609, \"alpha_trend\": -0.2724472204519539}; stage4={\"status\": \"ORDER_BOUND\", \"level\": 3, \"order\": 10001, \"final\": null}; post_run_filter=kept; raw_name=synth_12_5f29ce83; reduced_states=6; nontrivial_states=5; filter=canonical-mealy+level-profile-invariants; post_run_filter_report=data/post_run_filter_report.json",
+    "provided_ball_census": {
+     "status": "OK",
+     "ball_level": 3,
+     "ball_R": 8,
+     "ball": 50000,
+     "types": 21,
+     "max_fiber": 32400,
+     "mean_fiber": 2499.95,
+     "beta": 1.3524722855512854,
+     "gamma_max": 1.2982392127225526,
+     "gamma_mean": 0.9780032513320361,
+     "margin": 0.0542330728287328,
+     "h_type": 0.3805653047154279,
+     "ball_last_ratio": 1.0912979898291026,
+     "ball_capped": true,
+     "ball_reached": 6
+    },
+    "provided_certificates": {
+     "source": "higher_state_synthetic",
+     "flags": {
+      "stage1": false,
+      "stage2": false,
+      "capped": true
+     },
+     "stage4_exact": {
+      "status": "ORDER_BOUND",
+      "level": 3,
+      "order": 10001,
+      "order_cap": 10000,
+      "note": "group order exceeded cap"
+     }
+    },
+    "_batch": "/home/pedro/Documents/code/geometry_cohomology_gap/data/synthetic_best_seed_batch.json",
+    "max_points": 20000
+   }
+  },
+  {
+   "name": "synth_07_d83cc363",
+   "seed_id": "SYNTH_07",
+   "family": "synthetic_best_higher_state_synthetic",
+   "kind": "mealy",
+   "degree": 4,
+   "states": 6,
+   "k1_v2": 5,
+   "k1_norm_v2": 0.2867862516233897,
+   "k2_v2_theta0": 0.6309297535714574,
+   "k2_v2_theta05": 0.8154648767857287,
+   "k2_v2_theta1": 1.0,
+   "k3_level": 0,
+   "k3": 0.0,
+   "structural_label": "solvable",
+   "label_source": "level-wise metabelian evidence (atlas rule)",
+   "level_n": 3,
+   "level_order_n": 177147,
+   "order_or_growth": "exponential/label=orbit_bound (seed screening)",
+   "finite": false,
+   "simple_nonabelian": false,
+   "solvable": false,
+   "metabelian": true,
+   "order_sequence": [
+    3,
+    27,
+    177147
+   ],
+   "class_sequence": [
+    3,
+    11,
+    0
+   ],
+   "level_profiles": [
+    {
+     "n": 1,
+     "order": 3,
+     "classes": 3,
+     "derived2": 1,
+     "abelian": "3",
+     "simple": true,
+     "solvable": true,
+     "status": "OK",
+     "mingens": 1,
+     "composition_length": 1,
+     "cyclic_prime_factors": 1,
+     "nonabelian_simple_factors": 0,
+     "composition_method": "normal_maximal",
+     "k2_v2_theta0": 0.6309297535714575,
+     "k2_v2_theta05": 0.8154648767857288,
+     "k2_v2_theta1": 1.0,
+     "factors": [
+      3
+     ],
+     "factor_lengths": [
+      1.584962500721156
+     ],
+     "method": "normal_maximal"
+    },
+    {
+     "n": 2,
+     "order": 27,
+     "classes": 11,
+     "derived2": 1,
+     "abelian": "3,3",
+     "simple": false,
+     "solvable": true,
+     "status": "OK",
+     "mingens": 2,
+     "composition_length": 3,
+     "cyclic_prime_factors": 3,
+     "nonabelian_simple_factors": 0,
+     "composition_method": "normal_maximal",
+     "k2_v2_theta0": 0.6309297535714575,
+     "k2_v2_theta05": 0.8154648767857288,
+     "k2_v2_theta1": 1.0,
+     "factors": [
+      3,
+      3,
+      3
+     ],
+     "factor_lengths": [
+      1.584962500721156,
+      1.584962500721156,
+      1.584962500721156
+     ],
+     "method": "normal_maximal"
+    },
+    {
+     "n": 3,
+     "order": 177147,
+     "classes": 0,
+     "derived2": 0,
+     "abelian": "-",
+     "simple": false,
+     "solvable": false,
+     "status": "ORDER_BOUND",
+     "mingens": null,
+     "composition_length": 11,
+     "cyclic_prime_factors": 11,
+     "nonabelian_simple_factors": 0,
+     "composition_method": "p_group_theorem (order factorization)",
+     "k2_v2_theta0": 0.6309297535714574,
+     "k2_v2_theta05": 0.8154648767857287,
+     "k2_v2_theta1": 1.0,
+     "factors": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+     ],
+     "factor_lengths": [
+      1.584962500721156,
+      1.584962500721156,
+      1.584962500721156,
+      1.584962500721156,
+      1.584962500721156,
+      1.584962500721156,
+      1.584962500721156,
+      1.584962500721156,
+      1.584962500721156,
+      1.584962500721156,
+      1.584962500721156
+     ],
+     "method": "p_group_theorem (GAP chain bound)"
+    }
+   ],
+   "comp_rate": 1.7297158093186487,
+   "comp_length_sequence": [
+    {
+     "n": 1,
+     "composition_length": 1,
+     "cyclic_prime_factors": 1,
+     "nonabelian_simple_factors": 0
+    },
+    {
+     "n": 2,
+     "composition_length": 3,
+     "cyclic_prime_factors": 3,
+     "nonabelian_simple_factors": 0
+    },
+    {
+     "n": 3,
+     "composition_length": 11,
+     "cyclic_prime_factors": 11,
+     "nonabelian_simple_factors": 0
+    }
+   ],
+   "alpha_class": 0.5913291693220691,
+   "ball_generator_rank": 2,
+   "ball_generator_rank_level": 2,
+   "ball_generator_rank_sequence": [
+    {
+     "n": 1,
+     "order": 3,
+     "mingens": 1
+    },
+    {
+     "n": 2,
+     "order": 27,
+     "mingens": 2
+    },
+    {
+     "n": 3,
+     "order": 177147,
+     "mingens": null
+    }
+   ],
+   "axis1_comp_rate": 1.7297158093186487,
+   "axis2_alpha_class": 0.5913291693220691,
+   "axis3_states": 5,
+   "axis4_ball_generator_rank": 2,
+   "class_rate": 1.2992829841302609,
+   "class_rate_prev": null,
+   "order_rate": 2.197224577336219,
+   "abelian_rate": 1.0986122886681098,
+   "alpha": 2.182658338644138,
+   "alpha_g": 0.7275527795480461,
+   "alpha_trend": null,
+   "orbit_ratio": 33.000000000000014,
+   "heuristic_label": "exponential",
+   "excluded_reason": "orbit_bound",
+   "may_be_subexponential": 0,
+   "class_regime": "class_rich",
+   "ball_census": {
+    "status": "OK",
+    "ball_level": 3,
+    "ball_R": 8,
+    "ball": 50000,
+    "types": 20,
+    "max_fiber": 32792,
+    "mean_fiber": 2631.5263157894738,
+    "beta": 1.3524722855512854,
+    "gamma_max": 1.2997424827730217,
+    "gamma_mean": 0.98441491313048,
+    "margin": 0.05272980277826367,
+    "h_type": 0.37446653419424886,
+    "ball_last_ratio": 1.0397820616798719,
+    "ball_capped": true,
+    "ball_reached": 6,
+    "provided": true,
+    "note_provided": "ball census supplied from long-run screening; seed_ingest stored provided metrics"
+   },
+   "provided_certificates": {
+    "source": "higher_state_synthetic",
+    "flags": {
+     "stage1": false,
+     "stage2": false,
+     "capped": true
+    },
+    "stage4_exact": {
+     "status": "ORDER_BOUND",
+     "level": 3,
+     "order": 10001,
+     "order_cap": 10000,
+     "note": "group order exceeded cap"
+    }
+   },
+   "notes": "minimization={\"raw_states\": 6, \"minimized_classes\": 6, \"trivial_classes\": 1, \"nontrivial_states\": 5, \"class_sizes\": [1, 1, 1, 1, 1, 1]}; synthetic/higher-state/round2 near-miss seed; source=higher_state_synthetic; hash=d83cc3634caeef06b5a26d63f09e63a5945e4d4b; flags={\"stage1\": false, \"stage2\": false, \"capped\": true}; features={\"k1_v2\": 5, \"alpha_class\": 0.5913291693220691, \"comp_rate\": 1.584962500721156, \"class_rate\": 1.2992829841302609, \"alpha_trend\": -0.2724472204519539}; stage4={\"status\": \"ORDER_BOUND\", \"level\": 3, \"order\": 10001, \"final\": null}; post_run_filter=kept; raw_name=synth_13_d83cc363; reduced_states=6; nontrivial_states=5; filter=canonical-mealy+level-profile-invariants; post_run_filter_report=data/post_run_filter_report.json",
+   "source_batch": "data/synthetic_best_seed_batch.json",
+   "script_version": "seed-ingestion-v1.0",
+   "atlas_name_collision": false,
+   "pilot_name_collision": false,
+   "direction_name_collision": false,
+   "input_spec": {
+    "seed_id": "SYNTH_07",
+    "name": "synth_07_d83cc363",
+    "family": "synthetic_best_higher_state_synthetic",
+    "kind": "mealy",
+    "degree": 4,
+    "states": 6,
+    "alphabet": 4,
+    "transitions": [
+     [
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      2,
+      1,
+      3,
+      3
+     ],
+     [
+      1,
+      6,
+      2,
+      4
+     ],
+     [
+      1,
+      2,
+      2,
+      2
+     ],
+     [
+      1,
+      4,
+      6,
+      6
+     ],
+     [
+      3,
+      3,
+      1,
+      6
+     ]
+    ],
+    "outputs": [
+     "()",
+     "(1,2,3)",
+     "(1,2,3)",
+     "(1,2,3)",
+     "(1,2,3)",
+     "(1,2,3)"
+    ],
+    "horizon": 3,
+    "class_cap": 100000,
+    "chain_order_cap": 5000,
+    "notes": "synthetic/higher-state/round2 near-miss seed; source=higher_state_synthetic; hash=d83cc3634caeef06b5a26d63f09e63a5945e4d4b; flags={\"stage1\": false, \"stage2\": false, \"capped\": true}; features={\"k1_v2\": 5, \"alpha_class\": 0.5913291693220691, \"comp_rate\": 1.584962500721156, \"class_rate\": 1.2992829841302609, \"alpha_trend\": -0.2724472204519539}; stage4={\"status\": \"ORDER_BOUND\", \"level\": 3, \"order\": 10001, \"final\": null}; post_run_filter=kept; raw_name=synth_13_d83cc363; reduced_states=6; nontrivial_states=5; filter=canonical-mealy+level-profile-invariants; post_run_filter_report=data/post_run_filter_report.json",
+    "provided_ball_census": {
+     "status": "OK",
+     "ball_level": 3,
+     "ball_R": 8,
+     "ball": 50000,
+     "types": 20,
+     "max_fiber": 32792,
+     "mean_fiber": 2631.5263157894738,
+     "beta": 1.3524722855512854,
+     "gamma_max": 1.2997424827730217,
+     "gamma_mean": 0.98441491313048,
+     "margin": 0.05272980277826367,
+     "h_type": 0.37446653419424886,
+     "ball_last_ratio": 1.0397820616798719,
+     "ball_capped": true,
+     "ball_reached": 6
+    },
+    "provided_certificates": {
+     "source": "higher_state_synthetic",
+     "flags": {
+      "stage1": false,
+      "stage2": false,
+      "capped": true
+     },
+     "stage4_exact": {
+      "status": "ORDER_BOUND",
+      "level": 3,
+      "order": 10001,
+      "order_cap": 10000,
+      "note": "group order exceeded cap"
+     }
+    },
+    "_batch": "/home/pedro/Documents/code/geometry_cohomology_gap/data/synthetic_best_seed_batch.json",
+    "max_points": 20000
+   }
+  }
+ ]
+}

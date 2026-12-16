@@ -1,0 +1,257 @@
+{
+ "gap_exit": 0,
+ "checked_degree_le_20": [
+  "pilot_A5",
+  "pilot_A6",
+  "pilot_A7",
+  "pilot_A8",
+  "pilot_A9",
+  "pilot_A10",
+  "pilot_A12",
+  "pilot_A14",
+  "pilot_A16",
+  "pilot_A18",
+  "pilot_A20",
+  "pilot_A5_x_C2^3",
+  "pilot_A6_x_C2^3",
+  "pilot_A8_x_C2^3",
+  "pilot_A10_x_C2^3",
+  "pilot_A12_x_C2^3",
+  "pilot_A5_x_C2^4",
+  "pilot_A6_x_C2^4",
+  "pilot_A8_x_C2^4",
+  "pilot_A10_x_C2^4",
+  "pilot_A12_x_C2^4",
+  "pilot_C5",
+  "pilot_C7",
+  "pilot_C11",
+  "pilot_C17"
+ ],
+ "rows": [
+  {
+   "name": "pilot_A5",
+   "size_gap": "60",
+   "size_expected": "60",
+   "mingen_gap": 2,
+   "k1_expected": 2,
+   "order_ok": true,
+   "mingen_ok": true
+  },
+  {
+   "name": "pilot_A6",
+   "size_gap": "360",
+   "size_expected": "360",
+   "mingen_gap": 2,
+   "k1_expected": 2,
+   "order_ok": true,
+   "mingen_ok": true
+  },
+  {
+   "name": "pilot_A7",
+   "size_gap": "2520",
+   "size_expected": "2520",
+   "mingen_gap": 2,
+   "k1_expected": 2,
+   "order_ok": true,
+   "mingen_ok": true
+  },
+  {
+   "name": "pilot_A8",
+   "size_gap": "20160",
+   "size_expected": "20160",
+   "mingen_gap": 2,
+   "k1_expected": 2,
+   "order_ok": true,
+   "mingen_ok": true
+  },
+  {
+   "name": "pilot_A9",
+   "size_gap": "181440",
+   "size_expected": "181440",
+   "mingen_gap": 2,
+   "k1_expected": 2,
+   "order_ok": true,
+   "mingen_ok": true
+  },
+  {
+   "name": "pilot_A10",
+   "size_gap": "1814400",
+   "size_expected": "1814400",
+   "mingen_gap": 2,
+   "k1_expected": 2,
+   "order_ok": true,
+   "mingen_ok": true
+  },
+  {
+   "name": "pilot_A12",
+   "size_gap": "239500800",
+   "size_expected": "239500800",
+   "mingen_gap": 2,
+   "k1_expected": 2,
+   "order_ok": true,
+   "mingen_ok": true
+  },
+  {
+   "name": "pilot_A14",
+   "size_gap": "43589145600",
+   "size_expected": "43589145600",
+   "mingen_gap": 2,
+   "k1_expected": 2,
+   "order_ok": true,
+   "mingen_ok": true
+  },
+  {
+   "name": "pilot_A16",
+   "size_gap": "10461394944000",
+   "size_expected": "10461394944000",
+   "mingen_gap": 2,
+   "k1_expected": 2,
+   "order_ok": true,
+   "mingen_ok": true
+  },
+  {
+   "name": "pilot_A18",
+   "size_gap": "3201186852864000",
+   "size_expected": "3201186852864000",
+   "mingen_gap": 2,
+   "k1_expected": 2,
+   "order_ok": true,
+   "mingen_ok": true
+  },
+  {
+   "name": "pilot_A20",
+   "size_gap": "1216451004088320000",
+   "size_expected": "1216451004088320000",
+   "mingen_gap": 2,
+   "k1_expected": 2,
+   "order_ok": true,
+   "mingen_ok": true
+  },
+  {
+   "name": "pilot_A5_x_C2^3",
+   "size_gap": "480",
+   "size_expected": "480",
+   "mingen_gap": 3,
+   "k1_expected": 3,
+   "order_ok": true,
+   "mingen_ok": true
+  },
+  {
+   "name": "pilot_A6_x_C2^3",
+   "size_gap": "2880",
+   "size_expected": "2880",
+   "mingen_gap": 3,
+   "k1_expected": 3,
+   "order_ok": true,
+   "mingen_ok": true
+  },
+  {
+   "name": "pilot_A8_x_C2^3",
+   "size_gap": "161280",
+   "size_expected": "161280",
+   "mingen_gap": 3,
+   "k1_expected": 3,
+   "order_ok": true,
+   "mingen_ok": true
+  },
+  {
+   "name": "pilot_A10_x_C2^3",
+   "size_gap": "14515200",
+   "size_expected": "14515200",
+   "mingen_gap": 3,
+   "k1_expected": 3,
+   "order_ok": true,
+   "mingen_ok": true
+  },
+  {
+   "name": "pilot_A12_x_C2^3",
+   "size_gap": "1916006400",
+   "size_expected": "1916006400",
+   "mingen_gap": 3,
+   "k1_expected": 3,
+   "order_ok": true,
+   "mingen_ok": true
+  },
+  {
+   "name": "pilot_A5_x_C2^4",
+   "size_gap": "960",
+   "size_expected": "960",
+   "mingen_gap": 4,
+   "k1_expected": 4,
+   "order_ok": true,
+   "mingen_ok": true
+  },
+  {
+   "name": "pilot_A6_x_C2^4",
+   "size_gap": "5760",
+   "size_expected": "5760",
+   "mingen_gap": 4,
+   "k1_expected": 4,
+   "order_ok": true,
+   "mingen_ok": true
+  },
+  {
+   "name": "pilot_A8_x_C2^4",
+   "size_gap": "322560",
+   "size_expected": "322560",
+   "mingen_gap": 4,
+   "k1_expected": 4,
+   "order_ok": true,
+   "mingen_ok": true
+  },
+  {
+   "name": "pilot_A10_x_C2^4",
+   "size_gap": "29030400",
+   "size_expected": "29030400",
+   "mingen_gap": 4,
+   "k1_expected": 4,
+   "order_ok": true,
+   "mingen_ok": true
+  },
+  {
+   "name": "pilot_A12_x_C2^4",
+   "size_gap": "3832012800",
+   "size_expected": "3832012800",
+   "mingen_gap": 4,
+   "k1_expected": 4,
+   "order_ok": true,
+   "mingen_ok": true
+  },
+  {
+   "name": "pilot_C5",
+   "size_gap": "5",
+   "size_expected": "5",
+   "mingen_gap": 1,
+   "k1_expected": 1,
+   "order_ok": true,
+   "mingen_ok": true
+  },
+  {
+   "name": "pilot_C7",
+   "size_gap": "7",
+   "size_expected": "7",
+   "mingen_gap": 1,
+   "k1_expected": 1,
+   "order_ok": true,
+   "mingen_ok": true
+  },
+  {
+   "name": "pilot_C11",
+   "size_gap": "11",
+   "size_expected": "11",
+   "mingen_gap": 1,
+   "k1_expected": 1,
+   "order_ok": true,
+   "mingen_ok": true
+  },
+  {
+   "name": "pilot_C17",
+   "size_gap": "17",
+   "size_expected": "17",
+   "mingen_gap": 1,
+   "k1_expected": 1,
+   "order_ok": true,
+   "mingen_ok": true
+  }
+ ]
+}

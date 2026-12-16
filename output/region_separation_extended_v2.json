@@ -1,0 +1,100 @@
+{
+ "schema": [
+  "label_a",
+  "label_b",
+  "min_distance",
+  "overlap_flag"
+ ],
+ "records": [
+  {
+   "label_a": "solvable",
+   "label_b": "simple",
+   "min_distance": 0.28368517943479366,
+   "overlap_flag": false
+  },
+  {
+   "label_a": "solvable",
+   "label_b": "self-similar-branch",
+   "min_distance": 0.0,
+   "overlap_flag": true
+  },
+  {
+   "label_a": "solvable",
+   "label_b": "self-similar-nonbranch",
+   "min_distance": 0.0,
+   "overlap_flag": true
+  },
+  {
+   "label_a": "solvable",
+   "label_b": "finite-other",
+   "min_distance": 0.0,
+   "overlap_flag": true
+  },
+  {
+   "label_a": "solvable",
+   "label_b": "other",
+   "min_distance": 0.0,
+   "overlap_flag": true
+  },
+  {
+   "label_a": "simple",
+   "label_b": "self-similar-branch",
+   "min_distance": 0.5615241653875566,
+   "overlap_flag": false
+  },
+  {
+   "label_a": "simple",
+   "label_b": "self-similar-nonbranch",
+   "min_distance": 0.7460592886018279,
+   "overlap_flag": false
+  },
+  {
+   "label_a": "simple",
+   "label_b": "finite-other",
+   "min_distance": 0.0,
+   "overlap_flag": true
+  },
+  {
+   "label_a": "simple",
+   "label_b": "other",
+   "min_distance": 0.5615241653875566,
+   "overlap_flag": false
+  },
+  {
+   "label_a": "self-similar-branch",
+   "label_b": "self-similar-nonbranch",
+   "min_distance": 0.0,
+   "overlap_flag": true
+  },
+  {
+   "label_a": "self-similar-branch",
+   "label_b": "finite-other",
+   "min_distance": 0.0,
+   "overlap_flag": true
+  },
+  {
+   "label_a": "self-similar-branch",
+   "label_b": "other",
+   "min_distance": 0.0,
+   "overlap_flag": true
+  },
+  {
+   "label_a": "self-similar-nonbranch",
+   "label_b": "finite-other",
+   "min_distance": 0.0,
+   "overlap_flag": true
+  },
+  {
+   "label_a": "self-similar-nonbranch",
+   "label_b": "other",
+   "min_distance": 0.0,
+   "overlap_flag": true
+  },
+  {
+   "label_a": "finite-other",
+   "label_b": "other",
+   "min_distance": 0.0,
+   "overlap_flag": true
+  }
+ ]
+}

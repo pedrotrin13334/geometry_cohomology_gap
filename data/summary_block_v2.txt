@@ -1,0 +1,11 @@
+=============== COMPLEXITY-PROFILE FRAMEWORK v2 SUMMARY ===============
+v2 cloud: rows=514 points=49 fibers=49 mixed=9 (purity still fails on original atlas)
+v2 residual: median=0.000000 mean=0.000283 p95=0.000000 p99=0.011422 max=0.017794 (v1 max 2.0)
+v2 theta non-degenerate records: 61; k1_v2 values: [0, 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 16]
+Pilots: 39 (in seed set=0); k1=[1, 2, 3, 4]; regions={'solvable': 8, 'simple': 13, 'self-similar-branch': 0, 'self-similar-nonbranch': 0, 'finite-other': 18, 'other': 0}; k2_v2 range [0.0141, 0.7153]
+Extended cloud: rows=553 points=88 mixed=9; simple box k1=2 k2=[0.0141,0.2539]
+Pilot R(p,d): targets=23 within_0.01=15 outside_seed=23 median_abs_k2_residual=0.004064
+Pilot GAP verify: order_ok=25/25 mingen_ok=25/25
+Branch K probe: available only for GuptaSidkiGroups(3), GrigorchukGroup(global standard); branch_depth/extension_index remain null
+Write-back v2: status=success tables=complexity_profiles_v2=605, profile_fibers_v2=49, region_boxes_v2=5, region_separation_v2=10, projection_residuals_v2=514, generative_parameters_v2=22, projection_sensitivity_v2=4, extrapolation_pilots=39, realization_operator_pilot=23, region_boxes_extended_v2=6, region_separation_extended_v2=15, fibers_extended_v2=88, pilot_generator_verification=25 backup=atlas_backup/atlas.sqlite original_sha256=192184bfd5b441471403fcb146000a24d70f02172de335b726a037b06bb18555 modified_sha256=156a886260b9d342175a4d850eae9a489ef450a7d15b0deb965107b7ee273fe7
+=========================================================================

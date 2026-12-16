@@ -1,0 +1,20 @@
+Traceback (most recent call last):
+  File "/home/pedro/Documents/code/geometry_cohomology_gap/scripts/long_candidate_run.py", line 1079, in <module>
+  File "/home/pedro/Documents/code/geometry_cohomology_gap/scripts/long_candidate_run.py", line 1059, in main
+    msg = "PARENT FINALIZED raw_seeds=%d filtered_seeds=%d filter_exit=%s batch=%s alerts=%d top=%d elapsed=%.1fs" % (
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pedro/Documents/code/geometry_cohomology_gap/scripts/long_candidate_run.py", line 761, in worker_main
+    cands.sort(key=lambda x: x[0])
+        ~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/home/pedro/Documents/code/geometry_cohomology_gap/scripts/long_candidate_run.py", line 594, in record
+    if do_ball and need_ball and time.time() < deadline_epoch - 1:
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        try:
+        ^^^^
+  File "/home/pedro/Documents/code/geometry_cohomology_gap/scripts/long_candidate_run.py", line 298, in ball_census_np
+    ball[key] = y
+        ^^^^^^^^^
+  File "/home/pedro/Documents/code/geometry_cohomology_gap/scripts/long_candidate_run.py", line 257, in cycle_type_np
+    lengths = []
+               ^
+KeyboardInterrupt

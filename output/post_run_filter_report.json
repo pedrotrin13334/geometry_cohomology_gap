@@ -1,0 +1,645 @@
+{
+ "generated_at": "2026-12-16T01:19:57.028687+00:00",
+ "raw_batch": "data/synthetic_best_seed_batch_raw.json",
+ "output_batch": "data/synthetic_best_seed_batch.json",
+ "input_seeds": 16,
+ "kept_seeds": 7,
+ "dropped_seeds": 9,
+ "max_seeds": 20,
+ "max_per_signature": 3,
+ "two_level_k1_match": false,
+ "atlas_profiles_compared": 604,
+ "registry_profiles_compared": 39,
+ "atlas_representatives_canonicalized": 122,
+ "criteria": [
+  "drop known_atlas_fingerprint=True raw seeds",
+  "drop canonical reduced Mealy duplicates (state+alphabet relabeling) among candidates and against explicit atlas reps",
+  "drop level-profile collisions (order/classes through all evaluated levels, >=3 levels or >=2 with matching k1_v2) with all 605 atlas presentation profiles or seed registry",
+  "drop candidate duplicates with identical full level signature and canonical reduced table",
+  "retain at most max_seeds in raw priority order"
+ ],
+ "caveat": "Invariant-based novelty filter (canonical reduced automaton + level order/class profile + k1_v2); not a general abstract group-isomorphism decision procedure for infinite groups.",
+ "decisions": [
+  {
+   "raw_index": 1,
+   "raw_name": "synth_01_be469fa8",
+   "kind": "mealy",
+   "degree": 3,
+   "states": 3,
+   "horizon": 3,
+   "reduced_states": 3,
+   "nontrivial_states": 2,
+   "level_signature": [
+    [
+     1,
+     3,
+     3
+    ],
+    [
+     2,
+     9,
+     9
+    ],
+    [
+     3,
+     81,
+     17
+    ]
+   ],
+   "decision": "drop",
+   "reasons": [
+    "registry_level_profile_collision:osin_03_6ccf71fc (levels=3, k1_match=True)"
+   ],
+   "matched_registry": {
+    "name": "osin_03_6ccf71fc",
+    "family": null,
+    "matched_levels": 3,
+    "k1_match": true,
+    "matched_level_list": [
+     1,
+     2,
+     3
+    ]
+   },
+   "canonical_key_sha": "48c2e3114719a9a61fb4eefc59e465f993bcee88"
+  },
+  {
+   "raw_index": 2,
+   "raw_name": "synth_02_0634995c",
+   "kind": "mealy",
+   "degree": 3,
+   "states": 3,
+   "horizon": 3,
+   "reduced_states": 3,
+   "nontrivial_states": 2,
+   "level_signature": [
+    [
+     1,
+     3,
+     3
+    ],
+    [
+     2,
+     9,
+     9
+    ],
+    [
+     3,
+     81,
+     17
+    ]
+   ],
+   "decision": "drop",
+   "reasons": [
+    "registry_level_profile_collision:osin_03_6ccf71fc (levels=3, k1_match=True)"
+   ],
+   "matched_registry": {
+    "name": "osin_03_6ccf71fc",
+    "family": null,
+    "matched_levels": 3,
+    "k1_match": true,
+    "matched_level_list": [
+     1,
+     2,
+     3
+    ]
+   },
+   "canonical_key_sha": "9d32055b37970c573ec0495d9aa187fea5273649"
+  },
+  {
+   "raw_index": 3,
+   "raw_name": "synth_03_76df65d8",
+   "kind": "mealy",
+   "degree": 3,
+   "states": 3,
+   "horizon": 3,
+   "reduced_states": 3,
+   "nontrivial_states": 2,
+   "level_signature": [
+    [
+     1,
+     3,
+     3
+    ],
+    [
+     2,
+     81,
+     17
+    ],
+    [
+     3,
+     2187,
+     267
+    ]
+   ],
+   "decision": "keep",
+   "reasons": [],
+   "canonical_key_sha": "45049714fade8178cfbd5d3937e0190cf4632f9e",
+   "kept_name": "synth_01_76df65d8"
+  },
+  {
+   "raw_index": 4,
+   "raw_name": "synth_04_e7b553b6",
+   "kind": "mealy",
+   "degree": 3,
+   "states": 5,
+   "horizon": 3,
+   "reduced_states": 4,
+   "nontrivial_states": 4,
+   "level_signature": [
+    [
+     1,
+     6,
+     3
+    ],
+    [
+     2,
+     162,
+     13
+    ]
+   ],
+   "decision": "keep",
+   "reasons": [],
+   "weak_atlas_level_prefix": {
+    "name": "a3t_9cab89e682",
+    "family": "automata3t",
+    "matched_levels": 2,
+    "k1_match": false
+   },
+   "weak_registry_level_prefix": {
+    "name": "osin_05_7ecf8567",
+    "family": null,
+    "matched_levels": 2,
+    "k1_match": false
+   },
+   "canonical_key_sha": "5cc42df4ee0af3df1ce67f56e1757a0e1ed0cf0c",
+   "kept_name": "synth_02_e7b553b6"
+  },
+  {
+   "raw_index": 5,
+   "raw_name": "synth_05_7425d622",
+   "kind": "mealy",
+   "degree": 3,
+   "states": 5,
+   "horizon": 3,
+   "reduced_states": 4,
+   "nontrivial_states": 4,
+   "level_signature": [
+    [
+     1,
+     6,
+     3
+    ],
+    [
+     2,
+     162,
+     13
+    ]
+   ],
+   "decision": "keep",
+   "reasons": [],
+   "weak_atlas_level_prefix": {
+    "name": "a3t_9cab89e682",
+    "family": "automata3t",
+    "matched_levels": 2,
+    "k1_match": false
+   },
+   "weak_registry_level_prefix": {
+    "name": "osin_05_7ecf8567",
+    "family": null,
+    "matched_levels": 2,
+    "k1_match": false
+   },
+   "canonical_key_sha": "231ef6c064f9dae7dc7f1dae52117251ef69ae34",
+   "kept_name": "synth_03_7425d622"
+  },
+  {
+   "raw_index": 6,
+   "raw_name": "synth_06_20ef5646",
+   "kind": "mealy",
+   "degree": 3,
+   "states": 6,
+   "horizon": 3,
+   "reduced_states": 4,
+   "nontrivial_states": 4,
+   "level_signature": [
+    [
+     1,
+     6,
+     3
+    ],
+    [
+     2,
+     162,
+     13
+    ]
+   ],
+   "decision": "keep",
+   "reasons": [],
+   "weak_atlas_level_prefix": {
+    "name": "a3t_9cab89e682",
+    "family": "automata3t",
+    "matched_levels": 2,
+    "k1_match": false
+   },
+   "weak_registry_level_prefix": {
+    "name": "osin_05_7ecf8567",
+    "family": null,
+    "matched_levels": 2,
+    "k1_match": false
+   },
+   "canonical_key_sha": "2c43f6fe292a8c2b47db83d2a93cc408b4f527a3",
+   "kept_name": "synth_04_20ef5646"
+  },
+  {
+   "raw_index": 7,
+   "raw_name": "synth_07_2724af82",
+   "kind": "mealy",
+   "degree": 3,
+   "states": 5,
+   "horizon": 3,
+   "reduced_states": 4,
+   "nontrivial_states": 4,
+   "level_signature": [
+    [
+     1,
+     6,
+     3
+    ],
+    [
+     2,
+     162,
+     13
+    ],
+    [
+     3,
+     39366,
+     66
+    ]
+   ],
+   "decision": "drop",
+   "reasons": [
+    "registry_level_profile_collision:osin_05_7ecf8567 (levels=3, k1_match=False)"
+   ],
+   "matched_registry": {
+    "name": "osin_05_7ecf8567",
+    "family": null,
+    "matched_levels": 3,
+    "k1_match": false,
+    "matched_level_list": [
+     1,
+     2,
+     3
+    ]
+   },
+   "canonical_key_sha": "6f634272e9cc342585fdfdd836c1cd2efed246bb"
+  },
+  {
+   "raw_index": 8,
+   "raw_name": "synth_08_384b3460",
+   "kind": "mealy",
+   "degree": 3,
+   "states": 6,
+   "horizon": 3,
+   "reduced_states": 4,
+   "nontrivial_states": 4,
+   "level_signature": [
+    [
+     1,
+     6,
+     3
+    ],
+    [
+     2,
+     162,
+     13
+    ],
+    [
+     3,
+     39366,
+     66
+    ]
+   ],
+   "decision": "drop",
+   "reasons": [
+    "registry_level_profile_collision:osin_05_7ecf8567 (levels=3, k1_match=False)"
+   ],
+   "matched_registry": {
+    "name": "osin_05_7ecf8567",
+    "family": null,
+    "matched_levels": 3,
+    "k1_match": false,
+    "matched_level_list": [
+     1,
+     2,
+     3
+    ]
+   },
+   "canonical_key_sha": "2ce32ba2c3bec92188de21c581aa63ee4f0f3945"
+  },
+  {
+   "raw_index": 9,
+   "raw_name": "synth_09_8f7a5a26",
+   "kind": "mealy",
+   "degree": 3,
+   "states": 5,
+   "horizon": 3,
+   "reduced_states": 3,
+   "nontrivial_states": 3,
+   "level_signature": [
+    [
+     1,
+     6,
+     3
+    ],
+    [
+     2,
+     162,
+     13
+    ],
+    [
+     3,
+     39366,
+     66
+    ]
+   ],
+   "decision": "drop",
+   "reasons": [
+    "registry_level_profile_collision:osin_05_7ecf8567 (levels=3, k1_match=True)"
+   ],
+   "matched_registry": {
+    "name": "osin_05_7ecf8567",
+    "family": null,
+    "matched_levels": 3,
+    "k1_match": true,
+    "matched_level_list": [
+     1,
+     2,
+     3
+    ]
+   },
+   "canonical_key_sha": "c0f0d3ecb20e0360c316d7eed8893b2955b2f605"
+  },
+  {
+   "raw_index": 10,
+   "raw_name": "synth_10_bab7f54d",
+   "kind": "mealy",
+   "degree": 3,
+   "states": 5,
+   "horizon": 3,
+   "reduced_states": 4,
+   "nontrivial_states": 4,
+   "level_signature": [
+    [
+     1,
+     6,
+     3
+    ],
+    [
+     2,
+     162,
+     13
+    ]
+   ],
+   "decision": "drop",
+   "reasons": [
+    "candidate_level_signature_duplicate_of:synth_04_e7b553b6 (count=3)"
+   ],
+   "weak_atlas_level_prefix": {
+    "name": "a3t_9cab89e682",
+    "family": "automata3t",
+    "matched_levels": 2,
+    "k1_match": false
+   },
+   "weak_registry_level_prefix": {
+    "name": "osin_05_7ecf8567",
+    "family": null,
+    "matched_levels": 2,
+    "k1_match": false
+   },
+   "canonical_key_sha": "87a450cf8d7c26e55d9c2d7a22d7bc9c90f8af97"
+  },
+  {
+   "raw_index": 11,
+   "raw_name": "synth_11_b96d9a33",
+   "kind": "mealy",
+   "degree": 4,
+   "states": 6,
+   "horizon": 3,
+   "reduced_states": 6,
+   "nontrivial_states": 5,
+   "level_signature": [
+    [
+     1,
+     3,
+     3
+    ],
+    [
+     2,
+     27,
+     11
+    ],
+    [
+     3,
+     177147,
+     1467
+    ]
+   ],
+   "decision": "keep",
+   "reasons": [],
+   "canonical_key_sha": "413bb3eee897a92c473bbccdeae3a1910aee5728",
+   "kept_name": "synth_05_b96d9a33"
+  },
+  {
+   "raw_index": 12,
+   "raw_name": "synth_12_5f29ce83",
+   "kind": "mealy",
+   "degree": 4,
+   "states": 7,
+   "horizon": 3,
+   "reduced_states": 6,
+   "nontrivial_states": 5,
+   "level_signature": [
+    [
+     1,
+     3,
+     3
+    ],
+    [
+     2,
+     27,
+     11
+    ],
+    [
+     3,
+     177147,
+     1467
+    ]
+   ],
+   "decision": "keep",
+   "reasons": [],
+   "canonical_key_sha": "1b8a902e0b4b8ee0c1a5cb35e882e256b6d564b5",
+   "kept_name": "synth_06_5f29ce83"
+  },
+  {
+   "raw_index": 13,
+   "raw_name": "synth_13_d83cc363",
+   "kind": "mealy",
+   "degree": 4,
+   "states": 6,
+   "horizon": 3,
+   "reduced_states": 6,
+   "nontrivial_states": 5,
+   "level_signature": [
+    [
+     1,
+     3,
+     3
+    ],
+    [
+     2,
+     27,
+     11
+    ],
+    [
+     3,
+     177147,
+     1467
+    ]
+   ],
+   "decision": "keep",
+   "reasons": [],
+   "canonical_key_sha": "be459427847b33a89dda8ce7c1d49f1df803a8a3",
+   "kept_name": "synth_07_d83cc363"
+  },
+  {
+   "raw_index": 14,
+   "raw_name": "synth_14_306137a4",
+   "kind": "mealy",
+   "degree": 3,
+   "states": 5,
+   "horizon": 3,
+   "reduced_states": 3,
+   "nontrivial_states": 2,
+   "level_signature": [
+    [
+     1,
+     3,
+     3
+    ],
+    [
+     2,
+     27,
+     11
+    ],
+    [
+     3,
+     6561,
+     81
+    ]
+   ],
+   "decision": "drop",
+   "reasons": [
+    "registry_level_profile_collision:osin_01_4e11231e (levels=3, k1_match=True)"
+   ],
+   "matched_registry": {
+    "name": "osin_01_4e11231e",
+    "family": null,
+    "matched_levels": 3,
+    "k1_match": true,
+    "matched_level_list": [
+     1,
+     2,
+     3
+    ]
+   },
+   "canonical_key_sha": "18438eb0dc9fbcc48a7c69c673714e75523332e0"
+  },
+  {
+   "raw_index": 15,
+   "raw_name": "synth_15_aa547b6d",
+   "kind": "mealy",
+   "degree": 4,
+   "states": 4,
+   "horizon": 3,
+   "reduced_states": 3,
+   "nontrivial_states": 2,
+   "level_signature": [
+    [
+     1,
+     3,
+     3
+    ],
+    [
+     2,
+     27,
+     11
+    ],
+    [
+     3,
+     6561,
+     81
+    ]
+   ],
+   "decision": "drop",
+   "reasons": [
+    "registry_level_profile_collision:osin_01_4e11231e (levels=3, k1_match=True)"
+   ],
+   "matched_registry": {
+    "name": "osin_01_4e11231e",
+    "family": null,
+    "matched_levels": 3,
+    "k1_match": true,
+    "matched_level_list": [
+     1,
+     2,
+     3
+    ]
+   },
+   "canonical_key_sha": "9dcbc4f8dcd19d6e656a084e4fe6948e7d8e1796"
+  },
+  {
+   "raw_index": 16,
+   "raw_name": "synth_16_9bd26194",
+   "kind": "mealy",
+   "degree": 4,
+   "states": 4,
+   "horizon": 3,
+   "reduced_states": 3,
+   "nontrivial_states": 2,
+   "level_signature": [
+    [
+     1,
+     3,
+     3
+    ],
+    [
+     2,
+     27,
+     11
+    ],
+    [
+     3,
+     6561,
+     81
+    ]
+   ],
+   "decision": "drop",
+   "reasons": [
+    "registry_level_profile_collision:osin_01_4e11231e (levels=3, k1_match=True)"
+   ],
+   "matched_registry": {
+    "name": "osin_01_4e11231e",
+    "family": null,
+    "matched_levels": 3,
+    "k1_match": true,
+    "matched_level_list": [
+     1,
+     2,
+     3
+    ]
+   },
+   "canonical_key_sha": "43086bc8317e6305ec742de7ef1e7f29c797c33a"
+  }
+ ]
+}

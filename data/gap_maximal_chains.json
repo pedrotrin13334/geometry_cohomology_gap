@@ -1,0 +1,7309 @@
+{
+ "order_bound": 5000,
+ "gap_timeout": 240,
+ "gap_exit": 0,
+ "gap_timed_out": false,
+ "task_count": 158,
+ "parsed_count": 158,
+ "skipped_or_timeout": [
+  {
+   "presentation_id": 505,
+   "name": "a2t_04519ae175",
+   "family": "automata2t",
+   "n": 3,
+   "order": "816293376",
+   "order_bits": 29,
+   "status": "TIMEOUT",
+   "reason": "order exceeds ORDER_BOUND=5000",
+   "bound": "order<=5000; GAP_TIMEOUT=240s"
+  },
+  {
+   "presentation_id": 528,
+   "name": "a2t_099bd0649e",
+   "family": "automata2t",
+   "n": 3,
+   "order": "78732",
+   "order_bits": 16,
+   "status": "TIMEOUT",
+   "reason": "order exceeds ORDER_BOUND=5000",
+   "bound": "order<=5000; GAP_TIMEOUT=240s"
+  },
+  {
+   "presentation_id": 528,
+   "name": "a2t_099bd0649e",
+   "family": "automata2t",
+   "n": 4,
+   "order": "376572715308",
+   "order_bits": 38,
+   "status": "TIMEOUT",
+   "reason": "order exceeds ORDER_BOUND=5000",
+   "bound": "order<=5000; GAP_TIMEOUT=240s"
+  },
+  {
+   "presentation_id": 515,
+   "name": "a2t_13cc9a649c",
+   "family": "automata2t",
+   "n": 3,
+   "order": "39366",
+   "order_bits": 15,
+   "status": "TIMEOUT",
+   "reason": "order exceeds ORDER_BOUND=5000",
+   "bound": "order<=5000; GAP_TIMEOUT=240s"
+  },
+  {
+   "presentation_id": 515,
+   "name": "a2t_13cc9a649c",
+   "family": "automata2t",
+   "n": 4,
+   "order": "188286357654",
+   "order_bits": 37,
+   "status": "TIMEOUT",
+   "reason": "order exceeds ORDER_BOUND=5000",
+   "bound": "order<=5000; GAP_TIMEOUT=240s"
+  },
+  {
+   "presentation_id": 503,
+   "name": "a2t_3c712d7da0",
+   "family": "automata2t",
+   "n": 3,
+   "order": "1632586752",
+   "order_bits": 30,
+   "status": "TIMEOUT",
+   "reason": "order exceeds ORDER_BOUND=5000",
+   "bound": "order<=5000; GAP_TIMEOUT=240s"
+  },
+  {
+   "presentation_id": 529,
+   "name": "a2t_3d40336329",
+   "family": "automata2t",
+   "n": 3,
+   "order": "2125764",
+   "order_bits": 21,
+   "status": "TIMEOUT",
+   "reason": "order exceeds ORDER_BOUND=5000",
+   "bound": "order<=5000; GAP_TIMEOUT=240s"
+  },
+  {
+   "presentation_id": 509,
+   "name": "a2t_4a55975f84",
+   "family": "automata2t",
+   "n": 3,
+   "order": "13122",
+   "order_bits": 13,
+   "status": "TIMEOUT",
+   "reason": "order exceeds ORDER_BOUND=5000",
+   "bound": "order<=5000; GAP_TIMEOUT=240s"
+  },
+  {
+   "presentation_id": 509,
+   "name": "a2t_4a55975f84",
+   "family": "automata2t",
+   "n": 4,
+   "order": "62762119218",
+   "order_bits": 35,
+   "status": "TIMEOUT",
+   "reason": "order exceeds ORDER_BOUND=5000",
+   "bound": "order<=5000; GAP_TIMEOUT=240s"
+  },
+  {
+   "presentation_id": 522,
+   "name": "a2t_601a16e657",
+   "family": "automata2t",
+   "n": 3,
+   "order": "39366",
+   "order_bits": 15,
+   "status": "TIMEOUT",
+   "reason": "order exceeds ORDER_BOUND=5000",
+   "bound": "order<=5000; GAP_TIMEOUT=240s"
+  },
+  {
+   "presentation_id": 522,
+   "name": "a2t_601a16e657",
+   "family": "automata2t",
+   "n": 4,
+   "order": "188286357654",
+   "order_bits": 37,
+   "status": "TIMEOUT",
+   "reason": "order exceeds ORDER_BOUND=5000",
+   "bound": "order<=5000; GAP_TIMEOUT=240s"
+  },
+  {
+   "presentation_id": 507,
+   "name": "a2t_c4e0162e73",
+   "family": "automata2t",
+   "n": 3,
+   "order": "816293376",
+   "order_bits": 29,
+   "status": "TIMEOUT",
+   "reason": "order exceeds ORDER_BOUND=5000",
+   "bound": "order<=5000; GAP_TIMEOUT=240s"
+  },
+  {
+   "presentation_id": 527,
+   "name": "a2t_d9454a4d19",
+   "family": "automata2t",
+   "n": 4,
+   "order": "39366",
+   "order_bits": 15,
+   "status": "TIMEOUT",
+   "reason": "order exceeds ORDER_BOUND=5000",
+   "bound": "order<=5000; GAP_TIMEOUT=240s"
+  },
+  {
+   "presentation_id": 536,
+   "name": "a2t_e18bc378b8",
+   "family": "automata2t",
+   "n": 3,
+   "order": "708588",
+   "order_bits": 19,
+   "status": "TIMEOUT",
+   "reason": "order exceeds ORDER_BOUND=5000",
+   "bound": "order<=5000; GAP_TIMEOUT=240s"
+  },
+  {
+   "presentation_id": 536,
+   "name": "a2t_e18bc378b8",
+   "family": "automata2t",
+   "n": 4,
+   "order": "7412080755407364",
+   "order_bits": 52,
+   "status": "TIMEOUT",
+   "reason": "order exceeds ORDER_BOUND=5000",
+   "bound": "order<=5000; GAP_TIMEOUT=240s"
+  },
+  {
+   "presentation_id": 524,
+   "name": "a2t_f06881dafb",
+   "family": "automata2t",
+   "n": 3,
+   "order": "39366",
+   "order_bits": 15,
+   "status": "TIMEOUT",
+   "reason": "order exceeds ORDER_BOUND=5000",
+   "bound": "order<=5000; GAP_TIMEOUT=240s"
+  },
+  {
+   "presentation_id": 524,
+   "name": "a2t_f06881dafb",
+   "family": "automata2t",
+   "n": 4,
+   "order": "564859072962",
+   "order_bits": 39,
+   "status": "TIMEOUT",
+   "reason": "order exceeds ORDER_BOUND=5000",
+   "bound": "order<=5000; GAP_TIMEOUT=240s"
+  },
+  {
+   "presentation_id": 566,
+   "name": "a3t_387f365ee5",
+   "family": "automata3t",
+   "n": 3,
+   "order": "816293376",
+   "order_bits": 29,
+   "status": "TIMEOUT",
+   "reason": "order exceeds ORDER_BOUND=5000",
+   "bound": "order<=5000; GAP_TIMEOUT=240s"
+  },
+  {
+   "presentation_id": 567,
+   "name": "a3t_61c7e95545",
+   "family": "automata3t",
+   "n": 3,
+   "order": "13122",
+   "order_bits": 13,
+   "status": "TIMEOUT",
+   "reason": "order exceeds ORDER_BOUND=5000",
+   "bound": "order<=5000; GAP_TIMEOUT=240s"
+  },
+  {
+   "presentation_id": 564,
+   "name": "a3t_74161f1d8a",
+   "family": "automata3t",
+   "n": 3,
+   "order": "816293376",
+   "order_bits": 29,
+   "status": "TIMEOUT",
+   "reason": "order exceeds ORDER_BOUND=5000",
+   "bound": "order<=5000; GAP_TIMEOUT=240s"
+  },
+  {
+   "presentation_id": 580,
+   "name": "a3t_8fd0445681",
+   "family": "automata3t",
+   "n": 3,
+   "order": "157464",
+   "order_bits": 17,
+   "status": "TIMEOUT",
+   "reason": "order exceeds ORDER_BOUND=5000",
+   "bound": "order<=5000; GAP_TIMEOUT=240s"
+  },
+  {
+   "presentation_id": 569,
+   "name": "a3t_9c31b7224f",
+   "family": "automata3t",
+   "n": 3,
+   "order": "236196",
+   "order_bits": 17,
+   "status": "TIMEOUT",
+   "reason": "order exceeds ORDER_BOUND=5000",
+   "bound": "order<=5000; GAP_TIMEOUT=240s"
+  },
+  {
+   "presentation_id": 565,
+   "name": "a3t_9cab89e682",
+   "family": "automata3t",
+   "n": 3,
+   "order": "13122",
+   "order_bits": 13,
+   "status": "TIMEOUT",
+   "reason": "order exceeds ORDER_BOUND=5000",
+   "bound": "order<=5000; GAP_TIMEOUT=240s"
+  },
+  {
+   "presentation_id": 562,
+   "name": "a3t_b7bfdb3d78",
+   "family": "automata3t",
+   "n": 3,
+   "order": "3265173504",
+   "order_bits": 31,
+   "status": "TIMEOUT",
+   "reason": "order exceeds ORDER_BOUND=5000",
+   "bound": "order<=5000; GAP_TIMEOUT=240s"
+  },
+  {
+   "presentation_id": 7,
+   "name": "hanoi3",
+   "family": "hanoi",
+   "n": 3,
+   "order": "816293376",
+   "order_bits": 29,
+   "status": "TIMEOUT",
+   "reason": "order exceeds ORDER_BOUND=5000",
+   "bound": "order<=5000; GAP_TIMEOUT=240s"
+  },
+  {
+   "presentation_id": 7,
+   "name": "hanoi3",
+   "family": "hanoi",
+   "n": 4,
+   "order": "1631774235698698006327984128",
+   "order_bits": 90,
+   "status": "TIMEOUT",
+   "reason": "order exceeds ORDER_BOUND=5000",
+   "bound": "order<=5000; GAP_TIMEOUT=240s"
+  }
+ ],
+ "checks": [
+  {
+   "presentation_id": 505,
+   "name": "a2t_04519ae175",
+   "family": "automata2t",
+   "n": 1,
+   "order_gap": 6,
+   "maximal_subgroup_count": 4,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 6,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 2,
+   "omega_order": 2,
+   "alt_chain_length": 2,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 505,
+   "name": "a2t_04519ae175",
+   "family": "automata2t",
+   "n": 2,
+   "order_gap": 648,
+   "maximal_subgroup_count": 35,
+   "maximal_indices_set": [
+    2,
+    3,
+    4,
+    27
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ],[ 4, 4 ],[ 27, 27 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3,
+    2,
+    2,
+    3,
+    3,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    3,
+    9,
+    2,
+    2,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 648,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    2,
+    2,
+    3,
+    3,
+    3,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 7,
+   "omega_order": 7,
+   "alt_chain_length": 6,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 511,
+   "name": "a2t_0692245f3f",
+   "family": "automata2t",
+   "n": 1,
+   "order_gap": 2,
+   "maximal_subgroup_count": 1,
+   "maximal_indices_set": [
+    2
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": false,
+   "normal_chain_factors": [
+    2
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    2
+   ],
+   "alt_chain_all_normal": true,
+   "expected_order": 2,
+   "is_p_group": true,
+   "prime_factorization": [
+    2
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 1,
+   "omega_order": 1,
+   "alt_chain_length": 1,
+   "chain_nonunique": false,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 523,
+   "name": "a2t_06f2a7088a",
+   "family": "automata2t",
+   "n": 1,
+   "order_gap": 2,
+   "maximal_subgroup_count": 1,
+   "maximal_indices_set": [
+    2
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": false,
+   "normal_chain_factors": [
+    2
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    2
+   ],
+   "alt_chain_all_normal": true,
+   "expected_order": 2,
+   "is_p_group": true,
+   "prime_factorization": [
+    2
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 1,
+   "omega_order": 1,
+   "alt_chain_length": 1,
+   "chain_nonunique": false,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 528,
+   "name": "a2t_099bd0649e",
+   "family": "automata2t",
+   "n": 1,
+   "order_gap": 6,
+   "maximal_subgroup_count": 4,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 6,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 2,
+   "omega_order": 2,
+   "alt_chain_length": 2,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 528,
+   "name": "a2t_099bd0649e",
+   "family": "automata2t",
+   "n": 2,
+   "order_gap": 108,
+   "maximal_subgroup_count": 9,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 3 ],[ 3, 6 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    2,
+    3,
+    3,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    3,
+    3,
+    2,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 108,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    2,
+    3,
+    3,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 5,
+   "omega_order": 5,
+   "alt_chain_length": 5,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 533,
+   "name": "a2t_0a03c6c6c6",
+   "family": "automata2t",
+   "n": 1,
+   "order_gap": 6,
+   "maximal_subgroup_count": 4,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 6,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 2,
+   "omega_order": 2,
+   "alt_chain_length": 2,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 533,
+   "name": "a2t_0a03c6c6c6",
+   "family": "automata2t",
+   "n": 2,
+   "order_gap": 24,
+   "maximal_subgroup_count": 8,
+   "maximal_indices_set": [
+    2,
+    3,
+    4
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ],[ 4, 4 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3,
+    2,
+    2
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2,
+    2,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 24,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    2,
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 4,
+   "omega_order": 4,
+   "alt_chain_length": 4,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 533,
+   "name": "a2t_0a03c6c6c6",
+   "family": "automata2t",
+   "n": 3,
+   "order_gap": 96,
+   "maximal_subgroup_count": 8,
+   "maximal_indices_set": [
+    2,
+    3,
+    4
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ],[ 4, 4 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3,
+    2,
+    2,
+    2,
+    2
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 96,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 6,
+   "omega_order": 6,
+   "alt_chain_length": 6,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 533,
+   "name": "a2t_0a03c6c6c6",
+   "family": "automata2t",
+   "n": 4,
+   "order_gap": 384,
+   "maximal_subgroup_count": 8,
+   "maximal_indices_set": [
+    2,
+    3,
+    4
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ],[ 4, 4 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 384,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 8,
+   "omega_order": 8,
+   "alt_chain_length": 8,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 515,
+   "name": "a2t_13cc9a649c",
+   "family": "automata2t",
+   "n": 1,
+   "order_gap": 6,
+   "maximal_subgroup_count": 4,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 6,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 2,
+   "omega_order": 2,
+   "alt_chain_length": 2,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 515,
+   "name": "a2t_13cc9a649c",
+   "family": "automata2t",
+   "n": 2,
+   "order_gap": 54,
+   "maximal_subgroup_count": 5,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 4 ]",
+   "normal_indices_set": [
+    2,
+    3
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3,
+    3,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    3,
+    2,
+    3
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 54,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3,
+    3,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 4,
+   "omega_order": 4,
+   "alt_chain_length": 4,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 531,
+   "name": "a2t_263f3d79ab",
+   "family": "automata2t",
+   "n": 1,
+   "order_gap": 3,
+   "maximal_subgroup_count": 1,
+   "maximal_indices_set": [
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 3, 1 ]",
+   "normal_indices_set": [
+    3
+   ],
+   "has_nonnormal_maximal": false,
+   "normal_chain_factors": [
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3
+   ],
+   "alt_chain_all_normal": true,
+   "expected_order": 3,
+   "is_p_group": true,
+   "prime_factorization": [
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 1,
+   "omega_order": 1,
+   "alt_chain_length": 1,
+   "chain_nonunique": false,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 503,
+   "name": "a2t_3c712d7da0",
+   "family": "automata2t",
+   "n": 1,
+   "order_gap": 6,
+   "maximal_subgroup_count": 4,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 6,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 2,
+   "omega_order": 2,
+   "alt_chain_length": 2,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 503,
+   "name": "a2t_3c712d7da0",
+   "family": "automata2t",
+   "n": 2,
+   "order_gap": 1296,
+   "maximal_subgroup_count": 37,
+   "maximal_indices_set": [
+    2,
+    3,
+    4,
+    27
+   ],
+   "maximal_indices_counts_raw": "[ 2, 3 ],[ 3, 3 ],[ 4, 4 ],[ 27, 27 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    2,
+    3,
+    2,
+    2,
+    3,
+    3,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    3,
+    9,
+    2,
+    2,
+    2,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 1296,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    2,
+    2,
+    2,
+    3,
+    3,
+    3,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 8,
+   "omega_order": 8,
+   "alt_chain_length": 7,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 529,
+   "name": "a2t_3d40336329",
+   "family": "automata2t",
+   "n": 1,
+   "order_gap": 6,
+   "maximal_subgroup_count": 4,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 6,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 2,
+   "omega_order": 2,
+   "alt_chain_length": 2,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 529,
+   "name": "a2t_3d40336329",
+   "family": "automata2t",
+   "n": 2,
+   "order_gap": 324,
+   "maximal_subgroup_count": 9,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 3 ],[ 3, 6 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    2,
+    3,
+    3,
+    3,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    3,
+    3,
+    3,
+    2,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 324,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    2,
+    3,
+    3,
+    3,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 6,
+   "omega_order": 6,
+   "alt_chain_length": 6,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 520,
+   "name": "a2t_42bd0fb0b7",
+   "family": "automata2t",
+   "n": 1,
+   "order_gap": 6,
+   "maximal_subgroup_count": 4,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 6,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 2,
+   "omega_order": 2,
+   "alt_chain_length": 2,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 520,
+   "name": "a2t_42bd0fb0b7",
+   "family": "automata2t",
+   "n": 2,
+   "order_gap": 6,
+   "maximal_subgroup_count": 4,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 6,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 2,
+   "omega_order": 2,
+   "alt_chain_length": 2,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 520,
+   "name": "a2t_42bd0fb0b7",
+   "family": "automata2t",
+   "n": 3,
+   "order_gap": 6,
+   "maximal_subgroup_count": 4,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 6,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 2,
+   "omega_order": 2,
+   "alt_chain_length": 2,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 520,
+   "name": "a2t_42bd0fb0b7",
+   "family": "automata2t",
+   "n": 4,
+   "order_gap": 6,
+   "maximal_subgroup_count": 4,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 6,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 2,
+   "omega_order": 2,
+   "alt_chain_length": 2,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 509,
+   "name": "a2t_4a55975f84",
+   "family": "automata2t",
+   "n": 1,
+   "order_gap": 6,
+   "maximal_subgroup_count": 4,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 6,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 2,
+   "omega_order": 2,
+   "alt_chain_length": 2,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 509,
+   "name": "a2t_4a55975f84",
+   "family": "automata2t",
+   "n": 2,
+   "order_gap": 54,
+   "maximal_subgroup_count": 5,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 4 ]",
+   "normal_indices_set": [
+    2,
+    3
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3,
+    3,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    3,
+    2,
+    3
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 54,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3,
+    3,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 4,
+   "omega_order": 4,
+   "alt_chain_length": 4,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 513,
+   "name": "a2t_5cc3f2be66",
+   "family": "automata2t",
+   "n": 1,
+   "order_gap": 2,
+   "maximal_subgroup_count": 1,
+   "maximal_indices_set": [
+    2
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": false,
+   "normal_chain_factors": [
+    2
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    2
+   ],
+   "alt_chain_all_normal": true,
+   "expected_order": 2,
+   "is_p_group": true,
+   "prime_factorization": [
+    2
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 1,
+   "omega_order": 1,
+   "alt_chain_length": 1,
+   "chain_nonunique": false,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 522,
+   "name": "a2t_601a16e657",
+   "family": "automata2t",
+   "n": 1,
+   "order_gap": 6,
+   "maximal_subgroup_count": 4,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 6,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 2,
+   "omega_order": 2,
+   "alt_chain_length": 2,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 522,
+   "name": "a2t_601a16e657",
+   "family": "automata2t",
+   "n": 2,
+   "order_gap": 54,
+   "maximal_subgroup_count": 5,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 4 ]",
+   "normal_indices_set": [
+    2,
+    3
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3,
+    3,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    3,
+    2,
+    3
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 54,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3,
+    3,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 4,
+   "omega_order": 4,
+   "alt_chain_length": 4,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 514,
+   "name": "a2t_6265e2c6a7",
+   "family": "automata2t",
+   "n": 1,
+   "order_gap": 6,
+   "maximal_subgroup_count": 4,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 6,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 2,
+   "omega_order": 2,
+   "alt_chain_length": 2,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 514,
+   "name": "a2t_6265e2c6a7",
+   "family": "automata2t",
+   "n": 2,
+   "order_gap": 18,
+   "maximal_subgroup_count": 4,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    3,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 18,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 3,
+   "omega_order": 3,
+   "alt_chain_length": 3,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 514,
+   "name": "a2t_6265e2c6a7",
+   "family": "automata2t",
+   "n": 3,
+   "order_gap": 54,
+   "maximal_subgroup_count": 4,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3,
+    3,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    3,
+    3,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 54,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3,
+    3,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 4,
+   "omega_order": 4,
+   "alt_chain_length": 4,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 514,
+   "name": "a2t_6265e2c6a7",
+   "family": "automata2t",
+   "n": 4,
+   "order_gap": 162,
+   "maximal_subgroup_count": 4,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3,
+    3,
+    3,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    3,
+    3,
+    3,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 162,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3,
+    3,
+    3,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 5,
+   "omega_order": 5,
+   "alt_chain_length": 5,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 510,
+   "name": "a2t_702df05bbe",
+   "family": "automata2t",
+   "n": 1,
+   "order_gap": 3,
+   "maximal_subgroup_count": 1,
+   "maximal_indices_set": [
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 3, 1 ]",
+   "normal_indices_set": [
+    3
+   ],
+   "has_nonnormal_maximal": false,
+   "normal_chain_factors": [
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3
+   ],
+   "alt_chain_all_normal": true,
+   "expected_order": 3,
+   "is_p_group": true,
+   "prime_factorization": [
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 1,
+   "omega_order": 1,
+   "alt_chain_length": 1,
+   "chain_nonunique": false,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 508,
+   "name": "a2t_78170470ab",
+   "family": "automata2t",
+   "n": 1,
+   "order_gap": 3,
+   "maximal_subgroup_count": 1,
+   "maximal_indices_set": [
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 3, 1 ]",
+   "normal_indices_set": [
+    3
+   ],
+   "has_nonnormal_maximal": false,
+   "normal_chain_factors": [
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3
+   ],
+   "alt_chain_all_normal": true,
+   "expected_order": 3,
+   "is_p_group": true,
+   "prime_factorization": [
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 1,
+   "omega_order": 1,
+   "alt_chain_length": 1,
+   "chain_nonunique": false,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 521,
+   "name": "a2t_79bbe62a34",
+   "family": "automata2t",
+   "n": 1,
+   "order_gap": 6,
+   "maximal_subgroup_count": 4,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 6,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 2,
+   "omega_order": 2,
+   "alt_chain_length": 2,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 521,
+   "name": "a2t_79bbe62a34",
+   "family": "automata2t",
+   "n": 2,
+   "order_gap": 54,
+   "maximal_subgroup_count": 5,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 4 ]",
+   "normal_indices_set": [
+    2,
+    3
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3,
+    3,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    3,
+    2,
+    3
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 54,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3,
+    3,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 4,
+   "omega_order": 4,
+   "alt_chain_length": 4,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 521,
+   "name": "a2t_79bbe62a34",
+   "family": "automata2t",
+   "n": 3,
+   "order_gap": 486,
+   "maximal_subgroup_count": 5,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 4 ]",
+   "normal_indices_set": [
+    2,
+    3
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    3,
+    3,
+    2,
+    3,
+    3
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 486,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 6,
+   "omega_order": 6,
+   "alt_chain_length": 6,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 521,
+   "name": "a2t_79bbe62a34",
+   "family": "automata2t",
+   "n": 4,
+   "order_gap": 4374,
+   "maximal_subgroup_count": 5,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 4 ]",
+   "normal_indices_set": [
+    2,
+    3
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    3,
+    3,
+    3,
+    2,
+    3,
+    3,
+    3
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 4374,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 8,
+   "omega_order": 8,
+   "alt_chain_length": 8,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 534,
+   "name": "a2t_832573ca08",
+   "family": "automata2t",
+   "n": 1,
+   "order_gap": 6,
+   "maximal_subgroup_count": 4,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 6,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 2,
+   "omega_order": 2,
+   "alt_chain_length": 2,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 534,
+   "name": "a2t_832573ca08",
+   "family": "automata2t",
+   "n": 2,
+   "order_gap": 36,
+   "maximal_subgroup_count": 9,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 3 ],[ 3, 6 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    2,
+    3,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    3,
+    2,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 36,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    2,
+    3,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 4,
+   "omega_order": 4,
+   "alt_chain_length": 4,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 534,
+   "name": "a2t_832573ca08",
+   "family": "automata2t",
+   "n": 3,
+   "order_gap": 36,
+   "maximal_subgroup_count": 9,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 3 ],[ 3, 6 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    2,
+    3,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    3,
+    2,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 36,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    2,
+    3,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 4,
+   "omega_order": 4,
+   "alt_chain_length": 4,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 534,
+   "name": "a2t_832573ca08",
+   "family": "automata2t",
+   "n": 4,
+   "order_gap": 36,
+   "maximal_subgroup_count": 9,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 3 ],[ 3, 6 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    2,
+    3,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    3,
+    2,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 36,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    2,
+    3,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 4,
+   "omega_order": 4,
+   "alt_chain_length": 4,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 518,
+   "name": "a2t_963ba94b4c",
+   "family": "automata2t",
+   "n": 1,
+   "order_gap": 2,
+   "maximal_subgroup_count": 1,
+   "maximal_indices_set": [
+    2
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": false,
+   "normal_chain_factors": [
+    2
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    2
+   ],
+   "alt_chain_all_normal": true,
+   "expected_order": 2,
+   "is_p_group": true,
+   "prime_factorization": [
+    2
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 1,
+   "omega_order": 1,
+   "alt_chain_length": 1,
+   "chain_nonunique": false,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 532,
+   "name": "a2t_9dc6a3e85e",
+   "family": "automata2t",
+   "n": 1,
+   "order_gap": 6,
+   "maximal_subgroup_count": 4,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 6,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 2,
+   "omega_order": 2,
+   "alt_chain_length": 2,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 532,
+   "name": "a2t_9dc6a3e85e",
+   "family": "automata2t",
+   "n": 2,
+   "order_gap": 18,
+   "maximal_subgroup_count": 5,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 4 ]",
+   "normal_indices_set": [
+    2,
+    3
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2,
+    3
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 18,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 3,
+   "omega_order": 3,
+   "alt_chain_length": 3,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 532,
+   "name": "a2t_9dc6a3e85e",
+   "family": "automata2t",
+   "n": 3,
+   "order_gap": 18,
+   "maximal_subgroup_count": 5,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 4 ]",
+   "normal_indices_set": [
+    2,
+    3
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2,
+    3
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 18,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 3,
+   "omega_order": 3,
+   "alt_chain_length": 3,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 532,
+   "name": "a2t_9dc6a3e85e",
+   "family": "automata2t",
+   "n": 4,
+   "order_gap": 18,
+   "maximal_subgroup_count": 5,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 4 ]",
+   "normal_indices_set": [
+    2,
+    3
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2,
+    3
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 18,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 3,
+   "omega_order": 3,
+   "alt_chain_length": 3,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 535,
+   "name": "a2t_a15d2e5ada",
+   "family": "automata2t",
+   "n": 1,
+   "order_gap": 6,
+   "maximal_subgroup_count": 4,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 6,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 2,
+   "omega_order": 2,
+   "alt_chain_length": 2,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 535,
+   "name": "a2t_a15d2e5ada",
+   "family": "automata2t",
+   "n": 2,
+   "order_gap": 48,
+   "maximal_subgroup_count": 10,
+   "maximal_indices_set": [
+    2,
+    3,
+    4
+   ],
+   "maximal_indices_counts_raw": "[ 2, 3 ],[ 3, 3 ],[ 4, 4 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    2,
+    3,
+    2,
+    2
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2,
+    2,
+    2,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 48,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    2,
+    2,
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 5,
+   "omega_order": 5,
+   "alt_chain_length": 5,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 535,
+   "name": "a2t_a15d2e5ada",
+   "family": "automata2t",
+   "n": 3,
+   "order_gap": 192,
+   "maximal_subgroup_count": 10,
+   "maximal_indices_set": [
+    2,
+    3,
+    4
+   ],
+   "maximal_indices_counts_raw": "[ 2, 3 ],[ 3, 3 ],[ 4, 4 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    2,
+    3,
+    2,
+    2,
+    2,
+    2
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 192,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 7,
+   "omega_order": 7,
+   "alt_chain_length": 7,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 535,
+   "name": "a2t_a15d2e5ada",
+   "family": "automata2t",
+   "n": 4,
+   "order_gap": 1536,
+   "maximal_subgroup_count": 10,
+   "maximal_indices_set": [
+    2,
+    3,
+    4
+   ],
+   "maximal_indices_counts_raw": "[ 2, 3 ],[ 3, 3 ],[ 4, 4 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    2,
+    3,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 1536,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 10,
+   "omega_order": 10,
+   "alt_chain_length": 10,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 530,
+   "name": "a2t_c07f1a1f96",
+   "family": "automata2t",
+   "n": 1,
+   "order_gap": 2,
+   "maximal_subgroup_count": 1,
+   "maximal_indices_set": [
+    2
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": false,
+   "normal_chain_factors": [
+    2
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    2
+   ],
+   "alt_chain_all_normal": true,
+   "expected_order": 2,
+   "is_p_group": true,
+   "prime_factorization": [
+    2
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 1,
+   "omega_order": 1,
+   "alt_chain_length": 1,
+   "chain_nonunique": false,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 504,
+   "name": "a2t_c15a83795b",
+   "family": "automata2t",
+   "n": 1,
+   "order_gap": 2,
+   "maximal_subgroup_count": 1,
+   "maximal_indices_set": [
+    2
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": false,
+   "normal_chain_factors": [
+    2
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    2
+   ],
+   "alt_chain_all_normal": true,
+   "expected_order": 2,
+   "is_p_group": true,
+   "prime_factorization": [
+    2
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 1,
+   "omega_order": 1,
+   "alt_chain_length": 1,
+   "chain_nonunique": false,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 507,
+   "name": "a2t_c4e0162e73",
+   "family": "automata2t",
+   "n": 1,
+   "order_gap": 6,
+   "maximal_subgroup_count": 4,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 6,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 2,
+   "omega_order": 2,
+   "alt_chain_length": 2,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 507,
+   "name": "a2t_c4e0162e73",
+   "family": "automata2t",
+   "n": 2,
+   "order_gap": 648,
+   "maximal_subgroup_count": 35,
+   "maximal_indices_set": [
+    2,
+    3,
+    4,
+    27
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ],[ 4, 4 ],[ 27, 27 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3,
+    2,
+    2,
+    3,
+    3,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    3,
+    9,
+    2,
+    2,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 648,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    2,
+    2,
+    3,
+    3,
+    3,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 7,
+   "omega_order": 7,
+   "alt_chain_length": 6,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 517,
+   "name": "a2t_caaaf76272",
+   "family": "automata2t",
+   "n": 1,
+   "order_gap": 3,
+   "maximal_subgroup_count": 1,
+   "maximal_indices_set": [
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 3, 1 ]",
+   "normal_indices_set": [
+    3
+   ],
+   "has_nonnormal_maximal": false,
+   "normal_chain_factors": [
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3
+   ],
+   "alt_chain_all_normal": true,
+   "expected_order": 3,
+   "is_p_group": true,
+   "prime_factorization": [
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 1,
+   "omega_order": 1,
+   "alt_chain_length": 1,
+   "chain_nonunique": false,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 512,
+   "name": "a2t_cf9be944d3",
+   "family": "automata2t",
+   "n": 1,
+   "order_gap": 2,
+   "maximal_subgroup_count": 1,
+   "maximal_indices_set": [
+    2
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": false,
+   "normal_chain_factors": [
+    2
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    2
+   ],
+   "alt_chain_all_normal": true,
+   "expected_order": 2,
+   "is_p_group": true,
+   "prime_factorization": [
+    2
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 1,
+   "omega_order": 1,
+   "alt_chain_length": 1,
+   "chain_nonunique": false,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 527,
+   "name": "a2t_d9454a4d19",
+   "family": "automata2t",
+   "n": 1,
+   "order_gap": 6,
+   "maximal_subgroup_count": 4,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 6,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 2,
+   "omega_order": 2,
+   "alt_chain_length": 2,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 527,
+   "name": "a2t_d9454a4d19",
+   "family": "automata2t",
+   "n": 2,
+   "order_gap": 54,
+   "maximal_subgroup_count": 5,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 4 ]",
+   "normal_indices_set": [
+    2,
+    3
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3,
+    3,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    3,
+    2,
+    3
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 54,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3,
+    3,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 4,
+   "omega_order": 4,
+   "alt_chain_length": 4,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 527,
+   "name": "a2t_d9454a4d19",
+   "family": "automata2t",
+   "n": 3,
+   "order_gap": 486,
+   "maximal_subgroup_count": 8,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 7 ]",
+   "normal_indices_set": [
+    2,
+    3
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    3,
+    3,
+    2,
+    3,
+    3
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 486,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 6,
+   "omega_order": 6,
+   "alt_chain_length": 6,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 526,
+   "name": "a2t_dc924f78c6",
+   "family": "automata2t",
+   "n": 1,
+   "order_gap": 6,
+   "maximal_subgroup_count": 4,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 6,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 2,
+   "omega_order": 2,
+   "alt_chain_length": 2,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 526,
+   "name": "a2t_dc924f78c6",
+   "family": "automata2t",
+   "n": 2,
+   "order_gap": 12,
+   "maximal_subgroup_count": 6,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 3 ],[ 3, 3 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    2,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 12,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 3,
+   "omega_order": 3,
+   "alt_chain_length": 3,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 526,
+   "name": "a2t_dc924f78c6",
+   "family": "automata2t",
+   "n": 3,
+   "order_gap": 12,
+   "maximal_subgroup_count": 6,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 3 ],[ 3, 3 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    2,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 12,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 3,
+   "omega_order": 3,
+   "alt_chain_length": 3,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 526,
+   "name": "a2t_dc924f78c6",
+   "family": "automata2t",
+   "n": 4,
+   "order_gap": 12,
+   "maximal_subgroup_count": 6,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 3 ],[ 3, 3 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    2,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 12,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 3,
+   "omega_order": 3,
+   "alt_chain_length": 3,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 506,
+   "name": "a2t_dcae5e31f6",
+   "family": "automata2t",
+   "n": 1,
+   "order_gap": 3,
+   "maximal_subgroup_count": 1,
+   "maximal_indices_set": [
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 3, 1 ]",
+   "normal_indices_set": [
+    3
+   ],
+   "has_nonnormal_maximal": false,
+   "normal_chain_factors": [
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3
+   ],
+   "alt_chain_all_normal": true,
+   "expected_order": 3,
+   "is_p_group": true,
+   "prime_factorization": [
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 1,
+   "omega_order": 1,
+   "alt_chain_length": 1,
+   "chain_nonunique": false,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 536,
+   "name": "a2t_e18bc378b8",
+   "family": "automata2t",
+   "n": 1,
+   "order_gap": 6,
+   "maximal_subgroup_count": 4,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 6,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 2,
+   "omega_order": 2,
+   "alt_chain_length": 2,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 536,
+   "name": "a2t_e18bc378b8",
+   "family": "automata2t",
+   "n": 2,
+   "order_gap": 324,
+   "maximal_subgroup_count": 9,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 3 ],[ 3, 6 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    2,
+    3,
+    3,
+    3,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    3,
+    3,
+    3,
+    2,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 324,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    2,
+    3,
+    3,
+    3,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 6,
+   "omega_order": 6,
+   "alt_chain_length": 6,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 524,
+   "name": "a2t_f06881dafb",
+   "family": "automata2t",
+   "n": 1,
+   "order_gap": 6,
+   "maximal_subgroup_count": 4,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 6,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 2,
+   "omega_order": 2,
+   "alt_chain_length": 2,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 524,
+   "name": "a2t_f06881dafb",
+   "family": "automata2t",
+   "n": 2,
+   "order_gap": 162,
+   "maximal_subgroup_count": 5,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 4 ]",
+   "normal_indices_set": [
+    2,
+    3
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3,
+    3,
+    3,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    3,
+    2,
+    3,
+    3
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 162,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3,
+    3,
+    3,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 5,
+   "omega_order": 5,
+   "alt_chain_length": 5,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 604,
+   "name": "a3t_046682ba05",
+   "family": "automata3t",
+   "n": 1,
+   "order_gap": 6,
+   "maximal_subgroup_count": 4,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 6,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 2,
+   "omega_order": 2,
+   "alt_chain_length": 2,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 604,
+   "name": "a3t_046682ba05",
+   "family": "automata3t",
+   "n": 2,
+   "order_gap": 24,
+   "maximal_subgroup_count": 8,
+   "maximal_indices_set": [
+    2,
+    3,
+    4
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ],[ 4, 4 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3,
+    2,
+    2
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2,
+    2,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 24,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    2,
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 4,
+   "omega_order": 4,
+   "alt_chain_length": 4,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 604,
+   "name": "a3t_046682ba05",
+   "family": "automata3t",
+   "n": 3,
+   "order_gap": 768,
+   "maximal_subgroup_count": 16,
+   "maximal_indices_set": [
+    2,
+    3,
+    4
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ],[ 4, 12 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 768,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 9,
+   "omega_order": 9,
+   "alt_chain_length": 9,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 576,
+   "name": "a3t_0dd18b985d",
+   "family": "automata3t",
+   "n": 1,
+   "order_gap": 3,
+   "maximal_subgroup_count": 1,
+   "maximal_indices_set": [
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 3, 1 ]",
+   "normal_indices_set": [
+    3
+   ],
+   "has_nonnormal_maximal": false,
+   "normal_chain_factors": [
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3
+   ],
+   "alt_chain_all_normal": true,
+   "expected_order": 3,
+   "is_p_group": true,
+   "prime_factorization": [
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 1,
+   "omega_order": 1,
+   "alt_chain_length": 1,
+   "chain_nonunique": false,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 594,
+   "name": "a3t_0fef337b22",
+   "family": "automata3t",
+   "n": 1,
+   "order_gap": 6,
+   "maximal_subgroup_count": 4,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 6,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 2,
+   "omega_order": 2,
+   "alt_chain_length": 2,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 594,
+   "name": "a3t_0fef337b22",
+   "family": "automata3t",
+   "n": 2,
+   "order_gap": 24,
+   "maximal_subgroup_count": 8,
+   "maximal_indices_set": [
+    2,
+    3,
+    4
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ],[ 4, 4 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3,
+    2,
+    2
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2,
+    2,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 24,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    2,
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 4,
+   "omega_order": 4,
+   "alt_chain_length": 4,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 594,
+   "name": "a3t_0fef337b22",
+   "family": "automata3t",
+   "n": 3,
+   "order_gap": 192,
+   "maximal_subgroup_count": 8,
+   "maximal_indices_set": [
+    2,
+    3,
+    4
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ],[ 4, 4 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    2,
+    3,
+    2,
+    2,
+    2,
+    2
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 192,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 7,
+   "omega_order": 7,
+   "alt_chain_length": 7,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 575,
+   "name": "a3t_1b8f9a9b6a",
+   "family": "automata3t",
+   "n": 1,
+   "order_gap": 6,
+   "maximal_subgroup_count": 4,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 6,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 2,
+   "omega_order": 2,
+   "alt_chain_length": 2,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 575,
+   "name": "a3t_1b8f9a9b6a",
+   "family": "automata3t",
+   "n": 2,
+   "order_gap": 48,
+   "maximal_subgroup_count": 10,
+   "maximal_indices_set": [
+    2,
+    3,
+    4
+   ],
+   "maximal_indices_counts_raw": "[ 2, 3 ],[ 3, 3 ],[ 4, 4 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    2,
+    3,
+    2,
+    2
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2,
+    2,
+    2,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 48,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    2,
+    2,
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 5,
+   "omega_order": 5,
+   "alt_chain_length": 5,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 575,
+   "name": "a3t_1b8f9a9b6a",
+   "family": "automata3t",
+   "n": 3,
+   "order_gap": 768,
+   "maximal_subgroup_count": 14,
+   "maximal_indices_set": [
+    2,
+    3,
+    4
+   ],
+   "maximal_indices_counts_raw": "[ 2, 7 ],[ 3, 3 ],[ 4, 4 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    2,
+    2,
+    2,
+    3,
+    2,
+    2,
+    2,
+    2
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 768,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 9,
+   "omega_order": 9,
+   "alt_chain_length": 9,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 596,
+   "name": "a3t_22a0fb4116",
+   "family": "automata3t",
+   "n": 1,
+   "order_gap": 6,
+   "maximal_subgroup_count": 4,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 6,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 2,
+   "omega_order": 2,
+   "alt_chain_length": 2,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 596,
+   "name": "a3t_22a0fb4116",
+   "family": "automata3t",
+   "n": 2,
+   "order_gap": 24,
+   "maximal_subgroup_count": 8,
+   "maximal_indices_set": [
+    2,
+    3,
+    4
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ],[ 4, 4 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3,
+    2,
+    2
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2,
+    2,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 24,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    2,
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 4,
+   "omega_order": 4,
+   "alt_chain_length": 4,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 596,
+   "name": "a3t_22a0fb4116",
+   "family": "automata3t",
+   "n": 3,
+   "order_gap": 48,
+   "maximal_subgroup_count": 10,
+   "maximal_indices_set": [
+    2,
+    3,
+    4
+   ],
+   "maximal_indices_counts_raw": "[ 2, 3 ],[ 3, 3 ],[ 4, 4 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    2,
+    3,
+    2,
+    2
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2,
+    2,
+    2,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 48,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    2,
+    2,
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 5,
+   "omega_order": 5,
+   "alt_chain_length": 5,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 598,
+   "name": "a3t_23245363e4",
+   "family": "automata3t",
+   "n": 1,
+   "order_gap": 6,
+   "maximal_subgroup_count": 4,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 6,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 2,
+   "omega_order": 2,
+   "alt_chain_length": 2,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 598,
+   "name": "a3t_23245363e4",
+   "family": "automata3t",
+   "n": 2,
+   "order_gap": 24,
+   "maximal_subgroup_count": 8,
+   "maximal_indices_set": [
+    2,
+    3,
+    4
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ],[ 4, 4 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3,
+    2,
+    2
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2,
+    2,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 24,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    2,
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 4,
+   "omega_order": 4,
+   "alt_chain_length": 4,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 598,
+   "name": "a3t_23245363e4",
+   "family": "automata3t",
+   "n": 3,
+   "order_gap": 24,
+   "maximal_subgroup_count": 8,
+   "maximal_indices_set": [
+    2,
+    3,
+    4
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ],[ 4, 4 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3,
+    2,
+    2
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2,
+    2,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 24,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    2,
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 4,
+   "omega_order": 4,
+   "alt_chain_length": 4,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 593,
+   "name": "a3t_23cef0f824",
+   "family": "automata3t",
+   "n": 1,
+   "order_gap": 6,
+   "maximal_subgroup_count": 4,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 6,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 2,
+   "omega_order": 2,
+   "alt_chain_length": 2,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 593,
+   "name": "a3t_23cef0f824",
+   "family": "automata3t",
+   "n": 2,
+   "order_gap": 24,
+   "maximal_subgroup_count": 8,
+   "maximal_indices_set": [
+    2,
+    3,
+    4
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ],[ 4, 4 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3,
+    2,
+    2
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2,
+    2,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 24,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    2,
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 4,
+   "omega_order": 4,
+   "alt_chain_length": 4,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 593,
+   "name": "a3t_23cef0f824",
+   "family": "automata3t",
+   "n": 3,
+   "order_gap": 192,
+   "maximal_subgroup_count": 10,
+   "maximal_indices_set": [
+    2,
+    3,
+    4
+   ],
+   "maximal_indices_counts_raw": "[ 2, 3 ],[ 3, 3 ],[ 4, 4 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    2,
+    3,
+    2,
+    2,
+    2,
+    2
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 192,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 7,
+   "omega_order": 7,
+   "alt_chain_length": 7,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 586,
+   "name": "a3t_36185a09fa",
+   "family": "automata3t",
+   "n": 1,
+   "order_gap": 6,
+   "maximal_subgroup_count": 4,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 6,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 2,
+   "omega_order": 2,
+   "alt_chain_length": 2,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 586,
+   "name": "a3t_36185a09fa",
+   "family": "automata3t",
+   "n": 2,
+   "order_gap": 18,
+   "maximal_subgroup_count": 5,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 4 ]",
+   "normal_indices_set": [
+    2,
+    3
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2,
+    3
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 18,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 3,
+   "omega_order": 3,
+   "alt_chain_length": 3,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 586,
+   "name": "a3t_36185a09fa",
+   "family": "automata3t",
+   "n": 3,
+   "order_gap": 18,
+   "maximal_subgroup_count": 5,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 4 ]",
+   "normal_indices_set": [
+    2,
+    3
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2,
+    3
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 18,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 3,
+   "omega_order": 3,
+   "alt_chain_length": 3,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 566,
+   "name": "a3t_387f365ee5",
+   "family": "automata3t",
+   "n": 1,
+   "order_gap": 6,
+   "maximal_subgroup_count": 4,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 6,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 2,
+   "omega_order": 2,
+   "alt_chain_length": 2,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 566,
+   "name": "a3t_387f365ee5",
+   "family": "automata3t",
+   "n": 2,
+   "order_gap": 648,
+   "maximal_subgroup_count": 35,
+   "maximal_indices_set": [
+    2,
+    3,
+    4,
+    27
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ],[ 4, 4 ],[ 27, 27 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3,
+    2,
+    2,
+    3,
+    3,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    3,
+    9,
+    2,
+    2,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 648,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    2,
+    2,
+    3,
+    3,
+    3,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 7,
+   "omega_order": 7,
+   "alt_chain_length": 6,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 568,
+   "name": "a3t_39ed3d0150",
+   "family": "automata3t",
+   "n": 1,
+   "order_gap": 2,
+   "maximal_subgroup_count": 1,
+   "maximal_indices_set": [
+    2
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": false,
+   "normal_chain_factors": [
+    2
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    2
+   ],
+   "alt_chain_all_normal": true,
+   "expected_order": 2,
+   "is_p_group": true,
+   "prime_factorization": [
+    2
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 1,
+   "omega_order": 1,
+   "alt_chain_length": 1,
+   "chain_nonunique": false,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 590,
+   "name": "a3t_4065336a61",
+   "family": "automata3t",
+   "n": 1,
+   "order_gap": 6,
+   "maximal_subgroup_count": 4,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 6,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 2,
+   "omega_order": 2,
+   "alt_chain_length": 2,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 590,
+   "name": "a3t_4065336a61",
+   "family": "automata3t",
+   "n": 2,
+   "order_gap": 24,
+   "maximal_subgroup_count": 8,
+   "maximal_indices_set": [
+    2,
+    3,
+    4
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ],[ 4, 4 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3,
+    2,
+    2
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2,
+    2,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 24,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    2,
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 4,
+   "omega_order": 4,
+   "alt_chain_length": 4,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 590,
+   "name": "a3t_4065336a61",
+   "family": "automata3t",
+   "n": 3,
+   "order_gap": 384,
+   "maximal_subgroup_count": 10,
+   "maximal_indices_set": [
+    2,
+    3,
+    4
+   ],
+   "maximal_indices_counts_raw": "[ 2, 3 ],[ 3, 3 ],[ 4, 4 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    2,
+    2,
+    3,
+    2,
+    2,
+    2,
+    2
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 384,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 8,
+   "omega_order": 8,
+   "alt_chain_length": 8,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 571,
+   "name": "a3t_48a472f3c0",
+   "family": "automata3t",
+   "n": 1,
+   "order_gap": 2,
+   "maximal_subgroup_count": 1,
+   "maximal_indices_set": [
+    2
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": false,
+   "normal_chain_factors": [
+    2
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    2
+   ],
+   "alt_chain_all_normal": true,
+   "expected_order": 2,
+   "is_p_group": true,
+   "prime_factorization": [
+    2
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 1,
+   "omega_order": 1,
+   "alt_chain_length": 1,
+   "chain_nonunique": false,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 603,
+   "name": "a3t_4b5207dd76",
+   "family": "automata3t",
+   "n": 1,
+   "order_gap": 6,
+   "maximal_subgroup_count": 4,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 6,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 2,
+   "omega_order": 2,
+   "alt_chain_length": 2,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 603,
+   "name": "a3t_4b5207dd76",
+   "family": "automata3t",
+   "n": 2,
+   "order_gap": 24,
+   "maximal_subgroup_count": 8,
+   "maximal_indices_set": [
+    2,
+    3,
+    4
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ],[ 4, 4 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3,
+    2,
+    2
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2,
+    2,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 24,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    2,
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 4,
+   "omega_order": 4,
+   "alt_chain_length": 4,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 603,
+   "name": "a3t_4b5207dd76",
+   "family": "automata3t",
+   "n": 3,
+   "order_gap": 1536,
+   "maximal_subgroup_count": 18,
+   "maximal_indices_set": [
+    2,
+    3,
+    4
+   ],
+   "maximal_indices_counts_raw": "[ 2, 3 ],[ 3, 3 ],[ 4, 12 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    2,
+    3,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 1536,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 10,
+   "omega_order": 10,
+   "alt_chain_length": 10,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 582,
+   "name": "a3t_4e5f6d7ac9",
+   "family": "automata3t",
+   "n": 1,
+   "order_gap": 6,
+   "maximal_subgroup_count": 4,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 6,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 2,
+   "omega_order": 2,
+   "alt_chain_length": 2,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 582,
+   "name": "a3t_4e5f6d7ac9",
+   "family": "automata3t",
+   "n": 2,
+   "order_gap": 6,
+   "maximal_subgroup_count": 4,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 6,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 2,
+   "omega_order": 2,
+   "alt_chain_length": 2,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 582,
+   "name": "a3t_4e5f6d7ac9",
+   "family": "automata3t",
+   "n": 3,
+   "order_gap": 6,
+   "maximal_subgroup_count": 4,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 6,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 2,
+   "omega_order": 2,
+   "alt_chain_length": 2,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 567,
+   "name": "a3t_61c7e95545",
+   "family": "automata3t",
+   "n": 1,
+   "order_gap": 6,
+   "maximal_subgroup_count": 4,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 6,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 2,
+   "omega_order": 2,
+   "alt_chain_length": 2,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 567,
+   "name": "a3t_61c7e95545",
+   "family": "automata3t",
+   "n": 2,
+   "order_gap": 54,
+   "maximal_subgroup_count": 5,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 4 ]",
+   "normal_indices_set": [
+    2,
+    3
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3,
+    3,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    3,
+    2,
+    3
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 54,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3,
+    3,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 4,
+   "omega_order": 4,
+   "alt_chain_length": 4,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 584,
+   "name": "a3t_682e300674",
+   "family": "automata3t",
+   "n": 1,
+   "order_gap": 6,
+   "maximal_subgroup_count": 4,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 6,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 2,
+   "omega_order": 2,
+   "alt_chain_length": 2,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 584,
+   "name": "a3t_682e300674",
+   "family": "automata3t",
+   "n": 2,
+   "order_gap": 12,
+   "maximal_subgroup_count": 6,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 3 ],[ 3, 3 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    2,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 12,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 3,
+   "omega_order": 3,
+   "alt_chain_length": 3,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 584,
+   "name": "a3t_682e300674",
+   "family": "automata3t",
+   "n": 3,
+   "order_gap": 12,
+   "maximal_subgroup_count": 6,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 3 ],[ 3, 3 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    2,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 12,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 3,
+   "omega_order": 3,
+   "alt_chain_length": 3,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 589,
+   "name": "a3t_69c4df08dd",
+   "family": "automata3t",
+   "n": 1,
+   "order_gap": 2,
+   "maximal_subgroup_count": 1,
+   "maximal_indices_set": [
+    2
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": false,
+   "normal_chain_factors": [
+    2
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    2
+   ],
+   "alt_chain_all_normal": true,
+   "expected_order": 2,
+   "is_p_group": true,
+   "prime_factorization": [
+    2
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 1,
+   "omega_order": 1,
+   "alt_chain_length": 1,
+   "chain_nonunique": false,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 570,
+   "name": "a3t_6e410d9db1",
+   "family": "automata3t",
+   "n": 1,
+   "order_gap": 2,
+   "maximal_subgroup_count": 1,
+   "maximal_indices_set": [
+    2
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": false,
+   "normal_chain_factors": [
+    2
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    2
+   ],
+   "alt_chain_all_normal": true,
+   "expected_order": 2,
+   "is_p_group": true,
+   "prime_factorization": [
+    2
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 1,
+   "omega_order": 1,
+   "alt_chain_length": 1,
+   "chain_nonunique": false,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 574,
+   "name": "a3t_735dd354ca",
+   "family": "automata3t",
+   "n": 1,
+   "order_gap": 6,
+   "maximal_subgroup_count": 4,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 6,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 2,
+   "omega_order": 2,
+   "alt_chain_length": 2,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 574,
+   "name": "a3t_735dd354ca",
+   "family": "automata3t",
+   "n": 2,
+   "order_gap": 162,
+   "maximal_subgroup_count": 5,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 4 ]",
+   "normal_indices_set": [
+    2,
+    3
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3,
+    3,
+    3,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    3,
+    2,
+    3,
+    3
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 162,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3,
+    3,
+    3,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 5,
+   "omega_order": 5,
+   "alt_chain_length": 5,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 574,
+   "name": "a3t_735dd354ca",
+   "family": "automata3t",
+   "n": 3,
+   "order_gap": 4374,
+   "maximal_subgroup_count": 5,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 4 ]",
+   "normal_indices_set": [
+    2,
+    3
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    3,
+    3,
+    2,
+    3,
+    3,
+    3,
+    3
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 4374,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 8,
+   "omega_order": 8,
+   "alt_chain_length": 8,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 564,
+   "name": "a3t_74161f1d8a",
+   "family": "automata3t",
+   "n": 1,
+   "order_gap": 6,
+   "maximal_subgroup_count": 4,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 6,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 2,
+   "omega_order": 2,
+   "alt_chain_length": 2,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 564,
+   "name": "a3t_74161f1d8a",
+   "family": "automata3t",
+   "n": 2,
+   "order_gap": 648,
+   "maximal_subgroup_count": 35,
+   "maximal_indices_set": [
+    2,
+    3,
+    4,
+    27
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ],[ 4, 4 ],[ 27, 27 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3,
+    2,
+    2,
+    3,
+    3,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    3,
+    9,
+    2,
+    2,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 648,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    2,
+    2,
+    3,
+    3,
+    3,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 7,
+   "omega_order": 7,
+   "alt_chain_length": 6,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 587,
+   "name": "a3t_7bee9d4261",
+   "family": "automata3t",
+   "n": 1,
+   "order_gap": 6,
+   "maximal_subgroup_count": 4,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 6,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 2,
+   "omega_order": 2,
+   "alt_chain_length": 2,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 587,
+   "name": "a3t_7bee9d4261",
+   "family": "automata3t",
+   "n": 2,
+   "order_gap": 36,
+   "maximal_subgroup_count": 9,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 3 ],[ 3, 6 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    2,
+    3,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    3,
+    2,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 36,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    2,
+    3,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 4,
+   "omega_order": 4,
+   "alt_chain_length": 4,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 587,
+   "name": "a3t_7bee9d4261",
+   "family": "automata3t",
+   "n": 3,
+   "order_gap": 36,
+   "maximal_subgroup_count": 9,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 3 ],[ 3, 6 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    2,
+    3,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    3,
+    2,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 36,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    2,
+    3,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 4,
+   "omega_order": 4,
+   "alt_chain_length": 4,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 600,
+   "name": "a3t_7ce047316e",
+   "family": "automata3t",
+   "n": 1,
+   "order_gap": 6,
+   "maximal_subgroup_count": 4,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 6,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 2,
+   "omega_order": 2,
+   "alt_chain_length": 2,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 600,
+   "name": "a3t_7ce047316e",
+   "family": "automata3t",
+   "n": 2,
+   "order_gap": 18,
+   "maximal_subgroup_count": 13,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 12 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    3,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 18,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 3,
+   "omega_order": 3,
+   "alt_chain_length": 3,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 600,
+   "name": "a3t_7ce047316e",
+   "family": "automata3t",
+   "n": 3,
+   "order_gap": 18,
+   "maximal_subgroup_count": 13,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 12 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    3,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 18,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 3,
+   "omega_order": 3,
+   "alt_chain_length": 3,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 579,
+   "name": "a3t_7f5049ac71",
+   "family": "automata3t",
+   "n": 1,
+   "order_gap": 6,
+   "maximal_subgroup_count": 4,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 6,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 2,
+   "omega_order": 2,
+   "alt_chain_length": 2,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 579,
+   "name": "a3t_7f5049ac71",
+   "family": "automata3t",
+   "n": 2,
+   "order_gap": 18,
+   "maximal_subgroup_count": 4,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    3,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 18,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 3,
+   "omega_order": 3,
+   "alt_chain_length": 3,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 579,
+   "name": "a3t_7f5049ac71",
+   "family": "automata3t",
+   "n": 3,
+   "order_gap": 54,
+   "maximal_subgroup_count": 4,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3,
+    3,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    3,
+    3,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 54,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3,
+    3,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 4,
+   "omega_order": 4,
+   "alt_chain_length": 4,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 572,
+   "name": "a3t_874bab8610",
+   "family": "automata3t",
+   "n": 1,
+   "order_gap": 2,
+   "maximal_subgroup_count": 1,
+   "maximal_indices_set": [
+    2
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": false,
+   "normal_chain_factors": [
+    2
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    2
+   ],
+   "alt_chain_all_normal": true,
+   "expected_order": 2,
+   "is_p_group": true,
+   "prime_factorization": [
+    2
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 1,
+   "omega_order": 1,
+   "alt_chain_length": 1,
+   "chain_nonunique": false,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 599,
+   "name": "a3t_87516832c3",
+   "family": "automata3t",
+   "n": 1,
+   "order_gap": 6,
+   "maximal_subgroup_count": 4,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 6,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 2,
+   "omega_order": 2,
+   "alt_chain_length": 2,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 599,
+   "name": "a3t_87516832c3",
+   "family": "automata3t",
+   "n": 2,
+   "order_gap": 12,
+   "maximal_subgroup_count": 6,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 3 ],[ 3, 3 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    2,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 12,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 3,
+   "omega_order": 3,
+   "alt_chain_length": 3,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 599,
+   "name": "a3t_87516832c3",
+   "family": "automata3t",
+   "n": 3,
+   "order_gap": 24,
+   "maximal_subgroup_count": 10,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 7 ],[ 3, 3 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    2,
+    2,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2,
+    2,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 24,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    2,
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 4,
+   "omega_order": 4,
+   "alt_chain_length": 4,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 601,
+   "name": "a3t_8ae46d1b57",
+   "family": "automata3t",
+   "n": 1,
+   "order_gap": 6,
+   "maximal_subgroup_count": 4,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 6,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 2,
+   "omega_order": 2,
+   "alt_chain_length": 2,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 601,
+   "name": "a3t_8ae46d1b57",
+   "family": "automata3t",
+   "n": 2,
+   "order_gap": 24,
+   "maximal_subgroup_count": 8,
+   "maximal_indices_set": [
+    2,
+    3,
+    4
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ],[ 4, 4 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3,
+    2,
+    2
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2,
+    2,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 24,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    2,
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 4,
+   "omega_order": 4,
+   "alt_chain_length": 4,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 601,
+   "name": "a3t_8ae46d1b57",
+   "family": "automata3t",
+   "n": 3,
+   "order_gap": 384,
+   "maximal_subgroup_count": 14,
+   "maximal_indices_set": [
+    2,
+    3,
+    4
+   ],
+   "maximal_indices_counts_raw": "[ 2, 7 ],[ 3, 3 ],[ 4, 4 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    2,
+    2,
+    3,
+    2,
+    2,
+    2,
+    2
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 384,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 8,
+   "omega_order": 8,
+   "alt_chain_length": 8,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 580,
+   "name": "a3t_8fd0445681",
+   "family": "automata3t",
+   "n": 1,
+   "order_gap": 6,
+   "maximal_subgroup_count": 4,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 6,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 2,
+   "omega_order": 2,
+   "alt_chain_length": 2,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 580,
+   "name": "a3t_8fd0445681",
+   "family": "automata3t",
+   "n": 2,
+   "order_gap": 108,
+   "maximal_subgroup_count": 9,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 3 ],[ 3, 6 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    2,
+    3,
+    3,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    3,
+    3,
+    2,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 108,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    2,
+    3,
+    3,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 5,
+   "omega_order": 5,
+   "alt_chain_length": 5,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 569,
+   "name": "a3t_9c31b7224f",
+   "family": "automata3t",
+   "n": 1,
+   "order_gap": 6,
+   "maximal_subgroup_count": 4,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 6,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 2,
+   "omega_order": 2,
+   "alt_chain_length": 2,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 569,
+   "name": "a3t_9c31b7224f",
+   "family": "automata3t",
+   "n": 2,
+   "order_gap": 324,
+   "maximal_subgroup_count": 9,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 3 ],[ 3, 6 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    2,
+    3,
+    3,
+    3,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    3,
+    3,
+    3,
+    2,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 324,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    2,
+    3,
+    3,
+    3,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 6,
+   "omega_order": 6,
+   "alt_chain_length": 6,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 565,
+   "name": "a3t_9cab89e682",
+   "family": "automata3t",
+   "n": 1,
+   "order_gap": 6,
+   "maximal_subgroup_count": 4,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 6,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 2,
+   "omega_order": 2,
+   "alt_chain_length": 2,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 565,
+   "name": "a3t_9cab89e682",
+   "family": "automata3t",
+   "n": 2,
+   "order_gap": 162,
+   "maximal_subgroup_count": 13,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 12 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3,
+    3,
+    3,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    3,
+    3,
+    2,
+    3
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 162,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3,
+    3,
+    3,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 5,
+   "omega_order": 5,
+   "alt_chain_length": 5,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 585,
+   "name": "a3t_a07bbb6731",
+   "family": "automata3t",
+   "n": 1,
+   "order_gap": 2,
+   "maximal_subgroup_count": 1,
+   "maximal_indices_set": [
+    2
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": false,
+   "normal_chain_factors": [
+    2
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    2
+   ],
+   "alt_chain_all_normal": true,
+   "expected_order": 2,
+   "is_p_group": true,
+   "prime_factorization": [
+    2
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 1,
+   "omega_order": 1,
+   "alt_chain_length": 1,
+   "chain_nonunique": false,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 581,
+   "name": "a3t_aaf209b8b6",
+   "family": "automata3t",
+   "n": 1,
+   "order_gap": 2,
+   "maximal_subgroup_count": 1,
+   "maximal_indices_set": [
+    2
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": false,
+   "normal_chain_factors": [
+    2
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    2
+   ],
+   "alt_chain_all_normal": true,
+   "expected_order": 2,
+   "is_p_group": true,
+   "prime_factorization": [
+    2
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 1,
+   "omega_order": 1,
+   "alt_chain_length": 1,
+   "chain_nonunique": false,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 573,
+   "name": "a3t_b60ceee564",
+   "family": "automata3t",
+   "n": 1,
+   "order_gap": 3,
+   "maximal_subgroup_count": 1,
+   "maximal_indices_set": [
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 3, 1 ]",
+   "normal_indices_set": [
+    3
+   ],
+   "has_nonnormal_maximal": false,
+   "normal_chain_factors": [
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3
+   ],
+   "alt_chain_all_normal": true,
+   "expected_order": 3,
+   "is_p_group": true,
+   "prime_factorization": [
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 1,
+   "omega_order": 1,
+   "alt_chain_length": 1,
+   "chain_nonunique": false,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 562,
+   "name": "a3t_b7bfdb3d78",
+   "family": "automata3t",
+   "n": 1,
+   "order_gap": 6,
+   "maximal_subgroup_count": 4,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 6,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 2,
+   "omega_order": 2,
+   "alt_chain_length": 2,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 562,
+   "name": "a3t_b7bfdb3d78",
+   "family": "automata3t",
+   "n": 2,
+   "order_gap": 1296,
+   "maximal_subgroup_count": 37,
+   "maximal_indices_set": [
+    2,
+    3,
+    4,
+    27
+   ],
+   "maximal_indices_counts_raw": "[ 2, 3 ],[ 3, 3 ],[ 4, 4 ],[ 27, 27 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    2,
+    3,
+    2,
+    2,
+    3,
+    3,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    3,
+    9,
+    2,
+    2,
+    2,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 1296,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    2,
+    2,
+    2,
+    3,
+    3,
+    3,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 8,
+   "omega_order": 8,
+   "alt_chain_length": 7,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 592,
+   "name": "a3t_cc348c382f",
+   "family": "automata3t",
+   "n": 1,
+   "order_gap": 6,
+   "maximal_subgroup_count": 4,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 6,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 2,
+   "omega_order": 2,
+   "alt_chain_length": 2,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 592,
+   "name": "a3t_cc348c382f",
+   "family": "automata3t",
+   "n": 2,
+   "order_gap": 18,
+   "maximal_subgroup_count": 13,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 12 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    3,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 18,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 3,
+   "omega_order": 3,
+   "alt_chain_length": 3,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 592,
+   "name": "a3t_cc348c382f",
+   "family": "automata3t",
+   "n": 3,
+   "order_gap": 162,
+   "maximal_subgroup_count": 13,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 12 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3,
+    3,
+    3,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    3,
+    3,
+    2,
+    3
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 162,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3,
+    3,
+    3,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 5,
+   "omega_order": 5,
+   "alt_chain_length": 5,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 588,
+   "name": "a3t_d50e0cd179",
+   "family": "automata3t",
+   "n": 1,
+   "order_gap": 6,
+   "maximal_subgroup_count": 4,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 6,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 2,
+   "omega_order": 2,
+   "alt_chain_length": 2,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 588,
+   "name": "a3t_d50e0cd179",
+   "family": "automata3t",
+   "n": 2,
+   "order_gap": 24,
+   "maximal_subgroup_count": 8,
+   "maximal_indices_set": [
+    2,
+    3,
+    4
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ],[ 4, 4 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3,
+    2,
+    2
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2,
+    2,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 24,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    2,
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 4,
+   "omega_order": 4,
+   "alt_chain_length": 4,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 588,
+   "name": "a3t_d50e0cd179",
+   "family": "automata3t",
+   "n": 3,
+   "order_gap": 96,
+   "maximal_subgroup_count": 8,
+   "maximal_indices_set": [
+    2,
+    3,
+    4
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ],[ 4, 4 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3,
+    2,
+    2,
+    2,
+    2
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 96,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 6,
+   "omega_order": 6,
+   "alt_chain_length": 6,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 602,
+   "name": "a3t_d6898a49ac",
+   "family": "automata3t",
+   "n": 1,
+   "order_gap": 6,
+   "maximal_subgroup_count": 4,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 6,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 2,
+   "omega_order": 2,
+   "alt_chain_length": 2,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 602,
+   "name": "a3t_d6898a49ac",
+   "family": "automata3t",
+   "n": 2,
+   "order_gap": 18,
+   "maximal_subgroup_count": 13,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 12 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    3,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 18,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 3,
+   "omega_order": 3,
+   "alt_chain_length": 3,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 602,
+   "name": "a3t_d6898a49ac",
+   "family": "automata3t",
+   "n": 3,
+   "order_gap": 162,
+   "maximal_subgroup_count": 14,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 13 ]",
+   "normal_indices_set": [
+    2,
+    3
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3,
+    3,
+    3,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    3,
+    3,
+    2,
+    3
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 162,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3,
+    3,
+    3,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 5,
+   "omega_order": 5,
+   "alt_chain_length": 5,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 583,
+   "name": "a3t_e1caea0d97",
+   "family": "automata3t",
+   "n": 1,
+   "order_gap": 2,
+   "maximal_subgroup_count": 1,
+   "maximal_indices_set": [
+    2
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": false,
+   "normal_chain_factors": [
+    2
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    2
+   ],
+   "alt_chain_all_normal": true,
+   "expected_order": 2,
+   "is_p_group": true,
+   "prime_factorization": [
+    2
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 1,
+   "omega_order": 1,
+   "alt_chain_length": 1,
+   "chain_nonunique": false,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 597,
+   "name": "a3t_e37ee12988",
+   "family": "automata3t",
+   "n": 1,
+   "order_gap": 2,
+   "maximal_subgroup_count": 1,
+   "maximal_indices_set": [
+    2
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": false,
+   "normal_chain_factors": [
+    2
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    2
+   ],
+   "alt_chain_all_normal": true,
+   "expected_order": 2,
+   "is_p_group": true,
+   "prime_factorization": [
+    2
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 1,
+   "omega_order": 1,
+   "alt_chain_length": 1,
+   "chain_nonunique": false,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 563,
+   "name": "a3t_ec647add67",
+   "family": "automata3t",
+   "n": 1,
+   "order_gap": 3,
+   "maximal_subgroup_count": 1,
+   "maximal_indices_set": [
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 3, 1 ]",
+   "normal_indices_set": [
+    3
+   ],
+   "has_nonnormal_maximal": false,
+   "normal_chain_factors": [
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3
+   ],
+   "alt_chain_all_normal": true,
+   "expected_order": 3,
+   "is_p_group": true,
+   "prime_factorization": [
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 1,
+   "omega_order": 1,
+   "alt_chain_length": 1,
+   "chain_nonunique": false,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 595,
+   "name": "a3t_f8b0e37818",
+   "family": "automata3t",
+   "n": 1,
+   "order_gap": 6,
+   "maximal_subgroup_count": 4,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 6,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 2,
+   "omega_order": 2,
+   "alt_chain_length": 2,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 595,
+   "name": "a3t_f8b0e37818",
+   "family": "automata3t",
+   "n": 2,
+   "order_gap": 18,
+   "maximal_subgroup_count": 4,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    3,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 18,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 3,
+   "omega_order": 3,
+   "alt_chain_length": 3,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 595,
+   "name": "a3t_f8b0e37818",
+   "family": "automata3t",
+   "n": 3,
+   "order_gap": 486,
+   "maximal_subgroup_count": 13,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 12 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    3,
+    3,
+    3,
+    2,
+    3
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 486,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 6,
+   "omega_order": 6,
+   "alt_chain_length": 6,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 7,
+   "name": "hanoi3",
+   "family": "hanoi",
+   "n": 1,
+   "order_gap": 6,
+   "maximal_subgroup_count": 4,
+   "maximal_indices_set": [
+    2,
+    3
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 6,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 2,
+   "omega_order": 2,
+   "alt_chain_length": 2,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  },
+  {
+   "presentation_id": 7,
+   "name": "hanoi3",
+   "family": "hanoi",
+   "n": 2,
+   "order_gap": 648,
+   "maximal_subgroup_count": 35,
+   "maximal_indices_set": [
+    2,
+    3,
+    4,
+    27
+   ],
+   "maximal_indices_counts_raw": "[ 2, 1 ],[ 3, 3 ],[ 4, 4 ],[ 27, 27 ]",
+   "normal_indices_set": [
+    2
+   ],
+   "has_nonnormal_maximal": true,
+   "normal_chain_factors": [
+    2,
+    3,
+    2,
+    2,
+    3,
+    3,
+    3
+   ],
+   "normal_chain_all_normal": true,
+   "alt_chain_factors": [
+    3,
+    3,
+    9,
+    2,
+    2,
+    2
+   ],
+   "alt_chain_all_normal": false,
+   "expected_order": 648,
+   "is_p_group": false,
+   "prime_factorization": [
+    2,
+    2,
+    2,
+    3,
+    3,
+    3,
+    3
+   ],
+   "order_matches": true,
+   "normal_chain_matches_prime_factorization": true,
+   "normal_chain_length": 7,
+   "omega_order": 7,
+   "alt_chain_length": 6,
+   "chain_nonunique": true,
+   "k2_theta_independent_verified": true
+  }
+ ],
+ "gap_stderr_tail": "onst/aut.gi:125\n    PGHybridOrbitStabilizer(A,A.glAutos,A.agAutos,Cimg,OnSubs,true);\n    ^^^^^^^^^^^^^^^^^^^^^^^\nSyntax warning: Unbound global variable in /home/pedro/.gap/pkg/FR/gap/helpers\\\n.gi:70\n        command := IO_FindExecutable(prog);\n                   ^^^^^^^^^^^^^^^^^\nSyntax warning: Unbound global variable in /home/pedro/.gap/pkg/FR/gap/helpers\\\n.gi:74\n            command := IO_FindExecutable(a[1]);\n                       ^^^^^^^^^^^^^^^^^\nSyntax warning: Unbound global variable in /home/pedro/.gap/pkg/FR/gap/helpers\\\n.gi:488\n                return ValueGlobal(\"JupyterRenderable\")(rec((\"image/svg+xml\") \\\n:=IO_PipeThrough(\"dot\",[\"-Tsvg\"],S)),rec());\n                                                                              \\\n  ^^^^^^^^^^^^^^\nSyntax warning: Unbound global variable in /home/pedro/.gap/pkg/FR/gap/mealy.g\\\ni:1199\n        return ValueGlobal(\"JupyterRenderable\")(rec((\"image/svg+xml\") :=IO_Pip\\\neThrough(\"dot\",[\"-Tsvg\"],MM2DOT@(M))),rec());\n                                                                        ^^^^^^\\\n^^^^^^^^\nSyntax warning: Unbound global variable in /home/pedro/Documents/code/geometry\\\n_cohomology_gap/data/generated_gap_chains.g:197\n  idx := List(ms, m -> Index(G, m));\n                             ^\nSyntax warning: Unbound global variable in /home/pedro/Documents/code/geometry\\\n_cohomology_gap/data/generated_gap_chains.g:198\n  normidx := List(Filtered(ms, m -> IsNormal(G, m)), m -> Index(G, m));\n                                             ^\nSyntax warning: Unbound global variable in /home/pedro/Documents/code/geometry\\\n_cohomology_gap/data/generated_gap_chains.g:198\n  normidx := List(Filtered(ms, m -> IsNormal(G, m)), m -> Index(G, m));\n                                                                ^\nSyntax warning: Unbound global variable in /home/pedro/Documents/code/geometry\\\n_cohomology_gap/data/generated_gap_chains.g:199\n  nonnorm := ForAny(ms, m -> not IsNormal(G, m));\n                                          ^\n"
+}

@@ -1,0 +1,24 @@
+{
+ "timestamp": "2026-12-15T16:00:58.257947+00:00",
+ "status": "success",
+ "target": "results/atlas/atlas.sqlite",
+ "backup_path": "atlas_backup/atlas.sqlite",
+ "backup_created": false,
+ "original_sha256": "192184bfd5b441471403fcb146000a24d70f02172de335b726a037b06bb18555",
+ "pre_write_sha256": "5699736aabc7ad06cb2bfbe9c38e623d6e10b24ad1271cef579a1b22bd9d1d86",
+ "modified_sha256": "9d566dcca69d0ae34d32c493713370026dc953afa57d1100a33ef5b679cea2ae",
+ "tables_added": {
+  "complexity_profiles": 605,
+  "profile_fibers": 41,
+  "region_boxes": 5,
+  "region_separation": 10,
+  "projection_residuals": 514,
+  "generative_parameters": 22,
+  "framework_notes": 1
+ },
+ "existing_tables_verified": 17,
+ "existing_tables_changed": [],
+ "meta_status": "meta key framework_notes_complexity_profile_v1 already present; left unchanged (additions-only)",
+ "meta_key": "framework_notes_complexity_profile_v1",
+ "script_version": "complexity-profile-framework-1.0"
+}

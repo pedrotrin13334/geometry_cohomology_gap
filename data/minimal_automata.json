@@ -1,0 +1,4851 @@
+{
+ "definition": "k1_v2 = nontrivial states of minimal reduced Mealy automaton (trivial identity state removed)",
+ "records": {
+  "1": {
+   "raw_states": 11,
+   "minimized_classes": 5,
+   "trivial_classes": 1,
+   "nontrivial_states": 4,
+   "method": "GAP FR.Minimized on word:1-2-3; trivial fixed identity state removed",
+   "source": "word:1-2-3"
+  },
+  "2": {
+   "raw_states": 5,
+   "minimized_classes": 3,
+   "trivial_classes": 1,
+   "nontrivial_states": 2,
+   "method": "GAP FR.Minimized on word:1; trivial fixed identity state removed",
+   "source": "word:1"
+  },
+  "3": {
+   "raw_states": 8,
+   "minimized_classes": 5,
+   "trivial_classes": 1,
+   "nontrivial_states": 4,
+   "method": "GAP FR.Minimized on word:1-2; trivial fixed identity state removed",
+   "source": "word:1-2"
+  },
+  "4": {
+   "raw_states": 11,
+   "minimized_classes": 9,
+   "trivial_classes": 1,
+   "nontrivial_states": 8,
+   "method": "GAP FR.Minimized on word:1-1-2; trivial fixed identity state removed",
+   "source": "word:1-1-2"
+  },
+  "5": {
+   "raw_states": 11,
+   "minimized_classes": 9,
+   "trivial_classes": 1,
+   "nontrivial_states": 8,
+   "method": "GAP FR.Minimized on word:1-1-3; trivial fixed identity state removed",
+   "source": "word:1-1-3"
+  },
+  "6": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 1,
+   "nontrivial_states": 2,
+   "method": "GAP FR.Minimized on named:basilica; trivial fixed identity state removed",
+   "source": "named:basilica"
+  },
+  "7": {
+   "raw_states": 4,
+   "minimized_classes": 4,
+   "trivial_classes": 1,
+   "nontrivial_states": 3,
+   "method": "GAP FR.Minimized on named:hanoi3; trivial fixed identity state removed",
+   "source": "named:hanoi3"
+  },
+  "8": {
+   "raw_states": 4,
+   "minimized_classes": 4,
+   "trivial_classes": 1,
+   "nontrivial_states": 3,
+   "method": "GAP FR.Minimized on named:gs3; trivial fixed identity state removed",
+   "source": "named:gs3"
+  },
+  "9": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 1,
+   "nontrivial_states": 2,
+   "method": "GAP FR.Minimized on named:fg; trivial fixed identity state removed",
+   "source": "named:fg"
+  },
+  "10": {
+   "raw_states": 8,
+   "minimized_classes": 8,
+   "trivial_classes": 0,
+   "nontrivial_states": 8,
+   "class_sizes": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement on champion transducer (0-based trans -> 1-based; out_swap -> (1,2)/()); trivial identity class removed",
+   "source": "results/searches/cloud_selection/champion_m3.json",
+   "raw_states_full_transducer": 8
+  },
+  "11": {
+   "raw_states": 16,
+   "minimized_classes": 8,
+   "trivial_classes": 0,
+   "nontrivial_states": 8,
+   "class_sizes": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "method": "Python partition refinement on champion transducer (0-based trans -> 1-based; out_swap -> (1,2)/()); trivial identity class removed",
+   "source": "results/searches/cloud_selection/champion_m4.json",
+   "raw_states_full_transducer": 16
+  },
+  "12": {
+   "raw_states": 5,
+   "minimized_classes": 3,
+   "trivial_classes": 1,
+   "nontrivial_states": 2,
+   "method": "GAP FR.Minimized on word:1; trivial fixed identity state removed",
+   "source": "word:1"
+  },
+  "13": {
+   "raw_states": 5,
+   "minimized_classes": 3,
+   "trivial_classes": 1,
+   "nontrivial_states": 2,
+   "method": "GAP FR.Minimized on word:2; trivial fixed identity state removed",
+   "source": "word:2"
+  },
+  "14": {
+   "raw_states": 5,
+   "minimized_classes": 3,
+   "trivial_classes": 1,
+   "nontrivial_states": 2,
+   "method": "GAP FR.Minimized on word:3; trivial fixed identity state removed",
+   "source": "word:3"
+  },
+  "15": {
+   "raw_states": 8,
+   "minimized_classes": 3,
+   "trivial_classes": 1,
+   "nontrivial_states": 2,
+   "method": "GAP FR.Minimized on word:1-1; trivial fixed identity state removed",
+   "source": "word:1-1"
+  },
+  "16": {
+   "raw_states": 8,
+   "minimized_classes": 5,
+   "trivial_classes": 1,
+   "nontrivial_states": 4,
+   "method": "GAP FR.Minimized on word:1-2; trivial fixed identity state removed",
+   "source": "word:1-2"
+  },
+  "17": {
+   "raw_states": 8,
+   "minimized_classes": 5,
+   "trivial_classes": 1,
+   "nontrivial_states": 4,
+   "method": "GAP FR.Minimized on word:1-3; trivial fixed identity state removed",
+   "source": "word:1-3"
+  },
+  "18": {
+   "raw_states": 8,
+   "minimized_classes": 5,
+   "trivial_classes": 1,
+   "nontrivial_states": 4,
+   "method": "GAP FR.Minimized on word:2-1; trivial fixed identity state removed",
+   "source": "word:2-1"
+  },
+  "19": {
+   "raw_states": 8,
+   "minimized_classes": 3,
+   "trivial_classes": 1,
+   "nontrivial_states": 2,
+   "method": "GAP FR.Minimized on word:2-2; trivial fixed identity state removed",
+   "source": "word:2-2"
+  },
+  "20": {
+   "raw_states": 8,
+   "minimized_classes": 5,
+   "trivial_classes": 1,
+   "nontrivial_states": 4,
+   "method": "GAP FR.Minimized on word:2-3; trivial fixed identity state removed",
+   "source": "word:2-3"
+  },
+  "21": {
+   "raw_states": 8,
+   "minimized_classes": 5,
+   "trivial_classes": 1,
+   "nontrivial_states": 4,
+   "method": "GAP FR.Minimized on word:3-1; trivial fixed identity state removed",
+   "source": "word:3-1"
+  },
+  "22": {
+   "raw_states": 8,
+   "minimized_classes": 5,
+   "trivial_classes": 1,
+   "nontrivial_states": 4,
+   "method": "GAP FR.Minimized on word:3-2; trivial fixed identity state removed",
+   "source": "word:3-2"
+  },
+  "23": {
+   "raw_states": 8,
+   "minimized_classes": 3,
+   "trivial_classes": 1,
+   "nontrivial_states": 2,
+   "method": "GAP FR.Minimized on word:3-3; trivial fixed identity state removed",
+   "source": "word:3-3"
+  },
+  "24": {
+   "raw_states": 11,
+   "minimized_classes": 3,
+   "trivial_classes": 1,
+   "nontrivial_states": 2,
+   "method": "GAP FR.Minimized on word:1-1-1; trivial fixed identity state removed",
+   "source": "word:1-1-1"
+  },
+  "25": {
+   "raw_states": 11,
+   "minimized_classes": 9,
+   "trivial_classes": 1,
+   "nontrivial_states": 8,
+   "method": "GAP FR.Minimized on word:1-1-2; trivial fixed identity state removed",
+   "source": "word:1-1-2"
+  },
+  "26": {
+   "raw_states": 11,
+   "minimized_classes": 9,
+   "trivial_classes": 1,
+   "nontrivial_states": 8,
+   "method": "GAP FR.Minimized on word:1-1-3; trivial fixed identity state removed",
+   "source": "word:1-1-3"
+  },
+  "27": {
+   "raw_states": 11,
+   "minimized_classes": 9,
+   "trivial_classes": 1,
+   "nontrivial_states": 8,
+   "method": "GAP FR.Minimized on word:1-2-1; trivial fixed identity state removed",
+   "source": "word:1-2-1"
+  },
+  "28": {
+   "raw_states": 11,
+   "minimized_classes": 9,
+   "trivial_classes": 1,
+   "nontrivial_states": 8,
+   "method": "GAP FR.Minimized on word:1-2-2; trivial fixed identity state removed",
+   "source": "word:1-2-2"
+  },
+  "29": {
+   "raw_states": 11,
+   "minimized_classes": 5,
+   "trivial_classes": 1,
+   "nontrivial_states": 4,
+   "method": "GAP FR.Minimized on word:1-2-3; trivial fixed identity state removed",
+   "source": "word:1-2-3"
+  },
+  "30": {
+   "raw_states": 11,
+   "minimized_classes": 9,
+   "trivial_classes": 1,
+   "nontrivial_states": 8,
+   "method": "GAP FR.Minimized on word:1-3-1; trivial fixed identity state removed",
+   "source": "word:1-3-1"
+  },
+  "31": {
+   "raw_states": 11,
+   "minimized_classes": 5,
+   "trivial_classes": 1,
+   "nontrivial_states": 4,
+   "method": "GAP FR.Minimized on word:1-3-2; trivial fixed identity state removed",
+   "source": "word:1-3-2"
+  },
+  "32": {
+   "raw_states": 11,
+   "minimized_classes": 9,
+   "trivial_classes": 1,
+   "nontrivial_states": 8,
+   "method": "GAP FR.Minimized on word:1-3-3; trivial fixed identity state removed",
+   "source": "word:1-3-3"
+  },
+  "33": {
+   "raw_states": 11,
+   "minimized_classes": 9,
+   "trivial_classes": 1,
+   "nontrivial_states": 8,
+   "method": "GAP FR.Minimized on word:2-1-1; trivial fixed identity state removed",
+   "source": "word:2-1-1"
+  },
+  "34": {
+   "raw_states": 11,
+   "minimized_classes": 9,
+   "trivial_classes": 1,
+   "nontrivial_states": 8,
+   "method": "GAP FR.Minimized on word:2-1-2; trivial fixed identity state removed",
+   "source": "word:2-1-2"
+  },
+  "35": {
+   "raw_states": 11,
+   "minimized_classes": 5,
+   "trivial_classes": 1,
+   "nontrivial_states": 4,
+   "method": "GAP FR.Minimized on word:2-1-3; trivial fixed identity state removed",
+   "source": "word:2-1-3"
+  },
+  "36": {
+   "raw_states": 11,
+   "minimized_classes": 9,
+   "trivial_classes": 1,
+   "nontrivial_states": 8,
+   "method": "GAP FR.Minimized on word:2-2-1; trivial fixed identity state removed",
+   "source": "word:2-2-1"
+  },
+  "37": {
+   "raw_states": 11,
+   "minimized_classes": 3,
+   "trivial_classes": 1,
+   "nontrivial_states": 2,
+   "method": "GAP FR.Minimized on word:2-2-2; trivial fixed identity state removed",
+   "source": "word:2-2-2"
+  },
+  "38": {
+   "raw_states": 11,
+   "minimized_classes": 9,
+   "trivial_classes": 1,
+   "nontrivial_states": 8,
+   "method": "GAP FR.Minimized on word:2-2-3; trivial fixed identity state removed",
+   "source": "word:2-2-3"
+  },
+  "39": {
+   "raw_states": 11,
+   "minimized_classes": 5,
+   "trivial_classes": 1,
+   "nontrivial_states": 4,
+   "method": "GAP FR.Minimized on word:2-3-1; trivial fixed identity state removed",
+   "source": "word:2-3-1"
+  },
+  "40": {
+   "raw_states": 11,
+   "minimized_classes": 9,
+   "trivial_classes": 1,
+   "nontrivial_states": 8,
+   "method": "GAP FR.Minimized on word:2-3-2; trivial fixed identity state removed",
+   "source": "word:2-3-2"
+  },
+  "41": {
+   "raw_states": 11,
+   "minimized_classes": 9,
+   "trivial_classes": 1,
+   "nontrivial_states": 8,
+   "method": "GAP FR.Minimized on word:2-3-3; trivial fixed identity state removed",
+   "source": "word:2-3-3"
+  },
+  "42": {
+   "raw_states": 11,
+   "minimized_classes": 9,
+   "trivial_classes": 1,
+   "nontrivial_states": 8,
+   "method": "GAP FR.Minimized on word:3-1-1; trivial fixed identity state removed",
+   "source": "word:3-1-1"
+  },
+  "43": {
+   "raw_states": 11,
+   "minimized_classes": 5,
+   "trivial_classes": 1,
+   "nontrivial_states": 4,
+   "method": "GAP FR.Minimized on word:3-1-2; trivial fixed identity state removed",
+   "source": "word:3-1-2"
+  },
+  "44": {
+   "raw_states": 11,
+   "minimized_classes": 9,
+   "trivial_classes": 1,
+   "nontrivial_states": 8,
+   "method": "GAP FR.Minimized on word:3-1-3; trivial fixed identity state removed",
+   "source": "word:3-1-3"
+  },
+  "45": {
+   "raw_states": 11,
+   "minimized_classes": 5,
+   "trivial_classes": 1,
+   "nontrivial_states": 4,
+   "method": "GAP FR.Minimized on word:3-2-1; trivial fixed identity state removed",
+   "source": "word:3-2-1"
+  },
+  "46": {
+   "raw_states": 11,
+   "minimized_classes": 9,
+   "trivial_classes": 1,
+   "nontrivial_states": 8,
+   "method": "GAP FR.Minimized on word:3-2-2; trivial fixed identity state removed",
+   "source": "word:3-2-2"
+  },
+  "47": {
+   "raw_states": 11,
+   "minimized_classes": 9,
+   "trivial_classes": 1,
+   "nontrivial_states": 8,
+   "method": "GAP FR.Minimized on word:3-2-3; trivial fixed identity state removed",
+   "source": "word:3-2-3"
+  },
+  "48": {
+   "raw_states": 11,
+   "minimized_classes": 9,
+   "trivial_classes": 1,
+   "nontrivial_states": 8,
+   "method": "GAP FR.Minimized on word:3-3-1; trivial fixed identity state removed",
+   "source": "word:3-3-1"
+  },
+  "49": {
+   "raw_states": 11,
+   "minimized_classes": 9,
+   "trivial_classes": 1,
+   "nontrivial_states": 8,
+   "method": "GAP FR.Minimized on word:3-3-2; trivial fixed identity state removed",
+   "source": "word:3-3-2"
+  },
+  "50": {
+   "raw_states": 11,
+   "minimized_classes": 3,
+   "trivial_classes": 1,
+   "nontrivial_states": 2,
+   "method": "GAP FR.Minimized on word:3-3-3; trivial fixed identity state removed",
+   "source": "word:3-3-3"
+  },
+  "51": {
+   "raw_states": 14,
+   "minimized_classes": 3,
+   "trivial_classes": 1,
+   "nontrivial_states": 2,
+   "method": "GAP FR.Minimized on word:1-1-1-1; trivial fixed identity state removed",
+   "source": "word:1-1-1-1"
+  },
+  "52": {
+   "raw_states": 14,
+   "minimized_classes": 11,
+   "trivial_classes": 1,
+   "nontrivial_states": 10,
+   "method": "GAP FR.Minimized on word:1-1-1-2; trivial fixed identity state removed",
+   "source": "word:1-1-1-2"
+  },
+  "53": {
+   "raw_states": 14,
+   "minimized_classes": 11,
+   "trivial_classes": 1,
+   "nontrivial_states": 10,
+   "method": "GAP FR.Minimized on word:1-1-1-3; trivial fixed identity state removed",
+   "source": "word:1-1-1-3"
+  },
+  "54": {
+   "raw_states": 14,
+   "minimized_classes": 11,
+   "trivial_classes": 1,
+   "nontrivial_states": 10,
+   "method": "GAP FR.Minimized on word:1-1-2-1; trivial fixed identity state removed",
+   "source": "word:1-1-2-1"
+  },
+  "55": {
+   "raw_states": 14,
+   "minimized_classes": 7,
+   "trivial_classes": 1,
+   "nontrivial_states": 6,
+   "method": "GAP FR.Minimized on word:1-1-2-2; trivial fixed identity state removed",
+   "source": "word:1-1-2-2"
+  },
+  "56": {
+   "raw_states": 14,
+   "minimized_classes": 10,
+   "trivial_classes": 1,
+   "nontrivial_states": 9,
+   "method": "GAP FR.Minimized on word:1-1-2-3; trivial fixed identity state removed",
+   "source": "word:1-1-2-3"
+  },
+  "57": {
+   "raw_states": 14,
+   "minimized_classes": 11,
+   "trivial_classes": 1,
+   "nontrivial_states": 10,
+   "method": "GAP FR.Minimized on word:1-1-3-1; trivial fixed identity state removed",
+   "source": "word:1-1-3-1"
+  },
+  "58": {
+   "raw_states": 14,
+   "minimized_classes": 10,
+   "trivial_classes": 1,
+   "nontrivial_states": 9,
+   "method": "GAP FR.Minimized on word:1-1-3-2; trivial fixed identity state removed",
+   "source": "word:1-1-3-2"
+  },
+  "59": {
+   "raw_states": 14,
+   "minimized_classes": 7,
+   "trivial_classes": 1,
+   "nontrivial_states": 6,
+   "method": "GAP FR.Minimized on word:1-1-3-3; trivial fixed identity state removed",
+   "source": "word:1-1-3-3"
+  },
+  "60": {
+   "raw_states": 14,
+   "minimized_classes": 11,
+   "trivial_classes": 1,
+   "nontrivial_states": 10,
+   "method": "GAP FR.Minimized on word:1-2-1-1; trivial fixed identity state removed",
+   "source": "word:1-2-1-1"
+  },
+  "61": {
+   "raw_states": 14,
+   "minimized_classes": 5,
+   "trivial_classes": 1,
+   "nontrivial_states": 4,
+   "method": "GAP FR.Minimized on word:1-2-1-2; trivial fixed identity state removed",
+   "source": "word:1-2-1-2"
+  },
+  "62": {
+   "raw_states": 14,
+   "minimized_classes": 8,
+   "trivial_classes": 1,
+   "nontrivial_states": 7,
+   "method": "GAP FR.Minimized on word:1-2-1-3; trivial fixed identity state removed",
+   "source": "word:1-2-1-3"
+  },
+  "63": {
+   "raw_states": 14,
+   "minimized_classes": 7,
+   "trivial_classes": 1,
+   "nontrivial_states": 6,
+   "method": "GAP FR.Minimized on word:1-2-2-1; trivial fixed identity state removed",
+   "source": "word:1-2-2-1"
+  },
+  "64": {
+   "raw_states": 14,
+   "minimized_classes": 11,
+   "trivial_classes": 1,
+   "nontrivial_states": 10,
+   "method": "GAP FR.Minimized on word:1-2-2-2; trivial fixed identity state removed",
+   "source": "word:1-2-2-2"
+  },
+  "65": {
+   "raw_states": 14,
+   "minimized_classes": 10,
+   "trivial_classes": 1,
+   "nontrivial_states": 9,
+   "method": "GAP FR.Minimized on word:1-2-2-3; trivial fixed identity state removed",
+   "source": "word:1-2-2-3"
+  },
+  "66": {
+   "raw_states": 14,
+   "minimized_classes": 10,
+   "trivial_classes": 1,
+   "nontrivial_states": 9,
+   "method": "GAP FR.Minimized on word:1-2-3-1; trivial fixed identity state removed",
+   "source": "word:1-2-3-1"
+  },
+  "67": {
+   "raw_states": 14,
+   "minimized_classes": 8,
+   "trivial_classes": 1,
+   "nontrivial_states": 7,
+   "method": "GAP FR.Minimized on word:1-2-3-2; trivial fixed identity state removed",
+   "source": "word:1-2-3-2"
+  },
+  "68": {
+   "raw_states": 14,
+   "minimized_classes": 10,
+   "trivial_classes": 1,
+   "nontrivial_states": 9,
+   "method": "GAP FR.Minimized on word:1-2-3-3; trivial fixed identity state removed",
+   "source": "word:1-2-3-3"
+  },
+  "69": {
+   "raw_states": 14,
+   "minimized_classes": 11,
+   "trivial_classes": 1,
+   "nontrivial_states": 10,
+   "method": "GAP FR.Minimized on word:1-3-1-1; trivial fixed identity state removed",
+   "source": "word:1-3-1-1"
+  },
+  "70": {
+   "raw_states": 14,
+   "minimized_classes": 8,
+   "trivial_classes": 1,
+   "nontrivial_states": 7,
+   "method": "GAP FR.Minimized on word:1-3-1-2; trivial fixed identity state removed",
+   "source": "word:1-3-1-2"
+  },
+  "71": {
+   "raw_states": 14,
+   "minimized_classes": 5,
+   "trivial_classes": 1,
+   "nontrivial_states": 4,
+   "method": "GAP FR.Minimized on word:1-3-1-3; trivial fixed identity state removed",
+   "source": "word:1-3-1-3"
+  },
+  "72": {
+   "raw_states": 14,
+   "minimized_classes": 10,
+   "trivial_classes": 1,
+   "nontrivial_states": 9,
+   "method": "GAP FR.Minimized on word:1-3-2-1; trivial fixed identity state removed",
+   "source": "word:1-3-2-1"
+  },
+  "73": {
+   "raw_states": 14,
+   "minimized_classes": 10,
+   "trivial_classes": 1,
+   "nontrivial_states": 9,
+   "method": "GAP FR.Minimized on word:1-3-2-2; trivial fixed identity state removed",
+   "source": "word:1-3-2-2"
+  },
+  "74": {
+   "raw_states": 14,
+   "minimized_classes": 8,
+   "trivial_classes": 1,
+   "nontrivial_states": 7,
+   "method": "GAP FR.Minimized on word:1-3-2-3; trivial fixed identity state removed",
+   "source": "word:1-3-2-3"
+  },
+  "75": {
+   "raw_states": 14,
+   "minimized_classes": 7,
+   "trivial_classes": 1,
+   "nontrivial_states": 6,
+   "method": "GAP FR.Minimized on word:1-3-3-1; trivial fixed identity state removed",
+   "source": "word:1-3-3-1"
+  },
+  "76": {
+   "raw_states": 14,
+   "minimized_classes": 10,
+   "trivial_classes": 1,
+   "nontrivial_states": 9,
+   "method": "GAP FR.Minimized on word:1-3-3-2; trivial fixed identity state removed",
+   "source": "word:1-3-3-2"
+  },
+  "77": {
+   "raw_states": 14,
+   "minimized_classes": 11,
+   "trivial_classes": 1,
+   "nontrivial_states": 10,
+   "method": "GAP FR.Minimized on word:1-3-3-3; trivial fixed identity state removed",
+   "source": "word:1-3-3-3"
+  },
+  "78": {
+   "raw_states": 14,
+   "minimized_classes": 11,
+   "trivial_classes": 1,
+   "nontrivial_states": 10,
+   "method": "GAP FR.Minimized on word:2-1-1-1; trivial fixed identity state removed",
+   "source": "word:2-1-1-1"
+  },
+  "79": {
+   "raw_states": 14,
+   "minimized_classes": 7,
+   "trivial_classes": 1,
+   "nontrivial_states": 6,
+   "method": "GAP FR.Minimized on word:2-1-1-2; trivial fixed identity state removed",
+   "source": "word:2-1-1-2"
+  },
+  "80": {
+   "raw_states": 14,
+   "minimized_classes": 10,
+   "trivial_classes": 1,
+   "nontrivial_states": 9,
+   "method": "GAP FR.Minimized on word:2-1-1-3; trivial fixed identity state removed",
+   "source": "word:2-1-1-3"
+  },
+  "81": {
+   "raw_states": 14,
+   "minimized_classes": 5,
+   "trivial_classes": 1,
+   "nontrivial_states": 4,
+   "method": "GAP FR.Minimized on word:2-1-2-1; trivial fixed identity state removed",
+   "source": "word:2-1-2-1"
+  },
+  "82": {
+   "raw_states": 14,
+   "minimized_classes": 11,
+   "trivial_classes": 1,
+   "nontrivial_states": 10,
+   "method": "GAP FR.Minimized on word:2-1-2-2; trivial fixed identity state removed",
+   "source": "word:2-1-2-2"
+  },
+  "83": {
+   "raw_states": 14,
+   "minimized_classes": 8,
+   "trivial_classes": 1,
+   "nontrivial_states": 7,
+   "method": "GAP FR.Minimized on word:2-1-2-3; trivial fixed identity state removed",
+   "source": "word:2-1-2-3"
+  },
+  "84": {
+   "raw_states": 14,
+   "minimized_classes": 8,
+   "trivial_classes": 1,
+   "nontrivial_states": 7,
+   "method": "GAP FR.Minimized on word:2-1-3-1; trivial fixed identity state removed",
+   "source": "word:2-1-3-1"
+  },
+  "85": {
+   "raw_states": 14,
+   "minimized_classes": 10,
+   "trivial_classes": 1,
+   "nontrivial_states": 9,
+   "method": "GAP FR.Minimized on word:2-1-3-2; trivial fixed identity state removed",
+   "source": "word:2-1-3-2"
+  },
+  "86": {
+   "raw_states": 14,
+   "minimized_classes": 10,
+   "trivial_classes": 1,
+   "nontrivial_states": 9,
+   "method": "GAP FR.Minimized on word:2-1-3-3; trivial fixed identity state removed",
+   "source": "word:2-1-3-3"
+  },
+  "87": {
+   "raw_states": 14,
+   "minimized_classes": 7,
+   "trivial_classes": 1,
+   "nontrivial_states": 6,
+   "method": "GAP FR.Minimized on word:2-2-1-1; trivial fixed identity state removed",
+   "source": "word:2-2-1-1"
+  },
+  "88": {
+   "raw_states": 14,
+   "minimized_classes": 11,
+   "trivial_classes": 1,
+   "nontrivial_states": 10,
+   "method": "GAP FR.Minimized on word:2-2-1-2; trivial fixed identity state removed",
+   "source": "word:2-2-1-2"
+  },
+  "89": {
+   "raw_states": 14,
+   "minimized_classes": 10,
+   "trivial_classes": 1,
+   "nontrivial_states": 9,
+   "method": "GAP FR.Minimized on word:2-2-1-3; trivial fixed identity state removed",
+   "source": "word:2-2-1-3"
+  },
+  "90": {
+   "raw_states": 14,
+   "minimized_classes": 11,
+   "trivial_classes": 1,
+   "nontrivial_states": 10,
+   "method": "GAP FR.Minimized on word:2-2-2-1; trivial fixed identity state removed",
+   "source": "word:2-2-2-1"
+  },
+  "91": {
+   "raw_states": 14,
+   "minimized_classes": 3,
+   "trivial_classes": 1,
+   "nontrivial_states": 2,
+   "method": "GAP FR.Minimized on word:2-2-2-2; trivial fixed identity state removed",
+   "source": "word:2-2-2-2"
+  },
+  "92": {
+   "raw_states": 14,
+   "minimized_classes": 11,
+   "trivial_classes": 1,
+   "nontrivial_states": 10,
+   "method": "GAP FR.Minimized on word:2-2-2-3; trivial fixed identity state removed",
+   "source": "word:2-2-2-3"
+  },
+  "93": {
+   "raw_states": 14,
+   "minimized_classes": 10,
+   "trivial_classes": 1,
+   "nontrivial_states": 9,
+   "method": "GAP FR.Minimized on word:2-2-3-1; trivial fixed identity state removed",
+   "source": "word:2-2-3-1"
+  },
+  "94": {
+   "raw_states": 14,
+   "minimized_classes": 11,
+   "trivial_classes": 1,
+   "nontrivial_states": 10,
+   "method": "GAP FR.Minimized on word:2-2-3-2; trivial fixed identity state removed",
+   "source": "word:2-2-3-2"
+  },
+  "95": {
+   "raw_states": 14,
+   "minimized_classes": 7,
+   "trivial_classes": 1,
+   "nontrivial_states": 6,
+   "method": "GAP FR.Minimized on word:2-2-3-3; trivial fixed identity state removed",
+   "source": "word:2-2-3-3"
+  },
+  "96": {
+   "raw_states": 14,
+   "minimized_classes": 10,
+   "trivial_classes": 1,
+   "nontrivial_states": 9,
+   "method": "GAP FR.Minimized on word:2-3-1-1; trivial fixed identity state removed",
+   "source": "word:2-3-1-1"
+  },
+  "97": {
+   "raw_states": 14,
+   "minimized_classes": 10,
+   "trivial_classes": 1,
+   "nontrivial_states": 9,
+   "method": "GAP FR.Minimized on word:2-3-1-2; trivial fixed identity state removed",
+   "source": "word:2-3-1-2"
+  },
+  "98": {
+   "raw_states": 14,
+   "minimized_classes": 8,
+   "trivial_classes": 1,
+   "nontrivial_states": 7,
+   "method": "GAP FR.Minimized on word:2-3-1-3; trivial fixed identity state removed",
+   "source": "word:2-3-1-3"
+  },
+  "99": {
+   "raw_states": 14,
+   "minimized_classes": 8,
+   "trivial_classes": 1,
+   "nontrivial_states": 7,
+   "method": "GAP FR.Minimized on word:2-3-2-1; trivial fixed identity state removed",
+   "source": "word:2-3-2-1"
+  },
+  "100": {
+   "raw_states": 14,
+   "minimized_classes": 11,
+   "trivial_classes": 1,
+   "nontrivial_states": 10,
+   "method": "GAP FR.Minimized on word:2-3-2-2; trivial fixed identity state removed",
+   "source": "word:2-3-2-2"
+  },
+  "101": {
+   "raw_states": 14,
+   "minimized_classes": 5,
+   "trivial_classes": 1,
+   "nontrivial_states": 4,
+   "method": "GAP FR.Minimized on word:2-3-2-3; trivial fixed identity state removed",
+   "source": "word:2-3-2-3"
+  },
+  "102": {
+   "raw_states": 14,
+   "minimized_classes": 10,
+   "trivial_classes": 1,
+   "nontrivial_states": 9,
+   "method": "GAP FR.Minimized on word:2-3-3-1; trivial fixed identity state removed",
+   "source": "word:2-3-3-1"
+  },
+  "103": {
+   "raw_states": 14,
+   "minimized_classes": 7,
+   "trivial_classes": 1,
+   "nontrivial_states": 6,
+   "method": "GAP FR.Minimized on word:2-3-3-2; trivial fixed identity state removed",
+   "source": "word:2-3-3-2"
+  },
+  "104": {
+   "raw_states": 14,
+   "minimized_classes": 11,
+   "trivial_classes": 1,
+   "nontrivial_states": 10,
+   "method": "GAP FR.Minimized on word:2-3-3-3; trivial fixed identity state removed",
+   "source": "word:2-3-3-3"
+  },
+  "105": {
+   "raw_states": 14,
+   "minimized_classes": 11,
+   "trivial_classes": 1,
+   "nontrivial_states": 10,
+   "method": "GAP FR.Minimized on word:3-1-1-1; trivial fixed identity state removed",
+   "source": "word:3-1-1-1"
+  },
+  "106": {
+   "raw_states": 14,
+   "minimized_classes": 10,
+   "trivial_classes": 1,
+   "nontrivial_states": 9,
+   "method": "GAP FR.Minimized on word:3-1-1-2; trivial fixed identity state removed",
+   "source": "word:3-1-1-2"
+  },
+  "107": {
+   "raw_states": 14,
+   "minimized_classes": 7,
+   "trivial_classes": 1,
+   "nontrivial_states": 6,
+   "method": "GAP FR.Minimized on word:3-1-1-3; trivial fixed identity state removed",
+   "source": "word:3-1-1-3"
+  },
+  "108": {
+   "raw_states": 14,
+   "minimized_classes": 8,
+   "trivial_classes": 1,
+   "nontrivial_states": 7,
+   "method": "GAP FR.Minimized on word:3-1-2-1; trivial fixed identity state removed",
+   "source": "word:3-1-2-1"
+  },
+  "109": {
+   "raw_states": 14,
+   "minimized_classes": 10,
+   "trivial_classes": 1,
+   "nontrivial_states": 9,
+   "method": "GAP FR.Minimized on word:3-1-2-2; trivial fixed identity state removed",
+   "source": "word:3-1-2-2"
+  },
+  "110": {
+   "raw_states": 14,
+   "minimized_classes": 10,
+   "trivial_classes": 1,
+   "nontrivial_states": 9,
+   "method": "GAP FR.Minimized on word:3-1-2-3; trivial fixed identity state removed",
+   "source": "word:3-1-2-3"
+  },
+  "111": {
+   "raw_states": 14,
+   "minimized_classes": 5,
+   "trivial_classes": 1,
+   "nontrivial_states": 4,
+   "method": "GAP FR.Minimized on word:3-1-3-1; trivial fixed identity state removed",
+   "source": "word:3-1-3-1"
+  },
+  "112": {
+   "raw_states": 14,
+   "minimized_classes": 8,
+   "trivial_classes": 1,
+   "nontrivial_states": 7,
+   "method": "GAP FR.Minimized on word:3-1-3-2; trivial fixed identity state removed",
+   "source": "word:3-1-3-2"
+  },
+  "113": {
+   "raw_states": 14,
+   "minimized_classes": 11,
+   "trivial_classes": 1,
+   "nontrivial_states": 10,
+   "method": "GAP FR.Minimized on word:3-1-3-3; trivial fixed identity state removed",
+   "source": "word:3-1-3-3"
+  },
+  "114": {
+   "raw_states": 14,
+   "minimized_classes": 10,
+   "trivial_classes": 1,
+   "nontrivial_states": 9,
+   "method": "GAP FR.Minimized on word:3-2-1-1; trivial fixed identity state removed",
+   "source": "word:3-2-1-1"
+  },
+  "115": {
+   "raw_states": 14,
+   "minimized_classes": 8,
+   "trivial_classes": 1,
+   "nontrivial_states": 7,
+   "method": "GAP FR.Minimized on word:3-2-1-2; trivial fixed identity state removed",
+   "source": "word:3-2-1-2"
+  },
+  "116": {
+   "raw_states": 14,
+   "minimized_classes": 10,
+   "trivial_classes": 1,
+   "nontrivial_states": 9,
+   "method": "GAP FR.Minimized on word:3-2-1-3; trivial fixed identity state removed",
+   "source": "word:3-2-1-3"
+  },
+  "117": {
+   "raw_states": 14,
+   "minimized_classes": 10,
+   "trivial_classes": 1,
+   "nontrivial_states": 9,
+   "method": "GAP FR.Minimized on word:3-2-2-1; trivial fixed identity state removed",
+   "source": "word:3-2-2-1"
+  },
+  "118": {
+   "raw_states": 14,
+   "minimized_classes": 11,
+   "trivial_classes": 1,
+   "nontrivial_states": 10,
+   "method": "GAP FR.Minimized on word:3-2-2-2; trivial fixed identity state removed",
+   "source": "word:3-2-2-2"
+  },
+  "119": {
+   "raw_states": 14,
+   "minimized_classes": 7,
+   "trivial_classes": 1,
+   "nontrivial_states": 6,
+   "method": "GAP FR.Minimized on word:3-2-2-3; trivial fixed identity state removed",
+   "source": "word:3-2-2-3"
+  },
+  "120": {
+   "raw_states": 14,
+   "minimized_classes": 8,
+   "trivial_classes": 1,
+   "nontrivial_states": 7,
+   "method": "GAP FR.Minimized on word:3-2-3-1; trivial fixed identity state removed",
+   "source": "word:3-2-3-1"
+  },
+  "121": {
+   "raw_states": 14,
+   "minimized_classes": 5,
+   "trivial_classes": 1,
+   "nontrivial_states": 4,
+   "method": "GAP FR.Minimized on word:3-2-3-2; trivial fixed identity state removed",
+   "source": "word:3-2-3-2"
+  },
+  "122": {
+   "raw_states": 14,
+   "minimized_classes": 11,
+   "trivial_classes": 1,
+   "nontrivial_states": 10,
+   "method": "GAP FR.Minimized on word:3-2-3-3; trivial fixed identity state removed",
+   "source": "word:3-2-3-3"
+  },
+  "123": {
+   "raw_states": 14,
+   "minimized_classes": 7,
+   "trivial_classes": 1,
+   "nontrivial_states": 6,
+   "method": "GAP FR.Minimized on word:3-3-1-1; trivial fixed identity state removed",
+   "source": "word:3-3-1-1"
+  },
+  "124": {
+   "raw_states": 14,
+   "minimized_classes": 10,
+   "trivial_classes": 1,
+   "nontrivial_states": 9,
+   "method": "GAP FR.Minimized on word:3-3-1-2; trivial fixed identity state removed",
+   "source": "word:3-3-1-2"
+  },
+  "125": {
+   "raw_states": 14,
+   "minimized_classes": 11,
+   "trivial_classes": 1,
+   "nontrivial_states": 10,
+   "method": "GAP FR.Minimized on word:3-3-1-3; trivial fixed identity state removed",
+   "source": "word:3-3-1-3"
+  },
+  "126": {
+   "raw_states": 14,
+   "minimized_classes": 10,
+   "trivial_classes": 1,
+   "nontrivial_states": 9,
+   "method": "GAP FR.Minimized on word:3-3-2-1; trivial fixed identity state removed",
+   "source": "word:3-3-2-1"
+  },
+  "127": {
+   "raw_states": 14,
+   "minimized_classes": 7,
+   "trivial_classes": 1,
+   "nontrivial_states": 6,
+   "method": "GAP FR.Minimized on word:3-3-2-2; trivial fixed identity state removed",
+   "source": "word:3-3-2-2"
+  },
+  "128": {
+   "raw_states": 14,
+   "minimized_classes": 11,
+   "trivial_classes": 1,
+   "nontrivial_states": 10,
+   "method": "GAP FR.Minimized on word:3-3-2-3; trivial fixed identity state removed",
+   "source": "word:3-3-2-3"
+  },
+  "129": {
+   "raw_states": 14,
+   "minimized_classes": 11,
+   "trivial_classes": 1,
+   "nontrivial_states": 10,
+   "method": "GAP FR.Minimized on word:3-3-3-1; trivial fixed identity state removed",
+   "source": "word:3-3-3-1"
+  },
+  "130": {
+   "raw_states": 14,
+   "minimized_classes": 11,
+   "trivial_classes": 1,
+   "nontrivial_states": 10,
+   "method": "GAP FR.Minimized on word:3-3-3-2; trivial fixed identity state removed",
+   "source": "word:3-3-3-2"
+  },
+  "131": {
+   "raw_states": 14,
+   "minimized_classes": 3,
+   "trivial_classes": 1,
+   "nontrivial_states": 2,
+   "method": "GAP FR.Minimized on word:3-3-3-3; trivial fixed identity state removed",
+   "source": "word:3-3-3-3"
+  },
+  "132": {
+   "raw_states": 17,
+   "minimized_classes": 3,
+   "trivial_classes": 1,
+   "nontrivial_states": 2,
+   "method": "GAP FR.Minimized on word:1-1-1-1-1; trivial fixed identity state removed",
+   "source": "word:1-1-1-1-1"
+  },
+  "133": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:1-1-1-1-2; trivial fixed identity state removed",
+   "source": "word:1-1-1-1-2"
+  },
+  "134": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:1-1-1-1-3; trivial fixed identity state removed",
+   "source": "word:1-1-1-1-3"
+  },
+  "135": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:1-1-1-2-1; trivial fixed identity state removed",
+   "source": "word:1-1-1-2-1"
+  },
+  "136": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:1-1-1-2-2; trivial fixed identity state removed",
+   "source": "word:1-1-1-2-2"
+  },
+  "137": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:1-1-1-2-3; trivial fixed identity state removed",
+   "source": "word:1-1-1-2-3"
+  },
+  "138": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:1-1-1-3-1; trivial fixed identity state removed",
+   "source": "word:1-1-1-3-1"
+  },
+  "139": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:1-1-1-3-2; trivial fixed identity state removed",
+   "source": "word:1-1-1-3-2"
+  },
+  "140": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:1-1-1-3-3; trivial fixed identity state removed",
+   "source": "word:1-1-1-3-3"
+  },
+  "141": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:1-1-2-1-1; trivial fixed identity state removed",
+   "source": "word:1-1-2-1-1"
+  },
+  "142": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:1-1-2-1-2; trivial fixed identity state removed",
+   "source": "word:1-1-2-1-2"
+  },
+  "143": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:1-1-2-1-3; trivial fixed identity state removed",
+   "source": "word:1-1-2-1-3"
+  },
+  "144": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:1-1-2-2-1; trivial fixed identity state removed",
+   "source": "word:1-1-2-2-1"
+  },
+  "145": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:1-1-2-2-2; trivial fixed identity state removed",
+   "source": "word:1-1-2-2-2"
+  },
+  "146": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:1-1-2-2-3; trivial fixed identity state removed",
+   "source": "word:1-1-2-2-3"
+  },
+  "147": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:1-1-2-3-1; trivial fixed identity state removed",
+   "source": "word:1-1-2-3-1"
+  },
+  "148": {
+   "raw_states": 17,
+   "minimized_classes": 17,
+   "trivial_classes": 1,
+   "nontrivial_states": 16,
+   "method": "GAP FR.Minimized on word:1-1-2-3-2; trivial fixed identity state removed",
+   "source": "word:1-1-2-3-2"
+  },
+  "149": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:1-1-2-3-3; trivial fixed identity state removed",
+   "source": "word:1-1-2-3-3"
+  },
+  "150": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:1-1-3-1-1; trivial fixed identity state removed",
+   "source": "word:1-1-3-1-1"
+  },
+  "151": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:1-1-3-1-2; trivial fixed identity state removed",
+   "source": "word:1-1-3-1-2"
+  },
+  "152": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:1-1-3-1-3; trivial fixed identity state removed",
+   "source": "word:1-1-3-1-3"
+  },
+  "153": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:1-1-3-2-1; trivial fixed identity state removed",
+   "source": "word:1-1-3-2-1"
+  },
+  "154": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:1-1-3-2-2; trivial fixed identity state removed",
+   "source": "word:1-1-3-2-2"
+  },
+  "155": {
+   "raw_states": 17,
+   "minimized_classes": 17,
+   "trivial_classes": 1,
+   "nontrivial_states": 16,
+   "method": "GAP FR.Minimized on word:1-1-3-2-3; trivial fixed identity state removed",
+   "source": "word:1-1-3-2-3"
+  },
+  "156": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:1-1-3-3-1; trivial fixed identity state removed",
+   "source": "word:1-1-3-3-1"
+  },
+  "157": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:1-1-3-3-2; trivial fixed identity state removed",
+   "source": "word:1-1-3-3-2"
+  },
+  "158": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:1-1-3-3-3; trivial fixed identity state removed",
+   "source": "word:1-1-3-3-3"
+  },
+  "159": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:1-2-1-1-1; trivial fixed identity state removed",
+   "source": "word:1-2-1-1-1"
+  },
+  "160": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:1-2-1-1-2; trivial fixed identity state removed",
+   "source": "word:1-2-1-1-2"
+  },
+  "161": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:1-2-1-1-3; trivial fixed identity state removed",
+   "source": "word:1-2-1-1-3"
+  },
+  "162": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:1-2-1-2-1; trivial fixed identity state removed",
+   "source": "word:1-2-1-2-1"
+  },
+  "163": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:1-2-1-2-2; trivial fixed identity state removed",
+   "source": "word:1-2-1-2-2"
+  },
+  "164": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:1-2-1-2-3; trivial fixed identity state removed",
+   "source": "word:1-2-1-2-3"
+  },
+  "165": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:1-2-1-3-1; trivial fixed identity state removed",
+   "source": "word:1-2-1-3-1"
+  },
+  "166": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:1-2-1-3-2; trivial fixed identity state removed",
+   "source": "word:1-2-1-3-2"
+  },
+  "167": {
+   "raw_states": 17,
+   "minimized_classes": 17,
+   "trivial_classes": 1,
+   "nontrivial_states": 16,
+   "method": "GAP FR.Minimized on word:1-2-1-3-3; trivial fixed identity state removed",
+   "source": "word:1-2-1-3-3"
+  },
+  "168": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:1-2-2-1-1; trivial fixed identity state removed",
+   "source": "word:1-2-2-1-1"
+  },
+  "169": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:1-2-2-1-2; trivial fixed identity state removed",
+   "source": "word:1-2-2-1-2"
+  },
+  "170": {
+   "raw_states": 17,
+   "minimized_classes": 17,
+   "trivial_classes": 1,
+   "nontrivial_states": 16,
+   "method": "GAP FR.Minimized on word:1-2-2-1-3; trivial fixed identity state removed",
+   "source": "word:1-2-2-1-3"
+  },
+  "171": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:1-2-2-2-1; trivial fixed identity state removed",
+   "source": "word:1-2-2-2-1"
+  },
+  "172": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:1-2-2-2-2; trivial fixed identity state removed",
+   "source": "word:1-2-2-2-2"
+  },
+  "173": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:1-2-2-2-3; trivial fixed identity state removed",
+   "source": "word:1-2-2-2-3"
+  },
+  "174": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:1-2-2-3-1; trivial fixed identity state removed",
+   "source": "word:1-2-2-3-1"
+  },
+  "175": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:1-2-2-3-2; trivial fixed identity state removed",
+   "source": "word:1-2-2-3-2"
+  },
+  "176": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:1-2-2-3-3; trivial fixed identity state removed",
+   "source": "word:1-2-2-3-3"
+  },
+  "177": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:1-2-3-1-1; trivial fixed identity state removed",
+   "source": "word:1-2-3-1-1"
+  },
+  "178": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:1-2-3-1-2; trivial fixed identity state removed",
+   "source": "word:1-2-3-1-2"
+  },
+  "179": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:1-2-3-1-3; trivial fixed identity state removed",
+   "source": "word:1-2-3-1-3"
+  },
+  "180": {
+   "raw_states": 17,
+   "minimized_classes": 17,
+   "trivial_classes": 1,
+   "nontrivial_states": 16,
+   "method": "GAP FR.Minimized on word:1-2-3-2-1; trivial fixed identity state removed",
+   "source": "word:1-2-3-2-1"
+  },
+  "181": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:1-2-3-2-2; trivial fixed identity state removed",
+   "source": "word:1-2-3-2-2"
+  },
+  "182": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:1-2-3-2-3; trivial fixed identity state removed",
+   "source": "word:1-2-3-2-3"
+  },
+  "183": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:1-2-3-3-1; trivial fixed identity state removed",
+   "source": "word:1-2-3-3-1"
+  },
+  "184": {
+   "raw_states": 17,
+   "minimized_classes": 17,
+   "trivial_classes": 1,
+   "nontrivial_states": 16,
+   "method": "GAP FR.Minimized on word:1-2-3-3-2; trivial fixed identity state removed",
+   "source": "word:1-2-3-3-2"
+  },
+  "185": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:1-2-3-3-3; trivial fixed identity state removed",
+   "source": "word:1-2-3-3-3"
+  },
+  "186": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:1-3-1-1-1; trivial fixed identity state removed",
+   "source": "word:1-3-1-1-1"
+  },
+  "187": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:1-3-1-1-2; trivial fixed identity state removed",
+   "source": "word:1-3-1-1-2"
+  },
+  "188": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:1-3-1-1-3; trivial fixed identity state removed",
+   "source": "word:1-3-1-1-3"
+  },
+  "189": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:1-3-1-2-1; trivial fixed identity state removed",
+   "source": "word:1-3-1-2-1"
+  },
+  "190": {
+   "raw_states": 17,
+   "minimized_classes": 17,
+   "trivial_classes": 1,
+   "nontrivial_states": 16,
+   "method": "GAP FR.Minimized on word:1-3-1-2-2; trivial fixed identity state removed",
+   "source": "word:1-3-1-2-2"
+  },
+  "191": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:1-3-1-2-3; trivial fixed identity state removed",
+   "source": "word:1-3-1-2-3"
+  },
+  "192": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:1-3-1-3-1; trivial fixed identity state removed",
+   "source": "word:1-3-1-3-1"
+  },
+  "193": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:1-3-1-3-2; trivial fixed identity state removed",
+   "source": "word:1-3-1-3-2"
+  },
+  "194": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:1-3-1-3-3; trivial fixed identity state removed",
+   "source": "word:1-3-1-3-3"
+  },
+  "195": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:1-3-2-1-1; trivial fixed identity state removed",
+   "source": "word:1-3-2-1-1"
+  },
+  "196": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:1-3-2-1-2; trivial fixed identity state removed",
+   "source": "word:1-3-2-1-2"
+  },
+  "197": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:1-3-2-1-3; trivial fixed identity state removed",
+   "source": "word:1-3-2-1-3"
+  },
+  "198": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:1-3-2-2-1; trivial fixed identity state removed",
+   "source": "word:1-3-2-2-1"
+  },
+  "199": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:1-3-2-2-2; trivial fixed identity state removed",
+   "source": "word:1-3-2-2-2"
+  },
+  "200": {
+   "raw_states": 17,
+   "minimized_classes": 17,
+   "trivial_classes": 1,
+   "nontrivial_states": 16,
+   "method": "GAP FR.Minimized on word:1-3-2-2-3; trivial fixed identity state removed",
+   "source": "word:1-3-2-2-3"
+  },
+  "201": {
+   "raw_states": 17,
+   "minimized_classes": 17,
+   "trivial_classes": 1,
+   "nontrivial_states": 16,
+   "method": "GAP FR.Minimized on word:1-3-2-3-1; trivial fixed identity state removed",
+   "source": "word:1-3-2-3-1"
+  },
+  "202": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:1-3-2-3-2; trivial fixed identity state removed",
+   "source": "word:1-3-2-3-2"
+  },
+  "203": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:1-3-2-3-3; trivial fixed identity state removed",
+   "source": "word:1-3-2-3-3"
+  },
+  "204": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:1-3-3-1-1; trivial fixed identity state removed",
+   "source": "word:1-3-3-1-1"
+  },
+  "205": {
+   "raw_states": 17,
+   "minimized_classes": 17,
+   "trivial_classes": 1,
+   "nontrivial_states": 16,
+   "method": "GAP FR.Minimized on word:1-3-3-1-2; trivial fixed identity state removed",
+   "source": "word:1-3-3-1-2"
+  },
+  "206": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:1-3-3-1-3; trivial fixed identity state removed",
+   "source": "word:1-3-3-1-3"
+  },
+  "207": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:1-3-3-2-1; trivial fixed identity state removed",
+   "source": "word:1-3-3-2-1"
+  },
+  "208": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:1-3-3-2-2; trivial fixed identity state removed",
+   "source": "word:1-3-3-2-2"
+  },
+  "209": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:1-3-3-2-3; trivial fixed identity state removed",
+   "source": "word:1-3-3-2-3"
+  },
+  "210": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:1-3-3-3-1; trivial fixed identity state removed",
+   "source": "word:1-3-3-3-1"
+  },
+  "211": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:1-3-3-3-2; trivial fixed identity state removed",
+   "source": "word:1-3-3-3-2"
+  },
+  "212": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:1-3-3-3-3; trivial fixed identity state removed",
+   "source": "word:1-3-3-3-3"
+  },
+  "213": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:2-1-1-1-1; trivial fixed identity state removed",
+   "source": "word:2-1-1-1-1"
+  },
+  "214": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:2-1-1-1-2; trivial fixed identity state removed",
+   "source": "word:2-1-1-1-2"
+  },
+  "215": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:2-1-1-1-3; trivial fixed identity state removed",
+   "source": "word:2-1-1-1-3"
+  },
+  "216": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:2-1-1-2-1; trivial fixed identity state removed",
+   "source": "word:2-1-1-2-1"
+  },
+  "217": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:2-1-1-2-2; trivial fixed identity state removed",
+   "source": "word:2-1-1-2-2"
+  },
+  "218": {
+   "raw_states": 17,
+   "minimized_classes": 17,
+   "trivial_classes": 1,
+   "nontrivial_states": 16,
+   "method": "GAP FR.Minimized on word:2-1-1-2-3; trivial fixed identity state removed",
+   "source": "word:2-1-1-2-3"
+  },
+  "219": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:2-1-1-3-1; trivial fixed identity state removed",
+   "source": "word:2-1-1-3-1"
+  },
+  "220": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:2-1-1-3-2; trivial fixed identity state removed",
+   "source": "word:2-1-1-3-2"
+  },
+  "221": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:2-1-1-3-3; trivial fixed identity state removed",
+   "source": "word:2-1-1-3-3"
+  },
+  "222": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:2-1-2-1-1; trivial fixed identity state removed",
+   "source": "word:2-1-2-1-1"
+  },
+  "223": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:2-1-2-1-2; trivial fixed identity state removed",
+   "source": "word:2-1-2-1-2"
+  },
+  "224": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:2-1-2-1-3; trivial fixed identity state removed",
+   "source": "word:2-1-2-1-3"
+  },
+  "225": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:2-1-2-2-1; trivial fixed identity state removed",
+   "source": "word:2-1-2-2-1"
+  },
+  "226": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:2-1-2-2-2; trivial fixed identity state removed",
+   "source": "word:2-1-2-2-2"
+  },
+  "227": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:2-1-2-2-3; trivial fixed identity state removed",
+   "source": "word:2-1-2-2-3"
+  },
+  "228": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:2-1-2-3-1; trivial fixed identity state removed",
+   "source": "word:2-1-2-3-1"
+  },
+  "229": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:2-1-2-3-2; trivial fixed identity state removed",
+   "source": "word:2-1-2-3-2"
+  },
+  "230": {
+   "raw_states": 17,
+   "minimized_classes": 17,
+   "trivial_classes": 1,
+   "nontrivial_states": 16,
+   "method": "GAP FR.Minimized on word:2-1-2-3-3; trivial fixed identity state removed",
+   "source": "word:2-1-2-3-3"
+  },
+  "231": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:2-1-3-1-1; trivial fixed identity state removed",
+   "source": "word:2-1-3-1-1"
+  },
+  "232": {
+   "raw_states": 17,
+   "minimized_classes": 17,
+   "trivial_classes": 1,
+   "nontrivial_states": 16,
+   "method": "GAP FR.Minimized on word:2-1-3-1-2; trivial fixed identity state removed",
+   "source": "word:2-1-3-1-2"
+  },
+  "233": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:2-1-3-1-3; trivial fixed identity state removed",
+   "source": "word:2-1-3-1-3"
+  },
+  "234": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:2-1-3-2-1; trivial fixed identity state removed",
+   "source": "word:2-1-3-2-1"
+  },
+  "235": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:2-1-3-2-2; trivial fixed identity state removed",
+   "source": "word:2-1-3-2-2"
+  },
+  "236": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:2-1-3-2-3; trivial fixed identity state removed",
+   "source": "word:2-1-3-2-3"
+  },
+  "237": {
+   "raw_states": 17,
+   "minimized_classes": 17,
+   "trivial_classes": 1,
+   "nontrivial_states": 16,
+   "method": "GAP FR.Minimized on word:2-1-3-3-1; trivial fixed identity state removed",
+   "source": "word:2-1-3-3-1"
+  },
+  "238": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:2-1-3-3-2; trivial fixed identity state removed",
+   "source": "word:2-1-3-3-2"
+  },
+  "239": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:2-1-3-3-3; trivial fixed identity state removed",
+   "source": "word:2-1-3-3-3"
+  },
+  "240": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:2-2-1-1-1; trivial fixed identity state removed",
+   "source": "word:2-2-1-1-1"
+  },
+  "241": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:2-2-1-1-2; trivial fixed identity state removed",
+   "source": "word:2-2-1-1-2"
+  },
+  "242": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:2-2-1-1-3; trivial fixed identity state removed",
+   "source": "word:2-2-1-1-3"
+  },
+  "243": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:2-2-1-2-1; trivial fixed identity state removed",
+   "source": "word:2-2-1-2-1"
+  },
+  "244": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:2-2-1-2-2; trivial fixed identity state removed",
+   "source": "word:2-2-1-2-2"
+  },
+  "245": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:2-2-1-2-3; trivial fixed identity state removed",
+   "source": "word:2-2-1-2-3"
+  },
+  "246": {
+   "raw_states": 17,
+   "minimized_classes": 17,
+   "trivial_classes": 1,
+   "nontrivial_states": 16,
+   "method": "GAP FR.Minimized on word:2-2-1-3-1; trivial fixed identity state removed",
+   "source": "word:2-2-1-3-1"
+  },
+  "247": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:2-2-1-3-2; trivial fixed identity state removed",
+   "source": "word:2-2-1-3-2"
+  },
+  "248": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:2-2-1-3-3; trivial fixed identity state removed",
+   "source": "word:2-2-1-3-3"
+  },
+  "249": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:2-2-2-1-1; trivial fixed identity state removed",
+   "source": "word:2-2-2-1-1"
+  },
+  "250": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:2-2-2-1-2; trivial fixed identity state removed",
+   "source": "word:2-2-2-1-2"
+  },
+  "251": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:2-2-2-1-3; trivial fixed identity state removed",
+   "source": "word:2-2-2-1-3"
+  },
+  "252": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:2-2-2-2-1; trivial fixed identity state removed",
+   "source": "word:2-2-2-2-1"
+  },
+  "253": {
+   "raw_states": 17,
+   "minimized_classes": 3,
+   "trivial_classes": 1,
+   "nontrivial_states": 2,
+   "method": "GAP FR.Minimized on word:2-2-2-2-2; trivial fixed identity state removed",
+   "source": "word:2-2-2-2-2"
+  },
+  "254": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:2-2-2-2-3; trivial fixed identity state removed",
+   "source": "word:2-2-2-2-3"
+  },
+  "255": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:2-2-2-3-1; trivial fixed identity state removed",
+   "source": "word:2-2-2-3-1"
+  },
+  "256": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:2-2-2-3-2; trivial fixed identity state removed",
+   "source": "word:2-2-2-3-2"
+  },
+  "257": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:2-2-2-3-3; trivial fixed identity state removed",
+   "source": "word:2-2-2-3-3"
+  },
+  "258": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:2-2-3-1-1; trivial fixed identity state removed",
+   "source": "word:2-2-3-1-1"
+  },
+  "259": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:2-2-3-1-2; trivial fixed identity state removed",
+   "source": "word:2-2-3-1-2"
+  },
+  "260": {
+   "raw_states": 17,
+   "minimized_classes": 17,
+   "trivial_classes": 1,
+   "nontrivial_states": 16,
+   "method": "GAP FR.Minimized on word:2-2-3-1-3; trivial fixed identity state removed",
+   "source": "word:2-2-3-1-3"
+  },
+  "261": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:2-2-3-2-1; trivial fixed identity state removed",
+   "source": "word:2-2-3-2-1"
+  },
+  "262": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:2-2-3-2-2; trivial fixed identity state removed",
+   "source": "word:2-2-3-2-2"
+  },
+  "263": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:2-2-3-2-3; trivial fixed identity state removed",
+   "source": "word:2-2-3-2-3"
+  },
+  "264": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:2-2-3-3-1; trivial fixed identity state removed",
+   "source": "word:2-2-3-3-1"
+  },
+  "265": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:2-2-3-3-2; trivial fixed identity state removed",
+   "source": "word:2-2-3-3-2"
+  },
+  "266": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:2-2-3-3-3; trivial fixed identity state removed",
+   "source": "word:2-2-3-3-3"
+  },
+  "267": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:2-3-1-1-1; trivial fixed identity state removed",
+   "source": "word:2-3-1-1-1"
+  },
+  "268": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:2-3-1-1-2; trivial fixed identity state removed",
+   "source": "word:2-3-1-1-2"
+  },
+  "269": {
+   "raw_states": 17,
+   "minimized_classes": 17,
+   "trivial_classes": 1,
+   "nontrivial_states": 16,
+   "method": "GAP FR.Minimized on word:2-3-1-1-3; trivial fixed identity state removed",
+   "source": "word:2-3-1-1-3"
+  },
+  "270": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:2-3-1-2-1; trivial fixed identity state removed",
+   "source": "word:2-3-1-2-1"
+  },
+  "271": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:2-3-1-2-2; trivial fixed identity state removed",
+   "source": "word:2-3-1-2-2"
+  },
+  "272": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:2-3-1-2-3; trivial fixed identity state removed",
+   "source": "word:2-3-1-2-3"
+  },
+  "273": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:2-3-1-3-1; trivial fixed identity state removed",
+   "source": "word:2-3-1-3-1"
+  },
+  "274": {
+   "raw_states": 17,
+   "minimized_classes": 17,
+   "trivial_classes": 1,
+   "nontrivial_states": 16,
+   "method": "GAP FR.Minimized on word:2-3-1-3-2; trivial fixed identity state removed",
+   "source": "word:2-3-1-3-2"
+  },
+  "275": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:2-3-1-3-3; trivial fixed identity state removed",
+   "source": "word:2-3-1-3-3"
+  },
+  "276": {
+   "raw_states": 17,
+   "minimized_classes": 17,
+   "trivial_classes": 1,
+   "nontrivial_states": 16,
+   "method": "GAP FR.Minimized on word:2-3-2-1-1; trivial fixed identity state removed",
+   "source": "word:2-3-2-1-1"
+  },
+  "277": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:2-3-2-1-2; trivial fixed identity state removed",
+   "source": "word:2-3-2-1-2"
+  },
+  "278": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:2-3-2-1-3; trivial fixed identity state removed",
+   "source": "word:2-3-2-1-3"
+  },
+  "279": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:2-3-2-2-1; trivial fixed identity state removed",
+   "source": "word:2-3-2-2-1"
+  },
+  "280": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:2-3-2-2-2; trivial fixed identity state removed",
+   "source": "word:2-3-2-2-2"
+  },
+  "281": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:2-3-2-2-3; trivial fixed identity state removed",
+   "source": "word:2-3-2-2-3"
+  },
+  "282": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:2-3-2-3-1; trivial fixed identity state removed",
+   "source": "word:2-3-2-3-1"
+  },
+  "283": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:2-3-2-3-2; trivial fixed identity state removed",
+   "source": "word:2-3-2-3-2"
+  },
+  "284": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:2-3-2-3-3; trivial fixed identity state removed",
+   "source": "word:2-3-2-3-3"
+  },
+  "285": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:2-3-3-1-1; trivial fixed identity state removed",
+   "source": "word:2-3-3-1-1"
+  },
+  "286": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:2-3-3-1-2; trivial fixed identity state removed",
+   "source": "word:2-3-3-1-2"
+  },
+  "287": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:2-3-3-1-3; trivial fixed identity state removed",
+   "source": "word:2-3-3-1-3"
+  },
+  "288": {
+   "raw_states": 17,
+   "minimized_classes": 17,
+   "trivial_classes": 1,
+   "nontrivial_states": 16,
+   "method": "GAP FR.Minimized on word:2-3-3-2-1; trivial fixed identity state removed",
+   "source": "word:2-3-3-2-1"
+  },
+  "289": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:2-3-3-2-2; trivial fixed identity state removed",
+   "source": "word:2-3-3-2-2"
+  },
+  "290": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:2-3-3-2-3; trivial fixed identity state removed",
+   "source": "word:2-3-3-2-3"
+  },
+  "291": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:2-3-3-3-1; trivial fixed identity state removed",
+   "source": "word:2-3-3-3-1"
+  },
+  "292": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:2-3-3-3-2; trivial fixed identity state removed",
+   "source": "word:2-3-3-3-2"
+  },
+  "293": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:2-3-3-3-3; trivial fixed identity state removed",
+   "source": "word:2-3-3-3-3"
+  },
+  "294": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:3-1-1-1-1; trivial fixed identity state removed",
+   "source": "word:3-1-1-1-1"
+  },
+  "295": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:3-1-1-1-2; trivial fixed identity state removed",
+   "source": "word:3-1-1-1-2"
+  },
+  "296": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:3-1-1-1-3; trivial fixed identity state removed",
+   "source": "word:3-1-1-1-3"
+  },
+  "297": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:3-1-1-2-1; trivial fixed identity state removed",
+   "source": "word:3-1-1-2-1"
+  },
+  "298": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:3-1-1-2-2; trivial fixed identity state removed",
+   "source": "word:3-1-1-2-2"
+  },
+  "299": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:3-1-1-2-3; trivial fixed identity state removed",
+   "source": "word:3-1-1-2-3"
+  },
+  "300": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:3-1-1-3-1; trivial fixed identity state removed",
+   "source": "word:3-1-1-3-1"
+  },
+  "301": {
+   "raw_states": 17,
+   "minimized_classes": 17,
+   "trivial_classes": 1,
+   "nontrivial_states": 16,
+   "method": "GAP FR.Minimized on word:3-1-1-3-2; trivial fixed identity state removed",
+   "source": "word:3-1-1-3-2"
+  },
+  "302": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:3-1-1-3-3; trivial fixed identity state removed",
+   "source": "word:3-1-1-3-3"
+  },
+  "303": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:3-1-2-1-1; trivial fixed identity state removed",
+   "source": "word:3-1-2-1-1"
+  },
+  "304": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:3-1-2-1-2; trivial fixed identity state removed",
+   "source": "word:3-1-2-1-2"
+  },
+  "305": {
+   "raw_states": 17,
+   "minimized_classes": 17,
+   "trivial_classes": 1,
+   "nontrivial_states": 16,
+   "method": "GAP FR.Minimized on word:3-1-2-1-3; trivial fixed identity state removed",
+   "source": "word:3-1-2-1-3"
+  },
+  "306": {
+   "raw_states": 17,
+   "minimized_classes": 17,
+   "trivial_classes": 1,
+   "nontrivial_states": 16,
+   "method": "GAP FR.Minimized on word:3-1-2-2-1; trivial fixed identity state removed",
+   "source": "word:3-1-2-2-1"
+  },
+  "307": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:3-1-2-2-2; trivial fixed identity state removed",
+   "source": "word:3-1-2-2-2"
+  },
+  "308": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:3-1-2-2-3; trivial fixed identity state removed",
+   "source": "word:3-1-2-2-3"
+  },
+  "309": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:3-1-2-3-1; trivial fixed identity state removed",
+   "source": "word:3-1-2-3-1"
+  },
+  "310": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:3-1-2-3-2; trivial fixed identity state removed",
+   "source": "word:3-1-2-3-2"
+  },
+  "311": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:3-1-2-3-3; trivial fixed identity state removed",
+   "source": "word:3-1-2-3-3"
+  },
+  "312": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:3-1-3-1-1; trivial fixed identity state removed",
+   "source": "word:3-1-3-1-1"
+  },
+  "313": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:3-1-3-1-2; trivial fixed identity state removed",
+   "source": "word:3-1-3-1-2"
+  },
+  "314": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:3-1-3-1-3; trivial fixed identity state removed",
+   "source": "word:3-1-3-1-3"
+  },
+  "315": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:3-1-3-2-1; trivial fixed identity state removed",
+   "source": "word:3-1-3-2-1"
+  },
+  "316": {
+   "raw_states": 17,
+   "minimized_classes": 17,
+   "trivial_classes": 1,
+   "nontrivial_states": 16,
+   "method": "GAP FR.Minimized on word:3-1-3-2-2; trivial fixed identity state removed",
+   "source": "word:3-1-3-2-2"
+  },
+  "317": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:3-1-3-2-3; trivial fixed identity state removed",
+   "source": "word:3-1-3-2-3"
+  },
+  "318": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:3-1-3-3-1; trivial fixed identity state removed",
+   "source": "word:3-1-3-3-1"
+  },
+  "319": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:3-1-3-3-2; trivial fixed identity state removed",
+   "source": "word:3-1-3-3-2"
+  },
+  "320": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:3-1-3-3-3; trivial fixed identity state removed",
+   "source": "word:3-1-3-3-3"
+  },
+  "321": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:3-2-1-1-1; trivial fixed identity state removed",
+   "source": "word:3-2-1-1-1"
+  },
+  "322": {
+   "raw_states": 17,
+   "minimized_classes": 17,
+   "trivial_classes": 1,
+   "nontrivial_states": 16,
+   "method": "GAP FR.Minimized on word:3-2-1-1-2; trivial fixed identity state removed",
+   "source": "word:3-2-1-1-2"
+  },
+  "323": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:3-2-1-1-3; trivial fixed identity state removed",
+   "source": "word:3-2-1-1-3"
+  },
+  "324": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:3-2-1-2-1; trivial fixed identity state removed",
+   "source": "word:3-2-1-2-1"
+  },
+  "325": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:3-2-1-2-2; trivial fixed identity state removed",
+   "source": "word:3-2-1-2-2"
+  },
+  "326": {
+   "raw_states": 17,
+   "minimized_classes": 17,
+   "trivial_classes": 1,
+   "nontrivial_states": 16,
+   "method": "GAP FR.Minimized on word:3-2-1-2-3; trivial fixed identity state removed",
+   "source": "word:3-2-1-2-3"
+  },
+  "327": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:3-2-1-3-1; trivial fixed identity state removed",
+   "source": "word:3-2-1-3-1"
+  },
+  "328": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:3-2-1-3-2; trivial fixed identity state removed",
+   "source": "word:3-2-1-3-2"
+  },
+  "329": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:3-2-1-3-3; trivial fixed identity state removed",
+   "source": "word:3-2-1-3-3"
+  },
+  "330": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:3-2-2-1-1; trivial fixed identity state removed",
+   "source": "word:3-2-2-1-1"
+  },
+  "331": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:3-2-2-1-2; trivial fixed identity state removed",
+   "source": "word:3-2-2-1-2"
+  },
+  "332": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:3-2-2-1-3; trivial fixed identity state removed",
+   "source": "word:3-2-2-1-3"
+  },
+  "333": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:3-2-2-2-1; trivial fixed identity state removed",
+   "source": "word:3-2-2-2-1"
+  },
+  "334": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:3-2-2-2-2; trivial fixed identity state removed",
+   "source": "word:3-2-2-2-2"
+  },
+  "335": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:3-2-2-2-3; trivial fixed identity state removed",
+   "source": "word:3-2-2-2-3"
+  },
+  "336": {
+   "raw_states": 17,
+   "minimized_classes": 17,
+   "trivial_classes": 1,
+   "nontrivial_states": 16,
+   "method": "GAP FR.Minimized on word:3-2-2-3-1; trivial fixed identity state removed",
+   "source": "word:3-2-2-3-1"
+  },
+  "337": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:3-2-2-3-2; trivial fixed identity state removed",
+   "source": "word:3-2-2-3-2"
+  },
+  "338": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:3-2-2-3-3; trivial fixed identity state removed",
+   "source": "word:3-2-2-3-3"
+  },
+  "339": {
+   "raw_states": 17,
+   "minimized_classes": 17,
+   "trivial_classes": 1,
+   "nontrivial_states": 16,
+   "method": "GAP FR.Minimized on word:3-2-3-1-1; trivial fixed identity state removed",
+   "source": "word:3-2-3-1-1"
+  },
+  "340": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:3-2-3-1-2; trivial fixed identity state removed",
+   "source": "word:3-2-3-1-2"
+  },
+  "341": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:3-2-3-1-3; trivial fixed identity state removed",
+   "source": "word:3-2-3-1-3"
+  },
+  "342": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:3-2-3-2-1; trivial fixed identity state removed",
+   "source": "word:3-2-3-2-1"
+  },
+  "343": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:3-2-3-2-2; trivial fixed identity state removed",
+   "source": "word:3-2-3-2-2"
+  },
+  "344": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:3-2-3-2-3; trivial fixed identity state removed",
+   "source": "word:3-2-3-2-3"
+  },
+  "345": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:3-2-3-3-1; trivial fixed identity state removed",
+   "source": "word:3-2-3-3-1"
+  },
+  "346": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:3-2-3-3-2; trivial fixed identity state removed",
+   "source": "word:3-2-3-3-2"
+  },
+  "347": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:3-2-3-3-3; trivial fixed identity state removed",
+   "source": "word:3-2-3-3-3"
+  },
+  "348": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:3-3-1-1-1; trivial fixed identity state removed",
+   "source": "word:3-3-1-1-1"
+  },
+  "349": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:3-3-1-1-2; trivial fixed identity state removed",
+   "source": "word:3-3-1-1-2"
+  },
+  "350": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:3-3-1-1-3; trivial fixed identity state removed",
+   "source": "word:3-3-1-1-3"
+  },
+  "351": {
+   "raw_states": 17,
+   "minimized_classes": 17,
+   "trivial_classes": 1,
+   "nontrivial_states": 16,
+   "method": "GAP FR.Minimized on word:3-3-1-2-1; trivial fixed identity state removed",
+   "source": "word:3-3-1-2-1"
+  },
+  "352": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:3-3-1-2-2; trivial fixed identity state removed",
+   "source": "word:3-3-1-2-2"
+  },
+  "353": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:3-3-1-2-3; trivial fixed identity state removed",
+   "source": "word:3-3-1-2-3"
+  },
+  "354": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:3-3-1-3-1; trivial fixed identity state removed",
+   "source": "word:3-3-1-3-1"
+  },
+  "355": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:3-3-1-3-2; trivial fixed identity state removed",
+   "source": "word:3-3-1-3-2"
+  },
+  "356": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:3-3-1-3-3; trivial fixed identity state removed",
+   "source": "word:3-3-1-3-3"
+  },
+  "357": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:3-3-2-1-1; trivial fixed identity state removed",
+   "source": "word:3-3-2-1-1"
+  },
+  "358": {
+   "raw_states": 17,
+   "minimized_classes": 17,
+   "trivial_classes": 1,
+   "nontrivial_states": 16,
+   "method": "GAP FR.Minimized on word:3-3-2-1-2; trivial fixed identity state removed",
+   "source": "word:3-3-2-1-2"
+  },
+  "359": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:3-3-2-1-3; trivial fixed identity state removed",
+   "source": "word:3-3-2-1-3"
+  },
+  "360": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:3-3-2-2-1; trivial fixed identity state removed",
+   "source": "word:3-3-2-2-1"
+  },
+  "361": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:3-3-2-2-2; trivial fixed identity state removed",
+   "source": "word:3-3-2-2-2"
+  },
+  "362": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:3-3-2-2-3; trivial fixed identity state removed",
+   "source": "word:3-3-2-2-3"
+  },
+  "363": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:3-3-2-3-1; trivial fixed identity state removed",
+   "source": "word:3-3-2-3-1"
+  },
+  "364": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:3-3-2-3-2; trivial fixed identity state removed",
+   "source": "word:3-3-2-3-2"
+  },
+  "365": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:3-3-2-3-3; trivial fixed identity state removed",
+   "source": "word:3-3-2-3-3"
+  },
+  "366": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:3-3-3-1-1; trivial fixed identity state removed",
+   "source": "word:3-3-3-1-1"
+  },
+  "367": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:3-3-3-1-2; trivial fixed identity state removed",
+   "source": "word:3-3-3-1-2"
+  },
+  "368": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:3-3-3-1-3; trivial fixed identity state removed",
+   "source": "word:3-3-3-1-3"
+  },
+  "369": {
+   "raw_states": 17,
+   "minimized_classes": 12,
+   "trivial_classes": 1,
+   "nontrivial_states": 11,
+   "method": "GAP FR.Minimized on word:3-3-3-2-1; trivial fixed identity state removed",
+   "source": "word:3-3-3-2-1"
+  },
+  "370": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:3-3-3-2-2; trivial fixed identity state removed",
+   "source": "word:3-3-3-2-2"
+  },
+  "371": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:3-3-3-2-3; trivial fixed identity state removed",
+   "source": "word:3-3-3-2-3"
+  },
+  "372": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:3-3-3-3-1; trivial fixed identity state removed",
+   "source": "word:3-3-3-3-1"
+  },
+  "373": {
+   "raw_states": 17,
+   "minimized_classes": 13,
+   "trivial_classes": 1,
+   "nontrivial_states": 12,
+   "method": "GAP FR.Minimized on word:3-3-3-3-2; trivial fixed identity state removed",
+   "source": "word:3-3-3-3-2"
+  },
+  "374": {
+   "raw_states": 17,
+   "minimized_classes": 3,
+   "trivial_classes": 1,
+   "nontrivial_states": 2,
+   "method": "GAP FR.Minimized on word:3-3-3-3-3; trivial fixed identity state removed",
+   "source": "word:3-3-3-3-3"
+  },
+  "375": {
+   "raw_states": 3,
+   "minimized_classes": 2,
+   "trivial_classes": 1,
+   "nontrivial_states": 1,
+   "class_sizes": [
+    1,
+    2
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata3_sweep.json"
+  },
+  "376": {
+   "raw_states": 3,
+   "minimized_classes": 1,
+   "trivial_classes": 1,
+   "nontrivial_states": 0,
+   "class_sizes": [
+    3
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata3_sweep.json"
+  },
+  "377": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata3_sweep.json"
+  },
+  "378": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata3_sweep.json"
+  },
+  "379": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata3_sweep.json"
+  },
+  "380": {
+   "raw_states": 3,
+   "minimized_classes": 2,
+   "trivial_classes": 0,
+   "nontrivial_states": 2,
+   "class_sizes": [
+    1,
+    2
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata3_sweep.json"
+  },
+  "381": {
+   "raw_states": 3,
+   "minimized_classes": 2,
+   "trivial_classes": 0,
+   "nontrivial_states": 2,
+   "class_sizes": [
+    1,
+    2
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata3_sweep.json"
+  },
+  "382": {
+   "raw_states": 3,
+   "minimized_classes": 2,
+   "trivial_classes": 0,
+   "nontrivial_states": 2,
+   "class_sizes": [
+    1,
+    2
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata3_sweep.json"
+  },
+  "383": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata3_sweep.json"
+  },
+  "384": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata3_sweep.json"
+  },
+  "385": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata3_sweep.json"
+  },
+  "386": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata3_sweep.json"
+  },
+  "387": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata3_sweep.json"
+  },
+  "388": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata3_sweep.json"
+  },
+  "389": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata3_sweep.json"
+  },
+  "390": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 1,
+   "nontrivial_states": 2,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata3_sweep.json"
+  },
+  "391": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata3_sweep.json"
+  },
+  "392": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata3_sweep.json"
+  },
+  "393": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata3_sweep.json"
+  },
+  "394": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata3_sweep.json"
+  },
+  "395": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata3_sweep.json"
+  },
+  "396": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 1,
+   "nontrivial_states": 2,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata3_sweep.json"
+  },
+  "397": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata3_sweep.json"
+  },
+  "398": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata3_sweep.json"
+  },
+  "399": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata3_sweep.json"
+  },
+  "400": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata3_sweep.json"
+  },
+  "401": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata3_sweep.json"
+  },
+  "402": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata3_sweep.json"
+  },
+  "403": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata3_sweep.json"
+  },
+  "404": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata3_sweep.json"
+  },
+  "405": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata3_sweep.json"
+  },
+  "406": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata3_sweep.json"
+  },
+  "407": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata3_sweep.json"
+  },
+  "408": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata3_sweep.json"
+  },
+  "409": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata3_sweep.json"
+  },
+  "410": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata3_sweep.json"
+  },
+  "411": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata3_sweep.json"
+  },
+  "412": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata3_sweep.json"
+  },
+  "413": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata3_sweep.json"
+  },
+  "414": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata3_sweep.json"
+  },
+  "415": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata3_sweep.json"
+  },
+  "416": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata3_sweep.json"
+  },
+  "503": {
+   "raw_states": 2,
+   "minimized_classes": 2,
+   "trivial_classes": 0,
+   "nontrivial_states": 2,
+   "class_sizes": [
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata2t_sweep.json"
+  },
+  "504": {
+   "raw_states": 2,
+   "minimized_classes": 2,
+   "trivial_classes": 1,
+   "nontrivial_states": 1,
+   "class_sizes": [
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata2t_sweep.json"
+  },
+  "505": {
+   "raw_states": 2,
+   "minimized_classes": 2,
+   "trivial_classes": 0,
+   "nontrivial_states": 2,
+   "class_sizes": [
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata2t_sweep.json"
+  },
+  "506": {
+   "raw_states": 2,
+   "minimized_classes": 2,
+   "trivial_classes": 1,
+   "nontrivial_states": 1,
+   "class_sizes": [
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata2t_sweep.json"
+  },
+  "507": {
+   "raw_states": 2,
+   "minimized_classes": 2,
+   "trivial_classes": 0,
+   "nontrivial_states": 2,
+   "class_sizes": [
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata2t_sweep.json"
+  },
+  "508": {
+   "raw_states": 2,
+   "minimized_classes": 2,
+   "trivial_classes": 0,
+   "nontrivial_states": 2,
+   "class_sizes": [
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata2t_sweep.json"
+  },
+  "509": {
+   "raw_states": 2,
+   "minimized_classes": 2,
+   "trivial_classes": 0,
+   "nontrivial_states": 2,
+   "class_sizes": [
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata2t_sweep.json"
+  },
+  "510": {
+   "raw_states": 2,
+   "minimized_classes": 2,
+   "trivial_classes": 0,
+   "nontrivial_states": 2,
+   "class_sizes": [
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata2t_sweep.json"
+  },
+  "511": {
+   "raw_states": 2,
+   "minimized_classes": 2,
+   "trivial_classes": 0,
+   "nontrivial_states": 2,
+   "class_sizes": [
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata2t_sweep.json"
+  },
+  "512": {
+   "raw_states": 2,
+   "minimized_classes": 2,
+   "trivial_classes": 0,
+   "nontrivial_states": 2,
+   "class_sizes": [
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata2t_sweep.json"
+  },
+  "513": {
+   "raw_states": 2,
+   "minimized_classes": 2,
+   "trivial_classes": 0,
+   "nontrivial_states": 2,
+   "class_sizes": [
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata2t_sweep.json"
+  },
+  "514": {
+   "raw_states": 2,
+   "minimized_classes": 2,
+   "trivial_classes": 0,
+   "nontrivial_states": 2,
+   "class_sizes": [
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata2t_sweep.json"
+  },
+  "515": {
+   "raw_states": 2,
+   "minimized_classes": 2,
+   "trivial_classes": 0,
+   "nontrivial_states": 2,
+   "class_sizes": [
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata2t_sweep.json"
+  },
+  "516": {
+   "raw_states": 2,
+   "minimized_classes": 1,
+   "trivial_classes": 1,
+   "nontrivial_states": 0,
+   "class_sizes": [
+    2
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata2t_sweep.json"
+  },
+  "517": {
+   "raw_states": 2,
+   "minimized_classes": 2,
+   "trivial_classes": 0,
+   "nontrivial_states": 2,
+   "class_sizes": [
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata2t_sweep.json"
+  },
+  "518": {
+   "raw_states": 2,
+   "minimized_classes": 2,
+   "trivial_classes": 0,
+   "nontrivial_states": 2,
+   "class_sizes": [
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata2t_sweep.json"
+  },
+  "519": {
+   "raw_states": 2,
+   "minimized_classes": 2,
+   "trivial_classes": 0,
+   "nontrivial_states": 2,
+   "class_sizes": [
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata2t_sweep.json"
+  },
+  "520": {
+   "raw_states": 2,
+   "minimized_classes": 2,
+   "trivial_classes": 0,
+   "nontrivial_states": 2,
+   "class_sizes": [
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata2t_sweep.json"
+  },
+  "521": {
+   "raw_states": 2,
+   "minimized_classes": 2,
+   "trivial_classes": 0,
+   "nontrivial_states": 2,
+   "class_sizes": [
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata2t_sweep.json"
+  },
+  "522": {
+   "raw_states": 2,
+   "minimized_classes": 2,
+   "trivial_classes": 0,
+   "nontrivial_states": 2,
+   "class_sizes": [
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata2t_sweep.json"
+  },
+  "523": {
+   "raw_states": 2,
+   "minimized_classes": 2,
+   "trivial_classes": 0,
+   "nontrivial_states": 2,
+   "class_sizes": [
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata2t_sweep.json"
+  },
+  "524": {
+   "raw_states": 2,
+   "minimized_classes": 2,
+   "trivial_classes": 0,
+   "nontrivial_states": 2,
+   "class_sizes": [
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata2t_sweep.json"
+  },
+  "525": {
+   "raw_states": 2,
+   "minimized_classes": 2,
+   "trivial_classes": 0,
+   "nontrivial_states": 2,
+   "class_sizes": [
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata2t_sweep.json"
+  },
+  "526": {
+   "raw_states": 2,
+   "minimized_classes": 2,
+   "trivial_classes": 0,
+   "nontrivial_states": 2,
+   "class_sizes": [
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata2t_sweep.json"
+  },
+  "527": {
+   "raw_states": 2,
+   "minimized_classes": 2,
+   "trivial_classes": 0,
+   "nontrivial_states": 2,
+   "class_sizes": [
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata2t_sweep.json"
+  },
+  "528": {
+   "raw_states": 2,
+   "minimized_classes": 2,
+   "trivial_classes": 0,
+   "nontrivial_states": 2,
+   "class_sizes": [
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata2t_sweep.json"
+  },
+  "529": {
+   "raw_states": 2,
+   "minimized_classes": 2,
+   "trivial_classes": 0,
+   "nontrivial_states": 2,
+   "class_sizes": [
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata2t_sweep.json"
+  },
+  "530": {
+   "raw_states": 2,
+   "minimized_classes": 2,
+   "trivial_classes": 0,
+   "nontrivial_states": 2,
+   "class_sizes": [
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata2t_sweep.json"
+  },
+  "531": {
+   "raw_states": 2,
+   "minimized_classes": 2,
+   "trivial_classes": 0,
+   "nontrivial_states": 2,
+   "class_sizes": [
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata2t_sweep.json"
+  },
+  "532": {
+   "raw_states": 2,
+   "minimized_classes": 2,
+   "trivial_classes": 0,
+   "nontrivial_states": 2,
+   "class_sizes": [
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata2t_sweep.json"
+  },
+  "533": {
+   "raw_states": 2,
+   "minimized_classes": 2,
+   "trivial_classes": 0,
+   "nontrivial_states": 2,
+   "class_sizes": [
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata2t_sweep.json"
+  },
+  "534": {
+   "raw_states": 2,
+   "minimized_classes": 2,
+   "trivial_classes": 0,
+   "nontrivial_states": 2,
+   "class_sizes": [
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata2t_sweep.json"
+  },
+  "535": {
+   "raw_states": 2,
+   "minimized_classes": 2,
+   "trivial_classes": 0,
+   "nontrivial_states": 2,
+   "class_sizes": [
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata2t_sweep.json"
+  },
+  "536": {
+   "raw_states": 2,
+   "minimized_classes": 2,
+   "trivial_classes": 0,
+   "nontrivial_states": 2,
+   "class_sizes": [
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata2t_sweep.json"
+  },
+  "537": {
+   "raw_states": 4,
+   "minimized_classes": 4,
+   "trivial_classes": 0,
+   "nontrivial_states": 4,
+   "class_sizes": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata4b_enriched.json"
+  },
+  "538": {
+   "raw_states": 4,
+   "minimized_classes": 2,
+   "trivial_classes": 1,
+   "nontrivial_states": 1,
+   "class_sizes": [
+    1,
+    3
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata4b_enriched.json"
+  },
+  "539": {
+   "raw_states": 4,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    2
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata4b_enriched.json"
+  },
+  "540": {
+   "raw_states": 4,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    2
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata4b_enriched.json"
+  },
+  "541": {
+   "raw_states": 4,
+   "minimized_classes": 1,
+   "trivial_classes": 1,
+   "nontrivial_states": 0,
+   "class_sizes": [
+    4
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata4b_enriched.json"
+  },
+  "542": {
+   "raw_states": 4,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    2
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata4b_enriched.json"
+  },
+  "543": {
+   "raw_states": 4,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    2
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata4b_enriched.json"
+  },
+  "544": {
+   "raw_states": 4,
+   "minimized_classes": 2,
+   "trivial_classes": 0,
+   "nontrivial_states": 2,
+   "class_sizes": [
+    1,
+    3
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata4b_enriched.json"
+  },
+  "545": {
+   "raw_states": 4,
+   "minimized_classes": 2,
+   "trivial_classes": 0,
+   "nontrivial_states": 2,
+   "class_sizes": [
+    1,
+    3
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata4b_enriched.json"
+  },
+  "546": {
+   "raw_states": 4,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    2
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata4b_enriched.json"
+  },
+  "547": {
+   "raw_states": 4,
+   "minimized_classes": 4,
+   "trivial_classes": 0,
+   "nontrivial_states": 4,
+   "class_sizes": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata4b_enriched.json"
+  },
+  "548": {
+   "raw_states": 4,
+   "minimized_classes": 3,
+   "trivial_classes": 1,
+   "nontrivial_states": 2,
+   "class_sizes": [
+    1,
+    1,
+    2
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata4b_enriched.json"
+  },
+  "549": {
+   "raw_states": 4,
+   "minimized_classes": 3,
+   "trivial_classes": 1,
+   "nontrivial_states": 2,
+   "class_sizes": [
+    1,
+    1,
+    2
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata4b_enriched.json"
+  },
+  "550": {
+   "raw_states": 4,
+   "minimized_classes": 4,
+   "trivial_classes": 0,
+   "nontrivial_states": 4,
+   "class_sizes": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata4b_enriched.json"
+  },
+  "551": {
+   "raw_states": 4,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    2
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata4b_enriched.json"
+  },
+  "552": {
+   "raw_states": 4,
+   "minimized_classes": 4,
+   "trivial_classes": 0,
+   "nontrivial_states": 4,
+   "class_sizes": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata4b_enriched.json"
+  },
+  "553": {
+   "raw_states": 4,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    2
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata4b_enriched.json"
+  },
+  "554": {
+   "raw_states": 4,
+   "minimized_classes": 3,
+   "trivial_classes": 1,
+   "nontrivial_states": 2,
+   "class_sizes": [
+    1,
+    1,
+    2
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata4b_enriched.json"
+  },
+  "555": {
+   "raw_states": 4,
+   "minimized_classes": 4,
+   "trivial_classes": 0,
+   "nontrivial_states": 4,
+   "class_sizes": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata4b_enriched.json"
+  },
+  "556": {
+   "raw_states": 4,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    2
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata4b_enriched.json"
+  },
+  "557": {
+   "raw_states": 4,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    2
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata4b_enriched.json"
+  },
+  "558": {
+   "raw_states": 4,
+   "minimized_classes": 4,
+   "trivial_classes": 0,
+   "nontrivial_states": 4,
+   "class_sizes": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata4b_enriched.json"
+  },
+  "559": {
+   "raw_states": 4,
+   "minimized_classes": 4,
+   "trivial_classes": 0,
+   "nontrivial_states": 4,
+   "class_sizes": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata4b_enriched.json"
+  },
+  "560": {
+   "raw_states": 4,
+   "minimized_classes": 4,
+   "trivial_classes": 0,
+   "nontrivial_states": 4,
+   "class_sizes": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata4b_enriched.json"
+  },
+  "561": {
+   "raw_states": 4,
+   "minimized_classes": 4,
+   "trivial_classes": 0,
+   "nontrivial_states": 4,
+   "class_sizes": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata4b_enriched.json"
+  },
+  "562": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata_3_3_enriched.json"
+  },
+  "563": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata_3_3_enriched.json"
+  },
+  "564": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata_3_3_enriched.json"
+  },
+  "565": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata_3_3_enriched.json"
+  },
+  "566": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata_3_3_enriched.json"
+  },
+  "567": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata_3_3_enriched.json"
+  },
+  "568": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata_3_3_enriched.json"
+  },
+  "569": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata_3_3_enriched.json"
+  },
+  "570": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata_3_3_enriched.json"
+  },
+  "571": {
+   "raw_states": 3,
+   "minimized_classes": 2,
+   "trivial_classes": 1,
+   "nontrivial_states": 1,
+   "class_sizes": [
+    1,
+    2
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata_3_3_enriched.json"
+  },
+  "572": {
+   "raw_states": 3,
+   "minimized_classes": 2,
+   "trivial_classes": 0,
+   "nontrivial_states": 2,
+   "class_sizes": [
+    1,
+    2
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata_3_3_enriched.json"
+  },
+  "573": {
+   "raw_states": 3,
+   "minimized_classes": 2,
+   "trivial_classes": 1,
+   "nontrivial_states": 1,
+   "class_sizes": [
+    1,
+    2
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata_3_3_enriched.json"
+  },
+  "574": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata_3_3_enriched.json"
+  },
+  "575": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata_3_3_enriched.json"
+  },
+  "576": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata_3_3_enriched.json"
+  },
+  "577": {
+   "raw_states": 3,
+   "minimized_classes": 2,
+   "trivial_classes": 0,
+   "nontrivial_states": 2,
+   "class_sizes": [
+    1,
+    2
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata_3_3_enriched.json"
+  },
+  "578": {
+   "raw_states": 3,
+   "minimized_classes": 1,
+   "trivial_classes": 1,
+   "nontrivial_states": 0,
+   "class_sizes": [
+    3
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata_3_3_enriched.json"
+  },
+  "579": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata_3_3_enriched.json"
+  },
+  "580": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata_3_3_enriched.json"
+  },
+  "581": {
+   "raw_states": 3,
+   "minimized_classes": 2,
+   "trivial_classes": 0,
+   "nontrivial_states": 2,
+   "class_sizes": [
+    1,
+    2
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata_3_3_enriched.json"
+  },
+  "582": {
+   "raw_states": 3,
+   "minimized_classes": 2,
+   "trivial_classes": 0,
+   "nontrivial_states": 2,
+   "class_sizes": [
+    1,
+    2
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata_3_3_enriched.json"
+  },
+  "583": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata_3_3_enriched.json"
+  },
+  "584": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata_3_3_enriched.json"
+  },
+  "585": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata_3_3_enriched.json"
+  },
+  "586": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata_3_3_enriched.json"
+  },
+  "587": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata_3_3_enriched.json"
+  },
+  "588": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 1,
+   "nontrivial_states": 2,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata_3_3_enriched.json"
+  },
+  "589": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata_3_3_enriched.json"
+  },
+  "590": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata_3_3_enriched.json"
+  },
+  "591": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata_3_3_enriched.json"
+  },
+  "592": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata_3_3_enriched.json"
+  },
+  "593": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata_3_3_enriched.json"
+  },
+  "594": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata_3_3_enriched.json"
+  },
+  "595": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata_3_3_enriched.json"
+  },
+  "596": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata_3_3_enriched.json"
+  },
+  "597": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata_3_3_enriched.json"
+  },
+  "598": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 1,
+   "nontrivial_states": 2,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata_3_3_enriched.json"
+  },
+  "599": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata_3_3_enriched.json"
+  },
+  "600": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata_3_3_enriched.json"
+  },
+  "601": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata_3_3_enriched.json"
+  },
+  "602": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata_3_3_enriched.json"
+  },
+  "603": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 1,
+   "nontrivial_states": 2,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata_3_3_enriched.json"
+  },
+  "604": {
+   "raw_states": 3,
+   "minimized_classes": 3,
+   "trivial_classes": 0,
+   "nontrivial_states": 3,
+   "class_sizes": [
+    1,
+    1,
+    1
+   ],
+   "method": "Python partition refinement (output permutation + transition block signature); trivial identity fixed-state class removed",
+   "source": "results/atlas/automata_3_3_enriched.json"
+  }
+ },
+ "symmetry_class_k1_consistency": {
+  "classes_checked": 208,
+  "inconsistent": {}
+ },
+ "gap_exit": 0
+}

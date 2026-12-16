@@ -1,0 +1,19 @@
+{
+ "timestamp": "2026-12-15T16:01:13.821213+00:00",
+ "status": "success",
+ "target": "results/atlas/atlas.sqlite",
+ "backup_path": "atlas_backup/atlas.sqlite",
+ "original_sha256": "192184bfd5b441471403fcb146000a24d70f02172de335b726a037b06bb18555",
+ "pre_write_sha256": "156a886260b9d342175a4d850eae9a489ef450a7d15b0deb965107b7ee273fe7",
+ "modified_sha256": "26e11622681c734aab6cd8ece75b1349c03ab5b7b10fee4e9584457f2a660f01",
+ "tables_added": {
+  "extrapolation_directions": 2,
+  "extrapolation_direction_groups": 2
+ },
+ "existing_tables_verified_unchanged": 42,
+ "meta_intact": true,
+ "framework_notes_intact": true,
+ "meta_status": "meta key framework_notes_extrapolation_direction_v1 already present; left unchanged",
+ "framework_notes_status": "appended new framework_notes row",
+ "script_version": "complexity-profile-framework-v2.1-extrapolation"
+}

@@ -1,0 +1,23 @@
+Traceback (most recent call last):
+  File "/home/pedro/Documents/code/geometry_cohomology_gap/scripts/long_candidate_run.py", line 1079, in <module>
+  File "/home/pedro/Documents/code/geometry_cohomology_gap/scripts/long_candidate_run.py", line 1059, in main
+    msg = "PARENT FINALIZED raw_seeds=%d filtered_seeds=%d filter_exit=%s batch=%s alerts=%d top=%d elapsed=%.1fs" % (
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pedro/Documents/code/geometry_cohomology_gap/scripts/long_candidate_run.py", line 736, in worker_main
+    break
+      ^^^
+  File "/home/pedro/Documents/code/geometry_cohomology_gap/results/searches/cloud_selection/automata_c.py", line 125, in evaluate_level_batch
+    _evaluate_level_batch(q, d, tables, n, max_order, max_classes,
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                          threads, ngens)
+                          ^^^^^^^^^^^^^^^
+  File "/home/pedro/Documents/code/geometry_cohomology_gap/results/searches/cloud_selection/automata_c.py", line 108, in _evaluate_level_batch
+    lib.evaluate_level_batch(q, d, ngens, trans_flat, out_flat, n, count,
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                             int(max_order), int(max_classes),
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                             int(threads), orders, classes, central,
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                             maxclass, status)
+                             ^^^^^^^^^^^^^^^^^
+KeyboardInterrupt

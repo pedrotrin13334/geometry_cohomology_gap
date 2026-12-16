@@ -1,0 +1,142 @@
+{
+ "schema": [
+  "region",
+  "parameter_name",
+  "parameter_range",
+  "profile_changes"
+ ],
+ "records": [
+  {
+   "region": "solvable",
+   "parameter_name": "state_count",
+   "parameter_range": "observed minimal-reduced state counts [2, 3, 4, 8, 12] (min=2 max=12 n=84)",
+   "profile_changes": "true (k1_v2 is the state count by definition; k1_v2 takes 5 distinct observed values)"
+  },
+  {
+   "region": "solvable",
+   "parameter_name": "recursion_type",
+   "parameter_range": "84 distinct presentation/transducer parameterizations in v2 cloud",
+   "profile_changes": "true"
+  },
+  {
+   "region": "solvable",
+   "parameter_name": "level_n",
+   "parameter_range": "observed level_n values [3, 4, 5, 6]; measured k2_v2 variation across atlas levels",
+   "profile_changes": "true"
+  },
+  {
+   "region": "solvable",
+   "parameter_name": "branch_subgroup_choice",
+   "parameter_range": "not supplied by atlas schema (K MISSING)",
+   "profile_changes": "unknown"
+  },
+  {
+   "region": "solvable",
+   "parameter_name": "cocycle_extension_choice",
+   "parameter_range": "not represented in atlas datum",
+   "profile_changes": "unknown"
+  },
+  {
+   "region": "simple",
+   "parameter_name": "group_order_q",
+   "parameter_range": "no simple records in original atlas cloud (count=0); populated by extrapolation pilots (see extrapolation_pilots)",
+   "profile_changes": "true (pilot: varying simple group order changes k2=1.5/log2|S|)"
+  },
+  {
+   "region": "self-similar-branch",
+   "parameter_name": "state_count",
+   "parameter_range": "observed minimal-reduced state counts [2, 3, 4] (min=2 max=4 n=10)",
+   "profile_changes": "true (k1_v2 is the state count by definition; k1_v2 takes 3 distinct observed values)"
+  },
+  {
+   "region": "self-similar-branch",
+   "parameter_name": "recursion_type",
+   "parameter_range": "10 distinct presentation/transducer parameterizations in v2 cloud",
+   "profile_changes": "true"
+  },
+  {
+   "region": "self-similar-branch",
+   "parameter_name": "level_n",
+   "parameter_range": "observed level_n values [4, 5, 6]; measured k2_v2 variation across atlas levels",
+   "profile_changes": "true"
+  },
+  {
+   "region": "self-similar-branch",
+   "parameter_name": "branch_subgroup_choice",
+   "parameter_range": "not supplied by atlas schema (K MISSING)",
+   "profile_changes": "unknown"
+  },
+  {
+   "region": "self-similar-nonbranch",
+   "parameter_name": "state_count",
+   "parameter_range": "observed minimal-reduced state counts [2] (min=2 max=2 n=1)",
+   "profile_changes": "true (k1_v2 is the state count by definition; k1_v2 takes 1 distinct observed values)"
+  },
+  {
+   "region": "self-similar-nonbranch",
+   "parameter_name": "recursion_type",
+   "parameter_range": "1 distinct presentation/transducer parameterizations in v2 cloud",
+   "profile_changes": "unknown"
+  },
+  {
+   "region": "self-similar-nonbranch",
+   "parameter_name": "level_n",
+   "parameter_range": "observed level_n values [6]; k2_v2 constant across measured atlas levels",
+   "profile_changes": "false (on measured atlas levels)"
+  },
+  {
+   "region": "self-similar-nonbranch",
+   "parameter_name": "branch_subgroup_choice",
+   "parameter_range": "not supplied by atlas schema (K MISSING)",
+   "profile_changes": "unknown"
+  },
+  {
+   "region": "finite-other",
+   "parameter_name": "state_count",
+   "parameter_range": "observed minimal-reduced state counts [1, 2, 3] (min=1 max=3 n=28)",
+   "profile_changes": "true (k1_v2 is the state count by definition; k1_v2 takes 3 distinct observed values)"
+  },
+  {
+   "region": "finite-other",
+   "parameter_name": "recursion_type",
+   "parameter_range": "28 distinct presentation/transducer parameterizations in v2 cloud",
+   "profile_changes": "true"
+  },
+  {
+   "region": "finite-other",
+   "parameter_name": "level_n",
+   "parameter_range": "observed level_n values [3, 4]; measured k2_v2 variation across atlas levels",
+   "profile_changes": "true"
+  },
+  {
+   "region": "finite-other",
+   "parameter_name": "branch_subgroup_choice",
+   "parameter_range": "not supplied by atlas schema (K MISSING)",
+   "profile_changes": "unknown"
+  },
+  {
+   "region": "other",
+   "parameter_name": "state_count",
+   "parameter_range": "observed minimal-reduced state counts [2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 16] (min=2 max=16 n=391)",
+   "profile_changes": "true (k1_v2 is the state count by definition; k1_v2 takes 11 distinct observed values)"
+  },
+  {
+   "region": "other",
+   "parameter_name": "recursion_type",
+   "parameter_range": "391 distinct presentation/transducer parameterizations in v2 cloud",
+   "profile_changes": "true"
+  },
+  {
+   "region": "other",
+   "parameter_name": "level_n",
+   "parameter_range": "observed level_n values [3, 4, 5, 6]; measured k2_v2 variation across atlas levels",
+   "profile_changes": "true"
+  },
+  {
+   "region": "other",
+   "parameter_name": "branch_subgroup_choice",
+   "parameter_range": "not supplied by atlas schema (K MISSING)",
+   "profile_changes": "unknown"
+  }
+ ]
+}

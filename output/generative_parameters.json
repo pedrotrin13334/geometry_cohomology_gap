@@ -1,0 +1,143 @@
+{
+ "schema": [
+  "region",
+  "parameter_name",
+  "parameter_range",
+  "profile_changes"
+ ],
+ "records": [
+  {
+   "region": "solvable",
+   "parameter_name": "state_count",
+   "parameter_range": "observed k1 in [2, 3, 4, 8, 16]: min=2,max=16,count=84",
+   "profile_changes": "true"
+  },
+  {
+   "region": "solvable",
+   "parameter_name": "recursion_type",
+   "parameter_range": "84 distinct presentation/transducer parameterizations in atlas cloud (Mealy transition/output tables; finite-state)",
+   "profile_changes": "true"
+  },
+  {
+   "region": "solvable",
+   "parameter_name": "level_n",
+   "parameter_range": "observed level_n values [3, 4, 5, 6]; level-sequence variation observed",
+   "profile_changes": "true"
+  },
+  {
+   "region": "solvable",
+   "parameter_name": "branch_subgroup_choice",
+   "parameter_range": "not supplied by atlas schema (K MISSING; branch_depth/extension_index null)",
+   "profile_changes": "unknown"
+  },
+  {
+   "region": "solvable",
+   "parameter_name": "cocycle_extension_choice",
+   "parameter_range": "not represented in the atlas datum (no cocycle/extension parameter stored)",
+   "profile_changes": "unknown"
+  },
+  {
+   "region": "simple",
+   "parameter_name": "field_size_q",
+   "parameter_range": "no simple/Lie-type records in the atlas cloud (count=0); not available",
+   "profile_changes": "unknown"
+  },
+  {
+   "region": "self-similar-branch",
+   "parameter_name": "state_count",
+   "parameter_range": "observed k1 in [2, 3, 4]: min=2,max=4,count=10",
+   "profile_changes": "true"
+  },
+  {
+   "region": "self-similar-branch",
+   "parameter_name": "recursion_type",
+   "parameter_range": "10 distinct presentation/transducer parameterizations in atlas cloud (Mealy transition/output tables; finite-state)",
+   "profile_changes": "true"
+  },
+  {
+   "region": "self-similar-branch",
+   "parameter_name": "level_n",
+   "parameter_range": "observed level_n values [4, 5, 6]; level-sequence variation observed",
+   "profile_changes": "true"
+  },
+  {
+   "region": "self-similar-branch",
+   "parameter_name": "branch_subgroup_choice",
+   "parameter_range": "not supplied by atlas schema (K MISSING; branch_depth/extension_index null)",
+   "profile_changes": "unknown"
+  },
+  {
+   "region": "self-similar-nonbranch",
+   "parameter_name": "state_count",
+   "parameter_range": "observed k1 in [2]: min=2,max=2,count=1",
+   "profile_changes": "true"
+  },
+  {
+   "region": "self-similar-nonbranch",
+   "parameter_name": "recursion_type",
+   "parameter_range": "1 distinct presentation/transducer parameterizations in atlas cloud (Mealy transition/output tables; finite-state)",
+   "profile_changes": "unknown"
+  },
+  {
+   "region": "self-similar-nonbranch",
+   "parameter_name": "level_n",
+   "parameter_range": "observed level_n values [6]; observed constant k2 across atlas levels",
+   "profile_changes": "false"
+  },
+  {
+   "region": "self-similar-nonbranch",
+   "parameter_name": "branch_subgroup_choice",
+   "parameter_range": "not supplied by atlas schema (K MISSING; branch_depth/extension_index null)",
+   "profile_changes": "unknown"
+  },
+  {
+   "region": "finite-other",
+   "parameter_name": "state_count",
+   "parameter_range": "observed k1 in [2, 3, 4]: min=2,max=4,count=28",
+   "profile_changes": "true"
+  },
+  {
+   "region": "finite-other",
+   "parameter_name": "recursion_type",
+   "parameter_range": "28 distinct presentation/transducer parameterizations in atlas cloud (Mealy transition/output tables; finite-state)",
+   "profile_changes": "true"
+  },
+  {
+   "region": "finite-other",
+   "parameter_name": "level_n",
+   "parameter_range": "observed level_n values [3, 4]; level-sequence variation observed",
+   "profile_changes": "true"
+  },
+  {
+   "region": "finite-other",
+   "parameter_name": "branch_subgroup_choice",
+   "parameter_range": "not supplied by atlas schema (K MISSING; branch_depth/extension_index null)",
+   "profile_changes": "unknown"
+  },
+  {
+   "region": "other",
+   "parameter_name": "state_count",
+   "parameter_range": "observed k1 in [2, 3, 4]: min=2,max=4,count=391",
+   "profile_changes": "true"
+  },
+  {
+   "region": "other",
+   "parameter_name": "recursion_type",
+   "parameter_range": "391 distinct presentation/transducer parameterizations in atlas cloud (Mealy transition/output tables; finite-state)",
+   "profile_changes": "true"
+  },
+  {
+   "region": "other",
+   "parameter_name": "level_n",
+   "parameter_range": "observed level_n values [3, 4, 5, 6]; level-sequence variation observed",
+   "profile_changes": "true"
+  },
+  {
+   "region": "other",
+   "parameter_name": "branch_subgroup_choice",
+   "parameter_range": "not supplied by atlas schema (K MISSING; branch_depth/extension_index null)",
+   "profile_changes": "unknown"
+  }
+ ],
+ "note": "seed table only; no new groups generated in this task"
+}

@@ -1,0 +1,67 @@
+{
+ "schema": [
+  "label",
+  "min_k1",
+  "max_k1",
+  "min_k2",
+  "max_k2",
+  "centroid_k1",
+  "centroid_k2",
+  "count"
+ ],
+ "records": [
+  {
+   "label": "solvable",
+   "min_k1": 2.0,
+   "max_k1": 16.0,
+   "min_k2": 0.6309297535714575,
+   "max_k2": 1.0,
+   "centroid_k1": 3.5476190476190474,
+   "centroid_k2": 0.97444295722597,
+   "count": 84
+  },
+  {
+   "label": "self-similar-branch",
+   "min_k1": 2.0,
+   "max_k1": 4.0,
+   "min_k2": 0.6309297535714574,
+   "max_k2": 1.0,
+   "centroid_k1": 3.5,
+   "centroid_k2": 0.9003022247438608,
+   "count": 10
+  },
+  {
+   "label": "self-similar-nonbranch",
+   "min_k1": 2.0,
+   "max_k1": 2.0,
+   "min_k2": 1.0,
+   "max_k2": 1.0,
+   "centroid_k1": 2.0,
+   "centroid_k2": 1.0,
+   "count": 1
+  },
+  {
+   "label": "finite-other",
+   "min_k1": 2.0,
+   "max_k1": 4.0,
+   "min_k2": 0.6309297535714575,
+   "max_k2": 1.0,
+   "centroid_k1": 2.892857142857143,
+   "centroid_k2": 0.868676018325866,
+   "count": 28
+  },
+  {
+   "label": "other",
+   "min_k1": 2.0,
+   "max_k1": 4.0,
+   "min_k2": 0.6309297535714574,
+   "max_k2": 1.0,
+   "centroid_k1": 3.836317135549872,
+   "centroid_k2": 0.9762934703618812,
+   "count": 391
+  }
+ ],
+ "absent_labels": [
+  "simple"
+ ]
+}

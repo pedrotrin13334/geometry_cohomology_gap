@@ -1,0 +1,3221 @@
+{
+ "description": "Raw selected Osin-extrapolation seeds; source=output/osin_extrapolation_results.json; 40 records.",
+ "seeds": [
+  {
+   "seed_id": "OSIN_01",
+   "name": "osin_01_4e11231e",
+   "family": "osin_extrapolation_ab556bc5c08b",
+   "kind": "mealy",
+   "degree": 4,
+   "states": 3,
+   "alphabet": 4,
+   "transitions": [
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     2,
+     1,
+     3,
+     3
+    ],
+    [
+     1,
+     2,
+     2,
+     3
+    ]
+   ],
+   "outputs": [
+    "()",
+    "(1,2,3)",
+    "(1,2,3)"
+   ],
+   "horizon": 3,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "Osin-layer extrapolation best candidate; hash=4e11231eff4b6020c132b5cba3bb73a3cf95343b; parent=ab556bc5c08b; target_flags={\"stage1_exponential_word_growth\": true, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true, \"target_distance\": 0.4602248840022956, \"osin_search_score\": -0.033870027411478765}; four_axis_features={\"k1_v2\": 2, \"comp_rate\": 1.5, \"alpha_class\": 0.42857142857142855, \"alpha_trend\": -0.5, \"class_rate\": 1.6479184330021646}; stage4_exact={\"status\": \"OK\", \"level\": 2, \"order\": 27, \"final\": {\"R\": 4, \"ball\": 27, \"exact_classes\": 11, \"h_exact\": 0.5994738181995927}}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 3,
+    "ball_R": 8,
+    "ball": 5833,
+    "types": 14,
+    "max_fiber": 3906,
+    "mean_fiber": 448.61538461538464,
+    "beta": 1.0839108408442046,
+    "gamma_max": 1.033783638929578,
+    "gamma_mean": 0.7632707395283697,
+    "margin": 0.05012720191462661,
+    "h_type": 0.3298821662019073,
+    "ball_last_ratio": 1.6951467596628886,
+    "ball_capped": false,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_osin_extrapolation": true,
+    "target_flags": {
+     "stage1_exponential_word_growth": true,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true,
+     "target_distance": 0.4602248840022956,
+     "osin_search_score": -0.033870027411478765
+    },
+    "stage4_exact": {
+     "status": "OK",
+     "level": 2,
+     "order": 27,
+     "classes_total": 11,
+     "ball_cap": 12000,
+     "rows": [
+      {
+       "R": 1,
+       "ball": 5,
+       "exact_classes": 5,
+       "h_exact": 1.6094379124341003
+      },
+      {
+       "R": 2,
+       "ball": 17,
+       "exact_classes": 9,
+       "h_exact": 1.0986122886681098
+      },
+      {
+       "R": 3,
+       "ball": 27,
+       "exact_classes": 11,
+       "h_exact": 0.7992984242661235
+      },
+      {
+       "R": 4,
+       "ball": 27,
+       "exact_classes": 11,
+       "h_exact": 0.5994738181995927
+      }
+     ],
+     "final": {
+      "R": 4,
+      "ball": 27,
+      "exact_classes": 11,
+      "h_exact": 0.5994738181995927
+     },
+     "stage4_exact_class_poor": false,
+     "stage4_reject_class_rich": true
+    },
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "OSIN_02",
+   "name": "osin_02_7b2ade7a",
+   "family": "osin_extrapolation_ab556bc5c08b",
+   "kind": "mealy",
+   "degree": 3,
+   "states": 3,
+   "alphabet": 3,
+   "transitions": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     2,
+     1,
+     3
+    ],
+    [
+     1,
+     3,
+     2
+    ]
+   ],
+   "outputs": [
+    "()",
+    "(1,2,3)",
+    "(1,2,3)"
+   ],
+   "horizon": 3,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "Osin-layer extrapolation best candidate; hash=7b2ade7afe09780a303700349b25f1342476a7cd; parent=ab556bc5c08b; target_flags={\"stage1_exponential_word_growth\": true, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true, \"target_distance\": 0.5145709286256751, \"osin_search_score\": 0.04311741983101991}; four_axis_features={\"k1_v2\": 2, \"comp_rate\": 1.292481250360578, \"alpha_class\": 0.536028771849275, \"alpha_trend\": -0.38664269012560415, \"class_rate\": 1.4722194895832201}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 4,
+    "ball_R": 8,
+    "ball": 8907,
+    "types": 11,
+    "max_fiber": 5928,
+    "mean_fiber": 890.6,
+    "beta": 1.1368240954289837,
+    "gamma_max": 1.0859302708719905,
+    "gamma_mean": 0.8489869241109502,
+    "margin": 0.050893824556993206,
+    "h_type": 0.29973690909979633,
+    "ball_last_ratio": 2.7213565536205317,
+    "ball_capped": false,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_osin_extrapolation": true,
+    "target_flags": {
+     "stage1_exponential_word_growth": true,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true,
+     "target_distance": 0.5145709286256751,
+     "osin_search_score": 0.04311741983101991
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "OSIN_03",
+   "name": "osin_03_6ccf71fc",
+   "family": "osin_extrapolation_daa76b40037d",
+   "kind": "mealy",
+   "degree": 3,
+   "states": 3,
+   "alphabet": 3,
+   "transitions": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     3,
+     2,
+     3
+    ],
+    [
+     1,
+     1,
+     1
+    ]
+   ],
+   "outputs": [
+    "()",
+    "(1,2,3)",
+    "(1,2,3)"
+   ],
+   "horizon": 3,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "Osin-layer extrapolation best candidate; hash=6ccf71fc7fb5a78baffe48d1d6e2283e71768c35; parent=daa76b40037d; target_flags={\"stage1_exponential_word_growth\": true, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true, \"target_distance\": 0.6705238148594101, \"osin_search_score\": 0.19822520977612412}; four_axis_features={\"k1_v2\": 2, \"comp_rate\": 1.0, \"alpha_class\": 0.5263006410541886, \"alpha_trend\": -0.3552745192093586, \"class_rate\": 0.8673005276940532}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 4,
+    "ball_R": 8,
+    "ball": 2923,
+    "types": 9,
+    "max_fiber": 1934,
+    "mean_fiber": 365.25,
+    "beta": 0.9975457206389058,
+    "gamma_max": 0.945918209501655,
+    "gamma_mean": 0.7375727563288511,
+    "margin": 0.05162751113725084,
+    "h_type": 0.27465307216702745,
+    "ball_last_ratio": 1.9657027572293209,
+    "ball_capped": false,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_osin_extrapolation": true,
+    "target_flags": {
+     "stage1_exponential_word_growth": true,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true,
+     "target_distance": 0.6705238148594101,
+     "osin_search_score": 0.19822520977612412
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "OSIN_04",
+   "name": "osin_04_f686f539",
+   "family": "osin_extrapolation_d33f2aa8cd6e",
+   "kind": "mealy",
+   "degree": 4,
+   "states": 2,
+   "alphabet": 4,
+   "transitions": [
+    [
+     1,
+     2,
+     2,
+     1
+    ],
+    [
+     2,
+     1,
+     1,
+     2
+    ]
+   ],
+   "outputs": [
+    "(1,3,2)",
+    "()"
+   ],
+   "horizon": 3,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "Osin-layer extrapolation best candidate; hash=f686f539b51f3d92784d28544c0feecc7267be7c; parent=d33f2aa8cd6e; target_flags={\"stage1_exponential_word_growth\": true, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true, \"target_distance\": 1.4806160957824128, \"osin_search_score\": 1.0572484512601101}; four_axis_features={\"k1_v2\": 2, \"comp_rate\": 1.584962500721156, \"alpha_class\": 0.37777525717850496, \"alpha_trend\": -0.5530886602857734, \"class_rate\": 1.6601141595642441}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 3,
+    "ball_R": 8,
+    "ball": 8779,
+    "types": 17,
+    "max_fiber": 3954,
+    "mean_fiber": 548.625,
+    "beta": 1.1350147231157761,
+    "gamma_max": 1.0353103754663202,
+    "gamma_mean": 0.7884268935010498,
+    "margin": 0.0997043476494559,
+    "h_type": 0.354151668007027,
+    "ball_last_ratio": 2.319418758256275,
+    "ball_capped": false,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_osin_extrapolation": true,
+    "target_flags": {
+     "stage1_exponential_word_growth": true,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true,
+     "target_distance": 1.4806160957824128,
+     "osin_search_score": 1.0572484512601101
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "OSIN_05",
+   "name": "osin_05_12ced424",
+   "family": "osin_extrapolation_e2fb74100347",
+   "kind": "mealy",
+   "degree": 3,
+   "states": 4,
+   "alphabet": 3,
+   "transitions": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     3,
+     3,
+     2
+    ],
+    [
+     4,
+     1,
+     1
+    ],
+    [
+     4,
+     1,
+     1
+    ]
+   ],
+   "outputs": [
+    "()",
+    "(1,3,2)",
+    "(1,2,3)",
+    "()"
+   ],
+   "horizon": 3,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "Osin-layer extrapolation best candidate; hash=12ced4240a9187f6ca188bc97aca7b25dade28ef; parent=e2fb74100347; target_flags={\"stage1_exponential_word_growth\": true, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true, \"target_distance\": 1.4842442866172516, \"osin_search_score\": 1.0616599132117286}; four_axis_features={\"k1_v2\": 2, \"comp_rate\": 1.584962500721156, \"alpha_class\": 0.39783229233051726, \"alpha_trend\": -0.5352601845950957, \"class_rate\": 1.74825378073324}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 3,
+    "ball_R": 8,
+    "ball": 3075,
+    "types": 14,
+    "max_fiber": 1364,
+    "mean_fiber": 236.46153846153845,
+    "beta": 1.0038825225300774,
+    "gamma_max": 0.902272104800426,
+    "gamma_mean": 0.6832231958296255,
+    "margin": 0.1016104177296514,
+    "h_type": 0.3298821662019073,
+    "ball_last_ratio": 2.107607950651131,
+    "ball_capped": false,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_osin_extrapolation": true,
+    "target_flags": {
+     "stage1_exponential_word_growth": true,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true,
+     "target_distance": 1.4842442866172516,
+     "osin_search_score": 1.0616599132117286
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "OSIN_06",
+   "name": "osin_06_4593d695",
+   "family": "osin_extrapolation_ab556bc5c08b",
+   "kind": "mealy",
+   "degree": 3,
+   "states": 4,
+   "alphabet": 3,
+   "transitions": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     4,
+     3,
+     2
+    ],
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     4,
+     4,
+     4
+    ]
+   ],
+   "outputs": [
+    "()",
+    "(1,2,3)",
+    "(1,2,3)",
+    "()"
+   ],
+   "horizon": 3,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "Osin-layer extrapolation best candidate; hash=4593d69547d7fe223f89c214cc5447a412c5ff1a; parent=ab556bc5c08b; target_flags={\"stage1_exponential_word_growth\": true, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true, \"target_distance\": 1.5402317573456061, \"osin_search_score\": 1.123301309540674}; four_axis_features={\"k1_v2\": 2, \"comp_rate\": 1.660964047443681, \"alpha_class\": 0.40771500432728724, \"alpha_trend\": -0.5330564961054414, \"class_rate\": 2.0156432131274817}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 3,
+    "ball_R": 8,
+    "ball": 4111,
+    "types": 12,
+    "max_fiber": 1784,
+    "mean_fiber": 373.6363636363636,
+    "beta": 1.0401776983622348,
+    "gamma_max": 0.9358266641424944,
+    "gamma_mean": 0.7404103793364887,
+    "margin": 0.10435103421974046,
+    "h_type": 0.31061333122350004,
+    "ball_last_ratio": 2.337123365548607,
+    "ball_capped": false,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_osin_extrapolation": true,
+    "target_flags": {
+     "stage1_exponential_word_growth": true,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true,
+     "target_distance": 1.5402317573456061,
+     "osin_search_score": 1.123301309540674
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "OSIN_07",
+   "name": "osin_07_2d2f2bbe",
+   "family": "osin_extrapolation_2d2f2bbe3970",
+   "kind": "mealy",
+   "degree": 3,
+   "states": 3,
+   "alphabet": 3,
+   "transitions": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     2,
+     2,
+     1
+    ],
+    [
+     1,
+     1,
+     1
+    ]
+   ],
+   "outputs": [
+    "(1,2)",
+    "(2,3)",
+    "(1,2)"
+   ],
+   "horizon": 3,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "Osin-layer extrapolation best candidate; hash=2d2f2bbe3970734a6a71b7cca0a3f66bf216e4e7; parent=2d2f2bbe3970; target_flags={\"stage1_exponential_word_growth\": true, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true, \"target_distance\": 1.5723166550468155, \"osin_search_score\": 1.1563482603011492}; four_axis_features={\"k1_v2\": 2, \"comp_rate\": 1.084962500721156, \"alpha_class\": 0.3828776941780535, \"alpha_trend\": -0.18675699329435969, \"class_rate\": 1.4722194895832201}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 4,
+    "ball_R": 8,
+    "ball": 766,
+    "types": 14,
+    "max_fiber": 328,
+    "mean_fiber": 58.84615384615385,
+    "beta": 0.8301477712175739,
+    "gamma_max": 0.724126701048018,
+    "gamma_mean": 0.5093658095456249,
+    "margin": 0.10602107016955586,
+    "h_type": 0.3298821662019073,
+    "ball_last_ratio": 2.005235602094241,
+    "ball_capped": false,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_osin_extrapolation": true,
+    "target_flags": {
+     "stage1_exponential_word_growth": true,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true,
+     "target_distance": 1.5723166550468155,
+     "osin_search_score": 1.1563482603011492
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "OSIN_08",
+   "name": "osin_08_49a8115a",
+   "family": "osin_extrapolation_ab556bc5c08b",
+   "kind": "mealy",
+   "degree": 3,
+   "states": 5,
+   "alphabet": 3,
+   "transitions": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     4,
+     3,
+     2
+    ],
+    [
+     1,
+     3,
+     3
+    ],
+    [
+     1,
+     3,
+     3
+    ],
+    [
+     1,
+     3,
+     3
+    ]
+   ],
+   "outputs": [
+    "()",
+    "(1,2,3)",
+    "(1,2,3)",
+    "(1,2,3)",
+    "(1,2,3)"
+   ],
+   "horizon": 3,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "Osin-layer extrapolation best candidate; hash=49a8115a0959ef33eb01137939d3012257c28cde; parent=ab556bc5c08b; target_flags={\"stage1_exponential_word_growth\": true, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true, \"target_distance\": 1.5926655922729096, \"osin_search_score\": 1.2103530022979956}; four_axis_features={\"k1_v2\": 2, \"comp_rate\": 2.0, \"alpha_class\": 0.5263006410541886, \"alpha_trend\": -0.3552745192093586, \"class_rate\": 1.7346010553881064}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 3,
+    "ball_R": 8,
+    "ball": 7879,
+    "types": 21,
+    "max_fiber": 3500,
+    "mean_fiber": 393.9,
+    "beta": 1.121494533905711,
+    "gamma_max": 1.020064780934688,
+    "gamma_mean": 0.7470121337471075,
+    "margin": 0.10142975297102286,
+    "h_type": 0.3805653047154279,
+    "ball_last_ratio": 2.5148420044685604,
+    "ball_capped": false,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_osin_extrapolation": true,
+    "target_flags": {
+     "stage1_exponential_word_growth": true,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true,
+     "target_distance": 1.5926655922729096,
+     "osin_search_score": 1.2103530022979956
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "OSIN_09",
+   "name": "osin_09_92a449d6",
+   "family": "osin_extrapolation_6167532b1c66",
+   "kind": "mealy",
+   "degree": 3,
+   "states": 3,
+   "alphabet": 3,
+   "transitions": [
+    [
+     3,
+     3,
+     3
+    ],
+    [
+     2,
+     2,
+     1
+    ],
+    [
+     1,
+     1,
+     1
+    ]
+   ],
+   "outputs": [
+    "(1,2)",
+    "(1,2)",
+    "(2,3)"
+   ],
+   "horizon": 3,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "Osin-layer extrapolation best candidate; hash=92a449d68c2e9aaf544b027b4fbc222331a5ddb6; parent=6167532b1c66; target_flags={\"stage1_exponential_word_growth\": true, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true, \"target_distance\": 1.6341477318969, \"osin_search_score\": 1.2293826173141627}; four_axis_features={\"k1_v2\": 3, \"comp_rate\": 0.6609640474436811, \"alpha_class\": 0.44490583982426424, \"alpha_trend\": -0.10898978945520177, \"class_rate\": 0.7331685343967135}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 4,
+    "ball_R": 8,
+    "ball": 501,
+    "types": 10,
+    "max_fiber": 212,
+    "mean_fiber": 55.55555555555556,
+    "beta": 0.7770757626356081,
+    "gamma_max": 0.6695732843340015,
+    "gamma_mean": 0.5021729401357465,
+    "margin": 0.10750247830160653,
+    "h_type": 0.28782313662425574,
+    "ball_last_ratio": 1.848708487084871,
+    "ball_capped": false,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_osin_extrapolation": true,
+    "target_flags": {
+     "stage1_exponential_word_growth": true,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true,
+     "target_distance": 1.6341477318969,
+     "osin_search_score": 1.2293826173141627
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "OSIN_10",
+   "name": "osin_10_6704bd54",
+   "family": "osin_extrapolation_e2fb74100347",
+   "kind": "mealy",
+   "degree": 3,
+   "states": 4,
+   "alphabet": 3,
+   "transitions": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     2,
+     3,
+     1
+    ],
+    [
+     4,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1
+    ]
+   ],
+   "outputs": [
+    "()",
+    "(1,3,2)",
+    "(1,2,3)",
+    "()"
+   ],
+   "horizon": 3,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "Osin-layer extrapolation best candidate; hash=6704bd542dd5ad35d093672693e9e92be88176a8; parent=e2fb74100347; target_flags={\"stage1_exponential_word_growth\": true, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true, \"target_distance\": 1.743378160978707, \"osin_search_score\": 1.3369774824358385}; four_axis_features={\"k1_v2\": 2, \"comp_rate\": 1.403677461028802, \"alpha_class\": 0.4519224215804522, \"alpha_trend\": -0.4697807815024695, \"class_rate\": 1.4894625776188049}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 3,
+    "ball_R": 8,
+    "ball": 1623,
+    "types": 7,
+    "max_fiber": 698,
+    "mean_fiber": 270.3333333333333,
+    "beta": 0.9240039459393239,
+    "gamma_max": 0.8185273878452966,
+    "gamma_mean": 0.6999569706809129,
+    "margin": 0.10547655809402734,
+    "h_type": 0.24323876863191415,
+    "ball_last_ratio": 1.8338983050847457,
+    "ball_capped": false,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_osin_extrapolation": true,
+    "target_flags": {
+     "stage1_exponential_word_growth": true,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true,
+     "target_distance": 1.743378160978707,
+     "osin_search_score": 1.3369774824358385
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "OSIN_11",
+   "name": "osin_11_7ecf8567",
+   "family": "osin_extrapolation_5dc7e4fc3c63",
+   "kind": "mealy",
+   "degree": 3,
+   "states": 4,
+   "alphabet": 3,
+   "transitions": [
+    [
+     3,
+     3,
+     2
+    ],
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     4,
+     1,
+     1
+    ],
+    [
+     3,
+     3,
+     2
+    ]
+   ],
+   "outputs": [
+    "(1,2)",
+    "(1,2)",
+    "(2,3)",
+    "(1,2)"
+   ],
+   "horizon": 3,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "Osin-layer extrapolation best candidate; hash=7ecf856771bd64931ce91160adac7e65a7d7c51c; parent=5dc7e4fc3c63; target_flags={\"stage1_exponential_word_growth\": true, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true, \"target_distance\": 1.7525630456879382, \"osin_search_score\": 1.3478764963786243}; four_axis_features={\"k1_v2\": 3, \"comp_rate\": 1.160964047443681, \"alpha_class\": 0.3516985115269494, \"alpha_trend\": -0.2171741984861269, \"class_rate\": 1.5455212266791576}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 3,
+    "ball_R": 8,
+    "ball": 501,
+    "types": 10,
+    "max_fiber": 202,
+    "mean_fiber": 55.55555555555556,
+    "beta": 0.7770757626356081,
+    "gamma_max": 0.6635334621751506,
+    "gamma_mean": 0.5021729401357465,
+    "margin": 0.11354230046045743,
+    "h_type": 0.28782313662425574,
+    "ball_last_ratio": 1.848708487084871,
+    "ball_capped": false,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_osin_extrapolation": true,
+    "target_flags": {
+     "stage1_exponential_word_growth": true,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true,
+     "target_distance": 1.7525630456879382,
+     "osin_search_score": 1.3478764963786243
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "OSIN_12",
+   "name": "osin_12_658d1b44",
+   "family": "osin_extrapolation_ab556bc5c08b",
+   "kind": "mealy",
+   "degree": 4,
+   "states": 3,
+   "alphabet": 4,
+   "transitions": [
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     2,
+     1,
+     3,
+     3
+    ],
+    [
+     1,
+     2,
+     2,
+     2
+    ]
+   ],
+   "outputs": [
+    "()",
+    "(1,2,3)",
+    "(1,2,3)"
+   ],
+   "horizon": 3,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "Osin-layer extrapolation best candidate; hash=658d1b44b096ea661b9d1f52ee5307f9fb9cb791; parent=ab556bc5c08b; target_flags={\"stage1_exponential_word_growth\": true, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true, \"target_distance\": 0.46443561191323635, \"osin_search_score\": -0.029659299500538028}; four_axis_features={\"k1_v2\": 2, \"comp_rate\": 1.5, \"alpha_class\": 0.42857142857142855, \"alpha_trend\": -0.5, \"class_rate\": 1.6479184330021646}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 3,
+    "ball_R": 8,
+    "ball": 5833,
+    "types": 12,
+    "max_fiber": 3906,
+    "mean_fiber": 530.1818181818181,
+    "beta": 1.0839108408442046,
+    "gamma_max": 1.033783638929578,
+    "gamma_mean": 0.7841525001112655,
+    "margin": 0.05012720191462661,
+    "h_type": 0.31061333122350004,
+    "ball_last_ratio": 1.6951467596628886,
+    "ball_capped": false,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_osin_extrapolation": true,
+    "target_flags": {
+     "stage1_exponential_word_growth": true,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true,
+     "target_distance": 0.46443561191323635,
+     "osin_search_score": -0.029659299500538028
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "OSIN_13",
+   "name": "osin_13_6819746a",
+   "family": "osin_extrapolation_ab556bc5c08b",
+   "kind": "mealy",
+   "degree": 3,
+   "states": 3,
+   "alphabet": 3,
+   "transitions": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     2,
+     3,
+     2
+    ],
+    [
+     1,
+     1,
+     1
+    ]
+   ],
+   "outputs": [
+    "()",
+    "(1,2,3)",
+    "(1,2,3)"
+   ],
+   "horizon": 3,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "Osin-layer extrapolation best candidate; hash=6819746aab41e4f994a78a348f76b7ecbe3be7d3; parent=ab556bc5c08b; target_flags={\"stage1_exponential_word_growth\": true, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true, \"target_distance\": 0.7737356687561266, \"osin_search_score\": 0.3006630687657098}; four_axis_features={\"k1_v2\": 2, \"comp_rate\": 1.0, \"alpha_class\": 0.5263006410541886, \"alpha_trend\": -0.3552745192093586, \"class_rate\": 0.8673005276940532}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 4,
+    "ball_R": 8,
+    "ball": 2923,
+    "types": 8,
+    "max_fiber": 1942,
+    "mean_fiber": 417.42857142857144,
+    "beta": 0.9975457206389058,
+    "gamma_max": 0.9464342061064088,
+    "gamma_mean": 0.7542641804069165,
+    "margin": 0.05111151453249696,
+    "h_type": 0.25993019270997947,
+    "ball_last_ratio": 1.9657027572293209,
+    "ball_capped": false,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_osin_extrapolation": true,
+    "target_flags": {
+     "stage1_exponential_word_growth": true,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true,
+     "target_distance": 0.7737356687561266,
+     "osin_search_score": 0.3006630687657098
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "OSIN_14",
+   "name": "osin_14_bf62d757",
+   "family": "osin_extrapolation_d33f2aa8cd6e",
+   "kind": "mealy",
+   "degree": 4,
+   "states": 6,
+   "alphabet": 4,
+   "transitions": [
+    [
+     1,
+     2,
+     2,
+     1
+    ],
+    [
+     3,
+     1,
+     1,
+     2
+    ],
+    [
+     5,
+     1,
+     1,
+     2
+    ],
+    [
+     3,
+     1,
+     1,
+     2
+    ],
+    [
+     4,
+     1,
+     1,
+     2
+    ],
+    [
+     6,
+     6,
+     6,
+     6
+    ]
+   ],
+   "outputs": [
+    "(1,3,2)",
+    "()",
+    "()",
+    "()",
+    "()",
+    "()"
+   ],
+   "horizon": 3,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "Osin-layer extrapolation best candidate; hash=bf62d757b0ec126a6cb7e11a031c2104ae86b455; parent=d33f2aa8cd6e; target_flags={\"stage1_exponential_word_growth\": true, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true, \"target_distance\": 1.4806160957824128, \"osin_search_score\": 1.0572484512601101}; four_axis_features={\"k1_v2\": 2, \"comp_rate\": 1.584962500721156, \"alpha_class\": 0.37777525717850496, \"alpha_trend\": -0.5530886602857734, \"class_rate\": 1.6601141595642441}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 3,
+    "ball_R": 8,
+    "ball": 8779,
+    "types": 17,
+    "max_fiber": 3954,
+    "mean_fiber": 548.625,
+    "beta": 1.1350147231157761,
+    "gamma_max": 1.0353103754663202,
+    "gamma_mean": 0.7884268935010498,
+    "margin": 0.0997043476494559,
+    "h_type": 0.354151668007027,
+    "ball_last_ratio": 2.319418758256275,
+    "ball_capped": false,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_osin_extrapolation": true,
+    "target_flags": {
+     "stage1_exponential_word_growth": true,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true,
+     "target_distance": 1.4806160957824128,
+     "osin_search_score": 1.0572484512601101
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "OSIN_15",
+   "name": "osin_15_38b744d2",
+   "family": "osin_extrapolation_e2fb74100347",
+   "kind": "mealy",
+   "degree": 4,
+   "states": 5,
+   "alphabet": 4,
+   "transitions": [
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     3,
+     3,
+     2,
+     5
+    ],
+    [
+     5,
+     1,
+     1,
+     5
+    ],
+    [
+     4,
+     1,
+     1,
+     4
+    ],
+    [
+     4,
+     1,
+     1,
+     4
+    ]
+   ],
+   "outputs": [
+    "()",
+    "(1,3,2)",
+    "(1,2,3)",
+    "()",
+    "()"
+   ],
+   "horizon": 3,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "Osin-layer extrapolation best candidate; hash=38b744d25d9da0cea0706eda2bcbdd0e63b465f6; parent=e2fb74100347; target_flags={\"stage1_exponential_word_growth\": true, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true, \"target_distance\": 1.4917418271394267, \"osin_search_score\": 1.069157453733904}; four_axis_features={\"k1_v2\": 2, \"comp_rate\": 1.584962500721156, \"alpha_class\": 0.39783229233051726, \"alpha_trend\": -0.5352601845950957, \"class_rate\": 1.74825378073324}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 3,
+    "ball_R": 8,
+    "ball": 3075,
+    "types": 15,
+    "max_fiber": 1364,
+    "mean_fiber": 219.57142857142858,
+    "beta": 1.0038825225300774,
+    "gamma_max": 0.902272104800426,
+    "gamma_mean": 0.6739596993104103,
+    "margin": 0.1016104177296514,
+    "h_type": 0.33850627513777626,
+    "ball_last_ratio": 2.107607950651131,
+    "ball_capped": false,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_osin_extrapolation": true,
+    "target_flags": {
+     "stage1_exponential_word_growth": true,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true,
+     "target_distance": 1.4917418271394267,
+     "osin_search_score": 1.069157453733904
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "OSIN_16",
+   "name": "osin_16_53f41944",
+   "family": "osin_extrapolation_ab556bc5c08b",
+   "kind": "mealy",
+   "degree": 3,
+   "states": 5,
+   "alphabet": 3,
+   "transitions": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     4,
+     1,
+     2
+    ],
+    [
+     1,
+     3,
+     3
+    ],
+    [
+     1,
+     3,
+     3
+    ],
+    [
+     1,
+     3,
+     3
+    ]
+   ],
+   "outputs": [
+    "()",
+    "(1,2,3)",
+    "()",
+    "(1,2,3)",
+    "(1,2,3)"
+   ],
+   "horizon": 3,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "Osin-layer extrapolation best candidate; hash=53f41944289f04253954dd5d7698cd41ab866d8a; parent=ab556bc5c08b; target_flags={\"stage1_exponential_word_growth\": true, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true, \"target_distance\": 1.5402317573456061, \"osin_search_score\": 1.123301309540674}; four_axis_features={\"k1_v2\": 2, \"comp_rate\": 1.660964047443681, \"alpha_class\": 0.40771500432728724, \"alpha_trend\": -0.5330564961054414, \"class_rate\": 2.0156432131274817}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 3,
+    "ball_R": 8,
+    "ball": 4111,
+    "types": 12,
+    "max_fiber": 1784,
+    "mean_fiber": 373.6363636363636,
+    "beta": 1.0401776983622348,
+    "gamma_max": 0.9358266641424944,
+    "gamma_mean": 0.7404103793364887,
+    "margin": 0.10435103421974046,
+    "h_type": 0.31061333122350004,
+    "ball_last_ratio": 2.337123365548607,
+    "ball_capped": false,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_osin_extrapolation": true,
+    "target_flags": {
+     "stage1_exponential_word_growth": true,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true,
+     "target_distance": 1.5402317573456061,
+     "osin_search_score": 1.123301309540674
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "OSIN_17",
+   "name": "osin_17_3af54b71",
+   "family": "osin_extrapolation_3af54b71de5e",
+   "kind": "mealy",
+   "degree": 3,
+   "states": 3,
+   "alphabet": 3,
+   "transitions": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     2,
+     2,
+     1
+    ],
+    [
+     1,
+     1,
+     1
+    ]
+   ],
+   "outputs": [
+    "(1,3)",
+    "(2,3)",
+    "(1,3)"
+   ],
+   "horizon": 3,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "Osin-layer extrapolation best candidate; hash=3af54b71de5eca1d33443ff75de3db9e175cb741; parent=3af54b71de5e; target_flags={\"stage1_exponential_word_growth\": true, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true, \"target_distance\": 1.5723166550468155, \"osin_search_score\": 1.1563482603011492}; four_axis_features={\"k1_v2\": 2, \"comp_rate\": 1.084962500721156, \"alpha_class\": 0.3828776941780535, \"alpha_trend\": -0.18675699329435969, \"class_rate\": 1.4722194895832201}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 4,
+    "ball_R": 8,
+    "ball": 766,
+    "types": 14,
+    "max_fiber": 328,
+    "mean_fiber": 58.84615384615385,
+    "beta": 0.8301477712175739,
+    "gamma_max": 0.724126701048018,
+    "gamma_mean": 0.5093658095456249,
+    "margin": 0.10602107016955586,
+    "h_type": 0.3298821662019073,
+    "ball_last_ratio": 2.005235602094241,
+    "ball_capped": false,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_osin_extrapolation": true,
+    "target_flags": {
+     "stage1_exponential_word_growth": true,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true,
+     "target_distance": 1.5723166550468155,
+     "osin_search_score": 1.1563482603011492
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "OSIN_18",
+   "name": "osin_18_2a5d3c2f",
+   "family": "osin_extrapolation_0a5720270f67",
+   "kind": "mealy",
+   "degree": 3,
+   "states": 3,
+   "alphabet": 3,
+   "transitions": [
+    [
+     3,
+     3,
+     3
+    ],
+    [
+     2,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1
+    ]
+   ],
+   "outputs": [
+    "(1,3)",
+    "(1,3)",
+    "(2,3)"
+   ],
+   "horizon": 3,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "Osin-layer extrapolation best candidate; hash=2a5d3c2f6f632321077dacba65c3aeb5108932c8; parent=0a5720270f67; target_flags={\"stage1_exponential_word_growth\": true, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true, \"target_distance\": 1.6895132069991146, \"osin_search_score\": 1.2908311862263306}; four_axis_features={\"k1_v2\": 3, \"comp_rate\": 0.6609640474436811, \"alpha_class\": 0.44490583982426424, \"alpha_trend\": -0.10898978945520177, \"class_rate\": 0.7331685343967135}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 4,
+    "ball_R": 8,
+    "ball": 6884,
+    "types": 15,
+    "max_fiber": 2820,
+    "mean_fiber": 491.64285714285717,
+    "beta": 1.1046193946664287,
+    "gamma_max": 0.9930615204915199,
+    "gamma_mean": 0.7747190690978882,
+    "margin": 0.11155787417490881,
+    "h_type": 0.33850627513777626,
+    "ball_last_ratio": 2.3575342465753426,
+    "ball_capped": false,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_osin_extrapolation": true,
+    "target_flags": {
+     "stage1_exponential_word_growth": true,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true,
+     "target_distance": 1.6895132069991146,
+     "osin_search_score": 1.2908311862263306
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "OSIN_19",
+   "name": "osin_19_960d58ef",
+   "family": "osin_extrapolation_e2fb74100347",
+   "kind": "mealy",
+   "degree": 3,
+   "states": 5,
+   "alphabet": 3,
+   "transitions": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     5,
+     3,
+     2
+    ],
+    [
+     4,
+     1,
+     1
+    ],
+    [
+     4,
+     1,
+     1
+    ],
+    [
+     4,
+     1,
+     1
+    ]
+   ],
+   "outputs": [
+    "()",
+    "(1,3,2)",
+    "(1,2,3)",
+    "()",
+    "()"
+   ],
+   "horizon": 3,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "Osin-layer extrapolation best candidate; hash=960d58ef547e1ab54291d25d953f2e4b5765ffae; parent=e2fb74100347; target_flags={\"stage1_exponential_word_growth\": true, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true, \"target_distance\": 1.743378160978707, \"osin_search_score\": 1.3369774824358385}; four_axis_features={\"k1_v2\": 2, \"comp_rate\": 1.403677461028802, \"alpha_class\": 0.4519224215804522, \"alpha_trend\": -0.4697807815024695, \"class_rate\": 1.4894625776188049}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 3,
+    "ball_R": 8,
+    "ball": 1623,
+    "types": 7,
+    "max_fiber": 698,
+    "mean_fiber": 270.3333333333333,
+    "beta": 0.9240039459393239,
+    "gamma_max": 0.8185273878452966,
+    "gamma_mean": 0.6999569706809129,
+    "margin": 0.10547655809402734,
+    "h_type": 0.24323876863191415,
+    "ball_last_ratio": 1.8338983050847457,
+    "ball_capped": false,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_osin_extrapolation": true,
+    "target_flags": {
+     "stage1_exponential_word_growth": true,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true,
+     "target_distance": 1.743378160978707,
+     "osin_search_score": 1.3369774824358385
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "OSIN_20",
+   "name": "osin_20_6fa2d888",
+   "family": "osin_extrapolation_ab556bc5c08b",
+   "kind": "mealy",
+   "degree": 4,
+   "states": 4,
+   "alphabet": 4,
+   "transitions": [
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     4,
+     1,
+     3,
+     3
+    ],
+    [
+     1,
+     2,
+     2,
+     3
+    ],
+    [
+     1,
+     2,
+     2,
+     3
+    ]
+   ],
+   "outputs": [
+    "()",
+    "(1,2,3)",
+    "(1,2,3)",
+    "(1,2,3)"
+   ],
+   "horizon": 3,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "Osin-layer extrapolation best candidate; hash=6fa2d8884d78ac531a5407fdb048c047e36c45c4; parent=ab556bc5c08b; target_flags={\"stage1_exponential_word_growth\": true, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true, \"target_distance\": 0.4714588537358363, \"osin_search_score\": -0.02118532251157912}; four_axis_features={\"k1_v2\": 2, \"comp_rate\": 1.5, \"alpha_class\": 0.42857142857142855, \"alpha_trend\": -0.5, \"class_rate\": 1.6479184330021646}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 3,
+    "ball_R": 8,
+    "ball": 5785,
+    "types": 13,
+    "max_fiber": 3844,
+    "mean_fiber": 482.0,
+    "beta": 1.0828779549534722,
+    "gamma_max": 1.031783596261273,
+    "gamma_mean": 0.772243014256325,
+    "margin": 0.05109435869219925,
+    "h_type": 0.3206186696826921,
+    "ball_last_ratio": 1.6657068816585086,
+    "ball_capped": false,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_osin_extrapolation": true,
+    "target_flags": {
+     "stage1_exponential_word_growth": true,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true,
+     "target_distance": 0.4714588537358363,
+     "osin_search_score": -0.02118532251157912
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "OSIN_21",
+   "name": "osin_21_d8615ca8",
+   "family": "osin_extrapolation_d33f2aa8cd6e",
+   "kind": "mealy",
+   "degree": 4,
+   "states": 2,
+   "alphabet": 4,
+   "transitions": [
+    [
+     1,
+     2,
+     1,
+     1
+    ],
+    [
+     2,
+     1,
+     2,
+     2
+    ]
+   ],
+   "outputs": [
+    "(1,3,2)",
+    "()"
+   ],
+   "horizon": 3,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "Osin-layer extrapolation best candidate; hash=d8615ca8ccc557ca4c4fc75341a4a4cf5eb4a96d; parent=d33f2aa8cd6e; target_flags={\"stage1_exponential_word_growth\": true, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true, \"target_distance\": 1.5017097585956332, \"osin_search_score\": 1.0840425515242935}; four_axis_features={\"k1_v2\": 2, \"comp_rate\": 1.584962500721156, \"alpha_class\": 0.37777525717850496, \"alpha_trend\": -0.5530886602857734, \"class_rate\": 1.6601141595642441}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 3,
+    "ball_R": 8,
+    "ball": 8875,
+    "types": 19,
+    "max_fiber": 4024,
+    "mean_fiber": 493.0,
+    "beta": 1.1363742017929521,
+    "gamma_max": 1.0375039639724468,
+    "gamma_mean": 0.7750636467553362,
+    "margin": 0.0988702378205053,
+    "h_type": 0.36805487239580503,
+    "ball_last_ratio": 2.372360331462176,
+    "ball_capped": false,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_osin_extrapolation": true,
+    "target_flags": {
+     "stage1_exponential_word_growth": true,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true,
+     "target_distance": 1.5017097585956332,
+     "osin_search_score": 1.0840425515242935
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "OSIN_22",
+   "name": "osin_22_8589e105",
+   "family": "osin_extrapolation_d33f2aa8cd6e",
+   "kind": "mealy",
+   "degree": 4,
+   "states": 2,
+   "alphabet": 4,
+   "transitions": [
+    [
+     1,
+     2,
+     2,
+     1
+    ],
+    [
+     2,
+     2,
+     1,
+     2
+    ]
+   ],
+   "outputs": [
+    "(1,3,2)",
+    "()"
+   ],
+   "horizon": 3,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "Osin-layer extrapolation best candidate; hash=8589e10532885c2f04fdf827ca622f8b67750325; parent=d33f2aa8cd6e; target_flags={\"stage1_exponential_word_growth\": true, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true, \"target_distance\": 1.4963298882497755, \"osin_search_score\": 1.078237964354522}; four_axis_features={\"k1_v2\": 2, \"comp_rate\": 1.584962500721156, \"alpha_class\": 0.39783229233051726, \"alpha_trend\": -0.5352601845950957, \"class_rate\": 1.74825378073324}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 3,
+    "ball_R": 8,
+    "ball": 5849,
+    "types": 19,
+    "max_fiber": 2658,
+    "mean_fiber": 324.8888888888889,
+    "beta": 1.0842532481803782,
+    "gamma_max": 0.9856661549091489,
+    "gamma_mean": 0.7229354054416812,
+    "margin": 0.09858709327122928,
+    "h_type": 0.36805487239580503,
+    "ball_last_ratio": 2.1898165481093224,
+    "ball_capped": false,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_osin_extrapolation": true,
+    "target_flags": {
+     "stage1_exponential_word_growth": true,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true,
+     "target_distance": 1.4963298882497755,
+     "osin_search_score": 1.078237964354522
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "OSIN_23",
+   "name": "osin_23_6bf92297",
+   "family": "osin_extrapolation_ab556bc5c08b",
+   "kind": "mealy",
+   "degree": 4,
+   "states": 3,
+   "alphabet": 4,
+   "transitions": [
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     2,
+     1,
+     3,
+     3
+    ],
+    [
+     2,
+     2,
+     2,
+     3
+    ]
+   ],
+   "outputs": [
+    "()",
+    "(1,2,3)",
+    "(1,2,3)"
+   ],
+   "horizon": 3,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "Osin-layer extrapolation best candidate; hash=6bf9229765f43b2d612e9bf0409919e47adaf736; parent=ab556bc5c08b; target_flags={\"stage1_exponential_word_growth\": true, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true, \"target_distance\": 1.646385037814799, \"osin_search_score\": 1.2473778317388615}; four_axis_features={\"k1_v2\": 2, \"comp_rate\": 1.660964047443681, \"alpha_class\": 0.40771500432728724, \"alpha_trend\": -0.5330564961054414, \"class_rate\": 2.0156432131274817}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 3,
+    "ball_R": 8,
+    "ball": 7229,
+    "types": 24,
+    "max_fiber": 3234,
+    "mean_fiber": 314.2608695652174,
+    "beta": 1.110731999125037,
+    "gamma_max": 1.0101843800171315,
+    "gamma_mean": 0.7187779294728712,
+    "margin": 0.10054761910790555,
+    "h_type": 0.3972567287934932,
+    "ball_last_ratio": 2.4596801633208574,
+    "ball_capped": false,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_osin_extrapolation": true,
+    "target_flags": {
+     "stage1_exponential_word_growth": true,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true,
+     "target_distance": 1.646385037814799,
+     "osin_search_score": 1.2473778317388615
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "OSIN_24",
+   "name": "osin_24_baad01f2",
+   "family": "osin_extrapolation_2d2f2bbe3970",
+   "kind": "mealy",
+   "degree": 4,
+   "states": 3,
+   "alphabet": 4,
+   "transitions": [
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     2,
+     2,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     3
+    ]
+   ],
+   "outputs": [
+    "(1,2)",
+    "(2,3)",
+    "(1,2)"
+   ],
+   "horizon": 3,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "Osin-layer extrapolation best candidate; hash=baad01f25a088264afdec6bbeab93f6ea05efa43; parent=2d2f2bbe3970; target_flags={\"stage1_exponential_word_growth\": true, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true, \"target_distance\": 1.5735543071327098, \"osin_search_score\": 1.1575859123870436}; four_axis_features={\"k1_v2\": 2, \"comp_rate\": 1.084962500721156, \"alpha_class\": 0.3828776941780535, \"alpha_trend\": -0.18675699329435969, \"class_rate\": 1.4722194895832201}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 3,
+    "ball_R": 8,
+    "ball": 766,
+    "types": 12,
+    "max_fiber": 328,
+    "mean_fiber": 69.54545454545455,
+    "beta": 0.8301477712175739,
+    "gamma_max": 0.724126701048018,
+    "gamma_mean": 0.5302475701285206,
+    "margin": 0.10602107016955586,
+    "h_type": 0.31061333122350004,
+    "ball_last_ratio": 2.005235602094241,
+    "ball_capped": false,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_osin_extrapolation": true,
+    "target_flags": {
+     "stage1_exponential_word_growth": true,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true,
+     "target_distance": 1.5735543071327098,
+     "osin_search_score": 1.1575859123870436
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "OSIN_25",
+   "name": "osin_25_3d11f4ec",
+   "family": "osin_extrapolation_6167532b1c66",
+   "kind": "mealy",
+   "degree": 3,
+   "states": 3,
+   "alphabet": 3,
+   "transitions": [
+    [
+     3,
+     3,
+     3
+    ],
+    [
+     2,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1
+    ]
+   ],
+   "outputs": [
+    "(1,2)",
+    "(1,2)",
+    "(1,3)"
+   ],
+   "horizon": 3,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "Osin-layer extrapolation best candidate; hash=3d11f4ec64c59c5fe5ae6a885983fc386773907d; parent=6167532b1c66; target_flags={\"stage1_exponential_word_growth\": true, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true, \"target_distance\": 1.6895132069991146, \"osin_search_score\": 1.2908311862263306}; four_axis_features={\"k1_v2\": 3, \"comp_rate\": 0.6609640474436811, \"alpha_class\": 0.44490583982426424, \"alpha_trend\": -0.10898978945520177, \"class_rate\": 0.7331685343967135}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 4,
+    "ball_R": 8,
+    "ball": 6884,
+    "types": 15,
+    "max_fiber": 2820,
+    "mean_fiber": 491.64285714285717,
+    "beta": 1.1046193946664287,
+    "gamma_max": 0.9930615204915199,
+    "gamma_mean": 0.7747190690978882,
+    "margin": 0.11155787417490881,
+    "h_type": 0.33850627513777626,
+    "ball_last_ratio": 2.3575342465753426,
+    "ball_capped": false,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_osin_extrapolation": true,
+    "target_flags": {
+     "stage1_exponential_word_growth": true,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true,
+     "target_distance": 1.6895132069991146,
+     "osin_search_score": 1.2908311862263306
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "OSIN_26",
+   "name": "osin_26_9ee6ca8b",
+   "family": "osin_extrapolation_ab556bc5c08b",
+   "kind": "mealy",
+   "degree": 4,
+   "states": 3,
+   "alphabet": 4,
+   "transitions": [
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     2,
+     1,
+     2,
+     3
+    ],
+    [
+     1,
+     3,
+     3,
+     3
+    ]
+   ],
+   "outputs": [
+    "()",
+    "(1,2,3)",
+    "(1,2,3)"
+   ],
+   "horizon": 3,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "Osin-layer extrapolation best candidate; hash=9ee6ca8bcf5d364d30b3b0cf0cef1051505ca72f; parent=ab556bc5c08b; target_flags={\"stage1_exponential_word_growth\": true, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true, \"target_distance\": 0.47340205436037736, \"osin_search_score\": -0.019096368490757742}; four_axis_features={\"k1_v2\": 2, \"comp_rate\": 1.5, \"alpha_class\": 0.42857142857142855, \"alpha_trend\": -0.5, \"class_rate\": 1.6479184330021646}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 3,
+    "ball_R": 8,
+    "ball": 5913,
+    "types": 13,
+    "max_fiber": 3926,
+    "mean_fiber": 492.6666666666667,
+    "beta": 1.0856135744776036,
+    "gamma_max": 1.0344220468545509,
+    "gamma_mean": 0.7749791016050047,
+    "margin": 0.05119152762305279,
+    "h_type": 0.3206186696826921,
+    "ball_last_ratio": 1.7134164010431758,
+    "ball_capped": false,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_osin_extrapolation": true,
+    "target_flags": {
+     "stage1_exponential_word_growth": true,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true,
+     "target_distance": 0.47340205436037736,
+     "osin_search_score": -0.019096368490757742
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "OSIN_27",
+   "name": "osin_27_39d7fa69",
+   "family": "osin_extrapolation_d33f2aa8cd6e",
+   "kind": "mealy",
+   "degree": 3,
+   "states": 2,
+   "alphabet": 3,
+   "transitions": [
+    [
+     1,
+     2,
+     2
+    ],
+    [
+     2,
+     1,
+     1
+    ]
+   ],
+   "outputs": [
+    "(1,3,2)",
+    "()"
+   ],
+   "horizon": 3,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "Osin-layer extrapolation best candidate; hash=39d7fa695344782b94f046c58e8f952a02fd94f6; parent=d33f2aa8cd6e; target_flags={\"stage1_exponential_word_growth\": true, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true, \"target_distance\": 1.9391130076684269, \"osin_search_score\": 1.5644761632530026}; four_axis_features={\"k1_v2\": 2, \"comp_rate\": 1.584962500721156, \"alpha_class\": 0.37777525717850496, \"alpha_trend\": -0.5530886602857734, \"class_rate\": 1.6601141595642441}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 4,
+    "ball_R": 8,
+    "ball": 13121,
+    "types": 36,
+    "max_fiber": 5852,
+    "mean_fiber": 374.85714285714283,
+    "beta": 1.1852461598882145,
+    "gamma_max": 1.084317345267502,
+    "gamma_mean": 0.7408181251260832,
+    "margin": 0.10092881462071257,
+    "h_type": 0.44793986730701374,
+    "ball_last_ratio": 3.000457351932312,
+    "ball_capped": false,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_osin_extrapolation": true,
+    "target_flags": {
+     "stage1_exponential_word_growth": true,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true,
+     "target_distance": 1.9391130076684269,
+     "osin_search_score": 1.5644761632530026
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "OSIN_28",
+   "name": "osin_28_a87590ae",
+   "family": "osin_extrapolation_e2fb74100347",
+   "kind": "mealy",
+   "degree": 3,
+   "states": 4,
+   "alphabet": 3,
+   "transitions": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     2,
+     3,
+     2
+    ],
+    [
+     4,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1
+    ]
+   ],
+   "outputs": [
+    "()",
+    "(1,3,2)",
+    "(1,2,3)",
+    "()"
+   ],
+   "horizon": 3,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "Osin-layer extrapolation best candidate; hash=a87590ae5c827a049d71090205725e936ae2a06c; parent=e2fb74100347; target_flags={\"stage1_exponential_word_growth\": true, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true, \"target_distance\": 1.501017165993185, \"osin_search_score\": 1.0791331109334295}; four_axis_features={\"k1_v2\": 2, \"comp_rate\": 1.584962500721156, \"alpha_class\": 0.39783229233051726, \"alpha_trend\": -0.5352601845950957, \"class_rate\": 1.74825378073324}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 3,
+    "ball_R": 8,
+    "ball": 4055,
+    "types": 15,
+    "max_fiber": 1792,
+    "mean_fiber": 289.57142857142856,
+    "beta": 1.038463245818689,
+    "gamma_max": 0.9363859491918595,
+    "gamma_mean": 0.7085502496745858,
+    "margin": 0.10207729662682963,
+    "h_type": 0.33850627513777626,
+    "ball_last_ratio": 2.2948500282965476,
+    "ball_capped": false,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_osin_extrapolation": true,
+    "target_flags": {
+     "stage1_exponential_word_growth": true,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true,
+     "target_distance": 1.501017165993185,
+     "osin_search_score": 1.0791331109334295
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "OSIN_29",
+   "name": "osin_29_a9083f73",
+   "family": "osin_extrapolation_ab556bc5c08b",
+   "kind": "mealy",
+   "degree": 3,
+   "states": 3,
+   "alphabet": 3,
+   "transitions": [
+    [
+     1,
+     1,
+     1
+    ],
+    [
+     2,
+     1,
+     3
+    ],
+    [
+     1,
+     3,
+     2
+    ]
+   ],
+   "outputs": [
+    "()",
+    "()",
+    "(1,2,3)"
+   ],
+   "horizon": 3,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "Osin-layer extrapolation best candidate; hash=a9083f73a1967e75589643a24f6f39a10f2dd4d9; parent=ab556bc5c08b; target_flags={\"stage1_exponential_word_growth\": true, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true, \"target_distance\": 1.898034915447682, \"osin_search_score\": 1.5213868513462314}; four_axis_features={\"k1_v2\": 2, \"comp_rate\": 1.660964047443681, \"alpha_class\": 0.40771500432728724, \"alpha_trend\": -0.5330564961054414, \"class_rate\": 2.0156432131274817}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 4,
+    "ball_R": 8,
+    "ball": 9505,
+    "types": 35,
+    "max_fiber": 4280,
+    "mean_fiber": 279.52941176470586,
+    "beta": 1.1449466568653162,
+    "gamma_max": 1.0452135360719803,
+    "gamma_mean": 0.704138439623283,
+    "margin": 0.09973312079333585,
+    "h_type": 0.4444185076861767,
+    "ball_last_ratio": 2.82131196200653,
+    "ball_capped": false,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_osin_extrapolation": true,
+    "target_flags": {
+     "stage1_exponential_word_growth": true,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true,
+     "target_distance": 1.898034915447682,
+     "osin_search_score": 1.5213868513462314
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "OSIN_30",
+   "name": "osin_30_ce353c90",
+   "family": "osin_extrapolation_2d2f2bbe3970",
+   "kind": "mealy",
+   "degree": 4,
+   "states": 4,
+   "alphabet": 4,
+   "transitions": [
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     2,
+     2,
+     1,
+     2
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ]
+   ],
+   "outputs": [
+    "(1,2)",
+    "(2,3)",
+    "(1,2)",
+    "(1,2)"
+   ],
+   "horizon": 3,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "Osin-layer extrapolation best candidate; hash=ce353c904878cd342303d2c101874ab6fb3155a1; parent=2d2f2bbe3970; target_flags={\"stage1_exponential_word_growth\": true, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true, \"target_distance\": 1.5735543071327098, \"osin_search_score\": 1.1575859123870436}; four_axis_features={\"k1_v2\": 2, \"comp_rate\": 1.084962500721156, \"alpha_class\": 0.3828776941780535, \"alpha_trend\": -0.18675699329435969, \"class_rate\": 1.4722194895832201}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 3,
+    "ball_R": 8,
+    "ball": 766,
+    "types": 12,
+    "max_fiber": 328,
+    "mean_fiber": 69.54545454545455,
+    "beta": 0.8301477712175739,
+    "gamma_max": 0.724126701048018,
+    "gamma_mean": 0.5302475701285206,
+    "margin": 0.10602107016955586,
+    "h_type": 0.31061333122350004,
+    "ball_last_ratio": 2.005235602094241,
+    "ball_capped": false,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_osin_extrapolation": true,
+    "target_flags": {
+     "stage1_exponential_word_growth": true,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true,
+     "target_distance": 1.5735543071327098,
+     "osin_search_score": 1.1575859123870436
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "OSIN_31",
+   "name": "osin_31_6a40ee2d",
+   "family": "osin_extrapolation_80d40de58326",
+   "kind": "mealy",
+   "degree": 3,
+   "states": 3,
+   "alphabet": 3,
+   "transitions": [
+    [
+     3,
+     3,
+     3
+    ],
+    [
+     2,
+     2,
+     1
+    ],
+    [
+     1,
+     1,
+     1
+    ]
+   ],
+   "outputs": [
+    "(1,3)",
+    "(1,3)",
+    "(2,3)"
+   ],
+   "horizon": 3,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "Osin-layer extrapolation best candidate; hash=6a40ee2d8db4f53cc7a281369cf6c321776bb7a3; parent=80d40de58326; target_flags={\"stage1_exponential_word_growth\": true, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true, \"target_distance\": 1.693544073690636, \"osin_search_score\": 1.2956616276903128}; four_axis_features={\"k1_v2\": 3, \"comp_rate\": 0.6609640474436811, \"alpha_class\": 0.44490583982426424, \"alpha_trend\": -0.10898978945520177, \"class_rate\": 0.7331685343967135}; stage4_exact={\"status\": null, \"level\": null, \"order\": null, \"final\": null}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 4,
+    "ball_R": 8,
+    "ball": 6884,
+    "types": 14,
+    "max_fiber": 2808,
+    "mean_fiber": 529.4615384615385,
+    "beta": 1.1046193946664287,
+    "gamma_max": 0.9925284706432127,
+    "gamma_mean": 0.7839825656171034,
+    "margin": 0.11209092402321597,
+    "h_type": 0.3298821662019073,
+    "ball_last_ratio": 2.3575342465753426,
+    "ball_capped": false,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_osin_extrapolation": true,
+    "target_flags": {
+     "stage1_exponential_word_growth": true,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true,
+     "target_distance": 1.693544073690636,
+     "osin_search_score": 1.2956616276903128
+    },
+    "stage4_exact": null,
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "OSIN_32",
+   "name": "osin_32_064e5225",
+   "family": "osin_extrapolation_ab556bc5c08b",
+   "kind": "mealy",
+   "degree": 4,
+   "states": 4,
+   "alphabet": 4,
+   "transitions": [
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     2,
+     1,
+     3,
+     3
+    ],
+    [
+     1,
+     2,
+     2,
+     3
+    ],
+    [
+     4,
+     4,
+     4,
+     4
+    ]
+   ],
+   "outputs": [
+    "()",
+    "(1,2,3)",
+    "(1,2,3)",
+    "()"
+   ],
+   "horizon": 3,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "Osin-layer extrapolation best candidate; hash=064e5225bebed564088c2da3d90122b92863dc26; parent=ab556bc5c08b; target_flags={\"stage1_exponential_word_growth\": true, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true, \"target_distance\": 0.4602248840022956, \"osin_search_score\": -0.033870027411478765}; four_axis_features={\"k1_v2\": 2, \"comp_rate\": 1.5, \"alpha_class\": 0.42857142857142855, \"alpha_trend\": -0.5, \"class_rate\": 1.6479184330021646}; stage4_exact={\"status\": \"OK\", \"level\": 2, \"order\": 27, \"final\": {\"R\": 4, \"ball\": 27, \"exact_classes\": 11, \"h_exact\": 0.5994738181995927}}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 3,
+    "ball_R": 8,
+    "ball": 5833,
+    "types": 14,
+    "max_fiber": 3906,
+    "mean_fiber": 448.61538461538464,
+    "beta": 1.0839108408442046,
+    "gamma_max": 1.033783638929578,
+    "gamma_mean": 0.7632707395283697,
+    "margin": 0.05012720191462661,
+    "h_type": 0.3298821662019073,
+    "ball_last_ratio": 1.6951467596628886,
+    "ball_capped": false,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_osin_extrapolation": true,
+    "target_flags": {
+     "stage1_exponential_word_growth": true,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true,
+     "target_distance": 0.4602248840022956,
+     "osin_search_score": -0.033870027411478765
+    },
+    "stage4_exact": {
+     "status": "OK",
+     "level": 2,
+     "order": 27,
+     "classes_total": 11,
+     "ball_cap": 12000,
+     "rows": [
+      {
+       "R": 1,
+       "ball": 5,
+       "exact_classes": 5,
+       "h_exact": 1.6094379124341003
+      },
+      {
+       "R": 2,
+       "ball": 17,
+       "exact_classes": 9,
+       "h_exact": 1.0986122886681098
+      },
+      {
+       "R": 3,
+       "ball": 27,
+       "exact_classes": 11,
+       "h_exact": 0.7992984242661235
+      },
+      {
+       "R": 4,
+       "ball": 27,
+       "exact_classes": 11,
+       "h_exact": 0.5994738181995927
+      }
+     ],
+     "final": {
+      "R": 4,
+      "ball": 27,
+      "exact_classes": 11,
+      "h_exact": 0.5994738181995927
+     },
+     "stage4_exact_class_poor": false,
+     "stage4_reject_class_rich": true
+    },
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "OSIN_33",
+   "name": "osin_33_b2f5e3bf",
+   "family": "osin_extrapolation_ab556bc5c08b",
+   "kind": "mealy",
+   "degree": 4,
+   "states": 5,
+   "alphabet": 4,
+   "transitions": [
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     2,
+     1,
+     3,
+     3
+    ],
+    [
+     5,
+     2,
+     2,
+     3
+    ],
+    [
+     4,
+     4,
+     4,
+     4
+    ],
+    [
+     4,
+     4,
+     4,
+     4
+    ]
+   ],
+   "outputs": [
+    "()",
+    "(1,2,3)",
+    "(1,2,3)",
+    "()",
+    "()"
+   ],
+   "horizon": 3,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "Osin-layer extrapolation best candidate; hash=b2f5e3bf72edb771bc2cdad7697a9a6c08b0b392; parent=ab556bc5c08b; target_flags={\"stage1_exponential_word_growth\": true, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true, \"target_distance\": 0.4602248840022956, \"osin_search_score\": -0.033870027411478765}; four_axis_features={\"k1_v2\": 2, \"comp_rate\": 1.5, \"alpha_class\": 0.42857142857142855, \"alpha_trend\": -0.5, \"class_rate\": 1.6479184330021646}; stage4_exact={\"status\": \"OK\", \"level\": 2, \"order\": 27, \"final\": {\"R\": 4, \"ball\": 27, \"exact_classes\": 11, \"h_exact\": 0.5994738181995927}}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 3,
+    "ball_R": 8,
+    "ball": 5833,
+    "types": 14,
+    "max_fiber": 3906,
+    "mean_fiber": 448.61538461538464,
+    "beta": 1.0839108408442046,
+    "gamma_max": 1.033783638929578,
+    "gamma_mean": 0.7632707395283697,
+    "margin": 0.05012720191462661,
+    "h_type": 0.3298821662019073,
+    "ball_last_ratio": 1.6951467596628886,
+    "ball_capped": false,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_osin_extrapolation": true,
+    "target_flags": {
+     "stage1_exponential_word_growth": true,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true,
+     "target_distance": 0.4602248840022956,
+     "osin_search_score": -0.033870027411478765
+    },
+    "stage4_exact": {
+     "status": "OK",
+     "level": 2,
+     "order": 27,
+     "classes_total": 11,
+     "ball_cap": 12000,
+     "rows": [
+      {
+       "R": 1,
+       "ball": 5,
+       "exact_classes": 5,
+       "h_exact": 1.6094379124341003
+      },
+      {
+       "R": 2,
+       "ball": 17,
+       "exact_classes": 9,
+       "h_exact": 1.0986122886681098
+      },
+      {
+       "R": 3,
+       "ball": 27,
+       "exact_classes": 11,
+       "h_exact": 0.7992984242661235
+      },
+      {
+       "R": 4,
+       "ball": 27,
+       "exact_classes": 11,
+       "h_exact": 0.5994738181995927
+      }
+     ],
+     "final": {
+      "R": 4,
+      "ball": 27,
+      "exact_classes": 11,
+      "h_exact": 0.5994738181995927
+     },
+     "stage4_exact_class_poor": false,
+     "stage4_reject_class_rich": true
+    },
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "OSIN_34",
+   "name": "osin_34_e6ff0df7",
+   "family": "osin_extrapolation_ab556bc5c08b",
+   "kind": "mealy",
+   "degree": 4,
+   "states": 6,
+   "alphabet": 4,
+   "transitions": [
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     2,
+     1,
+     3,
+     3
+    ],
+    [
+     5,
+     2,
+     2,
+     3
+    ],
+    [
+     4,
+     4,
+     4,
+     4
+    ],
+    [
+     4,
+     4,
+     4,
+     4
+    ],
+    [
+     5,
+     2,
+     2,
+     3
+    ]
+   ],
+   "outputs": [
+    "()",
+    "(1,2,3)",
+    "(1,2,3)",
+    "()",
+    "()",
+    "(1,2,3)"
+   ],
+   "horizon": 3,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "Osin-layer extrapolation best candidate; hash=e6ff0df7fb263e092f1b494bf7711eaecb3bb62f; parent=ab556bc5c08b; target_flags={\"stage1_exponential_word_growth\": true, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true, \"target_distance\": 0.4602248840022956, \"osin_search_score\": -0.033870027411478765}; four_axis_features={\"k1_v2\": 2, \"comp_rate\": 1.5, \"alpha_class\": 0.42857142857142855, \"alpha_trend\": -0.5, \"class_rate\": 1.6479184330021646}; stage4_exact={\"status\": \"OK\", \"level\": 2, \"order\": 27, \"final\": {\"R\": 4, \"ball\": 27, \"exact_classes\": 11, \"h_exact\": 0.5994738181995927}}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 3,
+    "ball_R": 8,
+    "ball": 5833,
+    "types": 14,
+    "max_fiber": 3906,
+    "mean_fiber": 448.61538461538464,
+    "beta": 1.0839108408442046,
+    "gamma_max": 1.033783638929578,
+    "gamma_mean": 0.7632707395283697,
+    "margin": 0.05012720191462661,
+    "h_type": 0.3298821662019073,
+    "ball_last_ratio": 1.6951467596628886,
+    "ball_capped": false,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_osin_extrapolation": true,
+    "target_flags": {
+     "stage1_exponential_word_growth": true,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true,
+     "target_distance": 0.4602248840022956,
+     "osin_search_score": -0.033870027411478765
+    },
+    "stage4_exact": {
+     "status": "OK",
+     "level": 2,
+     "order": 27,
+     "classes_total": 11,
+     "ball_cap": 12000,
+     "rows": [
+      {
+       "R": 1,
+       "ball": 5,
+       "exact_classes": 5,
+       "h_exact": 1.6094379124341003
+      },
+      {
+       "R": 2,
+       "ball": 17,
+       "exact_classes": 9,
+       "h_exact": 1.0986122886681098
+      },
+      {
+       "R": 3,
+       "ball": 27,
+       "exact_classes": 11,
+       "h_exact": 0.7992984242661235
+      },
+      {
+       "R": 4,
+       "ball": 27,
+       "exact_classes": 11,
+       "h_exact": 0.5994738181995927
+      }
+     ],
+     "final": {
+      "R": 4,
+      "ball": 27,
+      "exact_classes": 11,
+      "h_exact": 0.5994738181995927
+     },
+     "stage4_exact_class_poor": false,
+     "stage4_reject_class_rich": true
+    },
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "OSIN_35",
+   "name": "osin_35_ede95462",
+   "family": "osin_extrapolation_ab556bc5c08b",
+   "kind": "mealy",
+   "degree": 4,
+   "states": 4,
+   "alphabet": 4,
+   "transitions": [
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     2,
+     1,
+     3,
+     3
+    ],
+    [
+     1,
+     2,
+     2,
+     3
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ]
+   ],
+   "outputs": [
+    "()",
+    "(1,2,3)",
+    "(1,2,3)",
+    "()"
+   ],
+   "horizon": 3,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "Osin-layer extrapolation best candidate; hash=ede9546259924b73853e4d03cd078a2454f6c914; parent=ab556bc5c08b; target_flags={\"stage1_exponential_word_growth\": true, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true, \"target_distance\": 0.4602248840022956, \"osin_search_score\": -0.033870027411478765}; four_axis_features={\"k1_v2\": 2, \"comp_rate\": 1.5, \"alpha_class\": 0.42857142857142855, \"alpha_trend\": -0.5, \"class_rate\": 1.6479184330021646}; stage4_exact={\"status\": \"OK\", \"level\": 2, \"order\": 27, \"final\": {\"R\": 4, \"ball\": 27, \"exact_classes\": 11, \"h_exact\": 0.5994738181995927}}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 3,
+    "ball_R": 8,
+    "ball": 5833,
+    "types": 14,
+    "max_fiber": 3906,
+    "mean_fiber": 448.61538461538464,
+    "beta": 1.0839108408442046,
+    "gamma_max": 1.033783638929578,
+    "gamma_mean": 0.7632707395283697,
+    "margin": 0.05012720191462661,
+    "h_type": 0.3298821662019073,
+    "ball_last_ratio": 1.6951467596628886,
+    "ball_capped": false,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_osin_extrapolation": true,
+    "target_flags": {
+     "stage1_exponential_word_growth": true,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true,
+     "target_distance": 0.4602248840022956,
+     "osin_search_score": -0.033870027411478765
+    },
+    "stage4_exact": {
+     "status": "OK",
+     "level": 2,
+     "order": 27,
+     "classes_total": 11,
+     "ball_cap": 12000,
+     "rows": [
+      {
+       "R": 1,
+       "ball": 5,
+       "exact_classes": 5,
+       "h_exact": 1.6094379124341003
+      },
+      {
+       "R": 2,
+       "ball": 17,
+       "exact_classes": 9,
+       "h_exact": 1.0986122886681098
+      },
+      {
+       "R": 3,
+       "ball": 27,
+       "exact_classes": 11,
+       "h_exact": 0.7992984242661235
+      },
+      {
+       "R": 4,
+       "ball": 27,
+       "exact_classes": 11,
+       "h_exact": 0.5994738181995927
+      }
+     ],
+     "final": {
+      "R": 4,
+      "ball": 27,
+      "exact_classes": 11,
+      "h_exact": 0.5994738181995927
+     },
+     "stage4_exact_class_poor": false,
+     "stage4_reject_class_rich": true
+    },
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "OSIN_36",
+   "name": "osin_36_ebe3c6e4",
+   "family": "osin_extrapolation_ab556bc5c08b",
+   "kind": "mealy",
+   "degree": 4,
+   "states": 5,
+   "alphabet": 4,
+   "transitions": [
+    [
+     1,
+     1,
+     1,
+     4
+    ],
+    [
+     2,
+     1,
+     3,
+     3
+    ],
+    [
+     5,
+     2,
+     2,
+     3
+    ],
+    [
+     4,
+     4,
+     4,
+     1
+    ],
+    [
+     4,
+     4,
+     4,
+     4
+    ]
+   ],
+   "outputs": [
+    "()",
+    "(1,2,3)",
+    "(1,2,3)",
+    "()",
+    "()"
+   ],
+   "horizon": 3,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "Osin-layer extrapolation best candidate; hash=ebe3c6e4bc8789ac23a2671cf60451c5cb35cb20; parent=ab556bc5c08b; target_flags={\"stage1_exponential_word_growth\": true, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true, \"target_distance\": 0.4602248840022956, \"osin_search_score\": -0.033870027411478765}; four_axis_features={\"k1_v2\": 2, \"comp_rate\": 1.5, \"alpha_class\": 0.42857142857142855, \"alpha_trend\": -0.5, \"class_rate\": 1.6479184330021646}; stage4_exact={\"status\": \"OK\", \"level\": 2, \"order\": 27, \"final\": {\"R\": 4, \"ball\": 27, \"exact_classes\": 11, \"h_exact\": 0.5994738181995927}}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 3,
+    "ball_R": 8,
+    "ball": 5833,
+    "types": 14,
+    "max_fiber": 3906,
+    "mean_fiber": 448.61538461538464,
+    "beta": 1.0839108408442046,
+    "gamma_max": 1.033783638929578,
+    "gamma_mean": 0.7632707395283697,
+    "margin": 0.05012720191462661,
+    "h_type": 0.3298821662019073,
+    "ball_last_ratio": 1.6951467596628886,
+    "ball_capped": false,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_osin_extrapolation": true,
+    "target_flags": {
+     "stage1_exponential_word_growth": true,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true,
+     "target_distance": 0.4602248840022956,
+     "osin_search_score": -0.033870027411478765
+    },
+    "stage4_exact": {
+     "status": "OK",
+     "level": 2,
+     "order": 27,
+     "classes_total": 11,
+     "ball_cap": 12000,
+     "rows": [
+      {
+       "R": 1,
+       "ball": 5,
+       "exact_classes": 5,
+       "h_exact": 1.6094379124341003
+      },
+      {
+       "R": 2,
+       "ball": 17,
+       "exact_classes": 9,
+       "h_exact": 1.0986122886681098
+      },
+      {
+       "R": 3,
+       "ball": 27,
+       "exact_classes": 11,
+       "h_exact": 0.7992984242661235
+      },
+      {
+       "R": 4,
+       "ball": 27,
+       "exact_classes": 11,
+       "h_exact": 0.5994738181995927
+      }
+     ],
+     "final": {
+      "R": 4,
+      "ball": 27,
+      "exact_classes": 11,
+      "h_exact": 0.5994738181995927
+     },
+     "stage4_exact_class_poor": false,
+     "stage4_reject_class_rich": true
+    },
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "OSIN_37",
+   "name": "osin_37_2bb63c8e",
+   "family": "osin_extrapolation_ab556bc5c08b",
+   "kind": "mealy",
+   "degree": 4,
+   "states": 5,
+   "alphabet": 4,
+   "transitions": [
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     2,
+     1,
+     3,
+     3
+    ],
+    [
+     1,
+     2,
+     2,
+     3
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     1,
+     1
+    ]
+   ],
+   "outputs": [
+    "()",
+    "(1,2,3)",
+    "(1,2,3)",
+    "()",
+    "()"
+   ],
+   "horizon": 3,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "Osin-layer extrapolation best candidate; hash=2bb63c8eaf142d23e74b2d22db7cca96048c20ad; parent=ab556bc5c08b; target_flags={\"stage1_exponential_word_growth\": true, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true, \"target_distance\": 0.4602248840022956, \"osin_search_score\": -0.033870027411478765}; four_axis_features={\"k1_v2\": 2, \"comp_rate\": 1.5, \"alpha_class\": 0.42857142857142855, \"alpha_trend\": -0.5, \"class_rate\": 1.6479184330021646}; stage4_exact={\"status\": \"OK\", \"level\": 2, \"order\": 27, \"final\": {\"R\": 4, \"ball\": 27, \"exact_classes\": 11, \"h_exact\": 0.5994738181995927}}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 3,
+    "ball_R": 8,
+    "ball": 5833,
+    "types": 14,
+    "max_fiber": 3906,
+    "mean_fiber": 448.61538461538464,
+    "beta": 1.0839108408442046,
+    "gamma_max": 1.033783638929578,
+    "gamma_mean": 0.7632707395283697,
+    "margin": 0.05012720191462661,
+    "h_type": 0.3298821662019073,
+    "ball_last_ratio": 1.6951467596628886,
+    "ball_capped": false,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_osin_extrapolation": true,
+    "target_flags": {
+     "stage1_exponential_word_growth": true,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true,
+     "target_distance": 0.4602248840022956,
+     "osin_search_score": -0.033870027411478765
+    },
+    "stage4_exact": {
+     "status": "OK",
+     "level": 2,
+     "order": 27,
+     "classes_total": 11,
+     "ball_cap": 12000,
+     "rows": [
+      {
+       "R": 1,
+       "ball": 5,
+       "exact_classes": 5,
+       "h_exact": 1.6094379124341003
+      },
+      {
+       "R": 2,
+       "ball": 17,
+       "exact_classes": 9,
+       "h_exact": 1.0986122886681098
+      },
+      {
+       "R": 3,
+       "ball": 27,
+       "exact_classes": 11,
+       "h_exact": 0.7992984242661235
+      },
+      {
+       "R": 4,
+       "ball": 27,
+       "exact_classes": 11,
+       "h_exact": 0.5994738181995927
+      }
+     ],
+     "final": {
+      "R": 4,
+      "ball": 27,
+      "exact_classes": 11,
+      "h_exact": 0.5994738181995927
+     },
+     "stage4_exact_class_poor": false,
+     "stage4_reject_class_rich": true
+    },
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "OSIN_38",
+   "name": "osin_38_eda6dedd",
+   "family": "osin_extrapolation_ab556bc5c08b",
+   "kind": "mealy",
+   "degree": 4,
+   "states": 4,
+   "alphabet": 4,
+   "transitions": [
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     2,
+     1,
+     3,
+     3
+    ],
+    [
+     1,
+     2,
+     2,
+     3
+    ],
+    [
+     1,
+     4,
+     4,
+     4
+    ]
+   ],
+   "outputs": [
+    "()",
+    "(1,2,3)",
+    "(1,2,3)",
+    "()"
+   ],
+   "horizon": 3,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "Osin-layer extrapolation best candidate; hash=eda6dedddeb07d6133da8438b12a8a28201987e3; parent=ab556bc5c08b; target_flags={\"stage1_exponential_word_growth\": true, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true, \"target_distance\": 0.4602248840022956, \"osin_search_score\": -0.033870027411478765}; four_axis_features={\"k1_v2\": 2, \"comp_rate\": 1.5, \"alpha_class\": 0.42857142857142855, \"alpha_trend\": -0.5, \"class_rate\": 1.6479184330021646}; stage4_exact={\"status\": \"OK\", \"level\": 2, \"order\": 27, \"final\": {\"R\": 4, \"ball\": 27, \"exact_classes\": 11, \"h_exact\": 0.5994738181995927}}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 3,
+    "ball_R": 8,
+    "ball": 5833,
+    "types": 14,
+    "max_fiber": 3906,
+    "mean_fiber": 448.61538461538464,
+    "beta": 1.0839108408442046,
+    "gamma_max": 1.033783638929578,
+    "gamma_mean": 0.7632707395283697,
+    "margin": 0.05012720191462661,
+    "h_type": 0.3298821662019073,
+    "ball_last_ratio": 1.6951467596628886,
+    "ball_capped": false,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_osin_extrapolation": true,
+    "target_flags": {
+     "stage1_exponential_word_growth": true,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true,
+     "target_distance": 0.4602248840022956,
+     "osin_search_score": -0.033870027411478765
+    },
+    "stage4_exact": {
+     "status": "OK",
+     "level": 2,
+     "order": 27,
+     "classes_total": 11,
+     "ball_cap": 12000,
+     "rows": [
+      {
+       "R": 1,
+       "ball": 5,
+       "exact_classes": 5,
+       "h_exact": 1.6094379124341003
+      },
+      {
+       "R": 2,
+       "ball": 17,
+       "exact_classes": 9,
+       "h_exact": 1.0986122886681098
+      },
+      {
+       "R": 3,
+       "ball": 27,
+       "exact_classes": 11,
+       "h_exact": 0.7992984242661235
+      },
+      {
+       "R": 4,
+       "ball": 27,
+       "exact_classes": 11,
+       "h_exact": 0.5994738181995927
+      }
+     ],
+     "final": {
+      "R": 4,
+      "ball": 27,
+      "exact_classes": 11,
+      "h_exact": 0.5994738181995927
+     },
+     "stage4_exact_class_poor": false,
+     "stage4_reject_class_rich": true
+    },
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "OSIN_39",
+   "name": "osin_39_878f3409",
+   "family": "osin_extrapolation_ab556bc5c08b",
+   "kind": "mealy",
+   "degree": 4,
+   "states": 5,
+   "alphabet": 4,
+   "transitions": [
+    [
+     5,
+     1,
+     1,
+     1
+    ],
+    [
+     2,
+     1,
+     3,
+     3
+    ],
+    [
+     1,
+     2,
+     2,
+     3
+    ],
+    [
+     4,
+     4,
+     4,
+     4
+    ],
+    [
+     4,
+     4,
+     4,
+     4
+    ]
+   ],
+   "outputs": [
+    "()",
+    "(1,2,3)",
+    "(1,2,3)",
+    "()",
+    "()"
+   ],
+   "horizon": 3,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "Osin-layer extrapolation best candidate; hash=878f3409992aa25f270a4db6908cefff6edcfd2f; parent=ab556bc5c08b; target_flags={\"stage1_exponential_word_growth\": true, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true, \"target_distance\": 0.4602248840022956, \"osin_search_score\": -0.033870027411478765}; four_axis_features={\"k1_v2\": 2, \"comp_rate\": 1.5, \"alpha_class\": 0.42857142857142855, \"alpha_trend\": -0.5, \"class_rate\": 1.6479184330021646}; stage4_exact={\"status\": \"OK\", \"level\": 2, \"order\": 27, \"final\": {\"R\": 4, \"ball\": 27, \"exact_classes\": 11, \"h_exact\": 0.5994738181995927}}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 3,
+    "ball_R": 8,
+    "ball": 5833,
+    "types": 14,
+    "max_fiber": 3906,
+    "mean_fiber": 448.61538461538464,
+    "beta": 1.0839108408442046,
+    "gamma_max": 1.033783638929578,
+    "gamma_mean": 0.7632707395283697,
+    "margin": 0.05012720191462661,
+    "h_type": 0.3298821662019073,
+    "ball_last_ratio": 1.6951467596628886,
+    "ball_capped": false,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_osin_extrapolation": true,
+    "target_flags": {
+     "stage1_exponential_word_growth": true,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true,
+     "target_distance": 0.4602248840022956,
+     "osin_search_score": -0.033870027411478765
+    },
+    "stage4_exact": {
+     "status": "OK",
+     "level": 2,
+     "order": 27,
+     "classes_total": 11,
+     "ball_cap": 12000,
+     "rows": [
+      {
+       "R": 1,
+       "ball": 5,
+       "exact_classes": 5,
+       "h_exact": 1.6094379124341003
+      },
+      {
+       "R": 2,
+       "ball": 17,
+       "exact_classes": 9,
+       "h_exact": 1.0986122886681098
+      },
+      {
+       "R": 3,
+       "ball": 27,
+       "exact_classes": 11,
+       "h_exact": 0.7992984242661235
+      },
+      {
+       "R": 4,
+       "ball": 27,
+       "exact_classes": 11,
+       "h_exact": 0.5994738181995927
+      }
+     ],
+     "final": {
+      "R": 4,
+      "ball": 27,
+      "exact_classes": 11,
+      "h_exact": 0.5994738181995927
+     },
+     "stage4_exact_class_poor": false,
+     "stage4_reject_class_rich": true
+    },
+    "axis4_gap_rows": null
+   }
+  },
+  {
+   "seed_id": "OSIN_40",
+   "name": "osin_40_ac45dc13",
+   "family": "osin_extrapolation_ab556bc5c08b",
+   "kind": "mealy",
+   "degree": 4,
+   "states": 4,
+   "alphabet": 4,
+   "transitions": [
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     2,
+     1,
+     3,
+     3
+    ],
+    [
+     1,
+     2,
+     2,
+     3
+    ],
+    [
+     1,
+     4,
+     1,
+     1
+    ]
+   ],
+   "outputs": [
+    "()",
+    "(1,2,3)",
+    "(1,2,3)",
+    "()"
+   ],
+   "horizon": 3,
+   "class_cap": 100000,
+   "chain_order_cap": 5000,
+   "notes": "Osin-layer extrapolation best candidate; hash=ac45dc134aab49e15094d56fc364313e54823993; parent=ab556bc5c08b; target_flags={\"stage1_exponential_word_growth\": true, \"stage2_type_poor_ball\": false, \"stage3_class_budget\": true, \"target_distance\": 0.4602248840022956, \"osin_search_score\": -0.033870027411478765}; four_axis_features={\"k1_v2\": 2, \"comp_rate\": 1.5, \"alpha_class\": 0.42857142857142855, \"alpha_trend\": -0.5, \"class_rate\": 1.6479184330021646}; stage4_exact={\"status\": \"OK\", \"level\": 2, \"order\": 27, \"final\": {\"R\": 4, \"ball\": 27, \"exact_classes\": 11, \"h_exact\": 0.5994738181995927}}",
+   "provided_ball_census": {
+    "status": "OK",
+    "ball_level": 3,
+    "ball_R": 8,
+    "ball": 5833,
+    "types": 14,
+    "max_fiber": 3906,
+    "mean_fiber": 448.61538461538464,
+    "beta": 1.0839108408442046,
+    "gamma_max": 1.033783638929578,
+    "gamma_mean": 0.7632707395283697,
+    "margin": 0.05012720191462661,
+    "h_type": 0.3298821662019073,
+    "ball_last_ratio": 1.6951467596628886,
+    "ball_capped": false,
+    "ball_reached": 8
+   },
+   "provided_certificates": {
+    "ball_census_from_osin_extrapolation": true,
+    "target_flags": {
+     "stage1_exponential_word_growth": true,
+     "stage2_type_poor_ball": false,
+     "stage3_class_budget": true,
+     "target_distance": 0.4602248840022956,
+     "osin_search_score": -0.033870027411478765
+    },
+    "stage4_exact": {
+     "status": "OK",
+     "level": 2,
+     "order": 27,
+     "classes_total": 11,
+     "ball_cap": 12000,
+     "rows": [
+      {
+       "R": 1,
+       "ball": 5,
+       "exact_classes": 5,
+       "h_exact": 1.6094379124341003
+      },
+      {
+       "R": 2,
+       "ball": 17,
+       "exact_classes": 9,
+       "h_exact": 1.0986122886681098
+      },
+      {
+       "R": 3,
+       "ball": 27,
+       "exact_classes": 11,
+       "h_exact": 0.7992984242661235
+      },
+      {
+       "R": 4,
+       "ball": 27,
+       "exact_classes": 11,
+       "h_exact": 0.5994738181995927
+      }
+     ],
+     "final": {
+      "R": 4,
+      "ball": 27,
+      "exact_classes": 11,
+      "h_exact": 0.5994738181995927
+     },
+     "stage4_exact_class_poor": false,
+     "stage4_reject_class_rich": true
+    },
+    "axis4_gap_rows": null
+   }
+  }
+ ]
+}

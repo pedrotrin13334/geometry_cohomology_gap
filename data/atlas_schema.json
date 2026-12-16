@@ -1,0 +1,1065 @@
+{
+ "ball_census": {
+  "rows": 498,
+  "columns": [
+   {
+    "name": "source",
+    "type": "TEXT",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "model",
+    "type": "TEXT",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "R",
+    "type": "INTEGER",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "ball",
+    "type": "INTEGER",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "invariant",
+    "type": "TEXT",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "count",
+    "type": "INTEGER",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "note",
+    "type": "TEXT",
+    "notnull": false,
+    "pk": 0
+   }
+  ]
+ },
+ "fiber_census": {
+  "rows": 22,
+  "columns": [
+   {
+    "name": "mode",
+    "type": "TEXT",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "N",
+    "type": "INTEGER",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "R",
+    "type": "INTEGER",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "ball",
+    "type": "INTEGER",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "types",
+    "type": "INTEGER",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "max_fiber",
+    "type": "INTEGER",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "mean_fiber",
+    "type": "REAL",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "beta",
+    "type": "REAL",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "gamma_max",
+    "type": "REAL",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "gamma_mean",
+    "type": "REAL",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "margin_max",
+    "type": "REAL",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "note",
+    "type": "TEXT",
+    "notnull": false,
+    "pk": 0
+   }
+  ]
+ },
+ "growth": {
+  "rows": 604,
+  "columns": [
+   {
+    "name": "presentation_id",
+    "type": "INTEGER",
+    "notnull": false,
+    "pk": 1
+   },
+   {
+    "name": "n_anchor",
+    "type": "INTEGER",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "n_window",
+    "type": "INTEGER",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "order_rate",
+    "type": "REAL",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "class_rate",
+    "type": "REAL",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "class_rate_prev",
+    "type": "REAL",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "abelian_rate",
+    "type": "REAL",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "alpha",
+    "type": "REAL",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "alpha_trend",
+    "type": "REAL",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "abelian_order",
+    "type": "TEXT",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "derived_order",
+    "type": "TEXT",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "orbit_ratio",
+    "type": "REAL",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "metabelian",
+    "type": "INTEGER",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "finite",
+    "type": "INTEGER",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "excluded",
+    "type": "INTEGER",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "excluded_reason",
+    "type": "TEXT",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "may_be_subexponential",
+    "type": "INTEGER",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "heuristic_label",
+    "type": "TEXT",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "confidence",
+    "type": "REAL",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "alpha_g",
+    "type": "REAL",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "abelian_rank",
+    "type": "INTEGER",
+    "notnull": false,
+    "pk": 0
+   }
+  ]
+ },
+ "level": {
+  "rows": 2593,
+  "columns": [
+   {
+    "name": "presentation_id",
+    "type": "INTEGER",
+    "notnull": true,
+    "pk": 1
+   },
+   {
+    "name": "n",
+    "type": "INTEGER",
+    "notnull": true,
+    "pk": 2
+   },
+   {
+    "name": "order_text",
+    "type": "TEXT",
+    "notnull": true,
+    "pk": 0
+   },
+   {
+    "name": "order_bits",
+    "type": "INTEGER",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "prime",
+    "type": "INTEGER",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "exponent",
+    "type": "INTEGER",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "classes",
+    "type": "INTEGER",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "abelian",
+    "type": "TEXT",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "abelian_order",
+    "type": "TEXT",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "derived2",
+    "type": "INTEGER",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "center",
+    "type": "INTEGER",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "spectrum",
+    "type": "TEXT",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "seconds",
+    "type": "REAL",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "status",
+    "type": "TEXT",
+    "notnull": false,
+    "pk": 0
+   }
+  ]
+ },
+ "meta": {
+  "rows": 61,
+  "columns": [
+   {
+    "name": "key",
+    "type": "TEXT",
+    "notnull": false,
+    "pk": 1
+   },
+   {
+    "name": "value",
+    "type": "TEXT",
+    "notnull": false,
+    "pk": 0
+   }
+  ]
+ },
+ "pair": {
+  "rows": 182106,
+  "columns": [
+   {
+    "name": "a",
+    "type": "INTEGER",
+    "notnull": true,
+    "pk": 1
+   },
+   {
+    "name": "b",
+    "type": "INTEGER",
+    "notnull": true,
+    "pk": 2
+   },
+   {
+    "name": "level_growth",
+    "type": "INTEGER",
+    "notnull": true,
+    "pk": 0
+   },
+   {
+    "name": "cloud",
+    "type": "INTEGER",
+    "notnull": true,
+    "pk": 0
+   },
+   {
+    "name": "extension",
+    "type": "INTEGER",
+    "notnull": true,
+    "pk": 0
+   },
+   {
+    "name": "orbital",
+    "type": "INTEGER",
+    "notnull": true,
+    "pk": 0
+   },
+   {
+    "name": "gibbs",
+    "type": "INTEGER",
+    "notnull": true,
+    "pk": 0
+   },
+   {
+    "name": "nc_level_growth",
+    "type": "INTEGER",
+    "notnull": true,
+    "pk": 0
+   },
+   {
+    "name": "nc_cloud",
+    "type": "INTEGER",
+    "notnull": true,
+    "pk": 0
+   },
+   {
+    "name": "nc_extension",
+    "type": "INTEGER",
+    "notnull": true,
+    "pk": 0
+   },
+   {
+    "name": "nc_orbital",
+    "type": "INTEGER",
+    "notnull": true,
+    "pk": 0
+   },
+   {
+    "name": "nc_gibbs",
+    "type": "INTEGER",
+    "notnull": true,
+    "pk": 0
+   }
+  ]
+ },
+ "prediction": {
+  "rows": 604,
+  "columns": [
+   {
+    "name": "presentation_id",
+    "type": "INTEGER",
+    "notnull": false,
+    "pk": 1
+   },
+   {
+    "name": "n_last",
+    "type": "INTEGER",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "n_window",
+    "type": "INTEGER",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "rate_obs",
+    "type": "REAL",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "rate_lin",
+    "type": "REAL",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "rate_quad",
+    "type": "REAL",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "rate_pred",
+    "type": "REAL",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "rate_lo",
+    "type": "REAL",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "rate_hi",
+    "type": "REAL",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "lambda_pred",
+    "type": "REAL",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "doubling_levels",
+    "type": "REAL",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "k_last",
+    "type": "INTEGER",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "k_pred",
+    "type": "REAL",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "trend",
+    "type": "TEXT",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "model",
+    "type": "TEXT",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "r2_lin",
+    "type": "REAL",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "r2_quad",
+    "type": "REAL",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "alpha_hat",
+    "type": "REAL",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "rate_power",
+    "type": "REAL",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "r2_power",
+    "type": "REAL",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "rate_derived",
+    "type": "REAL",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "slack_rate",
+    "type": "REAL",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "rate_floor_meta",
+    "type": "REAL",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "rate_eventual",
+    "type": "REAL",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "floor_binds",
+    "type": "INTEGER",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "confidence",
+    "type": "REAL",
+    "notnull": false,
+    "pk": 0
+   }
+  ]
+ },
+ "presentation": {
+  "rows": 605,
+  "columns": [
+   {
+    "name": "id",
+    "type": "INTEGER",
+    "notnull": false,
+    "pk": 1
+   },
+   {
+    "name": "name",
+    "type": "TEXT",
+    "notnull": true,
+    "pk": 0
+   },
+   {
+    "name": "family",
+    "type": "TEXT",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "params",
+    "type": "TEXT",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "source",
+    "type": "TEXT",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "horizon",
+    "type": "INTEGER",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "n_levels",
+    "type": "INTEGER",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "degree",
+    "type": "INTEGER",
+    "notnull": false,
+    "pk": 0
+   }
+  ]
+ },
+ "presentation_class": {
+  "rows": 1208,
+  "columns": [
+   {
+    "name": "presentation_id",
+    "type": "INTEGER",
+    "notnull": true,
+    "pk": 1
+   },
+   {
+    "name": "kind",
+    "type": "TEXT",
+    "notnull": true,
+    "pk": 2
+   },
+   {
+    "name": "class_id",
+    "type": "INTEGER",
+    "notnull": true,
+    "pk": 0
+   },
+   {
+    "name": "class_size",
+    "type": "INTEGER",
+    "notnull": true,
+    "pk": 0
+   },
+   {
+    "name": "representative_id",
+    "type": "INTEGER",
+    "notnull": false,
+    "pk": 0
+   }
+  ]
+ },
+ "relation": {
+  "rows": 310,
+  "columns": [
+   {
+    "name": "source_id",
+    "type": "INTEGER",
+    "notnull": true,
+    "pk": 1
+   },
+   {
+    "name": "target_id",
+    "type": "INTEGER",
+    "notnull": true,
+    "pk": 2
+   },
+   {
+    "name": "kind",
+    "type": "TEXT",
+    "notnull": true,
+    "pk": 3
+   },
+   {
+    "name": "scope",
+    "type": "TEXT",
+    "notnull": true,
+    "pk": 0
+   },
+   {
+    "name": "level",
+    "type": "INTEGER",
+    "notnull": true,
+    "pk": 4
+   },
+   {
+    "name": "directed",
+    "type": "INTEGER",
+    "notnull": true,
+    "pk": 0
+   },
+   {
+    "name": "evidence",
+    "type": "TEXT",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "map",
+    "type": "TEXT",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "detail",
+    "type": "TEXT",
+    "notnull": false,
+    "pk": 0
+   }
+  ]
+ },
+ "site_level": {
+  "rows": 12390,
+  "columns": [
+   {
+    "name": "presentation_id",
+    "type": "INTEGER",
+    "notnull": true,
+    "pk": 1
+   },
+   {
+    "name": "n",
+    "type": "INTEGER",
+    "notnull": true,
+    "pk": 2
+   },
+   {
+    "name": "site",
+    "type": "TEXT",
+    "notnull": true,
+    "pk": 3
+   },
+   {
+    "name": "value_id",
+    "type": "INTEGER",
+    "notnull": true,
+    "pk": 0
+   }
+  ]
+ },
+ "site_necessity": {
+  "rows": 3020,
+  "columns": [
+   {
+    "name": "presentation_id",
+    "type": "INTEGER",
+    "notnull": true,
+    "pk": 1
+   },
+   {
+    "name": "site",
+    "type": "TEXT",
+    "notnull": true,
+    "pk": 2
+   },
+   {
+    "name": "witnesses_full",
+    "type": "INTEGER",
+    "notnull": true,
+    "pk": 0
+   },
+   {
+    "name": "witnesses_provisional",
+    "type": "INTEGER",
+    "notnull": true,
+    "pk": 0
+   },
+   {
+    "name": "example_a",
+    "type": "INTEGER",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "example_b",
+    "type": "INTEGER",
+    "notnull": false,
+    "pk": 0
+   }
+  ]
+ },
+ "site_necessity_independent": {
+  "rows": 360,
+  "columns": [
+   {
+    "name": "presentation_id",
+    "type": "INTEGER",
+    "notnull": true,
+    "pk": 1
+   },
+   {
+    "name": "site",
+    "type": "TEXT",
+    "notnull": true,
+    "pk": 2
+   },
+   {
+    "name": "witnesses",
+    "type": "INTEGER",
+    "notnull": true,
+    "pk": 0
+   },
+   {
+    "name": "example_a",
+    "type": "INTEGER",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "example_b",
+    "type": "INTEGER",
+    "notnull": false,
+    "pk": 0
+   }
+  ]
+ },
+ "site_refinement": {
+  "rows": 14,
+  "columns": [
+   {
+    "name": "metric",
+    "type": "TEXT",
+    "notnull": false,
+    "pk": 1
+   },
+   {
+    "name": "value",
+    "type": "INTEGER",
+    "notnull": false,
+    "pk": 0
+   }
+  ]
+ },
+ "site_summary": {
+  "rows": 3020,
+  "columns": [
+   {
+    "name": "presentation_id",
+    "type": "INTEGER",
+    "notnull": true,
+    "pk": 1
+   },
+   {
+    "name": "site",
+    "type": "TEXT",
+    "notnull": true,
+    "pk": 2
+   },
+   {
+    "name": "kind",
+    "type": "TEXT",
+    "notnull": true,
+    "pk": 0
+   },
+   {
+    "name": "populated",
+    "type": "INTEGER",
+    "notnull": true,
+    "pk": 0
+   },
+   {
+    "name": "fires",
+    "type": "INTEGER",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "n_levels",
+    "type": "INTEGER",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "signature",
+    "type": "TEXT",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "digest",
+    "type": "TEXT",
+    "notnull": false,
+    "pk": 0
+   }
+  ]
+ },
+ "site_value": {
+  "rows": 1618,
+  "columns": [
+   {
+    "name": "id",
+    "type": "INTEGER",
+    "notnull": false,
+    "pk": 1
+   },
+   {
+    "name": "site",
+    "type": "TEXT",
+    "notnull": true,
+    "pk": 0
+   },
+   {
+    "name": "sig",
+    "type": "TEXT",
+    "notnull": true,
+    "pk": 0
+   },
+   {
+    "name": "payload",
+    "type": "TEXT",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "digest",
+    "type": "TEXT",
+    "notnull": true,
+    "pk": 0
+   }
+  ]
+ },
+ "sweep_fiber": {
+  "rows": 116,
+  "columns": [
+   {
+    "name": "family",
+    "type": "TEXT",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "name",
+    "type": "TEXT",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "states",
+    "type": "INTEGER",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "alph",
+    "type": "INTEGER",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "idx",
+    "type": "INTEGER",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "level",
+    "type": "INTEGER",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "R",
+    "type": "INTEGER",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "ball",
+    "type": "INTEGER",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "types",
+    "type": "INTEGER",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "max_fiber",
+    "type": "INTEGER",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "mean_fiber",
+    "type": "REAL",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "beta",
+    "type": "REAL",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "gamma_max",
+    "type": "REAL",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "margin",
+    "type": "REAL",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "last_ratio",
+    "type": "REAL",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "capped",
+    "type": "INTEGER",
+    "notnull": false,
+    "pk": 0
+   },
+   {
+    "name": "faithful",
+    "type": "INTEGER",
+    "notnull": false,
+    "pk": 0
+   }
+  ]
+ }
+}

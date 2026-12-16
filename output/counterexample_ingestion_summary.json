@@ -1,0 +1,93 @@
+{
+ "generated_at": "2026-12-15T23:58:47.937272+00:00",
+ "source": "data/counterexample_search_targeted10m.json",
+ "tag": "targeted10m",
+ "raw_selected": 55,
+ "filtered_kept": 19,
+ "max_per_signature": 3,
+ "max_seeds": 20,
+ "filtered_names": [
+  "counterex_01_b4b718cd",
+  "counterex_02_1999c776",
+  "counterex_03_27537034",
+  "counterex_04_00ef2b66",
+  "counterex_05_3a3f5fbd",
+  "counterex_06_41fd1da6",
+  "counterex_07_85ea89e5",
+  "counterex_08_4b106533",
+  "counterex_09_26766ffb",
+  "counterex_10_6fdea22e",
+  "counterex_11_f8945264",
+  "counterex_12_53be0c7f",
+  "counterex_13_ddba8801",
+  "counterex_14_13f0e576",
+  "counterex_15_18353d87",
+  "counterex_16_1de1e453",
+  "counterex_17_0cc12ffe",
+  "counterex_18_d0423a5f",
+  "counterex_19_7108e41d"
+ ],
+ "logs": [
+  {
+   "cmd": [
+    "/home/pedro/anaconda3/bin/python3",
+    "scripts/seed_ingest.py",
+    "/home/pedro/Documents/code/geometry_cohomology_gap/data/counterexample_seed_batch.json"
+   ],
+   "exit": 0,
+   "stdout_tail": "seed_ingest: batch=19 total_registry=31; cloud=586 points=93 mixed=15; profiles={'counterex_01_b4b718cd': [2, 0.9362085839710631], 'counterex_02_1999c776': [3, 0.8747383522132605], 'counterex_03_27537034': [3, 0.8747383522132605], 'counterex_04_00ef2b66': [3, 0.9362085839710631], 'counterex_05_3a3f5fbd': [3, 0.9184144184766948], 'counterex_06_41fd1da6': [3, 0.9184144184766948], 'counterex_07_85ea89e5': [3, 0.8747383522132605], 'counterex_08_4b106533': [4, 0.8747383522132605], 'counterex_09_26766ffb': [3, 0.9362085839710631], 'counterex_10_6fdea22e': [3, 0.8747383522132605], 'counterex_11_f8945264': [3, 0.8747383522132605], 'counterex_12_53be0c7f': [3, 0.9362085839710631], 'counterex_13_ddba8801': [3, 0.9184144184766948], 'counterex_14_13f0e576': [3, 0.8747383522132605], 'counterex_15_18353d87': [3, 0.9362085839710631], 'counterex_16_1de1e453': [3, 0.8747383522132605], 'counterex_17_0cc12ffe': [3, 0.9362085839710631], 'counterex_18_d0423a5f': [3, 0.9184144184766948], 'counterex_19_7108e41d': [3, 0.8747383522132605]}; GAP exit=0\n",
+   "stderr_tail": ""
+  },
+  {
+   "cmd": [
+    "/home/pedro/anaconda3/bin/python3",
+    "scripts/candidate_study.py"
+   ],
+   "exit": 0,
+   "stdout_tail": "candidate_study: rows atlas=518 seeds=31; sweep joined=112; type_poor<=0.35=36; candidate_alerts=2; class_poor_candidates=0\n",
+   "stderr_tail": ""
+  },
+  {
+   "cmd": [
+    "/home/pedro/anaconda3/bin/python3",
+    "scripts/writeback_seeds.py"
+   ],
+   "exit": 0,
+   "stdout_tail": "writeback_seeds: success tables={'seed_registry': 31, 'seed_cloud': 586, 'cross_study_profiles': 549, 'class_regime_profile_stats': 11, 'prior_candidates_profiles': 14, 'candidate_aim_ranking': 112, 'candidate_direction_proposal': 1} mod_sha=d0336a45b5e312f55f99e99e5617151920d376ed61e4cd3f8b55f06cd31efa22 verified_existing=37\n",
+   "stderr_tail": ""
+  },
+  {
+   "cmd": [
+    "/home/pedro/anaconda3/bin/python3",
+    "scripts/report_seeds.py"
+   ],
+   "exit": 0,
+   "stdout_tail": "============= SEED INGESTION + CROSS-STUDY SUMMARY =============\nSeed registry: 31 seeds from 1 batch(es); new batch profiles: {'counterex_01_b4b718cd': [2, 0.9362085839710631], 'counterex_02_1999c776': [3, 0.8747383522132605], 'counterex_03_27537034': [3, 0.8747383522132605], 'counterex_04_00ef2b66': [3, 0.9362085839710631], 'counterex_05_3a3f5fbd': [3, 0.9184144184766948], 'counterex_06_41fd1da6': [3, 0.9184144184766948], 'counterex_07_85ea89e5': [3, 0.8747383522132605], 'counterex_08_4b106533': [4, 0.8747383522132605], 'counterex_09_26766ffb': [3, 0.9362085839710631], 'counterex_10_6fdea22e': [3, 0.8747383522132605], 'counterex_11_f8945264': [3, 0.8747383522132605], 'counterex_12_53be0c7f': [3, 0.9362085839710631], 'counterex_13_ddba8801': [3, 0.9184144184766948], 'counterex_14_13f0e576': [3, 0.8747383522132605], 'counterex_15_18353d87': [3, 0.9362085839710631], 'counterex_16_1de1e453': [3, 0.8747383522132605], 'counterex_17_0cc12ffe': [3, 0.9362085839710631], 'counterex_18_d0423a5f': [3, 0.9184144184766948], 'counterex_19_7108e41d': [3, 0.8747383522132605]}\nSeed cloud: rows=586 distinct=93 mixed=15 cohorts={'atlas': 514, 'direction_group': 2, 'ingested_seed': 31, 'pilot': 39}\nSeed regimes: atlas={'class_rich': 486, 'finite': 32} seeds={'class_rich': 19, 'finite': 6, 'insufficient': 6}\nCross-study: atlas_joined=518 sweep_ball=112 type_poor<=0.35=36 alerts=['a3_af24d37a59', 'a2t_ef03468c01'] may_be_subexponential=[]\nDirection validation present/pass: True\nSeed write-back: status=success tables=seed_registry=31,seed_cloud=586,cross_study_profiles=549,class_regime_profile_stats=11,prior_candidates_profiles=14,candidate_aim_ranking=112,candidate_direction_proposal=1 modified_sha256=d0336a45b5e312f55f99e99e5617151920d376ed61e4cd3f8b55f06cd31efa22\n=================================================================\n",
+   "stderr_tail": ""
+  }
+ ],
+ "writeback": {
+  "timestamp": "2026-12-15T23:58:44.824387+00:00",
+  "status": "success",
+  "target": "results/atlas/atlas.sqlite",
+  "backup_path": "atlas_backup/atlas.sqlite",
+  "original_sha256": "192184bfd5b441471403fcb146000a24d70f02172de335b726a037b06bb18555",
+  "pre_write_sha256": "ff0f298b600dd7d52ce0cf4c8e85806d4bdd47b050a391846f59de77b62204fa",
+  "modified_sha256": "d0336a45b5e312f55f99e99e5617151920d376ed61e4cd3f8b55f06cd31efa22",
+  "tables_added": {
+   "seed_registry": 31,
+   "seed_cloud": 586,
+   "cross_study_profiles": 549,
+   "class_regime_profile_stats": 11,
+   "prior_candidates_profiles": 14,
+   "candidate_aim_ranking": 112,
+   "candidate_direction_proposal": 1
+  },
+  "existing_tables_verified_unchanged": 37,
+  "meta_intact": true,
+  "framework_notes_intact": true,
+  "meta_status": "meta key framework_notes_four_axis_v3 already present; left unchanged",
+  "framework_notes_status": "row already present; left unchanged",
+  "script_version": "seed-ingestion-v3.0-four-axis"
+ }
+}

@@ -1,0 +1,359 @@
+{
+ "generated_at": "2026-12-16T01:20:01.327858+00:00",
+ "script_version": "seed-ingestion-v1.0",
+ "batch_files": [
+  "data/synthetic_best_seed_batch.json"
+ ],
+ "batch_seed_count": 7,
+ "registry_total": 46,
+ "seed_cloud_rows": 601,
+ "seed_cloud_cohorts": {
+  "atlas": 514,
+  "direction_group": 2,
+  "ingested_seed": 46,
+  "pilot": 39
+ },
+ "seed_cloud_distinct_points": 95,
+ "seed_cloud_mixed_fibers": 15,
+ "seed_cloud_mixed_fiber_list": [
+  {
+   "profile_k1": 1,
+   "profile_k2": 1.0,
+   "fiber_size": 5,
+   "structural_labels": [
+    "finite-other",
+    "solvable"
+   ]
+  },
+  {
+   "profile_k1": 2,
+   "profile_k2": 0.815465,
+   "fiber_size": 16,
+   "structural_labels": [
+    "finite-other",
+    "other",
+    "self-similar-branch",
+    "solvable"
+   ]
+  },
+  {
+   "profile_k1": 2,
+   "profile_k2": 0.859719,
+   "fiber_size": 2,
+   "structural_labels": [
+    "finite-other",
+    "other"
+   ]
+  },
+  {
+   "profile_k1": 2,
+   "profile_k2": 0.886853,
+   "fiber_size": 4,
+   "structural_labels": [
+    "finite-other",
+    "solvable"
+   ]
+  },
+  {
+   "profile_k1": 2,
+   "profile_k2": 0.936209,
+   "fiber_size": 2,
+   "structural_labels": [
+    "finite-other",
+    "other"
+   ]
+  },
+  {
+   "profile_k1": 2,
+   "profile_k2": 1.0,
+   "fiber_size": 36,
+   "structural_labels": [
+    "finite-other",
+    "self-similar-nonbranch",
+    "solvable"
+   ]
+  },
+  {
+   "profile_k1": 3,
+   "profile_k2": 0.815465,
+   "fiber_size": 3,
+   "structural_labels": [
+    "other",
+    "self-similar-branch"
+   ]
+  },
+  {
+   "profile_k1": 3,
+   "profile_k2": 0.840606,
+   "fiber_size": 3,
+   "structural_labels": [
+    "other",
+    "solvable"
+   ]
+  },
+  {
+   "profile_k1": 3,
+   "profile_k2": 0.847531,
+   "fiber_size": 2,
+   "structural_labels": [
+    "other",
+    "solvable"
+   ]
+  },
+  {
+   "profile_k1": 3,
+   "profile_k2": 0.918414,
+   "fiber_size": 5,
+   "structural_labels": [
+    "finite-other",
+    "other"
+   ]
+  },
+  {
+   "profile_k1": 3,
+   "profile_k2": 0.936209,
+   "fiber_size": 6,
+   "structural_labels": [
+    "other",
+    "solvable"
+   ]
+  },
+  {
+   "profile_k1": 3,
+   "profile_k2": 1.0,
+   "fiber_size": 51,
+   "structural_labels": [
+    "finite-other",
+    "other",
+    "solvable"
+   ]
+  },
+  {
+   "profile_k1": 4,
+   "profile_k2": 1.0,
+   "fiber_size": 29,
+   "structural_labels": [
+    "other",
+    "self-similar-branch",
+    "solvable"
+   ]
+  },
+  {
+   "profile_k1": 8,
+   "profile_k2": 1.0,
+   "fiber_size": 22,
+   "structural_labels": [
+    "other",
+    "solvable"
+   ]
+  },
+  {
+   "profile_k1": 12,
+   "profile_k2": 1.0,
+   "fiber_size": 90,
+   "structural_labels": [
+    "other",
+    "solvable"
+   ]
+  }
+ ],
+ "seed_cloud_region_boxes": [
+  {
+   "label": "solvable",
+   "min_k1": 1.0,
+   "max_k1": 12.0,
+   "min_k2": 0.5376258908329657,
+   "max_k2": 1.0,
+   "centroid_k1": 3.1634615384615383,
+   "centroid_k2": 0.9417243415953844,
+   "count": 104
+  },
+  {
+   "label": "simple",
+   "min_k1": 2.0,
+   "max_k1": 2.0,
+   "min_k2": 0.014056912288371047,
+   "max_k2": 0.25394071139817215,
+   "centroid_k1": 2.0,
+   "centroid_k2": 0.09677032755641889,
+   "count": 17
+  },
+  {
+   "label": "self-similar-branch",
+   "min_k1": 2.0,
+   "max_k1": 4.0,
+   "min_k2": 0.8154648767857287,
+   "max_k2": 1.0,
+   "centroid_k1": 3.6,
+   "centroid_k2": 0.9501511123719304,
+   "count": 10
+  },
+  {
+   "label": "self-similar-nonbranch",
+   "min_k1": 2.0,
+   "max_k1": 2.0,
+   "min_k2": 1.0,
+   "max_k2": 1.0,
+   "centroid_k1": 2.0,
+   "centroid_k2": 1.0,
+   "count": 1
+  },
+  {
+   "label": "finite-other",
+   "min_k1": 1.0,
+   "max_k1": 5.0,
+   "min_k2": 0.04101757593083057,
+   "max_k2": 1.0,
+   "centroid_k1": 2.6875,
+   "centroid_k2": 0.6380175224269543,
+   "count": 48
+  },
+  {
+   "label": "other",
+   "min_k1": 2.0,
+   "max_k1": 16.0,
+   "min_k2": 0.8154648767857287,
+   "max_k2": 1.0,
+   "centroid_k1": 9.17102137767221,
+   "centroid_k2": 0.9805740661576337,
+   "count": 421
+  }
+ ],
+ "seed_cloud_region_overlaps": [
+  {
+   "label_a": "solvable",
+   "label_b": "self-similar-branch",
+   "min_distance": 0.0,
+   "overlap_flag": true
+  },
+  {
+   "label_a": "solvable",
+   "label_b": "self-similar-nonbranch",
+   "min_distance": 0.0,
+   "overlap_flag": true
+  },
+  {
+   "label_a": "solvable",
+   "label_b": "finite-other",
+   "min_distance": 0.0,
+   "overlap_flag": true
+  },
+  {
+   "label_a": "solvable",
+   "label_b": "other",
+   "min_distance": 0.0,
+   "overlap_flag": true
+  },
+  {
+   "label_a": "simple",
+   "label_b": "finite-other",
+   "min_distance": 0.0,
+   "overlap_flag": true
+  },
+  {
+   "label_a": "self-similar-branch",
+   "label_b": "self-similar-nonbranch",
+   "min_distance": 0.0,
+   "overlap_flag": true
+  },
+  {
+   "label_a": "self-similar-branch",
+   "label_b": "finite-other",
+   "min_distance": 0.0,
+   "overlap_flag": true
+  },
+  {
+   "label_a": "self-similar-branch",
+   "label_b": "other",
+   "min_distance": 0.0,
+   "overlap_flag": true
+  },
+  {
+   "label_a": "self-similar-nonbranch",
+   "label_b": "finite-other",
+   "min_distance": 0.0,
+   "overlap_flag": true
+  },
+  {
+   "label_a": "self-similar-nonbranch",
+   "label_b": "other",
+   "min_distance": 0.0,
+   "overlap_flag": true
+  },
+  {
+   "label_a": "finite-other",
+   "label_b": "other",
+   "min_distance": 0.0,
+   "overlap_flag": true
+  }
+ ],
+ "seed_cloud_projection": {
+  "n": 601,
+  "median": 0.0,
+  "max": 0.25113957500468254,
+  "w1": 0.0625,
+  "w2": 1.0
+ },
+ "gap_info": {
+  "gap_exit": 0,
+  "gap_timed_out": false,
+  "gap_stderr_tail": " global variable in /home/pedro/.gap/pkg/Polycyclic/gap\\\n/cover/const/aut.gi:93\n        AddInfoCover( Q, P, M, U );\n        ^^^^^^^^^^^^\nSyntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\\\n/cover/const/aut.gi:96\n        LinearActionAutGrp( A, P, M );\n        ^^^^^^^^^^^^^^^^^^\nSyntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\\\n/cover/const/aut.gi:103\n        baseU := EcheloniseMat( baseU );\n                 ^^^^^^^^^^^^^\nSyntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\\\n/cover/const/aut.gi:104\n        PGOrbitStabilizer( A, baseU, baseN, false );\n        ^^^^^^^^^^^^^^^^^\nSyntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\\\n/cover/const/aut.gi:111\n        A := InduceAutGroup( A, Q, P, M, U );\n             ^^^^^^^^^^^^^^\nSyntax warning: Unbound global variable in /home/pedro/.gap/pkg/Polycyclic/gap\\\n/cover/const/aut.gi:125\n    PGHybridOrbitStabilizer(A,A.glAutos,A.agAutos,Cimg,OnSubs,true);\n    ^^^^^^^^^^^^^^^^^^^^^^^\nSyntax warning: Unbound global variable in /home/pedro/.gap/pkg/FR/gap/helpers\\\n.gi:70\n        command := IO_FindExecutable(prog);\n                   ^^^^^^^^^^^^^^^^^\nSyntax warning: Unbound global variable in /home/pedro/.gap/pkg/FR/gap/helpers\\\n.gi:74\n            command := IO_FindExecutable(a[1]);\n                       ^^^^^^^^^^^^^^^^^\nSyntax warning: Unbound global variable in /home/pedro/.gap/pkg/FR/gap/helpers\\\n.gi:488\n                return ValueGlobal(\"JupyterRenderable\")(rec((\"image/svg+xml\") \\\n:=IO_PipeThrough(\"dot\",[\"-Tsvg\"],S)),rec());\n                                                                              \\\n  ^^^^^^^^^^^^^^\nSyntax warning: Unbound global variable in /home/pedro/.gap/pkg/FR/gap/mealy.g\\\ni:1199\n        return ValueGlobal(\"JupyterRenderable\")(rec((\"image/svg+xml\") :=IO_Pip\\\neThrough(\"dot\",[\"-Tsvg\"],MM2DOT@(M))),rec());\n                                                                        ^^^^^^\\\n^^^^^^^^\n"
+ },
+ "new_seed_names": [
+  "synth_01_76df65d8",
+  "synth_02_e7b553b6",
+  "synth_03_7425d622",
+  "synth_04_20ef5646",
+  "synth_05_b96d9a33",
+  "synth_06_5f29ce83",
+  "synth_07_d83cc363"
+ ],
+ "new_seed_class_regimes": {
+  "synth_01_76df65d8": "class_rich",
+  "synth_02_e7b553b6": "class_rich",
+  "synth_03_7425d622": "class_rich",
+  "synth_04_20ef5646": "class_rich",
+  "synth_05_b96d9a33": "class_rich",
+  "synth_06_5f29ce83": "class_rich",
+  "synth_07_d83cc363": "class_rich"
+ },
+ "new_seed_structural_labels": {
+  "synth_01_76df65d8": "solvable",
+  "synth_02_e7b553b6": "other",
+  "synth_03_7425d622": "other",
+  "synth_04_20ef5646": "other",
+  "synth_05_b96d9a33": "solvable",
+  "synth_06_5f29ce83": "solvable",
+  "synth_07_d83cc363": "solvable"
+ },
+ "new_seed_profiles": {
+  "synth_01_76df65d8": [
+   2,
+   0.8154648767857288
+  ],
+  "synth_02_e7b553b6": [
+   4,
+   0.8406064155285842
+  ],
+  "synth_03_7425d622": [
+   4,
+   0.8406064155285842
+  ],
+  "synth_04_20ef5646": [
+   4,
+   0.8406064155285842
+  ],
+  "synth_05_b96d9a33": [
+   5,
+   0.8154648767857287
+  ],
+  "synth_06_5f29ce83": [
+   5,
+   0.8154648767857287
+  ],
+  "synth_07_d83cc363": [
+   5,
+   0.8154648767857287
+  ]
+ }
+}

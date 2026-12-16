@@ -1,0 +1,41 @@
+================ COMPLEXITY-PROFILE FRAMEWORK SUMMARY ================
+Records processed: 605 (automaton-datum 518; flagged non-automaton 87; cloud rows 514)
+Distinct profile points: 41; fibers: 41; mixed fibers: 8  <-- PURITY FAILS (list below)
+  MIXED FIBER (k1=2, k2=0.630930): size=9 labels=finite-other,other,self-similar-branch,solvable ids=8,9,506,508,510,517,519,525,531
+  MIXED FIBER (k1=2, k2=1.000000): size=8 labels=finite-other,self-similar-nonbranch,solvable ids=6,504,511,512,513,518,523,530
+  MIXED FIBER (k1=3, k2=0.630930): size=4 labels=finite-other,other ids=563,573,576,577
+  MIXED FIBER (k1=3, k2=0.681213): size=2 labels=other,solvable ids=592,602
+  MIXED FIBER (k1=3, k2=0.695061): size=2 labels=other,solvable ids=579,580
+  MIXED FIBER (k1=3, k2=0.872417): size=2 labels=finite-other,solvable ids=598,599
+  MIXED FIBER (k1=3, k2=1.000000): size=51 labels=finite-other,other,solvable ids=375,377,378,379,380,381,382,383,384,385,386,387,388,389,390,391,392,393,394,395,...
+  MIXED FIBER (k1=4, k2=1.000000): size=392 labels=finite-other,other,self-similar-branch,solvable ids=1,2,3,4,5,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,...
+Region boxes overlap: yes; min pairwise box distance: 0.000000
+Projection residual: median=0.000000 p95=0.000000 max=2.000000 (weights w1=0.0625, w2=1)
+Per-column null / TIMEOUT / AMBIGUOUS / unknown counts:
+  group_id           null=0    TIMEOUT=0   AMBIGUOUS=0   unknown=0
+  name               null=0    TIMEOUT=0   AMBIGUOUS=0   unknown=0
+  order_or_growth    null=0    TIMEOUT=0   AMBIGUOUS=0   unknown=0
+  k1                 null=87   TIMEOUT=0   AMBIGUOUS=0   unknown=0
+  k1_norm            null=91   TIMEOUT=0   AMBIGUOUS=4   unknown=0
+  k2_theta0          null=91   TIMEOUT=0   AMBIGUOUS=4   unknown=0
+  k2_theta05         null=91   TIMEOUT=0   AMBIGUOUS=4   unknown=0
+  k2_theta1          null=91   TIMEOUT=0   AMBIGUOUS=4   unknown=0
+  k3_level           null=0    TIMEOUT=0   AMBIGUOUS=0   unknown=87
+  k3                 null=87   TIMEOUT=0   AMBIGUOUS=0   unknown=0
+  branch_depth       null=605  TIMEOUT=0   AMBIGUOUS=0   unknown=0
+  extension_index    null=605  TIMEOUT=0   AMBIGUOUS=0   unknown=0
+  regular_branch     null=594  TIMEOUT=0   AMBIGUOUS=0   unknown=0
+  contracting        null=596  TIMEOUT=0   AMBIGUOUS=0   unknown=0
+  self_replicating   null=605  TIMEOUT=0   AMBIGUOUS=0   unknown=0
+  structural_label   null=0    TIMEOUT=0   AMBIGUOUS=0   unknown=0
+  level_n            null=87   TIMEOUT=0   AMBIGUOUS=0   unknown=0
+  notes              null=0    TIMEOUT=0   AMBIGUOUS=4   unknown=0
+GAP chain verification: tasks=158 verified=158 nonunique_chains=134 bound_exceeded/TIMEOUT=26 (order bound 5000)
+Schema fit (Step 0): records=605 fields=8 direct=3 derived=12 missing/partial=5
+Datum encoding: finite-state datum extracted for 518/605 records; branch subgroup K present: no (branch_depth/extension_index null);
+  flagged non-automaton records: 87 (ids 417-502, 605; wreath_tower=86, alternating_tower=1); excluded from 2-axis cloud
+k3 collapse: automaton class nonzero=0/518; flagged non-automaton k3_level=unknown=87
+Write-back status: success; target=results/atlas/atlas.sqlite; backup=atlas_backup/atlas.sqlite; original_sha256=192184bfd5b441471403fcb146000a24d70f02172de335b726a037b06bb18555; modified_sha256=9d566dcca69d0ae34d32c493713370026dc953afa57d1100a33ef5b679cea2ae
+Tables added: complexity_profiles=605, profile_fibers=41, region_boxes=5, region_separation=10, projection_residuals=514, generative_parameters=22, framework_notes=1
+Existing tables verified unchanged: 17; meta note: meta key framework_notes_complexity_profile_v1 already present; left unchanged (additions-only)
+=======================================================================

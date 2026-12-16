@@ -1,0 +1,73 @@
+{
+ "generated_at": "2026-12-16T01:20:04.461173+00:00",
+ "raw_selected": 16,
+ "filtered_kept": 7,
+ "filtered_names": [
+  "synth_01_76df65d8",
+  "synth_02_e7b553b6",
+  "synth_03_7425d622",
+  "synth_04_20ef5646",
+  "synth_05_b96d9a33",
+  "synth_06_5f29ce83",
+  "synth_07_d83cc363"
+ ],
+ "logs": [
+  {
+   "cmd": [
+    "/home/pedro/anaconda3/bin/python3",
+    "scripts/seed_ingest.py",
+    "/home/pedro/Documents/code/geometry_cohomology_gap/data/synthetic_best_seed_batch.json"
+   ],
+   "exit": 0,
+   "tail": "seed_ingest: batch=7 total_registry=46; cloud=601 points=95 mixed=15; profiles={'synth_01_76df65d8': [2, 0.8154648767857288], 'synth_02_e7b553b6': [4, 0.8406064155285842], 'synth_03_7425d622': [4, 0.8406064155285842], 'synth_04_20ef5646': [4, 0.8406064155285842], 'synth_05_b96d9a33': [5, 0.8154648767857287], 'synth_06_5f29ce83': [5, 0.8154648767857287], 'synth_07_d83cc363': [5, 0.8154648767857287]}; GAP exit=0\n"
+  },
+  {
+   "cmd": [
+    "/home/pedro/anaconda3/bin/python3",
+    "scripts/candidate_study.py"
+   ],
+   "exit": 0,
+   "tail": "candidate_study: rows atlas=518 seeds=46; sweep joined=112; type_poor<=0.35=36; candidate_alerts=2; class_poor_candidates=0\n"
+  },
+  {
+   "cmd": [
+    "/home/pedro/anaconda3/bin/python3",
+    "scripts/writeback_seeds.py"
+   ],
+   "exit": 0,
+   "tail": "writeback_seeds: success tables={'seed_registry': 46, 'seed_cloud': 601, 'cross_study_profiles': 564, 'class_regime_profile_stats': 11, 'prior_candidates_profiles': 14, 'candidate_aim_ranking': 112, 'candidate_direction_proposal': 1} mod_sha=bc6d6c20d8685072a1902732b7f9bc9a31d5a37b23b6249f1f445ea314cd9b22 verified_existing=40\n"
+  },
+  {
+   "cmd": [
+    "/home/pedro/anaconda3/bin/python3",
+    "scripts/report_seeds.py"
+   ],
+   "exit": 0,
+   "tail": "============= SEED INGESTION + CROSS-STUDY SUMMARY =============\nSeed registry: 46 seeds from 1 batch(es); new batch profiles: {'synth_01_76df65d8': [2, 0.8154648767857288], 'synth_02_e7b553b6': [4, 0.8406064155285842], 'synth_03_7425d622': [4, 0.8406064155285842], 'synth_04_20ef5646': [4, 0.8406064155285842], 'synth_05_b96d9a33': [5, 0.8154648767857287], 'synth_06_5f29ce83': [5, 0.8154648767857287], 'synth_07_d83cc363': [5, 0.8154648767857287]}\nSeed cloud: rows=601 distinct=95 mixed=15 cohorts={'atlas': 514, 'direction_group': 2, 'ingested_seed': 46, 'pilot': 39}\nSeed regimes: atlas={'class_rich': 486, 'finite': 32} seeds={'class_rich': 34, 'finite': 6, 'insufficient': 6}\nCross-study: atlas_joined=518 sweep_ball=112 type_poor<=0.35=36 alerts=['a3_af24d37a59', 'a2t_ef03468c01'] may_be_subexponential=[]\nDirection validation present/pass: True\nSeed write-back: status=success tables=seed_registry=46,seed_cloud=601,cross_study_profiles=564,class_regime_profile_stats=11,prior_candidates_profiles=14,candidate_aim_ranking=112,candidate_direction_proposal=1 modified_sha256=bc6d6c20d8685072a1902732b7f9bc9a31d5a37b23b6249f1f445ea314cd9b22\n=================================================================\n"
+  }
+ ],
+ "writeback": {
+  "timestamp": "2026-12-16T01:20:01.674346+00:00",
+  "status": "success",
+  "target": "results/atlas/atlas.sqlite",
+  "backup_path": "atlas_backup/atlas.sqlite",
+  "original_sha256": "192184bfd5b441471403fcb146000a24d70f02172de335b726a037b06bb18555",
+  "pre_write_sha256": "6bf4ac3e59ff3153c97b5db4609b38bc66ec644d8d4f4d9b098924bc09115045",
+  "modified_sha256": "bc6d6c20d8685072a1902732b7f9bc9a31d5a37b23b6249f1f445ea314cd9b22",
+  "tables_added": {
+   "seed_registry": 46,
+   "seed_cloud": 601,
+   "cross_study_profiles": 564,
+   "class_regime_profile_stats": 11,
+   "prior_candidates_profiles": 14,
+   "candidate_aim_ranking": 112,
+   "candidate_direction_proposal": 1
+  },
+  "existing_tables_verified_unchanged": 40,
+  "meta_intact": true,
+  "framework_notes_intact": true,
+  "meta_status": "meta key framework_notes_four_axis_v3 already present; left unchanged",
+  "framework_notes_status": "row already present; left unchanged",
+  "script_version": "seed-ingestion-v3.0-four-axis"
+ }
+}

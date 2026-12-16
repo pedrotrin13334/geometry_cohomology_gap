@@ -1,0 +1,62 @@
+{
+ "p_group_examples": 129,
+ "p_group_by_S": {
+  "2": 44,
+  "3": 60,
+  "4": 25
+ },
+ "alpha_g_min": 0.44691133971422664,
+ "alpha_g_max": 1.0,
+ "bound_S_failures": 1,
+ "failure_examples": [
+  {
+   "name": "a2t_fcc0fc2e96",
+   "kind": "atlas_rep",
+   "S": 2,
+   "A": 3,
+   "p": 3,
+   "exponent": 9,
+   "order": 19683,
+   "classes": 83,
+   "alpha_g": 0.44691133971422664,
+   "bound_S": 93.53074360871939,
+   "pass_S": false,
+   "h_exact": 0.5429756777317105,
+   "beta": 1.1350147231157761,
+   "saturation": 0.44601940761062847
+  }
+ ],
+ "reference_centralizer_stats": {
+  "plateau_rev_level3": {
+   "order": 19683,
+   "classes_total": 99,
+   "ball": 6547,
+   "ball_classes": 85,
+   "class_size_min": 1,
+   "class_size_med": 243,
+   "class_size_max": 729,
+   "intersection_min": 1,
+   "intersection_med": 58,
+   "intersection_max": 319,
+   "centralizer_min": 27.0,
+   "centralizer_med": 81.0,
+   "centralizer_max": 19683.0
+  },
+  "A5_4692_level3": {
+   "order": 8748,
+   "classes_total": 40,
+   "ball": 1482,
+   "ball_classes": 29,
+   "class_size_min": 1,
+   "class_size_med": 324,
+   "class_size_max": 486,
+   "intersection_min": 1,
+   "intersection_med": 56,
+   "intersection_max": 120,
+   "centralizer_min": 18.0,
+   "centralizer_med": 27.0,
+   "centralizer_max": 8748.0
+  }
+ },
+ "note": "bound uses S as upper bound for d(G); powerful criterion not checked for all rows; plateau G3 checked separately as not powerful via GAP."
+}

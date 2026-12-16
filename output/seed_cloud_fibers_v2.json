@@ -1,0 +1,1977 @@
+{
+ "schema": [
+  "profile_k1",
+  "profile_k2",
+  "fiber_size",
+  "group_ids",
+  "mixed_label_flag"
+ ],
+ "rounding_precision_decimals": 6,
+ "records": [
+  {
+   "profile_k1": 1,
+   "profile_k2": 0.537626,
+   "fiber_size": 1,
+   "group_ids": [
+    "pilot:P039"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "solvable"
+   ],
+   "cohorts": [
+    "pilot"
+   ]
+  },
+  {
+   "profile_k1": 1,
+   "profile_k2": 0.550107,
+   "fiber_size": 1,
+   "group_ids": [
+    "pilot:P038"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "solvable"
+   ],
+   "cohorts": [
+    "pilot"
+   ]
+  },
+  {
+   "profile_k1": 1,
+   "profile_k2": 0.575095,
+   "fiber_size": 1,
+   "group_ids": [
+    "pilot:P037"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "solvable"
+   ],
+   "cohorts": [
+    "pilot"
+   ]
+  },
+  {
+   "profile_k1": 1,
+   "profile_k2": 0.600925,
+   "fiber_size": 1,
+   "group_ids": [
+    "pilot:P036"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "solvable"
+   ],
+   "cohorts": [
+    "pilot"
+   ]
+  },
+  {
+   "profile_k1": 1,
+   "profile_k2": 0.622325,
+   "fiber_size": 1,
+   "group_ids": [
+    "pilot:P035"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "solvable"
+   ],
+   "cohorts": [
+    "pilot"
+   ]
+  },
+  {
+   "profile_k1": 1,
+   "profile_k2": 0.644532,
+   "fiber_size": 1,
+   "group_ids": [
+    "pilot:P034"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "solvable"
+   ],
+   "cohorts": [
+    "pilot"
+   ]
+  },
+  {
+   "profile_k1": 1,
+   "profile_k2": 0.678104,
+   "fiber_size": 2,
+   "group_ids": [
+    "pilot:P033",
+    "seed:seed_C7"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "solvable"
+   ],
+   "cohorts": [
+    "ingested_seed",
+    "pilot"
+   ]
+  },
+  {
+   "profile_k1": 1,
+   "profile_k2": 0.715338,
+   "fiber_size": 1,
+   "group_ids": [
+    "pilot:P032"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "solvable"
+   ],
+   "cohorts": [
+    "pilot"
+   ]
+  },
+  {
+   "profile_k1": 1,
+   "profile_k2": 0.815465,
+   "fiber_size": 2,
+   "group_ids": [
+    "atlas:506",
+    "atlas:573"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "finite-other"
+   ],
+   "cohorts": [
+    "atlas"
+   ]
+  },
+  {
+   "profile_k1": 1,
+   "profile_k2": 1.0,
+   "fiber_size": 5,
+   "group_ids": [
+    "atlas:375",
+    "atlas:504",
+    "atlas:538",
+    "atlas:571",
+    "seed:seed_adding_machine_2state"
+   ],
+   "mixed_label_flag": true,
+   "structural_labels": [
+    "finite-other",
+    "solvable"
+   ],
+   "cohorts": [
+    "atlas",
+    "ingested_seed"
+   ]
+  },
+  {
+   "profile_k1": 2,
+   "profile_k2": 0.014057,
+   "fiber_size": 1,
+   "group_ids": [
+    "pilot:P013"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "simple"
+   ],
+   "cohorts": [
+    "pilot"
+   ]
+  },
+  {
+   "profile_k1": 2,
+   "profile_k2": 0.018142,
+   "fiber_size": 1,
+   "group_ids": [
+    "pilot:P012"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "simple"
+   ],
+   "cohorts": [
+    "pilot"
+   ]
+  },
+  {
+   "profile_k1": 2,
+   "profile_k2": 0.024968,
+   "fiber_size": 1,
+   "group_ids": [
+    "pilot:P011"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "simple"
+   ],
+   "cohorts": [
+    "pilot"
+   ]
+  },
+  {
+   "profile_k1": 2,
+   "profile_k2": 0.029122,
+   "fiber_size": 1,
+   "group_ids": [
+    "pilot:P010"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "simple"
+   ],
+   "cohorts": [
+    "pilot"
+   ]
+  },
+  {
+   "profile_k1": 2,
+   "profile_k2": 0.034682,
+   "fiber_size": 1,
+   "group_ids": [
+    "pilot:P009"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "simple"
+   ],
+   "cohorts": [
+    "pilot"
+   ]
+  },
+  {
+   "profile_k1": 2,
+   "profile_k2": 0.038216,
+   "fiber_size": 1,
+   "group_ids": [
+    "direction:extrap_A15"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "simple"
+   ],
+   "cohorts": [
+    "direction_group"
+   ]
+  },
+  {
+   "profile_k1": 2,
+   "profile_k2": 0.042441,
+   "fiber_size": 1,
+   "group_ids": [
+    "pilot:P008"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "simple"
+   ],
+   "cohorts": [
+    "pilot"
+   ]
+  },
+  {
+   "profile_k1": 2,
+   "profile_k2": 0.053888,
+   "fiber_size": 1,
+   "group_ids": [
+    "pilot:P007"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "simple"
+   ],
+   "cohorts": [
+    "pilot"
+   ]
+  },
+  {
+   "profile_k1": 2,
+   "profile_k2": 0.072146,
+   "fiber_size": 1,
+   "group_ids": [
+    "pilot:P006"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "simple"
+   ],
+   "cohorts": [
+    "pilot"
+   ]
+  },
+  {
+   "profile_k1": 2,
+   "profile_k2": 0.085866,
+   "fiber_size": 1,
+   "group_ids": [
+    "pilot:P005"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "simple"
+   ],
+   "cohorts": [
+    "pilot"
+   ]
+  },
+  {
+   "profile_k1": 2,
+   "profile_k2": 0.104901,
+   "fiber_size": 1,
+   "group_ids": [
+    "pilot:P004"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "simple"
+   ],
+   "cohorts": [
+    "pilot"
+   ]
+  },
+  {
+   "profile_k1": 2,
+   "profile_k2": 0.132753,
+   "fiber_size": 2,
+   "group_ids": [
+    "pilot:P003",
+    "seed:seed_A7"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "simple"
+   ],
+   "cohorts": [
+    "ingested_seed",
+    "pilot"
+   ]
+  },
+  {
+   "profile_k1": 2,
+   "profile_k2": 0.17664,
+   "fiber_size": 2,
+   "group_ids": [
+    "pilot:P002",
+    "seed:seed_A6"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "simple"
+   ],
+   "cohorts": [
+    "ingested_seed",
+    "pilot"
+   ]
+  },
+  {
+   "profile_k1": 2,
+   "profile_k2": 0.253941,
+   "fiber_size": 2,
+   "group_ids": [
+    "pilot:P001",
+    "seed:seed_A5"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "simple"
+   ],
+   "cohorts": [
+    "ingested_seed",
+    "pilot"
+   ]
+  },
+  {
+   "profile_k1": 2,
+   "profile_k2": 0.815465,
+   "fiber_size": 16,
+   "group_ids": [
+    "atlas:508",
+    "atlas:510",
+    "atlas:517",
+    "atlas:519",
+    "atlas:525",
+    "atlas:531",
+    "atlas:577",
+    "atlas:9",
+    "seed:osin_01_4e11231e",
+    "seed:osin_02_7b2ade7a",
+    "seed:osin_03_6ccf71fc",
+    "seed:osin_04_49a8115a",
+    "seed:osin_06_658d1b44",
+    "seed:osin_07_6819746a",
+    "seed:osin_08_6fa2d888",
+    "seed:synth_01_76df65d8"
+   ],
+   "mixed_label_flag": true,
+   "structural_labels": [
+    "finite-other",
+    "other",
+    "self-similar-branch",
+    "solvable"
+   ],
+   "cohorts": [
+    "atlas",
+    "ingested_seed"
+   ]
+  },
+  {
+   "profile_k1": 2,
+   "profile_k2": 0.820192,
+   "fiber_size": 1,
+   "group_ids": [
+    "atlas:524"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "other"
+   ],
+   "cohorts": [
+    "atlas"
+   ]
+  },
+  {
+   "profile_k1": 2,
+   "profile_k2": 0.820392,
+   "fiber_size": 2,
+   "group_ids": [
+    "atlas:515",
+    "atlas:522"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "other"
+   ],
+   "cohorts": [
+    "atlas"
+   ]
+  },
+  {
+   "profile_k1": 2,
+   "profile_k2": 0.82061,
+   "fiber_size": 1,
+   "group_ids": [
+    "atlas:509"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "other"
+   ],
+   "cohorts": [
+    "atlas"
+   ]
+  },
+  {
+   "profile_k1": 2,
+   "profile_k2": 0.822466,
+   "fiber_size": 1,
+   "group_ids": [
+    "atlas:536"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "other"
+   ],
+   "cohorts": [
+    "atlas"
+   ]
+  },
+  {
+   "profile_k1": 2,
+   "profile_k2": 0.825063,
+   "fiber_size": 1,
+   "group_ids": [
+    "atlas:528"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "other"
+   ],
+   "cohorts": [
+    "atlas"
+   ]
+  },
+  {
+   "profile_k1": 2,
+   "profile_k2": 0.827554,
+   "fiber_size": 1,
+   "group_ids": [
+    "atlas:527"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "other"
+   ],
+   "cohorts": [
+    "atlas"
+   ]
+  },
+  {
+   "profile_k1": 2,
+   "profile_k2": 0.830722,
+   "fiber_size": 1,
+   "group_ids": [
+    "atlas:521"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "solvable"
+   ],
+   "cohorts": [
+    "atlas"
+   ]
+  },
+  {
+   "profile_k1": 2,
+   "profile_k2": 0.833023,
+   "fiber_size": 1,
+   "group_ids": [
+    "atlas:529"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "other"
+   ],
+   "cohorts": [
+    "atlas"
+   ]
+  },
+  {
+   "profile_k1": 2,
+   "profile_k2": 0.840606,
+   "fiber_size": 1,
+   "group_ids": [
+    "atlas:514"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "solvable"
+   ],
+   "cohorts": [
+    "atlas"
+   ]
+  },
+  {
+   "profile_k1": 2,
+   "profile_k2": 0.859719,
+   "fiber_size": 2,
+   "group_ids": [
+    "atlas:532",
+    "seed:longrun_01_9555f936"
+   ],
+   "mixed_label_flag": true,
+   "structural_labels": [
+    "finite-other",
+    "other"
+   ],
+   "cohorts": [
+    "atlas",
+    "ingested_seed"
+   ]
+  },
+  {
+   "profile_k1": 2,
+   "profile_k2": 0.871565,
+   "fiber_size": 2,
+   "group_ids": [
+    "atlas:505",
+    "atlas:507"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "other"
+   ],
+   "cohorts": [
+    "atlas"
+   ]
+  },
+  {
+   "profile_k1": 2,
+   "profile_k2": 0.874738,
+   "fiber_size": 1,
+   "group_ids": [
+    "seed:longrun_02_126734cb"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "other"
+   ],
+   "cohorts": [
+    "ingested_seed"
+   ]
+  },
+  {
+   "profile_k1": 2,
+   "profile_k2": 0.875762,
+   "fiber_size": 1,
+   "group_ids": [
+    "atlas:503"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "other"
+   ],
+   "cohorts": [
+    "atlas"
+   ]
+  },
+  {
+   "profile_k1": 2,
+   "profile_k2": 0.886853,
+   "fiber_size": 4,
+   "group_ids": [
+    "atlas:520",
+    "atlas:534",
+    "atlas:582",
+    "seed:seed_S3_trivial_sections"
+   ],
+   "mixed_label_flag": true,
+   "structural_labels": [
+    "finite-other",
+    "solvable"
+   ],
+   "cohorts": [
+    "atlas",
+    "ingested_seed"
+   ]
+  },
+  {
+   "profile_k1": 2,
+   "profile_k2": 0.918414,
+   "fiber_size": 1,
+   "group_ids": [
+    "atlas:526"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "finite-other"
+   ],
+   "cohorts": [
+    "atlas"
+   ]
+  },
+  {
+   "profile_k1": 2,
+   "profile_k2": 0.936209,
+   "fiber_size": 2,
+   "group_ids": [
+    "atlas:598",
+    "seed:counterex_01_b4b718cd"
+   ],
+   "mixed_label_flag": true,
+   "structural_labels": [
+    "finite-other",
+    "other"
+   ],
+   "cohorts": [
+    "atlas",
+    "ingested_seed"
+   ]
+  },
+  {
+   "profile_k1": 2,
+   "profile_k2": 0.955583,
+   "fiber_size": 1,
+   "group_ids": [
+    "atlas:588"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "other"
+   ],
+   "cohorts": [
+    "atlas"
+   ]
+  },
+  {
+   "profile_k1": 2,
+   "profile_k2": 0.965931,
+   "fiber_size": 1,
+   "group_ids": [
+    "atlas:533"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "other"
+   ],
+   "cohorts": [
+    "atlas"
+   ]
+  },
+  {
+   "profile_k1": 2,
+   "profile_k2": 0.972368,
+   "fiber_size": 2,
+   "group_ids": [
+    "atlas:535",
+    "atlas:603"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "other"
+   ],
+   "cohorts": [
+    "atlas"
+   ]
+  },
+  {
+   "profile_k1": 2,
+   "profile_k2": 1.0,
+   "fiber_size": 36,
+   "group_ids": [
+    "atlas:12",
+    "atlas:13",
+    "atlas:131",
+    "atlas:132",
+    "atlas:14",
+    "atlas:15",
+    "atlas:19",
+    "atlas:2",
+    "atlas:23",
+    "atlas:24",
+    "atlas:253",
+    "atlas:37",
+    "atlas:374",
+    "atlas:380",
+    "atlas:381",
+    "atlas:382",
+    "atlas:390",
+    "atlas:396",
+    "atlas:50",
+    "atlas:51",
+    "atlas:511",
+    "atlas:512",
+    "atlas:513",
+    "atlas:518",
+    "atlas:523",
+    "atlas:530",
+    "atlas:544",
+    "atlas:545",
+    "atlas:548",
+    "atlas:549",
+    "atlas:554",
+    "atlas:572",
+    "atlas:581",
+    "atlas:6",
+    "atlas:91",
+    "seed:seed_lamplighter_2state"
+   ],
+   "mixed_label_flag": true,
+   "structural_labels": [
+    "finite-other",
+    "self-similar-nonbranch",
+    "solvable"
+   ],
+   "cohorts": [
+    "atlas",
+    "ingested_seed"
+   ]
+  },
+  {
+   "profile_k1": 3,
+   "profile_k2": 0.041018,
+   "fiber_size": 1,
+   "group_ids": [
+    "pilot:P022"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "finite-other"
+   ],
+   "cohorts": [
+    "pilot"
+   ]
+  },
+  {
+   "profile_k1": 3,
+   "profile_k2": 0.05252,
+   "fiber_size": 1,
+   "group_ids": [
+    "pilot:P021"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "finite-other"
+   ],
+   "cohorts": [
+    "pilot"
+   ]
+  },
+  {
+   "profile_k1": 3,
+   "profile_k2": 0.071341,
+   "fiber_size": 1,
+   "group_ids": [
+    "pilot:P020"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "finite-other"
+   ],
+   "cohorts": [
+    "pilot"
+   ]
+  },
+  {
+   "profile_k1": 3,
+   "profile_k2": 0.097297,
+   "fiber_size": 1,
+   "group_ids": [
+    "pilot:P019"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "finite-other"
+   ],
+   "cohorts": [
+    "pilot"
+   ]
+  },
+  {
+   "profile_k1": 3,
+   "profile_k2": 0.145936,
+   "fiber_size": 1,
+   "group_ids": [
+    "pilot:P018"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "finite-other"
+   ],
+   "cohorts": [
+    "pilot"
+   ]
+  },
+  {
+   "profile_k1": 3,
+   "profile_k2": 0.189147,
+   "fiber_size": 1,
+   "group_ids": [
+    "pilot:P017"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "finite-other"
+   ],
+   "cohorts": [
+    "pilot"
+   ]
+  },
+  {
+   "profile_k1": 3,
+   "profile_k2": 0.260128,
+   "fiber_size": 1,
+   "group_ids": [
+    "pilot:P016"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "finite-other"
+   ],
+   "cohorts": [
+    "pilot"
+   ]
+  },
+  {
+   "profile_k1": 3,
+   "profile_k2": 0.391582,
+   "fiber_size": 1,
+   "group_ids": [
+    "pilot:P015"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "finite-other"
+   ],
+   "cohorts": [
+    "pilot"
+   ]
+  },
+  {
+   "profile_k1": 3,
+   "profile_k2": 0.505227,
+   "fiber_size": 2,
+   "group_ids": [
+    "pilot:P014",
+    "seed:seed_A5xC2^3"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "finite-other"
+   ],
+   "cohorts": [
+    "ingested_seed",
+    "pilot"
+   ]
+  },
+  {
+   "profile_k1": 3,
+   "profile_k2": 0.815465,
+   "fiber_size": 3,
+   "group_ids": [
+    "atlas:563",
+    "atlas:576",
+    "atlas:8"
+   ],
+   "mixed_label_flag": true,
+   "structural_labels": [
+    "other",
+    "self-similar-branch"
+   ],
+   "cohorts": [
+    "atlas"
+   ]
+  },
+  {
+   "profile_k1": 3,
+   "profile_k2": 0.828955,
+   "fiber_size": 2,
+   "group_ids": [
+    "atlas:565",
+    "atlas:567"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "other"
+   ],
+   "cohorts": [
+    "atlas"
+   ]
+  },
+  {
+   "profile_k1": 3,
+   "profile_k2": 0.830722,
+   "fiber_size": 1,
+   "group_ids": [
+    "atlas:574"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "other"
+   ],
+   "cohorts": [
+    "atlas"
+   ]
+  },
+  {
+   "profile_k1": 3,
+   "profile_k2": 0.836142,
+   "fiber_size": 2,
+   "group_ids": [
+    "atlas:569",
+    "atlas:595"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "other"
+   ],
+   "cohorts": [
+    "atlas"
+   ]
+  },
+  {
+   "profile_k1": 3,
+   "profile_k2": 0.840606,
+   "fiber_size": 3,
+   "group_ids": [
+    "atlas:592",
+    "atlas:602",
+    "seed:osin_05_7ecf8567"
+   ],
+   "mixed_label_flag": true,
+   "structural_labels": [
+    "other",
+    "solvable"
+   ],
+   "cohorts": [
+    "atlas",
+    "ingested_seed"
+   ]
+  },
+  {
+   "profile_k1": 3,
+   "profile_k2": 0.847531,
+   "fiber_size": 2,
+   "group_ids": [
+    "atlas:579",
+    "atlas:580"
+   ],
+   "mixed_label_flag": true,
+   "structural_labels": [
+    "other",
+    "solvable"
+   ],
+   "cohorts": [
+    "atlas"
+   ]
+  },
+  {
+   "profile_k1": 3,
+   "profile_k2": 0.859719,
+   "fiber_size": 2,
+   "group_ids": [
+    "atlas:586",
+    "atlas:600"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "finite-other"
+   ],
+   "cohorts": [
+    "atlas"
+   ]
+  },
+  {
+   "profile_k1": 3,
+   "profile_k2": 0.870581,
+   "fiber_size": 1,
+   "group_ids": [
+    "atlas:7"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "self-similar-branch"
+   ],
+   "cohorts": [
+    "atlas"
+   ]
+  },
+  {
+   "profile_k1": 3,
+   "profile_k2": 0.871565,
+   "fiber_size": 2,
+   "group_ids": [
+    "atlas:564",
+    "atlas:566"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "other"
+   ],
+   "cohorts": [
+    "atlas"
+   ]
+  },
+  {
+   "profile_k1": 3,
+   "profile_k2": 0.874738,
+   "fiber_size": 10,
+   "group_ids": [
+    "seed:counterex_02_1999c776",
+    "seed:counterex_03_27537034",
+    "seed:counterex_07_85ea89e5",
+    "seed:counterex_10_6fdea22e",
+    "seed:counterex_11_f8945264",
+    "seed:counterex_14_13f0e576",
+    "seed:counterex_16_1de1e453",
+    "seed:counterex_19_7108e41d",
+    "seed:longrun_03_d7a1e5a3",
+    "seed:longrun_04_14d9a2ab"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "other"
+   ],
+   "cohorts": [
+    "ingested_seed"
+   ]
+  },
+  {
+   "profile_k1": 3,
+   "profile_k2": 0.879693,
+   "fiber_size": 1,
+   "group_ids": [
+    "atlas:562"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "other"
+   ],
+   "cohorts": [
+    "atlas"
+   ]
+  },
+  {
+   "profile_k1": 3,
+   "profile_k2": 0.886853,
+   "fiber_size": 1,
+   "group_ids": [
+    "atlas:587"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "finite-other"
+   ],
+   "cohorts": [
+    "atlas"
+   ]
+  },
+  {
+   "profile_k1": 3,
+   "profile_k2": 0.918414,
+   "fiber_size": 5,
+   "group_ids": [
+    "atlas:584",
+    "seed:counterex_05_3a3f5fbd",
+    "seed:counterex_06_41fd1da6",
+    "seed:counterex_13_ddba8801",
+    "seed:counterex_18_d0423a5f"
+   ],
+   "mixed_label_flag": true,
+   "structural_labels": [
+    "finite-other",
+    "other"
+   ],
+   "cohorts": [
+    "atlas",
+    "ingested_seed"
+   ]
+  },
+  {
+   "profile_k1": 3,
+   "profile_k2": 0.936209,
+   "fiber_size": 6,
+   "group_ids": [
+    "atlas:599",
+    "seed:counterex_04_00ef2b66",
+    "seed:counterex_09_26766ffb",
+    "seed:counterex_12_53be0c7f",
+    "seed:counterex_15_18353d87",
+    "seed:counterex_17_0cc12ffe"
+   ],
+   "mixed_label_flag": true,
+   "structural_labels": [
+    "other",
+    "solvable"
+   ],
+   "cohorts": [
+    "atlas",
+    "ingested_seed"
+   ]
+  },
+  {
+   "profile_k1": 3,
+   "profile_k2": 0.947631,
+   "fiber_size": 1,
+   "group_ids": [
+    "atlas:596"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "other"
+   ],
+   "cohorts": [
+    "atlas"
+   ]
+  },
+  {
+   "profile_k1": 3,
+   "profile_k2": 0.961439,
+   "fiber_size": 2,
+   "group_ids": [
+    "atlas:593",
+    "atlas:594"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "other"
+   ],
+   "cohorts": [
+    "atlas"
+   ]
+  },
+  {
+   "profile_k1": 3,
+   "profile_k2": 0.965931,
+   "fiber_size": 2,
+   "group_ids": [
+    "atlas:590",
+    "atlas:601"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "other"
+   ],
+   "cohorts": [
+    "atlas"
+   ]
+  },
+  {
+   "profile_k1": 3,
+   "profile_k2": 0.969485,
+   "fiber_size": 2,
+   "group_ids": [
+    "atlas:575",
+    "atlas:604"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "other"
+   ],
+   "cohorts": [
+    "atlas"
+   ]
+  },
+  {
+   "profile_k1": 3,
+   "profile_k2": 1.0,
+   "fiber_size": 51,
+   "group_ids": [
+    "atlas:377",
+    "atlas:378",
+    "atlas:379",
+    "atlas:383",
+    "atlas:384",
+    "atlas:385",
+    "atlas:386",
+    "atlas:387",
+    "atlas:388",
+    "atlas:389",
+    "atlas:391",
+    "atlas:392",
+    "atlas:393",
+    "atlas:394",
+    "atlas:395",
+    "atlas:397",
+    "atlas:398",
+    "atlas:399",
+    "atlas:400",
+    "atlas:401",
+    "atlas:402",
+    "atlas:403",
+    "atlas:404",
+    "atlas:405",
+    "atlas:406",
+    "atlas:407",
+    "atlas:408",
+    "atlas:409",
+    "atlas:410",
+    "atlas:411",
+    "atlas:412",
+    "atlas:413",
+    "atlas:414",
+    "atlas:415",
+    "atlas:416",
+    "atlas:539",
+    "atlas:540",
+    "atlas:542",
+    "atlas:543",
+    "atlas:546",
+    "atlas:551",
+    "atlas:553",
+    "atlas:556",
+    "atlas:557",
+    "atlas:568",
+    "atlas:570",
+    "atlas:583",
+    "atlas:585",
+    "atlas:589",
+    "atlas:591",
+    "atlas:597"
+   ],
+   "mixed_label_flag": true,
+   "structural_labels": [
+    "finite-other",
+    "other",
+    "solvable"
+   ],
+   "cohorts": [
+    "atlas"
+   ]
+  },
+  {
+   "profile_k1": 4,
+   "profile_k2": 0.04968,
+   "fiber_size": 1,
+   "group_ids": [
+    "pilot:P031"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "finite-other"
+   ],
+   "cohorts": [
+    "pilot"
+   ]
+  },
+  {
+   "profile_k1": 4,
+   "profile_k2": 0.063451,
+   "fiber_size": 1,
+   "group_ids": [
+    "pilot:P030"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "finite-other"
+   ],
+   "cohorts": [
+    "pilot"
+   ]
+  },
+  {
+   "profile_k1": 4,
+   "profile_k2": 0.085834,
+   "fiber_size": 1,
+   "group_ids": [
+    "pilot:P029"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "finite-other"
+   ],
+   "cohorts": [
+    "pilot"
+   ]
+  },
+  {
+   "profile_k1": 4,
+   "profile_k2": 0.116402,
+   "fiber_size": 1,
+   "group_ids": [
+    "pilot:P028"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "finite-other"
+   ],
+   "cohorts": [
+    "pilot"
+   ]
+  },
+  {
+   "profile_k1": 4,
+   "profile_k2": 0.172763,
+   "fiber_size": 1,
+   "group_ids": [
+    "pilot:P027"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "finite-other"
+   ],
+   "cohorts": [
+    "pilot"
+   ]
+  },
+  {
+   "profile_k1": 4,
+   "profile_k2": 0.221854,
+   "fiber_size": 1,
+   "group_ids": [
+    "pilot:P026"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "finite-other"
+   ],
+   "cohorts": [
+    "pilot"
+   ]
+  },
+  {
+   "profile_k1": 4,
+   "profile_k2": 0.300559,
+   "fiber_size": 1,
+   "group_ids": [
+    "pilot:P025"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "finite-other"
+   ],
+   "cohorts": [
+    "pilot"
+   ]
+  },
+  {
+   "profile_k1": 4,
+   "profile_k2": 0.440287,
+   "fiber_size": 1,
+   "group_ids": [
+    "pilot:P024"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "finite-other"
+   ],
+   "cohorts": [
+    "pilot"
+   ]
+  },
+  {
+   "profile_k1": 4,
+   "profile_k2": 0.555169,
+   "fiber_size": 1,
+   "group_ids": [
+    "pilot:P023"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "finite-other"
+   ],
+   "cohorts": [
+    "pilot"
+   ]
+  },
+  {
+   "profile_k1": 4,
+   "profile_k2": 0.840606,
+   "fiber_size": 3,
+   "group_ids": [
+    "seed:synth_02_e7b553b6",
+    "seed:synth_03_7425d622",
+    "seed:synth_04_20ef5646"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "other"
+   ],
+   "cohorts": [
+    "ingested_seed"
+   ]
+  },
+  {
+   "profile_k1": 4,
+   "profile_k2": 0.874738,
+   "fiber_size": 1,
+   "group_ids": [
+    "seed:counterex_08_4b106533"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "other"
+   ],
+   "cohorts": [
+    "ingested_seed"
+   ]
+  },
+  {
+   "profile_k1": 4,
+   "profile_k2": 1.0,
+   "fiber_size": 29,
+   "group_ids": [
+    "atlas:1",
+    "atlas:101",
+    "atlas:111",
+    "atlas:121",
+    "atlas:16",
+    "atlas:17",
+    "atlas:18",
+    "atlas:20",
+    "atlas:21",
+    "atlas:22",
+    "atlas:29",
+    "atlas:3",
+    "atlas:31",
+    "atlas:35",
+    "atlas:39",
+    "atlas:43",
+    "atlas:45",
+    "atlas:537",
+    "atlas:547",
+    "atlas:550",
+    "atlas:552",
+    "atlas:555",
+    "atlas:558",
+    "atlas:559",
+    "atlas:560",
+    "atlas:561",
+    "atlas:61",
+    "atlas:71",
+    "atlas:81"
+   ],
+   "mixed_label_flag": true,
+   "structural_labels": [
+    "other",
+    "self-similar-branch",
+    "solvable"
+   ],
+   "cohorts": [
+    "atlas"
+   ]
+  },
+  {
+   "profile_k1": 5,
+   "profile_k2": 0.197957,
+   "fiber_size": 1,
+   "group_ids": [
+    "direction:extrap_A12_x_C2^5"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "finite-other"
+   ],
+   "cohorts": [
+    "direction_group"
+   ]
+  },
+  {
+   "profile_k1": 5,
+   "profile_k2": 0.815465,
+   "fiber_size": 3,
+   "group_ids": [
+    "seed:synth_05_b96d9a33",
+    "seed:synth_06_5f29ce83",
+    "seed:synth_07_d83cc363"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "solvable"
+   ],
+   "cohorts": [
+    "ingested_seed"
+   ]
+  },
+  {
+   "profile_k1": 6,
+   "profile_k2": 1.0,
+   "fiber_size": 12,
+   "group_ids": [
+    "atlas:103",
+    "atlas:107",
+    "atlas:119",
+    "atlas:123",
+    "atlas:127",
+    "atlas:55",
+    "atlas:59",
+    "atlas:63",
+    "atlas:75",
+    "atlas:79",
+    "atlas:87",
+    "atlas:95"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "other"
+   ],
+   "cohorts": [
+    "atlas"
+   ]
+  },
+  {
+   "profile_k1": 7,
+   "profile_k2": 1.0,
+   "fiber_size": 12,
+   "group_ids": [
+    "atlas:108",
+    "atlas:112",
+    "atlas:115",
+    "atlas:120",
+    "atlas:62",
+    "atlas:67",
+    "atlas:70",
+    "atlas:74",
+    "atlas:83",
+    "atlas:84",
+    "atlas:98",
+    "atlas:99"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "other"
+   ],
+   "cohorts": [
+    "atlas"
+   ]
+  },
+  {
+   "profile_k1": 8,
+   "profile_k2": 1.0,
+   "fiber_size": 22,
+   "group_ids": [
+    "atlas:10",
+    "atlas:11",
+    "atlas:25",
+    "atlas:26",
+    "atlas:27",
+    "atlas:28",
+    "atlas:30",
+    "atlas:32",
+    "atlas:33",
+    "atlas:34",
+    "atlas:36",
+    "atlas:38",
+    "atlas:4",
+    "atlas:40",
+    "atlas:41",
+    "atlas:42",
+    "atlas:44",
+    "atlas:46",
+    "atlas:47",
+    "atlas:48",
+    "atlas:49",
+    "atlas:5"
+   ],
+   "mixed_label_flag": true,
+   "structural_labels": [
+    "other",
+    "solvable"
+   ],
+   "cohorts": [
+    "atlas"
+   ]
+  },
+  {
+   "profile_k1": 9,
+   "profile_k2": 1.0,
+   "fiber_size": 24,
+   "group_ids": [
+    "atlas:102",
+    "atlas:106",
+    "atlas:109",
+    "atlas:110",
+    "atlas:114",
+    "atlas:116",
+    "atlas:117",
+    "atlas:124",
+    "atlas:126",
+    "atlas:56",
+    "atlas:58",
+    "atlas:65",
+    "atlas:66",
+    "atlas:68",
+    "atlas:72",
+    "atlas:73",
+    "atlas:76",
+    "atlas:80",
+    "atlas:85",
+    "atlas:86",
+    "atlas:89",
+    "atlas:93",
+    "atlas:96",
+    "atlas:97"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "other"
+   ],
+   "cohorts": [
+    "atlas"
+   ]
+  },
+  {
+   "profile_k1": 10,
+   "profile_k2": 1.0,
+   "fiber_size": 24,
+   "group_ids": [
+    "atlas:100",
+    "atlas:104",
+    "atlas:105",
+    "atlas:113",
+    "atlas:118",
+    "atlas:122",
+    "atlas:125",
+    "atlas:128",
+    "atlas:129",
+    "atlas:130",
+    "atlas:52",
+    "atlas:53",
+    "atlas:54",
+    "atlas:57",
+    "atlas:60",
+    "atlas:64",
+    "atlas:69",
+    "atlas:77",
+    "atlas:78",
+    "atlas:82",
+    "atlas:88",
+    "atlas:90",
+    "atlas:92",
+    "atlas:94"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "other"
+   ],
+   "cohorts": [
+    "atlas"
+   ]
+  },
+  {
+   "profile_k1": 11,
+   "profile_k2": 1.0,
+   "fiber_size": 120,
+   "group_ids": [
+    "atlas:137",
+    "atlas:139",
+    "atlas:143",
+    "atlas:146",
+    "atlas:147",
+    "atlas:149",
+    "atlas:151",
+    "atlas:153",
+    "atlas:154",
+    "atlas:157",
+    "atlas:161",
+    "atlas:164",
+    "atlas:165",
+    "atlas:166",
+    "atlas:173",
+    "atlas:174",
+    "atlas:175",
+    "atlas:176",
+    "atlas:177",
+    "atlas:178",
+    "atlas:179",
+    "atlas:181",
+    "atlas:182",
+    "atlas:183",
+    "atlas:185",
+    "atlas:187",
+    "atlas:189",
+    "atlas:191",
+    "atlas:193",
+    "atlas:195",
+    "atlas:196",
+    "atlas:197",
+    "atlas:198",
+    "atlas:199",
+    "atlas:202",
+    "atlas:203",
+    "atlas:207",
+    "atlas:208",
+    "atlas:209",
+    "atlas:211",
+    "atlas:215",
+    "atlas:219",
+    "atlas:220",
+    "atlas:221",
+    "atlas:224",
+    "atlas:227",
+    "atlas:228",
+    "atlas:229",
+    "atlas:231",
+    "atlas:233",
+    "atlas:234",
+    "atlas:235",
+    "atlas:236",
+    "atlas:238",
+    "atlas:239",
+    "atlas:242",
+    "atlas:245",
+    "atlas:247",
+    "atlas:248",
+    "atlas:251",
+    "atlas:255",
+    "atlas:258",
+    "atlas:259",
+    "atlas:261",
+    "atlas:264",
+    "atlas:267",
+    "atlas:268",
+    "atlas:270",
+    "atlas:271",
+    "atlas:272",
+    "atlas:273",
+    "atlas:275",
+    "atlas:277",
+    "atlas:278",
+    "atlas:279",
+    "atlas:282",
+    "atlas:285",
+    "atlas:286",
+    "atlas:287",
+    "atlas:291",
+    "atlas:295",
+    "atlas:297",
+    "atlas:298",
+    "atlas:299",
+    "atlas:303",
+    "atlas:304",
+    "atlas:307",
+    "atlas:308",
+    "atlas:309",
+    "atlas:310",
+    "atlas:311",
+    "atlas:313",
+    "atlas:315",
+    "atlas:317",
+    "atlas:319",
+    "atlas:321",
+    "atlas:323",
+    "atlas:324",
+    "atlas:325",
+    "atlas:327",
+    "atlas:328",
+    "atlas:329",
+    "atlas:330",
+    "atlas:331",
+    "atlas:332",
+    "atlas:333",
+    "atlas:340",
+    "atlas:341",
+    "atlas:342",
+    "atlas:345",
+    "atlas:349",
+    "atlas:352",
+    "atlas:353",
+    "atlas:355",
+    "atlas:357",
+    "atlas:359",
+    "atlas:360",
+    "atlas:363",
+    "atlas:367",
+    "atlas:369"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "other"
+   ],
+   "cohorts": [
+    "atlas"
+   ]
+  },
+  {
+   "profile_k1": 12,
+   "profile_k2": 1.0,
+   "fiber_size": 90,
+   "group_ids": [
+    "atlas:133",
+    "atlas:134",
+    "atlas:135",
+    "atlas:136",
+    "atlas:138",
+    "atlas:140",
+    "atlas:141",
+    "atlas:142",
+    "atlas:144",
+    "atlas:145",
+    "atlas:150",
+    "atlas:152",
+    "atlas:156",
+    "atlas:158",
+    "atlas:159",
+    "atlas:160",
+    "atlas:162",
+    "atlas:163",
+    "atlas:168",
+    "atlas:169",
+    "atlas:171",
+    "atlas:172",
+    "atlas:186",
+    "atlas:188",
+    "atlas:192",
+    "atlas:194",
+    "atlas:204",
+    "atlas:206",
+    "atlas:210",
+    "atlas:212",
+    "atlas:213",
+    "atlas:214",
+    "atlas:216",
+    "atlas:217",
+    "atlas:222",
+    "atlas:223",
+    "atlas:225",
+    "atlas:226",
+    "atlas:240",
+    "atlas:241",
+    "atlas:243",
+    "atlas:244",
+    "atlas:249",
+    "atlas:250",
+    "atlas:252",
+    "atlas:254",
+    "atlas:256",
+    "atlas:257",
+    "atlas:262",
+    "atlas:263",
+    "atlas:265",
+    "atlas:266",
+    "atlas:280",
+    "atlas:281",
+    "atlas:283",
+    "atlas:284",
+    "atlas:289",
+    "atlas:290",
+    "atlas:292",
+    "atlas:293",
+    "atlas:294",
+    "atlas:296",
+    "atlas:300",
+    "atlas:302",
+    "atlas:312",
+    "atlas:314",
+    "atlas:318",
+    "atlas:320",
+    "atlas:334",
+    "atlas:335",
+    "atlas:337",
+    "atlas:338",
+    "atlas:343",
+    "atlas:344",
+    "atlas:346",
+    "atlas:347",
+    "atlas:348",
+    "atlas:350",
+    "atlas:354",
+    "atlas:356",
+    "atlas:361",
+    "atlas:362",
+    "atlas:364",
+    "atlas:365",
+    "atlas:366",
+    "atlas:368",
+    "atlas:370",
+    "atlas:371",
+    "atlas:372",
+    "atlas:373"
+   ],
+   "mixed_label_flag": true,
+   "structural_labels": [
+    "other",
+    "solvable"
+   ],
+   "cohorts": [
+    "atlas"
+   ]
+  },
+  {
+   "profile_k1": 16,
+   "profile_k2": 1.0,
+   "fiber_size": 30,
+   "group_ids": [
+    "atlas:148",
+    "atlas:155",
+    "atlas:167",
+    "atlas:170",
+    "atlas:180",
+    "atlas:184",
+    "atlas:190",
+    "atlas:200",
+    "atlas:201",
+    "atlas:205",
+    "atlas:218",
+    "atlas:230",
+    "atlas:232",
+    "atlas:237",
+    "atlas:246",
+    "atlas:260",
+    "atlas:269",
+    "atlas:274",
+    "atlas:276",
+    "atlas:288",
+    "atlas:301",
+    "atlas:305",
+    "atlas:306",
+    "atlas:316",
+    "atlas:322",
+    "atlas:326",
+    "atlas:336",
+    "atlas:339",
+    "atlas:351",
+    "atlas:358"
+   ],
+   "mixed_label_flag": false,
+   "structural_labels": [
+    "other"
+   ],
+   "cohorts": [
+    "atlas"
+   ]
+  }
+ ]
+}

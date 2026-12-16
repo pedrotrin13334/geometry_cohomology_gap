@@ -1,0 +1,11 @@
+label_a,label_b,min_distance,overlap_flag
+solvable,self-similar-branch,0.0000000000,true
+solvable,self-similar-nonbranch,0.0000000000,true
+solvable,finite-other,0.0000000000,true
+solvable,other,0.0000000000,true
+self-similar-branch,self-similar-nonbranch,0.0000000000,true
+self-similar-branch,finite-other,0.0000000000,true
+self-similar-branch,other,0.0000000000,true
+self-similar-nonbranch,finite-other,0.0000000000,true
+self-similar-nonbranch,other,0.0000000000,true
+finite-other,other,0.0000000000,true
