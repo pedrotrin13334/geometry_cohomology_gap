@@ -1,0 +1,43 @@
+{
+ "generated_at": "2026-12-16T05:50:55Z",
+ "elapsed_seconds": 0.91,
+ "base_S": 4,
+ "base_A": 3,
+ "base_order_G3": 41472,
+ "added_states": [
+  {
+   "state": 4,
+   "nonidentity_depth1_4": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "level3_in_base_G3": false,
+   "level3_identity": false
+  },
+  {
+   "state": 5,
+   "nonidentity_depth1_4": [
+    false,
+    false,
+    true,
+    true
+   ],
+   "level3_in_base_G3": false,
+   "level3_identity": false
+  },
+  {
+   "state": 6,
+   "nonidentity_depth1_4": [
+    false,
+    false,
+    false,
+    true
+   ],
+   "level3_in_base_G3": true,
+   "level3_identity": true
+  }
+ ],
+ "conclusion": "auxiliary twin states t1,t2 have nonidentity level-3 actions not in base G3; adding all states as generators changes G3, so free depth-D twin inflation preserving level-D invariants is false."
+}

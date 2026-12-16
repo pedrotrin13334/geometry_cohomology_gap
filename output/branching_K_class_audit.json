@@ -1,0 +1,491 @@
+{
+ "generated_at": "2026-12-16T05:20:43Z",
+ "records": [
+  {
+   "actual_G3_classes_of_K_tuples_in_B8": 9,
+   "actual_G3_classes_of_all_K_tuples": 10,
+   "num_G3_classes_total": 37,
+   "status": "OK",
+   "name": "longrun_03_d7a1e5a3",
+   "A": 3,
+   "order2": 648,
+   "order3": 41472,
+   "P_order": 24,
+   "K_order": 12,
+   "K_min_gens_P": 2,
+   "K_power_A_contained": true,
+   "num_K_conj_classes": 4,
+   "num_P_conj_classes_total": 5,
+   "num_G2_classes_total": 14,
+   "K_class_sizes": {
+    "0": 1,
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "K_element_distances_G2": {
+    "0": 1,
+    "2": 5,
+    "4": 5,
+    "6": 1
+   },
+   "level2_ball_rows": [
+    {
+     "R": 1,
+     "ball_size": 5,
+     "K_elements_in_ball": 1,
+     "K_conj_classes_met": 1,
+     "P_conj_classes_met": 1,
+     "G2_classes_met": 1
+    },
+    {
+     "R": 2,
+     "ball_size": 16,
+     "K_elements_in_ball": 6,
+     "K_conj_classes_met": 4,
+     "P_conj_classes_met": 3,
+     "G2_classes_met": 3
+    },
+    {
+     "R": 3,
+     "ball_size": 44,
+     "K_elements_in_ball": 6,
+     "K_conj_classes_met": 4,
+     "P_conj_classes_met": 3,
+     "G2_classes_met": 3
+    },
+    {
+     "R": 4,
+     "ball_size": 104,
+     "K_elements_in_ball": 11,
+     "K_conj_classes_met": 4,
+     "P_conj_classes_met": 3,
+     "G2_classes_met": 3
+    },
+    {
+     "R": 5,
+     "ball_size": 221,
+     "K_elements_in_ball": 11,
+     "K_conj_classes_met": 4,
+     "P_conj_classes_met": 3,
+     "G2_classes_met": 3
+    },
+    {
+     "R": 6,
+     "ball_size": 393,
+     "K_elements_in_ball": 12,
+     "K_conj_classes_met": 4,
+     "P_conj_classes_met": 3,
+     "G2_classes_met": 3
+    },
+    {
+     "R": 7,
+     "ball_size": 553,
+     "K_elements_in_ball": 12,
+     "K_conj_classes_met": 4,
+     "P_conj_classes_met": 3,
+     "G2_classes_met": 3
+    },
+    {
+     "R": 8,
+     "ball_size": 633,
+     "K_elements_in_ball": 12,
+     "K_conj_classes_met": 4,
+     "P_conj_classes_met": 3,
+     "G2_classes_met": 3
+    }
+   ],
+   "K_tuple_distance_hist_G3": {
+    "0": 1,
+    "2": 1,
+    "4": 11,
+    "6": 130,
+    "8": 353,
+    "10": 545,
+    "12": 503,
+    "14": 148,
+    "16": 35,
+    "18": 1
+   },
+   "max_K_tuple_distance_G3": 18,
+   "K_tuples_in_B8_count": 496,
+   "K_tuples_total": 1728,
+   "K_tuples_missing_distance": 0,
+   "distinct_K_class_multisets_in_B8": 19,
+   "distinct_P_class_multisets_in_B8": 9,
+   "distinct_G2_class_multisets_in_B8": 9,
+   "distinct_K_class_multisets_all_K_tuples": 20,
+   "possible_K_multisets_from_nk": 20,
+   "elapsed_seconds": 1.7
+  },
+  {
+   "actual_G3_classes_of_K_tuples_in_B8": 9,
+   "actual_G3_classes_of_all_K_tuples": 11,
+   "num_G3_classes_total": 40,
+   "status": "OK",
+   "name": "longrun_04_14d9a2ab",
+   "A": 3,
+   "order2": 648,
+   "order3": 41472,
+   "P_order": 24,
+   "K_order": 12,
+   "K_min_gens_P": 2,
+   "K_power_A_contained": true,
+   "num_K_conj_classes": 4,
+   "num_P_conj_classes_total": 5,
+   "num_G2_classes_total": 17,
+   "K_class_sizes": {
+    "0": 1,
+    "1": 4,
+    "2": 4,
+    "3": 3
+   },
+   "K_element_distances_G2": {
+    "0": 1,
+    "1": 2,
+    "2": 1,
+    "3": 6,
+    "4": 2
+   },
+   "level2_ball_rows": [
+    {
+     "R": 1,
+     "ball_size": 7,
+     "K_elements_in_ball": 3,
+     "K_conj_classes_met": 3,
+     "P_conj_classes_met": 2,
+     "G2_classes_met": 2
+    },
+    {
+     "R": 2,
+     "ball_size": 26,
+     "K_elements_in_ball": 4,
+     "K_conj_classes_met": 4,
+     "P_conj_classes_met": 3,
+     "G2_classes_met": 3
+    },
+    {
+     "R": 3,
+     "ball_size": 77,
+     "K_elements_in_ball": 10,
+     "K_conj_classes_met": 4,
+     "P_conj_classes_met": 3,
+     "G2_classes_met": 3
+    },
+    {
+     "R": 4,
+     "ball_size": 203,
+     "K_elements_in_ball": 12,
+     "K_conj_classes_met": 4,
+     "P_conj_classes_met": 3,
+     "G2_classes_met": 3
+    },
+    {
+     "R": 5,
+     "ball_size": 449,
+     "K_elements_in_ball": 12,
+     "K_conj_classes_met": 4,
+     "P_conj_classes_met": 3,
+     "G2_classes_met": 3
+    },
+    {
+     "R": 6,
+     "ball_size": 629,
+     "K_elements_in_ball": 12,
+     "K_conj_classes_met": 4,
+     "P_conj_classes_met": 3,
+     "G2_classes_met": 3
+    },
+    {
+     "R": 7,
+     "ball_size": 648,
+     "K_elements_in_ball": 12,
+     "K_conj_classes_met": 4,
+     "P_conj_classes_met": 3,
+     "G2_classes_met": 3
+    },
+    {
+     "R": 8,
+     "ball_size": 648,
+     "K_elements_in_ball": 12,
+     "K_conj_classes_met": 4,
+     "P_conj_classes_met": 3,
+     "G2_classes_met": 3
+    }
+   ],
+   "K_tuple_distance_hist_G3": {
+    "0": 1,
+    "2": 2,
+    "4": 9,
+    "5": 16,
+    "6": 70,
+    "7": 136,
+    "8": 416,
+    "9": 440,
+    "10": 534,
+    "11": 85,
+    "12": 19
+   },
+   "max_K_tuple_distance_G3": 12,
+   "K_tuples_in_B8_count": 650,
+   "K_tuples_total": 1728,
+   "K_tuples_missing_distance": 0,
+   "distinct_K_class_multisets_in_B8": 18,
+   "distinct_P_class_multisets_in_B8": 8,
+   "distinct_G2_class_multisets_in_B8": 8,
+   "distinct_K_class_multisets_all_K_tuples": 20,
+   "possible_K_multisets_from_nk": 20,
+   "elapsed_seconds": 1.76
+  },
+  {
+   "actual_G3_classes_of_K_tuples_in_B8": 7,
+   "actual_G3_classes_of_all_K_tuples": 39,
+   "num_G3_classes_total": 67,
+   "status": "OK",
+   "name": "counterex_03_27537034",
+   "A": 3,
+   "order2": 648,
+   "order3": 17496,
+   "P_order": 18,
+   "K_order": 9,
+   "K_min_gens_P": 2,
+   "K_power_A_contained": true,
+   "num_K_conj_classes": 9,
+   "num_P_conj_classes_total": 6,
+   "num_G2_classes_total": 14,
+   "K_class_sizes": {
+    "0": 1,
+    "1": 1,
+    "2": 1,
+    "3": 1,
+    "4": 1,
+    "5": 1,
+    "6": 1,
+    "7": 1,
+    "8": 1
+   },
+   "K_element_distances_G2": {
+    "0": 1,
+    "2": 2,
+    "4": 2,
+    "6": 2,
+    "8": 2
+   },
+   "level2_ball_rows": [
+    {
+     "R": 1,
+     "ball_size": 5,
+     "K_elements_in_ball": 1,
+     "K_conj_classes_met": 1,
+     "P_conj_classes_met": 1,
+     "G2_classes_met": 1
+    },
+    {
+     "R": 2,
+     "ball_size": 16,
+     "K_elements_in_ball": 3,
+     "K_conj_classes_met": 3,
+     "P_conj_classes_met": 2,
+     "G2_classes_met": 2
+    },
+    {
+     "R": 3,
+     "ball_size": 44,
+     "K_elements_in_ball": 3,
+     "K_conj_classes_met": 3,
+     "P_conj_classes_met": 2,
+     "G2_classes_met": 2
+    },
+    {
+     "R": 4,
+     "ball_size": 104,
+     "K_elements_in_ball": 5,
+     "K_conj_classes_met": 5,
+     "P_conj_classes_met": 3,
+     "G2_classes_met": 2
+    },
+    {
+     "R": 5,
+     "ball_size": 221,
+     "K_elements_in_ball": 5,
+     "K_conj_classes_met": 5,
+     "P_conj_classes_met": 3,
+     "G2_classes_met": 2
+    },
+    {
+     "R": 6,
+     "ball_size": 393,
+     "K_elements_in_ball": 7,
+     "K_conj_classes_met": 7,
+     "P_conj_classes_met": 4,
+     "G2_classes_met": 3
+    },
+    {
+     "R": 7,
+     "ball_size": 553,
+     "K_elements_in_ball": 7,
+     "K_conj_classes_met": 7,
+     "P_conj_classes_met": 4,
+     "G2_classes_met": 3
+    },
+    {
+     "R": 8,
+     "ball_size": 633,
+     "K_elements_in_ball": 9,
+     "K_conj_classes_met": 9,
+     "P_conj_classes_met": 5,
+     "G2_classes_met": 3
+    }
+   ],
+   "K_tuple_distance_hist_G3": {
+    "0": 1,
+    "4": 4,
+    "6": 20,
+    "8": 36,
+    "10": 64,
+    "12": 58,
+    "14": 102,
+    "16": 170,
+    "18": 130,
+    "20": 86,
+    "22": 38,
+    "24": 20
+   },
+   "max_K_tuple_distance_G3": 24,
+   "K_tuples_in_B8_count": 61,
+   "K_tuples_total": 729,
+   "K_tuples_missing_distance": 0,
+   "distinct_K_class_multisets_in_B8": 20,
+   "distinct_P_class_multisets_in_B8": 7,
+   "distinct_G2_class_multisets_in_B8": 4,
+   "distinct_K_class_multisets_all_K_tuples": 165,
+   "possible_K_multisets_from_nk": 165,
+   "elapsed_seconds": 0.63
+  },
+  {
+   "actual_G3_classes_of_K_tuples_in_B8": 7,
+   "actual_G3_classes_of_all_K_tuples": 39,
+   "num_G3_classes_total": 67,
+   "status": "OK",
+   "name": "counterex_11_f8945264",
+   "A": 3,
+   "order2": 648,
+   "order3": 17496,
+   "P_order": 18,
+   "K_order": 9,
+   "K_min_gens_P": 2,
+   "K_power_A_contained": true,
+   "num_K_conj_classes": 9,
+   "num_P_conj_classes_total": 6,
+   "num_G2_classes_total": 14,
+   "K_class_sizes": {
+    "0": 1,
+    "1": 1,
+    "2": 1,
+    "3": 1,
+    "4": 1,
+    "5": 1,
+    "6": 1,
+    "7": 1,
+    "8": 1
+   },
+   "K_element_distances_G2": {
+    "0": 1,
+    "2": 2,
+    "4": 2,
+    "6": 2,
+    "8": 2
+   },
+   "level2_ball_rows": [
+    {
+     "R": 1,
+     "ball_size": 5,
+     "K_elements_in_ball": 1,
+     "K_conj_classes_met": 1,
+     "P_conj_classes_met": 1,
+     "G2_classes_met": 1
+    },
+    {
+     "R": 2,
+     "ball_size": 16,
+     "K_elements_in_ball": 3,
+     "K_conj_classes_met": 3,
+     "P_conj_classes_met": 2,
+     "G2_classes_met": 2
+    },
+    {
+     "R": 3,
+     "ball_size": 44,
+     "K_elements_in_ball": 3,
+     "K_conj_classes_met": 3,
+     "P_conj_classes_met": 2,
+     "G2_classes_met": 2
+    },
+    {
+     "R": 4,
+     "ball_size": 104,
+     "K_elements_in_ball": 5,
+     "K_conj_classes_met": 5,
+     "P_conj_classes_met": 3,
+     "G2_classes_met": 2
+    },
+    {
+     "R": 5,
+     "ball_size": 221,
+     "K_elements_in_ball": 5,
+     "K_conj_classes_met": 5,
+     "P_conj_classes_met": 3,
+     "G2_classes_met": 2
+    },
+    {
+     "R": 6,
+     "ball_size": 393,
+     "K_elements_in_ball": 7,
+     "K_conj_classes_met": 7,
+     "P_conj_classes_met": 4,
+     "G2_classes_met": 3
+    },
+    {
+     "R": 7,
+     "ball_size": 553,
+     "K_elements_in_ball": 7,
+     "K_conj_classes_met": 7,
+     "P_conj_classes_met": 4,
+     "G2_classes_met": 3
+    },
+    {
+     "R": 8,
+     "ball_size": 633,
+     "K_elements_in_ball": 9,
+     "K_conj_classes_met": 9,
+     "P_conj_classes_met": 5,
+     "G2_classes_met": 3
+    }
+   ],
+   "K_tuple_distance_hist_G3": {
+    "0": 1,
+    "4": 4,
+    "6": 20,
+    "8": 36,
+    "10": 64,
+    "12": 58,
+    "14": 102,
+    "16": 170,
+    "18": 130,
+    "20": 86,
+    "22": 38,
+    "24": 20
+   },
+   "max_K_tuple_distance_G3": 24,
+   "K_tuples_in_B8_count": 61,
+   "K_tuples_total": 729,
+   "K_tuples_missing_distance": 0,
+   "distinct_K_class_multisets_in_B8": 20,
+   "distinct_P_class_multisets_in_B8": 7,
+   "distinct_G2_class_multisets_in_B8": 4,
+   "distinct_K_class_multisets_all_K_tuples": 165,
+   "possible_K_multisets_from_nk": 165,
+   "elapsed_seconds": 0.64
+  }
+ ]
+}

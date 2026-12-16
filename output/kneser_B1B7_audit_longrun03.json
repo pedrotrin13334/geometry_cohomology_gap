@@ -1,0 +1,262 @@
+{
+ "status": "OK",
+ "elapsed_seconds": 2.34,
+ "B1_size": 6,
+ "B7_size": 4681,
+ "kneser_B1B7_total_class_lower_bound": 14,
+ "certifies_17": false,
+ "per_Q_class": [
+  {
+   "qclass": 0,
+   "r_h": 4,
+   "T_size": 1,
+   "maxV": 27,
+   "best_kneser_lb_M": 17,
+   "t_lb": 17,
+   "class_bound": 1,
+   "detail": {
+    "za": 3,
+    "zb": 4,
+    "|A|": 1,
+    "|B|": 17,
+    "|S|": 17,
+    "|period|": 1,
+    "kneser_lb_S": 17
+   }
+  },
+  {
+   "qclass": 1,
+   "r_h": 4,
+   "T_size": 8,
+   "maxV": 3,
+   "best_kneser_lb_M": 14,
+   "t_lb": 2,
+   "class_bound": 1,
+   "detail": {
+    "za": 0,
+    "zb": 1,
+    "|A|": 1,
+    "|B|": 14,
+    "|S|": 14,
+    "|period|": 1,
+    "kneser_lb_S": 14
+   }
+  },
+  {
+   "qclass": 2,
+   "r_h": 4,
+   "T_size": 8,
+   "maxV": 3,
+   "best_kneser_lb_M": 17,
+   "t_lb": 3,
+   "class_bound": 1,
+   "detail": {
+    "za": 0,
+    "zb": 3,
+    "|A|": 1,
+    "|B|": 17,
+    "|S|": 17,
+    "|period|": 1,
+    "kneser_lb_S": 17
+   }
+  },
+  {
+   "qclass": 3,
+   "r_h": 1,
+   "T_size": 64,
+   "maxV": 1,
+   "best_kneser_lb_M": 14,
+   "t_lb": 1,
+   "class_bound": 1,
+   "detail": {
+    "za": 2,
+    "zb": 1,
+    "|A|": 2,
+    "|B|": 14,
+    "|S|": 18,
+    "|period|": 2,
+    "kneser_lb_S": 14
+   }
+  },
+  {
+   "qclass": 4,
+   "r_h": 2,
+   "T_size": 16,
+   "maxV": 3,
+   "best_kneser_lb_M": 15,
+   "t_lb": 1,
+   "class_bound": 1,
+   "detail": {
+    "za": 4,
+    "zb": 21,
+    "|A|": 1,
+    "|B|": 15,
+    "|S|": 15,
+    "|period|": 1,
+    "kneser_lb_S": 15
+   }
+  },
+  {
+   "qclass": 5,
+   "r_h": 6,
+   "T_size": 4,
+   "maxV": 6,
+   "best_kneser_lb_M": 17,
+   "t_lb": 5,
+   "class_bound": 1,
+   "detail": {
+    "za": 3,
+    "zb": 3,
+    "|A|": 1,
+    "|B|": 17,
+    "|S|": 17,
+    "|period|": 1,
+    "kneser_lb_S": 17
+   }
+  },
+  {
+   "qclass": 6,
+   "r_h": 2,
+   "T_size": 32,
+   "maxV": 1,
+   "best_kneser_lb_M": 13,
+   "t_lb": 1,
+   "class_bound": 1,
+   "detail": {
+    "za": 0,
+    "zb": 17,
+    "|A|": 1,
+    "|B|": 14,
+    "|S|": 14,
+    "|period|": 2,
+    "kneser_lb_S": 13
+   }
+  },
+  {
+   "qclass": 7,
+   "r_h": 2,
+   "T_size": 32,
+   "maxV": 1,
+   "best_kneser_lb_M": 15,
+   "t_lb": 1,
+   "class_bound": 1,
+   "detail": {
+    "za": 0,
+    "zb": 29,
+    "|A|": 1,
+    "|B|": 16,
+    "|S|": 16,
+    "|period|": 2,
+    "kneser_lb_S": 15
+   }
+  },
+  {
+   "qclass": 8,
+   "r_h": 3,
+   "T_size": 16,
+   "maxV": 2,
+   "best_kneser_lb_M": 12,
+   "t_lb": 1,
+   "class_bound": 1,
+   "detail": {
+    "za": 2,
+    "zb": 17,
+    "|A|": 2,
+    "|B|": 14,
+    "|S|": 20,
+    "|period|": 4,
+    "kneser_lb_S": 12
+   }
+  },
+  {
+   "qclass": 9,
+   "r_h": 1,
+   "T_size": 64,
+   "maxV": 1,
+   "best_kneser_lb_M": 13,
+   "t_lb": 1,
+   "class_bound": 1,
+   "detail": {
+    "za": 3,
+    "zb": 17,
+    "|A|": 1,
+    "|B|": 14,
+    "|S|": 14,
+    "|period|": 2,
+    "kneser_lb_S": 13
+   }
+  },
+  {
+   "qclass": 10,
+   "r_h": 3,
+   "T_size": 4,
+   "maxV": 9,
+   "best_kneser_lb_M": 13,
+   "t_lb": 4,
+   "class_bound": 1,
+   "detail": {
+    "za": 4,
+    "zb": 20,
+    "|A|": 1,
+    "|B|": 14,
+    "|S|": 14,
+    "|period|": 2,
+    "kneser_lb_S": 13
+   }
+  },
+  {
+   "qclass": 11,
+   "r_h": 2,
+   "T_size": 32,
+   "maxV": 1,
+   "best_kneser_lb_M": 9,
+   "t_lb": 1,
+   "class_bound": 1,
+   "detail": {
+    "za": 0,
+    "zb": 105,
+    "|A|": 1,
+    "|B|": 12,
+    "|S|": 12,
+    "|period|": 4,
+    "kneser_lb_S": 9
+   }
+  },
+  {
+   "qclass": 12,
+   "r_h": 1,
+   "T_size": 64,
+   "maxV": 1,
+   "best_kneser_lb_M": 1,
+   "t_lb": 1,
+   "class_bound": 1,
+   "detail": {
+    "za": 0,
+    "zb": 221,
+    "|A|": 1,
+    "|B|": 8,
+    "|S|": 8,
+    "|period|": 8,
+    "kneser_lb_S": 1
+   }
+  },
+  {
+   "qclass": 13,
+   "r_h": 2,
+   "T_size": 16,
+   "maxV": 3,
+   "best_kneser_lb_M": 9,
+   "t_lb": 1,
+   "class_bound": 1,
+   "detail": {
+    "za": 3,
+    "zb": 110,
+    "|A|": 1,
+    "|B|": 12,
+    "|S|": 12,
+    "|period|": 4,
+    "kneser_lb_S": 9
+   }
+  }
+ ]
+}

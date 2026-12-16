@@ -1,0 +1,147 @@
+{
+ "generated_at": "2026-12-16T05:04:54Z",
+ "records": [
+  {
+   "status": "OK",
+   "name": "longrun_03_d7a1e5a3",
+   "A": 3,
+   "order2": 648,
+   "order3": 41472,
+   "P_order": 24,
+   "P_min_gens": 2,
+   "H_image_order": 6912,
+   "P_power_A": 13824,
+   "independence_ratio": 2.0,
+   "full_direct_product": false,
+   "num_homs_to_C2": 2,
+   "good_K_candidates": [
+    {
+     "assign": [
+      0,
+      0
+     ],
+     "K_order": 24,
+     "K_full_product_contained": false,
+     "K_index_in_P": 1
+    },
+    {
+     "assign": [
+      1,
+      1
+     ],
+     "K_order": 12,
+     "K_full_product_contained": true,
+     "K_index_in_P": 2
+    }
+   ],
+   "elapsed_seconds": 0.4
+  },
+  {
+   "status": "OK",
+   "name": "longrun_04_14d9a2ab",
+   "A": 3,
+   "order2": 648,
+   "order3": 41472,
+   "P_order": 24,
+   "P_min_gens": 3,
+   "H_image_order": 6912,
+   "P_power_A": 13824,
+   "independence_ratio": 2.0,
+   "full_direct_product": false,
+   "num_homs_to_C2": 2,
+   "good_K_candidates": [
+    {
+     "assign": [
+      0,
+      0,
+      0
+     ],
+     "K_order": 24,
+     "K_full_product_contained": false,
+     "K_index_in_P": 1
+    },
+    {
+     "assign": [
+      0,
+      0,
+      1
+     ],
+     "K_order": 12,
+     "K_full_product_contained": true,
+     "K_index_in_P": 2
+    }
+   ],
+   "elapsed_seconds": 0.41
+  },
+  {
+   "status": "OK",
+   "name": "counterex_03_27537034",
+   "A": 3,
+   "order2": 648,
+   "order3": 17496,
+   "P_order": 18,
+   "P_min_gens": 2,
+   "H_image_order": 2916,
+   "P_power_A": 5832,
+   "independence_ratio": 2.0,
+   "full_direct_product": false,
+   "num_homs_to_C2": 2,
+   "good_K_candidates": [
+    {
+     "assign": [
+      0,
+      0
+     ],
+     "K_order": 18,
+     "K_full_product_contained": false,
+     "K_index_in_P": 1
+    },
+    {
+     "assign": [
+      1,
+      1
+     ],
+     "K_order": 9,
+     "K_full_product_contained": true,
+     "K_index_in_P": 2
+    }
+   ],
+   "elapsed_seconds": 0.16
+  },
+  {
+   "status": "OK",
+   "name": "counterex_11_f8945264",
+   "A": 3,
+   "order2": 648,
+   "order3": 17496,
+   "P_order": 18,
+   "P_min_gens": 2,
+   "H_image_order": 2916,
+   "P_power_A": 5832,
+   "independence_ratio": 2.0,
+   "full_direct_product": false,
+   "num_homs_to_C2": 2,
+   "good_K_candidates": [
+    {
+     "assign": [
+      0,
+      0
+     ],
+     "K_order": 18,
+     "K_full_product_contained": false,
+     "K_index_in_P": 1
+    },
+    {
+     "assign": [
+      1,
+      1
+     ],
+     "K_order": 9,
+     "K_full_product_contained": true,
+     "K_index_in_P": 2
+    }
+   ],
+   "elapsed_seconds": 0.16
+  }
+ ]
+}

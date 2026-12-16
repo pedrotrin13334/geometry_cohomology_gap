@@ -1,0 +1,1356 @@
+# Analytic proof worklog: entropy-gap / quotient-witness programme
+
+Date: 2026-12-16 (UTC). Working document for the analytical programme on the
+effective-stratified-cloud entropy-gap bound. Not a proof of the universal
+conjecture; records rigorous lemmas, computational audits, literature checks,
+conjectures, and open gaps.
+
+## Setup and target
+For a finite-state automaton group on the A-ary rooted tree, level-m quotient
+G_m, symmetric word ball B_R (words of length <= R in the state generators and
+their inverses), define:
+- E_cl(B_R) = number of G_m-conjugacy classes meeting B_R;
+- K(G_m) = total number of conjugacy classes of G_m;
+- beta(R) = log|B_R| / R;
+- h_exact(R) = log E_cl(B_R) / R;
+- saturation s = |B_R| / |G_m|.
+At R=8 the exact-class-poorness threshold h_exact <= 0.35 is equivalent to
+E_cl(B_8) <= floor(e^{2.8}) = 16; E_cl >= 17 implies h_exact >= log(17)/8 =
+0.3541 > 0.35.
+
+Empirical target (finite-level, R=8):
+  In the unsaturated stage-1 window (s<1/2, beta>0.6, |B_8|/|B_7|>1.5,
+  non-finite), every verified automaton level quotient has
+  E_cl(B_8) >= 17 (observed minimum 27), and has a proper normal quotient Q
+  with E_cl^Q(B_Q) >= 17 (observed minimum witness 23).
+
+## Rigorous lemmas (proved)
+
+### Lemma 1 (quotient monotonicity)
+Let N triangleleft G, Q=G/N, pi:G->Q, B_Q=pi(B). Then
+  E_cl^G(B) >= E_cl^Q(B_Q)   and   K(G) >= K(Q).
+Proof. Conjugation in G maps to conjugation in Q, so there is a well-defined
+map from the set of G-conjugacy classes meeting B to the set of Q-conjugacy
+classes meeting B_Q: [g]_G -> [pi(g)]_Q. It is surjective because every
+Q-class meeting B_Q contains pi(b) for some b in B, and [b]_G maps to it.
+Cardinality follows. Applied to B=G gives K(G)>=K(Q). QED.
+Consequence: a proper quotient with E_cl^Q(B_Q)>=17 certifies
+E_cl^G(B)>=17. Contrapositive: if E_cl^G(B)<=16, then EVERY normal quotient
+Q satisfies E_cl^Q(B_Q)<=16.
+
+### Lemma 2 (central additive lift)
+Let H <= Z(G) be central. Then
+  E_cl^G(B) >= E_cl^{G/H}(pi(B)) + |B cap H| - 1.
+Proof. The Q-conjugacy class of identity is the singleton {H}. Its preimage
+in G is H; since H is central, every element of H is a singleton G-class, so
+the classes met by B inside H are exactly |B cap H| distinct G-classes. Each
+other Q-class met by pi(B) has at least one G-class meeting B (Lemma 1).
+These classes are disjoint from the central ones, giving the count. QED.
+
+### Lemma 3 (abelian elimination)
+If G is abelian, every conjugacy class is a singleton and E_cl^G(B)=|B|.
+If beta(8)>0.6, then log|B_8| > 4.8, so |B_8| >= 122 > 16 and E_cl(B_8) >= 122.
+Hence any counterexample to E_cl(B_8)>=17 is necessarily nonabelian.
+More generally for any abelian quotient Q of G: E_cl^Q(B_Q) equals the size of
+the image of B_8 in Q.
+
+### Lemma 4 (saturation-center bound)
+For any finite group G and subset B (with identity):
+  E_cl^G(B) >= |B| |Z(G)| / |G| = s |Z(G)|.
+Proof. For every g in G, Z(G) <= C_G(g), so every conjugacy class has size at
+most |G|/|Z(G)|. The E_cl classes met by B are distinct classes whose union
+contains B; sum of their sizes <= E_cl |G|/|Z(G)|, hence |B| <= ... QED.
+
+### Lemma 5 (pigeonhole and collision bounds)
+Let a_C=|B cap C| for classes C met by B, E=E_cl(B).
+(a) E >= |B| / max_C a_C.
+(b) (Cauchy-Schwarz) E >= |B|^2 / sum_C a_C^2 = 1/P_2, where
+    P_2 = sum_C (a_C/|B|)^2.
+(c) There exists g in B with |C_G(g)| <= |G| E / |B|.
+Proof. (a) sum a_C=|B| over E classes. (b) (sum a_C)^2 <= E sum a_C^2.
+(c) max class size >= max a_C >= |B|/E; class size = |G|/|C_G(g)|. QED.
+
+### Lemma 6 (ball cardinal/saturation consequences at R=8)
+Stage-1 conditions beta>0.6, |B_8|/|B_7|>1.5, uncapped imply:
+- |B_8| >= 122 (since e^{4.8}=121.51...);
+- saturation<1/2 implies |G| > 2|B_8| >= 244, so |G| >= 243;
+- E_cl(B_8)<=16 would force some conjugacy class to contain at least
+  ceil(122/16)=8 elements of B_8, hence a noncentral class size>=8 and
+  |C_G(g)| <= |G|/8 for some g in B_8.
+These are elementary constraints for a hypothetical minimal counterexample.
+
+## Empirical audits (not proofs)
+- Atlas exact examples (210 completed level-3 groups): 26 stage-1 unsaturated;
+  436 radius windows R=1..8 across all 210 exact balls with s<1/2, beta>0.6,
+  last ratio>1.5 had min h_exact = 0.41198 and ZERO windows with h_exact<=0.35.
+- Quotient witnesses: atlas 26/26 (min witness 23); exact-rerank 110/110
+  (min 24, max 173); exhaustive small-core census 44/44 (min 36, max 117).
+  Center quotient G/Z(G) works for 179/180 of the tested stage-1 unsatisfied
+  cores; exception a2t4_0bb283416f (order 1296) is witnessed by quotient by
+  an order-9 elementary abelian normal closure (Q order 144, 24 classes, ball
+  meets 23).
+- Full 408-core exact census center-quotient check (`output/center_quotient_census_all.json`):
+  center quotient >=17 for 58/408; all 350 failures have order <=192 and
+  ball <=192 (max); among the 6 unsaturated failures none are stage-1
+  (all ball 17, beta .354); the 44 stage-1 unsaturated cores are all center
+  witnesses (44/44, min 36).
+- Collision bounds on 26 atlas stage-1 unsaturated examples: pigeonhole bound
+  >0.35 for 14/26; Cauchy-Schwarz bound >0.35 for 23/26 (min 0.293); three
+  exceptions: longrun_03/04 have K=37/40 with 95-97% class coverage,
+  a2t4_0c3461efc1 has K=115 and one dominant class intersection.
+- Literature check: powerful finite p-group bound k(G)>=(1-p^{-1})|G|^{1/d}
+  (Jaikin-Zapirain 2003; Shalev survey Lemma 6.1); general finite p-group
+  lower bound k(G)>c log_p|G| loglog/logloglog (Jaikin-Zapirain 2011);
+  central-series lower bound k(G)>=1+sum(|Z_i/Z_{i-1}|-1) (Sherman 1979);
+  conjugacy growth branch groups exp(cR^sigma) with sigma<1 (Fink 2014);
+  uniform exponential conjugacy growth for virtually solvable non-nilpotent
+  and linear non-virtually-solvable groups (Breuillard-Cornulier 2010;
+  Breuillard-Cornulier-Lubotzky-Meiri 2013). No general theorem for
+  arbitrary finite-state automaton groups found.
+
+## Conjectures / open proof targets
+1. Center-quotient witness: for every unsaturated stage-1 level quotient
+   (within fixed finite-state cores), either E_cl^{G/Z}(B_Z)>=17 or G lies in
+   a small exceptional family covered by a noncentral normal quotient.
+2. Universal quotient witness: exists proper N triangleleft G with
+   E_cl^{G/N}(B_N)>=17.
+3. Quantitative collision conjecture: P_2(B_8)<=1/17 (or an explicit
+   exponential bound P_2(B_R)<=e^{-cR}) for unsaturated stage-1 level balls.
+4. Minimal-counterexample programme: assume E_cl(B_8)<=16 in the window; then
+   every quotient has <=16 ball classes (Lemma 1). Split solvable/p-group
+   branch (powerful vs non-powerful; central quotients; Sherman/Jaikin bounds)
+   and non-solvable branch (root simple factors constrained by fixed A; e.g.
+   A5). Reduce to finite classification plus centralizer/section estimates.
+
+## Assumption audits / caveats
+- Fixed-R thresholds are finite-level slices: h_exact and h_type can decay
+  with R as the ball saturates a fixed quotient; final theorem should be
+  stated either at explicit R=8 under saturation<1/2 or in diagonal form
+  R_n->infinity with |B_n(R_n)|/|G_n| controlled.
+- Level-3 C-core classes match independent exact enumeration on validated
+  samples; ORDER_BOUND cases (order>50k) are excluded/bounded, not assumed.
+- Quotient-witness audits use the quotient list {G/Z, G/G', gamma_k,
+  cyclic normal closures}; absence of a witness in a general group is not
+  equivalent to absence of any normal quotient witness.
+- Center quotient fails on many tiny finite/saturated groups; the conjecture
+  is restricted to unsaturated stage-1 balls, not all finite quotients.
+- Fink branch-group estimates show fixed-R class-poorness is not asymptotic
+  class-poorness; diagonal statement still needed for a fully analytic
+  theorem.
+
+## Conditional theorem (proved from Lemma 1)
+Theorem A. Suppose a finite level quotient G_m and R=8 word ball B satisfy the
+stage-1 unsaturated window (beta>0.6, |B|/|G|<1/2, uncapped, non-finite) and
+admit a proper normal subgroup N triangleleft G_m such that the quotient
+Q=G_m/N has E_cl^Q(pi(B)) >= 17. Then E_cl^{G_m}(B) >= 17 and
+h_exact(B)=log E_cl(B)/8 >= log(17)/8 = 0.3541 > 0.35. In particular such an
+automaton cannot pass the exact class-poorness gate h_exact<=0.35.
+Proof. Lemma 1 gives E_cl^{G_m}(B) >= E_cl^Q(pi(B)) >= 17. Since 17 >
+e^{0.35*8}=16.444..., log(17)/8 > 0.35. QED.
+
+Theorem B (abelian exclusion). If G_m is abelian and beta>0.6 at R=8, then
+E_cl(B)=|B| >=122>16 and h_exact=beta>0.6>0.35; no counterexample occurs in
+the abelian stratum.
+
+## Current empirical reduction (updated 2026-12-16 iteration)
+- Verified quotient-witness statement (existence of a proper quotient Q with
+  E_cl^Q(B_Q)>=17) holds on all 180 tested stage1-unsaturated exact cores
+  (26 atlas + 110 exact-rerank + 44 exhaustive census; min witnesses 23/24/36).
+- Center quotient G/Z(G) alone witnesses 179/180; failure a2t4_0bb283416f
+  resolved by an order-9 elementary abelian normal closure quotient Q of order
+  144 with K(Q)=24, E_cl^Q(B_Q)=23.
+- Full 408 exact census center audit: center quotient >=17 for 58/408; all
+  350 failures have order<=192 and ball<=192; the six unsaturated failures
+  are non-stage1 (ball=17, beta=.354); all 44 stage1-unsaturated census cores
+  have center witness >=17.
+- Remaining proof gap: universal quotient-witness theorem (or direct
+  E_cl(B_8)>=17) for arbitrary finite-state level quotients. Minimal
+  counterexample would have every quotient <=16 ball classes; proof plan:
+  central-quotient lifting (Lemma 2), class-size/collision bounds (Lemma 5),
+  powerful/non-powerful finite p-group split, and finite classification of
+  residual small groups.
+
+## Theorem C (bounded exhaustive computational no-survivor statement)
+Let C_small be the union of all Mealy tables with (A,S) in
+{(2,2),(2,3),(3,2)} modulo state/alphabet relabeling (canonical Mealy
+equivalence). Enumeration gives 64+5832+2304=8200 raw tables and 459
+canonical cores (12 + 264 + 183 after cross-class Mealy identification).
+For these 459 cores:
+- 408 have exact level-3 group order <= 50,000 and were exact-checked; 51
+  cores have level-3 group order > 50,000 (ORDER_BOUND at cap 50,000) and
+  are excluded from the exact claim, not silently dropped.
+- Stage-1 proxy passes for 151 cores: 100 are exact-OK, 51 ORDER_BOUND.
+  Among the 100 exact-OK stage-1 cores, 44 are unsaturated
+  (|B_8|/|G_3|<1/2) and 56 are saturated (>=1/2).
+- For all 44 unsaturated stage-1 exact-OK cores, a proper quotient
+  (in fact the center quotient G/Z(G)) has E_cl^Q(B_Q) >= 36 (min 36,
+  max 117). By Lemma 1, E_cl^G(B_8) >= 36 and h_exact >= log(36)/8 =
+  0.4479 > 0.35. No exact gate pass; no full-sieve pass.
+- The 56 saturated cores fail the exact gate by the saturation condition
+  (saturation >= 1/2), regardless of h_exact.
+- The 51 ORDER_BOUND stage-1 cores are a bounded residual case: their exact
+  level-3 class computation is outside the 50k cap, so the exhaustive
+  theorem does not assert them.
+This is a finite, explicitly quantified computational theorem over C_small;
+it is not a universal theorem over all automata.
+
+## Lemma 7 (abelian generator-order bound)
+Let A be a finite abelian group generated by x_1,...,x_d, and let B_R be the
+radius-R word ball in A with respect to {x_i^{+-1}}. If |B_R| <= 16 and
+R >= 8, then ord(x_i) <= 16 for every i, hence |A| <= 16^d.
+Proof. B_R contains x_i^k for all integers k with |k| <= R = 8. If
+ord(x_i) >= 17, the 17 powers x_i^{-8},...,x_i^8 are pairwise distinct
+modulo ord(x_i) (a difference of two exponents has abs value <=16 and cannot
+be a nonzero multiple of ord >= 17). Thus |B_R| >= 17, contradiction. Hence
+each ord(x_i) <= 16, and A generated by d elements of order <=16 has order
+at most 16^d. QED.
+
+Consequences for a minimal counterexample G (E_cl^G(B_8) <= 16):
+- Every quotient Q has E_cl^Q(B_Q) <= 16; in particular for Q = G^ab,
+  |B_Q| <= 16 (all classes in an abelian group are singleton), so
+  |G^ab| <= 16^d(G) and the images of the state generators have order <= 16.
+- For class-2 nilpotent G, Q=G/Z(G) is abelian; if G/Z has no >=17 witness,
+  then |G/Z| <= 16^d(G) and each generator image has order <= 16. Every
+  conjugacy class of G is contained in a coset of Z, of size <= |G/Z|. This
+  bounds class sizes but does not yet contradict |B_8|>=122; the remaining
+  gap is controlling class intersections inside cosets of Z.
+
+## CRITICAL AUDIT CORRECTION (2026-12-16): universal proper quotient-witness is FALSE
+Assumption audit caught that the earlier quotient-witness counts included
+improper quotients:
+- N=1 (quotient G itself) via derived/center when Z(G)=1 or G'=1;
+- quotient by G/Z(G)=G when Z(G)=1.
+Restricting to PROPER quotients (nontrivial normal N, Q_size < |G|):
+- atlas 26: 15/26 have a witness >=17 in tested quotients {G/Z,G/G',gamma_k, cyclic closures};
+- exact-rerank 110: 66/110;
+- exhaustive census 44: 36/44.
+Total 117/180, NOT 180/180. Center quotient is actually trivial/improper
+whenever Z(G)=1.
+
+Explicit counterexample to the universal proper quotient-witness statement:
+G = longrun_03_d7a1e5a3 (order 41472, stage1 unsaturated, ball 8803,
+K(G)=37, E_cl(B)=36, h_exact=0.448 > 0.35).
+GAP reports G has a UNIQUE minimal normal subgroup M of order 64
+(elementary abelian C2^6), also the fourth derived subgroup in the derived
+series [41472,20736,6912,1728,64,1]. Since M is the unique minimal normal
+subgroup, every nontrivial normal subgroup N contains M, so every proper
+quotient of G is a quotient of G/M. The quotient G/M has order 648 and only
+K(G/M)=14 conjugacy classes (ball meets 14), hence every proper quotient Q
+has K(Q)<=14 and E_cl^Q(B_Q)<=14<17. Therefore NO proper quotient witness
+>=17 exists for this stage1-unsaturated group, even though E_cl^G(B)=36>=17.
+(The same issue affects longrun_04_14d9a2ab and other trivial-center
+monolithic groups.)
+
+Consequence for the proof programme:
+1. Quotient monotonicity (Lemma 1) remains valid and still proves the final
+   bound whenever a quotient witness exists.
+2. The universal quotient-witness statement (and center-quotient witness
+   lemma) is refuted; we must prove E_cl^G(B_8)>=17 directly in the
+   monolithic/no-quotient-witness case, e.g. by collision probability P_2,
+   centralizer/section bounds, or by a lifting/splitting lemma for classes
+   over a minimal normal subgroup M (here G/M gives 14 classes but G has 36;
+   conjugation by G splits cocycles/cosets over M, producing 22 additional
+   classes).
+3. The minimal-counterexample setup still applies: if a counterexample
+   E_cl<=16 exists, all proper quotients have <=16 classes; but this
+   condition is NOT contradictory by itself (longrun_03 satisfies the
+   quotient condition yet has E_cl=36), so the lifting/splitting step is
+   essential.
+
+## Monolithic lifting/splitting analysis (longrun_03_d7a1e5a3, 2026-12-16)
+Exact Python audit of G (order 41472, degree 27, ball 8803):
+- K(G)=37; ball meets 36 classes.
+- Unique minimal normal M of order 64 (C2^6); Q=G/M order 648, K(Q)=14,
+  ball image meets all 14 Q-classes and 633/648 cosets.
+- Splitting of G-classes over the 14 Q-classes (total G classes in the Q
+  class -> number of Q classes): 1->3, 2->5, 3->2, 4->3, 6->1 (sums 3+10+6+12+6=37).
+- Conjugation action of G on M has 4 orbits of sizes 1,9,27,27.
+- Ball intersects M in 20 elements, meeting 3 of the 4 M-orbits/classes.
+This shows the exact lifting mechanism missing from the quotient-witness
+route: the quotient Q has only 14 classes, but each Q-class lifts to up to 6
+G-classes (because conjugation acts nontrivially irreducibly on the minimal
+normal M), giving 37 total G classes and 36 met by the ball.
+
+### Revised proof target: lifting/splitting lemma
+Let N be an abelian minimal normal subgroup of G, Q=G/N, B a symmetric word
+ball, B_Q=pi(B). Need a lower bound of the form
+  E_cl^G(B) >= E_cl^Q(B_Q) + sum_{Q-class D met} (split_D(B) - 1),
+where split_D(B) counts G-classes in pi^{-1}(D) met by B.
+For x in G, the conjugation action of the stabilizer of xN on the torsor xN
+factors through its linear action on N (via the affine cocycle); when N is
+minimal normal abelian, N is an irreducible F_p[Q]-module and nonidentity
+orbits have size dividing/at least p. To force split_D>1 from ball data one
+must use either:
+(a) ball density in the cosets/preimage (longrun_03 ball occupies 633/648
+    Q-cosets), or
+(b) section/commutator activity of finite-state automata, giving explicit
+    elements of B whose ratios lie in distinct stabilizer orbits on N.
+This is now the principal open lemma for the monolithic branch. The quotient
+monotonicity branch handles the other 117/180 verified examples; the
+longrun_03/04 monolithic branch must use lifting/splitting directly.
+
+## Information-theoretic lifting cloud (Lemma 8)
+Let pi:G->Q=G/N be a quotient and B a finite subset of G with B_Q=pi(B).
+Partition B by Q-conjugacy classes D met by B_Q; for each D let
+  w_D = |B_D|/|B|,   B_D=B cap pi^{-1}(D),
+  p_{C|D} = |B cap C| / |B_D|   for G-conjugacy classes C in the lift of D.
+Define collision probabilities
+  P2^G(B)=sum_C (|B cap C|/|B|)^2,
+  P2^Q(B_Q)=sum_D w_D^2,
+  P2_D=sum_C p_{C|D}^2.
+Lemma 8 (collision lifting inequality). P2^G(B) = sum_D w_D^2 P2_D <= P2^Q(B_Q),
+with equality iff each lifted fiber is carried by a single G-class.
+Proof. Expand P2^G: each C lies over a unique D, and
+sum_C (|B cap C|/|B|)^2 = sum_D (|B_D|/|B|)^2 sum_C (|B cap C|/|B_D|)^2.
+Since p_{C|D} are nonnegative summing to 1, P2_D=sum p_{C|D}^2 <= (sum p_{C|D})^2=1.
+Summing gives P2^G <= sum_D w_D^2=P2^Q. QED.
+
+Shannon lifting decomposition (chain rule):
+  H(Y) = H(X) + H(Y|X),
+where X=Q-conjugacy class distribution w_D, Y=G-conjugacy class
+distribution, H(Y|X)=sum_D w_D H(p_{.|D}) is the conditional splitting
+entropy. In particular log E_cl^G(B) >= H(Y) = H(X)+H(Y|X)
+(Shannon entropy <= log number of support points). Collision lifting is the
+Renyi-2 analogue; both quantify how much information about conjugacy classes
+is lost by passing to a quotient.
+
+### Longrun_03 lifting cloud (exact values)
+E_G=36, E_Q=14; H_G=2.9583, H_Q=2.3632, H(Y|X)=0.5951; log E_G=3.5835,
+log E_Q=2.6391; P2^G=0.07597, P2^Q=0.10748; 1/P2^G=13.16 vs 1/P2^Q=9.31.
+The 14 Q-classes have (ball mass, #G-classes in lift, |D| cosets, weight):
+(1332,1,72,.1513), (1220,1,72,.1386), (1282,2,72,.1456), (1184,2,108,.1345),
+(868,3,54,.0986), (484,2,54,.0550), (480,2,54,.0545), (160,1,8,.0182),
+(578,4,54,.0657), (438,4,54,.0498), (216,2,12,.0245), (441,6,27,.0501),
+(100,3,6,.0114), (20,3,1,.0023).
+The lifting inertia is precisely the gap between quotient entropy H_Q and
+class entropy H_G; the monolithic splitting lemma should bound the
+conditional support/collision of these fiber clouds using the linear action
+of G on the minimal normal subgroup M.
+
+## Lemma 9 (coset orbit correspondence / fiber support bound)
+Let N triangleleft G be abelian (e.g. an abelian minimal normal subgroup M)
+and fix x in G. For h in G with h x h^{-1} in xN, write h x h^{-1}=x n_h
+with n_h in N. Then conjugation by h on the coset xN is the affine map
+  x n  |-> x (n_h + rho(h) n),   rho(h) in Aut(N).
+The G-conjugacy classes contained in the coset xN are in bijection with
+orbits of the affine action of H_x={h: h x h^{-1} in xN} on N:
+  x n and x n' are G-conjugate  <=>  n,n' in the same H_x-orbit.
+Consequently, for any subset S subset xN,
+  #{G-classes met by S} >= |S| / rho_x,
+where rho_x is the maximum H_x-orbit size on N, hence
+  E_cl^G(B) >= sum_{cosets xN met by B} |B cap xN| / rho_x.
+In particular if the ball meets t cosets of N and each fiber has at least
+s elements in distinct affine orbits, the lifting contributes at least
+sum_cosets ceil(|B cap xN|/rho_x) classes over the quotient classes of Q=G/N.
+
+Longrun_03 check: N=M=C2^6 has G-conjugation orbit sizes 1,9,27,27
+(max 27); the 14 quotient classes lift to 1-6 G-classes, total 36 met by
+ball (37 total). The exact fiber cloud in the previous section gives the
+distribution (ball mass, k_D, |D|): the largest-mass quotient classes
+(1332,1,72) and (1220,1,72) are single-orbit lifts, while classes with
+mass 441 and |D|=27 split into 6 G-classes; the maximum orbit/affine size
+bound alone is not yet enough without controlling how ball elements spread
+through the affine orbits. This is the remaining estimate for the
+monolithic branch.
+
+## AUDIT of Lemma 8 / Lemma 9 / lifting-cloud claims (2026-12-16)
+1. Lemma 8: algebra is correct with RHS interpreted as the PUSHED-FORWARD
+   quotient-class collision
+     P2^{push,pi}(B) = sum_D w_D^2,  w_D=|B_D|/|B|, B_D=B cap pi^{-1}(D).
+   It is NOT in general equal to the uniform collision probability of the
+   image set B_Q=pi(B):
+     P2^{uniform}(B_Q)=sum_D (|B_Q cap D|/|B_Q|)^2.
+   In longrun_03: P2^G=0.075973, P2^{push}=0.107483, P2^{uniform}=0.101802
+   (cosets met 633; class coset counts max list [104,72,72,72,54,54,52,
+   52,47,27,12,8,6,1]). The inequality P2^G<=P2^{push} is valid; do not
+   claim P2^G<=P2^{uniform} without proof (not established here).
+   Chain rule H(Y)=H(X)+H(Y|X) and log E_cl^G >= H(Y) are correct.
+2. Lemma 9: the orbit correspondence is correct in corrected form:
+   H_x={h: h x h^{-1} in xN} acts affinely on xN, and its orbits on xN
+   are the nonempty intersections C cap xN of G-conjugacy classes C with
+   xN (NOT necessarily whole G-classes contained in xN; a G-class can
+   spread over several conjugate N-cosets). Proof: g maps a point of xN
+   into xN iff g x g^{-1} in xN, i.e. g in H_x.
+   For S subset xN, the number of G-classes meeting S in xN is
+   >= |S|/rho_x (rho_x=max H_x-orbit size in xN), but summing this over
+   all cosets DOUBLE COUNTS classes spread across conjugate cosets. The
+   sum COSET formula in the original note is therefore INVALID:
+   raw sum_cosets |B cap xN|/|N| = |B|/|N| = 8803/64 = 137.55 > E_G=36
+   for longrun_03, an explicit contradiction.
+   Correct global consequence: for each Q-class D, with c_D=#cosets in D
+   and rho_D=max_{xN subset D} rho_x, any G-class over D meets at most
+   c_D cosets with at most rho_D elements in each coset intersection, so
+      E_cl^G(B) >= sum_{D met} |B_D| / (c_D rho_D).
+   This is valid (classes are partitioned by D, no double count).
+3. Longrun_03 orbit claim: computed G-orbits on M=C2^6 by conjugation
+   (linear action) are indeed sizes 1,9,27,27 (max27). This does NOT prove
+   max27 for the affine H_x-orbits on other cosets xM; those affine orbit
+   sizes were not computed and must not be replaced by the linear value
+   without proof. The numerical values E_G=36,E_Q=14,H_G=2.9583,
+   H_Q=2.3632,H(Y|X)=0.5951,logE_G=3.5835,logE_Q=2.6391,P2^G=0.075973,
+   P2^{push}=0.107483 are verified.
+4. Conclusion: Lemma 8 stands after notation fix; Lemma 9's coset
+   bijection stands but its summed coset lower bound must be replaced by
+   the Q-class sum above; the affine-orbit bound for longrun03 remains
+   open.
+
+## Audit of information-theoretic / group-theoretic inequalities (2026-12-16)
+Threshold: E_cl(B_8)>=17  <=>  log E_cl >= log 17 = 2.833213...
+List of inequalities in the proof chain and status:
+
+(1) Quotient monotonicity E_cl^G(B) >= E_cl^{G/N}(pi B): TRUE, but fails to
+    certify for monolithic groups with insufficient quotient classes
+    (longrun_03: E_Q=14 <17, E_G=36). Cannot be the universal route.
+(2) Collision / Renyi-2 bound E_cl >= 1/P2^G = exp(H_2): TRUE, but LOOSE.
+    Need P2 <= 1/17 = 0.0588. Across the 26 atlas stage-1 unsaturated exact
+    examples, log(1/P2^G)/8 exceeds 0.35 for only 23/26; min 0.2929
+    (longrun_03 P2=0.075973 -> 1/P2=13.16<17), while actual E_cl(B)=36.
+    This is the first inequality that FAILS to certify the bound.
+(3) Pigeonhole bound E_cl >= |B|/max_C |B cap C|: TRUE, but only 14/26
+    atlas stage-1 unsaturated examples exceed 0.35; min h 0.167. Even looser.
+(4) Shannon support entropy bound log E_cl >= H(Y), where Y is the class
+    distribution of a uniform random ball element: TRUE (H<=log support).
+    New audit: H(Y)>=log17=2.8332 for ALL 26/26 atlas stage-1 unsaturated
+    examples, minimum H(Y)=2.901441 (h=H/8=0.3627>0.35). For longrun_03
+    H(Y)=2.9583>2.8332 while H_2=log(1/P2)=2.5779<2.8332. Thus Shannon
+    entropy is strictly stronger than collision/Renyi-2 for this data and
+    repairs the three collision failures.  The proof should target the
+    Shannon chain rule H(Y)=H(X)+H(Y|X) rather than only P2.
+(5) Shannon lifting chain H(Y)=H(X)+H(Y|X): TRUE. However H(X)<=log E_Q is
+    an upper bound, not a lower bound; E_Q>=17 or even logE_Q large does not
+    imply H(X)>=log17 (mass can concentrate in one quotient class). Need
+    control H(X) and conditional entropy H(Y|X); longrun_03 values H(X)=2.3632,
+    H(Y|X)=0.5951, sum 2.9583.
+(6) Coset-orbit bound summed over cosets: FALSE (double counts classes over
+    conjugate cosets; fixed to Q-class sum with c_D factor in audit above).
+(7) Powerful p-group bound k(G)>=(1-1/p)|G|^{1/d}: TRUE only for powerful
+    p-groups; fails in general non-powerful case (atlas a2t_fcc0fc2e96 is
+    11% below the bound; k=83 vs93.5), and applies to total k(G), not ball
+    classes. General finite p-group lower bounds are only logarithmic
+    (Jaikin-Zapirain), so no universal fixed-d polynomial theorem follows.
+(8) Saturation-center bound E_cl >= s|Z(G)|: TRUE but weak (plateau s=.331,
+    |Z|=3 gives1.0). Abelian generator-order Lemma7 only bounds quotient
+    orders in absence of witnesses, not E_cl directly.
+(9) Affine orbit bound for monolithic branch: H_x-orbits on xN can have
+    size up to |N| (unknown affine orbit sizes; linear G-orbits on M for
+    longrun_03 are 1,9,27,27 but that does not bound affine orbits on other
+    cosets). If conditional splitting entropy H(Y|X) is too small, the
+    Shannon bound could fail; this is the remaining unpinned inequality.
+
+Summary: the inequality most likely to break the bound is the collision /
+Renyi-2 inequality (and, worse, pigeonhole); Shannon entropy H(Y)>=log17
+currently holds on all 26 stage-1 unsaturated atlas examples and is the
+preferred target. The weakest link in moving to general automata is the
+conditional lifting/splitting inequality H(Y|X) (or its affinely-orbit
+lower bound) for monolithic groups, plus the lack of universal powerfulness
+in finite p-group quotients.
+
+## Engineering attempt: low-class mutants around longrun_03 (2026-12-16)
+Script `scripts/engineer_lowclass_counterexample.py`: mutated the 4-state A=3
+longrun_03 table (random mutations + structured variants) and screened 684
+unique tables via C-core levels 1..3; 183 non-finite candidates with
+completed level 3.
+Result:
+- 8 tables have total level-3 class count K3<=16, but all have tiny
+  level-3 orders (<=96) and fail stage-1/saturation (no unsaturated
+  stage-1 hit with K3<=25).
+- 53 stage-1 unsaturated mutants exist, all with the same profile K3=37
+  (longrun_03 family) and ball sizes 3050..14499; none approaches the
+  E_cl<=16 barrier (K3 itself is already 37; the original member has
+  E_cl(B)=36).
+No engineered barrier-breaking mutant found in this local search; the
+low-class outcomes are the small saturated strata already covered by the
+exhaustive small-core census. Output:
+`output/engineer_lowclass_counterexample.json`.
+
+## Random-walk / random-process and graph-inequality routes (2026-12-16)
+Goal: certify E_cl(B_8)>=17 via a lower bound on conjugacy-class support.
+Let mu be the symmetric step measure on a finite quotient G induced by the
+generator states, X_R~mu^{*R}, Y_R=class(X_R), C_R=cycle-type(X_R).
+
+Random-walk candidates:
+1. Support-entropy route: H(Y_R) <= log |supp(Y_R)| = log E_cl(B_R).
+   Chain rule H(Y_R)=H(X_R)-H(X_R|Y_R). Need a lower bound on the entropy of
+   the random-walk endpoint and an upper bound on the conditional entropy
+   inside a class/cycle type. This is the random-walk analogue of the
+   uniform-ball Shannon audit (which already passes 26/26 atlas examples).
+2. Entropy growth on automaton groups: Nekrashevych's wreath-recursion
+   entropy inequalities (h(G,mu) <= h_i <= |X| h(G,mu), Kaimanovich
+   Munzhausen method), Bartholdi-Virag amenability/entropy criterion, and
+   Liouville/entropy bounds for bounded-activity automata. These bound
+   endpoint entropy through sections and levels; not yet a bound on class
+   entropy, but they are the natural tool for replacing finite enumeration.
+3. Spectral gap / mixing on quotients: existing q-distortion layer already
+   stores generating-set Laplacian data (q, gap, mixing bridge). If the walk
+   on a quotient Q=G/N mixes within R steps, then its support meets all
+   Q-classes and quotient monotonicity certifies E_cl^G>=K(Q). More
+   usefully for monolithic cases (K(Q)<17), rapid mixing on Q turns the
+   problem into the conditional lift entropy over N; need mixing/entropy of
+   the affine action on cosets xN (stabilizer/section walk).
+4. Return-probability / collision: for symmetric mu,
+   sum_x mu_R(x)^2 = mu_{2R}(e) = (1/|G|) sum_rho d_rho Tr(hat mu(rho)^{2R}).
+   Coarsening to classes gives P_conj=sum_C p_C^2; Cauchy gives
+   P_conj <= C_max * mu_{2R}(e), so E_cl >= 1/(C_max mu_{2R}(e)), which is
+   usually weak because C_max is large (max class size). Useful only with
+   a class-size/centralizer bound (commuting-graph identity below).
+5. Cycle-type random permutation process: cycle type is coarser than
+   conjugacy class, so E_type<=E_cl; a lower bound on cycle-type entropy
+   certifies E_cl once it reaches 17, but stage-2 type-poor survivors have
+   E_type<=16, so this cannot finish those cases. Cycle-index Markov chains
+   from wreath recursion can nevertheless supply the H(C_R) layer.
+
+Graph-inequality candidates (conjugacy/commuting graphs):
+6. Commuting graph: vertices G, edges xy=yx. Exact identities:
+   average degree = k(G)-1, and commuting probability
+   cp(G)=k(G)/|G| (since k(G)=sum_x |C_G(x)|/|G|). A ball/induced commuting
+   graph version gives degree/centralizer information for B_R, but does not
+   itself count G-conjugacy classes met by B_R because conjugacy classes are
+   not cliques in the commuting graph.
+7. Conjugacy graph (classes as vertices; or conjugation Schreier graph on
+   G with edges x--sxs^{-1}): its connected components are exactly the
+   conjugacy classes. A conjugacy-diameter bound D for classes met by B_R
+   places those classes in B_{R+2D}; graph isoperimetry/expansion between
+   the Cayley ball and the conjugation graph could relate component count
+   to ball growth. This is a genuine two-graph inequality to test, not yet
+   proved.
+8. Affine orbit graph for monolithic lifting: for G=M⋊H with M minimal
+   normal, the unknown splitting entropy is the orbit count of the affine
+   action H_x on cosets xM. Graph/linear-algebra orbit bounds for the affine
+   action (Burnside/fixed-space rank, orbit graph expansion) are the
+   concrete target for replacing the missing uniform bound on affine orbit
+   sizes.
+Status: none of these is yet a proved universal bound for automata; the
+random-walk entropy chain and the affine orbit graph are the two most
+promising additions to the existing Shannon/quotient framework. Literature
+checked: Salez entropic concentration and character-ratio/Diaconis-
+Shahshahani bounds (arXiv:2503.12735), Nekrashevych self-similar entropy
+(math/0612421), Bartholdi-Virag automata amenability (0802.2837),
+Liouville bounded-activity (hal-04152100); no paper located treating
+conjugacy-class entropy of finite-state automaton groups directly.
+
+## Targeted audits: random-walk endpoint entropy and affine orbits (2026-12-16)
+Scripts: `scripts/random_walk_class_audit.py`,
+`scripts/affine_orbit_audit_longrun03.py`.
+Outputs: `output/random_walk_class_audit_all26.json`,
+`output/affine_orbit_audit_longrun03.json`.
+
+### Random-walk endpoint audit on the 26 stage-1 unsaturated atlas examples
+Set-up: lazy symmetric step measure uniform on {id} union generators union
+inverses; level-3 group; X_R endpoint, Y_R=conjugacy class of X_R. For all
+26 examples, the lazy R=8 support equals B_8 exactly (so the support
+comparison is valid). Non-lazy symmetric step support is smaller than B_8
+in 20/26 examples, so the lazy step is needed to represent the ball.
+Results at R=8:
+- H(Y_R) >= log17=2.833213 holds in only 20/26 examples (fails in
+  a2t4_0c3461efc1, a2t4_0bb283416f, counterex_03_27537034,
+  longrun_04_14d9a2ab, osin_05_7ecf8567, counterex_11_f8945264);
+  minimum H(Y_R)=2.278161 (osin_05_7ecf8567, hY/R=0.28477).
+- By comparison, uniform-ball Shannon entropy H_class passed 26/26.
+  H(Y_R) is strictly smaller than the uniform-ball H_class in every
+  example (differences -0.0357 to -1.1010). Thus the natural random-walk
+  endpoint distribution is systematically more concentrated than the
+  uniform distribution on the ball, and its entropy cannot replace the
+  uniform-ball Shannon audit without an additional lower bound on entropy
+  production.
+- Conjugacy collision bound log(1/P2_conj) >= log17 holds in only 15/26
+  (minimum 1.95285, osin_05_7ecf8567); endpoint element collision P2_elem
+  is 0.00450..0.02709, and P2_conj is 0.02338..0.14187.
+- Chain rule: H_X is 4.056..6.497 (always >= log17), but conditional
+  entropy H(X|Y)=H_X-H_Y is 1.489..3.593, so H_X alone is far too large a
+  target and no simple subtraction yields the class bound.
+- Sampled commuting-probability inside B_8 (4000 uniform pairs from
+  support) ranges 0.00175..0.0395; it is not directly controlled by the
+  global identity cp(G)=K(G)/|G| because B_8 is far from conjugation-
+  invariant. No ball-level commuting-graph inequality was established.
+Conclusion/assumption audit: the uniform-ball Shannon statistic is
+strictly stronger than the naive random-walk endpoint entropy on the
+current atlas; a random-walk proof would need a mixing/anti-concentration
+or entropic-concentration estimate (or a different step/stopping measure),
+not merely support growth.
+
+### Affine orbit audit for longrun_03 (Lemma 9 status)
+GAP derived series confirmed orders 41472,20736,6912,1728,64,1; M is the
+last nontrivial derived subgroup of order 64=C2^6, Q=G/M order 648,
+Q has 14 classes, G has 37 classes. For each coset xM, the intersections
+of G-conjugacy classes with xM are exactly the affine L-orbits on xM
+(L=pi^{-1}(C_Q(pi x))). The max-intersection-size distribution over all
+648 cosets is:
+  size 24: 135 cosets
+  size 27:   1 coset
+  size 32: 270 cosets
+  size 36:   6 cosets
+  size 48:  84 cosets
+  size 64: 152 cosets  (the whole coset is a single G-class intersection).
+Thus affine orbit sizes attain the full |M|=64 on 152 cosets, confirming
+that the linear G-orbit max 27 on M does NOT bound affine orbit sizes.
+Applying the corrected Lemma 9 global Q-class sum
+E_cl^G(B) >= sum_D |B_D|/(c_D rho_D)
+with exact c_D and exact rho_D gives only 5.68326 for longrun_03, far below
+the actual E_cl(B_8)=36 and below the target 17. The inequality is valid
+but too lossy in the monolithic case: worst-case per-class overlap
+c_D rho_D discards the actual distribution of classes over cosets.
+Status: Lemma 9 remains valid as a conditional support inequality but is
+not a viable certification route for longrun_03; a distributional/entropy
+version of splitting (not a per-class maximum) is required.
+
+### Lemma 10 (coset-incidence refinement of Lemma 9)
+Let N normal in G, Q=G/N, and for a Q-class D let c_D be its size (number
+of cosets xN in D). For a coset z=xN, let r_z(B) be the number of
+G-conjugacy classes meeting B cap z. Each G-class over D can meet at most
+c_D cosets of N (indeed its coset orbit lies inside the Q-class D).
+Therefore the number of incidences (G-class, coset it meets in B) is at
+most c_D times the number E_D of G-classes over D met by B, while it equals
+sum_{z in D} r_z(B) if counted per coset, giving
+    E_D >= (1/c_D) sum_{z in D} r_z(B),
+and hence the global valid bound
+    E_cl^G(B) >= sum_D (1/c_D) sum_{z in D} r_z(B).
+Since r_z(B) >= |B cap z| / rho_z, where rho_z is the maximum size of a
+G-class intersection with z (affine orbit max), one also has
+    E_cl^G(B) >= sum_D (1/c_D) sum_{z in D} |B cap z| / rho_z.
+For longrun_03 the per-coset rho bound still gives 5.68326 (rho_z is
+constant on a Q-class, so it equals the Lemma 9 value), whereas the exact
+coset-incidence count sum_D (1/c_D) sum_z r_z(B) is 29.64815 > 17 and
+certifies the target for this one group. This does not give a universal
+proof because r_z(B) was measured from the computed classes; the remaining
+task is to lower bound r_z(B) without class enumeration (e.g. via affine
+orbit graph expansion or a cycle-type/quotient refinement).
+
+### Graph-inequality literature check
+Cameron, "Aspects of the commuting graph" (arXiv:2305.07301) confirms the
+exact identity average degree of the commuting graph = k(G)-1 and commuting
+pairs = |G| k(G); known lower bounds for k(G) are only logarithmic in |G|
+(Erdos-Turan, Pyber, Keller, Baumeister-Maroti-Tong-Viet) and are global
+constraints on G, not ball-conjugacy-class lower bounds. A survey on
+conjugacy class graphs (arXiv:2403.09423) treats class-graph parameters;
+no inequality giving E_cl(B_R) from graph expansion of the induced ball
+was located. The commuting graph identity is therefore useful only when
+combined with a separate centralizer/class-size bound inside B_R.
+
+## Geometric-group-theory audit: ball isoperimetry and conjugation saturation (2026-12-16)
+Script `scripts/geometric_ball_audit_longrun03.py`; output
+`output/geometric_ball_audit_longrun03.json`.
+For longrun_03 level-3 Cayley graph with symmetric generator set:
+- Edge-boundary fraction of B_R decreases from 0.556 (R=1) to 0.234 (R=8)
+  (directed edge boundary / (|S||B_R|)); vertex-boundary fraction at R=8 is
+  0.652. Thus B_8 still has a large Cayley boundary (saturation 0.212).
+- Conjugation saturation Sat_1(B_R)=union_{s in S} s B_R s^{-1}: at R=8
+  |Sat_1(B_8)|=16180 = 1.838 |B_8|. The basic containment
+  Sat_1(B_R) subset B_{R+2} was verified for all R<=8 (indeed B_10 has
+  21360 elements).
+- Fraction of conjugation-generator edges staying inside B_R rises from
+  0.556 (R=1) to 0.805 (R=8).
+- Classes met: R=1..10 gives 4,8,12,18,24,32,33,36,36,37. B_8 meets 36 of
+  the 37 total classes; B_10 meets all 37.
+No direct inequality follows yet: the conjugation saturation is moderate
+relative to B_{R+2}, so the two-graph containment alone is too loose. It
+does provide clean geometric audit data and confirms the section/orbit
+picture for monolithic lifting.
+
+### Geometric group theory literature check
+- E. Fink, "Conjugacy Growth and Conjugacy Width of Certain Branch Groups"
+  (2014): for a finitely generated regular branch group acting on a
+  d-regular rooted tree, the conjugacy growth f(n) (# conjugacy classes in
+  the word ball of radius n) satisfies
+  (1/p(n)) 2^{n^sigma} \precsim f(n) with p degree <=2(d-1), 0<sigma<1
+  (sharper for Grigorchuk group). This is the closest GGT result: it gives
+  a branching/section-based lower bound on ball conjugacy growth, but for
+  infinite branch groups and subexponential scale, not for the finite-level
+  E_cl(B_8)>=17 threshold. Its section-decomposition method is the relevant
+  template for a recursive finite-level bound.
+- Self-similar/Sushchansky p-group growth inequalities relate word growth
+  of G to sections P by gamma_G(n) \precsim (gamma_P(n))^{|X|^k}; they
+  control word growth, not conjugacy-class splitting.
+- Varopoulos / Coulhon-Saloff-Coste isoperimetric profile inequality
+  |partial A| >= |A|/(2 r(2|A|)) relates ball growth to isoperimetry, but
+  gives boundary lower bounds from growth rather than class-support bounds.
+- Conjugacy class growth in virtually abelian groups (arXiv:2309.06144)
+  uses quasi-isometry ball transport inequalities, but that regime is
+  essentially abelian and already eliminated by Theorem B.
+Status: geometric group theory supplies useful recursive/isoperimetric
+templates, but no published theorem directly implies E_cl(B_8)>=17 for
+finite-level automaton quotients. The next proof target remains an a priori
+lower bound on r_z(B) or affine-orbit entropy, possibly by importing the
+section-recursion method of Fink/Brieussel into finite level quotients.
+
+## Section-recursion audit: 26 atlas + 44 census cores (2026-12-16)
+Script `scripts/section_recursion_audit.py`; output
+`output/section_recursion_audit.json`.
+All 70 stage-1 unsaturated exact examples (26 atlas + 44 census (A=3,S=2))
+analyzed; all status OK.
+
+Definitions: P = section subgroup at level 2 generated by first-level
+sections of level-3 generators/inverses; the level-3 stabilizer of
+first-level vertices has section image Im(psi_stab) <= P^A; independence
+ratio = |P|^A / |Im(psi_stab)|. Section distortion is the maximum word
+distance in G_2 of sections of elements of B_8.
+
+Findings:
+- Section subgroup P order: atlas 18..648 (median 81); census 54,81,162.
+  P=G_2 (index1) in 22/26 atlas and 44/44 census. The four atlas exceptions
+  are counterex_03 (P=18,index36), longrun_03 (P=24,index27), longrun_04
+  (P=24,index27), counterex_11 (P=18,index36).
+- Level-3 independence ratio |P|^A/|Im|: atlas 2..644,972,544 (median 648);
+  census 24..648 (median81). No example has full direct product
+  Im=P^A. Nontrivial single-support section tuples occur in 21/26 atlas
+  (5 atlas have only identity, all census have 7 or25); the monolithic four
+  have ratio2 and 34 single-support tuples (longrun_03).
+- Section distortion max: atlas 5..8 (median6); census 4..7 (median5).
+  Mean section distance in B_8: atlas 1.70..5.42; census 2.49..4.11.
+  No missing sections.
+- Level-2 ball class counts c(R0), R0=1..8, and ideal Fink-style multiset
+  numbers C(c+A-1,A) were computed. At cost A*R0<=8, best multiset numbers
+  range 35..1001 (atlas) and 120..220 (census), all >=17.
+  HOWEVER, the ideal multiset number is larger than the actual
+  E_cl(B_8) in all 70 examples (actual/ideal ranges 0.111..0.943 atlas,
+  0.300..0.975 census). Thus the naive Fink multiset count is an upper
+  heuristic, not a valid lower bound in these finite groups: the groups
+  are not full regular branch groups and conjugacy merges tuple classes.
+- Empirical section-class multisets of B_8 (distinct sorted tuples of G_2
+  class ids of sections): with trivial root permutation, >=17 distinct
+  tuples in 18/26 atlas and 40/44 census; including root permutation,
+  >=17 in all 70 (minimum 32 atlas, 55 census).
+Assumption audit: Fink's theorem cannot be invoked without a genuine
+branching subgroup K with K^A<=Im(psi_stab). The index data make this
+concrete: longrun_03 has [P:...] image index2 in P^3, suggesting a possible
+index-2 (or small-index) K; the census examples have much larger image
+indices (24..648). Next step is to search for the maximal K<=P with
+K^A<=Im, and compute class counts of K rather than P.
+
+## Cohomological algebra route (user suggestion, 2026-12-16)
+For the monolithic extension 1->M->G->Q->1 with M elementary abelian
+minimal normal and conjugation action phi:Q->Aut(M):
+- Extension class epsilon in H^2(Q,M) governs whether the extension splits.
+- For a coset xM over q in Q, the map c_q(g)=[g,x] (suitably normalized)
+  is a 1-cocycle on L=pi^{-1}(C_Q(q)) with values in M; changing the base
+  coset shifts c_q by a 1-coboundary. Affine orbits on xM and whether the
+  affine action has fixed points are controlled by [c_q] in H^1(L,M).
+  Fixed points/existence of complement correspond to vanishing cohomology;
+  nonvanishing classes produce the large/full affine orbits observed
+  (e.g. 64-element orbits on 152 cosets of longrun_03).
+- Cohomological tools to import: inflation-restriction/five-term exact
+  sequence, Lyndon-Hochschild-Serre/spectral sequence, Schur-Zassenhaus
+  for coprime parts, Tate cohomology norm/transfer, and linear-algebra
+  computation of H^1(L,M) over F_2 when M is elementary abelian.
+Potential uses to kill cases:
+- Show c_q is a coboundary for enough cosets/classes, reducing affine
+  splitting to linear orbit counting where existing bounds apply.
+- Show the extension class forces a small-index coupling (as suggested by
+  index2 in longrun_03); combined with branching subgroup K this determines
+  which section tuples are conjugate and tightens the Fink count.
+- Restrict to Sylow subgroups: if H^1(L,M)=0 on the relevant Sylow part,
+  the affine cocycle is forced to vanish/split there.
+Cohomology classifies/eliminates algebraic cases but does not by itself
+give a class-number inequality; its concrete next audit is to compute
+extension-splitting and [c_q] in H^1(L,M) for longrun_03 over F_2 and
+compare with the measured affine orbit sizes.
+
+## Small-state concentration hypothesis (2026-12-16)
+Data from `output/exact_class_rerank_results.json` (2453 canonical cores):
+- proxy_stage1 cores occur only at reduced_states 2,3,4 (counts 86,372,24);
+  none at reduced_states >=5.
+- proxy_stage2 cores occur only at reduced_states 2,3 (7,10).
+- stage1 & stage2 cores only at reduced_states 2,3 (3,2).
+- exact class_poor verdicts occur only at reduced_states 2,3 (7,20).
+- all 120 ranked unsaturated exact-l3 cores have reduced_states in {2,3,4}.
+The 26 atlas stage1-unsaturated tables have raw S in {2,3,4}; the 44
+saturated census survivors are all (A=3,S=2).
+This strongly supports a small-reduced-state concentration phenomenon for
+filter survivors, but it is not yet a theorem. Two caveats:
+(1) raw state count is non-monotone: duplicate/unreachable states can pad S
+without changing level-3 invariants;
+(2) depth-D twins (states agreeing through level D, differing deeper) can
+inflate truncated minimal states while preserving all level-D filter
+values. Any small-state theorem must be stated for the D-truncated minimal
+core (or under a non-redundancy assumption), and the depth-D truncation
+lemma / twin counterexample should be made explicit. Target dichotomy:
+for a reduced truncated core of size >=5, either E_cl(B_8)>=17 or the stage
+1/2 filters fail; small truncated cores (<=4) can be handled by exhaustive
+census plus cohomology/branching-subgroup arguments.
+
+### Ramsey/state-threshold formulation
+For fixed alphabet A and truncation depth D, state actions on the depth-D
+tree lie in the finite set Aut(A^D), so a minimal D-truncated core has
+s_D <= |Aut(A^D)|; an absolute ceiling exists, but it is astronomically
+large for A>=3,D=3. A Ramsey/pigeonhole argument could sharpen this:
+color pairs/tuples of states by their depth-k transition/output patterns
+and section relations; a large monochromatic/homogeneous subset would
+either (i) produce D-equivalent states (contradicting minimality) or
+(ii) yield a rich synchronized subsection forcing enough classes/tuples.
+Hales-Jewett/Ramsey bounds are expected to be non-sharp, so the practical
+aim is an effective modest threshold (data suggest s_D<=4 for stage1 and
+<=3 for stage2/class-poor on current pools), proved via structural
+classification of the homogeneous patterns rather than raw Ramsey numbers.
+No threshold can hold for untruncated minimal Mealy states because depth-D
+twins can be adjoined without changing depth-D filter values.
+
+## Split-extension / affine orbit formula audit (2026-12-16)
+GAP check (`ComplementClassesRepresentatives`) shows:
+- longrun_03: G order 41472, last derived M order 64, Q=G/M order 648;
+  G splits over M, one complement class, complement H of order 648.
+- longrun_04: same (M=64,H=648), one complement class.
+- counterex_03 and counterex_11: G order 17496, last derived subgroup order
+  729 = 3^6, quotient order 24; both split, one complement class.
+So in all four monolithic atlas exceptions the extension class in H^2(Q,M)
+vanishes and there is a unique complement class.
+
+For a split extension G=M semidirect H (M abelian, Q=H), choose a Q-class
+representative h in H. The elements in the coset hM are parametrized by
+m in M as h m. Conjugation by m' in M sends
+  m' (h m) (m')^{-1} = h ( (phi(h^{-1})+1)m' + m ),
+so the translation subgroup of the affine action on hM is
+  T_h = im(phi(h^{-1})+1) <= M,
+and the centralizer C_H(h) acts linearly on the quotient M/T_h. Therefore:
+Lemma 11 (split-extension affine orbit formula):
+  #G-classes over Q-class[h] = #(C_H(h)-orbits on M/T_h),
+  and affine orbit sizes are |T_h| times the C_H(h)-orbit sizes on M/T_h.
+Consequently K(G)=sum_{Q classes [h]} r_h.
+Verified exactly for longrun_03 by script
+`scripts/split_affine_orbit_audit_longrun03.py`, output
+`output/split_affine_orbit_audit_longrun03.json`:
+- 14 Q classes; sum r_h = 37 = K(G) (matches worklog splitting
+  distribution {1:3,2:5,3:2,4:3,6:1} exactly).
+- ranks of T_h: 0,2,3,4,5,6; quotient dims 6..0; centralizer orders
+  6..648; affine orbit sizes [1,9,27,27] for identity class and [64] for
+  three classes with rankT=6 (8,72,72 cosets in Q).
+Cohomological interpretation: because H^2 obstruction vanishes, remaining
+affine cocycles are exhausted by the linear algebra of T_h and C_H(h) on
+M/T_h. This gives a concrete algebraic formula for the monolithic lifting,
+but not yet a bound on classes met by the ball (the formula counts all
+classes over a Q class, while B_8 only probes part of each coset).
+Next targets: (i) bound r_h from dim M/T_h and |C_H(h)| (e.g. orbit-count
+inequalities for linear actions over F_2); (ii) combine with the ball
+support and with the branching subgroup K construction for longrun_03.
+
+### Lemma 12 (linear-action orbit lower bound)
+If a finite group C acts linearly on an F_2-vector space V of dimension v:
+- v=0 implies r=1 orbit;
+- v>=1 implies 0 is fixed and every nonzero orbit has size <= |C|, so
+  r >= 1 + ceil((2^v - 1)/|C|).
+For a split extension G=M semidirect H, Lemma 11 therefore gives
+  K(G) >= sum_{Q classes [h]} ( 1 if M/T_h=0 else
+        1 + ceil((2^{dim(M/T_h)} - 1)/|C_H(h)|) ).
+For longrun_03 this evaluates to 25 (actual K(G)=37), so the algebraic
+formula already certifies K(G)>=17 for the whole group. It does NOT yet
+certify E_cl(B_8)>=17, because the ball probes only part of each coset and
+not every lift class is guaranteed to meet B_8.
+
+## Branching subgroup K audit (2026-12-16)
+Script `scripts/branching_subgroup_audit.py`; output
+`output/branching_subgroup_audit.json`.
+For all four monolithic atlas examples, P has minimal generators 2 or 3 and
+exactly one nontrivial homomorphism chi:P->C2; K=ker(chi) is index 2 in P,
+and K^A <= Im(psi_stab) holds exactly:
+- longrun_03, longrun_04: |P|=24, K order 12, |Im|=6912=|P|^3/2,
+  K^3 subset Im verified (1728 tuples).
+- counterex_03, counterex_11: |P|=18, K order 9, |Im|=2916=|P|^3/2,
+  K^3 subset Im verified (729 tuples).
+Thus the finite-level Fink branch hypothesis Im=P^A fails only by a single
+C2 parity constraint, and a genuine branching subgroup K index 2 exists in
+all four monolithic cases. Next: compute conjugacy classes of K and the
+word-length realization of K-section tuples inside B_8 to run the Fink
+multiset argument with K (not P).
+
+### K-class and ball-realization audit (assumption audit)
+Script `scripts/branching_K_class_audit.py`; output
+`output/branching_K_class_audit.json`.
+- longrun_03: |K|=12, 4 K-conjugacy classes (sizes 1,4,4,3); K^3 tuples
+  (1728) have level-3 word-length distribution max18; only 496/1728 lie
+  in B_8. Distinct K-class multisets realized in B_8: 19/20 possible.
+  Distinct P-class multisets in B_8: 9. Actual G_3-conjugacy classes of
+  those K-section elements in B_8: only 9 (10 for all K^3).
+- longrun_04: same K order12/4 classes; max K^3 word length12; 650/1728 in
+  B_8; 18 K-class multisets, 8 P-class multisets, actual G_3 classes 9
+  (11 for all K^3).
+- counterex_03/11: |K|=9 abelian (9 singleton K-classes); max K^3 word
+  length24; only 61/729 in B_8; 20 K-class multisets, 7 P-class multisets,
+  actual G_3 classes 7 (39 for all K^3).
+Thus the naive K-multiset count overestimates G-conjugacy classes by a
+factor ~2 (19 vs 9; 20 vs 7) because P-conjugation (not just K) merges
+K-class tuples, and only a fraction of K^3 fits in B_8. The direct
+finite-level Fink multiset route does NOT certify E_cl(B_8)>=17 for the
+monolithic cases; many classes met by B_8 come from elements with
+nontrivial root permutations/cosets. This route should be downgraded; the
+cohomological/split-extension orbit formula (Lemma 11-12) and ball-support
+interaction remain the stronger algebraic handles.
+
+## Ball-side orbit incidence audit and literature check (2026-12-16)
+Script `scripts/ball_affine_orbit_incidence_audit.py`; output
+`output/ball_affine_orbit_incidence_audit.json`.
+For longrun_03:
+- B_8 meets 633 of 648 cosets; max |B_8 cap z| = 28 (< |M|=64);
+  no full coset is contained in B_8.
+- Lemma 13 (valid incidence bound): for a Q-class D with c_D cosets and
+  affine orbit spectrum s_1>=...>=s_r, define k_z = minimal k with
+  sum_{i<=k} s_i >= |B cap z|. Since each G-class over D meets at most c_D
+  cosets, E_D(B) >= ceil(sum_{z in D} k_z / c_D).
+- Computed bound for longrun_03: k_z = 1 for every met coset (because
+  |B cap z| <= max orbit size), hence E_D bound = 1 for each of the 14 met
+  Q classes; total lower bound = 14 < 17. So this incidence refinement is
+  valid but does not certify the target; it confirms ball cosets are too
+  small relative to affine orbit sizes.
+
+### Lemma 13' (single-coset orbit-hit correction, 2026-12-16)
+Correction/strengthening: every G-class over a Q-class D intersects EVERY
+coset z in D (not merely at most c_D cosets: for q'=g q g^{-1}, conjugating
+a representative by g places it in coset q'M). Hence in any fixed coset z
+in D, distinct affine L-orbits hit by B cap z correspond to distinct
+G-classes over D. Therefore the valid sharpened bound is
+  E_D(B) >= max_{z in D} o_z(B),
+where o_z(B)=# distinct affine L-orbits hit by B in z.
+This avoids the /c_D loss. A computable weaker version uses T_h-cosets:
+  E_D(B) >= max_z ceil( t_z(B) / max_V_orbit_size ),
+where t_z(B)=# distinct T_h-cosets of M hit by B cap z and max_V_orbit_size
+is the largest C_H(h)-orbit on M/T_h.
+Computed for longrun_03 (`scripts/ball_affine_orbit_incidence_audit.py`,
+output `output/ball_affine_orbit_incidence_audit.json`):
+- sum-incidence old bound = 14;
+- single-coset affine orbit hits (using orbit labels) = 36 = actual
+  E_cl(B_8);
+- T_h-coset occupancy bound = 22 > 17 (after fixing the coset-coordinate
+  conjugator bug described below), which certifies longrun_03 using only
+  T_h linear algebra and ball M-coordinates (no class enumeration).
+For every non-identity Q class, some ball coset hits all r_h classes; the
+identity Q class hits 3 of 4 linear orbits (missing one class, matching
+36/37 total). The universal gap remains: bounds on t_z(B) or o_z(B) from
+ball/automaton structure are not yet proved a priori.
+
+### Lemma 13' for longrun_04 (2026-12-16)
+Ran the same script on longrun_04 (hash 14d9a2ab; A=3, M=64, Q=648,
+ball B8 size14499, meets all 648 cosets, max |B cap z|=32, no full cosets):
+- old sum-incidence bound: 19 (already >=17);
+- single-coset affine orbit hit bound: 38 = actual E_cl(B_8)=38;
+- T_h-coset occupancy bound: 30 > 17.
+So the corrected single-coset/T-coset bound certifies both longrun_03
+(36 exact / 22 T-coset) and longrun_04 (38 exact / 30 T-coset) without
+class enumeration at the T-coset level. Note this is still a per-example
+linear-algebra computation; an a priori bound on t_z(B) remains open.
+Output: `output/ball_affine_orbit_incidence_audit_longrun04.json`.
+
+### Coset-coordinate conjugation bug fix and counterex_03/11 (2026-12-16)
+During the p=3 extension we found a bug in the earlier ball M-coordinate
+mapping: for a coset z=q'M in a Q-class D with representative hM, the ball
+element must be conjugated back by the tracked conjugator g_z (with
+g_z h g_z^{-1} M=z) before applying h^{-1}; using the local H element h' of
+z with the T_h/orbit partition of h was wrong. Fixed in both the p=2 script
+and the new Z/9 script. Corrected p=2 results: longrun_03 single36/T22;
+longrun_04 single38/T30. (Previous 26 for longrun_03 T-bound was invalid
+and is corrected to22; all conclusions still hold.)
+The new script `scripts/ball_affine_orbit_incidence_audit_p3.py` handles
+counterex_03/11 where M is abelian C9^3 (order729, exponent9, invariants
+[9,9,9]) over Z/9^3. Results for both counterex_03 and counterex_11:
+- sum r_h = 67 = actual K(G) (matches class count);
+- B8 size1137, meets all 24 cosets, max |B cap z|=63, no full cosets;
+- old sum-incidence bound = 7;
+- single-coset affine orbit hit bound = 27 = actual E_cl(B_8);
+- T_h-coset occupancy bound = 23 > 17.
+Thus the corrected single-coset/T-coset bound certifies all four monolithic
+examples: longrun_03 (36/22), longrun_04 (38/30), counterex_03 (27/23),
+counterex_11 (27/23). Outputs:
+`output/ball_affine_orbit_incidence_audit_counterex03.json`,
+`output/ball_affine_orbit_incidence_audit_counterex11.json`.
+
+### Literature check: conjugacy classes of affine/semidirect groups
+Found directly relevant finite-group results:
+- For G=HV with abelian normal V and complement H, Clifford theory gives
+  k(HV)=sum_{v_i} k(C_H(v_i)) over orbit representatives, and the simple
+  lower bound k(HV) >= k(H) + n(H,V) - 1 where n(H,V) is the number of
+  H-orbits on V (arXiv:2310.09459).
+- Coprime/faithful orbit bounds k(HV) >= k(H)+(|V|-1)/|H|, and the k(GV)
+  problem/theorem k(GV)<=|V| (coprime case), plus recent lower bounds
+  k(GV)>=2n,3n,5n for p=2,3,>=5 (Gao-Yang 2024; HHKM groups with few
+  conjugacy classes).
+For longrun_03, k(H)=14 and n(H,M)=4 (linear orbits 1,9,27,27), so the
+simple inequality gives k(G)>=17; the stronger Lemma 12 calculation gives
+25 vs actual37. These literature bounds are total-group bounds and do not
+directly constrain E_cl(B_8); they reinforce that total class-count lower
+bounds are now well in hand, while the ball-restricted gap remains the
+central open problem.
+
+## Small reduced-state evidence and truncation/twin assumption audit (2026-12-16)
+Higher-state synthetic pool (`output/higher_state_synthetic_results.json`):
+3707 unique tables, 3385 with k1>=3, 350 ball-evaluated; 13 stage1-proxy
+records (S=5:11, S=6:2), all with reduced_states 3 (6) or 4 (7), none >=5;
+0 stage2-proxy. This reinforces the reduced-state concentration hypothesis.
+
+Truncation/twin caveat correction:
+The earlier worklog claim that depth-D twins can be adjoined freely while
+preserving all depth-D filter values is TOO STRONG. Explicit test on
+longrun_03 (A=3, base S=4): built a depth-3-truncated twin chain
+t3->t2->t1->q (q=state1 with nonidentity root output), adding three states
+with identity root output. At level 3:
+- t3 acts as identity (duplicates identity generator);
+- t1 and t2 are nonidentity at depth 3 and their level-3 permutations are
+  NOT in the base G_3 (order 41472).
+Because every automaton state is itself a generator, t1/t2 enlarge G_3 and
+can change B_8/class counts. So one cannot inflate reduced states with
+depth-D twins without controlling the depth-D actions of all auxiliary
+states. Raw table padding by trivial/duplicate states still does not
+increase reduced_states. Consequently the small-reduced-state theorem is
+more plausible than previously thought, but the truncation/minimality
+notion must be defined via Mealy reduction of all nontrivial states and
+the auxiliary-state action audit is required in any proof.
+
+### Consolidated small-state audit across all output pools (2026-12-16)
+Script `scripts/small_state_threshold_audit.py`; output
+`output/small_state_threshold_audit.json`.
+Scanned all accumulated output JSON files. Among records with a
+reduced-state field:
+- stage1: reduced_states counts {2:349, 3:1226, 4:98}, none >=5;
+  234 stage1 records lack the field (census/ball audit records, where
+  state counts are known separately).
+- stage2: reduced_states counts {2:14, 3:40}, none >=5; 37 lack field.
+Per-file breakdown confirms stage1 survivors occur only at reduced states
+2-4 and stage2 only at 2-3 across atlas, rerank, nearmiss, higher-state,
+synthetic, and two-axis pools. This is now strong cross-corpus evidence
+for the small reduced-state dichotomy, still not a theorem.
+Periodic literature check (query: conjugacy classes in balls finite groups
+word metric lower bound number generators) found the general conjugacy
+growth literature (Hull-Osin, Fink, abelian-by-cyclic ratios) but no
+finite-group ball lower bound in terms of generator/state count.
+
+### Lemma 14 (level-m generator reduction invariance) and audit
+For a Mealy automaton with states S and alphabet A, let phi_m(s) be the
+permutation induced by state s on A^m leaves, and define
+  g_m = |{ phi_m(s) : s in S, phi_m(s) != id }|.
+Then deleting duplicate or identity level-m generator permutations does
+not change the generated group G_m, the ball B_R (as a support set),
+cycle-type counts, or the number of conjugacy classes of G_m met by B_R.
+Thus every level-m filter statistic depends only on g_m (not on raw S or
+on the number of states with distinct deeper/infinite behavior).
+Script `scripts/level_state_reduction_audit.py`; output
+`output/level_state_reduction_audit.json`:
+- atlas26 stage1-unsaturated: g1 dist {1:4,2:18,3:4}; g2 dist {2:20,3:6};
+  g3 dist {2:20,3:6}; max g3=3; 6 examples have g3<S.
+- census44 stage1-unsaturated (A=3,S=2): g3=2 for all 44.
+So across all 70 exact stage1 unsaturated examples, the level-3 distinct
+nontrivial generator count is at most 3 (and 2 or 3 in every case); zero
+have g3>=4 or >=5. Since g_m is rigorous and invariant (unlike raw S), the
+small-state threshold should be formulated in terms of g_3 (or the
+analogous filter-depth reduced generator count), not infinite Mealy
+states. Target dichotomy: g_3>=4 or >=5 forces either stage-filter failure
+or E_cl(B_8)>=17; g_3<=3 strata can be handled by exhaustive census and
+cohomological arguments. Note g_m ignores states that agree at depth m but
+differ deeper, which is sufficient because all level-m filter statistics
+are unchanged.
+
+### g3 audit on exact rerank and higher-state pools (2026-12-16)
+Further computation:
+- Higher-state synthetic stage1-proxy records: 7 of13 recoverable tables
+  from `data/synthetic_best_seed_batch_raw.json`: g3=4 in 6, g3=3 in 1;
+  so g3<=3 is NOT universal for stage1-proxy records before exact l3.
+- All 120 `ranked_unsaturated_exact_l3` cores in
+  `output/exact_class_rerank_results.json`: g3 distribution
+  {2:78, 3:40, 4:2}. The two g3=4 cores are:
+  * core 6d8bf16dd2b9: A=3, order39366, ball4003, E_cl=52, h_exact=0.494,
+    class_rich_exact;
+  * core d43cff8e0445: A=3, order39366, ball6958, E_cl=57, h_exact=0.505,
+    class_rich_exact.
+  Thus all exact survivors have g3<=3; g3=4 appears only at two already
+  class-rich (E_cl>=17) exact cores, and higher-state stage1 proxies with
+  g3=4 were either class-rich after exact l3 or not exact survivors.
+Revised empirical threshold: g3<=4 among all stage1 proxy records;
+exact unsaturated survivors have g3<=3. Any theorem of the form "g3>=4
+forces E_cl>=17 or filter failure" would need to handle g3=4 (tested
+exact cores all pass the target with E_cl 52/57), while g3>=5 has no
+observed stage1 survivor at all.
+
+## Abelianization quotient audit (2026-12-16)
+Script `scripts/abelianization_ball_audit.py`; output
+`output/abelianization_ball_audit.json`.
+Applied quotient monotonicity to G -> G_ab = G/G': since abelian classes
+are singletons, E_cl^G(B_8) >= |image(B_8) in G_ab|. Across the 120 ranked
+unsaturated exact-l3 cores:
+- only 7/120 are certified >=17 by abelianization;
+- 113/120 fail, with abelianization ball image as low as 2 (max 27);
+- typical orders 17496/39366 have abelianization order 2 or 4 and image
+ 2 or 4.
+Thus abelianization alone is far too weak for the main survivor family;
+the obstruction is genuinely in the derived/nonabelian layers. This is
+consistent with the monolithic cases where all proper quotients have
+<=14 classes. Quotient-chain methods need nonabelian quotient/normal
+subgroup structure (or cohomological split-extension formulas), not just
+the abelianization.
+
+## Uniform-ball Shannon entropy audit on exact-rerank cores (2026-12-16)
+Script `scripts/shannon_class_entropy_rerank_audit.py`; output
+`output/shannon_class_entropy_rerank_audit.json`.
+Uniform-ball class entropy H(Y) computed for all 120 ranked unsaturated
+exact-l3 cores:
+- Overall: H(Y)>=log17 holds 114/120; the 6 failures are all tiny
+  order-54 non-stage1 cores with ball17, E_cl6, H=1.528 (all proxy_stage1
+  false).
+- Restricting to the 90 cores with proxy_stage1=true: H(Y)>=log17 holds
+  90/90; minimum H_class=2.96268 > log17=2.83321 (h_H/R=0.37034).
+This extends the earlier 26 atlas results: the uniform-ball Shannon
+certificate holds on every tested stage1-unsaturated exact core (90/90
+rerank + atlas/census), but still has no a priori proof. The gap is
+narrower than for random-walk entropy (which failed 6/26) and total class
+bounds.
+
+### Ball-total class gap audit (2026-12-16)
+Across the 90 stage1 exact-rerank cores: ball class count E_cl(B_8) ranges
+24..85 (min24, max85); total K(G) minus E_cl(B_8) ranges min2, median27.5,
+max116; 63/90 have gap>=20 and 0/90 have gap<=1. Thus total-class bounds
+(K(G)>=17 via Lemma 12 etc.) cannot be transferred to ball classes without
+a strong control on missed classes; the ball never comes within 1 class of
+the total in this corpus. Atlas26 stage1 exact E_cl ranges 27..256.
+This makes the ball-restricted Shannon/entropy gap the central remaining
+target rather than total class counting.
+
+## Proof programme status snapshot (2026-12-16)
+See `docs/proof_programme_status.md` for the consolidated list of proved
+general lemmas (Lemmas 1-14), Theorems A-C, empirical certificates,
+downgraded/failed routes, and the open monolithic/ball lifting problem.
+
+## g3>=5 random higher-state probe (2026-12-16)
+Script `scripts/g3_high_state_probe.py`; output `output/g3_high_state_probe.json`.
+Generated 6000 random tables for (A,S) in {(2,5),(2,6),(3,5),(3,6)} with
+mixed root outputs; 1146 had g3>=5 and nontrivial minimized states>=5;
+ball proxies evaluated for the top 500 (A=3 at m=4, A=2 at m=3). Result:
+0 stage1, 0 stage2; random g3>=5 tables either fail the growth ratio/beta
+(filter failure) or saturate/cap the ball quickly. This is further (biased
+random) evidence for the g3 small-state threshold: no stage1 survivor with
+g3>=5 was found, and no stage2 candidate with g3>=4 was found in this probe.
+
+## Periodic literature check: automaton-group computation (2026-12-16)
+Searched Mealy automaton groups / finite quotients / growth inequalities.
+Relevant items:
+- Klimann-Mairesse-Picantin, "Implementing Computations in Automaton
+  (Semi)groups" (arXiv:1310.4856): algorithms for growth, order and
+  finiteness of Mealy automaton groups.
+- "To Infinity and Beyond" (arXiv:1708.06173): bireversible Mealy automata
+  with infinite-order states and exponential growth bounds via connected-
+  component ratios.
+- Klimann/Picantin HDR material on finiteness criteria, helix graphs,
+  bounded-order elements and Nerode minimization.
+No source found giving conjugacy-class growth/ball inequalities for finite
+quotients of Mealy automata or an automaton state-count bound for class
+support. This supports the novelty of the small-g3 / conjugacy-class ball
+problem. `docs/proof_programme_status.md` updated with Lemma 13' and the
+corrected four monolithic bounds.
+
+## Exhaustive A=4, S=2 census extension (2026-12-16)
+Script `scripts/exhaustive_A4S2_census.py`; output
+`output/exhaustive_A4S2_census.json`.
+Raw enumeration: 147,456 tables -> 3,181 canonical cores; all analyzed
+(elapsed 512.7s with 4 nice workers). Counts:
+- stage1 pass: 2435; stage2 pass: 21; stage1&2 pass: 0; stage3: 1151.
+- exact_l3 status: OK 973, ORDER_BOUND 2208; exact_gate_pass 0;
+  full_sieve_pass 0.
+- Among the 227 stage1 cores with exact_l3 OK:
+  E_cl(B_8) ranges 24..320 (min24); 0 have E_cl<=16;
+  min h_exact=0.39726; 208 unsaturated stage1 exact cores, min E_cl=24.
+- The 21 stage2 exact-OK cores are not stage1 (min E_cl=1); they are small
+  class-poor cores failing stage1.
+This extends Theorem C's exhaustive universe with (A,S)=(4,2) and finds no
+barrier-breaking survivor; all stage1 exact cores satisfy E_cl(B_8)>=17
+(min24). The 2208 ORDER_BOUND exact-3 cores remain bounded, not
+classified, consistent with previous census reporting.
+
+## Additive-combinatorics / sumset strategy for t_z(B) (2026-12-16)
+The remaining gap in Lemma 13' is an a priori lower bound on the number
+t_z(B) of T_h-cosets hit by B_R in a coset z=qM of a split extension
+G=M⋊H (M abelian). A natural new route is additive combinatorics in the
+finite abelian quotient V=M/T_h:
+- Ball decomposition: B_{2R} contains B_R B_R (in fact equals product set
+  support). For quotient elements q1 q2=q, M/T-coordinates of products
+  combine by affine addition: n = n1 + phi(...) n2 (mod T_q).
+- Thus the T-coset set of B_{2R} in a fiber q contains a union of sumsets
+  of the T-coset sets of B_R fibers q1,q2.
+- Kneser's theorem/Cauchy-Davenport gives lower bounds on |A+B| in finite
+  abelian groups in terms of |A|,|B| and the stabilizer (period) of A+B.
+  If the sumset is small, it has a nontrivial period subgroup P/T_q;
+  passing to V/P and iterating the ball-product recursion may reduce to a
+  smaller abelian quotient where quotient-witness/affine-orbit bounds
+  apply. If no large period, the sumset grows and forces many T-cosets
+  hit, yielding t_z(B_8) large enough for Lemma 13'.
+This is a concrete inequality-rich target replacing heuristic computation
+of t_z by a Kneser/periodic-subgroup dichotomy. An audit to test it would
+compute B_4 fiber T-coset sets and their pairwise sumsets for the four
+monolithic examples and compare the Kneser lower bound with actual t_z(B_8)
+(planned; not yet run).
+
+### Kneser feasibility audit (2026-12-16)
+Script `scripts/kneser_feasibility_audit.py`; output
+`output/kneser_feasibility_audit.json`.
+For all four monolithic examples B_4 cap M has exactly 5 elements
+(longrun_03/04: |B4|=278, |B4 cap M|=5; counterex_03/11: |B4|=104,
+|B4 cap M|=5). Therefore a Kneser sumset using only single-kernel
+translations from B4 cap M cannot produce 17 T_h-cosets; the naive
+kernel-translation version of the sumset route is too weak. The workable
+version must use the full factorization B_8=B_4*B_4 across all quotient
+fibers q1*q2=q and combine the resulting affine sumsets in M/T_q; this is
+more involved because the quotient Q is nonabelian and coordinate
+transitions depend on q1,q2. Recorded as the refined Kneser target.
+
+### B4 fiber size audit for pair sumsets (2026-12-16)
+For longrun_03, B_4 has 278 elements over 648 quotient cosets with fiber
+size distribution {0:544,1:11,2:52,3:3,4:36,5:2}; every B4 fiber has size
+<=5. Thus any single pair of B4 fibers has |A|+|B|<=10, so its Kneser
+lower bound cannot reach 17 unless period/full-group effects dominate;
+single-pair B4*B4 sumset Kneser is also insufficient.
+For counterex_03, B_4 has 104 elements over 24 cosets with fiber
+distribution {2:6,3:4,4:2,5:4,6:6,7:1,9:1}, max fiber9; pair |A|+|B| up
+to18, borderline.
+Conclusion: Kneser must be applied to a larger-radius split
+B_R * B_{8-R} with larger fibers, or to the union of factorization sumsets
+with an overlap/period control, not to a single B4 pair. This route needs
+more structural work before it can give an a priori t_z bound.
+
+### Radius-split fiber audit for Kneser (2026-12-16)
+Computed ball fiber maxima over quotient cosets for longrun_03:
+R=1..7: |B_R| and max fiber = (6,2),(24,2),(86,4),(278,5),(824,10),
+(2130,12),(4681,20). Possible splits B_R * B_{8-R}:
+- B4*B4: max pair fiber sum 5+5=10 (<17);
+- B3*B5: 4+10=14 (<17);
+- B2*B6: 2+12=14 (<17);
+- B1*B7: 2+20=22 (>17, first viable split).
+For counterex_03, B_1..B_7 max fibers: 1,2,4,9,17,25,41; splits
+B1*B7 gives 1+41=42, B2*B6=27, B3*B5=21, B4*B4=18. Thus the B1*B7
+(or B2*B6 for counterex) Kneser split is the first viable possibility for
+longrun_03; B1 has only 6 elements (fibers size 1-2), so it requires
+affine-coordinate transport of B7 fibers and a period analysis. Next
+concrete Kneser audit: test B7*B1 coordinate sumsets in M/T_h for
+longrun_03, and B1*B7/B2*B6 for counterex_03.
+
+### Kneser B1*B7 single-pair audit (2026-12-16)
+Script `scripts/kneser_B1B7_audit_longrun03.py`; output
+`output/kneser_B1B7_audit_longrun03.json`.
+For longrun_03, evaluated Kneser sumsets in M=F_2^6 for pairs of B1/B7
+source cosets whose product is the representative coset of each Q class:
+- best period-stabilizer Kneser lower bound |S| >= |A|+|B|-|Period(S)|
+  reaches 17 in a few Q classes but after dividing by |T_h| and m_V the
+  resulting class lower bound is only 1 per Q class;
+- total class lower bound = 14 (<17), so single-pair Kneser on
+  representative cosets does NOT certify longrun_03.
+Details: qclass0 |A|=1,|B|=17,|S|=17,|Period|=1 gives t_lb17 but
+maxV=27 -> class bound1; similarly other classes. This confirms that
+a union-over-factorization/period-reduction argument is essential; single
+sumsets are too small or lose too much when divided by T_h and m_V.
+Recorded as a negative feasibility result for the crude Kneser version.
+
+## Wreath cycle-product conjugacy invariant audit (2026-12-16)
+Script `scripts/wreath_invariant_audit.py`; output
+`output/wreath_invariant_audit.json`.
+For g in G_3 acting on A^3 leaves, root perm sigma on A and sections g_a
+in the section subgroup P<=G_2; define invariant
+  I(g) = multiset over cycles of sigma of
+         (cycle length, P-conjugacy class of cycle-product section).
+G_3-conjugate elements have equal I(g), so count of distinct I-values met
+by B_8 is a valid lower bound on E_cl(B_8).
+Across the 120 ranked unsaturated exact-l3 cores:
+- I>=17 in 107/120 overall; among the 90 stage1 cores 83/90 pass;
+- 7 stage1 cores fail (invariant counts 11,14,15,16), all with P order
+  162 or648 and P_class counts 13-14; 6 nonstage small order54 cores have
+  invariant count6.
+Thus this single-level wreath cycle-product invariant is a genuine but
+incomplete lower bound: the failing stage1 cores have elements conjugate
+in the full wreath product G_2 wr S_A but not in the subgroup G_3, so
+subgroup-level splitting remains invisible. This downgrades the simple
+root-cycle invariant as a universal certificate; refining it requires
+subgroup normalizer/orbit invariants within the stabilizer cocycle
+(exactly the hard splitting issue already seen in the monolithic cases).
+
+## Relative conjugacy-entropy profile and six-core verification (2026-12-16)
+Script `scripts/relative_conjugacy_entropy_profile.py`; output
+`output/relative_conjugacy_entropy_profile.json`; write-up
+`docs/relative_conjugacy_entropy_profile.md`.
+Formalization: for X uniform on B_R, Y=[X]_G, D=class_Q(piX), C=piX:
+  H(Y)=H(D)+H(Y|D)  (Y determines D),
+  H(Y)=H(C)+H(Y|C)-H(C|Y),
+  H(Y|D)=H(C|D)+H(Y|C,D)-H(C|Y,D).
+In a split extension G=M semidirect H, H(Y|D) is the conditional entropy of
+the C_H(h)-orbit label on M/T_h under the ball measure. Thus the target is
+a relative entropy chain-rule inequality across the chief-factor tower.
+Computed profiles (all B_8 uniform):
+- longrun_03: H(Y)=2.9583, H(D)=2.3632, H(Y|D)=0.5951, H(C)=6.3835,
+  H(Y|C)=0.4746, H(C|Y)=3.8999.
+- longrun_04: H(Y)=3.0443, H(D)=2.3749, H(Y|D)=0.6694, H(C)=6.4558.
+- counterex_03/11, 35172bffeb7b, dcd13be98ecf: identical profile
+  H(Y)=2.9627, H(D)=1.4367, H(Y|D)=1.5260, H(C)=3.1541,
+  H(Y|C)=1.5155, H(C|Y)=1.7069.
+All six have H(Y)>log17; H(D) alone is below log17 in every case, so the
+conditional affine-orbit entropy is essential.
+Also, p3 Lemma 13' audit on 35172bffeb7b and dcd13be98ecf gives:
+M=C9^3, sum r_h=67=actual K(G), E_cl(B8)=27, single-coset bound 27,
+T_h-coset bound 23 >17 (same as counterex_03/11). Thus two of the seven
+wreath-invariant failing stage1 cores (35172bffeb7b and dcd13be98ecf) are
+now explicitly handled by Lemma 13' cohomological/split-extension bounds,
+in addition to the four previously certified monolithic examples (six
+certified total); the remaining five wreath-failure cores were not yet
+audited structurally because the GAP batch timed out.
+
+## Generic Lemma 13' audit of the five remaining wreath-failure cores (2026-12-16)
+Script `scripts/lemma13_generic_nonsplit_audit.py`; output
+`output/lemma13_generic_nonsplit_audit.json`; write-up
+`docs/lemma13_generic_audit.md`.
+GAP structure results:
+- 904f3ce2e274: G17496, derived [17496,8748,2916,729,1], M=C9^3,
+  splits with complement order24.
+- 6ac5a1bccf03: G4374, derived [4374,2187,81,1], M=C9^2, NON-SPLIT.
+- cb2754f581ed: G4374, derived [4374,2187,243,3,1], M=C3, NON-SPLIT.
+- 1d264d4bba99, db3a93a40507: G39366, derived
+  [39366,19683,2187,27,1], M=C3^3, NON-SPLIT.
+Generalized Lemma 13' to arbitrary abelian M/non-split extensions:
+M acts on coset xM by translations T_x=im(m -> x^{-1}m x m^{-1})<=M;
+class intersections in coset are unions of T_x-cosets; with
+qmax=max affine orbit size in a coset / |T_x| and t_z = # T_x-cosets hit
+by B8 in coset z (in D), E_D(B)>=max_z ceil(t_z/qmax); also exact
+single-coset class-hit bound max_z o_z(B).
+Results (all certified >=17):
+- 904f3ce2e274: actual E_cl29, single29, Tcoset25.
+- 6ac5a1bccf03: actual31, single31, Tcoset29.
+- cb2754f581ed: actual30, single28, Tcoset28.
+- 1d264d4bba99: actual28, single28, Tcoset27.
+- db3a93a40507: actual28, single28, Tcoset27.
+Thus all seven stage1 wreath-invariant failure cores are now certified by
+Lemma 13' (two C9^3 split earlier + these five). Caveat unchanged: these
+per-example bounds use exact class data for qmax/single hits; a priori
+bounds on t_z/qmax remain the central open problem.
+
+## Relative entropy T-coset ladder (Lemma 15, 2026-12-16)
+Script `scripts/relative_entropy_tcoset_profile.py`; output
+`output/relative_entropy_tcoset_profile.json`.
+General fact (valid for any abelian normal M, split or not):
+For a coset xM in a Q-class D, every T_x-coset in xM is contained in a
+single G-conjugacy class over D (because M acts by the translations T_x
+and M <= L_x). Thus the affine-orbit label O is a deterministic function
+of the T_x-coset label V, and the exact chain identity is
+  H(O|D) = H(V|D) - H(V|O,D).
+Let qmax_D = max number of T_x-cosets in a G-class intersection over D.
+Then H(V|O,D) <= log qmax_D, giving the rigorous bound
+  H(Y) = H(D)+H(O|D) >= H(D)+H(V|D)
+        - sum_D P(D) log qmax_D.
+Computed for five examples:
+- longrun_03: H(Y)=2.9583, H(D)=2.3632, H(V|D)=0.8384,
+  H(V|DO)=0.2433, avg log qmax=0.5043, lower bound 2.6972 (<log17=2.8332);
+- longrun_04: H(Y)=3.0443, H(D)=2.3749, H(V|D)=1.0018,
+  H(V|DO)=0.3324, avg log qmax=0.4786, lower bound 2.8982 (>log17);
+- counterex_03 and 35172bffeb7b: H(Y)=2.9627, H(D)=1.4367,
+  H(V|D)=1.8153, H(V|DO)=0.2893, avg log qmax=0.3997, bound 2.8522;
+- 904f3ce2e274: H(Y)=3.0977, H(D)=1.4535, H(V|D)=1.9335,
+  H(V|DO)=0.2893, bound 2.9769.
+V_to_O bad count is 0 in all five, confirming the deterministic relation.
+Thus the crude entropy-ladder bound certifies 4/5 tested monolithic examples
+and misses longrun_03 by 0.136; refining the H(V|O,D) entropy bound (or
+lower-bounding H(V|D) via ball convolution) is the next concrete step.
+Also H(O|D,V)=0 in all examples, confirming O is determined by V.
+
+## Counterexample engineering attempt (2026-12-16)
+Blueprint and group-level tests recorded in `docs/counterexample_engineering.md`.
+Target: split monolithic G=M⋊Q with T_h=M for h!=1, so each nonidentity
+Q-coset is one class and E_cl(B8) = (# nonid Q-elements in B8) + (#Q-orbits
+on M hit by identity part of B8), aiming <=16 with stage1 growth.
+Tests:
+- AGL(1,16)=F16⋊C15: B8=226, beta.678, ratio1.209, sat.94, E_cl16;
+  fails last-ratio and unsaturation.
+- Extra same-orbit translations do not improve growth ratio.
+- (F8)^k⋊C7 with k translation states: k=2 saturated/E16; k=3 ratio1.276,
+  sat.926,E80; k=4 ratio1.796,beta1.222,sat.614,E360.
+Obstruction: increasing growth requires translations in multiple irreducible
+Q-submodules, which populates multiple Q-orbits in the identity coset and
+inflates E_cl; keeping one line keeps E_cl16 but group too small and
+saturates. Next designs: nonabelian Q with short relation keeping quotient
+ball small + one large irreducible translation orbit; non-split cocycle
+twisting to concentrate identity-ball M-orbits; limited
+non-fixed-point-free cosets; then Mealy/level-3 embedding constraints.

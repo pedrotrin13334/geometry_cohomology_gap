@@ -1,0 +1,122 @@
+{
+ "generated_at": "2026-12-16T09:35:04Z",
+ "elapsed_seconds": 5.01,
+ "records": [
+  {
+   "name": "longrun_03",
+   "hash_prefix": "d7a1e5a3",
+   "A": 3,
+   "order_M": 64,
+   "order_H": 648,
+   "kernel_ball_rows": {
+    "2": {
+     "ball": 24,
+     "M_intersection": 2
+    },
+    "4": {
+     "ball": 278,
+     "M_intersection": 5
+    },
+    "6": {
+     "ball": 2130,
+     "M_intersection": 11
+    },
+    "8": {
+     "ball": 8803,
+     "M_intersection": 20
+    }
+   },
+   "B4_size": 278,
+   "B4_M_size": 5,
+   "B4_quotient_cosets_met_lower_bound": null,
+   "note": "B4 cap M has only 5 elements in all four cases; single-kernel-translation Kneser sumsets cannot reach 17 T-cosets; full B4*B4 factorization sumsets across quotient fibers are required."
+  },
+  {
+   "name": "longrun_04",
+   "hash_prefix": "14d9a2ab",
+   "A": 3,
+   "order_M": 64,
+   "order_H": 648,
+   "kernel_ball_rows": {
+    "2": {
+     "ball": 27,
+     "M_intersection": 1
+    },
+    "4": {
+     "ball": 271,
+     "M_intersection": 2
+    },
+    "6": {
+     "ball": 2274,
+     "M_intersection": 6
+    },
+    "8": {
+     "ball": 14499,
+     "M_intersection": 16
+    }
+   },
+   "B4_size": 271,
+   "B4_M_size": 2,
+   "B4_quotient_cosets_met_lower_bound": null,
+   "note": "B4 cap M has only 5 elements in all four cases; single-kernel-translation Kneser sumsets cannot reach 17 T-cosets; full B4*B4 factorization sumsets across quotient fibers are required."
+  },
+  {
+   "name": "counterex_03",
+   "hash_prefix": "27537034",
+   "A": 3,
+   "order_M": 729,
+   "order_H": 24,
+   "kernel_ball_rows": {
+    "2": {
+     "ball": 16,
+     "M_intersection": 1
+    },
+    "4": {
+     "ball": 104,
+     "M_intersection": 5
+    },
+    "6": {
+     "ball": 436,
+     "M_intersection": 25
+    },
+    "8": {
+     "ball": 1137,
+     "M_intersection": 61
+    }
+   },
+   "B4_size": 104,
+   "B4_M_size": 5,
+   "B4_quotient_cosets_met_lower_bound": null,
+   "note": "B4 cap M has only 5 elements in all four cases; single-kernel-translation Kneser sumsets cannot reach 17 T-cosets; full B4*B4 factorization sumsets across quotient fibers are required."
+  },
+  {
+   "name": "counterex_11",
+   "hash_prefix": "f8945264",
+   "A": 3,
+   "order_M": 729,
+   "order_H": 24,
+   "kernel_ball_rows": {
+    "2": {
+     "ball": 16,
+     "M_intersection": 1
+    },
+    "4": {
+     "ball": 104,
+     "M_intersection": 5
+    },
+    "6": {
+     "ball": 436,
+     "M_intersection": 25
+    },
+    "8": {
+     "ball": 1137,
+     "M_intersection": 61
+    }
+   },
+   "B4_size": 104,
+   "B4_M_size": 5,
+   "B4_quotient_cosets_met_lower_bound": null,
+   "note": "B4 cap M has only 5 elements in all four cases; single-kernel-translation Kneser sumsets cannot reach 17 T-cosets; full B4*B4 factorization sumsets across quotient fibers are required."
+  }
+ ]
+}

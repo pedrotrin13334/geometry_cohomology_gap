@@ -1,0 +1,2771 @@
+{
+ "elapsed": 11.47,
+ "pool": 684,
+ "screened": 684,
+ "cand": 183,
+ "n_K3_le16": 8,
+ "n_stage1_unsat": 53,
+ "n_stage1_unsat_K_le25": 0,
+ "top": [
+  {
+   "hash": "0246292ff9490b9f26f5e583f8c1068225e214e6",
+   "K3": 37,
+   "order3": 41472,
+   "rows": [
+    {
+     "n": 1,
+     "order": 6,
+     "classes": 3,
+     "status": 0
+    },
+    {
+     "n": 2,
+     "order": 648,
+     "classes": 14,
+     "status": 0
+    },
+    {
+     "n": 3,
+     "order": 41472,
+     "classes": 37,
+     "status": 0
+    }
+   ],
+   "features": {
+    "label": "heuristic_rate",
+    "class_rate": 1.2561528119880574,
+    "class_rate_prev": null,
+    "order_rate": 4.420507155241946,
+    "alpha_g": 0.33960262744742115,
+    "alpha_class": 0.2841648634135747,
+    "alpha_trend": -0.27354456531803734,
+    "comp_rate": 1.350219859070546,
+    "comp_lengths": [
+     {
+      "n": 1,
+      "composition_length": 2
+     },
+     {
+      "n": 2,
+      "composition_length": 7
+     },
+     {
+      "n": 3,
+      "composition_length": 13
+     }
+    ],
+    "finite": false,
+    "decaying": true,
+    "n_ok": 3,
+    "class_poor_flag": true,
+    "class_regime": "class_rich",
+    "promising_score": 1.1482352436948449
+   },
+   "ball": {
+    "status": "OK",
+    "ball": 8808,
+    "types": 31,
+    "max_fiber": 1848,
+    "beta": 1.1354269598003144,
+    "margin": 0.1951945532751107,
+    "h_type": 0.4292484005606433,
+    "ball_last_ratio": 1.9603828177164477,
+    "ball_capped": false
+   },
+   "saturation": 0.21238425925925927,
+   "stage1": true,
+   "unsat": true
+  },
+  {
+   "hash": "0834f649d5e2bb1a612b13a85a039dd4f461c494",
+   "K3": 37,
+   "order3": 41472,
+   "rows": [
+    {
+     "n": 1,
+     "order": 6,
+     "classes": 3,
+     "status": 0
+    },
+    {
+     "n": 2,
+     "order": 648,
+     "classes": 14,
+     "status": 0
+    },
+    {
+     "n": 3,
+     "order": 41472,
+     "classes": 37,
+     "status": 0
+    }
+   ],
+   "features": {
+    "label": "heuristic_rate",
+    "class_rate": 1.2561528119880574,
+    "class_rate_prev": null,
+    "order_rate": 4.420507155241946,
+    "alpha_g": 0.33960262744742115,
+    "alpha_class": 0.2841648634135747,
+    "alpha_trend": -0.27354456531803734,
+    "comp_rate": 1.350219859070546,
+    "comp_lengths": [
+     {
+      "n": 1,
+      "composition_length": 2
+     },
+     {
+      "n": 2,
+      "composition_length": 7
+     },
+     {
+      "n": 3,
+      "composition_length": 13
+     }
+    ],
+    "finite": false,
+    "decaying": true,
+    "n_ok": 3,
+    "class_poor_flag": true,
+    "class_regime": "class_rich",
+    "promising_score": 1.1482352436948449
+   },
+   "ball": {
+    "status": "OK",
+    "ball": 9470,
+    "types": 32,
+    "max_fiber": 2794,
+    "beta": 1.1444855232725155,
+    "margin": 0.1525818307954021,
+    "h_type": 0.4332169878499658,
+    "ball_last_ratio": 1.9807571637732693,
+    "ball_capped": false
+   },
+   "saturation": 0.2283468364197531,
+   "stage1": true,
+   "unsat": true
+  },
+  {
+   "hash": "1675eacf1779c7a5cf44b2428bf1d708f4a25d4b",
+   "K3": 37,
+   "order3": 41472,
+   "rows": [
+    {
+     "n": 1,
+     "order": 6,
+     "classes": 3,
+     "status": 0
+    },
+    {
+     "n": 2,
+     "order": 648,
+     "classes": 14,
+     "status": 0
+    },
+    {
+     "n": 3,
+     "order": 41472,
+     "classes": 37,
+     "status": 0
+    }
+   ],
+   "features": {
+    "label": "heuristic_rate",
+    "class_rate": 1.2561528119880574,
+    "class_rate_prev": null,
+    "order_rate": 4.420507155241946,
+    "alpha_g": 0.33960262744742115,
+    "alpha_class": 0.2841648634135747,
+    "alpha_trend": -0.27354456531803734,
+    "comp_rate": 1.350219859070546,
+    "comp_lengths": [
+     {
+      "n": 1,
+      "composition_length": 2
+     },
+     {
+      "n": 2,
+      "composition_length": 7
+     },
+     {
+      "n": 3,
+      "composition_length": 13
+     }
+    ],
+    "finite": false,
+    "decaying": true,
+    "n_ok": 3,
+    "class_poor_flag": true,
+    "class_regime": "class_rich",
+    "promising_score": 1.1482352436948449
+   },
+   "ball": {
+    "status": "OK",
+    "ball": 8803,
+    "types": 32,
+    "max_fiber": 2552,
+    "beta": 1.1353559814326133,
+    "margin": 0.15477690087452822,
+    "h_type": 0.4332169878499658,
+    "ball_last_ratio": 1.880581072420423,
+    "ball_capped": false
+   },
+   "saturation": 0.21226369598765432,
+   "stage1": true,
+   "unsat": true
+  },
+  {
+   "hash": "18abeb35ab9ae7d626dc8a1794ac9423e2ed7e73",
+   "K3": 37,
+   "order3": 41472,
+   "rows": [
+    {
+     "n": 1,
+     "order": 6,
+     "classes": 3,
+     "status": 0
+    },
+    {
+     "n": 2,
+     "order": 648,
+     "classes": 14,
+     "status": 0
+    },
+    {
+     "n": 3,
+     "order": 41472,
+     "classes": 37,
+     "status": 0
+    }
+   ],
+   "features": {
+    "label": "heuristic_rate",
+    "class_rate": 1.2561528119880574,
+    "class_rate_prev": null,
+    "order_rate": 4.420507155241946,
+    "alpha_g": 0.33960262744742115,
+    "alpha_class": 0.2841648634135747,
+    "alpha_trend": -0.27354456531803734,
+    "comp_rate": 1.350219859070546,
+    "comp_lengths": [
+     {
+      "n": 1,
+      "composition_length": 2
+     },
+     {
+      "n": 2,
+      "composition_length": 7
+     },
+     {
+      "n": 3,
+      "composition_length": 13
+     }
+    ],
+    "finite": false,
+    "decaying": true,
+    "n_ok": 3,
+    "class_poor_flag": true,
+    "class_regime": "class_rich",
+    "promising_score": 1.1482352436948449
+   },
+   "ball": {
+    "status": "OK",
+    "ball": 8803,
+    "types": 32,
+    "max_fiber": 2552,
+    "beta": 1.1353559814326133,
+    "margin": 0.15477690087452822,
+    "h_type": 0.4332169878499658,
+    "ball_last_ratio": 1.880581072420423,
+    "ball_capped": false
+   },
+   "saturation": 0.21226369598765432,
+   "stage1": true,
+   "unsat": true
+  },
+  {
+   "hash": "224aedc59f24eea98033e3ccb18d41180d888af5",
+   "K3": 37,
+   "order3": 41472,
+   "rows": [
+    {
+     "n": 1,
+     "order": 6,
+     "classes": 3,
+     "status": 0
+    },
+    {
+     "n": 2,
+     "order": 648,
+     "classes": 14,
+     "status": 0
+    },
+    {
+     "n": 3,
+     "order": 41472,
+     "classes": 37,
+     "status": 0
+    }
+   ],
+   "features": {
+    "label": "heuristic_rate",
+    "class_rate": 1.2561528119880574,
+    "class_rate_prev": null,
+    "order_rate": 4.420507155241946,
+    "alpha_g": 0.33960262744742115,
+    "alpha_class": 0.2841648634135747,
+    "alpha_trend": -0.27354456531803734,
+    "comp_rate": 1.350219859070546,
+    "comp_lengths": [
+     {
+      "n": 1,
+      "composition_length": 2
+     },
+     {
+      "n": 2,
+      "composition_length": 7
+     },
+     {
+      "n": 3,
+      "composition_length": 13
+     }
+    ],
+    "finite": false,
+    "decaying": true,
+    "n_ok": 3,
+    "class_poor_flag": true,
+    "class_regime": "class_rich",
+    "promising_score": 1.1482352436948449
+   },
+   "ball": {
+    "status": "OK",
+    "ball": 8803,
+    "types": 32,
+    "max_fiber": 2552,
+    "beta": 1.1353559814326133,
+    "margin": 0.15477690087452822,
+    "h_type": 0.4332169878499658,
+    "ball_last_ratio": 1.880581072420423,
+    "ball_capped": false
+   },
+   "saturation": 0.21226369598765432,
+   "stage1": true,
+   "unsat": true
+  },
+  {
+   "hash": "26f7cf947d1f74ee4a08f5194714f0a2de695de1",
+   "K3": 37,
+   "order3": 41472,
+   "rows": [
+    {
+     "n": 1,
+     "order": 6,
+     "classes": 3,
+     "status": 0
+    },
+    {
+     "n": 2,
+     "order": 648,
+     "classes": 14,
+     "status": 0
+    },
+    {
+     "n": 3,
+     "order": 41472,
+     "classes": 37,
+     "status": 0
+    }
+   ],
+   "features": {
+    "label": "heuristic_rate",
+    "class_rate": 1.2561528119880574,
+    "class_rate_prev": null,
+    "order_rate": 4.420507155241946,
+    "alpha_g": 0.33960262744742115,
+    "alpha_class": 0.2841648634135747,
+    "alpha_trend": -0.27354456531803734,
+    "comp_rate": 1.350219859070546,
+    "comp_lengths": [
+     {
+      "n": 1,
+      "composition_length": 2
+     },
+     {
+      "n": 2,
+      "composition_length": 7
+     },
+     {
+      "n": 3,
+      "composition_length": 13
+     }
+    ],
+    "finite": false,
+    "decaying": true,
+    "n_ok": 3,
+    "class_poor_flag": true,
+    "class_regime": "class_rich",
+    "promising_score": 1.1482352436948449
+   },
+   "ball": {
+    "status": "OK",
+    "ball": 8803,
+    "types": 32,
+    "max_fiber": 2552,
+    "beta": 1.1353559814326133,
+    "margin": 0.15477690087452822,
+    "h_type": 0.4332169878499658,
+    "ball_last_ratio": 1.880581072420423,
+    "ball_capped": false
+   },
+   "saturation": 0.21226369598765432,
+   "stage1": true,
+   "unsat": true
+  },
+  {
+   "hash": "27efc23fea5dd336bb2a9cfdb0b4df27d1bed1f9",
+   "K3": 37,
+   "order3": 41472,
+   "rows": [
+    {
+     "n": 1,
+     "order": 6,
+     "classes": 3,
+     "status": 0
+    },
+    {
+     "n": 2,
+     "order": 648,
+     "classes": 14,
+     "status": 0
+    },
+    {
+     "n": 3,
+     "order": 41472,
+     "classes": 37,
+     "status": 0
+    }
+   ],
+   "features": {
+    "label": "heuristic_rate",
+    "class_rate": 1.2561528119880574,
+    "class_rate_prev": null,
+    "order_rate": 4.420507155241946,
+    "alpha_g": 0.33960262744742115,
+    "alpha_class": 0.2841648634135747,
+    "alpha_trend": -0.27354456531803734,
+    "comp_rate": 1.350219859070546,
+    "comp_lengths": [
+     {
+      "n": 1,
+      "composition_length": 2
+     },
+     {
+      "n": 2,
+      "composition_length": 7
+     },
+     {
+      "n": 3,
+      "composition_length": 13
+     }
+    ],
+    "finite": false,
+    "decaying": true,
+    "n_ok": 3,
+    "class_poor_flag": true,
+    "class_regime": "class_rich",
+    "promising_score": 1.1482352436948449
+   },
+   "ball": {
+    "status": "OK",
+    "ball": 3050,
+    "types": 29,
+    "max_fiber": 824,
+    "beta": 1.002862108700182,
+    "margin": 0.1635907924614981,
+    "h_type": 0.42091197874830927,
+    "ball_last_ratio": 2.04560697518444,
+    "ball_capped": false
+   },
+   "saturation": 0.07354359567901235,
+   "stage1": true,
+   "unsat": true
+  },
+  {
+   "hash": "2b2e61d5c9de11c49b449c0d9de8c7fd7a5a4ade",
+   "K3": 37,
+   "order3": 41472,
+   "rows": [
+    {
+     "n": 1,
+     "order": 6,
+     "classes": 3,
+     "status": 0
+    },
+    {
+     "n": 2,
+     "order": 648,
+     "classes": 14,
+     "status": 0
+    },
+    {
+     "n": 3,
+     "order": 41472,
+     "classes": 37,
+     "status": 0
+    }
+   ],
+   "features": {
+    "label": "heuristic_rate",
+    "class_rate": 1.2561528119880574,
+    "class_rate_prev": null,
+    "order_rate": 4.420507155241946,
+    "alpha_g": 0.33960262744742115,
+    "alpha_class": 0.2841648634135747,
+    "alpha_trend": -0.27354456531803734,
+    "comp_rate": 1.350219859070546,
+    "comp_lengths": [
+     {
+      "n": 1,
+      "composition_length": 2
+     },
+     {
+      "n": 2,
+      "composition_length": 7
+     },
+     {
+      "n": 3,
+      "composition_length": 13
+     }
+    ],
+    "finite": false,
+    "decaying": true,
+    "n_ok": 3,
+    "class_poor_flag": true,
+    "class_regime": "class_rich",
+    "promising_score": 1.1482352436948449
+   },
+   "ball": {
+    "status": "OK",
+    "ball": 8803,
+    "types": 32,
+    "max_fiber": 2552,
+    "beta": 1.1353559814326133,
+    "margin": 0.15477690087452822,
+    "h_type": 0.4332169878499658,
+    "ball_last_ratio": 1.880581072420423,
+    "ball_capped": false
+   },
+   "saturation": 0.21226369598765432,
+   "stage1": true,
+   "unsat": true
+  },
+  {
+   "hash": "35188991ff56a712d1bc80676989d45ca8f263d2",
+   "K3": 37,
+   "order3": 41472,
+   "rows": [
+    {
+     "n": 1,
+     "order": 6,
+     "classes": 3,
+     "status": 0
+    },
+    {
+     "n": 2,
+     "order": 648,
+     "classes": 14,
+     "status": 0
+    },
+    {
+     "n": 3,
+     "order": 41472,
+     "classes": 37,
+     "status": 0
+    }
+   ],
+   "features": {
+    "label": "heuristic_rate",
+    "class_rate": 1.2561528119880574,
+    "class_rate_prev": null,
+    "order_rate": 4.420507155241946,
+    "alpha_g": 0.33960262744742115,
+    "alpha_class": 0.2841648634135747,
+    "alpha_trend": -0.27354456531803734,
+    "comp_rate": 1.350219859070546,
+    "comp_lengths": [
+     {
+      "n": 1,
+      "composition_length": 2
+     },
+     {
+      "n": 2,
+      "composition_length": 7
+     },
+     {
+      "n": 3,
+      "composition_length": 13
+     }
+    ],
+    "finite": false,
+    "decaying": true,
+    "n_ok": 3,
+    "class_poor_flag": true,
+    "class_regime": "class_rich",
+    "promising_score": 1.1482352436948449
+   },
+   "ball": {
+    "status": "OK",
+    "ball": 6706,
+    "types": 30,
+    "max_fiber": 1280,
+    "beta": 1.1013447408782717,
+    "margin": 0.20701782126406387,
+    "h_type": 0.42514967270776943,
+    "ball_last_ratio": 2.193653909061171,
+    "ball_capped": false
+   },
+   "saturation": 0.16169945987654322,
+   "stage1": true,
+   "unsat": true
+  },
+  {
+   "hash": "4a3de46862ecdfc83850bd440a6e8a94d6243bd8",
+   "K3": 37,
+   "order3": 41472,
+   "rows": [
+    {
+     "n": 1,
+     "order": 6,
+     "classes": 3,
+     "status": 0
+    },
+    {
+     "n": 2,
+     "order": 648,
+     "classes": 14,
+     "status": 0
+    },
+    {
+     "n": 3,
+     "order": 41472,
+     "classes": 37,
+     "status": 0
+    }
+   ],
+   "features": {
+    "label": "heuristic_rate",
+    "class_rate": 1.2561528119880574,
+    "class_rate_prev": null,
+    "order_rate": 4.420507155241946,
+    "alpha_g": 0.33960262744742115,
+    "alpha_class": 0.2841648634135747,
+    "alpha_trend": -0.27354456531803734,
+    "comp_rate": 1.350219859070546,
+    "comp_lengths": [
+     {
+      "n": 1,
+      "composition_length": 2
+     },
+     {
+      "n": 2,
+      "composition_length": 7
+     },
+     {
+      "n": 3,
+      "composition_length": 13
+     }
+    ],
+    "finite": false,
+    "decaying": true,
+    "n_ok": 3,
+    "class_poor_flag": true,
+    "class_regime": "class_rich",
+    "promising_score": 1.1482352436948449
+   },
+   "ball": {
+    "status": "OK",
+    "ball": 11618,
+    "types": 32,
+    "max_fiber": 2668,
+    "beta": 1.1700388623190596,
+    "margin": 0.18390331143962035,
+    "h_type": 0.4332169878499658,
+    "ball_last_ratio": 1.7597697667373524,
+    "ball_capped": false
+   },
+   "saturation": 0.2801408179012346,
+   "stage1": true,
+   "unsat": true
+  },
+  {
+   "hash": "4c50a20aea9ff4f4552eee2af45853ba6b408897",
+   "K3": 37,
+   "order3": 41472,
+   "rows": [
+    {
+     "n": 1,
+     "order": 6,
+     "classes": 3,
+     "status": 0
+    },
+    {
+     "n": 2,
+     "order": 648,
+     "classes": 14,
+     "status": 0
+    },
+    {
+     "n": 3,
+     "order": 41472,
+     "classes": 37,
+     "status": 0
+    }
+   ],
+   "features": {
+    "label": "heuristic_rate",
+    "class_rate": 1.2561528119880574,
+    "class_rate_prev": null,
+    "order_rate": 4.420507155241946,
+    "alpha_g": 0.33960262744742115,
+    "alpha_class": 0.2841648634135747,
+    "alpha_trend": -0.27354456531803734,
+    "comp_rate": 1.350219859070546,
+    "comp_lengths": [
+     {
+      "n": 1,
+      "composition_length": 2
+     },
+     {
+      "n": 2,
+      "composition_length": 7
+     },
+     {
+      "n": 3,
+      "composition_length": 13
+     }
+    ],
+    "finite": false,
+    "decaying": true,
+    "n_ok": 3,
+    "class_poor_flag": true,
+    "class_regime": "class_rich",
+    "promising_score": 1.1482352436948449
+   },
+   "ball": {
+    "status": "OK",
+    "ball": 10075,
+    "types": 32,
+    "max_fiber": 2166,
+    "beta": 1.1522265483518606,
+    "margin": 0.19214686990674357,
+    "h_type": 0.4332169878499658,
+    "ball_last_ratio": 2.050681864441278,
+    "ball_capped": false
+   },
+   "saturation": 0.24293499228395063,
+   "stage1": true,
+   "unsat": true
+  },
+  {
+   "hash": "5330fccb778eefecd0831de3ea87b30ec4ab98c4",
+   "K3": 37,
+   "order3": 41472,
+   "rows": [
+    {
+     "n": 1,
+     "order": 6,
+     "classes": 3,
+     "status": 0
+    },
+    {
+     "n": 2,
+     "order": 648,
+     "classes": 14,
+     "status": 0
+    },
+    {
+     "n": 3,
+     "order": 41472,
+     "classes": 37,
+     "status": 0
+    }
+   ],
+   "features": {
+    "label": "heuristic_rate",
+    "class_rate": 1.2561528119880574,
+    "class_rate_prev": null,
+    "order_rate": 4.420507155241946,
+    "alpha_g": 0.33960262744742115,
+    "alpha_class": 0.2841648634135747,
+    "alpha_trend": -0.27354456531803734,
+    "comp_rate": 1.350219859070546,
+    "comp_lengths": [
+     {
+      "n": 1,
+      "composition_length": 2
+     },
+     {
+      "n": 2,
+      "composition_length": 7
+     },
+     {
+      "n": 3,
+      "composition_length": 13
+     }
+    ],
+    "finite": false,
+    "decaying": true,
+    "n_ok": 3,
+    "class_poor_flag": true,
+    "class_regime": "class_rich",
+    "promising_score": 1.1482352436948449
+   },
+   "ball": {
+    "status": "OK",
+    "ball": 9653,
+    "types": 32,
+    "max_fiber": 2980,
+    "beta": 1.1468780033560768,
+    "margin": 0.1469181809186455,
+    "h_type": 0.4332169878499658,
+    "ball_last_ratio": 1.97,
+    "ball_capped": false
+   },
+   "saturation": 0.23275945216049382,
+   "stage1": true,
+   "unsat": true
+  },
+  {
+   "hash": "5cdc343ace7bdf0f9239c510c79a3affb54192c1",
+   "K3": 37,
+   "order3": 41472,
+   "rows": [
+    {
+     "n": 1,
+     "order": 6,
+     "classes": 3,
+     "status": 0
+    },
+    {
+     "n": 2,
+     "order": 648,
+     "classes": 14,
+     "status": 0
+    },
+    {
+     "n": 3,
+     "order": 41472,
+     "classes": 37,
+     "status": 0
+    }
+   ],
+   "features": {
+    "label": "heuristic_rate",
+    "class_rate": 1.2561528119880574,
+    "class_rate_prev": null,
+    "order_rate": 4.420507155241946,
+    "alpha_g": 0.33960262744742115,
+    "alpha_class": 0.2841648634135747,
+    "alpha_trend": -0.27354456531803734,
+    "comp_rate": 1.350219859070546,
+    "comp_lengths": [
+     {
+      "n": 1,
+      "composition_length": 2
+     },
+     {
+      "n": 2,
+      "composition_length": 7
+     },
+     {
+      "n": 3,
+      "composition_length": 13
+     }
+    ],
+    "finite": false,
+    "decaying": true,
+    "n_ok": 3,
+    "class_poor_flag": true,
+    "class_regime": "class_rich",
+    "promising_score": 1.1482352436948449
+   },
+   "ball": {
+    "status": "OK",
+    "ball": 11097,
+    "types": 31,
+    "max_fiber": 2550,
+    "beta": 1.1643037600625705,
+    "margin": 0.18382268029351156,
+    "h_type": 0.4292484005606433,
+    "ball_last_ratio": 1.8995207120849025,
+    "ball_capped": false
+   },
+   "saturation": 0.267578125,
+   "stage1": true,
+   "unsat": true
+  },
+  {
+   "hash": "5dd1ae4203a67f499fcc6a88b4a085cd94d5084b",
+   "K3": 37,
+   "order3": 41472,
+   "rows": [
+    {
+     "n": 1,
+     "order": 6,
+     "classes": 3,
+     "status": 0
+    },
+    {
+     "n": 2,
+     "order": 648,
+     "classes": 14,
+     "status": 0
+    },
+    {
+     "n": 3,
+     "order": 41472,
+     "classes": 37,
+     "status": 0
+    }
+   ],
+   "features": {
+    "label": "heuristic_rate",
+    "class_rate": 1.2561528119880574,
+    "class_rate_prev": null,
+    "order_rate": 4.420507155241946,
+    "alpha_g": 0.33960262744742115,
+    "alpha_class": 0.2841648634135747,
+    "alpha_trend": -0.27354456531803734,
+    "comp_rate": 1.350219859070546,
+    "comp_lengths": [
+     {
+      "n": 1,
+      "composition_length": 2
+     },
+     {
+      "n": 2,
+      "composition_length": 7
+     },
+     {
+      "n": 3,
+      "composition_length": 13
+     }
+    ],
+    "finite": false,
+    "decaying": true,
+    "n_ok": 3,
+    "class_poor_flag": true,
+    "class_regime": "class_rich",
+    "promising_score": 1.1482352436948449
+   },
+   "ball": {
+    "status": "OK",
+    "ball": 8803,
+    "types": 33,
+    "max_fiber": 2552,
+    "beta": 1.1353559814326133,
+    "margin": 0.15477690087452822,
+    "h_type": 0.43706344518331003,
+    "ball_last_ratio": 1.880581072420423,
+    "ball_capped": false
+   },
+   "saturation": 0.21226369598765432,
+   "stage1": true,
+   "unsat": true
+  },
+  {
+   "hash": "5e5ac6d9d16bcb5a2bdad7f855f15052f15f44a5",
+   "K3": 37,
+   "order3": 41472,
+   "rows": [
+    {
+     "n": 1,
+     "order": 6,
+     "classes": 3,
+     "status": 0
+    },
+    {
+     "n": 2,
+     "order": 648,
+     "classes": 14,
+     "status": 0
+    },
+    {
+     "n": 3,
+     "order": 41472,
+     "classes": 37,
+     "status": 0
+    }
+   ],
+   "features": {
+    "label": "heuristic_rate",
+    "class_rate": 1.2561528119880574,
+    "class_rate_prev": null,
+    "order_rate": 4.420507155241946,
+    "alpha_g": 0.33960262744742115,
+    "alpha_class": 0.2841648634135747,
+    "alpha_trend": -0.27354456531803734,
+    "comp_rate": 1.350219859070546,
+    "comp_lengths": [
+     {
+      "n": 1,
+      "composition_length": 2
+     },
+     {
+      "n": 2,
+      "composition_length": 7
+     },
+     {
+      "n": 3,
+      "composition_length": 13
+     }
+    ],
+    "finite": false,
+    "decaying": true,
+    "n_ok": 3,
+    "class_poor_flag": true,
+    "class_regime": "class_rich",
+    "promising_score": 1.1482352436948449
+   },
+   "ball": {
+    "status": "OK",
+    "ball": 8803,
+    "types": 32,
+    "max_fiber": 2552,
+    "beta": 1.1353559814326133,
+    "margin": 0.15477690087452822,
+    "h_type": 0.4332169878499658,
+    "ball_last_ratio": 1.880581072420423,
+    "ball_capped": false
+   },
+   "saturation": 0.21226369598765432,
+   "stage1": true,
+   "unsat": true
+  },
+  {
+   "hash": "60b6ae0716f8a417e8d638fbb40acdc8414efff9",
+   "K3": 37,
+   "order3": 41472,
+   "rows": [
+    {
+     "n": 1,
+     "order": 6,
+     "classes": 3,
+     "status": 0
+    },
+    {
+     "n": 2,
+     "order": 648,
+     "classes": 14,
+     "status": 0
+    },
+    {
+     "n": 3,
+     "order": 41472,
+     "classes": 37,
+     "status": 0
+    }
+   ],
+   "features": {
+    "label": "heuristic_rate",
+    "class_rate": 1.2561528119880574,
+    "class_rate_prev": null,
+    "order_rate": 4.420507155241946,
+    "alpha_g": 0.33960262744742115,
+    "alpha_class": 0.2841648634135747,
+    "alpha_trend": -0.27354456531803734,
+    "comp_rate": 1.350219859070546,
+    "comp_lengths": [
+     {
+      "n": 1,
+      "composition_length": 2
+     },
+     {
+      "n": 2,
+      "composition_length": 7
+     },
+     {
+      "n": 3,
+      "composition_length": 13
+     }
+    ],
+    "finite": false,
+    "decaying": true,
+    "n_ok": 3,
+    "class_poor_flag": true,
+    "class_regime": "class_rich",
+    "promising_score": 1.1482352436948449
+   },
+   "ball": {
+    "status": "OK",
+    "ball": 8803,
+    "types": 32,
+    "max_fiber": 2552,
+    "beta": 1.1353559814326133,
+    "margin": 0.15477690087452822,
+    "h_type": 0.4332169878499658,
+    "ball_last_ratio": 1.880581072420423,
+    "ball_capped": false
+   },
+   "saturation": 0.21226369598765432,
+   "stage1": true,
+   "unsat": true
+  },
+  {
+   "hash": "61a7e5f713fdd3bf730c2c1dcadf19a974e91c8b",
+   "K3": 37,
+   "order3": 41472,
+   "rows": [
+    {
+     "n": 1,
+     "order": 6,
+     "classes": 3,
+     "status": 0
+    },
+    {
+     "n": 2,
+     "order": 648,
+     "classes": 14,
+     "status": 0
+    },
+    {
+     "n": 3,
+     "order": 41472,
+     "classes": 37,
+     "status": 0
+    }
+   ],
+   "features": {
+    "label": "heuristic_rate",
+    "class_rate": 1.2561528119880574,
+    "class_rate_prev": null,
+    "order_rate": 4.420507155241946,
+    "alpha_g": 0.33960262744742115,
+    "alpha_class": 0.2841648634135747,
+    "alpha_trend": -0.27354456531803734,
+    "comp_rate": 1.350219859070546,
+    "comp_lengths": [
+     {
+      "n": 1,
+      "composition_length": 2
+     },
+     {
+      "n": 2,
+      "composition_length": 7
+     },
+     {
+      "n": 3,
+      "composition_length": 13
+     }
+    ],
+    "finite": false,
+    "decaying": true,
+    "n_ok": 3,
+    "class_poor_flag": true,
+    "class_regime": "class_rich",
+    "promising_score": 1.1482352436948449
+   },
+   "ball": {
+    "status": "OK",
+    "ball": 8803,
+    "types": 32,
+    "max_fiber": 2552,
+    "beta": 1.1353559814326133,
+    "margin": 0.15477690087452822,
+    "h_type": 0.4332169878499658,
+    "ball_last_ratio": 1.880581072420423,
+    "ball_capped": false
+   },
+   "saturation": 0.21226369598765432,
+   "stage1": true,
+   "unsat": true
+  },
+  {
+   "hash": "6584bc4a227d450a326f82f64241656cbcf48e66",
+   "K3": 37,
+   "order3": 41472,
+   "rows": [
+    {
+     "n": 1,
+     "order": 6,
+     "classes": 3,
+     "status": 0
+    },
+    {
+     "n": 2,
+     "order": 648,
+     "classes": 14,
+     "status": 0
+    },
+    {
+     "n": 3,
+     "order": 41472,
+     "classes": 37,
+     "status": 0
+    }
+   ],
+   "features": {
+    "label": "heuristic_rate",
+    "class_rate": 1.2561528119880574,
+    "class_rate_prev": null,
+    "order_rate": 4.420507155241946,
+    "alpha_g": 0.33960262744742115,
+    "alpha_class": 0.2841648634135747,
+    "alpha_trend": -0.27354456531803734,
+    "comp_rate": 1.350219859070546,
+    "comp_lengths": [
+     {
+      "n": 1,
+      "composition_length": 2
+     },
+     {
+      "n": 2,
+      "composition_length": 7
+     },
+     {
+      "n": 3,
+      "composition_length": 13
+     }
+    ],
+    "finite": false,
+    "decaying": true,
+    "n_ok": 3,
+    "class_poor_flag": true,
+    "class_regime": "class_rich",
+    "promising_score": 1.1482352436948449
+   },
+   "ball": {
+    "status": "OK",
+    "ball": 5449,
+    "types": 32,
+    "max_fiber": 1544,
+    "beta": 1.0753984230728872,
+    "margin": 0.15763195674979702,
+    "h_type": 0.4332169878499658,
+    "ball_last_ratio": 1.877670572019297,
+    "ball_capped": false
+   },
+   "saturation": 0.13138985339506173,
+   "stage1": true,
+   "unsat": true
+  },
+  {
+   "hash": "85c96c1acffce9714525fe11bf7b9e4afeaa5d04",
+   "K3": 37,
+   "order3": 41472,
+   "rows": [
+    {
+     "n": 1,
+     "order": 6,
+     "classes": 3,
+     "status": 0
+    },
+    {
+     "n": 2,
+     "order": 648,
+     "classes": 14,
+     "status": 0
+    },
+    {
+     "n": 3,
+     "order": 41472,
+     "classes": 37,
+     "status": 0
+    }
+   ],
+   "features": {
+    "label": "heuristic_rate",
+    "class_rate": 1.2561528119880574,
+    "class_rate_prev": null,
+    "order_rate": 4.420507155241946,
+    "alpha_g": 0.33960262744742115,
+    "alpha_class": 0.2841648634135747,
+    "alpha_trend": -0.27354456531803734,
+    "comp_rate": 1.350219859070546,
+    "comp_lengths": [
+     {
+      "n": 1,
+      "composition_length": 2
+     },
+     {
+      "n": 2,
+      "composition_length": 7
+     },
+     {
+      "n": 3,
+      "composition_length": 13
+     }
+    ],
+    "finite": false,
+    "decaying": true,
+    "n_ok": 3,
+    "class_poor_flag": true,
+    "class_regime": "class_rich",
+    "promising_score": 1.1482352436948449
+   },
+   "ball": {
+    "status": "OK",
+    "ball": 9470,
+    "types": 32,
+    "max_fiber": 2794,
+    "beta": 1.1444855232725155,
+    "margin": 0.1525818307954021,
+    "h_type": 0.4332169878499658,
+    "ball_last_ratio": 1.9807571637732693,
+    "ball_capped": false
+   },
+   "saturation": 0.2283468364197531,
+   "stage1": true,
+   "unsat": true
+  },
+  {
+   "hash": "9b7a51e395021978a4456c89e20abe7b1f9c4a3b",
+   "K3": 37,
+   "order3": 41472,
+   "rows": [
+    {
+     "n": 1,
+     "order": 6,
+     "classes": 3,
+     "status": 0
+    },
+    {
+     "n": 2,
+     "order": 648,
+     "classes": 14,
+     "status": 0
+    },
+    {
+     "n": 3,
+     "order": 41472,
+     "classes": 37,
+     "status": 0
+    }
+   ],
+   "features": {
+    "label": "heuristic_rate",
+    "class_rate": 1.2561528119880574,
+    "class_rate_prev": null,
+    "order_rate": 4.420507155241946,
+    "alpha_g": 0.33960262744742115,
+    "alpha_class": 0.2841648634135747,
+    "alpha_trend": -0.27354456531803734,
+    "comp_rate": 1.350219859070546,
+    "comp_lengths": [
+     {
+      "n": 1,
+      "composition_length": 2
+     },
+     {
+      "n": 2,
+      "composition_length": 7
+     },
+     {
+      "n": 3,
+      "composition_length": 13
+     }
+    ],
+    "finite": false,
+    "decaying": true,
+    "n_ok": 3,
+    "class_poor_flag": true,
+    "class_regime": "class_rich",
+    "promising_score": 1.1482352436948449
+   },
+   "ball": {
+    "status": "OK",
+    "ball": 8803,
+    "types": 32,
+    "max_fiber": 2552,
+    "beta": 1.1353559814326133,
+    "margin": 0.15477690087452822,
+    "h_type": 0.4332169878499658,
+    "ball_last_ratio": 1.880581072420423,
+    "ball_capped": false
+   },
+   "saturation": 0.21226369598765432,
+   "stage1": true,
+   "unsat": true
+  },
+  {
+   "hash": "9eab25524b3079cbcc2f0aa177b5ac216423bf1d",
+   "K3": 37,
+   "order3": 41472,
+   "rows": [
+    {
+     "n": 1,
+     "order": 6,
+     "classes": 3,
+     "status": 0
+    },
+    {
+     "n": 2,
+     "order": 648,
+     "classes": 14,
+     "status": 0
+    },
+    {
+     "n": 3,
+     "order": 41472,
+     "classes": 37,
+     "status": 0
+    }
+   ],
+   "features": {
+    "label": "heuristic_rate",
+    "class_rate": 1.2561528119880574,
+    "class_rate_prev": null,
+    "order_rate": 4.420507155241946,
+    "alpha_g": 0.33960262744742115,
+    "alpha_class": 0.2841648634135747,
+    "alpha_trend": -0.27354456531803734,
+    "comp_rate": 1.350219859070546,
+    "comp_lengths": [
+     {
+      "n": 1,
+      "composition_length": 2
+     },
+     {
+      "n": 2,
+      "composition_length": 7
+     },
+     {
+      "n": 3,
+      "composition_length": 13
+     }
+    ],
+    "finite": false,
+    "decaying": true,
+    "n_ok": 3,
+    "class_poor_flag": true,
+    "class_regime": "class_rich",
+    "promising_score": 1.1482352436948449
+   },
+   "ball": {
+    "status": "OK",
+    "ball": 5321,
+    "types": 28,
+    "max_fiber": 1186,
+    "beta": 1.0724270668245461,
+    "margin": 0.18763436937983724,
+    "h_type": 0.4165255637719005,
+    "ball_last_ratio": 1.9634686346863468,
+    "ball_capped": false
+   },
+   "saturation": 0.1283034336419753,
+   "stage1": true,
+   "unsat": true
+  },
+  {
+   "hash": "acdeaed0f2ccf2a30f0922ecc3d6b5f236ec0062",
+   "K3": 37,
+   "order3": 41472,
+   "rows": [
+    {
+     "n": 1,
+     "order": 6,
+     "classes": 3,
+     "status": 0
+    },
+    {
+     "n": 2,
+     "order": 648,
+     "classes": 14,
+     "status": 0
+    },
+    {
+     "n": 3,
+     "order": 41472,
+     "classes": 37,
+     "status": 0
+    }
+   ],
+   "features": {
+    "label": "heuristic_rate",
+    "class_rate": 1.2561528119880574,
+    "class_rate_prev": null,
+    "order_rate": 4.420507155241946,
+    "alpha_g": 0.33960262744742115,
+    "alpha_class": 0.2841648634135747,
+    "alpha_trend": -0.27354456531803734,
+    "comp_rate": 1.350219859070546,
+    "comp_lengths": [
+     {
+      "n": 1,
+      "composition_length": 2
+     },
+     {
+      "n": 2,
+      "composition_length": 7
+     },
+     {
+      "n": 3,
+      "composition_length": 13
+     }
+    ],
+    "finite": false,
+    "decaying": true,
+    "n_ok": 3,
+    "class_poor_flag": true,
+    "class_regime": "class_rich",
+    "promising_score": 1.1482352436948449
+   },
+   "ball": {
+    "status": "OK",
+    "ball": 8803,
+    "types": 32,
+    "max_fiber": 2552,
+    "beta": 1.1353559814326133,
+    "margin": 0.15477690087452822,
+    "h_type": 0.4332169878499658,
+    "ball_last_ratio": 1.880581072420423,
+    "ball_capped": false
+   },
+   "saturation": 0.21226369598765432,
+   "stage1": true,
+   "unsat": true
+  },
+  {
+   "hash": "b38d6e8d25017264db3ef244fa4f2fc3d9fa18af",
+   "K3": 37,
+   "order3": 41472,
+   "rows": [
+    {
+     "n": 1,
+     "order": 6,
+     "classes": 3,
+     "status": 0
+    },
+    {
+     "n": 2,
+     "order": 648,
+     "classes": 14,
+     "status": 0
+    },
+    {
+     "n": 3,
+     "order": 41472,
+     "classes": 37,
+     "status": 0
+    }
+   ],
+   "features": {
+    "label": "heuristic_rate",
+    "class_rate": 1.2561528119880574,
+    "class_rate_prev": null,
+    "order_rate": 4.420507155241946,
+    "alpha_g": 0.33960262744742115,
+    "alpha_class": 0.2841648634135747,
+    "alpha_trend": -0.27354456531803734,
+    "comp_rate": 1.350219859070546,
+    "comp_lengths": [
+     {
+      "n": 1,
+      "composition_length": 2
+     },
+     {
+      "n": 2,
+      "composition_length": 7
+     },
+     {
+      "n": 3,
+      "composition_length": 13
+     }
+    ],
+    "finite": false,
+    "decaying": true,
+    "n_ok": 3,
+    "class_poor_flag": true,
+    "class_regime": "class_rich",
+    "promising_score": 1.1482352436948449
+   },
+   "ball": {
+    "status": "OK",
+    "ball": 10061,
+    "types": 33,
+    "max_fiber": 2928,
+    "beta": 1.1520527302865062,
+    "margin": 0.15429337090135598,
+    "h_type": 0.43706344518331003,
+    "ball_last_ratio": 1.9456584799845291,
+    "ball_capped": false
+   },
+   "saturation": 0.24259741512345678,
+   "stage1": true,
+   "unsat": true
+  },
+  {
+   "hash": "cb3b6fdac3c9dafc5a25bb353f1be376c2b0dc6e",
+   "K3": 37,
+   "order3": 41472,
+   "rows": [
+    {
+     "n": 1,
+     "order": 6,
+     "classes": 3,
+     "status": 0
+    },
+    {
+     "n": 2,
+     "order": 648,
+     "classes": 14,
+     "status": 0
+    },
+    {
+     "n": 3,
+     "order": 41472,
+     "classes": 37,
+     "status": 0
+    }
+   ],
+   "features": {
+    "label": "heuristic_rate",
+    "class_rate": 1.2561528119880574,
+    "class_rate_prev": null,
+    "order_rate": 4.420507155241946,
+    "alpha_g": 0.33960262744742115,
+    "alpha_class": 0.2841648634135747,
+    "alpha_trend": -0.27354456531803734,
+    "comp_rate": 1.350219859070546,
+    "comp_lengths": [
+     {
+      "n": 1,
+      "composition_length": 2
+     },
+     {
+      "n": 2,
+      "composition_length": 7
+     },
+     {
+      "n": 3,
+      "composition_length": 13
+     }
+    ],
+    "finite": false,
+    "decaying": true,
+    "n_ok": 3,
+    "class_poor_flag": true,
+    "class_regime": "class_rich",
+    "promising_score": 1.1482352436948449
+   },
+   "ball": {
+    "status": "OK",
+    "ball": 8803,
+    "types": 33,
+    "max_fiber": 2552,
+    "beta": 1.1353559814326133,
+    "margin": 0.15477690087452822,
+    "h_type": 0.43706344518331003,
+    "ball_last_ratio": 1.880581072420423,
+    "ball_capped": false
+   },
+   "saturation": 0.21226369598765432,
+   "stage1": true,
+   "unsat": true
+  },
+  {
+   "hash": "d2a040cf255c823d3c5e74c96eb12b0d66278fec",
+   "K3": 37,
+   "order3": 41472,
+   "rows": [
+    {
+     "n": 1,
+     "order": 6,
+     "classes": 3,
+     "status": 0
+    },
+    {
+     "n": 2,
+     "order": 648,
+     "classes": 14,
+     "status": 0
+    },
+    {
+     "n": 3,
+     "order": 41472,
+     "classes": 37,
+     "status": 0
+    }
+   ],
+   "features": {
+    "label": "heuristic_rate",
+    "class_rate": 1.2561528119880574,
+    "class_rate_prev": null,
+    "order_rate": 4.420507155241946,
+    "alpha_g": 0.33960262744742115,
+    "alpha_class": 0.2841648634135747,
+    "alpha_trend": -0.27354456531803734,
+    "comp_rate": 1.350219859070546,
+    "comp_lengths": [
+     {
+      "n": 1,
+      "composition_length": 2
+     },
+     {
+      "n": 2,
+      "composition_length": 7
+     },
+     {
+      "n": 3,
+      "composition_length": 13
+     }
+    ],
+    "finite": false,
+    "decaying": true,
+    "n_ok": 3,
+    "class_poor_flag": true,
+    "class_regime": "class_rich",
+    "promising_score": 1.1482352436948449
+   },
+   "ball": {
+    "status": "OK",
+    "ball": 5321,
+    "types": 28,
+    "max_fiber": 1186,
+    "beta": 1.0724270668245461,
+    "margin": 0.18763436937983724,
+    "h_type": 0.4165255637719005,
+    "ball_last_ratio": 1.9634686346863468,
+    "ball_capped": false
+   },
+   "saturation": 0.1283034336419753,
+   "stage1": true,
+   "unsat": true
+  },
+  {
+   "hash": "d36add07c80e0e101be5ed16dc99978c89dfc394",
+   "K3": 37,
+   "order3": 41472,
+   "rows": [
+    {
+     "n": 1,
+     "order": 6,
+     "classes": 3,
+     "status": 0
+    },
+    {
+     "n": 2,
+     "order": 648,
+     "classes": 14,
+     "status": 0
+    },
+    {
+     "n": 3,
+     "order": 41472,
+     "classes": 37,
+     "status": 0
+    }
+   ],
+   "features": {
+    "label": "heuristic_rate",
+    "class_rate": 1.2561528119880574,
+    "class_rate_prev": null,
+    "order_rate": 4.420507155241946,
+    "alpha_g": 0.33960262744742115,
+    "alpha_class": 0.2841648634135747,
+    "alpha_trend": -0.27354456531803734,
+    "comp_rate": 1.350219859070546,
+    "comp_lengths": [
+     {
+      "n": 1,
+      "composition_length": 2
+     },
+     {
+      "n": 2,
+      "composition_length": 7
+     },
+     {
+      "n": 3,
+      "composition_length": 13
+     }
+    ],
+    "finite": false,
+    "decaying": true,
+    "n_ok": 3,
+    "class_poor_flag": true,
+    "class_regime": "class_rich",
+    "promising_score": 1.1482352436948449
+   },
+   "ball": {
+    "status": "OK",
+    "ball": 8803,
+    "types": 32,
+    "max_fiber": 2552,
+    "beta": 1.1353559814326133,
+    "margin": 0.15477690087452822,
+    "h_type": 0.4332169878499658,
+    "ball_last_ratio": 1.880581072420423,
+    "ball_capped": false
+   },
+   "saturation": 0.21226369598765432,
+   "stage1": true,
+   "unsat": true
+  },
+  {
+   "hash": "d7a1e5a344af0c5fd12a61788d972cb0d4a62fd3",
+   "K3": 37,
+   "order3": 41472,
+   "rows": [
+    {
+     "n": 1,
+     "order": 6,
+     "classes": 3,
+     "status": 0
+    },
+    {
+     "n": 2,
+     "order": 648,
+     "classes": 14,
+     "status": 0
+    },
+    {
+     "n": 3,
+     "order": 41472,
+     "classes": 37,
+     "status": 0
+    }
+   ],
+   "features": {
+    "label": "heuristic_rate",
+    "class_rate": 1.2561528119880574,
+    "class_rate_prev": null,
+    "order_rate": 4.420507155241946,
+    "alpha_g": 0.33960262744742115,
+    "alpha_class": 0.2841648634135747,
+    "alpha_trend": -0.27354456531803734,
+    "comp_rate": 1.350219859070546,
+    "comp_lengths": [
+     {
+      "n": 1,
+      "composition_length": 2
+     },
+     {
+      "n": 2,
+      "composition_length": 7
+     },
+     {
+      "n": 3,
+      "composition_length": 13
+     }
+    ],
+    "finite": false,
+    "decaying": true,
+    "n_ok": 3,
+    "class_poor_flag": true,
+    "class_regime": "class_rich",
+    "promising_score": 1.1482352436948449
+   },
+   "ball": {
+    "status": "OK",
+    "ball": 8803,
+    "types": 32,
+    "max_fiber": 2552,
+    "beta": 1.1353559814326133,
+    "margin": 0.15477690087452822,
+    "h_type": 0.4332169878499658,
+    "ball_last_ratio": 1.880581072420423,
+    "ball_capped": false
+   },
+   "saturation": 0.21226369598765432,
+   "stage1": true,
+   "unsat": true
+  },
+  {
+   "hash": "d920d3b3f9c143f5ab31282b5306ff7a7e79ae09",
+   "K3": 37,
+   "order3": 41472,
+   "rows": [
+    {
+     "n": 1,
+     "order": 6,
+     "classes": 3,
+     "status": 0
+    },
+    {
+     "n": 2,
+     "order": 648,
+     "classes": 14,
+     "status": 0
+    },
+    {
+     "n": 3,
+     "order": 41472,
+     "classes": 37,
+     "status": 0
+    }
+   ],
+   "features": {
+    "label": "heuristic_rate",
+    "class_rate": 1.2561528119880574,
+    "class_rate_prev": null,
+    "order_rate": 4.420507155241946,
+    "alpha_g": 0.33960262744742115,
+    "alpha_class": 0.2841648634135747,
+    "alpha_trend": -0.27354456531803734,
+    "comp_rate": 1.350219859070546,
+    "comp_lengths": [
+     {
+      "n": 1,
+      "composition_length": 2
+     },
+     {
+      "n": 2,
+      "composition_length": 7
+     },
+     {
+      "n": 3,
+      "composition_length": 13
+     }
+    ],
+    "finite": false,
+    "decaying": true,
+    "n_ok": 3,
+    "class_poor_flag": true,
+    "class_regime": "class_rich",
+    "promising_score": 1.1482352436948449
+   },
+   "ball": {
+    "status": "OK",
+    "ball": 14145,
+    "types": 32,
+    "max_fiber": 3306,
+    "beta": 1.1946395604669584,
+    "margin": 0.18170277566933724,
+    "h_type": 0.4332169878499658,
+    "ball_last_ratio": 2.005245250921463,
+    "ball_capped": false
+   },
+   "saturation": 0.34107349537037035,
+   "stage1": true,
+   "unsat": true
+  },
+  {
+   "hash": "ecebc13fa1417075a94e4595fed4067cd572b510",
+   "K3": 37,
+   "order3": 41472,
+   "rows": [
+    {
+     "n": 1,
+     "order": 6,
+     "classes": 3,
+     "status": 0
+    },
+    {
+     "n": 2,
+     "order": 648,
+     "classes": 14,
+     "status": 0
+    },
+    {
+     "n": 3,
+     "order": 41472,
+     "classes": 37,
+     "status": 0
+    }
+   ],
+   "features": {
+    "label": "heuristic_rate",
+    "class_rate": 1.2561528119880574,
+    "class_rate_prev": null,
+    "order_rate": 4.420507155241946,
+    "alpha_g": 0.33960262744742115,
+    "alpha_class": 0.2841648634135747,
+    "alpha_trend": -0.27354456531803734,
+    "comp_rate": 1.350219859070546,
+    "comp_lengths": [
+     {
+      "n": 1,
+      "composition_length": 2
+     },
+     {
+      "n": 2,
+      "composition_length": 7
+     },
+     {
+      "n": 3,
+      "composition_length": 13
+     }
+    ],
+    "finite": false,
+    "decaying": true,
+    "n_ok": 3,
+    "class_poor_flag": true,
+    "class_regime": "class_rich",
+    "promising_score": 1.1482352436948449
+   },
+   "ball": {
+    "status": "OK",
+    "ball": 6704,
+    "types": 31,
+    "max_fiber": 1536,
+    "beta": 1.1013074552702398,
+    "margin": 0.18419034105678755,
+    "h_type": 0.4292484005606433,
+    "ball_last_ratio": 1.898074745186863,
+    "ball_capped": false
+   },
+   "saturation": 0.16165123456790123,
+   "stage1": true,
+   "unsat": true
+  },
+  {
+   "hash": "4c13fb8de76f243e67fc814d945b774be5400f57",
+   "K3": 44,
+   "order3": 2592,
+   "rows": [
+    {
+     "n": 1,
+     "order": 6,
+     "classes": 3,
+     "status": 0
+    },
+    {
+     "n": 2,
+     "order": 1296,
+     "classes": 22,
+     "status": 0
+    },
+    {
+     "n": 3,
+     "order": 2592,
+     "classes": 44,
+     "status": 0
+    }
+   ],
+   "features": {
+    "label": "heuristic_rate",
+    "class_rate": 1.3427886726250757,
+    "class_rate_prev": null,
+    "order_rate": 3.0342127941220554,
+    "alpha_g": 0.48143772776963806,
+    "alpha_class": 0.4425492751287437,
+    "alpha_trend": -0.13170946499582042,
+    "comp_rate": 1.084962500721156,
+    "comp_lengths": [
+     {
+      "n": 1,
+      "composition_length": 2
+     },
+     {
+      "n": 2,
+      "composition_length": 8
+     },
+     {
+      "n": 3,
+      "composition_length": 9
+     }
+    ],
+    "finite": false,
+    "decaying": true,
+    "n_ok": 3,
+    "class_poor_flag": false,
+    "class_regime": "class_rich",
+    "promising_score": 1.3140633101894477
+   },
+   "ball": {
+    "status": "OK",
+    "ball": 820,
+    "types": 27,
+    "max_fiber": 106,
+    "beta": 0.8386630425322873,
+    "margin": 0.25573315576827893,
+    "h_type": 0.41197960825054114,
+    "ball_last_ratio": 1.626984126984127,
+    "ball_capped": false
+   },
+   "saturation": 0.31635802469135804,
+   "stage1": true,
+   "unsat": true
+  },
+  {
+   "hash": "aba7e60a5409a8c3cc6f7a103d04e36f384650d6",
+   "K3": 44,
+   "order3": 2592,
+   "rows": [
+    {
+     "n": 1,
+     "order": 6,
+     "classes": 3,
+     "status": 0
+    },
+    {
+     "n": 2,
+     "order": 1296,
+     "classes": 22,
+     "status": 0
+    },
+    {
+     "n": 3,
+     "order": 2592,
+     "classes": 44,
+     "status": 0
+    }
+   ],
+   "features": {
+    "label": "heuristic_rate",
+    "class_rate": 1.3427886726250757,
+    "class_rate_prev": null,
+    "order_rate": 3.0342127941220554,
+    "alpha_g": 0.48143772776963806,
+    "alpha_class": 0.4425492751287437,
+    "alpha_trend": -0.13170946499582042,
+    "comp_rate": 1.084962500721156,
+    "comp_lengths": [
+     {
+      "n": 1,
+      "composition_length": 2
+     },
+     {
+      "n": 2,
+      "composition_length": 8
+     },
+     {
+      "n": 3,
+      "composition_length": 9
+     }
+    ],
+    "finite": false,
+    "decaying": true,
+    "n_ok": 3,
+    "class_poor_flag": false,
+    "class_regime": "class_rich",
+    "promising_score": 1.3140633101894477
+   },
+   "ball": {
+    "status": "OK",
+    "ball": 439,
+    "types": 24,
+    "max_fiber": 68,
+    "beta": 0.7605624266343964,
+    "margin": 0.23312396348738307,
+    "h_type": 0.3972567287934932,
+    "ball_last_ratio": 1.650375939849624,
+    "ball_capped": false
+   },
+   "saturation": 0.1693672839506173,
+   "stage1": true,
+   "unsat": true
+  },
+  {
+   "hash": "bbced01786e92beb3b5df23724d427991521551b",
+   "K3": 44,
+   "order3": 2592,
+   "rows": [
+    {
+     "n": 1,
+     "order": 6,
+     "classes": 3,
+     "status": 0
+    },
+    {
+     "n": 2,
+     "order": 1296,
+     "classes": 22,
+     "status": 0
+    },
+    {
+     "n": 3,
+     "order": 2592,
+     "classes": 44,
+     "status": 0
+    }
+   ],
+   "features": {
+    "label": "heuristic_rate",
+    "class_rate": 1.3427886726250757,
+    "class_rate_prev": null,
+    "order_rate": 3.0342127941220554,
+    "alpha_g": 0.48143772776963806,
+    "alpha_class": 0.4425492751287437,
+    "alpha_trend": -0.13170946499582042,
+    "comp_rate": 1.084962500721156,
+    "comp_lengths": [
+     {
+      "n": 1,
+      "composition_length": 2
+     },
+     {
+      "n": 2,
+      "composition_length": 8
+     },
+     {
+      "n": 3,
+      "composition_length": 9
+     }
+    ],
+    "finite": false,
+    "decaying": true,
+    "n_ok": 3,
+    "class_poor_flag": false,
+    "class_regime": "class_rich",
+    "promising_score": 1.3140633101894477
+   },
+   "ball": {
+    "status": "OK",
+    "ball": 439,
+    "types": 24,
+    "max_fiber": 68,
+    "beta": 0.7605624266343964,
+    "margin": 0.23312396348738307,
+    "h_type": 0.3972567287934932,
+    "ball_last_ratio": 1.650375939849624,
+    "ball_capped": false
+   },
+   "saturation": 0.1693672839506173,
+   "stage1": true,
+   "unsat": true
+  },
+  {
+   "hash": "408008d2a404c2e084b1c049013489060322b12b",
+   "K3": 65,
+   "order3": 82944,
+   "rows": [
+    {
+     "n": 1,
+     "order": 6,
+     "classes": 3,
+     "status": 0
+    },
+    {
+     "n": 2,
+     "order": 1296,
+     "classes": 22,
+     "status": 0
+    },
+    {
+     "n": 3,
+     "order": 82944,
+     "classes": 65,
+     "status": 0
+    }
+   ],
+   "features": {
+    "label": "heuristic_rate",
+    "class_rate": 1.5378874906137634,
+    "class_rate_prev": null,
+    "order_rate": 4.767080745521918,
+    "alpha_g": 0.3685693450041016,
+    "alpha_class": 0.3226057146312066,
+    "alpha_trend": -0.24457784776135688,
+    "comp_rate": 1.403677461028802,
+    "comp_lengths": [
+     {
+      "n": 1,
+      "composition_length": 2
+     },
+     {
+      "n": 2,
+      "composition_length": 8
+     },
+     {
+      "n": 3,
+      "composition_length": 14
+     }
+    ],
+    "finite": false,
+    "decaying": true,
+    "n_ok": 3,
+    "class_poor_flag": true,
+    "class_regime": "class_rich",
+    "promising_score": 1.4491903479293666
+   },
+   "ball": {
+    "status": "OK",
+    "ball": 1886,
+    "types": 37,
+    "max_fiber": 192,
+    "beta": 0.9427766828991754,
+    "margin": 0.2855897613957027,
+    "h_type": 0.45136473908052804,
+    "ball_last_ratio": 1.8065134099616857,
+    "ball_capped": false
+   },
+   "saturation": 0.022738233024691357,
+   "stage1": true,
+   "unsat": true
+  },
+  {
+   "hash": "4191da0f340f49a9d4d857e0e4e5259dc6bb124d",
+   "K3": 65,
+   "order3": 82944,
+   "rows": [
+    {
+     "n": 1,
+     "order": 6,
+     "classes": 3,
+     "status": 0
+    },
+    {
+     "n": 2,
+     "order": 1296,
+     "classes": 22,
+     "status": 0
+    },
+    {
+     "n": 3,
+     "order": 82944,
+     "classes": 65,
+     "status": 0
+    }
+   ],
+   "features": {
+    "label": "heuristic_rate",
+    "class_rate": 1.5378874906137634,
+    "class_rate_prev": null,
+    "order_rate": 4.767080745521918,
+    "alpha_g": 0.3685693450041016,
+    "alpha_class": 0.3226057146312066,
+    "alpha_trend": -0.24457784776135688,
+    "comp_rate": 1.403677461028802,
+    "comp_lengths": [
+     {
+      "n": 1,
+      "composition_length": 2
+     },
+     {
+      "n": 2,
+      "composition_length": 8
+     },
+     {
+      "n": 3,
+      "composition_length": 14
+     }
+    ],
+    "finite": false,
+    "decaying": true,
+    "n_ok": 3,
+    "class_poor_flag": true,
+    "class_regime": "class_rich",
+    "promising_score": 1.4491903479293666
+   },
+   "ball": {
+    "status": "OK",
+    "ball": 11878,
+    "types": 56,
+    "max_fiber": 1796,
+    "beta": 1.1728054035719757,
+    "margin": 0.23614074746420755,
+    "h_type": 0.5031689613418937,
+    "ball_last_ratio": 2.2033017992951214,
+    "ball_capped": false
+   },
+   "saturation": 0.14320505401234568,
+   "stage1": true,
+   "unsat": true
+  },
+  {
+   "hash": "57c911fb84b4c96de09e7607b0b1f76d2299cbc2",
+   "K3": 65,
+   "order3": 3072,
+   "rows": [
+    {
+     "n": 1,
+     "order": 6,
+     "classes": 3,
+     "status": 0
+    },
+    {
+     "n": 2,
+     "order": 48,
+     "classes": 10,
+     "status": 0
+    },
+    {
+     "n": 3,
+     "order": 3072,
+     "classes": 65,
+     "status": 0
+    }
+   ],
+   "features": {
+    "label": "heuristic_rate",
+    "class_rate": 1.5378874906137634,
+    "class_rate_prev": null,
+    "order_rate": 3.1191623125197543,
+    "alpha_g": 0.5198435310130323,
+    "alpha_class": 0.49304503470081074,
+    "alpha_trend": -0.09330366175242621,
+    "comp_rate": 1.2297158093186487,
+    "comp_lengths": [
+     {
+      "n": 1,
+      "composition_length": 2
+     },
+     {
+      "n": 2,
+      "composition_length": 5
+     },
+     {
+      "n": 3,
+      "composition_length": 11
+     }
+    ],
+    "finite": false,
+    "decaying": false,
+    "n_ok": 3,
+    "class_poor_flag": false,
+    "class_regime": "class_rich",
+    "promising_score": 1.7844100079641687
+   },
+   "ball": {
+    "status": "OK",
+    "ball": 1368,
+    "types": 39,
+    "max_fiber": 152,
+    "beta": 0.902638137272812,
+    "margin": 0.2746530721670274,
+    "h_type": 0.4579452057662058,
+    "ball_last_ratio": 1.521690767519466,
+    "ball_capped": false
+   },
+   "saturation": 0.4453125,
+   "stage1": true,
+   "unsat": true
+  },
+  {
+   "hash": "59b52133231dda6ec27d8d90b318ce5058f79241",
+   "K3": 65,
+   "order3": 82944,
+   "rows": [
+    {
+     "n": 1,
+     "order": 6,
+     "classes": 3,
+     "status": 0
+    },
+    {
+     "n": 2,
+     "order": 1296,
+     "classes": 22,
+     "status": 0
+    },
+    {
+     "n": 3,
+     "order": 82944,
+     "classes": 65,
+     "status": 0
+    }
+   ],
+   "features": {
+    "label": "heuristic_rate",
+    "class_rate": 1.5378874906137634,
+    "class_rate_prev": null,
+    "order_rate": 4.767080745521918,
+    "alpha_g": 0.3685693450041016,
+    "alpha_class": 0.3226057146312066,
+    "alpha_trend": -0.24457784776135688,
+    "comp_rate": 1.403677461028802,
+    "comp_lengths": [
+     {
+      "n": 1,
+      "composition_length": 2
+     },
+     {
+      "n": 2,
+      "composition_length": 8
+     },
+     {
+      "n": 3,
+      "composition_length": 14
+     }
+    ],
+    "finite": false,
+    "decaying": true,
+    "n_ok": 3,
+    "class_poor_flag": true,
+    "class_regime": "class_rich",
+    "promising_score": 1.4491903479293666
+   },
+   "ball": {
+    "status": "OK",
+    "ball": 3087,
+    "types": 45,
+    "max_fiber": 460,
+    "beta": 1.0043693780627698,
+    "margin": 0.2379660668773772,
+    "h_type": 0.47583281122128995,
+    "ball_last_ratio": 2.0443708609271525,
+    "ball_capped": false
+   },
+   "saturation": 0.03721788194444445,
+   "stage1": true,
+   "unsat": true
+  },
+  {
+   "hash": "74c93f38f8e6f8c0dfbbe8ecdd7c61e2228cd3f0",
+   "K3": 65,
+   "order3": 82944,
+   "rows": [
+    {
+     "n": 1,
+     "order": 6,
+     "classes": 3,
+     "status": 0
+    },
+    {
+     "n": 2,
+     "order": 1296,
+     "classes": 22,
+     "status": 0
+    },
+    {
+     "n": 3,
+     "order": 82944,
+     "classes": 65,
+     "status": 0
+    }
+   ],
+   "features": {
+    "label": "heuristic_rate",
+    "class_rate": 1.5378874906137634,
+    "class_rate_prev": null,
+    "order_rate": 4.767080745521918,
+    "alpha_g": 0.3685693450041016,
+    "alpha_class": 0.3226057146312066,
+    "alpha_trend": -0.24457784776135688,
+    "comp_rate": 1.403677461028802,
+    "comp_lengths": [
+     {
+      "n": 1,
+      "composition_length": 2
+     },
+     {
+      "n": 2,
+      "composition_length": 8
+     },
+     {
+      "n": 3,
+      "composition_length": 14
+     }
+    ],
+    "finite": false,
+    "decaying": true,
+    "n_ok": 3,
+    "class_poor_flag": true,
+    "class_regime": "class_rich",
+    "promising_score": 1.4491903479293666
+   },
+   "ball": {
+    "status": "OK",
+    "ball": 5200,
+    "types": 45,
+    "max_fiber": 600,
+    "beta": 1.0695517380711899,
+    "margin": 0.26993553116917157,
+    "h_type": 0.47583281122128995,
+    "ball_last_ratio": 1.886108088501995,
+    "ball_capped": false
+   },
+   "saturation": 0.0626929012345679,
+   "stage1": true,
+   "unsat": true
+  },
+  {
+   "hash": "74fb918869f564302f9d38aff9a02afb89f6d30f",
+   "K3": 65,
+   "order3": 82944,
+   "rows": [
+    {
+     "n": 1,
+     "order": 6,
+     "classes": 3,
+     "status": 0
+    },
+    {
+     "n": 2,
+     "order": 1296,
+     "classes": 22,
+     "status": 0
+    },
+    {
+     "n": 3,
+     "order": 82944,
+     "classes": 65,
+     "status": 0
+    }
+   ],
+   "features": {
+    "label": "heuristic_rate",
+    "class_rate": 1.5378874906137634,
+    "class_rate_prev": null,
+    "order_rate": 4.767080745521918,
+    "alpha_g": 0.3685693450041016,
+    "alpha_class": 0.3226057146312066,
+    "alpha_trend": -0.24457784776135688,
+    "comp_rate": 1.403677461028802,
+    "comp_lengths": [
+     {
+      "n": 1,
+      "composition_length": 2
+     },
+     {
+      "n": 2,
+      "composition_length": 8
+     },
+     {
+      "n": 3,
+      "composition_length": 14
+     }
+    ],
+    "finite": false,
+    "decaying": true,
+    "n_ok": 3,
+    "class_poor_flag": true,
+    "class_regime": "class_rich",
+    "promising_score": 1.4491903479293666
+   },
+   "ball": {
+    "status": "OK",
+    "ball": 10944,
+    "types": 58,
+    "max_fiber": 1558,
+    "beta": 1.1625683299827914,
+    "margin": 0.24367355167895466,
+    "h_type": 0.5075553763183024,
+    "ball_last_ratio": 2.2467665777047836,
+    "ball_capped": false
+   },
+   "saturation": 0.13194444444444445,
+   "stage1": true,
+   "unsat": true
+  },
+  {
+   "hash": "865f350068dcbeb6e73a3915d2cce3a3f9903167",
+   "K3": 65,
+   "order3": 13122,
+   "rows": [
+    {
+     "n": 1,
+     "order": 6,
+     "classes": 3,
+     "status": 0
+    },
+    {
+     "n": 2,
+     "order": 54,
+     "classes": 10,
+     "status": 0
+    },
+    {
+     "n": 3,
+     "order": 13122,
+     "classes": 65,
+     "status": 0
+    }
+   ],
+   "features": {
+    "label": "heuristic_rate",
+    "class_rate": 1.5378874906137634,
+    "class_rate_prev": null,
+    "order_rate": 3.8451430103383846,
+    "alpha_g": 0.4402412195069038,
+    "alpha_class": 0.3999558628843884,
+    "alpha_trend": -0.17290597325855467,
+    "comp_rate": 1.084962500721156,
+    "comp_lengths": [
+     {
+      "n": 1,
+      "composition_length": 2
+     },
+     {
+      "n": 2,
+      "composition_length": 4
+     },
+     {
+      "n": 3,
+      "composition_length": 9
+     }
+    ],
+    "finite": false,
+    "decaying": false,
+    "n_ok": 3,
+    "class_poor_flag": false,
+    "class_regime": "class_rich",
+    "promising_score": 1.7378654220559575
+   },
+   "ball": {
+    "status": "OK",
+    "ball": 5063,
+    "types": 12,
+    "max_fiber": 1528,
+    "beta": 1.0662143089962386,
+    "margin": 0.14974993778043033,
+    "h_type": 0.31061333122350004,
+    "ball_last_ratio": 2.0390656463954895,
+    "ball_capped": false
+   },
+   "saturation": 0.38584057308337144,
+   "stage1": true,
+   "unsat": true
+  },
+  {
+   "hash": "9d938c10a5c115efb2fd2c2dda302bceecaca497",
+   "K3": 65,
+   "order3": 82944,
+   "rows": [
+    {
+     "n": 1,
+     "order": 6,
+     "classes": 3,
+     "status": 0
+    },
+    {
+     "n": 2,
+     "order": 1296,
+     "classes": 22,
+     "status": 0
+    },
+    {
+     "n": 3,
+     "order": 82944,
+     "classes": 65,
+     "status": 0
+    }
+   ],
+   "features": {
+    "label": "heuristic_rate",
+    "class_rate": 1.5378874906137634,
+    "class_rate_prev": null,
+    "order_rate": 4.767080745521918,
+    "alpha_g": 0.3685693450041016,
+    "alpha_class": 0.3226057146312066,
+    "alpha_trend": -0.24457784776135688,
+    "comp_rate": 1.403677461028802,
+    "comp_lengths": [
+     {
+      "n": 1,
+      "composition_length": 2
+     },
+     {
+      "n": 2,
+      "composition_length": 8
+     },
+     {
+      "n": 3,
+      "composition_length": 14
+     }
+    ],
+    "finite": false,
+    "decaying": true,
+    "n_ok": 3,
+    "class_poor_flag": true,
+    "class_regime": "class_rich",
+    "promising_score": 1.4491903479293666
+   },
+   "ball": {
+    "status": "OK",
+    "ball": 10452,
+    "types": 52,
+    "max_fiber": 1252,
+    "beta": 1.1568185783300629,
+    "margin": 0.2652563843725574,
+    "h_type": 0.49390546482267844,
+    "ball_last_ratio": 2.0878945265681184,
+    "ball_capped": false
+   },
+   "saturation": 0.12601273148148148,
+   "stage1": true,
+   "unsat": true
+  }
+ ]
+}

@@ -1,0 +1,403 @@
+{
+ "status": "OK",
+ "elapsed_seconds": 3.78,
+ "order": 41472,
+ "num_classes_total": 37,
+ "max_R_computed": 10,
+ "rows": [
+  {
+   "R": 1,
+   "ball_size": 6,
+   "saturation_G": 0.00014467592592592592,
+   "growth_from_prev": null,
+   "cayley_edge_boundary_directed": 20,
+   "cayley_vertex_boundary": 18,
+   "cayley_edge_boundary_fraction": 0.5555555555555556,
+   "cayley_vertex_boundary_fraction": 3.0,
+   "conj_saturation_size": 22,
+   "conj_saturation_growth_over_ball": 3.6666666666666665,
+   "conj_edges_total_from_ball": 36,
+   "conj_edges_inside_ball": 20,
+   "conj_inside_fraction": 0.5555555555555556,
+   "sat_subset_B_Rplus2": true,
+   "classes_met": 4
+  },
+  {
+   "R": 2,
+   "ball_size": 24,
+   "saturation_G": 0.0005787037037037037,
+   "growth_from_prev": 4.0,
+   "cayley_edge_boundary_directed": 70,
+   "cayley_vertex_boundary": 62,
+   "cayley_edge_boundary_fraction": 0.4861111111111111,
+   "cayley_vertex_boundary_fraction": 2.5833333333333335,
+   "conj_saturation_size": 86,
+   "conj_saturation_growth_over_ball": 3.5833333333333335,
+   "conj_edges_total_from_ball": 144,
+   "conj_edges_inside_ball": 74,
+   "conj_inside_fraction": 0.5138888888888888,
+   "sat_subset_B_Rplus2": true,
+   "classes_met": 8
+  },
+  {
+   "R": 3,
+   "ball_size": 86,
+   "saturation_G": 0.0020736882716049384,
+   "growth_from_prev": 3.5833333333333335,
+   "cayley_edge_boundary_directed": 240,
+   "cayley_vertex_boundary": 192,
+   "cayley_edge_boundary_fraction": 0.46511627906976744,
+   "cayley_vertex_boundary_fraction": 2.2325581395348837,
+   "conj_saturation_size": 290,
+   "conj_saturation_growth_over_ball": 3.372093023255814,
+   "conj_edges_total_from_ball": 516,
+   "conj_edges_inside_ball": 292,
+   "conj_inside_fraction": 0.5658914728682171,
+   "sat_subset_B_Rplus2": true,
+   "classes_met": 12
+  },
+  {
+   "R": 4,
+   "ball_size": 278,
+   "saturation_G": 0.006703317901234568,
+   "growth_from_prev": 3.2325581395348837,
+   "cayley_edge_boundary_directed": 720,
+   "cayley_vertex_boundary": 546,
+   "cayley_edge_boundary_fraction": 0.4316546762589928,
+   "cayley_vertex_boundary_fraction": 1.9640287769784173,
+   "conj_saturation_size": 860,
+   "conj_saturation_growth_over_ball": 3.093525179856115,
+   "conj_edges_total_from_ball": 1668,
+   "conj_edges_inside_ball": 1002,
+   "conj_inside_fraction": 0.6007194244604317,
+   "sat_subset_B_Rplus2": true,
+   "classes_met": 18
+  },
+  {
+   "R": 5,
+   "ball_size": 824,
+   "saturation_G": 0.01986882716049383,
+   "growth_from_prev": 2.964028776978417,
+   "cayley_edge_boundary_directed": 2010,
+   "cayley_vertex_boundary": 1306,
+   "cayley_edge_boundary_fraction": 0.4065533980582524,
+   "cayley_vertex_boundary_fraction": 1.5849514563106797,
+   "conj_saturation_size": 2257,
+   "conj_saturation_growth_over_ball": 2.7390776699029127,
+   "conj_edges_total_from_ball": 4944,
+   "conj_edges_inside_ball": 3226,
+   "conj_inside_fraction": 0.6525080906148867,
+   "sat_subset_B_Rplus2": true,
+   "classes_met": 24
+  },
+  {
+   "R": 6,
+   "ball_size": 2130,
+   "saturation_G": 0.051359953703703706,
+   "growth_from_prev": 2.5849514563106797,
+   "cayley_edge_boundary_directed": 4520,
+   "cayley_vertex_boundary": 2551,
+   "cayley_edge_boundary_fraction": 0.3536776212832551,
+   "cayley_vertex_boundary_fraction": 1.1976525821596244,
+   "conj_saturation_size": 5095,
+   "conj_saturation_growth_over_ball": 2.392018779342723,
+   "conj_edges_total_from_ball": 12780,
+   "conj_edges_inside_ball": 9026,
+   "conj_inside_fraction": 0.7062597809076683,
+   "sat_subset_B_Rplus2": true,
+   "classes_met": 32
+  },
+  {
+   "R": 7,
+   "ball_size": 4681,
+   "saturation_G": 0.11287133487654322,
+   "growth_from_prev": 2.1976525821596242,
+   "cayley_edge_boundary_directed": 8235,
+   "cayley_vertex_boundary": 4122,
+   "cayley_edge_boundary_fraction": 0.293206579790643,
+   "cayley_vertex_boundary_fraction": 0.8805810724204229,
+   "conj_saturation_size": 9790,
+   "conj_saturation_growth_over_ball": 2.0914334543900877,
+   "conj_edges_total_from_ball": 28086,
+   "conj_edges_inside_ball": 21393,
+   "conj_inside_fraction": 0.7616962187566759,
+   "sat_subset_B_Rplus2": true,
+   "classes_met": 33
+  },
+  {
+   "R": 8,
+   "ball_size": 8803,
+   "saturation_G": 0.21226369598765432,
+   "growth_from_prev": 1.880581072420423,
+   "cayley_edge_boundary_directed": 12375,
+   "cayley_vertex_boundary": 5739,
+   "cayley_edge_boundary_fraction": 0.23429512666136545,
+   "cayley_vertex_boundary_fraction": 0.651936839713734,
+   "conj_saturation_size": 16180,
+   "conj_saturation_growth_over_ball": 1.8380097693967965,
+   "conj_edges_total_from_ball": 52818,
+   "conj_edges_inside_ball": 42502,
+   "conj_inside_fraction": 0.8046877958271801,
+   "sat_subset_B_Rplus2": true,
+   "classes_met": 36
+  },
+  {
+   "R": 9,
+   "ball_size": 14542,
+   "saturation_G": 0.35064621913580246,
+   "growth_from_prev": 1.651936839713734,
+   "cayley_edge_boundary_directed": 16320,
+   "cayley_vertex_boundary": 6818,
+   "cayley_edge_boundary_fraction": 0.1870444230504745,
+   "cayley_vertex_boundary_fraction": 0.46884885160225553,
+   "conj_saturation_size": 23459,
+   "conj_saturation_growth_over_ball": 1.6131893824783385,
+   "conj_edges_total_from_ball": 87252,
+   "conj_edges_inside_ball": 74011,
+   "conj_inside_fraction": 0.8482441663228351,
+   "sat_subset_B_Rplus2": null,
+   "classes_met": 36
+  },
+  {
+   "R": 10,
+   "ball_size": 21360,
+   "saturation_G": 0.5150462962962963,
+   "growth_from_prev": 1.4688488516022555,
+   "cayley_edge_boundary_directed": 17770,
+   "cayley_vertex_boundary": 6812,
+   "cayley_edge_boundary_fraction": 0.13865480649188514,
+   "cayley_vertex_boundary_fraction": 0.31891385767790265,
+   "conj_saturation_size": 30292,
+   "conj_saturation_growth_over_ball": 1.4181647940074906,
+   "conj_edges_total_from_ball": 128160,
+   "conj_edges_inside_ball": 113805,
+   "conj_inside_fraction": 0.8879915730337079,
+   "sat_subset_B_Rplus2": null,
+   "classes_met": 37
+  }
+ ],
+ "ball_intersection_at_maxR": [
+  {
+   "class_id": 0,
+   "total_size": 1,
+   "ball_inter": 1,
+   "ball_fraction_of_class": 1.0
+  },
+  {
+   "class_id": 1,
+   "total_size": 432,
+   "ball_inter": 157,
+   "ball_fraction_of_class": 0.36342592592592593
+  },
+  {
+   "class_id": 2,
+   "total_size": 432,
+   "ball_inter": 236,
+   "ball_fraction_of_class": 0.5462962962962963
+  },
+  {
+   "class_id": 3,
+   "total_size": 432,
+   "ball_inter": 380,
+   "ball_fraction_of_class": 0.8796296296296297
+  },
+  {
+   "class_id": 4,
+   "total_size": 4608,
+   "ball_inter": 2788,
+   "ball_fraction_of_class": 0.6050347222222222
+  },
+  {
+   "class_id": 5,
+   "total_size": 1152,
+   "ball_inter": 648,
+   "ball_fraction_of_class": 0.5625
+  },
+  {
+   "class_id": 6,
+   "total_size": 9,
+   "ball_inter": 9,
+   "ball_fraction_of_class": 1.0
+  },
+  {
+   "class_id": 7,
+   "total_size": 108,
+   "ball_inter": 71,
+   "ball_fraction_of_class": 0.6574074074074074
+  },
+  {
+   "class_id": 8,
+   "total_size": 1296,
+   "ball_inter": 336,
+   "ball_fraction_of_class": 0.25925925925925924
+  },
+  {
+   "class_id": 9,
+   "total_size": 3456,
+   "ball_inter": 1064,
+   "ball_fraction_of_class": 0.30787037037037035
+  },
+  {
+   "class_id": 10,
+   "total_size": 432,
+   "ball_inter": 330,
+   "ball_fraction_of_class": 0.7638888888888888
+  },
+  {
+   "class_id": 11,
+   "total_size": 1728,
+   "ball_inter": 724,
+   "ball_fraction_of_class": 0.41898148148148145
+  },
+  {
+   "class_id": 12,
+   "total_size": 216,
+   "ball_inter": 208,
+   "ball_fraction_of_class": 0.9629629629629629
+  },
+  {
+   "class_id": 13,
+   "total_size": 3456,
+   "ball_inter": 2192,
+   "ball_fraction_of_class": 0.6342592592592593
+  },
+  {
+   "class_id": 14,
+   "total_size": 1728,
+   "ball_inter": 1036,
+   "ball_fraction_of_class": 0.5995370370370371
+  },
+  {
+   "class_id": 15,
+   "total_size": 4608,
+   "ball_inter": 2720,
+   "ball_fraction_of_class": 0.5902777777777778
+  },
+  {
+   "class_id": 16,
+   "total_size": 1296,
+   "ball_inter": 692,
+   "ball_fraction_of_class": 0.5339506172839507
+  },
+  {
+   "class_id": 17,
+   "total_size": 1728,
+   "ball_inter": 816,
+   "ball_fraction_of_class": 0.4722222222222222
+  },
+  {
+   "class_id": 18,
+   "total_size": 3456,
+   "ball_inter": 1920,
+   "ball_fraction_of_class": 0.5555555555555556
+  },
+  {
+   "class_id": 19,
+   "total_size": 1296,
+   "ball_inter": 320,
+   "ball_fraction_of_class": 0.24691358024691357
+  },
+  {
+   "class_id": 20,
+   "total_size": 1296,
+   "ball_inter": 372,
+   "ball_fraction_of_class": 0.28703703703703703
+  },
+  {
+   "class_id": 21,
+   "total_size": 1728,
+   "ball_inter": 812,
+   "ball_fraction_of_class": 0.4699074074074074
+  },
+  {
+   "class_id": 22,
+   "total_size": 512,
+   "ball_inter": 336,
+   "ball_fraction_of_class": 0.65625
+  },
+  {
+   "class_id": 23,
+   "total_size": 108,
+   "ball_inter": 108,
+   "ball_fraction_of_class": 1.0
+  },
+  {
+   "class_id": 24,
+   "total_size": 648,
+   "ball_inter": 244,
+   "ball_fraction_of_class": 0.3765432098765432
+  },
+  {
+   "class_id": 25,
+   "total_size": 27,
+   "ball_inter": 19,
+   "ball_fraction_of_class": 0.7037037037037037
+  },
+  {
+   "class_id": 26,
+   "total_size": 324,
+   "ball_inter": 57,
+   "ball_fraction_of_class": 0.17592592592592593
+  },
+  {
+   "class_id": 27,
+   "total_size": 192,
+   "ball_inter": 192,
+   "ball_fraction_of_class": 1.0
+  },
+  {
+   "class_id": 28,
+   "total_size": 864,
+   "ball_inter": 320,
+   "ball_fraction_of_class": 0.37037037037037035
+  },
+  {
+   "class_id": 29,
+   "total_size": 24,
+   "ball_inter": 24,
+   "ball_fraction_of_class": 1.0
+  },
+  {
+   "class_id": 30,
+   "total_size": 1728,
+   "ball_inter": 744,
+   "ball_fraction_of_class": 0.4305555555555556
+  },
+  {
+   "class_id": 31,
+   "total_size": 864,
+   "ball_inter": 824,
+   "ball_fraction_of_class": 0.9537037037037037
+  },
+  {
+   "class_id": 32,
+   "total_size": 324,
+   "ball_inter": 200,
+   "ball_fraction_of_class": 0.6172839506172839
+  },
+  {
+   "class_id": 33,
+   "total_size": 144,
+   "ball_inter": 120,
+   "ball_fraction_of_class": 0.8333333333333334
+  },
+  {
+   "class_id": 34,
+   "total_size": 576,
+   "ball_inter": 288,
+   "ball_fraction_of_class": 0.5
+  },
+  {
+   "class_id": 35,
+   "total_size": 27,
+   "ball_inter": 4,
+   "ball_fraction_of_class": 0.14814814814814814
+  },
+  {
+   "class_id": 36,
+   "total_size": 216,
+   "ball_inter": 48,
+   "ball_fraction_of_class": 0.2222222222222222
+  }
+ ]
+}

@@ -1,0 +1,210 @@
+{
+ "status": "OK",
+ "elapsed_seconds": 3.52,
+ "order_M": 64,
+ "order_H": 648,
+ "num_Q_classes": 14,
+ "sum_affine_orbits_over_Q_classes": 37,
+ "expected_K_G": 37,
+ "matches_K_G": true,
+ "orbit_count_distribution": {
+  "4": 3,
+  "3": 2,
+  "6": 1,
+  "2": 5,
+  "1": 3
+ },
+ "affine_orbits_per_Q_class": [
+  {
+   "qclass_index": 0,
+   "qclass_size": 1,
+   "rank_T": 0,
+   "T_size": 1,
+   "dim_V": 6,
+   "centralizer_order": 648,
+   "num_affine_orbits": 4,
+   "affine_orbit_sizes": [
+    1,
+    9,
+    27,
+    27
+   ]
+  },
+  {
+   "qclass_index": 1,
+   "qclass_size": 6,
+   "rank_T": 2,
+   "T_size": 4,
+   "dim_V": 4,
+   "centralizer_order": 108,
+   "num_affine_orbits": 3,
+   "affine_orbit_sizes": [
+    4,
+    24,
+    36
+   ]
+  },
+  {
+   "qclass_index": 2,
+   "qclass_size": 27,
+   "rank_T": 2,
+   "T_size": 4,
+   "dim_V": 4,
+   "centralizer_order": 24,
+   "num_affine_orbits": 6,
+   "affine_orbit_sizes": [
+    4,
+    4,
+    8,
+    12,
+    12,
+    24
+   ]
+  },
+  {
+   "qclass_index": 3,
+   "qclass_size": 12,
+   "rank_T": 4,
+   "T_size": 16,
+   "dim_V": 2,
+   "centralizer_order": 54,
+   "num_affine_orbits": 2,
+   "affine_orbit_sizes": [
+    16,
+    48
+   ]
+  },
+  {
+   "qclass_index": 4,
+   "qclass_size": 54,
+   "rank_T": 3,
+   "T_size": 8,
+   "dim_V": 3,
+   "centralizer_order": 12,
+   "num_affine_orbits": 4,
+   "affine_orbit_sizes": [
+    8,
+    8,
+    24,
+    24
+   ]
+  },
+  {
+   "qclass_index": 5,
+   "qclass_size": 54,
+   "rank_T": 4,
+   "T_size": 16,
+   "dim_V": 2,
+   "centralizer_order": 12,
+   "num_affine_orbits": 3,
+   "affine_orbit_sizes": [
+    16,
+    16,
+    32
+   ]
+  },
+  {
+   "qclass_index": 6,
+   "qclass_size": 54,
+   "rank_T": 3,
+   "T_size": 8,
+   "dim_V": 3,
+   "centralizer_order": 12,
+   "num_affine_orbits": 4,
+   "affine_orbit_sizes": [
+    8,
+    8,
+    24,
+    24
+   ]
+  },
+  {
+   "qclass_index": 7,
+   "qclass_size": 108,
+   "rank_T": 5,
+   "T_size": 32,
+   "dim_V": 1,
+   "centralizer_order": 6,
+   "num_affine_orbits": 2,
+   "affine_orbit_sizes": [
+    32,
+    32
+   ]
+  },
+  {
+   "qclass_index": 8,
+   "qclass_size": 8,
+   "rank_T": 6,
+   "T_size": 64,
+   "dim_V": 0,
+   "centralizer_order": 81,
+   "num_affine_orbits": 1,
+   "affine_orbit_sizes": [
+    64
+   ]
+  },
+  {
+   "qclass_index": 9,
+   "qclass_size": 54,
+   "rank_T": 5,
+   "T_size": 32,
+   "dim_V": 1,
+   "centralizer_order": 12,
+   "num_affine_orbits": 2,
+   "affine_orbit_sizes": [
+    32,
+    32
+   ]
+  },
+  {
+   "qclass_index": 10,
+   "qclass_size": 54,
+   "rank_T": 5,
+   "T_size": 32,
+   "dim_V": 1,
+   "centralizer_order": 12,
+   "num_affine_orbits": 2,
+   "affine_orbit_sizes": [
+    32,
+    32
+   ]
+  },
+  {
+   "qclass_index": 11,
+   "qclass_size": 72,
+   "rank_T": 4,
+   "T_size": 16,
+   "dim_V": 2,
+   "centralizer_order": 9,
+   "num_affine_orbits": 2,
+   "affine_orbit_sizes": [
+    16,
+    48
+   ]
+  },
+  {
+   "qclass_index": 12,
+   "qclass_size": 72,
+   "rank_T": 6,
+   "T_size": 64,
+   "dim_V": 0,
+   "centralizer_order": 9,
+   "num_affine_orbits": 1,
+   "affine_orbit_sizes": [
+    64
+   ]
+  },
+  {
+   "qclass_index": 13,
+   "qclass_size": 72,
+   "rank_T": 6,
+   "T_size": 64,
+   "dim_V": 0,
+   "centralizer_order": 9,
+   "num_affine_orbits": 1,
+   "affine_orbit_sizes": [
+    64
+   ]
+  }
+ ]
+}

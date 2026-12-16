@@ -1,0 +1,114 @@
+{
+ "generated_at": "2026-12-16T06:05:23Z",
+ "elapsed_seconds": 0.84,
+ "per_file": {
+  "ball_intersection_audit.json": {
+   "stage1_n": 29,
+   "stage1_reduced_states": {
+    "null": 29
+   },
+   "stage2_n": 11,
+   "stage2_reduced_states": {
+    "null": 11
+   }
+  },
+  "counterexample_nearmiss_pareto.json": {
+   "stage1_n": 200,
+   "stage1_reduced_states": {
+    "2": 78,
+    "3": 116,
+    "4": 6
+   },
+   "stage2_n": 2,
+   "stage2_reduced_states": {
+    "2": 2
+   }
+  },
+  "engineered_nearmiss_results.json": {
+   "stage1_n": 97,
+   "stage1_reduced_states": {
+    "3": 97
+   },
+   "stage2_n": 11,
+   "stage2_reduced_states": {
+    "2": 5,
+    "3": 6
+   }
+  },
+  "exact_class_rerank_results.json": {
+   "stage1_n": 621,
+   "stage1_reduced_states": {
+    "3": 442,
+    "2": 139,
+    "4": 40
+   },
+   "stage2_n": 17,
+   "stage2_reduced_states": {
+    "2": 7,
+    "3": 10
+   }
+  },
+  "exhaustive_small_core_census.json": {
+   "stage1_n": 151,
+   "stage1_reduced_states": {
+    "null": 151
+   },
+   "stage2_n": 26,
+   "stage2_reduced_states": {
+    "null": 26
+   }
+  },
+  "higher_state_synthetic_results.json": {
+   "stage1_n": 13,
+   "stage1_reduced_states": {
+    "4": 7,
+    "3": 6
+   },
+   "stage2_n": 0,
+   "stage2_reduced_states": {}
+  },
+  "osin_layer_candidates.json": {
+   "stage1_n": 54,
+   "stage1_reduced_states": {
+    "null": 54
+   },
+   "stage2_n": 0,
+   "stage2_reduced_states": {}
+  },
+  "synthetic_nearmiss_A3_results.json": {
+   "stage1_n": 60,
+   "stage1_reduced_states": {
+    "3": 60
+   },
+   "stage2_n": 24,
+   "stage2_reduced_states": {
+    "3": 24
+   }
+  },
+  "two_axis_rank_results.json": {
+   "stage1_n": 682,
+   "stage1_reduced_states": {
+    "3": 505,
+    "2": 132,
+    "4": 45
+   },
+   "stage2_n": 0,
+   "stage2_reduced_states": {}
+  }
+ },
+ "global_stage1_reduced_states": {
+  "null": 234,
+  "2": 349,
+  "3": 1226,
+  "4": 98
+ },
+ "global_stage2_reduced_states": {
+  "null": 37,
+  "2": 14,
+  "3": 40
+ },
+ "stage1_with_reduced_ge5_count": 0,
+ "stage2_with_reduced_ge5_count": 0,
+ "stage1_reduced_ge5_examples": [],
+ "stage2_reduced_ge5_examples": []
+}

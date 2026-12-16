@@ -44,6 +44,7 @@ def metrics_task(args):
         inter=sorted(cnt.values())
         E_cl=len(cnt); maxi=inter[-1]; maxcls=max(sizes[c] for c in cnt)
         sum_sq=sum(a*a for a in inter)
+        H_cls=-sum((a/len(ball))*math.log(a/len(ball)) for a in inter) if inter else 0.0
         cs_lower=(len(ball)*len(ball))/sum_sq if sum_sq else 0.0
         sat=len(ball)/order
         max_fill=max((a/sizes[c]) for c,a in cnt.items())
@@ -53,6 +54,8 @@ def metrics_task(args):
                      'lower_h':math.log(len(ball)/maxi)/R,
                      'cs_lower_h':math.log(cs_lower)/R if cs_lower>0 else 0.0,
                      'h_exact':math.log(E_cl)/R,
+                     'H_class':H_cls,
+                     'H_ge_log17':H_cls>=math.log(17),
                      'max_class_size':maxcls,
                      'saturation':sat,'max_fill_ratio':max_fill_ratio})
         if not nxt: break
@@ -87,6 +90,8 @@ def main():
          'stage1_unsat_max_inter_frac_max':max((r['final']['max_inter_frac'] for r in uns_s1),default=None),
          'stage1_unsat_max_fill_ratio_max':max((r['final']['max_fill_ratio'] for r in uns_s1 if r['final']['max_fill_ratio'] is not None),default=None),
          'stage1_unsat_max_fill_ratio_min':min((r['final']['max_fill_ratio'] for r in uns_s1 if r['final']['max_fill_ratio'] is not None),default=None),
+         'stage1_unsat_H_class_min':min((r['final']['H_class'] for r in uns_s1),default=None),
+         'stage1_unsat_H_ge_log17':sum(1 for r in uns_s1 if r['final']['H_ge_log17']),
          'records':recs}
     json.dump(out,open(os.path.join(OUT,'ball_intersection_audit.json'),'w'),indent=1)
     print({k:v for k,v in out.items() if k!='records'})
