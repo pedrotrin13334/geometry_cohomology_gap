@@ -36,6 +36,10 @@ or find a counterexample.
   T_x-cosets refine affine orbit classes, giving
   `H(Y) ≥ H(D)+H(V|D)−Σ_D P(D) log qmax_D`; certifies 4/5 tested
   monolithic examples, misses longrun_03 by 0.136 due to crude log qmax.
+- **Lemma 16:** Mealy root prime-recursion constraint: all prime divisors of
+  every level group `G_m` divide the order of the root output group
+  `P=<σ_s> ≤ S_A` (proved by induction; kernel sections inject into
+  `G_{m-1}^A`).
 - **Theorem A:** conditional quotient-witness implication.
 - **Theorem B:** abelian exclusion.
 - **Theorem C:** bounded exhaustive statement for canonical cores over
@@ -70,6 +74,10 @@ or find a counterexample.
   (35172, dcd13) plus five handled by the generalized non-split abelian
   version (single bounds 28-31, Tcoset bounds 25-29). Four of these five
   are non-split extensions (M=C9^2, C3, or C3^3).
+- Abstract group seed cloud (52 scalar fixed-free affine seeds): 13 pass
+  stage1 ball growth; exactly one has E_cl(B8)<=16, the C11⋉F2^10 seed
+  (B8=466,beta.768,ratio1.726,E_cl16); all 13 stage1 seeds have
+  H(class)<log17.
 - Random higher-state probe (`g3_high_state_probe.py`): 6000 tables for
   (A,S) in {(2,5),(2,6),(3,5),(3,6)}, 1146 with g3>=5 and minimal states
   >=5; 500 ball-evaluated; 0 stage1, 0 stage2 — further biased-random
@@ -111,3 +119,75 @@ with periodic-subgroup reduction to quotient-witness cases;
 the chief series (see `docs/relative_conjugacy_entropy_profile.md`) and prove
 a chain-rule lower bound combining quotient entropy, affine-orbit entropy,
 and generator-state complexity.
+
+## New structural lemmas and full proof architecture (2026-12-16)
+
+- **Lemma 16 (root prime recursion):** every prime divisor of every level
+  group `G_m` divides `|P|`, where `P=<sigma_s>` is the root output group.
+- **Lemma 17 (finite collapse criterion):** if the root map
+  `pi_2:G_2->P` has trivial kernel `K_2=1`, then `G_m≅P` for all `m>=2`.
+  Hence any non-finite automaton with faithful root action has nontrivial
+  level-2 kernel already at depth 2; kernel growth cannot be delayed to
+  higher levels.
+- **Lemma 18 (root-image ball reduction):** `pi_m(B_R(G_m))=B_R(P)`, so
+  `E_cl^{G_m}(B_R) >= E_cl^P(B_R)`; a counterexample inherits both its
+  prime set and radius-R class-poorness to its root permutation group.
+- **Lemma 19 (kernel-ball excess):** a nonidentity kernel element in
+  `B_R(G_m)` raises the radius-R class count by at least one over the
+  root ball. Corollary 19.1: with `E_cl^P(B_8)=16`, a realization with
+  `E_cl<=16` must have `B_8 cap ker(pi_3)=1`, so all root relations of
+  length<=8 lift trivially and the shortest nonzero kernel word has
+  length>=9 — the kernel must be **relator-delayed** past radius 8.
+- **Lemma 20 (template rigidity):** in the minimal `{I,H,M}` template over
+  the faithful degree-22 root action (root-only `H`, `M`-sections in
+  `{I,H,M}`), trivial lift of the length-2 relator `M^2` forces
+  `M^2=1` at all levels and finite stabilization `|G_2|=|G_3|=...` inside
+  `C2^22 semidirect P`; if `M^2` does not lift trivially, Lemma 19 forces
+  `E_cl>=17`. The remaining relator-delayed escape needs nonconstant
+  `H`-sections or extra inverse states.
+- **Lemma 21 (abelianization class splitting):** any homomorphism
+  `G_3 -> G_k -> G_k^ab -> A` is constant on `G_3`-conjugacy classes.
+  A relator-delayed `T={0}` candidate was built: states `{I,H,M}`, `M`
+  diagonal involution, `H` sections `H` on pair 0 and `I` elsewhere.
+  It passes stage-1 ball growth (`B_8=490`, beta `.774`, ratio `1.763`),
+  has only 6 depth-3 cycle types and 16 root `P`-classes, with all
+  length<=8 root relators lifting trivially. But GAP gives
+  `G_2^ab=C_121`, `M` maps trivially, `H` to a generator, and
+  `(P-class, H-exp mod 121)` takes **22** values on `B_8`, so
+  `E_cl(B_8)>=22>16`. Audit:
+  `scripts/relator_delayed_C11_pairT0_audit.py` ->
+  `output/relator_delayed_C11_pairT0_audit.json`. The kernel must also be
+  invisible in the projected abelianization, a new necessary condition
+  for any counterexample.
+- **Structured root-template audits:** the same partial-self-section
+  template over dihedral `D_11` (A=11) and `S_4` (A=4) passes stage-1
+  ball growth on proper subsets (`D_11`: B8=731, beta .824, ratio 1.949;
+  `S_4`: B8=415/416, beta .754, ratio 1.59) but `(root P-class,
+  depth-3 cycle type)` lower bounds are already 17..21 (`D_11`) and
+  23..30 (`S_4`), >16. Full-support diagonal sections keep class count
+  low but lose the growth ratio. Supports the partial-self-section
+  class-splitting heuristic; no universal lemma yet.
+- **C9 near-miss seed audit:** faithful degree-18 realization of
+  `F2^6⋊C9` with the same `{I,H,M}` template gives B8=490, beta .774,
+  ratio1.763, root P classes13, cycle-type lower bound14, but
+  `G_2^ab=C81` and `(P-class, H-exp mod81)` has 21 values on B8, so
+  `E_cl(B8)>=21>16` (audit `scripts/relator_delayed_C9_degree18_audit.py`).
+  Confirms delayed power `H^q` creates extra abelian exponent obstruction.
+- **Random A=4,S=3 search:** 3000 biased tables → 126 stage1-ball-like
+  and 23 with <=16 cycle types; exact ball-conjugacy orbit counts on
+  sampled cases are 24..61, all >16. Cycle-type lower bounds significantly
+  undercount exact classes in small-degree groups.
+- **Degree-7 AGL(1,7) search:** binary self-section patterns reach B8=2729
+  (beta~.991, ratio2.014) with cycle-type bound14-16, but level orders
+  stabilize at 15309 by level2 (finite heuristic true) and exact
+  E_cl(B8)=33>16. Mixed sections generally ball-explode; no nonfinite
+  low-class case.
+- Consolidated the full proof structure in
+  `docs/full_proof_architecture.md`: Layer 1 universal inequalities
+  (Lemmas 1–15), Layer 2 Mealy constraints (Lemmas 16–17 + transitivity
+  obstruction), Layer 3 closure paths (global entropy/orbit bound,
+  structural elimination of small-class affine survivors, or explicit
+  counterexample). The outstanding obligation is a Mealy-realization or
+  relative-entropy inequality ruling out the unique abstract seed
+  `F2^10⋊C11` or a relator-delayed realization hiding kernel growth
+  beyond radius 8.

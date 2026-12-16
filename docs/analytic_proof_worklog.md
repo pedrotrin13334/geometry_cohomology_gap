@@ -1354,3 +1354,360 @@ saturates. Next designs: nonabelian Q with short relation keeping quotient
 ball small + one large irreducible translation orbit; non-split cocycle
 twisting to concentrate identity-ball M-orbits; limited
 non-fixed-point-free cosets; then Mealy/level-3 embedding constraints.
+
+## Counterexample engineering round 2: fixed-free Q8 vs unipotent Jordan (2026-12-16)
+Group-level tests (details in docs/counterexample_engineering.md):
+- Q8 over F_p^2 (fixed-point-free irreducible): p=3..7 E_cl 9..14 but
+  ball saturated/ratio1; p=11..23 E_cl grows 23..58, at p23 ratio1.494
+  still saturation .892.
+- Unipotent Jordan F_p^d ⋊ C_q: achieves stage1 ball growth, e.g.
+  (p,q,d)=(2,16,8): B8=489, beta.774, last ratio1.759, sat.119, but
+  E_cl=47; (3,9,6) E_cl=61; (3,27,9) E_cl=91.
+Obstruction sharpened: fixed-point-free Q keeps one class per nonid
+coset but a single translation vector spans only one irreducible copy
+and small Q caps growth; unipotent cyclic modules are spanned by one
+translation but fixed spaces split each quotient coset into multiple
+classes. Next mechanisms: non-split cocycle twists, nonabelian Q with
+short relation + large irreducible module, or selective low-fixed-space
+elements in ball.
+
+## Counterexample engineering round 3: non-split Q8 affine lifts (2026-12-16)
+Tested two affine lifts a=(J,u), b=(j,v) of Q8 over F3 with random
+translations in M=(F3^2)^k (k=2,3), yielding non-split/cocycle-twisted
+extensions. Results: B8=588, linear quotient all8, identity-coset Q8-orbits
+hit=11, E_cl=18; last ratio1.246 and subgroup order~648 so ball saturated.
+Two translation lifts span at most two copies of the irreducible Q8-module
+(multiplicity obstruction persists); E=18 appears only in saturated regime.
+No counterexample; recorded in docs/counterexample_engineering.md.
+
+## Major counterexample candidate at group level: C11⋉F2^10 (2026-12-16)
+Found abstract monolithic split group G=F2^10 ⋊ C11 (order11264), C11
+acting by companion matrix J of Phi_11 (irreducible degree10 over F2), with
+generators h=(J,0) order11 and one translation m.
+Ball data: sizes R1..8 = 4,10,22,44,84,153,270,466; beta=.7680>0.6;
+last ratio1.7259>1.5; saturation .0414<.5; ball meets all11 quotient
+elements (10 nonid classes, each nonid coset single class by fixed-free
+action) plus 6 identity-coset classes (0 + 5 C11-orbits) => E_cl(B8)=16.
+Uniform-ball Shannon entropy H(class)=2.4457<log17=2.8332 as well.
+Output: output/counterexample_candidate_C11_F1024.json.
+This is a genuine abstract group counterexample to the observed pattern
+stage1 => E_cl>=17. Automaton realization is the next hurdle: Mealy
+self-similarity requires root output group primes to contain all level
+quotient primes; quotients of G are C11 (odd) or G, so faithful root
+action needed. A=22 faithful action exists (11 pairs, C11 cycles pairs,
+M=even-weight flips); trivial sections realize G at all levels with
+E_cl16 but finite heuristic true (stage1 fails). Need nontrivial sections
+making level2/3 grow while keeping level3 ball class count<=16. Recorded
+in docs/counterexample_engineering.md.
+
+## Mealy realization search for C11 candidate: constant sections (2026-12-16)
+Tested the 9 constant-section assignments th,tm in {I,H,M} for the A=22
+faithful root action of G=F2^10⋊C11. Orders at levels1..3:
+(I,I),(H,I),(H,M) => [11264,11264,11264];
+(I,M),(M,I),(M,M) => [11264,22528,22528];
+(I,H),(H,H),(M,H) => >60000 at levels2/3.
+No constant-section choice gives level3>level2 within the 50000 exact cap
+while keeping small kernels; nonconstant transitions needed. Recorded in
+counterexample_engineering.md.
+
+## Three-state constant-section Mealy test for C11 candidate (2026-12-16)
+Extended the constant-section search to states H,M,T (T root identity) on
+the A=22 faithful root action; 5 choices give level orders
+[11264,22528,45056] (finite heuristic false) and pass stage1 ball growth:
+e.g., (T,I,M): B8=768, beta.830, ratio1.774, saturation.017; but
+E_cl(B8)=41 (H=3.361); other choices E=51. Explicit Mealy candidates pass
+stage1 but fail class bound because the third-state kernel generator
+enlarges B8 support. Recorded in counterexample_engineering.md.
+
+## Four-state constant-section Mealy search (2026-12-16)
+Enumerated all 4^4 constant transition assignments on states I,H,M,T,U for
+the A=22 C11⋊F2^10 root action. 28 assignments have stage1 ball growth and
+E_cl(B8)=16 but group order stays 11264 (T,U trivial at level3, finite
+heuristic true). No non-finite constant-section choice with E_cl<=16 was
+found (3-state nonfinite E=41/51). Constant-section route appears exhausted;
+next try nonconstant transitions or smaller/modified root action/kernel.
+
+## Lemma 16 (root prime-recursion constraint, 2026-12-16)
+Let a finite-state Mealy automaton have alphabet A, finite state set S, and
+root output permutations sigma_s in S_A. Let P=<sigma_s : s in S> <= S_A
+be the level-1 group and G_m the group generated by states on depth m.
+Then every prime divisor of |G_m| is a prime divisor of |P| for all m>=1.
+Proof by induction. m=1 is G_1=P. For m>=2, the action on the first digit
+gives a surjection pi_m:G_m -> G_1=P (states generate both, and their root
+outputs generate P). The kernel K_m acts trivially on the first level, so
+its sections give an injective homomorphism K_m -> G_{m-1}^A. By induction
+every prime of |G_{m-1}|, hence of |G_{m-1}^A|=|G_{m-1}|^A, divides |P|.
+Therefore primes of |G_m|=|P||K_m| divide |P|. QED.
+Consequences:
+- An automaton all of whose state root outputs generate an odd-order group
+  (e.g. C11) can never have an even-order finite level quotient at any
+  depth. In particular the group-level C11⋉F2^10 candidate cannot have a
+  C11-only root action; a faithful root action seeing prime 2 is necessary.
+- More generally, the prime set of every level quotient is constrained by
+  the root output group, sharply limiting which monolithic affine groups
+  can be realized by finite-state Mealy automata.
+This proof-side constraint emerged from the failed constant-section Mealy
+realization searches and is recorded in docs/counterexample_engineering.md.
+
+## Multi-copy/diagonal Q-module counterexample tests (2026-12-16)
+- C5 diagonal on F_p^2: E_cl 29..135 for p=11..151, no candidate.
+- C9 on two F2^6 copies with two translation states: order36864,
+  B8=3275,beta1.012,ratio2.113,sat.089,E_cl=8+44=52.
+Multiplicity again inflates identity orbits; next focus nonconstant Mealy
+transitions/redundant kernel designs on C11 group-level candidate.
+
+## Nonconstant 2-state Mealy search (2026-12-16)
+h trivial sections, m sections to itself on subset S of 22 letters.
+M-invariant S: level2 orders 11264/22528 and m^2=id all levels (finite
+heuristic true); non-M-invariant small S explode >60000 at level2 due
+kernel normal closure. No controlled nonfinite E_cl<=16 automaton.
+Recorded in counterexample_engineering.md.
+
+## Abstract group seed cloud (2026-12-16)
+Script `scripts/abstract_group_seed_cloud.py`; output
+`output/abstract_group_seed_cloud.json`; write-up
+`docs/abstract_group_seed_cloud.md`.
+Enumerated 52 scalar fixed-free affine group seeds
+G=F_p^d semidirect C_q (q=3..15, roots of Phi_q factors over F_p).
+13 pass stage1 ball-growth thresholds; exactly ONE has E_cl(B8)<=16:
+(q,p,d)=(11,2,10): G=F2^10⋊C11, B8=466, beta.768, ratio1.726,
+sat.041,E_cl16,H=2.446.
+All 13 stage1 seeds have H<class < log17=2.833 (Shannon fails broadly in
+this family). E<=16 near misses are saturated or ratio<1.5 (e.g. C9 on
+F2^6: E13, ratio1.462, sat.594; C13 on F2^12: E18).
+This new group-datum seed cloud isolates C11⋉F2^10 as the unique positive
+stage1+E_cl<=16 seed in the cyclic fixed-free family.
+
+## Lifting known good 2-state A3 automata over C11 root (2026-12-16)
+Tested 5 stage1 exact A3S2 bases lifted via 4 letter maps and 2 output
+assignments onto A=22 faithful C11 root action; all 40 level-2 group orders
+exceeded 60000 (kernel explosion). Naive lifting of good datum does not give
+controlled extension; need equivariant small-normal-closure kernel design.
+
+## Bit-dependent transition search and transitivity obstruction (2026-12-16)
+Exhausted 81 bit-dependent 2-active-state transition configs on A=22:
+75 explode >30000 at level2; 6 small cases are all bit-constant/reduce to
+constant sections. Transitivity obstruction: letter-dependent section
+tuples spread under diagonal G-action over all 22 coordinates; without
+central/diagonal cancellation normal closure explodes (G has trivial
+center). Controlled cases are constant/diagonal and fail either finite
+heuristic or E_cl<=16. Engineering limitation sharpened; recorded in
+counterexample_engineering.md.
+
+## Lemma 17 (finite collapse criterion, 2026-12-16)
+Let A be the input alphabet, S the state set, P=<sigma_s:s in S> <= S_A
+the root output group, and G_m the level-m group generated by the states.
+Let pi_2:G_2 -> P be the root action map, K_2=ker(pi_2). If K_2=1, then
+G_m is isomorphic to P for every m>=2 (in particular every level has the
+same order |P|; the finite heuristic is true).
+Proof. Write J_m=ker(G_m -> G_{m-1}) for the projection kernel (elements
+acting trivially on the first m-1 levels). For w in J_m, its first-level
+sections w_a (a in A) act trivially on the first m-2 levels of the
+corresponding subtree, so as elements of G_{m-1} they lie in the root
+kernel ker(G_{m-1}->P). Inductively assume G_{m-1}≅P via root action.
+Then ker(G_{m-1}->P)=1, so every section w_a=1 in G_{m-1}; combined with
+trivial root action, w=1 in G_m. Hence J_m=1 and G_m≅G_{m-1}≅P. Base
+m=2 is the hypothesis K_2=1. QED.
+Consequences:
+- Any genuinely non-finite Mealy automaton with faithful root action must
+  have K_2 != 1 already at level 2.
+- For the exceptional abstract seed G=C11⋉F2^10, any faithful root action
+  realizing G at level 1 and having non-finite level growth must have a
+  nontrivial level-2 kernel; the kernel cannot be hidden until higher
+  levels.
+This lemma is integrated into docs/full_proof_architecture.md as the
+Mealy-level collapse rung.
+
+## Full proof architecture synthesis (2026-12-16)
+Wrote docs/full_proof_architecture.md organizing:
+Layer 1: universal conjugacy-class inequalities Lemmas 1-15.
+Layer 2: Mealy constraints: Lemma 16 (root prime recursion), Lemma 17
+(finite collapse), transitivity normal-closure obstruction.
+Layer 3: closure paths: (A) global relative-entropy/orbit lower bound;
+(B) structural elimination of small-class monolithic affine survivors;
+(C) explicit finite-state counterexample.
+The document records the current bridge: all tested stage-1 exact cores
+pass; the unique abstract seed C11⋉F2^10 has E_cl(B8)=16 but no
+controlled non-finite Mealy realization found. The missing lemma is a
+Mealy-realization/entropy inequality or a relator-delayed kernel
+construction.
+
+## Lemma 18 (root-image ball reduction, 2026-12-16)
+Let G_m be the level-m group generated by state generators s, P the root
+output group generated by sigma_s, and pi_m:G_m->P the root map. Then for
+every R>=0, pi_m(B_R(G_m)) = B_R(P) (with word metric over the state
+generators and their inverses). Consequently, by Lemma 1,
+  E_cl^P(B_R(P)) <= E_cl^{G_m}(B_R(G_m)).
+In particular any counterexample with E_cl(B_R(G_m))<=16 forces its root
+permutation group P itself to be class-poor on B_R(P). Together with
+Lemma 16, both the prime set and the radius-R class-poorness of a
+counterexample are inherited by the root permutation group.
+
+## Lemma 19 (kernel-ball excess, 2026-12-16)
+Keep the notation of Lemma 18. If B_R(G_m) contains a nonidentity element
+of K=ker(pi_m), then
+  E_cl^{G_m}(B_R(G_m)) >= E_cl^P(B_R(P)) + 1.
+Proof. The quotient map pi_m sends each G_m-conjugacy class meeting
+B_R(G_m) into a single P-conjugacy class, and every P-class meeting
+B_R(P) has a preimage class. The P-class of the identity is {1}; a
+nonidentity element k in B_R(G_m)∩K lies in a G_m-class distinct from
+{1} and also maps to the identity class. Thus at least two G_m-classes
+lie over the identity P-class, plus at least one over every other
+P-class. QED.
+
+### Corollary 19.1 (relator-delayed realization criterion)
+Suppose pi_3:G_3->P is the root map and E_cl^P(B_8(P))=16. Any Mealy
+realization with E_cl^{G_3}(B_8)<=16 must satisfy
+  B_8(G_3) ∩ ker(pi_3) = {1}.
+Equivalently, every group-word of length<=8 in the state generators and
+their inverses that equals the identity in P must lift to the identity in
+G_3. Since Lemma 17 forces K_2!=1 for any non-finite realization, the
+shortest nontrivial kernel word must have length >=9: the kernel must be
+strictly relator-delayed beyond radius 8. For the degree-22 faithful
+C11⋉F2^10 root action, the shortest relations m^2 (length 2) and the
+commutator [m,m^h] (symmetric length 8) must therefore lift trivially,
+while a longer relation (e.g. h^11, length 11) may carry the kernel.
+This turns the bridge into a concrete short-relator lifting constraint.
+
+## Lemma 20 (two-state involution rigidity / finite stabilization, 2026-12-16)
+Consider the faithful degree-22 root action of P=C11⋉F2^10 generated by
+h (root 11-cycle) and m (even pair-flip of order 2). Let the Mealy state
+set be {I,H,M} with root outputs 1,sigma_h,sigma_m, all sections of H
+equal to I (H is root-only), and sections of M taking values in {I,H,M}.
+If the word M^2 (a root relator of length 2) lifts to the identity in G_3,
+then:
+ (i) every M-section lies in {I,M} and is constant on each sigma_m-orbit
+     of letters;
+ (ii) M^2=1 at every level;
+ (iii) the level groups G_m for m>=2 are all isomorphic to the same
+     subgroup of C2^A semidirect P generated by (sigma_h,0) and
+     (sigma_m,f), where f is the 0/1 vector of M-sections.
+Hence |G_2|=|G_3|=... (the word-level order stabilizes at level 2; the
+finite heuristic is true), so this template cannot produce a genuinely
+non-finite relator-delayed counterexample.
+Proof. For a in A, the first-level section of M^2 at a is
+delta_m(sigma_m(a)) delta_m(a) as an element of P. With
+delta_m(a) in {I,H,M}, this product is the identity in P only for I*I or
+M*M (H has order 11 and neither H^2 nor H^{-1} is among {I,H,M}).
+Thus delta_m values are I/M and are sigma_m-invariant. Induction on depth
+gives M^2=1 at all levels. Every element of G_m (m>=2) has root in P and
+sections at first level that are products of I and the involution M_{m-1},
+hence a vector in C2^A; multiplication is vector addition twisted by the
+root permutation of P, and the two generators are always
+(sigma_h,0),(sigma_m,f) with the same f. Thus G_m embeds as the same
+subgroup L of C2^A semidirect P for every m>=2. QED.
+Corollary: if M^2 does not lift trivially in G_3, it is a nonidentity
+kernel element of word length 2 in B_8, so Lemma 19 gives
+E_cl^{G_3}(B_8)>=E_cl^P(B_8)+1=17. Therefore every automaton of this
+template either fails E_cl<=16 already via M^2 or has finite-stabilizing
+level orders and fails the non-finite stage-1 condition. (This assumes
+the minimal section alphabet {I,H,M}; allowing nonconstant H-sections or
+additional states such as H^{-1} remains the relator-delayed case.)
+Remark: sigma_m-invariant non-pair-union f can still generate a large
+finite subgroup L (order >60000 at level 2), but its level orders
+stabilize at level 2 by the same embedding argument; earlier "explode"
+observations at level 2 are finite order growth, not non-finite level
+growth.
+
+## Lemma 21 and relator-delayed candidate obstruction (2026-12-16)
+Engineering the relator-delayed escape of Corollary 19.1 produced explicit
+Mealy automata over the degree-22 faithful C11 root action: states
+{I,H,M}, M sections M everywhere (M a global involution), H sections H on
+a pair subset T and I elsewhere. For pair subsets T, the length-2 and
+length-8 root relators lift trivially on depth 3, while T proper gives
+non-finite level growth. For T={0}, B8 sizes are
+4,10,22,44,84,155,278,490 (beta .774, ratio1.763), only 6 depth-3
+cycle types, 16 root P-classes, and the P-base recursive wreath invariant
+gives no split. Nevertheless:
+Lemma 21 (abelianization quotient invariant). If pi:G_m -> G_k is a
+group homomorphism (e.g. level projection) and chi:G_k^ab -> A a
+homomorphism, then chi composed with pi is constant on conjugacy classes
+of G_m. Thus each distinct value on B_R of (root P-class, chi(pi(x)))
+forces a distinct G_m-conjugacy class.
+Certificate for T={0}: GAP gives G_2^ab=C_121. M has order 2, so its
+image in C_121 is trivial; H maps to a generator of order 121. On B8,
+(root P-class, H-exponent mod 121) takes 22 distinct values (the j=3..8
+classes each split into two residues mod 121). Therefore
+E_cl^{G_3}(B8) >= 22 > 16, so this candidate fails. Non-finite level
+growth is certified by H^121=1 at level 2 but H^121!=1 at level 3,
+so |G_3|>|G_2|.
+Audit script `scripts/relator_delayed_C11_pairT0_audit.py`, output
+`output/relator_delayed_C11_pairT0_audit.json`. The relator-delayed route
+must additionally kill the kernel contribution in G_2^ab; short-relator
+delay alone does not suffice.
+
+## Structured root-template audit: dihedral D11 and S4 (2026-12-16)
+Applied the same self-similar section template to non-C11 root actions:
+(a) Dihedral D11 on A=11, states {I,R,S}, R root 11-cycle, S root
+reflection root-only, R sections R on subset T and I elsewhere. For T
+empty or full, ball growth fails the ratio/stage threshold. For every
+tested nonempty proper T, B8 sizes are
+4,10,22,46,94,190,375,731 (beta .824, last ratio 1.949, stage-1 ball
+growth passes). Root D11 has 7 conjugacy classes hit, but the lower bound
+from (root P-class, depth-3 cycle type) ranges 17..21 in the sampled
+T's, already >16 before any abelianization refinement; all sampled
+progressions fail the exact class budget.
+(b) S4 on A=4, states {I,A,B}, A root 4-cycle, B root transposition
+root-only, A sections A on subset T. Proper nonempty T gives B8=415/416
+(beta .754, ratio1.59) and P-class/cycle-type lower bound 23..30; full
+T gives B8=92 with ratio1.057 (stage-1 fail).
+This is evidence for a partial-self-section class-splitting dichotomy:
+concentrating self-sections on a proper support creates branching and
+kernel collisions, but the resulting depth-3 cycle types / abelian lifts
+split the small root conjugacy classes beyond the 16-class budget; only
+full-support diagonal sections keep classes low and then level growth
+collapses or stays finite. Not yet a universal lemma; recorded as an
+engineering obstruction and proof-side heuristic.
+Literature check (2025-2026): Bondarenko word-problem/growth (J Algebra
+677, 2025); Bishop-Schesler unsolvable conjugacy branch group (IMRN
+2026); Russyev almost-decidable finiteness (TCS 1052, 2025); no
+ball-indexed conjugacy-class inequality matching this setting found.
+
+## C9 near-miss seed realization attempt (2026-12-16)
+The abstract seed cloud has a near-miss G = F2^6 semidirect C9 (order576,
+faithful degree18 via 9 pairs; translation mask w=0b1001 in the degree-6
+irreducible even-flip submodule): B8=342, beta.729, ratio1.462, E_cl=13.
+Built the faithful degree-18 Mealy template: states {I,H,M}, M sections
+M everywhere (global involution), H sections H on pair0 and I elsewhere.
+All nonempty proper pair supports gave B8=490 (sizes
+4,10,22,44,84,155,278,490; beta.774, ratio1.763; ker8=0), passing
+stage-1 ball growth with root P classes hit13 and depth3 cycle-type lower
+bound only14 (one M-orbit split into two cycle types). However GAP gives
+G2^ab = C81; M has order2 (maps trivially) and H maps to a generator, so
+(root P-class, H-exponent mod81) takes 21 distinct values on B8. Hence
+E_cl^{G3}(B8) >= 21 > 16. Non-finite level growth is certified by
+H^81=1 at level2 but nontrivial at level3. Audit script:
+`scripts/relator_delayed_C9_degree18_audit.py`; output:
+`output/relator_delayed_C9_degree18_audit.json`.
+This confirms the abelianization obstruction is not special to C11: a
+delayed power relation H^q (q>8) produces a C_{q^2} abelianization factor
+unless its lift becomes a commutator.
+
+## Random A=4, S=3 structured Mealy search (2026-12-16)
+3000 biased random tables over A=4, S=3 (state self-sections, identity
+sections, random permutations in S4) found 126 stage1-ball-like
+candidates, 23 with <=16 distinct depth-3 cycle types. Exact
+ball-intersecting conjugacy-class counts were computed by conjugation-
+orbit BFS in G3 for representatives (group orders 1024..39366). All
+tested had E_cl(B8) in 24..61 (examples: T68=27, T282=38, T460=61,
+T474=55, T1951=56, T2796=24, T2900=24, T2950=61). Thus even in small
+alphabet A=4, stage-1 ball growth plus low cycle-type count is far from
+enough: same-cycle-type elements split into many G3-conjugacy classes.
+This does not contradict the target (they fail E_cl<=16), and reinforces
+that a proof based only on cycle-type/entropy lower bounds is insufficient
+without controlling exact class splitting.
+
+## Small affine root P=C7⋊C3 degree-7 search (2026-12-16)
+Constructed the faithful degree-7 action of P=AGL(1,7) (order21):
+H:x->2x (order3), M:x->x+1 (order7). Root P has E_cl(B8)=5 (whole
+group21 saturated), leaving class budget room. Scanning binary
+self-section patterns over states {I,H,M}: the best stage-1 ball-growth
+case was M root-only (sections I), H sections H only at letter0 (or on
+letters1..6): B8 sizes 5,15,41,105,265,617,1355,2729, beta~.991,
+ratio2.014, P-class+cycle-type lower bound 14 or16. However exact level
+orders are 21,15309,15309,15309 (levels stabilize at level2, finite
+heuristic true), and exact ball-conjugacy orbit computation gives
+E_cl(B8)=33 >16. Random scans with mixed H sections mostly exceeded the
+5000 ball cap; no nonfinite low-class candidate emerged. This confirms
+that stage-1 ball statistics plus low cycle-type bound can occur in
+finite/saturated-in-level groups and still fail exact class budget.
