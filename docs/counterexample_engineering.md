@@ -393,6 +393,90 @@ sampled hits gave E_cl(B8) in 24..61 (not counterexamples). Cycle-type
 bounds substantially undercount exact conjugacy classes in these small
 degree groups.
 
+## Nonabelian fixed-point-free Q=SL(2,3) and A5 tests (2026-12-16)
+
+- Constructed Q=SL(2,3) inside GL(2,F_49) (F_7 with sqrt(-1)), acting
+  faithfully and fixed-point-free on its irreducible F_7^4 module
+  (verified det(q-I)!=0 for all nonidentity q in Q). Took generators of Q
+  plus one translation state in the semidirect product. Ball sizes grow
+  rapidly to B8=17728; the identity coset alone contains 480 nonzero
+  vectors and these meet 38 distinct nonzero Q-orbits. Since each
+  Q-orbit in the identity coset is a distinct G-class, E_cl(B8) >= 39 > 16
+  already from the identity coset. Fixed-point-free nonabelian Q does not
+  cure the identity-coset orbit explosion.
+- A5 degree-5 root action (5-cycle plus 3-cycle) with two states,
+  partial self-sections: proper nonempty supports mostly exceed B8=1200
+  (rapid ball explosion); full support gives B8=300 with last ratio1.0
+  (stage fail). No low-class controlled candidate.
+
+## C5⋉F2^4 degree-10 relator candidate (2026-12-16)
+
+Built faithful degree-10 action of G=F2^4⋊C5 on 5 pairs with
+translation mask 0b00011. States {I,H,M}, M sections M everywhere, H
+sections H on pair0 and I elsewhere. Proper pair-support patterns give
+B8=490 (sizes 4,10,22,44,84,155,278,490; beta.774, ratio1.763), root P
+classes hit8, `(P-class, depth-3 cycle type)` lower bound13-14 (<=16),
+and 4 nontrivial root-identity kernel elements in B8 (budget 16-8=8).
+Single-letter supports give B8=544/731/766 with the same abelian split.
+However GAP gives G2^ab=C25; M maps trivially and H to a generator, and
+(P-class, H-exp mod25) takes 26 values on B8. Hence E_cl(B8)>=26>16.
+Audit: `scripts/relator_delayed_C5_degree10_audit.py` ->
+`output/relator_delayed_C5_degree10_audit.json`.
+
+### Further structural analysis: it is lamplighter-type
+
+Exact level orders for this Mealy group:
+- G1 order 80 = 2^4*5
+- G2 order 419430400 = 2^24*5^2
+- G3 order 2^124*5^3 = 2658455991569831745807614120560689152000
+Thus |G_n| = 2^{5^n-1} * 5^n for n=1,2,3. GAP confirms G2 is
+C2^24 semidirect C25 with elementary abelian derived subgroup
+(and abelianization C25). At level 3 we verified with numpy that the 125
+conjugates H^i M H^-i (i=0..124) are commuting involutions, product all
+125 equals identity, and their F2-rank is 124; hence
+G3 = C2^124 semidirect C125. H has order 5^n at level n (5,25,125);
+M has order 2.
+
+Mechanism: H acts only on the pair-index digits (a 5-adic odometer of
+order 5^n); M and all its H-conjugates are bit-flip automorphisms that
+leave pair-index digits unchanged, so all conjugates commute and have
+exponent 2. Finite level n is the even-weight lamplighter quotient
+(C2^{5^n-1} semidirect C_{5^n}), with a single even-weight orbit relation.
+The infinite group is an even-weight lamplighter-type metabelian group
+(quasi C2 wr Z), not a class-poor subexponential candidate. It has
+exponential word growth and fails the finite-window class bound.
+Conjugacy-class growth is also exponential: the infinite lamp basis
+c_i=H^i M H^-i yields exponentially many translation-orbits of subsets
+in a word ball of radius O(r) (~2^r/(2r) classes), and finite-level
+K(G_n)~(2^{5^n-1})/5^n is exponential in log|G_n|.
+
+## A4 degree-4 partial-self-section templates (2026-12-16)
+
+Root A4 on 4 letters: H root 3-cycle (012), R root double transposition
+(01)(23), R root-only, H sections H on subset T. Proper nonempty T gives
+stage-1 ball growth: B8=504..742 (beta .778-.826, ratio 1.60-1.94) and
+root-P-class + depth-3 cycle-type lower bounds only 12-14. Exact
+level-3 order is 8748-26244 (not finite-stabilized at level2), but exact
+ball-conjugacy orbit counts are E_cl(B8)=32-53 (T1:43, T01:53, T013:32,
+max class fiber 28-56). So A4 also fails the exact class bound despite
+low cycle-type counts, another confirmation that cycle-type lower bounds
+severely undercount exact classes in small groups.
+
+Random mixed H-section search over C5 (H-sections in {I,H,M}, M sections
+M everywhere) gave B8=544/766 stage-1 candidates with cycle-type bound
+14/16 and ker8=4/8; GAP still gave G2^ab=C25 and (P-class, H-exp mod25)
+count26, so those also fail E_cl<=16.
+A scan of all 256 sigma_m-invariant partial M-section patterns (with H
+self on pair0) gave many stage-1 candidates (B8=490,729,764,766,
+Pclasses8, ker8=4/6); sampled GAP abelianizations (bits1,4,5,12,255)
+were all C25, so the same abelianization split persists.
+Derived-kernel escape test: exhaustively scanned all 3^10 ternary
+H-section maps (M-sections M everywhere) at level 2. Of 51,240 patterns
+with H^5 nontrivial and H^25=1, none satisfies the direct inversion
+relation M H^5 M = H^{-5}; random mixed patterns still had G2^ab=C25.
+So the naive M-inversion route to put H^5 in the derived subgroup does
+not occur in this template.
+
 ## Degree-7 affine root P=C7⋊C3 (2026-12-16)
 
 Faithful degree-7 action of AGL(1,7): H:x->2x (order3), M:x->x+1
@@ -405,3 +489,68 @@ count is E_cl(B8)=33>16. Mixed H-section random scans generally
 ball-exploded; no nonfinite candidate. Recorded as a reminder that
 stage-1 ball statistics and low cycle-type bounds can coexist with both
 finite stabilization and exact class count >16.
+
+## Two-reflection D13 derived-delay test (2026-12-16)
+
+Tried generating D13 by two reflections x(i)=-i and y(i)=1-i so the long
+rotation relation (xy)^13 lies in the derived subgroup. Random binary
+self-section supports on both states mostly exceeded B8 cap900. One
+stage-1 hit (X root-only, Y self on {0,1,2,8,11,12}) had B8 sizes
+4,9,17,30,51,82,128,198 (beta.662, ratio1.547, cycle LB11), but exact
+level orders are 26,106496,106496,106496: levels stabilize at level2
+(finite heuristic true). No nonfinite derived-delay counterexample.
+
+## Perturbing the q11 pure-V Mealy realization (2026-12-16)
+Starting from the explicit q11 pure-V 2-state table realizing the
+noncentral natural-module extension (B8=520, E_cl=16, G3=G2), tried all
+22 single-letter changes of an H-section from M/I to H (the remaining
+C11-component escape). None survives the 16-class budget by cycle-type/
+root-class bound:
+- letters 2..21 mostly give B8=544, ker0, root classes16, depth3 cycle
+  bound LB=28>16 (sample a=2 verified);
+- letters 0,1 give B8=766, ker4, LB=37>16 (sample a=0 verified).
+No single H-component perturbation yields E_cl<=16; multiple H
+components or extra root-identity states remain untested but single-flip
+local escapes are closed.
+
+### Pair H-components and extra root-identity states
+All 231 pairs of H-self letters were scanned:
+- 191 pairs give B8=544, ker0;
+- 40 pairs (exactly one of letters0,1) give B8=766, ker4;
+- none gives B8<=520 with ker0. Representatives already have
+  cycle/root lower bound 28/37>16.
+Also, extra root-identity states are analytically excluded when
+E_P=16: a nonidentity state with trivial root output is a length-1
+nontrivial kernel element in B8, so Lemma 19 forces E_cl>=17 at once
+(if its level3 action is trivial it is a redundant generator). Thus the
+extra-root-identity escape cannot survive zero budget.
+
+### Local perturbations around the finite D13 hit (2026-12-16)
+Tried all 39 single-transition perturbations of that D13 table.
+- Changes to X-sections make B8 explode (cap900) or give B8=555 with
+  cycle/root LB21.
+- Changes to Y-sections that keep stage1 growth give B8=555..766 with
+  cycle/root lower bounds 17..33 (>16 already).
+No single flip produces a nonfinite candidate with LB<=16. (The finite
+base hit itself had exact E_cl(B8)=13<=16 but levels stabilize at level2.)
+
+## Section-subgroup stabilization obstruction (2026-12-17)
+Lemma 25 (section-subgroup criterion) records the analytic obstruction
+behind the pure-V finite-stabilization observations: let `T` be the set
+of state names appearing as first-level sections, `L_2=<phi_2(t):t in T>`,
+and `J_2=ker(G_2->P)`. If `L_2 cap J_2={1}` then `G_n ≅ G_2` for all
+`n>=2` (levels stabilize at level 2). Corollary 25.1 closes the whole
+pure-V `{I,M}` family with `root(M)` an involution: either `M^2=1` at
+depth 2 and `L_2` injects into the root group (finite stabilization), or
+`M^2!=1` gives a length-2 kernel word in `B_2`, forcing
+`E_cl >= E_P+1` (and `>=17` when `E_P=16`). In particular the q11
+natural-module pure-V realizations, all q9/q5 `{I,M}` templates, and any
+number of states with sections in `{1,M}` are analytically excluded as
+non-finite `E_cl<=16` candidates. The remaining escapes must put a
+section-state relator of length >=9 into `L_2 cap J_2` (Corollary 25.2),
+e.g. the H-section/`H^q` component families already under audit.
+Atlas/census check on the 70 stage1 exact cores
+(`output/section_recursion_audit.json`): `L_2=G_2` in 66/70 and index
+27/36 in the other four, so genuine growth always has nontrivial
+`L_2 cap J_2`; in 70/70 `order2>order1`, `order3>order2`, and exact
+`E_cl(B8)` lies in 27..256.

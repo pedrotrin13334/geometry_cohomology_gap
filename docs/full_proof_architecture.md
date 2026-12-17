@@ -102,6 +102,18 @@ C. **A finite realizable counterexample** from the exceptional seed would
   letter-dependent 2-state/3-state Mealy realizations either collapse to
   finite order11264/22528 or explode the kernel; no non-finite realization
   with `E_cl<=16` has been found.
+- Lemma 25 (section-subgroup stabilization, 2026-12-17): with
+  `T={s|_a}` the section states, `L_2=<phi_2(t):t in T>` and
+  `J_2=ker(G_2->P)`, if `L_2 cap J_2={1}` then `G_n ≅ G_2` for all
+  `n>=2`. Corollary 25.1 closes all pure-V `{I,M}` families with
+  involution root: either level-2 stabilization or a length-2 kernel
+  word in `B_2` (Lemma 19 tariff, `E_cl>=17` when `E_P=16`).
+  Corollary 25.2 gives the section-state relator-delay condition.
+  Lemma 26 packages zero-budget word lifting (`B_4` bijection,
+  effective-state root injection, inert-letter alphabet reduction).
+  Atlas/census check: in the 70 stage1 exact cores of
+  `output/section_recursion_audit.json`, `L_2=G_2` in 66/70 and those
+  cores all have exact `E_cl(B_8) in 27..256`.
 - The missing formal step is a Mealy-realization/entropy inequality ruling
   out such an extension generally, or an explicit section construction
   hiding kernel growth beyond the radius-8 ball.
@@ -119,3 +131,93 @@ C. **A finite realizable counterexample** from the exceptional seed would
   same abelianization lift obstruction as C11. Random A=4,S=3 hits with
   <=16 cycle types had exact E_cl(B8) in 24..61, showing cycle-type
   bounds alone are too weak for closing path (A).
+
+## Theorem D (residual counterexample normal form, 2026-12-17)
+
+Assume a finite-state Mealy automaton with root output group `P=G_1`
+and level groups `G_m` is a counterexample: some `G_m` has
+`E_cl^{G_m}(B_8)<=16` and the automaton levels do not stabilize
+(equivalently every projection kernel `J_n=ker(G_n->G_{n-1})` is
+nontrivial for `n>=2`, so in particular `J_3 != 1`; `J_2` is the root
+kernel `ker(G_2->P)`). Put `E_P=E_cl^P(B_8(P))`. Then all of the
+following hold simultaneously:
+
+1. **Root/level pigeonhole.** `E_P <= E_cl^{G_3}(B_8) <= 16` (Lemma 1
+   and Lemma 18); `J_3 != 1` and `J_2 != 1` (Lemma 17 contrapositive).
+2. **Kernel-ball tariff.** Let `k_ker` be the number of distinct
+   `G_2`-conjugacy classes of nonidentity elements of `J_2` meeting
+   `B_8(G_2)`. Then `E_cl^{G_2}(B_8) >= E_P + k_ker`, so
+   `k_ker <= 16-E_P` (Lemma 19 plus the short-relation tariff).
+   Every such kernel class beyond the identity root class costs one
+   unit of the `16-E_P` budget.
+3. **Section-subgroup kernel.** Let `T={s|_a}` be the state names
+   occurring as first-level sections,
+   `L_2=<phi_2(t):t in T> <= G_2`. Then
+   `L_2 cap J_2 != {1}` (Lemma 25; otherwise all levels would
+   stabilize at `G_2`). Every nonidentity element of `L_2 cap J_2`
+   that is represented by a section-state word of length `<=8` is a
+   kernel element counted in item 2; in particular for the tight case
+   `E_P=16`, every nonidentity element of `L_2 cap J_2` needs a
+   section-state word of length `>=9` (Corollary 25.2).
+4. **Zero-budget rigidity (`E_P=16`).** If `E_P=16` then
+   `B_8(G_2) cap J_2={1}`, every root relation of length `<=8` lifts
+   trivially in `G_2`, the root map is injective on `B_4(G_2)`
+   (bijection `B_4(G_2) <-> B_4(P)`), the reduced effective state
+   actions inject into `P\{1}` (no root-identity or duplicate-root
+   states), and `g_2` equals the number of distinct nontrivial root
+   outputs (Lemma 26).
+5. **Abelianization and wreath invariants.** For every normal quotient
+   `Q` of `G_m` (in particular `G_m^ab`, `G/Z`, and the stages of any
+   maximal-normal chain) the image / projected invariant of `B_8` must
+   take `<=16` values on conjugacy classes. Concretely, any
+   homomorphism `chi o pi : G_m -> A` with `A` abelian is constant on
+   conjugacy classes (Lemma 21), so on `B_8` the pair
+   `(root P-class, chi(pi(x)))` must have `<=16` values; recursively,
+   the depth-3 cycle type and full-wreath type multiset must not split
+   beyond 16; the delayed-power `C_{q^2}` abelianization splits
+   (`C_{121}` for q=11, `C_{81}` for q=9, `C_{25}` for q=5) are the
+   concrete obstructions.
+6. **Quotient-witness restriction.** By Lemma 1 every proper normal
+   quotient `Q=G_m/N` satisfies `E_cl^Q(pi(B_8))<=16`; hence any
+   quotient witness with `E_cl^Q >=17` (Theorem A) rules out the
+   candidate. In particular the center quotient, derived quotients,
+   and maximal-normal-chain quotients used in the stage sieves must
+   all remain class-poor (`<=16`).
+7. **Prime and alphabet constraints.** Every prime divisor of every
+   `|G_m|` divides `|P|` (Lemma 16). After deleting inert fixed letters
+   and one of each pair of twin `P`-fixed letters with identical
+   transition columns, the number of individually fixed letters is
+   `<= (g_m+1)^{g_m}`; unbounded middle alphabet must therefore come
+   from genuinely moving sparse root orbits (dihedral/cyclic/affine
+   rank-one/monomial families), which the cycle-type/abelianization
+   splitting and short-relation tariff attack; data support `g_3<=4`
+   (Lemmas 14, 25, 26 and the alphabet-bound audits).
+8. **Derived-kernel residual.** Any kernel class in item 2 lying in
+   `J_2 cap G_2'` still costs its Lemma 19 class if visible in `B_8`;
+   a delayed derived kernel word of length `>8` is invisible to the
+   `{q^2}`-exponent factor of Lemma 21 and to the `B_8` ball, but is
+   constrained by the inversion reduction (Lemma 23), the orbit-parity
+   obstruction (Lemma 24: for cyclic seeds `s r s = r^{-1}` forces
+   `pi_A(w)=0`, hence `w^2=1`, and with `H^{q^2}=1` gives `w=1`),
+   and the relation-module generation check.
+
+**Remaining bridge to the closed theorem.** The blocks above reduce a
+counterexample to a tightly constrained residual: a class-poor root
+permutation group `P` (possibly sparse/large-degree), a nontrivial
+section-state kernel `L_2 cap J_2` delayed past section-word length 8
+(unless `E_P<16` spends its small budget), a derived/abelianization
+invisible delayed kernel, and every quotient class-poor. To finish the
+no-automata-survive theorem one must supply:
+(A) a class-splitting bound for sparse large-orbit root families
+(dihedral/cyclic/affine rank-one/monomial) covering the large-alphabet
+case, closing the empirical `g_3<=4` threshold;
+(B) a finite-presentation/relation-module argument showing that a
+non-finite class-tight candidate's delayed section-state kernel either
+reappears in the abelianization (`C_{q^2}` split) or produces a short
+derived class in `B_8`, eliminating the length>8 derived escape; or
+(C) a universal quotient-witness/relative-entropy inequality that
+supplies a proper quotient with `E_cl>=17`.
+The empirical atlas/census corpus (all 70 stage1 exact cores satisfy
+`E_cl(B_8) in 27..256`, uniform-ball Shannon 90/90, and exact
+small-core census/Corners A,B,C) is consistent with this normal form
+and shows no counterexample survives.

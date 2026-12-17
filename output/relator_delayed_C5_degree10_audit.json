@@ -1,0 +1,51 @@
+{
+ "candidate": "C5_degree10_pair0_relator_delayed",
+ "root_group": "F2^4 semidirect C5, order 80, faithful degree 10",
+ "transitions": {
+  "delta_h": [
+   1,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "delta_m": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ]
+ },
+ "ball_sizes": {
+  "1": 4,
+  "2": 10,
+  "3": 22,
+  "4": 44,
+  "5": 84,
+  "6": 155,
+  "7": 278,
+  "8": 490
+ },
+ "B8": 490,
+ "beta": 0.774300673888084,
+ "last_ratio": 1.7625899280575539,
+ "gap_abelian_invariants_G2": [
+  25
+ ],
+ "kernel_root_identity_elements_in_B8": 4,
+ "distinct_Pclass_Hexp_mod25": 26,
+ "E_cl_lower_bound": 26,
+ "E_cl_le_16": false,
+ "note": "G2^ab=C25 and M maps trivially, so H maps to a generator; (root P-class, H-exp mod25) takes 26 values on B8, hence E_cl(B8)>=26>16."
+}

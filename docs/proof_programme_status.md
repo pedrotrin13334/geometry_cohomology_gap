@@ -182,6 +182,122 @@ and generator-state complexity.
   stabilize at 15309 by level2 (finite heuristic true) and exact
   E_cl(B8)=33>16. Mixed sections generally ball-explode; no nonfinite
   low-class case.
+
+## Lemma audit and finite-core reduction (2026-12-16)
+
+- Full audit in `docs/lemma_audit_2026-12-16.md`: no invalidating error
+  found in Lemmas 1-21; corrections recorded for Lemma 2 (`1 in B`),
+  Lemma 6 (`|G|>=245`), Lemma 8 (push-forward collision weights),
+  Lemma 9 (Q-class `c_D`-sum; raw coset sum invalid), Lemma 11
+  (`T_h=im(phi(h^{-1})-1)`), and Lemma 14 (depend on reduced generator
+  set, not numerical `g_m` alone).
+- **Finite-core reduction:** for fixed depth `D` and alphabet `A`, all
+  level-D filter statistics depend only on the D-core subset
+  `{phi_D(s): s in S, phi_D(s)!=1} <= Sym(A^D)`; there are at most
+  `2^{(A^D)!}` such cores. For bounded `A<=A0, S<=S0`, the number of
+  labelled tables is finite: `sum (A! S^A)^S`. Across unbounded A/S raw
+  tables are infinite because trivial-state/fixed-letter padding leaves
+  the D-core unchanged. A global finiteness theorem for unproven
+  categories therefore needs an a priori bound on effective alphabet and
+  effective generator count, which is not yet proved.
+- **Alphabet-bound refinement:** a naive bound `A<=A(E_P)` is false:
+  dihedral `D_m` (m odd, m>16) has root `E_cl(B8)=10` in unbounded
+  faithful degree `m`. But the partial-self-section `{I,R,S}` template on
+  `D_13,D_17,D_19` gives `(P-class, depth-3 cycle type)` lower bounds
+  17..25, growing with m. Refined target: bound `g_3`, and either bound
+  effective `A` or handle sparse large-orbit root families
+  (dihedral/cyclic/affine rank-one/monomial) by cycle-type/abelianization
+  splitting or short-relation tariff. Initial proof of the short-relation
+  tariff: `E_cl^G >= E_P + k`, `k<=16-E_P`, where `k` counts nontrivial
+  kernel classes in `B_8`.
+- **Nonabelian fixed-point-free Q test:** `Q=SL(2,3)` on its fixed-free
+  `F_7^4` module with one translation state reaches B8=17728; the identity
+  coset alone hits 38 nonzero Q-orbits, giving E_cl>=39>16. A5 degree-5
+  partial-self-section scans either ball-explode (>1200) or fail ratio
+  (full support ratio1.0).
+- **Root-bound counterexamples:** `A<=f(E_P)` fails (large dihedral
+  `D_m`, E=10); `g<=f(E_P)` also fails at root level (S4 has E=5 for
+  many distinct generating subsets). Dihedral reflection-generator tests
+  give E=6,10,14,18,22 for g=2..6 clustered reflections (exhaustive
+  index choices in 0..9 give minima 14/18/22 for g=4/5/6), supporting
+  `g<=4` as an empirical threshold but requiring the Mealy lift tariff
+  to prove it.
+- **C5 degree-10 near-miss audit:** `F2^4⋊C5` realization with
+  `{I,H,M}` template gives B8=490, root classes8, cycle-type bound13-14,
+  and 4 short kernel elements in B8, but `G2^ab=C25` gives
+  `(P-class,H-exp mod25)` count26, so `E_cl(B8)>=26>16`
+  (`scripts/relator_delayed_C5_degree10_audit.py`). Further structure:
+  `|G_n|=2^{5^n-1}*5^n` for n=1,2,3; G2 derived elementary abelian
+  rank24; level3 has 125 commuting conjugates of rank124; this is the
+  even-weight lamplighter quotient, hence exponential word growth and
+  exponential conjugacy-class growth (finite-support conjugate basis
+  gives ~2^r/(2r) classes in word radius O(r); K(G_n)~2^{5^n-1}/5^n),
+  not a subexponential candidate in either metric.
+- **A4 degree-4 template audit:** proper partial supports pass stage-1
+  ball growth (B8=504..742, beta .78-.83) with cycle-type bound12-14,
+  but exact `E_cl(B8)=32..53` (G3 orders8748-26244); another exact
+  class-splitting failure.
+- **C11 central C2 route (expert route Step1):** invariant quadratic
+  forms on V=F2^10 have dim5; short relators length<=8 leave dim3
+  (7 nonzero forms). All 7 central extensions (order22528) have exact
+  `E_cl(B8) in {22,24,26}`, so the central C2 stem layer for C11 is
+  closed. Next: noncentral natural module and odd derived kernel.
+  The same central C2 audit for q=9 (7 forms) gives E_cl=21/22>16;
+  for q=5 (3 forms) gives saturated order160 extensions with E_cl=13.
+  Entire central C2 stem layer across q=11,9,5 is closed.
+- **Odd-derived parity obstruction (Expert A):** in cyclic seeds the
+  two root orbits cannot be swapped by P (even-weight translations), so
+  inversion forces q-primary kernel coordinates k=-k=0; nonzero q-primary
+  H^q not derived; remaining 2-primary layer handled; relation-module
+  generation check remains.
+- **Noncentral natural-module candidate (Expert B):** q=11, K=F2^10
+  natural module; delay-valid H^2 has dim30 (q9/q5 only coboundaries).
+  Explicit B-cocycle gives abstract extension order 2^20*11 with
+  B8=520 (beta .7817, ratio1.818, ker={1}) and exact E_cl(B8)=16,
+  non-split K⊂E'. Mealy-realized at level2 by explicit 3-state pure-V
+  table (A_H={0,2,3,6,11,13,14,15,16,18},
+  A_M={7,8,9,10,12,13,15,16,17,18}); B8=520 verified and
+  |G2|=11,534,336 exactly, but |G3|=|G2| for the entire pure-V
+  two-state family (finite stabilization). Remaining escapes: H-sections
+  with C11-components or extra root-identity states.
+- **Single H-component perturbations:** all 22 one-letter H-section
+  changes give B8=544 (ker0) or766 (ker4), with cycle/root lower bounds
+  sample 28 and37 >16; single-flip escape closed. All 231 pair
+  H-self patterns give B8=544(ker0) or766(ker4), no low-class pair.
+  Extra root-identity states are ruled out when E_P=16 by Lemma19
+  (nonidentity root-trivial state is a length-1 kernel element).
+- **Lemma 24 (orbit-parity obstruction, audited):** for standard cyclic
+  seeds, inversion of w=H^q forces pi_A(w)=0; q odd then gives w^2=1
+  and (with H^{q^2}=1) w=1. Caveat: requires sigma_H of full order q;
+  composite q=9 proper-divisor root states need separate analysis, and
+  relation-module generation check remains.
+- **C5 derived-kernel escape test:** exhaustive 3^10 scan of ternary
+  H-section maps found 51,240 level-2 cases with H^5!=1,H^25=1 and none
+  satisfying M H^5 M=H^{-5}; no direct inversion putting H^5 in the
+  derived subgroup. Random mixed/partial M-section cases still had
+  G2^ab=C25.
+- **Lemma 23 (derived-kernel reduction):** if `M w M^{-1}=w^{-1}` for
+  `w=H^q` with `M^2=1`, `H^{q^2}=1` and q odd, then in `G^ab`,
+  `[w]^2=1` and `[w]^q=1`, so `[w]=1`: the `C_{q^2}` abelianization
+  split of Lemma 21 collapses (to at most C_q x C_2; other abelian
+  invariants from extra generators would still need checking). If w is
+  derived with length<=8 it still costs a kernel class by Lemma 19;
+  derived delayed kernels of length>8 (e.g. q=9,11) escape the q^2
+  exponent obstruction and the direct B_R kernel tariff and are the
+  genuinely residual escape. Proof audited in
+  `docs/lemma_audit_2026-12-16.md`.
+- **Dihedral inversion template test:** random D13 states {I,R,S} with
+  S self on sigma_s-invariant supports and R self on random supports
+  gave no controlled low-class case (cap>900, ratio fail, or LB>18 in
+  80 samples).
+- **Two-reflection D13 test:** generating D13 by two reflections puts
+  (xy)^13 in the derived subgroup, but sampled self-section patterns
+  either cap>900 or give a stage-1 hit with level orders
+  26,106496,106496,106496 (finite stabilization). No nonfinite
+  derived-delay counterexample.
+- **A5 ternary section search:** 400 random ternary self-section tables
+  over A5 degree-5 (perfect root quotient) all exceeded B8 cap1200; no
+  controlled perfect-root candidate.
 - Consolidated the full proof structure in
   `docs/full_proof_architecture.md`: Layer 1 universal inequalities
   (Lemmas 1–15), Layer 2 Mealy constraints (Lemmas 16–17 + transitivity
@@ -191,3 +307,62 @@ and generator-state complexity.
   relative-entropy inequality ruling out the unique abstract seed
   `F2^10⋊C11` or a relator-delayed realization hiding kernel growth
   beyond radius 8.
+- **Visible-derived tariff & stress examples:** `E_cl>=E_P+k_ker>=E_P+k_der`
+  for derived kernel classes visible in B8. Length>8 derived case remains
+  open: abstract two-reflection D_M has E_cl=6 with long derived kernel
+  but fails beta; actual Mealy two-reflection D13 candidate has stage-1
+  ball growth and exact E_cl(B8)=13<=16 but level orders stabilize at
+  level2 (finite heuristic true), showing the non-finite hypothesis is
+  essential.
+
+## Lemma 25 (section-subgroup stabilization criterion, 2026-12-17)
+
+Let `T = {s|_a}` be the set of state names appearing as first-level
+sections, `L_2 = <phi_2(t): t in T> <= G_2`, and
+`J_2 = ker(G_2 -> G_1) = ker(G_2 -> P)`. Every first-level section of
+every element of `G_n` lies in `L_{n-1}`. If `L_2 cap J_2 = {1}`, then
+`ker(G_n -> G_{n-1}) = 1` for all `n >= 3`, so `G_n ≅ G_2` for all
+`n >= 2` (level stabilization at level 2).
+Consequences:
+- **Corollary 25.1 (involutive-section / pure-V collapse):** if all
+  transition sections lie in `{1, T}` with `root(T)` an involution, then
+  either `T^2 = 1` in `G_2` and `L_2 ≅ C_2` injects into the root group
+  (hence all levels stabilize at level 2), or `T^2 != 1` is a length-2
+  kernel element in `B_2`, so Lemma 19 gives `E_cl^{G_2}(B_8) >= E_P+1`
+  (and `>=17` when `E_P=16`). This completely closes the pure-V q=11
+  natural-module family and all `{I,M}` pure-V templates.
+- **Corollary 25.2 (section-state relator delay):** a class-tight
+  candidate (`E_cl^{G_3}(B_8)=E_P=16`) must have every nonidentity
+  element of `L_2 cap J_2` require a section-state word of length `>= 9`;
+  if all relators of the section-state subgroup have length `<=8`, the
+  automaton stabilizes at level 2. This extends the relator-delayed
+  obstruction of Corollary 19.1 from root relators to section-state
+  relations.
+Proof and audit recorded in `docs/analytic_proof_worklog.md`.
+
+**Atlas/census validation:** in the 70 stage1-unsaturated exact cores of
+`output/section_recursion_audit.json` (26 atlas + 44 census), `L_2=G_2`
+in 66/70 (index 27 or 36 in the other four), `order2>order1` and
+`order3>order2` in 70/70, and exact `E_cl(B_8) in 27..256`. Thus genuine
+level growth always carries a nontrivial section-state kernel
+`L_2 cap J_2`, exactly complementary to the Lemma 25 stabilization
+criterion.
+
+## Lemma 26 (zero-budget word lifting, state/alphabet reduction, 2026-12-17)
+When `E_cl^{G_m}(B_R)=E_P(B_R)` (zero class budget over the root, in
+particular tight `R=8, E_P=16`):
+- `pi` is injective on `B_{floor(R/2)}(G_m)`, so `B_4(G_m) <-> B_4(P)`
+  is a bijection and every root relation of length `<=8` lifts trivially;
+- the reduced state set `S_eff` has injective root map into
+  `P\{1}` (no root-identity or duplicate-root states); general budget
+  `b=16-E_P` bounds the number of such short kernel-class violations;
+- deleting inert fixed letters (fixed by all root outputs with identity
+  sections) does not change `G_n`, giving an alphabet-padding reduction;
+- combined with Lemma 25, a non-finite class-tight automaton needs a
+  section-state word of length `>=9` in `L_2 cap J_2`.
+This is the rigorous core of the higher-state / larger-alphabet
+obstruction; the remaining gap is a universal bound on `g_3` or
+effective `A` (sparse large-orbit root families and root-saturated small
+groups such as `S_4` keep `E_P` small), to be paired with the sparse
+large-orbit cycle-type/abelianization splitting and the short-relation
+tariff. Recorded in `docs/analytic_proof_worklog.md`.
