@@ -1,0 +1,778 @@
+{
+ "script": "scripts/g3f_delayed_kernel.py",
+ "part_A_dihedral_central_tight": {
+  "rows": [
+   {
+    "m": 5,
+    "kernel_word": "(st)^m",
+    "kernel_word_length": 10,
+    "G": {
+     "N": 10,
+     "group_order": 20,
+     "ball_sizes_B0_to_B8": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      11,
+      13,
+      15,
+      17
+     ],
+     "B8": 17,
+     "B7": 15,
+     "E_cl_B8": 7,
+     "ratio_B8_B7": 1.1333333333333333,
+     "saturation": 0.85,
+     "beta": 0.354151668007027
+    },
+    "P": {
+     "N": 5,
+     "group_order": 10,
+     "ball_sizes_B0_to_B8": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      10,
+      10,
+      10,
+      10
+     ],
+     "B8": 10,
+     "B7": 10,
+     "E_cl_B8": 4,
+     "ratio_B8_B7": 1.0,
+     "saturation": 1.0,
+     "beta": 0.28782313662425574
+    },
+    "tight_E_cl_eq_EP": false,
+    "ball_inflated": true,
+    "inflation": 7,
+    "stage1_numerical": {
+     "beta_gt_0.6": false,
+     "ratio_gt_1.5": false,
+     "sat_lt_0.5": false,
+     "ball_ge_122": false
+    }
+   },
+   {
+    "m": 6,
+    "kernel_word": "(st)^m",
+    "kernel_word_length": 12,
+    "G": {
+     "N": 12,
+     "group_order": 24,
+     "ball_sizes_B0_to_B8": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      11,
+      13,
+      15,
+      17
+     ],
+     "B8": 17,
+     "B7": 15,
+     "E_cl_B8": 7,
+     "ratio_B8_B7": 1.1333333333333333,
+     "saturation": 0.7083333333333334,
+     "beta": 0.354151668007027
+    },
+    "P": {
+     "N": 6,
+     "group_order": 12,
+     "ball_sizes_B0_to_B8": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      11,
+      12,
+      12,
+      12
+     ],
+     "B8": 12,
+     "B7": 12,
+     "E_cl_B8": 6,
+     "ratio_B8_B7": 1.0,
+     "saturation": 1.0,
+     "beta": 0.31061333122350004
+    },
+    "tight_E_cl_eq_EP": false,
+    "ball_inflated": true,
+    "inflation": 5,
+    "stage1_numerical": {
+     "beta_gt_0.6": false,
+     "ratio_gt_1.5": false,
+     "sat_lt_0.5": false,
+     "ball_ge_122": false
+    }
+   },
+   {
+    "m": 7,
+    "kernel_word": "(st)^m",
+    "kernel_word_length": 14,
+    "G": {
+     "N": 14,
+     "group_order": 28,
+     "ball_sizes_B0_to_B8": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      11,
+      13,
+      15,
+      17
+     ],
+     "B8": 17,
+     "B7": 15,
+     "E_cl_B8": 7,
+     "ratio_B8_B7": 1.1333333333333333,
+     "saturation": 0.6071428571428571,
+     "beta": 0.354151668007027
+    },
+    "P": {
+     "N": 7,
+     "group_order": 14,
+     "ball_sizes_B0_to_B8": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      11,
+      13,
+      14,
+      14
+     ],
+     "B8": 14,
+     "B7": 14,
+     "E_cl_B8": 5,
+     "ratio_B8_B7": 1.0,
+     "saturation": 1.0,
+     "beta": 0.3298821662019073
+    },
+    "tight_E_cl_eq_EP": false,
+    "ball_inflated": true,
+    "inflation": 3,
+    "stage1_numerical": {
+     "beta_gt_0.6": false,
+     "ratio_gt_1.5": false,
+     "sat_lt_0.5": false,
+     "ball_ge_122": false
+    }
+   },
+   {
+    "m": 8,
+    "kernel_word": "(st)^m",
+    "kernel_word_length": 16,
+    "G": {
+     "N": 16,
+     "group_order": 32,
+     "ball_sizes_B0_to_B8": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      11,
+      13,
+      15,
+      17
+     ],
+     "B8": 17,
+     "B7": 15,
+     "E_cl_B8": 7,
+     "ratio_B8_B7": 1.1333333333333333,
+     "saturation": 0.53125,
+     "beta": 0.354151668007027
+    },
+    "P": {
+     "N": 8,
+     "group_order": 16,
+     "ball_sizes_B0_to_B8": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      11,
+      13,
+      15,
+      16
+     ],
+     "B8": 16,
+     "B7": 15,
+     "E_cl_B8": 7,
+     "ratio_B8_B7": 1.0666666666666667,
+     "saturation": 1.0,
+     "beta": 0.34657359027997264
+    },
+    "tight_E_cl_eq_EP": true,
+    "ball_inflated": true,
+    "inflation": 1,
+    "stage1_numerical": {
+     "beta_gt_0.6": false,
+     "ratio_gt_1.5": false,
+     "sat_lt_0.5": false,
+     "ball_ge_122": false
+    }
+   },
+   {
+    "m": 9,
+    "kernel_word": "(st)^m",
+    "kernel_word_length": 18,
+    "G": {
+     "N": 18,
+     "group_order": 36,
+     "ball_sizes_B0_to_B8": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      11,
+      13,
+      15,
+      17
+     ],
+     "B8": 17,
+     "B7": 15,
+     "E_cl_B8": 7,
+     "ratio_B8_B7": 1.1333333333333333,
+     "saturation": 0.4722222222222222,
+     "beta": 0.354151668007027
+    },
+    "P": {
+     "N": 9,
+     "group_order": 18,
+     "ball_sizes_B0_to_B8": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      11,
+      13,
+      15,
+      17
+     ],
+     "B8": 17,
+     "B7": 15,
+     "E_cl_B8": 6,
+     "ratio_B8_B7": 1.1333333333333333,
+     "saturation": 0.9444444444444444,
+     "beta": 0.354151668007027
+    },
+    "tight_E_cl_eq_EP": false,
+    "ball_inflated": false,
+    "inflation": 0,
+    "stage1_numerical": {
+     "beta_gt_0.6": false,
+     "ratio_gt_1.5": false,
+     "sat_lt_0.5": true,
+     "ball_ge_122": false
+    }
+   },
+   {
+    "m": 10,
+    "kernel_word": "(st)^m",
+    "kernel_word_length": 20,
+    "G": {
+     "N": 20,
+     "group_order": 40,
+     "ball_sizes_B0_to_B8": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      11,
+      13,
+      15,
+      17
+     ],
+     "B8": 17,
+     "B7": 15,
+     "E_cl_B8": 7,
+     "ratio_B8_B7": 1.1333333333333333,
+     "saturation": 0.425,
+     "beta": 0.354151668007027
+    },
+    "P": {
+     "N": 10,
+     "group_order": 20,
+     "ball_sizes_B0_to_B8": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      11,
+      13,
+      15,
+      17
+     ],
+     "B8": 17,
+     "B7": 15,
+     "E_cl_B8": 7,
+     "ratio_B8_B7": 1.1333333333333333,
+     "saturation": 0.85,
+     "beta": 0.354151668007027
+    },
+    "tight_E_cl_eq_EP": true,
+    "ball_inflated": false,
+    "inflation": 0,
+    "stage1_numerical": {
+     "beta_gt_0.6": false,
+     "ratio_gt_1.5": false,
+     "sat_lt_0.5": true,
+     "ball_ge_122": false
+    }
+   },
+   {
+    "m": 11,
+    "kernel_word": "(st)^m",
+    "kernel_word_length": 22,
+    "G": {
+     "N": 22,
+     "group_order": 44,
+     "ball_sizes_B0_to_B8": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      11,
+      13,
+      15,
+      17
+     ],
+     "B8": 17,
+     "B7": 15,
+     "E_cl_B8": 7,
+     "ratio_B8_B7": 1.1333333333333333,
+     "saturation": 0.38636363636363635,
+     "beta": 0.354151668007027
+    },
+    "P": {
+     "N": 11,
+     "group_order": 22,
+     "ball_sizes_B0_to_B8": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      11,
+      13,
+      15,
+      17
+     ],
+     "B8": 17,
+     "B7": 15,
+     "E_cl_B8": 6,
+     "ratio_B8_B7": 1.1333333333333333,
+     "saturation": 0.7727272727272727,
+     "beta": 0.354151668007027
+    },
+    "tight_E_cl_eq_EP": false,
+    "ball_inflated": false,
+    "inflation": 0,
+    "stage1_numerical": {
+     "beta_gt_0.6": false,
+     "ratio_gt_1.5": false,
+     "sat_lt_0.5": true,
+     "ball_ge_122": false
+    }
+   },
+   {
+    "m": 12,
+    "kernel_word": "(st)^m",
+    "kernel_word_length": 24,
+    "G": {
+     "N": 24,
+     "group_order": 48,
+     "ball_sizes_B0_to_B8": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      11,
+      13,
+      15,
+      17
+     ],
+     "B8": 17,
+     "B7": 15,
+     "E_cl_B8": 7,
+     "ratio_B8_B7": 1.1333333333333333,
+     "saturation": 0.3541666666666667,
+     "beta": 0.354151668007027
+    },
+    "P": {
+     "N": 12,
+     "group_order": 24,
+     "ball_sizes_B0_to_B8": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      11,
+      13,
+      15,
+      17
+     ],
+     "B8": 17,
+     "B7": 15,
+     "E_cl_B8": 7,
+     "ratio_B8_B7": 1.1333333333333333,
+     "saturation": 0.7083333333333334,
+     "beta": 0.354151668007027
+    },
+    "tight_E_cl_eq_EP": true,
+    "ball_inflated": false,
+    "inflation": 0,
+    "stage1_numerical": {
+     "beta_gt_0.6": false,
+     "ratio_gt_1.5": false,
+     "sat_lt_0.5": true,
+     "ball_ge_122": false
+    }
+   }
+  ],
+  "tight_L9_16_rows": [
+   {
+    "m": 8,
+    "kernel_word": "(st)^m",
+    "kernel_word_length": 16,
+    "G": {
+     "N": 16,
+     "group_order": 32,
+     "ball_sizes_B0_to_B8": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      11,
+      13,
+      15,
+      17
+     ],
+     "B8": 17,
+     "B7": 15,
+     "E_cl_B8": 7,
+     "ratio_B8_B7": 1.1333333333333333,
+     "saturation": 0.53125,
+     "beta": 0.354151668007027
+    },
+    "P": {
+     "N": 8,
+     "group_order": 16,
+     "ball_sizes_B0_to_B8": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      11,
+      13,
+      15,
+      16
+     ],
+     "B8": 16,
+     "B7": 15,
+     "E_cl_B8": 7,
+     "ratio_B8_B7": 1.0666666666666667,
+     "saturation": 1.0,
+     "beta": 0.34657359027997264
+    },
+    "tight_E_cl_eq_EP": true,
+    "ball_inflated": true,
+    "inflation": 1,
+    "stage1_numerical": {
+     "beta_gt_0.6": false,
+     "ratio_gt_1.5": false,
+     "sat_lt_0.5": false,
+     "ball_ge_122": false
+    }
+   }
+  ],
+  "note": "m=8 gives a tight zero-excess extension with delayed kernel length 16 and B8 inflation 16->17, but fails beta/ratio/saturation. For m=5,6,7 the extension is not tight (E_cl splits the root reflection class) and ball<=17."
+ },
+ "part_B_q11_pure_V_tight_inflation": {
+  "A": 22,
+  "table": {
+   "trans": [
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     2,
+     2,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     2,
+     2,
+     2,
+     2,
+     0,
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     2,
+     2,
+     2,
+     0,
+     2,
+     2,
+     0,
+     2,
+     2,
+     2,
+     2,
+     0,
+     0,
+     0
+    ]
+   ],
+   "out": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21
+    ],
+    [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     3,
+     2,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21
+    ]
+   ]
+  },
+  "root_group": {
+   "order": 11264,
+   "ball_B8_size": 466,
+   "E_cl_P_B8": 16,
+   "classes_hit_B8": 16
+  },
+  "level2": {
+   "g1_effective_root_outputs": 2,
+   "g2_effective_depth2_states": 2,
+   "ball_sizes_B0_to_B8": [
+    1,
+    4,
+    10,
+    22,
+    44,
+    84,
+    156,
+    286,
+    520
+   ],
+   "B8_size": 520,
+   "B7_size": 286,
+   "ratio_B8_B7": 1.8181818181818181,
+   "beta": 0.7817286014469341,
+   "number_nonidentity_kernel_elements_in_B8": 0,
+   "distinct_root_images_in_B8": 466,
+   "number_multi_fibers": 54,
+   "max_fiber_size": 2,
+   "explicit_kernel_word_lengths_from_collisions": [
+    12,
+    14,
+    16
+   ],
+   "sample_collision": {
+    "fiber_size": 2,
+    "word_lengths": [
+     4,
+     8
+    ],
+    "kernel_word_length_explicit": 12,
+    "w1": [
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      -1
+     ]
+    ],
+    "w2": [
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      -1
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ]
+   },
+   "M2_squared_identity": true,
+   "sections_pure_V_in_{I,M}": true,
+   "finite_stabilization_by_Cor25_1": true
+  },
+  "stage1_numerical": {
+   "ball_ge_122": true,
+   "beta_gt_0.6": true,
+   "ratio_gt_1.5": true,
+   "saturation_lt_0.5": true,
+   "note_saturation_uses_GAP_order_G2_11534336": true
+  },
+  "E_cl_G2_16_source": "exact E_cl(G_2)=16 (tight, equals E_cl^P=16) is the Expert B/worklog computation; independently verified here are |B8(G2)|=520 > 466, B8 cap ker={1}, and the explicit length-12 kernel word from a size-2 fiber."
+ },
+ "part_C_audit_nonfinite_equivalence": {
+  "claim_in_G3e": "Non-finite is equivalent to G_m never being isomorphic to P via pi_m for any m.",
+  "valid_direction": "If G_m ~= P via pi_m for some m, then all higher levels stabilize at P (G3e-2 proof of this direction is valid). Thus non-finite => G_m not ~= P for every m.",
+  "false_converse_witness": "The q11 pure-V Mealy level-2 group G_2 in part B is tight with E_cl=16=E_P, is not isomorphic to P (B8 fibers show nontrivial kernel), and yet G_n ~= G_2 for all n>=2 by Corollary 25.1. So G_2 not ~= P does not imply non-finite growth.",
+  "affected_lemmas": "G3e-2 proof only uses non-finite => G_m not ~= P, so G3e-2/G3d-4 conclusions remain valid; only the stated equivalence and audit wording need correction."
+ }
+}

@@ -1,0 +1,122 @@
+{
+ "semidirect_r_vs_N": [
+  {
+   "d": 2,
+   "q": 3,
+   "K_size": 4,
+   "group_order": 12,
+   "T_order_ok": true,
+   "fixed_free": true,
+   "r_t": 4,
+   "stats": {
+    "0": {
+     "ball": 1,
+     "max_point_fiber_N": 1,
+     "point_fiber_by_Q": {
+      "0": 1
+     },
+     "F_ball_t": 0,
+     "F_ball_identity": 1,
+     "max_ball_class_fiber": 1,
+     "RB18_r_t_times_FQ": 4,
+     "RB15_min_rt_nt": 0
+    },
+    "1": {
+     "ball": 4,
+     "max_point_fiber_N": 2,
+     "point_fiber_by_Q": {
+      "1": 1,
+      "0": 2,
+      "2": 1
+     },
+     "F_ball_t": 1,
+     "F_ball_identity": 1,
+     "max_ball_class_fiber": 1,
+     "RB18_r_t_times_FQ": 4,
+     "RB15_min_rt_nt": 1
+    },
+    "2": {
+     "ball": 8,
+     "max_point_fiber_N": 3,
+     "point_fiber_by_Q": {
+      "1": 3,
+      "2": 3,
+      "0": 2
+     },
+     "F_ball_t": 3,
+     "F_ball_identity": 1,
+     "max_ball_class_fiber": 3,
+     "RB18_r_t_times_FQ": 4,
+     "RB15_min_rt_nt": 3
+    }
+   }
+  },
+  {
+   "d": 4,
+   "q": 5,
+   "K_size": 16,
+   "group_order": 80,
+   "T_order_ok": true,
+   "fixed_free": true,
+   "r_t": 16,
+   "stats": {
+    "0": {
+     "ball": 1,
+     "max_point_fiber_N": 1,
+     "point_fiber_by_Q": {
+      "0": 1
+     },
+     "F_ball_t": 0,
+     "F_ball_identity": 1,
+     "max_ball_class_fiber": 1,
+     "RB18_r_t_times_FQ": 16,
+     "RB15_min_rt_nt": 0
+    },
+    "1": {
+     "ball": 4,
+     "max_point_fiber_N": 2,
+     "point_fiber_by_Q": {
+      "1": 1,
+      "0": 2,
+      "4": 1
+     },
+     "F_ball_t": 1,
+     "F_ball_identity": 1,
+     "max_ball_class_fiber": 1,
+     "RB18_r_t_times_FQ": 16,
+     "RB15_min_rt_nt": 1
+    },
+    "2": {
+     "ball": 10,
+     "max_point_fiber_N": 3,
+     "point_fiber_by_Q": {
+      "1": 3,
+      "4": 3,
+      "0": 2,
+      "3": 1,
+      "2": 1
+     },
+     "F_ball_t": 3,
+     "F_ball_identity": 1,
+     "max_ball_class_fiber": 3,
+     "RB18_r_t_times_FQ": 16,
+     "RB15_min_rt_nt": 3
+    }
+   }
+  }
+ ],
+ "abstract_product_vs_global": {
+  "tree": "two bottom classes D1,D2; below D1 one intermediate with K top children; below D2 K intermediate each with 1 top child",
+  "Lambda1": 4,
+  "Lambda2": 4,
+  "product": 16,
+  "global_max_top_classes_per_bottom": 4,
+  "note": "product of independent step maxima overcounts the maximal path multiplicity"
+ },
+ "sparse_level_scaling": {
+  "levels": "m_j=j^2",
+  "radius_Rj": "2 m_j",
+  "if_radius_growth_only_at_mj": "f(W_{m_j},2m_j)>=p^j=exp(O(sqrt(R_j))) only subexponential",
+  "positive_density": "if m_j<=D j then p^j>=exp((log p/(2D)) R_j)"
+ }
+}

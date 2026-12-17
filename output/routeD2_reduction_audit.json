@@ -1,0 +1,198 @@
+{
+ "source": "routeD2_reduction_audit",
+ "root_transitive_intransitive_sections": {
+  "a2t_0a03c6c6c6": {
+   "name": "a2t_0a03c6c6c6",
+   "level": 3,
+   "group_order": 96,
+   "root_stabilizer_order": 16,
+   "sections": {
+    "0": {
+     "order": 4,
+     "orbit_sizes_at_suffix_degree": [
+      1,
+      2,
+      2,
+      4
+     ]
+    },
+    "1": {
+     "order": 4,
+     "orbit_sizes_at_suffix_degree": [
+      1,
+      2,
+      2,
+      4
+     ]
+    },
+    "2": {
+     "order": 4,
+     "orbit_sizes_at_suffix_degree": [
+      1,
+      2,
+      2,
+      4
+     ]
+    }
+   }
+  },
+  "a2t_a15d2e5ada": {
+   "name": "a2t_a15d2e5ada",
+   "level": 3,
+   "group_order": 192,
+   "root_stabilizer_order": 32,
+   "sections": {
+    "0": {
+     "order": 8,
+     "orbit_sizes_at_suffix_degree": [
+      1,
+      1,
+      1,
+      2,
+      4
+     ]
+    },
+    "1": {
+     "order": 8,
+     "orbit_sizes_at_suffix_degree": [
+      1,
+      1,
+      1,
+      2,
+      4
+     ]
+    },
+    "2": {
+     "order": 8,
+     "orbit_sizes_at_suffix_degree": [
+      1,
+      1,
+      1,
+      2,
+      4
+     ]
+    }
+   }
+  }
+ },
+ "lamplighter_fixed_letter": {
+  "representative": {
+   "autoid": 296,
+   "trans": [
+    [
+     2,
+     1,
+     1
+    ],
+    [
+     2,
+     1,
+     1
+    ]
+   ],
+   "outs": [
+    "(1,2)",
+    "()"
+   ]
+  },
+  "rows": [
+   {
+    "level": 1,
+    "degree": 3,
+    "group_order": 2,
+    "orbits": 2,
+    "orbit_sizes": [
+     1,
+     2
+    ]
+   },
+   {
+    "level": 2,
+    "degree": 9,
+    "group_order": 8,
+    "orbits": 4,
+    "orbit_sizes": [
+     1,
+     2,
+     2,
+     4
+    ]
+   },
+   {
+    "level": 3,
+    "degree": 27,
+    "group_order": 32,
+    "orbits": 8,
+    "orbit_sizes": [
+     1,
+     2,
+     2,
+     2,
+     4,
+     4,
+     4,
+     8
+    ]
+   }
+  ],
+  "note": "one letter is fixed; the reachable binary subtree is the 2-state binary lamplighter C2 wr Z"
+ },
+ "scan_summary": {
+  "a3": {
+   "checked": 42,
+   "non_level_transitive_count": 4,
+   "non_level_transitive_exponential_labeled": []
+  },
+  "a2t": {
+   "checked": 34,
+   "non_level_transitive_count": 16,
+   "non_level_transitive_exponential_labeled": [
+    {
+     "name": "a2t_0692245f3f",
+     "metabelian": 1,
+     "class_rate": 0.545071651333649
+    },
+    {
+     "name": "a2t_cf9be944d3",
+     "metabelian": 1,
+     "class_rate": 0.6403863891069046
+    },
+    {
+     "name": "a2t_963ba94b4c",
+     "metabelian": 1,
+     "class_rate": 1.3862943611198904
+    },
+    {
+     "name": "a2t_06f2a7088a",
+     "metabelian": 1,
+     "class_rate": 0.6931471805599453
+    },
+    {
+     "name": "a2t_c07f1a1f96",
+     "metabelian": 1,
+     "class_rate": 1.1783502069519067
+    },
+    {
+     "name": "a2t_0a03c6c6c6",
+     "metabelian": 0,
+     "class_rate": 0.6931471805599454
+    },
+    {
+     "name": "a2t_a15d2e5ada",
+     "metabelian": 0,
+     "class_rate": 0.7706679555085124
+    }
+   ]
+  },
+  "a2t4": {
+   "checked": 117,
+   "non_level_transitive_count": 72,
+   "non_level_transitive_exponential_labeled": []
+  },
+  "a4b": {
+   "checked": 25,
+   "non_level_transitive_count": 4,
+   "non_level_transitive_exponential_labeled": []
+  }
+ }
+}

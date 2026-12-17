@@ -1,0 +1,156 @@
+[
+ {
+  "m": 13,
+  "all_singleton_SR_params_distinct": true,
+  "min_witness_pairs": 17,
+  "bad": []
+ },
+ {
+  "m": 17,
+  "all_singleton_SR_params_distinct": true,
+  "min_witness_pairs": 19,
+  "bad": []
+ },
+ {
+  "m": 19,
+  "all_singleton_SR_params_distinct": true,
+  "min_witness_pairs": 19,
+  "bad": []
+ },
+ {
+  "m": 23,
+  "sampled_shifts": [
+   {
+    "t": 0,
+    "params_distinct": true
+   },
+   {
+    "t": 1,
+    "params_distinct": true
+   },
+   {
+    "t": 2,
+    "params_distinct": true
+   },
+   {
+    "t": 3,
+    "params_distinct": true
+   },
+   {
+    "t": 11,
+    "params_distinct": true
+   },
+   {
+    "t": 21,
+    "params_distinct": true
+   },
+   {
+    "t": 22,
+    "params_distinct": true
+   }
+  ],
+  "all_sampled_distinct": true
+ },
+ {
+  "m": 29,
+  "sampled_shifts": [
+   {
+    "t": 0,
+    "params_distinct": true
+   },
+   {
+    "t": 1,
+    "params_distinct": true
+   },
+   {
+    "t": 2,
+    "params_distinct": true
+   },
+   {
+    "t": 3,
+    "params_distinct": true
+   },
+   {
+    "t": 14,
+    "params_distinct": true
+   },
+   {
+    "t": 27,
+    "params_distinct": true
+   },
+   {
+    "t": 28,
+    "params_distinct": true
+   }
+  ],
+  "all_sampled_distinct": true
+ },
+ {
+  "m": 31,
+  "sampled_shifts": [
+   {
+    "t": 0,
+    "params_distinct": true
+   },
+   {
+    "t": 1,
+    "params_distinct": true
+   },
+   {
+    "t": 2,
+    "params_distinct": true
+   },
+   {
+    "t": 3,
+    "params_distinct": true
+   },
+   {
+    "t": 15,
+    "params_distinct": true
+   },
+   {
+    "t": 29,
+    "params_distinct": true
+   },
+   {
+    "t": 30,
+    "params_distinct": true
+   }
+  ],
+  "all_sampled_distinct": true
+ },
+ {
+  "m": 37,
+  "sampled_shifts": [
+   {
+    "t": 0,
+    "params_distinct": true
+   },
+   {
+    "t": 1,
+    "params_distinct": true
+   },
+   {
+    "t": 2,
+    "params_distinct": true
+   },
+   {
+    "t": 3,
+    "params_distinct": true
+   },
+   {
+    "t": 18,
+    "params_distinct": true
+   },
+   {
+    "t": 35,
+    "params_distinct": true
+   },
+   {
+    "t": 36,
+    "params_distinct": true
+   }
+  ],
+  "all_sampled_distinct": true
+ }
+]

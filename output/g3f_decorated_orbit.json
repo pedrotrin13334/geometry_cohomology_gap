@@ -1,0 +1,264 @@
+{
+ "script": "scripts/g3f_decorated_orbit.py",
+ "part_A_B_C2_exhaustive": {
+  "part_A_explicit_C2_non_twin": {
+   "A": 4,
+   "out": [
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    [
+     1,
+     0,
+     3,
+     2
+    ]
+   ],
+   "trans": [
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ]
+   ],
+   "result": {
+    "order_G": 2,
+    "num_classes_G": 2,
+    "ball_sizes": [
+     1,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "B8": 2,
+    "E_P": 2,
+    "E_cl": 2,
+    "tight": true,
+    "beta": 0.08664339756999316,
+    "ratio_B8_B7": 1.0,
+    "saturation": 1.0,
+    "stage1_ball": false,
+    "ball_capped": false,
+    "non_twin_decorated_orbits": true,
+    "trans": [
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      1,
+      0,
+      0
+     ]
+    ]
+   },
+   "M2_squared_trivial_check": true,
+   "status": "tight E_cl=E_P, non-twin decorated orbits, no class splitting, finite"
+  },
+  "part_B_A4_C2_S2": {
+   "summary": {
+    "n_tables": 16,
+    "n_tight": 4,
+    "n_tight_non_twin": 2,
+    "n_tight_splitting_E_gt_EP": 0,
+    "n_tight_non_twin_no_split": 2,
+    "n_stage1_ball": 0,
+    "max_B8_among_tight": 2,
+    "max_order_among_tight": 2,
+    "sample_tight_non_twin": {
+     "order_G": 2,
+     "num_classes_G": 2,
+     "ball_sizes": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "B8": 2,
+     "E_P": 2,
+     "E_cl": 2,
+     "tight": true,
+     "beta": 0.08664339756999316,
+     "ratio_B8_B7": 1.0,
+     "saturation": 1.0,
+     "stage1_ball": false,
+     "ball_capped": false,
+     "non_twin_decorated_orbits": true,
+     "mask": 3,
+     "trans": [
+      [
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       1,
+       1,
+       0,
+       0
+      ]
+     ]
+    }
+   },
+   "tight_non_twin_examples": [
+    {
+     "mask": 3,
+     "trans": [
+      [
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       1,
+       1,
+       0,
+       0
+      ]
+     ],
+     "B8": 2,
+     "E_P": 2,
+     "E_cl": 2,
+     "order_G": 2
+    },
+    {
+     "mask": 12,
+     "trans": [
+      [
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       1
+      ]
+     ],
+     "B8": 2,
+     "E_P": 2,
+     "E_cl": 2,
+     "order_G": 2
+    }
+   ]
+  },
+  "part_B_A6_C2_S2": {
+   "summary": {
+    "n_tables": 64,
+    "n_tight": 8,
+    "n_tight_non_twin": 6,
+    "n_tight_splitting_E_gt_EP": 0,
+    "n_tight_non_twin_no_split": 6,
+    "n_stage1_ball": 0,
+    "max_B8_among_tight": 2,
+    "max_order_among_tight": 2,
+    "sample_tight_non_twin": {
+     "order_G": 2,
+     "num_classes_G": 2,
+     "ball_sizes": [
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "B8": 2,
+     "E_P": 2,
+     "E_cl": 2,
+     "tight": true,
+     "beta": 0.08664339756999316,
+     "ratio_B8_B7": 1.0,
+     "saturation": 1.0,
+     "stage1_ball": false,
+     "ball_capped": false,
+     "non_twin_decorated_orbits": true,
+     "mask": 3
+    }
+   },
+   "tight_non_twin_examples": [
+    {
+     "mask": 3,
+     "B8": 2,
+     "E_P": 2,
+     "E_cl": 2,
+     "order_G": 2
+    },
+    {
+     "mask": 12,
+     "B8": 2,
+     "E_P": 2,
+     "E_cl": 2,
+     "order_G": 2
+    },
+    {
+     "mask": 15,
+     "B8": 2,
+     "E_P": 2,
+     "E_cl": 2,
+     "order_G": 2
+    },
+    {
+     "mask": 48,
+     "B8": 2,
+     "E_P": 2,
+     "E_cl": 2,
+     "order_G": 2
+    },
+    {
+     "mask": 51,
+     "B8": 2,
+     "E_P": 2,
+     "E_cl": 2,
+     "order_G": 2
+    },
+    {
+     "mask": 60,
+     "B8": 2,
+     "E_P": 2,
+     "E_cl": 2,
+     "order_G": 2
+    }
+   ]
+  }
+ },
+ "part_C_random_V4": {
+  "n_tables": 60,
+  "n_tight": 0,
+  "n_tight_non_twin": 0,
+  "n_stage1_ball": 0,
+  "n_tight_non_twin_no_split": 0,
+  "max_B8_tight": 0,
+  "note": "random V4 root-injection tables with two 4-orbits; level-2 m=2 evaluation, computational only"
+ }
+}

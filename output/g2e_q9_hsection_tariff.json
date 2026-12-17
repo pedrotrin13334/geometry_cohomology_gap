@@ -1,0 +1,141 @@
+{
+ "meta": {
+  "script": "scripts/g2e_q9_hsection_tariff.py",
+  "date": "2026-12-17",
+  "note": "G2e q=9 H-section structural split; no shared docs edited.",
+  "elapsed_seconds": 0.24
+ },
+ "H9_identity_criterion_checks": {
+  "boundary": [
+   {
+    "name": "empty",
+    "S": [],
+    "even_count": 0,
+    "odd_count": 0,
+    "H9_identity": true,
+    "predicted_identity": true
+   },
+   {
+    "name": "full",
+    "S": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17
+    ],
+    "even_count": 9,
+    "odd_count": 9,
+    "H9_identity": true,
+    "predicted_identity": true
+   },
+   {
+    "name": "all_even",
+    "S": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     10,
+     12,
+     14,
+     16
+    ],
+    "even_count": 9,
+    "odd_count": 0,
+    "H9_identity": true,
+    "predicted_identity": true
+   },
+   {
+    "name": "all_odd",
+    "S": [
+     1,
+     3,
+     5,
+     7,
+     9,
+     11,
+     13,
+     15,
+     17
+    ],
+    "even_count": 0,
+    "odd_count": 9,
+    "H9_identity": true,
+    "predicted_identity": true
+   }
+  ],
+  "random_checked": 30,
+  "random_matches": 30
+ },
+ "boundary_mask_ball_stats": {
+  "empty": {
+   "S_size": 0,
+   "B8": 342,
+   "root_classes": 13,
+   "distinct_cycle_types": 6,
+   "cycle_type_LB": 13,
+   "H_order_depth2": 9,
+   "Hq_nontrivial": false
+  },
+  "full": {
+   "S_size": 18,
+   "B8": 342,
+   "root_classes": 13,
+   "distinct_cycle_types": 6,
+   "cycle_type_LB": 13,
+   "H_order_depth2": 9,
+   "Hq_nontrivial": false
+  },
+  "all_even": {
+   "S_size": 9,
+   "B8": 430,
+   "root_classes": 13,
+   "distinct_cycle_types": 10,
+   "cycle_type_LB": 26,
+   "H_order_depth2": 9,
+   "Hq_nontrivial": false
+  },
+  "all_odd": {
+   "S_size": 9,
+   "B8": 430,
+   "root_classes": 13,
+   "distinct_cycle_types": 10,
+   "cycle_type_LB": 26,
+   "H_order_depth2": 9,
+   "Hq_nontrivial": false
+  }
+ },
+ "visible_H9_17power_consequence": {
+  "J2_sections_subgroup": "C_9^A, exponent 9",
+  "callable_orders_of_chi_H9": [
+   1,
+   3,
+   9
+  ],
+  "if_nontrivial_order_chi_H9": [
+   3,
+   9
+  ],
+  "divides_81_possible_orders_chi_H_le_16_none": [],
+  "possible_orders_chi_H_when_H9_visible_within_81": [
+   27,
+   81
+  ],
+  "17_power_tariff_clears_orders_ge_17": true
+ }
+}

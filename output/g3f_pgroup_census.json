@@ -1,0 +1,20 @@
+{
+ "script": "scripts/g3f_pgroup_census.py",
+ "scan_729_minimal_gen": {
+  "total_groups": 504,
+  "ratio_hits": [],
+  "summary_line": [
+   "SUMMARY_729 ms=9246 win122_364=22 ratiohits=0"
+  ],
+  "source": "GAP SmallGroups order 729 canonical minimal generating set; cap 365"
+ },
+ "scan_256_d_le4_minimal_gen": {
+  "total_groups": 56092,
+  "d_le4_scanned_note": "see summary_line",
+  "ratio_hits": [],
+  "summary_line": [
+   "SUMMARY_256 ms=243212 d_le4=26972 win122_127=0 ratiohits=0"
+  ],
+  "source": "GAP SmallGroups order 256 canonical minimal generating set; d<=4; cap 128"
+ }
+}

@@ -1,0 +1,3239 @@
+{
+ "generated": "2026-12-17T15:40:08.991921+00:00",
+ "source": "routeC3_nonabelian_scaling",
+ "atlas_ball_scaling": [
+  {
+   "source": "bellaterra_L4_exact",
+   "model": "C2*C2*C2 idx773 level4",
+   "invariant": "exact_class",
+   "rows": [
+    {
+     "R": 1,
+     "ball": 4,
+     "count": 4,
+     "invariant": "exact_class"
+    },
+    {
+     "R": 2,
+     "ball": 10,
+     "count": 7,
+     "invariant": "exact_class"
+    },
+    {
+     "R": 3,
+     "ball": 22,
+     "count": 9,
+     "invariant": "exact_class"
+    },
+    {
+     "R": 4,
+     "ball": 46,
+     "count": 13,
+     "invariant": "exact_class"
+    },
+    {
+     "R": 5,
+     "ball": 73,
+     "count": 14,
+     "invariant": "exact_class"
+    },
+    {
+     "R": 6,
+     "ball": 94,
+     "count": 19,
+     "invariant": "exact_class"
+    },
+    {
+     "R": 7,
+     "ball": 114,
+     "count": 19,
+     "invariant": "exact_class"
+    },
+    {
+     "R": 8,
+     "ball": 126,
+     "count": 23,
+     "invariant": "exact_class"
+    }
+   ],
+   "summary": {
+    "R_min": 1,
+    "R_max": 8,
+    "count_at_Rmax": 23,
+    "log_count_over_R_at_Rmax": 0.3919367769911437,
+    "rate_sequence": [
+     {
+      "R": 1,
+      "count": 4,
+      "log_over_R": 1.3862943611198906
+     },
+     {
+      "R": 2,
+      "count": 7,
+      "log_over_R": 0.9729550745276566
+     },
+     {
+      "R": 3,
+      "count": 9,
+      "log_over_R": 0.7324081924454066
+     },
+     {
+      "R": 4,
+      "count": 13,
+      "log_over_R": 0.6412373393653842
+     },
+     {
+      "R": 5,
+      "count": 14,
+      "log_over_R": 0.5278114659230517
+     },
+     {
+      "R": 6,
+      "count": 19,
+      "log_over_R": 0.4907398298610734
+     },
+     {
+      "R": 7,
+      "count": 19,
+      "log_over_R": 0.42063413988092
+     },
+     {
+      "R": 8,
+      "count": 23,
+      "log_over_R": 0.3919367769911437
+     }
+    ],
+    "fit_logC_vs_R": {
+     "slope": 0.23277136085553374,
+     "intercept": 1.4222548697563795,
+     "r2": 0.9272696683608934
+    },
+    "fit_logC_vs_sqrtR": {
+     "slope": 0.9314249119036069,
+     "intercept": 0.5712491056734077,
+     "r2": 0.9771865955633929
+    },
+    "local_log_slope_last": 0.1910552367627094
+   }
+  },
+  {
+   "source": "named_a2t454_L4_exact",
+   "model": "a2t idx454 level 4, group order 2187, 107 classes",
+   "invariant": "exact_class",
+   "rows": [
+    {
+     "R": 1,
+     "ball": 5,
+     "count": 5,
+     "invariant": "exact_class"
+    },
+    {
+     "R": 2,
+     "ball": 17,
+     "count": 13,
+     "invariant": "exact_class"
+    },
+    {
+     "R": 3,
+     "ball": 47,
+     "count": 23,
+     "invariant": "exact_class"
+    },
+    {
+     "R": 4,
+     "ball": 115,
+     "count": 31,
+     "invariant": "exact_class"
+    },
+    {
+     "R": 5,
+     "ball": 265,
+     "count": 39,
+     "invariant": "exact_class"
+    },
+    {
+     "R": 6,
+     "ball": 583,
+     "count": 49,
+     "invariant": "exact_class"
+    },
+    {
+     "R": 7,
+     "ball": 1015,
+     "count": 55,
+     "invariant": "exact_class"
+    },
+    {
+     "R": 8,
+     "ball": 1341,
+     "count": 63,
+     "invariant": "exact_class"
+    },
+    {
+     "R": 9,
+     "ball": 1535,
+     "count": 77,
+     "invariant": "exact_class"
+    },
+    {
+     "R": 10,
+     "ball": 1701,
+     "count": 85,
+     "invariant": "exact_class"
+    }
+   ],
+   "summary": {
+    "R_min": 1,
+    "R_max": 10,
+    "count_at_Rmax": 85,
+    "log_count_over_R_at_Rmax": 0.44426512564903164,
+    "rate_sequence": [
+     {
+      "R": 1,
+      "count": 5,
+      "log_over_R": 1.6094379124341003
+     },
+     {
+      "R": 2,
+      "count": 13,
+      "log_over_R": 1.2824746787307684
+     },
+     {
+      "R": 3,
+      "count": 23,
+      "log_over_R": 1.0451647386430498
+     },
+     {
+      "R": 4,
+      "count": 31,
+      "log_over_R": 0.8584968011212866
+     },
+     {
+      "R": 5,
+      "count": 39,
+      "log_over_R": 0.7327123292259292
+     },
+     {
+      "R": 6,
+      "count": 49,
+      "log_over_R": 0.6486367163517711
+     },
+     {
+      "R": 7,
+      "count": 55,
+      "log_over_R": 0.5724761693189244
+     },
+     {
+      "R": 8,
+      "count": 63,
+      "log_over_R": 0.5178918407989416
+     },
+     {
+      "R": 9,
+      "count": 77,
+      "log_over_R": 0.48264504687263154
+     },
+     {
+      "R": 10,
+      "count": 85,
+      "log_over_R": 0.44426512564903164
+     }
+    ],
+    "fit_logC_vs_R": {
+     "slope": 0.27234794965930814,
+     "intercept": 2.025703799325626,
+     "r2": 0.8701994659743517
+    },
+    "fit_logC_vs_sqrtR": {
+     "slope": 1.21572932761233,
+     "intercept": 0.7920830492597521,
+     "r2": 0.9495170666192095
+    },
+    "local_log_slope_last": 0.09884583463663255
+   }
+  },
+  {
+   "source": "named_basilica",
+   "model": "Basilica level 8",
+   "invariant": "cycle_type",
+   "rows": [
+    {
+     "R": 1,
+     "ball": 5,
+     "count": 3,
+     "invariant": "cycle_type"
+    },
+    {
+     "R": 2,
+     "ball": 17,
+     "count": 6,
+     "invariant": "cycle_type"
+    },
+    {
+     "R": 3,
+     "ball": 53,
+     "count": 8,
+     "invariant": "cycle_type"
+    },
+    {
+     "R": 4,
+     "ball": 153,
+     "count": 12,
+     "invariant": "cycle_type"
+    },
+    {
+     "R": 5,
+     "ball": 421,
+     "count": 18,
+     "invariant": "cycle_type"
+    },
+    {
+     "R": 6,
+     "ball": 1125,
+     "count": 25,
+     "invariant": "cycle_type"
+    },
+    {
+     "R": 7,
+     "ball": 2945,
+     "count": 41,
+     "invariant": "cycle_type"
+    },
+    {
+     "R": 8,
+     "ball": 7543,
+     "count": 58,
+     "invariant": "cycle_type"
+    }
+   ],
+   "summary": {
+    "R_min": 1,
+    "R_max": 8,
+    "count_at_Rmax": 58,
+    "log_count_over_R_at_Rmax": 0.5075553763183024,
+    "rate_sequence": [
+     {
+      "R": 1,
+      "count": 3,
+      "log_over_R": 1.0986122886681098
+     },
+     {
+      "R": 2,
+      "count": 6,
+      "log_over_R": 0.8958797346140275
+     },
+     {
+      "R": 3,
+      "count": 8,
+      "log_over_R": 0.6931471805599453
+     },
+     {
+      "R": 4,
+      "count": 12,
+      "log_over_R": 0.6212266624470001
+     },
+     {
+      "R": 5,
+      "count": 18,
+      "log_over_R": 0.5780743515792329
+     },
+     {
+      "R": 6,
+      "count": 25,
+      "log_over_R": 0.5364793041447001
+     },
+     {
+      "R": 7,
+      "count": 41,
+      "log_over_R": 0.5305102952434726
+     },
+     {
+      "R": 8,
+      "count": 58,
+      "log_over_R": 0.5075553763183024
+     }
+    ],
+    "fit_logC_vs_R": {
+     "slope": 0.40673388093098445,
+     "intercept": 0.8369453619829565,
+     "r2": 0.993201003007304
+    },
+    "fit_logC_vs_sqrtR": {
+     "slope": 1.5806703102350597,
+     "intercept": -0.5545535376003543,
+     "r2": 0.9872653154231786
+    },
+    "local_log_slope_last": 0.34687094384211115
+   }
+  },
+  {
+   "source": "named_basilica_deep",
+   "model": "named_basilica_deep",
+   "invariant": "cycle_type",
+   "rows": [
+    {
+     "R": 10,
+     "ball": 46891,
+     "count": 116,
+     "invariant": "cycle_type"
+    },
+    {
+     "R": 11,
+     "ball": 114451,
+     "count": 168,
+     "invariant": "cycle_type"
+    },
+    {
+     "R": 12,
+     "ball": 200000,
+     "count": 245,
+     "invariant": "cycle_type"
+    }
+   ],
+   "summary": {
+    "R_min": 10,
+    "R_max": 12,
+    "count_at_Rmax": 245,
+    "log_count_over_R_at_Rmax": 0.4584381842120606,
+    "rate_sequence": [
+     {
+      "R": 10,
+      "count": 116,
+      "log_over_R": 0.47535901911063644
+     },
+     {
+      "R": 11,
+      "count": 168,
+      "log_over_R": 0.46581490721847807
+     },
+     {
+      "R": 12,
+      "count": 245,
+      "log_over_R": 0.4584381842120606
+     }
+    ],
+    "fit_logC_vs_R": {
+     "slope": 0.37383400971918146,
+     "intercept": 1.0140966867737875,
+     "r2": 0.9999714427419502
+    },
+    "fit_logC_vs_sqrtR": {
+     "slope": 2.476564228389514,
+     "intercept": -3.0818919368981685,
+     "r2": 0.9996583372033696
+    },
+    "local_log_slope_last": 0.37729423114146865
+   }
+  },
+  {
+   "source": "named_bellaterra_m8",
+   "model": "C2*C2*C2 idx773 level8",
+   "invariant": "cycle_type",
+   "rows": [
+    {
+     "R": 0,
+     "ball": 1,
+     "count": 1,
+     "invariant": "cycle_type"
+    },
+    {
+     "R": 1,
+     "ball": 4,
+     "count": 3,
+     "invariant": "cycle_type"
+    },
+    {
+     "R": 2,
+     "ball": 10,
+     "count": 5,
+     "invariant": "cycle_type"
+    },
+    {
+     "R": 3,
+     "ball": 22,
+     "count": 5,
+     "invariant": "cycle_type"
+    },
+    {
+     "R": 4,
+     "ball": 46,
+     "count": 7,
+     "invariant": "cycle_type"
+    },
+    {
+     "R": 5,
+     "ball": 94,
+     "count": 8,
+     "invariant": "cycle_type"
+    },
+    {
+     "R": 6,
+     "ball": 190,
+     "count": 10,
+     "invariant": "cycle_type"
+    },
+    {
+     "R": 7,
+     "ball": 382,
+     "count": 11,
+     "invariant": "cycle_type"
+    },
+    {
+     "R": 8,
+     "ball": 766,
+     "count": 13,
+     "invariant": "cycle_type"
+    }
+   ],
+   "summary": {
+    "R_min": 1,
+    "R_max": 8,
+    "count_at_Rmax": 13,
+    "log_count_over_R_at_Rmax": 0.3206186696826921,
+    "rate_sequence": [
+     {
+      "R": 1,
+      "count": 3,
+      "log_over_R": 1.0986122886681098
+     },
+     {
+      "R": 2,
+      "count": 5,
+      "log_over_R": 0.8047189562170501
+     },
+     {
+      "R": 3,
+      "count": 5,
+      "log_over_R": 0.5364793041447001
+     },
+     {
+      "R": 4,
+      "count": 7,
+      "log_over_R": 0.4864775372638283
+     },
+     {
+      "R": 5,
+      "count": 8,
+      "log_over_R": 0.4158883083359671
+     },
+     {
+      "R": 6,
+      "count": 10,
+      "log_over_R": 0.3837641821656743
+     },
+     {
+      "R": 7,
+      "count": 11,
+      "log_over_R": 0.34255646754262437
+     },
+     {
+      "R": 8,
+      "count": 13,
+      "log_over_R": 0.3206186696826921
+     }
+    ],
+    "fit_logC_vs_R": {
+     "slope": 0.19547165735332975,
+     "intercept": 1.0714112328506926,
+     "r2": 0.9571215109676174
+    },
+    "fit_logC_vs_sqrtR": {
+     "slope": 0.7703710095890443,
+     "intercept": 0.38082492999047335,
+     "r2": 0.9784399758578486
+    },
+    "local_log_slope_last": 0.16705408466316607
+   }
+  },
+  {
+   "source": "named_fg_l7_deep",
+   "model": "FG level7",
+   "invariant": "cycle_type",
+   "rows": [
+    {
+     "R": 8,
+     "ball": 1021,
+     "count": 10,
+     "invariant": "cycle_type"
+    },
+    {
+     "R": 9,
+     "ball": 2045,
+     "count": 10,
+     "invariant": "cycle_type"
+    },
+    {
+     "R": 10,
+     "ball": 4013,
+     "count": 16,
+     "invariant": "cycle_type"
+    },
+    {
+     "R": 11,
+     "ball": 7621,
+     "count": 16,
+     "invariant": "cycle_type"
+    },
+    {
+     "R": 12,
+     "ball": 14437,
+     "count": 25,
+     "invariant": "cycle_type"
+    }
+   ],
+   "summary": {
+    "R_min": 8,
+    "R_max": 12,
+    "count_at_Rmax": 25,
+    "log_count_over_R_at_Rmax": 0.26823965207235007,
+    "rate_sequence": [
+     {
+      "R": 8,
+      "count": 10,
+      "log_over_R": 0.28782313662425574
+     },
+     {
+      "R": 9,
+      "count": 10,
+      "log_over_R": 0.2558427881104495
+     },
+     {
+      "R": 10,
+      "count": 16,
+      "log_over_R": 0.2772588722239781
+     },
+     {
+      "R": 11,
+      "count": 16,
+      "log_over_R": 0.2520535202036165
+     },
+     {
+      "R": 12,
+      "count": 25,
+      "log_over_R": 0.26823965207235007
+     }
+    ],
+    "fit_logC_vs_R": {
+     "slope": 0.23025850929940445,
+     "intercept": 0.37125959807312636,
+     "r2": 0.8952474932285729
+    },
+    "fit_logC_vs_sqrtR": {
+     "slope": 1.441952130069031,
+     "intercept": -1.8744850687819432,
+     "r2": 0.8861115345359434
+    },
+    "local_log_slope_last": 0.4462871026284194
+   }
+  },
+  {
+   "source": "named_gs3",
+   "model": "Gupta-Sidki G(3) level 6",
+   "invariant": "cycle_type",
+   "rows": [
+    {
+     "R": 1,
+     "ball": 5,
+     "count": 3,
+     "invariant": "cycle_type"
+    },
+    {
+     "R": 2,
+     "ball": 13,
+     "count": 4,
+     "invariant": "cycle_type"
+    },
+    {
+     "R": 3,
+     "ball": 29,
+     "count": 4,
+     "invariant": "cycle_type"
+    },
+    {
+     "R": 4,
+     "ball": 61,
+     "count": 7,
+     "invariant": "cycle_type"
+    },
+    {
+     "R": 5,
+     "ball": 125,
+     "count": 7,
+     "invariant": "cycle_type"
+    },
+    {
+     "R": 6,
+     "ball": 253,
+     "count": 11,
+     "invariant": "cycle_type"
+    },
+    {
+     "R": 7,
+     "ball": 509,
+     "count": 11,
+     "invariant": "cycle_type"
+    },
+    {
+     "R": 8,
+     "ball": 1021,
+     "count": 19,
+     "invariant": "cycle_type"
+    }
+   ],
+   "summary": {
+    "R_min": 1,
+    "R_max": 8,
+    "count_at_Rmax": 19,
+    "log_count_over_R_at_Rmax": 0.36805487239580503,
+    "rate_sequence": [
+     {
+      "R": 1,
+      "count": 3,
+      "log_over_R": 1.0986122886681098
+     },
+     {
+      "R": 2,
+      "count": 4,
+      "log_over_R": 0.6931471805599453
+     },
+     {
+      "R": 3,
+      "count": 4,
+      "log_over_R": 0.46209812037329684
+     },
+     {
+      "R": 4,
+      "count": 7,
+      "log_over_R": 0.4864775372638283
+     },
+     {
+      "R": 5,
+      "count": 7,
+      "log_over_R": 0.38918202981106265
+     },
+     {
+      "R": 6,
+      "count": 11,
+      "log_over_R": 0.39964921213306176
+     },
+     {
+      "R": 7,
+      "count": 11,
+      "log_over_R": 0.34255646754262437
+     },
+     {
+      "R": 8,
+      "count": 19,
+      "log_over_R": 0.36805487239580503
+     }
+    ],
+    "fit_logC_vs_R": {
+     "slope": 0.2501618348442399,
+     "intercept": 0.8121780974236328,
+     "r2": 0.9559966036666752
+    },
+    "fit_logC_vs_sqrtR": {
+     "slope": 0.9585639630808558,
+     "intercept": -0.015886706556702546,
+     "r2": 0.9238283321815142
+    },
+    "local_log_slope_last": 0.5465437063680696
+   }
+  },
+  {
+   "source": "named_gs3_l6",
+   "model": "Gupta-Sidki G(3) level 6",
+   "invariant": "cycle_type",
+   "rows": [
+    {
+     "R": 1,
+     "ball": 5,
+     "count": 3,
+     "invariant": "cycle_type"
+    },
+    {
+     "R": 2,
+     "ball": 13,
+     "count": 4,
+     "invariant": "cycle_type"
+    },
+    {
+     "R": 3,
+     "ball": 29,
+     "count": 4,
+     "invariant": "cycle_type"
+    },
+    {
+     "R": 4,
+     "ball": 61,
+     "count": 7,
+     "invariant": "cycle_type"
+    },
+    {
+     "R": 5,
+     "ball": 125,
+     "count": 7,
+     "invariant": "cycle_type"
+    },
+    {
+     "R": 6,
+     "ball": 253,
+     "count": 11,
+     "invariant": "cycle_type"
+    },
+    {
+     "R": 7,
+     "ball": 509,
+     "count": 11,
+     "invariant": "cycle_type"
+    },
+    {
+     "R": 8,
+     "ball": 1021,
+     "count": 19,
+     "invariant": "cycle_type"
+    }
+   ],
+   "summary": {
+    "R_min": 1,
+    "R_max": 8,
+    "count_at_Rmax": 19,
+    "log_count_over_R_at_Rmax": 0.36805487239580503,
+    "rate_sequence": [
+     {
+      "R": 1,
+      "count": 3,
+      "log_over_R": 1.0986122886681098
+     },
+     {
+      "R": 2,
+      "count": 4,
+      "log_over_R": 0.6931471805599453
+     },
+     {
+      "R": 3,
+      "count": 4,
+      "log_over_R": 0.46209812037329684
+     },
+     {
+      "R": 4,
+      "count": 7,
+      "log_over_R": 0.4864775372638283
+     },
+     {
+      "R": 5,
+      "count": 7,
+      "log_over_R": 0.38918202981106265
+     },
+     {
+      "R": 6,
+      "count": 11,
+      "log_over_R": 0.39964921213306176
+     },
+     {
+      "R": 7,
+      "count": 11,
+      "log_over_R": 0.34255646754262437
+     },
+     {
+      "R": 8,
+      "count": 19,
+      "log_over_R": 0.36805487239580503
+     }
+    ],
+    "fit_logC_vs_R": {
+     "slope": 0.2501618348442399,
+     "intercept": 0.8121780974236328,
+     "r2": 0.9559966036666752
+    },
+    "fit_logC_vs_sqrtR": {
+     "slope": 0.9585639630808558,
+     "intercept": -0.015886706556702546,
+     "r2": 0.9238283321815142
+    },
+    "local_log_slope_last": 0.5465437063680696
+   }
+  },
+  {
+   "source": "named_hanoi",
+   "model": "Hanoi H(3) level 6",
+   "invariant": "cycle_type",
+   "rows": [
+    {
+     "R": 1,
+     "ball": 4,
+     "count": 2,
+     "invariant": "cycle_type"
+    },
+    {
+     "R": 2,
+     "ball": 10,
+     "count": 3,
+     "invariant": "cycle_type"
+    },
+    {
+     "R": 3,
+     "ball": 22,
+     "count": 4,
+     "invariant": "cycle_type"
+    },
+    {
+     "R": 4,
+     "ball": 46,
+     "count": 5,
+     "invariant": "cycle_type"
+    },
+    {
+     "R": 5,
+     "ball": 94,
+     "count": 6,
+     "invariant": "cycle_type"
+    },
+    {
+     "R": 6,
+     "ball": 190,
+     "count": 9,
+     "invariant": "cycle_type"
+    },
+    {
+     "R": 7,
+     "ball": 382,
+     "count": 11,
+     "invariant": "cycle_type"
+    },
+    {
+     "R": 8,
+     "ball": 766,
+     "count": 13,
+     "invariant": "cycle_type"
+    }
+   ],
+   "summary": {
+    "R_min": 1,
+    "R_max": 8,
+    "count_at_Rmax": 13,
+    "log_count_over_R_at_Rmax": 0.3206186696826921,
+    "rate_sequence": [
+     {
+      "R": 1,
+      "count": 2,
+      "log_over_R": 0.6931471805599453
+     },
+     {
+      "R": 2,
+      "count": 3,
+      "log_over_R": 0.5493061443340549
+     },
+     {
+      "R": 3,
+      "count": 4,
+      "log_over_R": 0.46209812037329684
+     },
+     {
+      "R": 4,
+      "count": 5,
+      "log_over_R": 0.40235947810852507
+     },
+     {
+      "R": 5,
+      "count": 6,
+      "log_over_R": 0.358351893845611
+     },
+     {
+      "R": 6,
+      "count": 9,
+      "log_over_R": 0.3662040962227033
+     },
+     {
+      "R": 7,
+      "count": 11,
+      "log_over_R": 0.34255646754262437
+     },
+     {
+      "R": 8,
+      "count": 13,
+      "log_over_R": 0.3206186696826921
+     }
+    ],
+    "fit_logC_vs_R": {
+     "slope": 0.2644540757667308,
+     "intercept": 0.5273717115004899,
+     "r2": 0.9888423549791987
+    },
+    "fit_logC_vs_sqrtR": {
+     "slope": 1.0310913103450705,
+     "intercept": -0.384206878658919,
+     "r2": 0.9893629068573198
+    },
+    "local_log_slope_last": 0.16705408466316607
+   }
+  },
+  {
+   "source": "named_hanoi3_deep",
+   "model": "named_hanoi3_deep",
+   "invariant": "cycle_type",
+   "rows": [
+    {
+     "R": 12,
+     "ball": 11414,
+     "count": 44,
+     "invariant": "cycle_type"
+    },
+    {
+     "R": 13,
+     "ball": 21992,
+     "count": 53,
+     "invariant": "cycle_type"
+    },
+    {
+     "R": 14,
+     "ball": 42188,
+     "count": 73,
+     "invariant": "cycle_type"
+    }
+   ],
+   "summary": {
+    "R_min": 12,
+    "R_max": 14,
+    "count_at_Rmax": 73,
+    "log_count_over_R_at_Rmax": 0.3064613886534565,
+    "rate_sequence": [
+     {
+      "R": 12,
+      "count": 44,
+      "log_over_R": 0.3153491361598551
+     },
+     {
+      "R": 13,
+      "count": 53,
+      "log_over_R": 0.30540707027324016
+     },
+     {
+      "R": 14,
+      "count": 73,
+      "log_over_R": 0.3064613886534565
+     }
+    ],
+    "fit_logC_vs_R": {
+     "slope": 0.25313490361506497,
+     "intercept": 0.7242265825437464,
+     "r2": 0.9771591416482783
+    },
+    "fit_logC_vs_sqrtR": {
+     "slope": 1.8207044323289079,
+     "intercept": -2.546419850894071,
+     "r2": 0.9737205173679544
+    },
+    "local_log_slope_last": 0.320167527596269
+   }
+  },
+  {
+   "source": "named_hanoi3_l7_deep",
+   "model": "Hanoi H(3) level7",
+   "invariant": "cycle_type",
+   "rows": [
+    {
+     "R": 9,
+     "ball": 1534,
+     "count": 16,
+     "invariant": "cycle_type"
+    },
+    {
+     "R": 10,
+     "ball": 3014,
+     "count": 25,
+     "invariant": "cycle_type"
+    },
+    {
+     "R": 11,
+     "ball": 5870,
+     "count": 33,
+     "invariant": "cycle_type"
+    },
+    {
+     "R": 12,
+     "ball": 11414,
+     "count": 44,
+     "invariant": "cycle_type"
+    }
+   ],
+   "summary": {
+    "R_min": 9,
+    "R_max": 12,
+    "count_at_Rmax": 44,
+    "log_count_over_R_at_Rmax": 0.3153491361598551,
+    "rate_sequence": [
+     {
+      "R": 9,
+      "count": 16,
+      "log_over_R": 0.3080654135821979
+     },
+     {
+      "R": 10,
+      "count": 25,
+      "log_over_R": 0.32188758248682003
+     },
+     {
+      "R": 11,
+      "count": 33,
+      "log_over_R": 0.31786432376968005
+     },
+     {
+      "R": 12,
+      "count": 44,
+      "log_over_R": 0.3153491361598551
+     }
+    ],
+    "fit_logC_vs_R": {
+     "slope": 0.33124344716337195,
+     "intercept": -0.1600157595922247,
+     "r2": 0.9858297917393055
+    },
+    "fit_logC_vs_sqrtR": {
+     "slope": 2.1456829629155174,
+     "intercept": -3.624855392535876,
+     "r2": 0.9899714498528743
+    },
+    "local_log_slope_last": 0.2876820724517808
+   }
+  },
+  {
+   "source": "stage4_a2t_L5",
+   "model": "a2t_ef03468c01_L5",
+   "invariant": "exact_class",
+   "rows": [
+    {
+     "R": 1,
+     "ball": 5,
+     "count": 5,
+     "invariant": "exact_class"
+    },
+    {
+     "R": 2,
+     "ball": 17,
+     "count": 13,
+     "invariant": "exact_class"
+    },
+    {
+     "R": 3,
+     "ball": 47,
+     "count": 23,
+     "invariant": "exact_class"
+    },
+    {
+     "R": 4,
+     "ball": 115,
+     "count": 31,
+     "invariant": "exact_class"
+    },
+    {
+     "R": 5,
+     "ball": 265,
+     "count": 39,
+     "invariant": "exact_class"
+    },
+    {
+     "R": 6,
+     "ball": 583,
+     "count": 49,
+     "invariant": "exact_class"
+    },
+    {
+     "R": 7,
+     "ball": 1253,
+     "count": 55,
+     "invariant": "exact_class"
+    },
+    {
+     "R": 8,
+     "ball": 2555,
+     "count": 63,
+     "invariant": "exact_class"
+    }
+   ],
+   "summary": {
+    "R_min": 1,
+    "R_max": 8,
+    "count_at_Rmax": 63,
+    "log_count_over_R_at_Rmax": 0.5178918407989416,
+    "rate_sequence": [
+     {
+      "R": 1,
+      "count": 5,
+      "log_over_R": 1.6094379124341003
+     },
+     {
+      "R": 2,
+      "count": 13,
+      "log_over_R": 1.2824746787307684
+     },
+     {
+      "R": 3,
+      "count": 23,
+      "log_over_R": 1.0451647386430498
+     },
+     {
+      "R": 4,
+      "count": 31,
+      "log_over_R": 0.8584968011212866
+     },
+     {
+      "R": 5,
+      "count": 39,
+      "log_over_R": 0.7327123292259292
+     },
+     {
+      "R": 6,
+      "count": 49,
+      "log_over_R": 0.6486367163517711
+     },
+     {
+      "R": 7,
+      "count": 55,
+      "log_over_R": 0.5724761693189244
+     },
+     {
+      "R": 8,
+      "count": 63,
+      "log_over_R": 0.5178918407989416
+     }
+    ],
+    "fit_logC_vs_R": {
+     "slope": 0.3267422562469718,
+     "intercept": 1.8358746651604032,
+     "r2": 0.8729343961318407
+    },
+    "fit_logC_vs_sqrtR": {
+     "slope": 1.327790213278563,
+     "intercept": 0.59984632874861,
+     "r2": 0.9487783477272858
+    },
+    "local_log_slope_last": 0.1358015411590614
+   }
+  },
+  {
+   "source": "stage4_a3t",
+   "model": "a3t_cc348c382f_L4",
+   "invariant": "exact_class",
+   "rows": [
+    {
+     "R": 1,
+     "ball": 5,
+     "count": 4,
+     "invariant": "exact_class"
+    },
+    {
+     "R": 2,
+     "ball": 17,
+     "count": 11,
+     "invariant": "exact_class"
+    },
+    {
+     "R": 3,
+     "ball": 51,
+     "count": 19,
+     "invariant": "exact_class"
+    },
+    {
+     "R": 4,
+     "ball": 147,
+     "count": 30,
+     "invariant": "exact_class"
+    },
+    {
+     "R": 5,
+     "ball": 414,
+     "count": 54,
+     "invariant": "exact_class"
+    },
+    {
+     "R": 6,
+     "ball": 1140,
+     "count": 87,
+     "invariant": "exact_class"
+    },
+    {
+     "R": 7,
+     "ball": 2920,
+     "count": 125,
+     "invariant": "exact_class"
+    },
+    {
+     "R": 8,
+     "ball": 6884,
+     "count": 160,
+     "invariant": "exact_class"
+    }
+   ],
+   "summary": {
+    "R_min": 1,
+    "R_max": 8,
+    "count_at_Rmax": 160,
+    "log_count_over_R_at_Rmax": 0.6343967269042283,
+    "rate_sequence": [
+     {
+      "R": 1,
+      "count": 4,
+      "log_over_R": 1.3862943611198906
+     },
+     {
+      "R": 2,
+      "count": 11,
+      "log_over_R": 1.1989476363991853
+     },
+     {
+      "R": 3,
+      "count": 19,
+      "log_over_R": 0.9814796597221468
+     },
+     {
+      "R": 4,
+      "count": 30,
+      "log_over_R": 0.8502993454155389
+     },
+     {
+      "R": 5,
+      "count": 54,
+      "log_over_R": 0.7977968093128549
+     },
+     {
+      "R": 6,
+      "count": 87,
+      "log_over_R": 0.744318019775764
+     },
+     {
+      "R": 7,
+      "count": 125,
+      "log_over_R": 0.6897591053289002
+     },
+     {
+      "R": 8,
+      "count": 160,
+      "log_over_R": 0.6343967269042283
+     }
+    ],
+    "fit_logC_vs_R": {
+     "slope": 0.5134100307700448,
+     "intercept": 1.2506805755975292,
+     "r2": 0.9720860486774976
+    },
+    "fit_logC_vs_sqrtR": {
+     "slope": 2.026473845339049,
+     "intercept": -0.56943473444929,
+     "r2": 0.9967651757859071
+    },
+    "local_log_slope_last": 0.2468600779315251
+   }
+  },
+  {
+   "source": "stage4_a3t",
+   "model": "a3t_d50e0cd179_L4",
+   "invariant": "exact_class",
+   "rows": [
+    {
+     "R": 1,
+     "ball": 5,
+     "count": 4,
+     "invariant": "exact_class"
+    },
+    {
+     "R": 2,
+     "ball": 15,
+     "count": 8,
+     "invariant": "exact_class"
+    },
+    {
+     "R": 3,
+     "ball": 41,
+     "count": 11,
+     "invariant": "exact_class"
+    },
+    {
+     "R": 4,
+     "ball": 87,
+     "count": 20,
+     "invariant": "exact_class"
+    },
+    {
+     "R": 5,
+     "ball": 169,
+     "count": 22,
+     "invariant": "exact_class"
+    },
+    {
+     "R": 6,
+     "ball": 289,
+     "count": 32,
+     "invariant": "exact_class"
+    },
+    {
+     "R": 7,
+     "ball": 465,
+     "count": 36,
+     "invariant": "exact_class"
+    },
+    {
+     "R": 8,
+     "ball": 627,
+     "count": 45,
+     "invariant": "exact_class"
+    }
+   ],
+   "summary": {
+    "R_min": 1,
+    "R_max": 8,
+    "count_at_Rmax": 45,
+    "log_count_over_R_at_Rmax": 0.47583281122128995,
+    "rate_sequence": [
+     {
+      "R": 1,
+      "count": 4,
+      "log_over_R": 1.3862943611198906
+     },
+     {
+      "R": 2,
+      "count": 8,
+      "log_over_R": 1.0397207708399179
+     },
+     {
+      "R": 3,
+      "count": 11,
+      "log_over_R": 0.7992984242661235
+     },
+     {
+      "R": 4,
+      "count": 20,
+      "log_over_R": 0.7489330683884977
+     },
+     {
+      "R": 5,
+      "count": 22,
+      "log_over_R": 0.6182084906716632
+     },
+     {
+      "R": 6,
+      "count": 32,
+      "log_over_R": 0.5776226504666211
+     },
+     {
+      "R": 7,
+      "count": 36,
+      "log_over_R": 0.5119312769223014
+     },
+     {
+      "R": 8,
+      "count": 45,
+      "log_over_R": 0.47583281122128995
+     }
+    ],
+    "fit_logC_vs_R": {
+     "slope": 0.33049757088384246,
+     "intercept": 1.3635513352147788,
+     "r2": 0.9454469532534251
+    },
+    "fit_logC_vs_sqrtR": {
+     "slope": 1.3152919921490056,
+     "intercept": 0.16989641470803774,
+     "r2": 0.9855526147814224
+    },
+    "local_log_slope_last": 0.2231435513142097
+   }
+  },
+  {
+   "source": "bellaterra_m8_json",
+   "model": "bellaterra_m8_json",
+   "invariant": "types",
+   "rows": [
+    {
+     "R": 0,
+     "ball": 1,
+     "types": 1
+    },
+    {
+     "R": 1,
+     "ball": 4,
+     "types": 3
+    },
+    {
+     "R": 2,
+     "ball": 10,
+     "types": 5
+    },
+    {
+     "R": 3,
+     "ball": 22,
+     "types": 5
+    },
+    {
+     "R": 4,
+     "ball": 46,
+     "types": 7
+    },
+    {
+     "R": 5,
+     "ball": 94,
+     "types": 8
+    },
+    {
+     "R": 6,
+     "ball": 190,
+     "types": 10
+    },
+    {
+     "R": 7,
+     "ball": 382,
+     "types": 11
+    },
+    {
+     "R": 8,
+     "ball": 766,
+     "types": 13
+    },
+    {
+     "R": 9,
+     "ball": 1534,
+     "types": 13
+    },
+    {
+     "R": 10,
+     "ball": 3070,
+     "types": 19
+    },
+    {
+     "R": 11,
+     "ball": 6076,
+     "types": 22
+    },
+    {
+     "R": 12,
+     "ball": 11956,
+     "types": 27
+    },
+    {
+     "R": 13,
+     "ball": 23427,
+     "types": 29
+    },
+    {
+     "R": 14,
+     "ball": 45495,
+     "types": 33
+    }
+   ],
+   "summary": {
+    "R_min": 1,
+    "R_max": 14,
+    "count_at_Rmax": 33,
+    "log_count_over_R_at_Rmax": 0.2497505401047486,
+    "rate_sequence": [
+     {
+      "R": 1,
+      "count": 3,
+      "log_over_R": 1.0986122886681098
+     },
+     {
+      "R": 2,
+      "count": 5,
+      "log_over_R": 0.8047189562170501
+     },
+     {
+      "R": 3,
+      "count": 5,
+      "log_over_R": 0.5364793041447001
+     },
+     {
+      "R": 4,
+      "count": 7,
+      "log_over_R": 0.4864775372638283
+     },
+     {
+      "R": 5,
+      "count": 8,
+      "log_over_R": 0.4158883083359671
+     },
+     {
+      "R": 6,
+      "count": 10,
+      "log_over_R": 0.3837641821656743
+     },
+     {
+      "R": 7,
+      "count": 11,
+      "log_over_R": 0.34255646754262437
+     },
+     {
+      "R": 8,
+      "count": 13,
+      "log_over_R": 0.3206186696826921
+     },
+     {
+      "R": 9,
+      "count": 13,
+      "log_over_R": 0.28499437305128184
+     },
+     {
+      "R": 10,
+      "count": 19,
+      "log_over_R": 0.29444389791664405
+     },
+     {
+      "R": 11,
+      "count": 22,
+      "log_over_R": 0.28100385939621053
+     },
+     {
+      "R": 12,
+      "count": 27,
+      "log_over_R": 0.27465307216702745
+     },
+     {
+      "R": 13,
+      "count": 29,
+      "log_over_R": 0.2590227561528057
+     },
+     {
+      "R": 14,
+      "count": 33,
+      "log_over_R": 0.2497505401047486
+     }
+    ],
+    "fit_logC_vs_R": {
+     "slope": 0.17358621190594872,
+     "intercept": 1.1529848803460268,
+     "r2": 0.9808716920186307
+    },
+    "fit_logC_vs_sqrtR": {
+     "slope": 0.8570619247986895,
+     "intercept": 0.2145085430862852,
+     "r2": 0.9813623030291287
+    },
+    "local_log_slope_last": 0.1292117314800061
+   }
+  },
+  {
+   "source": "grigorchuk_five",
+   "model": "A,B,C,D,W0 and inverses",
+   "invariant": "types",
+   "rows": [
+    {
+     "R": 0,
+     "ball": 1,
+     "types": 1,
+     "new_types": 1
+    },
+    {
+     "R": 1,
+     "ball": 11,
+     "types": 6,
+     "new_types": 5
+    },
+    {
+     "R": 2,
+     "ball": 81,
+     "types": 17,
+     "new_types": 11
+    },
+    {
+     "R": 3,
+     "ball": 463,
+     "types": 27,
+     "new_types": 10
+    },
+    {
+     "R": 4,
+     "ball": 2264,
+     "types": 41,
+     "new_types": 14
+    },
+    {
+     "R": 5,
+     "ball": 10112,
+     "types": 57,
+     "new_types": 16
+    },
+    {
+     "R": 6,
+     "ball": 41388,
+     "types": 84,
+     "new_types": 27
+    },
+    {
+     "R": 7,
+     "ball": 156224,
+     "types": 105,
+     "new_types": 21
+    },
+    {
+     "R": 8,
+     "ball": 300000,
+     "types": 119,
+     "new_types": 14
+    }
+   ],
+   "summary": {
+    "R_min": 1,
+    "R_max": 8,
+    "count_at_Rmax": 119,
+    "log_count_over_R_at_Rmax": 0.5973904366389412,
+    "rate_sequence": [
+     {
+      "R": 1,
+      "count": 6,
+      "log_over_R": 1.791759469228055
+     },
+     {
+      "R": 2,
+      "count": 17,
+      "log_over_R": 1.416606672028108
+     },
+     {
+      "R": 3,
+      "count": 27,
+      "log_over_R": 1.0986122886681098
+     },
+     {
+      "R": 4,
+      "count": 41,
+      "log_over_R": 0.928393016676077
+     },
+     {
+      "R": 5,
+      "count": 57,
+      "log_over_R": 0.8086102535669101
+     },
+     {
+      "R": 6,
+      "count": 84,
+      "log_over_R": 0.7384694664738856
+     },
+     {
+      "R": 7,
+      "count": 105,
+      "log_over_R": 0.6648514785939319
+     },
+     {
+      "R": 8,
+      "count": 119,
+      "log_over_R": 0.5973904366389412
+     }
+    ],
+    "fit_logC_vs_R": {
+     "slope": 0.4017821690159292,
+     "intercept": 1.8846469464207964,
+     "r2": 0.931048479288163
+    },
+    "fit_logC_vs_sqrtR": {
+     "slope": 1.6083698061072764,
+     "intercept": 0.41440684393682536,
+     "r2": 0.9819686879065346
+    },
+    "local_log_slope_last": 0.12516314295400655
+   }
+  }
+ ],
+ "alternating_tower_diagonals": [
+  {
+   "depth": 2,
+   "model": "W_2 with degrees [5, 6], 30 points",
+   "dims": [
+    5,
+    6
+   ],
+   "log_order": 33.52486471947288,
+   "log_k": 8.620483139371098,
+   "exact_summary": {
+    "R_min": 1,
+    "R_max": 4,
+    "count_at_Rmax": 16,
+    "log_count_over_R_at_Rmax": 0.6931471805599453,
+    "rate_sequence": [
+     {
+      "R": 1,
+      "count": 3,
+      "log_over_R": 1.0986122886681098
+     },
+     {
+      "R": 2,
+      "count": 6,
+      "log_over_R": 0.8958797346140275
+     },
+     {
+      "R": 3,
+      "count": 9,
+      "log_over_R": 0.7324081924454066
+     },
+     {
+      "R": 4,
+      "count": 16,
+      "log_over_R": 0.6931471805599453
+     }
+    ],
+    "fit_logC_vs_R": {
+     "slope": 0.542739440882318,
+     "intercept": 0.6081976621622465,
+     "r2": 0.9906258159268162
+    },
+    "fit_logC_vs_sqrtR": {
+     "slope": 1.629427126816545,
+     "intercept": -0.5386762088743215,
+     "r2": 0.9926383834975782
+    },
+    "local_log_slope_last": 0.5753641449035616
+   },
+   "cycle_summary": {
+    "R_min": 1,
+    "R_max": 4,
+    "count_at_Rmax": 13,
+    "log_count_over_R_at_Rmax": 0.6412373393653842,
+    "rate_sequence": [
+     {
+      "R": 1,
+      "count": 3,
+      "log_over_R": 1.0986122886681098
+     },
+     {
+      "R": 2,
+      "count": 5,
+      "log_over_R": 0.8047189562170501
+     },
+     {
+      "R": 3,
+      "count": 8,
+      "log_over_R": 0.6931471805599453
+     },
+     {
+      "R": 4,
+      "count": 13,
+      "log_over_R": 0.6412373393653842
+     }
+    ],
+    "fit_logC_vs_R": {
+     "slope": 0.48690148356260166,
+     "intercept": 0.6208565661543917,
+     "r2": 0.9997310584079039
+    },
+    "fit_logC_vs_sqrtR": {
+     "slope": 1.4550223300573983,
+     "intercept": -0.3976277011145384,
+     "r2": 0.992509357544941
+    },
+    "local_log_slope_last": 0.485507815781701
+   },
+   "rows": [
+    {
+     "R": 0,
+     "ball": 1,
+     "exact_invariants": 1,
+     "cycle_types": 1
+    },
+    {
+     "R": 1,
+     "ball": 5,
+     "exact_invariants": 3,
+     "cycle_types": 3
+    },
+    {
+     "R": 2,
+     "ball": 17,
+     "exact_invariants": 6,
+     "cycle_types": 5
+    },
+    {
+     "R": 3,
+     "ball": 51,
+     "exact_invariants": 9,
+     "cycle_types": 8
+    },
+    {
+     "R": 4,
+     "ball": 149,
+     "exact_invariants": 16,
+     "cycle_types": 13
+    }
+   ]
+  },
+  {
+   "depth": 3,
+   "model": "W_3 with degrees [5, 6, 7], 210 points",
+   "dims": [
+    5,
+    6,
+    7
+   ],
+   "log_order": 268.48529013463695,
+   "log_k": 52.10413480055859,
+   "exact_summary": {
+    "R_min": 1,
+    "R_max": 6,
+    "count_at_Rmax": 174,
+    "log_count_over_R_at_Rmax": 0.8598425498690881,
+    "rate_sequence": [
+     {
+      "R": 1,
+      "count": 4,
+      "log_over_R": 1.3862943611198906
+     },
+     {
+      "R": 2,
+      "count": 10,
+      "log_over_R": 1.151292546497023
+     },
+     {
+      "R": 3,
+      "count": 17,
+      "log_over_R": 0.9444044480187387
+     },
+     {
+      "R": 4,
+      "count": 37,
+      "log_over_R": 0.9027294781610561
+     },
+     {
+      "R": 5,
+      "count": 75,
+      "log_over_R": 0.863497622707262
+     },
+     {
+      "R": 6,
+      "count": 174,
+      "log_over_R": 0.8598425498690881
+     }
+    ],
+    "fit_logC_vs_R": {
+     "slope": 0.7338919520196571,
+     "intercept": 0.6996371885254029,
+     "r2": 0.9966654529039424
+    },
+    "fit_logC_vs_sqrtR": {
+     "slope": 2.533638766714468,
+     "intercept": -1.3057283730638054,
+     "r2": 0.9810383745583412
+    },
+    "local_log_slope_last": 0.841567185678219
+   },
+   "cycle_summary": {
+    "R_min": 1,
+    "R_max": 6,
+    "count_at_Rmax": 79,
+    "log_count_over_R_at_Rmax": 0.7282413087445035,
+    "rate_sequence": [
+     {
+      "R": 1,
+      "count": 3,
+      "log_over_R": 1.0986122886681098
+     },
+     {
+      "R": 2,
+      "count": 5,
+      "log_over_R": 0.8047189562170501
+     },
+     {
+      "R": 3,
+      "count": 9,
+      "log_over_R": 0.7324081924454066
+     },
+     {
+      "R": 4,
+      "count": 18,
+      "log_over_R": 0.7225929394740411
+     },
+     {
+      "R": 5,
+      "count": 36,
+      "log_over_R": 0.716703787691222
+     },
+     {
+      "R": 6,
+      "count": 79,
+      "log_over_R": 0.7282413087445035
+     }
+    ],
+    "fit_logC_vs_R": {
+     "slope": 0.6562733736463009,
+     "intercept": 0.32781208011423457,
+     "r2": 0.9948078428910482
+    },
+    "fit_logC_vs_sqrtR": {
+     "slope": 2.2459647894056634,
+     "intercept": -1.4298796154156568,
+     "r2": 0.9622478933616778
+    },
+    "local_log_slope_last": 0.7859289140109116
+   },
+   "rows": [
+    {
+     "R": 0,
+     "ball": 1,
+     "exact_invariants": 1,
+     "cycle_types": 1
+    },
+    {
+     "R": 1,
+     "ball": 5,
+     "exact_invariants": 4,
+     "cycle_types": 3
+    },
+    {
+     "R": 2,
+     "ball": 17,
+     "exact_invariants": 10,
+     "cycle_types": 5
+    },
+    {
+     "R": 3,
+     "ball": 53,
+     "exact_invariants": 17,
+     "cycle_types": 9
+    },
+    {
+     "R": 4,
+     "ball": 161,
+     "exact_invariants": 37,
+     "cycle_types": 18
+    },
+    {
+     "R": 5,
+     "ball": 485,
+     "exact_invariants": 75,
+     "cycle_types": 36
+    },
+    {
+     "R": 6,
+     "ball": 1457,
+     "exact_invariants": 174,
+     "cycle_types": 79
+    }
+   ]
+  },
+  {
+   "depth": 4,
+   "model": "W_4 with degrees [5, 6, 7, 8], 1680 points",
+   "dims": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "log_order": 2349.890991793551,
+   "log_k": 406.48884354243205,
+   "exact_summary": {
+    "R_min": 1,
+    "R_max": 8,
+    "count_at_Rmax": 1107,
+    "log_count_over_R_at_Rmax": 0.8761761165885796,
+    "rate_sequence": [
+     {
+      "R": 1,
+      "count": 4,
+      "log_over_R": 1.3862943611198906
+     },
+     {
+      "R": 2,
+      "count": 10,
+      "log_over_R": 1.151292546497023
+     },
+     {
+      "R": 3,
+      "count": 17,
+      "log_over_R": 0.9444044480187387
+     },
+     {
+      "R": 4,
+      "count": 37,
+      "log_over_R": 0.9027294781610561
+     },
+     {
+      "R": 5,
+      "count": 79,
+      "log_over_R": 0.8738895704934043
+     },
+     {
+      "R": 6,
+      "count": 187,
+      "log_over_R": 0.8718514361424311
+     },
+     {
+      "R": 7,
+      "count": 443,
+      "log_over_R": 0.8705099671493051
+     },
+     {
+      "R": 8,
+      "count": 1107,
+      "log_over_R": 0.8761761165885796
+     }
+    ],
+    "fit_logC_vs_R": {
+     "slope": 0.7889159660070784,
+     "intercept": 0.5544463883293673,
+     "r2": 0.9965932410517008
+    },
+    "fit_logC_vs_sqrtR": {
+     "slope": 3.02943852777556,
+     "intercept": -2.0701850430764255,
+     "r2": 0.9671984123111708
+    },
+    "local_log_slope_last": 0.9158391626635014
+   },
+   "cycle_summary": {
+    "R_min": 1,
+    "R_max": 8,
+    "count_at_Rmax": 535,
+    "log_count_over_R_at_Rmax": 0.7852833433620008,
+    "rate_sequence": [
+     {
+      "R": 1,
+      "count": 3,
+      "log_over_R": 1.0986122886681098
+     },
+     {
+      "R": 2,
+      "count": 5,
+      "log_over_R": 0.8047189562170501
+     },
+     {
+      "R": 3,
+      "count": 9,
+      "log_over_R": 0.7324081924454066
+     },
+     {
+      "R": 4,
+      "count": 19,
+      "log_over_R": 0.7361097447916101
+     },
+     {
+      "R": 5,
+      "count": 40,
+      "log_over_R": 0.7377758908227873
+     },
+     {
+      "R": 6,
+      "count": 94,
+      "log_over_R": 0.7572157970450006
+     },
+     {
+      "R": 7,
+      "count": 217,
+      "log_over_R": 0.7685567647914943
+     },
+     {
+      "R": 8,
+      "count": 535,
+      "log_over_R": 0.7852833433620008
+     }
+    ],
+    "fit_logC_vs_R": {
+     "slope": 0.7490539226532847,
+     "intercept": 0.09726385986337815,
+     "r2": 0.9927415910700148
+    },
+    "fit_logC_vs_sqrtR": {
+     "slope": 2.8579134296612776,
+     "intercept": -2.357135724124509,
+     "r2": 0.9511368976989082
+    },
+    "local_log_slope_last": 0.9023693933555466
+   },
+   "rows": [
+    {
+     "R": 0,
+     "ball": 1,
+     "exact_invariants": 1,
+     "cycle_types": 1
+    },
+    {
+     "R": 1,
+     "ball": 5,
+     "exact_invariants": 4,
+     "cycle_types": 3
+    },
+    {
+     "R": 2,
+     "ball": 17,
+     "exact_invariants": 10,
+     "cycle_types": 5
+    },
+    {
+     "R": 3,
+     "ball": 53,
+     "exact_invariants": 17,
+     "cycle_types": 9
+    },
+    {
+     "R": 4,
+     "ball": 161,
+     "exact_invariants": 37,
+     "cycle_types": 19
+    },
+    {
+     "R": 5,
+     "ball": 485,
+     "exact_invariants": 79,
+     "cycle_types": 40
+    },
+    {
+     "R": 6,
+     "ball": 1457,
+     "exact_invariants": 187,
+     "cycle_types": 94
+    },
+    {
+     "R": 7,
+     "ball": 4373,
+     "exact_invariants": 443,
+     "cycle_types": 217
+    },
+    {
+     "R": 8,
+     "ball": 13121,
+     "exact_invariants": 1107,
+     "cycle_types": 535
+    }
+   ]
+  },
+  {
+   "depth": 5,
+   "model": "W_5 with degrees [5, 6, 7, 8, 9], 15120 points",
+   "dims": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "log_order": 22692.47389498971,
+   "log_k": null,
+   "exact_summary": {
+    "R_min": 1,
+    "R_max": 8,
+    "count_at_Rmax": 1171,
+    "log_count_over_R_at_Rmax": 0.8832016704497146,
+    "rate_sequence": [
+     {
+      "R": 1,
+      "count": 4,
+      "log_over_R": 1.3862943611198906
+     },
+     {
+      "R": 2,
+      "count": 10,
+      "log_over_R": 1.151292546497023
+     },
+     {
+      "R": 3,
+      "count": 19,
+      "log_over_R": 0.9814796597221468
+     },
+     {
+      "R": 4,
+      "count": 39,
+      "log_over_R": 0.9158904115324116
+     },
+     {
+      "R": 5,
+      "count": 85,
+      "log_over_R": 0.8885302512980633
+     },
+     {
+      "R": 6,
+      "count": 203,
+      "log_over_R": 0.8855343298402979
+     },
+     {
+      "R": 7,
+      "count": 477,
+      "log_over_R": 0.8810737844126202
+     },
+     {
+      "R": 8,
+      "count": 1171,
+      "log_over_R": 0.8832016704497146
+     }
+    ],
+    "fit_logC_vs_R": {
+     "slope": 0.7972057216286068,
+     "intercept": 0.5733076488497928,
+     "r2": 0.9978540804359445
+    },
+    "fit_logC_vs_sqrtR": {
+     "slope": 3.0661589361551007,
+     "intercept": -2.0888652570532518,
+     "r2": 0.9715169654974322
+    },
+    "local_log_slope_last": 0.8980968727093757
+   },
+   "cycle_summary": {
+    "R_min": 1,
+    "R_max": 8,
+    "count_at_Rmax": 588,
+    "log_count_over_R_at_Rmax": 0.7970908684873284,
+    "rate_sequence": [
+     {
+      "R": 1,
+      "count": 3,
+      "log_over_R": 1.0986122886681098
+     },
+     {
+      "R": 2,
+      "count": 5,
+      "log_over_R": 0.8047189562170501
+     },
+     {
+      "R": 3,
+      "count": 10,
+      "log_over_R": 0.7675283643313486
+     },
+     {
+      "R": 4,
+      "count": 20,
+      "log_over_R": 0.7489330683884977
+     },
+     {
+      "R": 5,
+      "count": 43,
+      "log_over_R": 0.7522400231387125
+     },
+     {
+      "R": 6,
+      "count": 100,
+      "log_over_R": 0.7675283643313486
+     },
+     {
+      "R": 7,
+      "count": 237,
+      "log_over_R": 0.7811514487335902
+     },
+     {
+      "R": 8,
+      "count": 588,
+      "log_over_R": 0.7970908684873284
+     }
+    ],
+    "fit_logC_vs_R": {
+     "slope": 0.7608706771338153,
+     "intercept": 0.1032725726935384,
+     "r2": 0.994003184967703
+    },
+    "fit_logC_vs_sqrtR": {
+     "slope": 2.906290330930944,
+     "intercept": -2.396555838325855,
+     "r2": 0.9545065540971928
+    },
+    "local_log_slope_last": 0.9086668067634953
+   },
+   "rows": [
+    {
+     "R": 0,
+     "ball": 1,
+     "exact_invariants": 1,
+     "cycle_types": 1
+    },
+    {
+     "R": 1,
+     "ball": 5,
+     "exact_invariants": 4,
+     "cycle_types": 3
+    },
+    {
+     "R": 2,
+     "ball": 17,
+     "exact_invariants": 10,
+     "cycle_types": 5
+    },
+    {
+     "R": 3,
+     "ball": 53,
+     "exact_invariants": 19,
+     "cycle_types": 10
+    },
+    {
+     "R": 4,
+     "ball": 161,
+     "exact_invariants": 39,
+     "cycle_types": 20
+    },
+    {
+     "R": 5,
+     "ball": 485,
+     "exact_invariants": 85,
+     "cycle_types": 43
+    },
+    {
+     "R": 6,
+     "ball": 1457,
+     "exact_invariants": 203,
+     "cycle_types": 100
+    },
+    {
+     "R": 7,
+     "ball": 4373,
+     "exact_invariants": 477,
+     "cycle_types": 237
+    },
+    {
+     "R": 8,
+     "ball": 13121,
+     "exact_invariants": 1171,
+     "cycle_types": 588
+    }
+   ]
+  },
+  {
+   "depth": 6,
+   "model": "W_6 with degrees [5, 6, 7, 8, 9, 10], 151200 points",
+   "dims": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "log_order": 240590.80662982512,
+   "log_k": null,
+   "exact_summary": {
+    "R_min": 1,
+    "R_max": 6,
+    "count_at_Rmax": 203,
+    "log_count_over_R_at_Rmax": 0.8855343298402979,
+    "rate_sequence": [
+     {
+      "R": 1,
+      "count": 4,
+      "log_over_R": 1.3862943611198906
+     },
+     {
+      "R": 2,
+      "count": 10,
+      "log_over_R": 1.151292546497023
+     },
+     {
+      "R": 3,
+      "count": 19,
+      "log_over_R": 0.9814796597221468
+     },
+     {
+      "R": 4,
+      "count": 39,
+      "log_over_R": 0.9158904115324116
+     },
+     {
+      "R": 5,
+      "count": 85,
+      "log_over_R": 0.8885302512980633
+     },
+     {
+      "R": 6,
+      "count": 203,
+      "log_over_R": 0.8855343298402979
+     }
+    ],
+    "fit_logC_vs_R": {
+     "slope": 0.7649679784874714,
+     "intercept": 0.6647349611175377,
+     "r2": 0.9977463783971254
+    },
+    "fit_logC_vs_sqrtR": {
+     "slope": 2.6411060864744664,
+     "intercept": -1.4258756558599224,
+     "r2": 0.9822381330940401
+    },
+    "local_log_slope_last": 0.8705547225514705
+   },
+   "cycle_summary": {
+    "R_min": 1,
+    "R_max": 6,
+    "count_at_Rmax": 100,
+    "log_count_over_R_at_Rmax": 0.7675283643313486,
+    "rate_sequence": [
+     {
+      "R": 1,
+      "count": 3,
+      "log_over_R": 1.0986122886681098
+     },
+     {
+      "R": 2,
+      "count": 5,
+      "log_over_R": 0.8047189562170501
+     },
+     {
+      "R": 3,
+      "count": 10,
+      "log_over_R": 0.7675283643313486
+     },
+     {
+      "R": 4,
+      "count": 20,
+      "log_over_R": 0.7489330683884977
+     },
+     {
+      "R": 5,
+      "count": 43,
+      "log_over_R": 0.7522400231387125
+     },
+     {
+      "R": 6,
+      "count": 100,
+      "log_over_R": 0.7675283643313486
+     }
+    ],
+    "fit_logC_vs_R": {
+     "slope": 0.7051778079125212,
+     "intercept": 0.2606673171948257,
+     "r2": 0.994550286267726
+    },
+    "fit_logC_vs_sqrtR": {
+     "slope": 2.4128421263584263,
+     "intercept": -1.627123129197103,
+     "r2": 0.9616094830169531
+    },
+    "local_log_slope_last": 0.8439700702945294
+   },
+   "rows": [
+    {
+     "R": 0,
+     "ball": 1,
+     "exact_invariants": 1,
+     "cycle_types": 1
+    },
+    {
+     "R": 1,
+     "ball": 5,
+     "exact_invariants": 4,
+     "cycle_types": 3
+    },
+    {
+     "R": 2,
+     "ball": 17,
+     "exact_invariants": 10,
+     "cycle_types": 5
+    },
+    {
+     "R": 3,
+     "ball": 53,
+     "exact_invariants": 19,
+     "cycle_types": 10
+    },
+    {
+     "R": 4,
+     "ball": 161,
+     "exact_invariants": 39,
+     "cycle_types": 20
+    },
+    {
+     "R": 5,
+     "ball": 485,
+     "exact_invariants": 85,
+     "cycle_types": 43
+    },
+    {
+     "R": 6,
+     "ball": 1457,
+     "exact_invariants": 203,
+     "cycle_types": 100
+    }
+   ]
+  }
+ ],
+ "level_layer_invariants": {
+  "grig012": [
+   {
+    "n": 1,
+    "order_log2": 1.0,
+    "order_bits_recorded": 1,
+    "abelian_order_log2": 1.0,
+    "derived_subgroup_log2": 0.0,
+    "kernel_of_previous_level_log2": null,
+    "classes": 2,
+    "class_log": 0.6931471805599453,
+    "derived2_size": 1
+   },
+   {
+    "n": 2,
+    "order_log2": 3.0,
+    "order_bits_recorded": 3,
+    "abelian_order_log2": 2.0,
+    "derived_subgroup_log2": 1.0,
+    "kernel_of_previous_level_log2": 2.0,
+    "classes": 5,
+    "class_log": 1.6094379124341003,
+    "derived2_size": 1
+   },
+   {
+    "n": 3,
+    "order_log2": 7.0,
+    "order_bits_recorded": 7,
+    "abelian_order_log2": 3.0,
+    "derived_subgroup_log2": 4.0,
+    "kernel_of_previous_level_log2": 4.0,
+    "classes": 20,
+    "class_log": 2.995732273553991,
+    "derived2_size": 2
+   },
+   {
+    "n": 4,
+    "order_log2": 12.0,
+    "order_bits_recorded": 12,
+    "abelian_order_log2": 3.0,
+    "derived_subgroup_log2": 9.0,
+    "kernel_of_previous_level_log2": 5.0,
+    "classes": 61,
+    "class_log": 4.110873864173311,
+    "derived2_size": 32
+   },
+   {
+    "n": 5,
+    "order_log2": 22.0,
+    "order_bits_recorded": 22,
+    "abelian_order_log2": 3.0,
+    "derived_subgroup_log2": 19.0,
+    "kernel_of_previous_level_log2": 10.0,
+    "classes": 619,
+    "class_log": 6.428105272684596,
+    "derived2_size": 32768
+   },
+   {
+    "n": 6,
+    "order_log2": 42.0,
+    "order_bits_recorded": 42,
+    "abelian_order_log2": null,
+    "derived_subgroup_log2": null,
+    "kernel_of_previous_level_log2": 20.0,
+    "classes": null,
+    "class_log": null,
+    "derived2_size": null
+   }
+  ],
+  "basilica": [
+   {
+    "n": 1,
+    "order_log2": 1.0,
+    "order_bits_recorded": 1,
+    "abelian_order_log2": 1.0,
+    "derived_subgroup_log2": 0.0,
+    "kernel_of_previous_level_log2": null,
+    "classes": 2,
+    "class_log": 0.6931471805599453,
+    "derived2_size": 1
+   },
+   {
+    "n": 2,
+    "order_log2": 3.0,
+    "order_bits_recorded": 3,
+    "abelian_order_log2": 2.0,
+    "derived_subgroup_log2": 1.0,
+    "kernel_of_previous_level_log2": 2.0,
+    "classes": 5,
+    "class_log": 1.6094379124341003,
+    "derived2_size": 1
+   },
+   {
+    "n": 3,
+    "order_log2": 6.0,
+    "order_bits_recorded": 6,
+    "abelian_order_log2": 3.0,
+    "derived_subgroup_log2": 3.0,
+    "kernel_of_previous_level_log2": 3.0,
+    "classes": 13,
+    "class_log": 2.5649493574615367,
+    "derived2_size": 1
+   },
+   {
+    "n": 4,
+    "order_log2": 12.0,
+    "order_bits_recorded": 12,
+    "abelian_order_log2": 4.0,
+    "derived_subgroup_log2": 8.0,
+    "kernel_of_previous_level_log2": 6.0,
+    "classes": 64,
+    "class_log": 4.1588830833596715,
+    "derived2_size": 16
+   },
+   {
+    "n": 5,
+    "order_log2": 23.0,
+    "order_bits_recorded": 23,
+    "abelian_order_log2": null,
+    "derived_subgroup_log2": null,
+    "kernel_of_previous_level_log2": 11.0,
+    "classes": null,
+    "class_log": null,
+    "derived2_size": null
+   },
+   {
+    "n": 6,
+    "order_log2": 45.0,
+    "order_bits_recorded": 45,
+    "abelian_order_log2": null,
+    "derived_subgroup_log2": null,
+    "kernel_of_previous_level_log2": 22.0,
+    "classes": null,
+    "class_log": null,
+    "derived2_size": null
+   }
+  ],
+  "gs3": [
+   {
+    "n": 1,
+    "order_log2": 1.584962500721156,
+    "order_bits_recorded": 1,
+    "abelian_order_log2": 1.584962500721156,
+    "derived_subgroup_log2": 0.0,
+    "kernel_of_previous_level_log2": null,
+    "classes": 3,
+    "class_log": 1.0986122886681098,
+    "derived2_size": 1
+   },
+   {
+    "n": 2,
+    "order_log2": 4.754887502163468,
+    "order_bits_recorded": 4,
+    "abelian_order_log2": 3.169925001442312,
+    "derived_subgroup_log2": 1.584962500721156,
+    "kernel_of_previous_level_log2": 3.169925001442312,
+    "classes": 11,
+    "class_log": 2.3978952727983707,
+    "derived2_size": 1
+   },
+   {
+    "n": 3,
+    "order_log2": 11.094737505048093,
+    "order_bits_recorded": 11,
+    "abelian_order_log2": 3.169925001442312,
+    "derived_subgroup_log2": 7.92481250360578,
+    "kernel_of_previous_level_log2": 6.339850002884624,
+    "classes": 59,
+    "class_log": 4.07753744390572,
+    "derived2_size": 3
+   },
+   {
+    "n": 4,
+    "order_log2": 30.114287513701967,
+    "order_bits_recorded": 30,
+    "abelian_order_log2": null,
+    "derived_subgroup_log2": null,
+    "kernel_of_previous_level_log2": 19.019550008653873,
+    "classes": null,
+    "class_log": null,
+    "derived2_size": null
+   },
+   {
+    "n": 5,
+    "order_log2": 87.1729375396636,
+    "order_bits_recorded": 87,
+    "abelian_order_log2": null,
+    "derived_subgroup_log2": null,
+    "kernel_of_previous_level_log2": 57.058650025961626,
+    "classes": null,
+    "class_log": null,
+    "derived2_size": null
+   },
+   {
+    "n": 6,
+    "order_log2": 258.3488876175485,
+    "order_bits_recorded": 258,
+    "abelian_order_log2": null,
+    "derived_subgroup_log2": null,
+    "kernel_of_previous_level_log2": 171.1759500778849,
+    "classes": null,
+    "class_log": null,
+    "derived2_size": null
+   }
+  ],
+  "hanoi3": [
+   {
+    "n": 1,
+    "order_log2": 2.584962500721156,
+    "order_bits_recorded": 2,
+    "abelian_order_log2": 1.0,
+    "derived_subgroup_log2": 1.584962500721156,
+    "kernel_of_previous_level_log2": null,
+    "classes": 3,
+    "class_log": 1.0986122886681098,
+    "derived2_size": 1
+   },
+   {
+    "n": 2,
+    "order_log2": 9.339850002884624,
+    "order_bits_recorded": 9,
+    "abelian_order_log2": 1.0,
+    "derived_subgroup_log2": 8.339850002884624,
+    "kernel_of_previous_level_log2": 6.754887502163468,
+    "classes": 14,
+    "class_log": 2.6390573296152584,
+    "derived2_size": 108
+   },
+   {
+    "n": 3,
+    "order_log2": 29.60451250937503,
+    "order_bits_recorded": 29,
+    "abelian_order_log2": null,
+    "derived_subgroup_log2": null,
+    "kernel_of_previous_level_log2": 20.264662506490406,
+    "classes": null,
+    "class_log": null,
+    "derived2_size": null
+   },
+   {
+    "n": 4,
+    "order_log2": 90.39850002884624,
+    "order_bits_recorded": 90,
+    "abelian_order_log2": null,
+    "derived_subgroup_log2": null,
+    "kernel_of_previous_level_log2": 60.793987519471216,
+    "classes": null,
+    "class_log": null,
+    "derived2_size": null
+   }
+  ],
+  "a2t_ef03468c01": [
+   {
+    "n": 1,
+    "order_log2": 1.584962500721156,
+    "order_bits_recorded": 1,
+    "abelian_order_log2": 1.584962500721156,
+    "derived_subgroup_log2": 0.0,
+    "kernel_of_previous_level_log2": null,
+    "classes": 3,
+    "class_log": 1.0986122886681098,
+    "derived2_size": 1
+   },
+   {
+    "n": 2,
+    "order_log2": 4.754887502163468,
+    "order_bits_recorded": 4,
+    "abelian_order_log2": 3.169925001442312,
+    "derived_subgroup_log2": 1.584962500721156,
+    "kernel_of_previous_level_log2": 3.169925001442312,
+    "classes": 11,
+    "class_log": 2.3978952727983707,
+    "derived2_size": 1
+   },
+   {
+    "n": 3,
+    "order_log2": 7.924812503605781,
+    "order_bits_recorded": 7,
+    "abelian_order_log2": 4.754887502163468,
+    "derived_subgroup_log2": 3.169925001442313,
+    "kernel_of_previous_level_log2": 3.169925001442313,
+    "classes": 35,
+    "class_log": 3.5553480614894135,
+    "derived2_size": 1
+   },
+   {
+    "n": 4,
+    "order_log2": 11.094737505048093,
+    "order_bits_recorded": 11,
+    "abelian_order_log2": 6.339850002884624,
+    "derived_subgroup_log2": 4.754887502163468,
+    "kernel_of_previous_level_log2": 3.1699250014423113,
+    "classes": 107,
+    "class_log": 4.672828834461906,
+    "derived2_size": 1
+   }
+  ],
+  "a2t_79bbe62a34": [
+   {
+    "n": 1,
+    "order_log2": 2.584962500721156,
+    "order_bits_recorded": 2,
+    "abelian_order_log2": 1.0,
+    "derived_subgroup_log2": 1.584962500721156,
+    "kernel_of_previous_level_log2": null,
+    "classes": 3,
+    "class_log": 1.0986122886681098,
+    "derived2_size": 1
+   },
+   {
+    "n": 2,
+    "order_log2": 5.754887502163468,
+    "order_bits_recorded": 5,
+    "abelian_order_log2": 2.584962500721156,
+    "derived_subgroup_log2": 3.169925001442312,
+    "kernel_of_previous_level_log2": 3.169925001442312,
+    "classes": 10,
+    "class_log": 2.302585092994046,
+    "derived2_size": 1
+   },
+   {
+    "n": 3,
+    "order_log2": 8.92481250360578,
+    "order_bits_recorded": 8,
+    "abelian_order_log2": 4.169925001442312,
+    "derived_subgroup_log2": 4.754887502163468,
+    "kernel_of_previous_level_log2": 3.169925001442312,
+    "classes": 31,
+    "class_log": 3.4339872044851463,
+    "derived2_size": 1
+   },
+   {
+    "n": 4,
+    "order_log2": 12.094737505048093,
+    "order_bits_recorded": 12,
+    "abelian_order_log2": 5.754887502163468,
+    "derived_subgroup_log2": 6.339850002884624,
+    "kernel_of_previous_level_log2": 3.169925001442312,
+    "classes": 94,
+    "class_log": 4.543294782270004,
+    "derived2_size": 1
+   }
+  ]
+ },
+ "lamplighter_quotients": [
+  {
+   "n": 6,
+   "degree": 64,
+   "N_size": 32,
+   "N_rank": 5,
+   "N_elementary_abelian_verified": true,
+   "o_N_action_image": 8,
+   "ball_rows": [
+    {
+     "R": 1,
+     "ball": 5,
+     "ball_in_N": 1,
+     "bound_ballN_over_oN": 1,
+     "analytic_lamp_lb": 1
+    },
+    {
+     "R": 2,
+     "ball": 15,
+     "ball_in_N": 1,
+     "bound_ballN_over_oN": 1,
+     "analytic_lamp_lb": 1
+    },
+    {
+     "R": 3,
+     "ball": 39,
+     "ball_in_N": 1,
+     "bound_ballN_over_oN": 1,
+     "analytic_lamp_lb": 1
+    },
+    {
+     "R": 4,
+     "ball": 88,
+     "ball_in_N": 4,
+     "bound_ballN_over_oN": 1,
+     "analytic_lamp_lb": 2
+    },
+    {
+     "R": 5,
+     "ball": 180,
+     "ball_in_N": 4,
+     "bound_ballN_over_oN": 1,
+     "analytic_lamp_lb": 2
+    },
+    {
+     "R": 6,
+     "ball": 328,
+     "ball_in_N": 10,
+     "bound_ballN_over_oN": 2,
+     "analytic_lamp_lb": 2
+    },
+    {
+     "R": 7,
+     "ball": 464,
+     "ball_in_N": 10,
+     "bound_ballN_over_oN": 2,
+     "analytic_lamp_lb": 2
+    },
+    {
+     "R": 8,
+     "ball": 512,
+     "ball_in_N": 32,
+     "bound_ballN_over_oN": 4,
+     "analytic_lamp_lb": 2
+    },
+    {
+     "R": 9,
+     "ball": 512,
+     "ball_in_N": 32,
+     "bound_ballN_over_oN": 4,
+     "analytic_lamp_lb": 2
+    }
+   ],
+   "group_order": 512,
+   "global_classes": 32,
+   "exact_rows": [
+    {
+     "R": 1,
+     "ball": 5,
+     "exact_classes_met": 5,
+     "classes_in_N_met": 1
+    },
+    {
+     "R": 2,
+     "ball": 15,
+     "exact_classes_met": 12,
+     "classes_in_N_met": 1
+    },
+    {
+     "R": 3,
+     "ball": 39,
+     "exact_classes_met": 16,
+     "classes_in_N_met": 1
+    },
+    {
+     "R": 4,
+     "ball": 88,
+     "exact_classes_met": 23,
+     "classes_in_N_met": 2
+    },
+    {
+     "R": 5,
+     "ball": 180,
+     "exact_classes_met": 23,
+     "classes_in_N_met": 2
+    },
+    {
+     "R": 6,
+     "ball": 328,
+     "exact_classes_met": 25,
+     "classes_in_N_met": 3
+    },
+    {
+     "R": 7,
+     "ball": 464,
+     "exact_classes_met": 25,
+     "classes_in_N_met": 3
+    },
+    {
+     "R": 8,
+     "ball": 512,
+     "exact_classes_met": 32,
+     "classes_in_N_met": 8
+    },
+    {
+     "R": 9,
+     "ball": 512,
+     "exact_classes_met": 32,
+     "classes_in_N_met": 8
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "degree": 256,
+   "N_size": 128,
+   "N_rank": 7,
+   "N_elementary_abelian_verified": true,
+   "o_N_action_image": 8,
+   "ball_rows": [
+    {
+     "R": 1,
+     "ball": 5,
+     "ball_in_N": 1,
+     "bound_ballN_over_oN": 1,
+     "analytic_lamp_lb": 1
+    },
+    {
+     "R": 2,
+     "ball": 15,
+     "ball_in_N": 1,
+     "bound_ballN_over_oN": 1,
+     "analytic_lamp_lb": 1
+    },
+    {
+     "R": 3,
+     "ball": 39,
+     "ball_in_N": 1,
+     "bound_ballN_over_oN": 1,
+     "analytic_lamp_lb": 1
+    },
+    {
+     "R": 4,
+     "ball": 91,
+     "ball_in_N": 4,
+     "bound_ballN_over_oN": 1,
+     "analytic_lamp_lb": 2
+    },
+    {
+     "R": 5,
+     "ball": 201,
+     "ball_in_N": 4,
+     "bound_ballN_over_oN": 1,
+     "analytic_lamp_lb": 2
+    },
+    {
+     "R": 6,
+     "ball": 421,
+     "ball_in_N": 10,
+     "bound_ballN_over_oN": 2,
+     "analytic_lamp_lb": 2
+    },
+    {
+     "R": 7,
+     "ball": 851,
+     "ball_in_N": 10,
+     "bound_ballN_over_oN": 2,
+     "analytic_lamp_lb": 2
+    },
+    {
+     "R": 8,
+     "ball": 1440,
+     "ball_in_N": 128,
+     "bound_ballN_over_oN": 16,
+     "analytic_lamp_lb": 2
+    },
+    {
+     "R": 9,
+     "ball": 1870,
+     "ball_in_N": 128,
+     "bound_ballN_over_oN": 16,
+     "analytic_lamp_lb": 2
+    },
+    {
+     "R": 10,
+     "ball": 2021,
+     "ball_in_N": 128,
+     "bound_ballN_over_oN": 16,
+     "analytic_lamp_lb": 4
+    }
+   ],
+   "group_order": 2048,
+   "global_classes": 56,
+   "exact_rows": [
+    {
+     "R": 1,
+     "ball": 5,
+     "exact_classes_met": 5,
+     "classes_in_N_met": 1
+    },
+    {
+     "R": 2,
+     "ball": 15,
+     "exact_classes_met": 12,
+     "classes_in_N_met": 1
+    },
+    {
+     "R": 3,
+     "ball": 39,
+     "exact_classes_met": 16,
+     "classes_in_N_met": 1
+    },
+    {
+     "R": 4,
+     "ball": 91,
+     "exact_classes_met": 23,
+     "classes_in_N_met": 2
+    },
+    {
+     "R": 5,
+     "ball": 201,
+     "exact_classes_met": 23,
+     "classes_in_N_met": 2
+    },
+    {
+     "R": 6,
+     "ball": 421,
+     "exact_classes_met": 25,
+     "classes_in_N_met": 3
+    },
+    {
+     "R": 7,
+     "ball": 851,
+     "exact_classes_met": 25,
+     "classes_in_N_met": 3
+    },
+    {
+     "R": 8,
+     "ball": 1440,
+     "exact_classes_met": 56,
+     "classes_in_N_met": 20
+    },
+    {
+     "R": 9,
+     "ball": 1870,
+     "exact_classes_met": 56,
+     "classes_in_N_met": 20
+    },
+    {
+     "R": 10,
+     "ball": 2021,
+     "exact_classes_met": 56,
+     "classes_in_N_met": 20
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "degree": 1024,
+   "N_size": 512,
+   "N_rank": 9,
+   "N_elementary_abelian_verified": true,
+   "o_N_action_image": 16,
+   "ball_rows": [
+    {
+     "R": 1,
+     "ball": 5,
+     "ball_in_N": 1,
+     "bound_ballN_over_oN": 1,
+     "analytic_lamp_lb": 1
+    },
+    {
+     "R": 2,
+     "ball": 15,
+     "ball_in_N": 1,
+     "bound_ballN_over_oN": 1,
+     "analytic_lamp_lb": 1
+    },
+    {
+     "R": 3,
+     "ball": 39,
+     "ball_in_N": 1,
+     "bound_ballN_over_oN": 1,
+     "analytic_lamp_lb": 1
+    },
+    {
+     "R": 4,
+     "ball": 92,
+     "ball_in_N": 4,
+     "bound_ballN_over_oN": 1,
+     "analytic_lamp_lb": 2
+    },
+    {
+     "R": 5,
+     "ball": 208,
+     "ball_in_N": 4,
+     "bound_ballN_over_oN": 1,
+     "analytic_lamp_lb": 2
+    },
+    {
+     "R": 6,
+     "ball": 452,
+     "ball_in_N": 10,
+     "bound_ballN_over_oN": 1,
+     "analytic_lamp_lb": 2
+    },
+    {
+     "R": 7,
+     "ball": 964,
+     "ball_in_N": 10,
+     "bound_ballN_over_oN": 1,
+     "analytic_lamp_lb": 2
+    },
+    {
+     "R": 8,
+     "ball": 1952,
+     "ball_in_N": 24,
+     "bound_ballN_over_oN": 2,
+     "analytic_lamp_lb": 2
+    },
+    {
+     "R": 9,
+     "ball": 3728,
+     "ball_in_N": 24,
+     "bound_ballN_over_oN": 2,
+     "analytic_lamp_lb": 2
+    },
+    {
+     "R": 10,
+     "ball": 6576,
+     "ball_in_N": 56,
+     "bound_ballN_over_oN": 4,
+     "analytic_lamp_lb": 4
+    }
+   ]
+  }
+ ]
+}

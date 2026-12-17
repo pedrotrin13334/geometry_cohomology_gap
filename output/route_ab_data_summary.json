@@ -1,0 +1,317 @@
+{
+ "diagonal": {
+  "2": {
+   "R": 4,
+   "ball": 149,
+   "exact_invariants": 16,
+   "cycle_types": 13,
+   "log_exact": 2.772588722239781,
+   "rate_exact": 0.6931471805599453,
+   "rate_types": 0.6412373393653842
+  },
+  "3": {
+   "R": 6,
+   "ball": 1457,
+   "exact_invariants": 174,
+   "cycle_types": 79,
+   "log_exact": 5.159055299214529,
+   "rate_exact": 0.8598425498690881,
+   "rate_types": 0.7282413087445035
+  },
+  "4": {
+   "R": 8,
+   "ball": 13121,
+   "exact_invariants": 1107,
+   "cycle_types": 535,
+   "log_exact": 7.009408932708637,
+   "rate_exact": 0.8761761165885796,
+   "rate_types": 0.7852833433620008
+  }
+ },
+ "radius_growth": {
+  "2": {
+   "0->2": {
+    "ball_ratio": 17.0,
+    "exact_ratio": 6.0,
+    "cycle_ratio": 5.0
+   },
+   "1->3": {
+    "ball_ratio": 10.2,
+    "exact_ratio": 3.0,
+    "cycle_ratio": 2.6666666666666665
+   },
+   "2->4": {
+    "ball_ratio": 8.764705882352942,
+    "exact_ratio": 2.6666666666666665,
+    "cycle_ratio": 2.6
+   }
+  },
+  "3": {
+   "0->2": {
+    "ball_ratio": 17.0,
+    "exact_ratio": 10.0,
+    "cycle_ratio": 5.0
+   },
+   "1->3": {
+    "ball_ratio": 10.6,
+    "exact_ratio": 4.25,
+    "cycle_ratio": 3.0
+   },
+   "2->4": {
+    "ball_ratio": 9.470588235294118,
+    "exact_ratio": 3.7,
+    "cycle_ratio": 3.6
+   },
+   "3->5": {
+    "ball_ratio": 9.150943396226415,
+    "exact_ratio": 4.411764705882353,
+    "cycle_ratio": 4.0
+   },
+   "4->6": {
+    "ball_ratio": 9.049689440993788,
+    "exact_ratio": 4.702702702702703,
+    "cycle_ratio": 4.388888888888889
+   }
+  },
+  "4": {
+   "0->2": {
+    "ball_ratio": 17.0,
+    "exact_ratio": 10.0,
+    "cycle_ratio": 5.0
+   },
+   "1->3": {
+    "ball_ratio": 10.6,
+    "exact_ratio": 4.25,
+    "cycle_ratio": 3.0
+   },
+   "2->4": {
+    "ball_ratio": 9.470588235294118,
+    "exact_ratio": 3.7,
+    "cycle_ratio": 3.8
+   },
+   "3->5": {
+    "ball_ratio": 9.150943396226415,
+    "exact_ratio": 4.647058823529412,
+    "cycle_ratio": 4.444444444444445
+   },
+   "4->6": {
+    "ball_ratio": 9.049689440993788,
+    "exact_ratio": 5.054054054054054,
+    "cycle_ratio": 4.947368421052632
+   },
+   "5->7": {
+    "ball_ratio": 9.016494845360825,
+    "exact_ratio": 5.6075949367088604,
+    "cycle_ratio": 5.425
+   },
+   "6->8": {
+    "ball_ratio": 9.005490734385724,
+    "exact_ratio": 5.919786096256685,
+    "cycle_ratio": 5.691489361702128
+   }
+  },
+  "5": {
+   "0->2": {
+    "ball_ratio": 17.0,
+    "exact_ratio": 10.0,
+    "cycle_ratio": 5.0
+   },
+   "1->3": {
+    "ball_ratio": 10.6,
+    "exact_ratio": 4.75,
+    "cycle_ratio": 3.3333333333333335
+   },
+   "2->4": {
+    "ball_ratio": 9.470588235294118,
+    "exact_ratio": 3.9,
+    "cycle_ratio": 4.0
+   },
+   "3->5": {
+    "ball_ratio": 9.150943396226415,
+    "exact_ratio": 4.473684210526316,
+    "cycle_ratio": 4.3
+   },
+   "4->6": {
+    "ball_ratio": 9.049689440993788,
+    "exact_ratio": 5.205128205128205,
+    "cycle_ratio": 5.0
+   },
+   "5->7": {
+    "ball_ratio": 9.016494845360825,
+    "exact_ratio": 5.6117647058823525,
+    "cycle_ratio": 5.511627906976744
+   },
+   "6->8": {
+    "ball_ratio": 9.005490734385724,
+    "exact_ratio": 5.768472906403941,
+    "cycle_ratio": 5.88
+   }
+  },
+  "6": {
+   "0->2": {
+    "ball_ratio": 17.0,
+    "exact_ratio": 10.0,
+    "cycle_ratio": 5.0
+   },
+   "1->3": {
+    "ball_ratio": 10.6,
+    "exact_ratio": 4.75,
+    "cycle_ratio": 3.3333333333333335
+   },
+   "2->4": {
+    "ball_ratio": 9.470588235294118,
+    "exact_ratio": 3.9,
+    "cycle_ratio": 4.0
+   },
+   "3->5": {
+    "ball_ratio": 9.150943396226415,
+    "exact_ratio": 4.473684210526316,
+    "cycle_ratio": 4.3
+   },
+   "4->6": {
+    "ball_ratio": 9.049689440993788,
+    "exact_ratio": 5.205128205128205,
+    "cycle_ratio": 5.0
+   }
+  }
+ },
+ "fiber_hist": {
+  "point_count": 1680,
+  "identity_invariant_fiber_at_R8": 1,
+  "top_fibers_at_R8": [
+   {
+    "count": 152,
+    "description": "nontrivial recursive data, top cycle (1,1,3) with repeated sections"
+   },
+   {
+    "count": 112,
+    "description": "top cycle (5,) split 0"
+   },
+   {
+    "count": 108,
+    "description": "top cycle (5,) split 1"
+   },
+   {
+    "count": 99,
+    "description": "top cycle (5,) split 1, sections (7,)-cycles"
+   },
+   {
+    "count": 99,
+    "description": "top cycle (5,) split 0, sections (7,)-cycles"
+   }
+  ],
+  "median_fiber_law": "median fiber = R exactly for R=1..8 (linear, hence e^{o(R)}), while the max fiber grows at rate 0.63.",
+  "mass_concentration_R8": {
+   "le_8": 0.48,
+   "le_16": 0.61,
+   "le_32": 0.8,
+   "le_64": 0.926,
+   "ge_64": 0.0745,
+   "ge_100": 0.0284
+  },
+  "typical_fiber_lemma_T": "there exist delta < beta and R_0 such that for all R >= R_0, at least e^{-delta R} of the radius-R ball has fiber <= poly(R). Then #classes >= e^{-delta R} e^{beta R}/poly(R) = e^{(beta-delta-o(1))R}, exponential at rate beta-delta>0. Measured at R=8: fibers <= 8R hold 0.93 of the ball, so delta ~ 0.01 against beta ~ 1.10. The large fibers may carry almost all the mass; T only asks that the small-fiber mass decay slower than the ball grows. Mechanism: typical recursive data is generic, with a product of small simple-factor centralizers and no repetition to multiply them; the large fibers are the repetitive tail.",
+  "entropy_gap_lemma_F": "#(ball elements sharing one exact invariant) <= e^{gamma R} with gamma < beta implies classes >= e^{(beta-gamma)R} by the transfer principle.",
+  "fiber_distribution": [
+   {
+    "R": 1,
+    "ball": 5,
+    "invariants": 4,
+    "median": 1,
+    "mean": 1.2,
+    "mass_le_8": 1.0,
+    "mass_le_16": 1.0,
+    "mass_le_32": 1.0,
+    "max": 2
+   },
+   {
+    "R": 2,
+    "ball": 17,
+    "invariants": 10,
+    "median": 2,
+    "mean": 1.7,
+    "mass_le_8": 1.0,
+    "mass_le_16": 1.0,
+    "mass_le_32": 1.0,
+    "max": 4
+   },
+   {
+    "R": 3,
+    "ball": 53,
+    "invariants": 17,
+    "median": 3,
+    "mean": 3.1,
+    "mass_le_8": 1.0,
+    "mass_le_16": 1.0,
+    "mass_le_32": 1.0,
+    "max": 8
+   },
+   {
+    "R": 4,
+    "ball": 161,
+    "invariants": 37,
+    "median": 4,
+    "mean": 4.4,
+    "mass_le_8": 0.8,
+    "mass_le_16": 1.0,
+    "mass_le_32": 1.0,
+    "max": 14
+   },
+   {
+    "R": 5,
+    "ball": 485,
+    "invariants": 79,
+    "median": 5,
+    "mean": 6.1,
+    "mass_le_8": 0.56,
+    "mass_le_16": 0.94,
+    "mass_le_32": 1.0,
+    "max": 28
+   },
+   {
+    "R": 6,
+    "ball": 1457,
+    "invariants": 187,
+    "median": 6,
+    "mean": 7.8,
+    "mass_le_8": 0.51,
+    "mass_le_16": 0.83,
+    "mass_le_32": 0.97,
+    "max": 44
+   },
+   {
+    "R": 7,
+    "ball": 4373,
+    "invariants": 443,
+    "median": 7,
+    "mean": 9.9,
+    "mass_le_8": 0.51,
+    "mass_le_16": 0.7,
+    "mass_le_32": 0.9,
+    "max": 86
+   },
+   {
+    "R": 8,
+    "ball": 13121,
+    "invariants": 1107,
+    "median": 8,
+    "mean": 11.9,
+    "mass_le_8": 0.48,
+    "mass_le_16": 0.61,
+    "mass_le_32": 0.8,
+    "max": 152
+   }
+  ]
+ },
+ "diagonal_multipliers": {
+  "2->3": {
+   "exact_ratio": 10.875,
+   "cycle_ratio": 6.076923076923077,
+   "ball_ratio": 9.778523489932885
+  },
+  "3->4": {
+   "exact_ratio": 6.362068965517241,
+   "cycle_ratio": 6.772151898734177,
+   "ball_ratio": 9.005490734385724
+  }
+ }
+}

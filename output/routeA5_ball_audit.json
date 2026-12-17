@@ -1,0 +1,1172 @@
+{
+ "ball_type_counts": {
+  "grigorchuk": {
+   "2": {
+    "rows": [
+     {
+      "R": 0,
+      "ball": 1,
+      "types": 1
+     },
+     {
+      "R": 1,
+      "ball": 3,
+      "types": 3
+     },
+     {
+      "R": 2,
+      "ball": 5,
+      "types": 4
+     },
+     {
+      "R": 3,
+      "ball": 7,
+      "types": 4
+     },
+     {
+      "R": 4,
+      "ball": 8,
+      "types": 4
+     },
+     {
+      "R": 5,
+      "ball": 8,
+      "types": 4
+     }
+    ],
+    "capped": false,
+    "seconds": 0.0
+   },
+   "3": {
+    "rows": [
+     {
+      "R": 0,
+      "ball": 1,
+      "types": 1
+     },
+     {
+      "R": 1,
+      "ball": 5,
+      "types": 5
+     },
+     {
+      "R": 2,
+      "ball": 11,
+      "types": 8
+     },
+     {
+      "R": 3,
+      "ball": 23,
+      "types": 8
+     },
+     {
+      "R": 4,
+      "ball": 39,
+      "types": 10
+     },
+     {
+      "R": 5,
+      "ball": 59,
+      "types": 10
+     },
+     {
+      "R": 6,
+      "ball": 83,
+      "types": 10
+     },
+     {
+      "R": 7,
+      "ball": 111,
+      "types": 10
+     },
+     {
+      "R": 8,
+      "ball": 128,
+      "types": 10
+     },
+     {
+      "R": 9,
+      "ball": 128,
+      "types": 10
+     }
+    ],
+    "capped": false,
+    "seconds": 0.0
+   },
+   "4": {
+    "rows": [
+     {
+      "R": 0,
+      "ball": 1,
+      "types": 1
+     },
+     {
+      "R": 1,
+      "ball": 5,
+      "types": 5
+     },
+     {
+      "R": 2,
+      "ball": 11,
+      "types": 8
+     },
+     {
+      "R": 3,
+      "ball": 23,
+      "types": 8
+     },
+     {
+      "R": 4,
+      "ball": 40,
+      "types": 12
+     },
+     {
+      "R": 5,
+      "ball": 68,
+      "types": 12
+     },
+     {
+      "R": 6,
+      "ball": 108,
+      "types": 12
+     },
+     {
+      "R": 7,
+      "ball": 176,
+      "types": 12
+     },
+     {
+      "R": 8,
+      "ball": 268,
+      "types": 21
+     },
+     {
+      "R": 9,
+      "ball": 400,
+      "types": 21
+     },
+     {
+      "R": 10,
+      "ball": 568,
+      "types": 21
+     }
+    ],
+    "capped": false,
+    "seconds": 0.01
+   },
+   "5": {
+    "rows": [
+     {
+      "R": 0,
+      "ball": 1,
+      "types": 1
+     },
+     {
+      "R": 1,
+      "ball": 5,
+      "types": 5
+     },
+     {
+      "R": 2,
+      "ball": 11,
+      "types": 8
+     },
+     {
+      "R": 3,
+      "ball": 23,
+      "types": 8
+     },
+     {
+      "R": 4,
+      "ball": 40,
+      "types": 13
+     },
+     {
+      "R": 5,
+      "ball": 68,
+      "types": 13
+     },
+     {
+      "R": 6,
+      "ball": 108,
+      "types": 14
+     },
+     {
+      "R": 7,
+      "ball": 176,
+      "types": 14
+     },
+     {
+      "R": 8,
+      "ball": 271,
+      "types": 25
+     },
+     {
+      "R": 9,
+      "ball": 427,
+      "types": 25
+     },
+     {
+      "R": 10,
+      "ball": 643,
+      "types": 26
+     }
+    ],
+    "capped": false,
+    "seconds": 0.03
+   },
+   "6": {
+    "rows": [
+     {
+      "R": 0,
+      "ball": 1,
+      "types": 1
+     },
+     {
+      "R": 1,
+      "ball": 5,
+      "types": 5
+     },
+     {
+      "R": 2,
+      "ball": 11,
+      "types": 8
+     },
+     {
+      "R": 3,
+      "ball": 23,
+      "types": 8
+     },
+     {
+      "R": 4,
+      "ball": 40,
+      "types": 13
+     },
+     {
+      "R": 5,
+      "ball": 68,
+      "types": 13
+     },
+     {
+      "R": 6,
+      "ball": 108,
+      "types": 14
+     },
+     {
+      "R": 7,
+      "ball": 176,
+      "types": 14
+     },
+     {
+      "R": 8,
+      "ball": 271,
+      "types": 25
+     },
+     {
+      "R": 9,
+      "ball": 427,
+      "types": 25
+     },
+     {
+      "R": 10,
+      "ball": 643,
+      "types": 28
+     }
+    ],
+    "capped": false,
+    "seconds": 0.06
+   }
+  },
+  "basilica": {
+   "2": {
+    "rows": [
+     {
+      "R": 0,
+      "ball": 1,
+      "types": 1
+     },
+     {
+      "R": 1,
+      "ball": 3,
+      "types": 3
+     },
+     {
+      "R": 2,
+      "ball": 5,
+      "types": 4
+     },
+     {
+      "R": 3,
+      "ball": 7,
+      "types": 4
+     },
+     {
+      "R": 4,
+      "ball": 8,
+      "types": 4
+     },
+     {
+      "R": 5,
+      "ball": 8,
+      "types": 4
+     }
+    ],
+    "capped": false,
+    "seconds": 0.0
+   },
+   "3": {
+    "rows": [
+     {
+      "R": 0,
+      "ball": 1,
+      "types": 1
+     },
+     {
+      "R": 1,
+      "ball": 4,
+      "types": 3
+     },
+     {
+      "R": 2,
+      "ball": 9,
+      "types": 4
+     },
+     {
+      "R": 3,
+      "ball": 17,
+      "types": 5
+     },
+     {
+      "R": 4,
+      "ball": 28,
+      "types": 7
+     },
+     {
+      "R": 5,
+      "ball": 41,
+      "types": 7
+     },
+     {
+      "R": 6,
+      "ball": 54,
+      "types": 7
+     },
+     {
+      "R": 7,
+      "ball": 62,
+      "types": 7
+     },
+     {
+      "R": 8,
+      "ball": 64,
+      "types": 7
+     },
+     {
+      "R": 9,
+      "ball": 64,
+      "types": 7
+     }
+    ],
+    "capped": false,
+    "seconds": 0.0
+   },
+   "4": {
+    "rows": [
+     {
+      "R": 0,
+      "ball": 1,
+      "types": 1
+     },
+     {
+      "R": 1,
+      "ball": 5,
+      "types": 3
+     },
+     {
+      "R": 2,
+      "ball": 15,
+      "types": 6
+     },
+     {
+      "R": 3,
+      "ball": 39,
+      "types": 8
+     },
+     {
+      "R": 4,
+      "ball": 89,
+      "types": 10
+     },
+     {
+      "R": 5,
+      "ball": 181,
+      "types": 12
+     },
+     {
+      "R": 6,
+      "ball": 343,
+      "types": 14
+     },
+     {
+      "R": 7,
+      "ball": 607,
+      "types": 17
+     },
+     {
+      "R": 8,
+      "ball": 988,
+      "types": 19
+     },
+     {
+      "R": 9,
+      "ball": 1480,
+      "types": 19
+     },
+     {
+      "R": 10,
+      "ball": 2060,
+      "types": 19
+     }
+    ],
+    "capped": false,
+    "seconds": 0.07
+   },
+   "5": {
+    "rows": [
+     {
+      "R": 0,
+      "ball": 1,
+      "types": 1
+     },
+     {
+      "R": 1,
+      "ball": 5,
+      "types": 3
+     },
+     {
+      "R": 2,
+      "ball": 16,
+      "types": 5
+     },
+     {
+      "R": 3,
+      "ball": 46,
+      "types": 7
+     },
+     {
+      "R": 4,
+      "ball": 119,
+      "types": 10
+     },
+     {
+      "R": 5,
+      "ball": 289,
+      "types": 14
+     },
+     {
+      "R": 6,
+      "ball": 679,
+      "types": 21
+     },
+     {
+      "R": 7,
+      "ball": 1535,
+      "types": 25
+     },
+     {
+      "R": 8,
+      "ball": 3315,
+      "types": 30
+     },
+     {
+      "R": 9,
+      "ball": 6837,
+      "types": 34
+     },
+     {
+      "R": 10,
+      "ball": 13519,
+      "types": 39
+     }
+    ],
+    "capped": false,
+    "seconds": 0.33
+   }
+  },
+  "bellaterra": {
+   "2": {
+    "rows": [
+     {
+      "R": 0,
+      "ball": 1,
+      "types": 1
+     },
+     {
+      "R": 1,
+      "ball": 4,
+      "types": 3
+     },
+     {
+      "R": 2,
+      "ball": 7,
+      "types": 4
+     },
+     {
+      "R": 3,
+      "ball": 8,
+      "types": 4
+     },
+     {
+      "R": 4,
+      "ball": 8,
+      "types": 4
+     }
+    ],
+    "capped": false,
+    "seconds": 0.0
+   },
+   "3": {
+    "rows": [
+     {
+      "R": 0,
+      "ball": 1,
+      "types": 1
+     },
+     {
+      "R": 1,
+      "ball": 4,
+      "types": 3
+     },
+     {
+      "R": 2,
+      "ball": 10,
+      "types": 5
+     },
+     {
+      "R": 3,
+      "ball": 19,
+      "types": 5
+     },
+     {
+      "R": 4,
+      "ball": 28,
+      "types": 6
+     },
+     {
+      "R": 5,
+      "ball": 32,
+      "types": 6
+     },
+     {
+      "R": 6,
+      "ball": 32,
+      "types": 6
+     }
+    ],
+    "capped": false,
+    "seconds": 0.0
+   },
+   "4": {
+    "rows": [
+     {
+      "R": 0,
+      "ball": 1,
+      "types": 1
+     },
+     {
+      "R": 1,
+      "ball": 4,
+      "types": 3
+     },
+     {
+      "R": 2,
+      "ball": 10,
+      "types": 5
+     },
+     {
+      "R": 3,
+      "ball": 22,
+      "types": 5
+     },
+     {
+      "R": 4,
+      "ball": 46,
+      "types": 7
+     },
+     {
+      "R": 5,
+      "ball": 73,
+      "types": 7
+     },
+     {
+      "R": 6,
+      "ball": 94,
+      "types": 8
+     },
+     {
+      "R": 7,
+      "ball": 114,
+      "types": 8
+     },
+     {
+      "R": 8,
+      "ball": 126,
+      "types": 9
+     },
+     {
+      "R": 9,
+      "ball": 128,
+      "types": 9
+     },
+     {
+      "R": 10,
+      "ball": 128,
+      "types": 9
+     }
+    ],
+    "capped": false,
+    "seconds": 0.0
+   },
+   "5": {
+    "rows": [
+     {
+      "R": 0,
+      "ball": 1,
+      "types": 1
+     },
+     {
+      "R": 1,
+      "ball": 4,
+      "types": 3
+     },
+     {
+      "R": 2,
+      "ball": 10,
+      "types": 5
+     },
+     {
+      "R": 3,
+      "ball": 22,
+      "types": 5
+     },
+     {
+      "R": 4,
+      "ball": 46,
+      "types": 7
+     },
+     {
+      "R": 5,
+      "ball": 89,
+      "types": 8
+     },
+     {
+      "R": 6,
+      "ball": 165,
+      "types": 10
+     },
+     {
+      "R": 7,
+      "ball": 284,
+      "types": 10
+     },
+     {
+      "R": 8,
+      "ball": 458,
+      "types": 12
+     },
+     {
+      "R": 9,
+      "ball": 684,
+      "types": 12
+     },
+     {
+      "R": 10,
+      "ball": 896,
+      "types": 16
+     }
+    ],
+    "capped": false,
+    "seconds": 0.02
+   },
+   "6": {
+    "rows": [
+     {
+      "R": 0,
+      "ball": 1,
+      "types": 1
+     },
+     {
+      "R": 1,
+      "ball": 4,
+      "types": 3
+     },
+     {
+      "R": 2,
+      "ball": 10,
+      "types": 5
+     },
+     {
+      "R": 3,
+      "ball": 22,
+      "types": 5
+     },
+     {
+      "R": 4,
+      "ball": 46,
+      "types": 7
+     },
+     {
+      "R": 5,
+      "ball": 94,
+      "types": 8
+     },
+     {
+      "R": 6,
+      "ball": 190,
+      "types": 10
+     },
+     {
+      "R": 7,
+      "ball": 375,
+      "types": 11
+     },
+     {
+      "R": 8,
+      "ball": 731,
+      "types": 13
+     },
+     {
+      "R": 9,
+      "ball": 1395,
+      "types": 13
+     },
+     {
+      "R": 10,
+      "ball": 2615,
+      "types": 19
+     }
+    ],
+    "capped": false,
+    "seconds": 0.09
+   },
+   "7": {
+    "rows": [
+     {
+      "R": 0,
+      "ball": 1,
+      "types": 1
+     },
+     {
+      "R": 1,
+      "ball": 4,
+      "types": 3
+     },
+     {
+      "R": 2,
+      "ball": 10,
+      "types": 5
+     },
+     {
+      "R": 3,
+      "ball": 22,
+      "types": 5
+     },
+     {
+      "R": 4,
+      "ball": 46,
+      "types": 7
+     },
+     {
+      "R": 5,
+      "ball": 94,
+      "types": 8
+     },
+     {
+      "R": 6,
+      "ball": 190,
+      "types": 10
+     },
+     {
+      "R": 7,
+      "ball": 382,
+      "types": 11
+     },
+     {
+      "R": 8,
+      "ball": 766,
+      "types": 13
+     },
+     {
+      "R": 9,
+      "ball": 1534,
+      "types": 13
+     },
+     {
+      "R": 10,
+      "ball": 3070,
+      "types": 19
+     }
+    ],
+    "capped": false,
+    "seconds": 0.19
+   }
+  },
+  "gs3": {
+   "2": {
+    "rows": [
+     {
+      "R": 0,
+      "ball": 1,
+      "types": 1
+     },
+     {
+      "R": 1,
+      "ball": 5,
+      "types": 3
+     },
+     {
+      "R": 2,
+      "ball": 13,
+      "types": 3
+     },
+     {
+      "R": 3,
+      "ball": 25,
+      "types": 3
+     },
+     {
+      "R": 4,
+      "ball": 27,
+      "types": 3
+     },
+     {
+      "R": 5,
+      "ball": 27,
+      "types": 3
+     }
+    ],
+    "capped": false,
+    "seconds": 0.0
+   },
+   "3": {
+    "rows": [
+     {
+      "R": 0,
+      "ball": 1,
+      "types": 1
+     },
+     {
+      "R": 1,
+      "ball": 5,
+      "types": 3
+     },
+     {
+      "R": 2,
+      "ball": 13,
+      "types": 4
+     },
+     {
+      "R": 3,
+      "ball": 29,
+      "types": 4
+     },
+     {
+      "R": 4,
+      "ball": 61,
+      "types": 6
+     },
+     {
+      "R": 5,
+      "ball": 125,
+      "types": 6
+     },
+     {
+      "R": 6,
+      "ball": 245,
+      "types": 6
+     },
+     {
+      "R": 7,
+      "ball": 445,
+      "types": 6
+     },
+     {
+      "R": 8,
+      "ball": 793,
+      "types": 6
+     }
+    ],
+    "capped": false,
+    "seconds": 0.02
+   },
+   "4": {
+    "rows": [
+     {
+      "R": 0,
+      "ball": 1,
+      "types": 1
+     },
+     {
+      "R": 1,
+      "ball": 5,
+      "types": 3
+     },
+     {
+      "R": 2,
+      "ball": 13,
+      "types": 4
+     },
+     {
+      "R": 3,
+      "ball": 29,
+      "types": 4
+     },
+     {
+      "R": 4,
+      "ball": 61,
+      "types": 7
+     },
+     {
+      "R": 5,
+      "ball": 125,
+      "types": 7
+     },
+     {
+      "R": 6,
+      "ball": 253,
+      "types": 10
+     },
+     {
+      "R": 7,
+      "ball": 509,
+      "types": 10
+     },
+     {
+      "R": 8,
+      "ball": 1021,
+      "types": 15
+     }
+    ],
+    "capped": false,
+    "seconds": 0.05
+   },
+   "5": {
+    "rows": [
+     {
+      "R": 0,
+      "ball": 1,
+      "types": 1
+     },
+     {
+      "R": 1,
+      "ball": 5,
+      "types": 3
+     },
+     {
+      "R": 2,
+      "ball": 13,
+      "types": 4
+     },
+     {
+      "R": 3,
+      "ball": 29,
+      "types": 4
+     },
+     {
+      "R": 4,
+      "ball": 61,
+      "types": 7
+     },
+     {
+      "R": 5,
+      "ball": 125,
+      "types": 7
+     },
+     {
+      "R": 6,
+      "ball": 253,
+      "types": 11
+     },
+     {
+      "R": 7,
+      "ball": 509,
+      "types": 11
+     },
+     {
+      "R": 8,
+      "ball": 1021,
+      "types": 18
+     }
+    ],
+    "capped": false,
+    "seconds": 0.17
+   }
+  }
+ },
+ "localized_fpf_bfs": {
+  "grigorchuk_n5": {
+   "level": 5,
+   "maxR": 12,
+   "ball_size_at_maxR": 1487,
+   "capped": false,
+   "fpf_localized_by_depth": {
+    "1": {
+     "num_vertices_witnessed": 2,
+     "min_len": 8,
+     "witness_min_vertex": "0",
+     "min_len_by_vertex_sample": {
+      "0": 8,
+      "1": 8
+     }
+    }
+   },
+   "seconds": 0.03
+  },
+  "grigorchuk_n6": {
+   "level": 6,
+   "maxR": 12,
+   "ball_size_at_maxR": 1487,
+   "capped": false,
+   "fpf_localized_by_depth": {
+    "1": {
+     "num_vertices_witnessed": 2,
+     "min_len": 8,
+     "witness_min_vertex": "1",
+     "min_len_by_vertex_sample": {
+      "0": 8,
+      "1": 8
+     }
+    }
+   },
+   "seconds": 0.06
+  },
+  "basilica_n5": {
+   "level": 5,
+   "maxR": 13,
+   "ball_size_at_maxR": 85415,
+   "capped": false,
+   "fpf_localized_by_depth": {
+    "1": {
+     "num_vertices_witnessed": 2,
+     "min_len": 1,
+     "witness_min_vertex": "1",
+     "min_len_by_vertex_sample": {
+      "1": 1,
+      "0": 3
+     }
+    },
+    "2": {
+     "num_vertices_witnessed": 4,
+     "min_len": 8,
+     "witness_min_vertex": "11",
+     "min_len_by_vertex_sample": {
+      "01": 8,
+      "10": 8,
+      "11": 8,
+      "00": 10
+     }
+    },
+    "3": {
+     "num_vertices_witnessed": 5,
+     "min_len": 12,
+     "witness_min_vertex": "111",
+     "min_len_by_vertex_sample": {
+      "010": 12,
+      "011": 12,
+      "101": 12,
+      "110": 12,
+      "111": 12
+     }
+    }
+   },
+   "seconds": 1.56
+  },
+  "bellaterra_n6": {
+   "level": 6,
+   "maxR": 13,
+   "ball_size_at_maxR": 7533,
+   "capped": false,
+   "fpf_localized_by_depth": {
+    "1": {
+     "num_vertices_witnessed": 2,
+     "min_len": 10,
+     "witness_min_vertex": "0",
+     "min_len_by_vertex_sample": {
+      "0": 10,
+      "1": 10
+     }
+    }
+   },
+   "seconds": 0.25
+  },
+  "bellaterra_n7": {
+   "level": 7,
+   "maxR": 12,
+   "ball_size_at_maxR": 11163,
+   "capped": false,
+   "fpf_localized_by_depth": {},
+   "seconds": 0.61
+  },
+  "gs3_n4": {
+   "level": 4,
+   "maxR": 11,
+   "ball_size_at_maxR": 8077,
+   "capped": false,
+   "fpf_localized_by_depth": {},
+   "seconds": 0.29
+  }
+ },
+ "gs3_level6_atlas_validation": {
+  "rows": [
+   {
+    "R": 0,
+    "ball": 1,
+    "types": 1
+   },
+   {
+    "R": 1,
+    "ball": 5,
+    "types": 3
+   },
+   {
+    "R": 2,
+    "ball": 13,
+    "types": 4
+   },
+   {
+    "R": 3,
+    "ball": 29,
+    "types": 4
+   },
+   {
+    "R": 4,
+    "ball": 61,
+    "types": 7
+   },
+   {
+    "R": 5,
+    "ball": 125,
+    "types": 7
+   },
+   {
+    "R": 6,
+    "ball": 253,
+    "types": 11
+   },
+   {
+    "R": 7,
+    "ball": 509,
+    "types": 11
+   },
+   {
+    "R": 8,
+    "ball": 1021,
+    "types": 19
+   }
+  ],
+  "capped": false,
+  "atlas_named_gs3_l6_R8_ball": 1021,
+  "atlas_named_gs3_l6_R8_types": 19,
+  "matches_atlas": true
+ }
+}

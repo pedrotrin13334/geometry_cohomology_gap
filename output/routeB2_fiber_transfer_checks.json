@@ -1,0 +1,569 @@
+{
+  "description": "Route B2 inverse-fiber transfer identity and lifting diagnostics",
+  "status_note": "Exact count identities follow from RB10 and exact invariants; cumulative threshold bounds use rounded mass fractions in the atlas summary and are diagnostic unless recomputed from unrounded fiber lists.",
+  "inverse_fiber_identity_D4": [
+    {
+      "R": 1,
+      "ball": 5,
+      "exact_invariants": 4,
+      "max_fiber": 2,
+      "inverse_expectation_E_1_over_F": 0.8,
+      "invariant_count_fraction": 0.8,
+      "log_invariants_per_R": 1.3862943611198906,
+      "exact_invariants_over_max_fiber_ratio": 1.6,
+      "reported_mean_fiber": 1.2,
+      "mean_times_invariants": 4.8,
+      "count_rounding_gap": -0.20000000000000018,
+      "cumulative_threshold_bounds": {
+        "8": {
+          "mass_fraction": 1.0,
+          "lower_bound_invariants": 0.625,
+          "actual_over_bound": 6.4
+        },
+        "16": {
+          "mass_fraction": 1.0,
+          "lower_bound_invariants": 0.3125,
+          "actual_over_bound": 12.8
+        },
+        "32": {
+          "mass_fraction": 1.0,
+          "lower_bound_invariants": 0.15625,
+          "actual_over_bound": 25.6
+        }
+      }
+    },
+    {
+      "R": 2,
+      "ball": 17,
+      "exact_invariants": 10,
+      "max_fiber": 4,
+      "inverse_expectation_E_1_over_F": 0.5882352941176471,
+      "invariant_count_fraction": 0.5882352941176471,
+      "log_invariants_per_R": 1.151292546497023,
+      "exact_invariants_over_max_fiber_ratio": 2.3529411764705883,
+      "reported_mean_fiber": 1.7,
+      "mean_times_invariants": 17.0,
+      "count_rounding_gap": 0.0,
+      "cumulative_threshold_bounds": {
+        "8": {
+          "mass_fraction": 1.0,
+          "lower_bound_invariants": 2.125,
+          "actual_over_bound": 4.705882352941177
+        },
+        "16": {
+          "mass_fraction": 1.0,
+          "lower_bound_invariants": 1.0625,
+          "actual_over_bound": 9.411764705882353
+        },
+        "32": {
+          "mass_fraction": 1.0,
+          "lower_bound_invariants": 0.53125,
+          "actual_over_bound": 18.823529411764707
+        }
+      }
+    },
+    {
+      "R": 3,
+      "ball": 53,
+      "exact_invariants": 17,
+      "max_fiber": 8,
+      "inverse_expectation_E_1_over_F": 0.32075471698113206,
+      "invariant_count_fraction": 0.32075471698113206,
+      "log_invariants_per_R": 0.9444044480187387,
+      "exact_invariants_over_max_fiber_ratio": 2.5660377358490565,
+      "reported_mean_fiber": 3.1,
+      "mean_times_invariants": 52.7,
+      "count_rounding_gap": -0.29999999999999716,
+      "cumulative_threshold_bounds": {
+        "8": {
+          "mass_fraction": 1.0,
+          "lower_bound_invariants": 6.625,
+          "actual_over_bound": 2.5660377358490565
+        },
+        "16": {
+          "mass_fraction": 1.0,
+          "lower_bound_invariants": 3.3125,
+          "actual_over_bound": 5.132075471698113
+        },
+        "32": {
+          "mass_fraction": 1.0,
+          "lower_bound_invariants": 1.65625,
+          "actual_over_bound": 10.264150943396226
+        }
+      }
+    },
+    {
+      "R": 4,
+      "ball": 161,
+      "exact_invariants": 37,
+      "max_fiber": 14,
+      "inverse_expectation_E_1_over_F": 0.22981366459627328,
+      "invariant_count_fraction": 0.22981366459627328,
+      "log_invariants_per_R": 0.9027294781610561,
+      "exact_invariants_over_max_fiber_ratio": 3.217391304347826,
+      "reported_mean_fiber": 4.4,
+      "mean_times_invariants": 162.8,
+      "count_rounding_gap": 1.8000000000000114,
+      "cumulative_threshold_bounds": {
+        "8": {
+          "mass_fraction": 0.8,
+          "lower_bound_invariants": 18.400000000000002,
+          "actual_over_bound": 2.010869565217391
+        },
+        "16": {
+          "mass_fraction": 1.0,
+          "lower_bound_invariants": 10.0625,
+          "actual_over_bound": 3.6770186335403725
+        },
+        "32": {
+          "mass_fraction": 1.0,
+          "lower_bound_invariants": 5.03125,
+          "actual_over_bound": 7.354037267080745
+        }
+      }
+    },
+    {
+      "R": 5,
+      "ball": 485,
+      "exact_invariants": 79,
+      "max_fiber": 28,
+      "inverse_expectation_E_1_over_F": 0.16288659793814433,
+      "invariant_count_fraction": 0.16288659793814433,
+      "log_invariants_per_R": 0.8738895704934043,
+      "exact_invariants_over_max_fiber_ratio": 4.560824742268041,
+      "reported_mean_fiber": 6.1,
+      "mean_times_invariants": 481.9,
+      "count_rounding_gap": -3.1000000000000227,
+      "cumulative_threshold_bounds": {
+        "8": {
+          "mass_fraction": 0.56,
+          "lower_bound_invariants": 41.57142857142858,
+          "actual_over_bound": 1.9003436426116835
+        },
+        "16": {
+          "mass_fraction": 0.94,
+          "lower_bound_invariants": 29.533035714285713,
+          "actual_over_bound": 2.6749705233243644
+        },
+        "32": {
+          "mass_fraction": 1.0,
+          "lower_bound_invariants": 15.15625,
+          "actual_over_bound": 5.212371134020619
+        }
+      }
+    },
+    {
+      "R": 6,
+      "ball": 1457,
+      "exact_invariants": 187,
+      "max_fiber": 44,
+      "inverse_expectation_E_1_over_F": 0.12834591626630062,
+      "invariant_count_fraction": 0.12834591626630062,
+      "log_invariants_per_R": 0.8718514361424311,
+      "exact_invariants_over_max_fiber_ratio": 5.6472203157172265,
+      "reported_mean_fiber": 7.8,
+      "mean_times_invariants": 1458.6,
+      "count_rounding_gap": 1.599999999999909,
+      "cumulative_threshold_bounds": {
+        "8": {
+          "mass_fraction": 0.51,
+          "lower_bound_invariants": 109.10943181818182,
+          "actual_over_bound": 1.7138756648610705
+        },
+        "16": {
+          "mass_fraction": 0.83,
+          "lower_bound_invariants": 81.21119318181817,
+          "actual_over_bound": 2.3026382530957097
+        },
+        "32": {
+          "mass_fraction": 0.97,
+          "lower_bound_invariants": 45.15872159090909,
+          "actual_over_bound": 4.1409498190410465
+        }
+      }
+    },
+    {
+      "R": 7,
+      "ball": 4373,
+      "exact_invariants": 443,
+      "max_fiber": 86,
+      "inverse_expectation_E_1_over_F": 0.10130345300708896,
+      "invariant_count_fraction": 0.10130345300708896,
+      "log_invariants_per_R": 0.8705099671493051,
+      "exact_invariants_over_max_fiber_ratio": 8.712096958609651,
+      "reported_mean_fiber": 9.9,
+      "mean_times_invariants": 4385.7,
+      "count_rounding_gap": 12.699999999999818,
+      "cumulative_threshold_bounds": {
+        "8": {
+          "mass_fraction": 0.51,
+          "lower_bound_invariants": 303.69468023255814,
+          "actual_over_bound": 1.4587018767031645
+        },
+        "16": {
+          "mass_fraction": 0.7,
+          "lower_bound_invariants": 206.5734011627907,
+          "actual_over_bound": 2.144516174426991
+        },
+        "32": {
+          "mass_fraction": 0.9,
+          "lower_bound_invariants": 128.07550872093023,
+          "actual_over_bound": 3.458897055527405
+        }
+      }
+    },
+    {
+      "R": 8,
+      "ball": 13121,
+      "exact_invariants": 1107,
+      "max_fiber": 152,
+      "inverse_expectation_E_1_over_F": 0.08436856946879048,
+      "invariant_count_fraction": 0.08436856946879048,
+      "log_invariants_per_R": 0.8761761165885796,
+      "exact_invariants_over_max_fiber_ratio": 12.824022559256154,
+      "reported_mean_fiber": 11.9,
+      "mean_times_invariants": 13173.300000000001,
+      "count_rounding_gap": 52.30000000000109,
+      "cumulative_threshold_bounds": {
+        "8": {
+          "mass_fraction": 0.48,
+          "lower_bound_invariants": 832.1476315789473,
+          "actual_over_bound": 1.3302927966033355
+        },
+        "16": {
+          "mass_fraction": 0.61,
+          "lower_bound_invariants": 533.9038486842105,
+          "actual_over_bound": 2.073407042725328
+        },
+        "32": {
+          "mass_fraction": 0.8,
+          "lower_bound_invariants": 345.2894736842106,
+          "actual_over_bound": 3.206005639814038
+        }
+      }
+    }
+  ],
+  "T_R8_threshold_64_diagnostic": {
+    "source": {
+      "mass_fraction": 0.926,
+      "delta_upper": 0.009610130541994702,
+      "lower_class_bound": 189.84446875,
+      "rate_lower": 0.6557756439262608,
+      "beta": 1.185,
+      "beta_minus_delta": 1.1753898694580054
+    },
+    "recomputed_bound_if_mass_available": 196.2323240131579,
+    "actual_invariants": 1107,
+    "actual_over_recomputed_bound": 5.641272433413023
+  },
+  "radius_growth_summary": {
+    "2": {
+      "recorded_pairs": 3,
+      "min_exact_ratio": 2.6666666666666665,
+      "max_exact_ratio": 6.0,
+      "min_cycle_ratio": 2.6,
+      "even_start_2step": {
+        "0->2": {
+          "ball_ratio": 17.0,
+          "exact_ratio": 6.0,
+          "cycle_ratio": 5.0
+        },
+        "2->4": {
+          "ball_ratio": 8.764705882352942,
+          "exact_ratio": 2.6666666666666665,
+          "cycle_ratio": 2.6
+        }
+      }
+    },
+    "3": {
+      "recorded_pairs": 5,
+      "min_exact_ratio": 3.7,
+      "max_exact_ratio": 10.0,
+      "min_cycle_ratio": 3.0,
+      "even_start_2step": {
+        "0->2": {
+          "ball_ratio": 17.0,
+          "exact_ratio": 10.0,
+          "cycle_ratio": 5.0
+        },
+        "2->4": {
+          "ball_ratio": 9.470588235294118,
+          "exact_ratio": 3.7,
+          "cycle_ratio": 3.6
+        },
+        "4->6": {
+          "ball_ratio": 9.049689440993788,
+          "exact_ratio": 4.702702702702703,
+          "cycle_ratio": 4.388888888888889
+        }
+      }
+    },
+    "4": {
+      "recorded_pairs": 7,
+      "min_exact_ratio": 3.7,
+      "max_exact_ratio": 10.0,
+      "min_cycle_ratio": 3.0,
+      "even_start_2step": {
+        "0->2": {
+          "ball_ratio": 17.0,
+          "exact_ratio": 10.0,
+          "cycle_ratio": 5.0
+        },
+        "2->4": {
+          "ball_ratio": 9.470588235294118,
+          "exact_ratio": 3.7,
+          "cycle_ratio": 3.8
+        },
+        "4->6": {
+          "ball_ratio": 9.049689440993788,
+          "exact_ratio": 5.054054054054054,
+          "cycle_ratio": 4.947368421052632
+        },
+        "6->8": {
+          "ball_ratio": 9.005490734385724,
+          "exact_ratio": 5.919786096256685,
+          "cycle_ratio": 5.691489361702128
+        }
+      }
+    },
+    "5": {
+      "recorded_pairs": 7,
+      "min_exact_ratio": 3.9,
+      "max_exact_ratio": 10.0,
+      "min_cycle_ratio": 3.3333333333333335,
+      "even_start_2step": {
+        "0->2": {
+          "ball_ratio": 17.0,
+          "exact_ratio": 10.0,
+          "cycle_ratio": 5.0
+        },
+        "2->4": {
+          "ball_ratio": 9.470588235294118,
+          "exact_ratio": 3.9,
+          "cycle_ratio": 4.0
+        },
+        "4->6": {
+          "ball_ratio": 9.049689440993788,
+          "exact_ratio": 5.205128205128205,
+          "cycle_ratio": 5.0
+        },
+        "6->8": {
+          "ball_ratio": 9.005490734385724,
+          "exact_ratio": 5.768472906403941,
+          "cycle_ratio": 5.88
+        }
+      }
+    },
+    "6": {
+      "recorded_pairs": 5,
+      "min_exact_ratio": 3.9,
+      "max_exact_ratio": 10.0,
+      "min_cycle_ratio": 3.3333333333333335,
+      "even_start_2step": {
+        "0->2": {
+          "ball_ratio": 17.0,
+          "exact_ratio": 10.0,
+          "cycle_ratio": 5.0
+        },
+        "2->4": {
+          "ball_ratio": 9.470588235294118,
+          "exact_ratio": 3.9,
+          "cycle_ratio": 4.0
+        },
+        "4->6": {
+          "ball_ratio": 9.049689440993788,
+          "exact_ratio": 5.205128205128205,
+          "cycle_ratio": 5.0
+        }
+      }
+    }
+  },
+  "fixed_R_tower_growth": {
+    "0": [
+      {
+        "from_level": 2,
+        "to_level": 3,
+        "exact_invariant_ratio": 1.0,
+        "cycle_ratio": 1.0
+      },
+      {
+        "from_level": 3,
+        "to_level": 4,
+        "exact_invariant_ratio": 1.0,
+        "cycle_ratio": 1.0
+      },
+      {
+        "from_level": 4,
+        "to_level": 5,
+        "exact_invariant_ratio": 1.0,
+        "cycle_ratio": 1.0
+      },
+      {
+        "from_level": 5,
+        "to_level": 6,
+        "exact_invariant_ratio": 1.0,
+        "cycle_ratio": 1.0
+      }
+    ],
+    "1": [
+      {
+        "from_level": 2,
+        "to_level": 3,
+        "exact_invariant_ratio": 1.3333333333333333,
+        "cycle_ratio": 1.0
+      },
+      {
+        "from_level": 3,
+        "to_level": 4,
+        "exact_invariant_ratio": 1.0,
+        "cycle_ratio": 1.0
+      },
+      {
+        "from_level": 4,
+        "to_level": 5,
+        "exact_invariant_ratio": 1.0,
+        "cycle_ratio": 1.0
+      },
+      {
+        "from_level": 5,
+        "to_level": 6,
+        "exact_invariant_ratio": 1.0,
+        "cycle_ratio": 1.0
+      }
+    ],
+    "2": [
+      {
+        "from_level": 2,
+        "to_level": 3,
+        "exact_invariant_ratio": 1.6666666666666667,
+        "cycle_ratio": 1.0
+      },
+      {
+        "from_level": 3,
+        "to_level": 4,
+        "exact_invariant_ratio": 1.0,
+        "cycle_ratio": 1.0
+      },
+      {
+        "from_level": 4,
+        "to_level": 5,
+        "exact_invariant_ratio": 1.0,
+        "cycle_ratio": 1.0
+      },
+      {
+        "from_level": 5,
+        "to_level": 6,
+        "exact_invariant_ratio": 1.0,
+        "cycle_ratio": 1.0
+      }
+    ],
+    "3": [
+      {
+        "from_level": 2,
+        "to_level": 3,
+        "exact_invariant_ratio": 1.8888888888888888,
+        "cycle_ratio": 1.125
+      },
+      {
+        "from_level": 3,
+        "to_level": 4,
+        "exact_invariant_ratio": 1.0,
+        "cycle_ratio": 1.0
+      },
+      {
+        "from_level": 4,
+        "to_level": 5,
+        "exact_invariant_ratio": 1.1176470588235294,
+        "cycle_ratio": 1.1111111111111112
+      },
+      {
+        "from_level": 5,
+        "to_level": 6,
+        "exact_invariant_ratio": 1.0,
+        "cycle_ratio": 1.0
+      }
+    ],
+    "4": [
+      {
+        "from_level": 2,
+        "to_level": 3,
+        "exact_invariant_ratio": 2.3125,
+        "cycle_ratio": 1.3846153846153846
+      },
+      {
+        "from_level": 3,
+        "to_level": 4,
+        "exact_invariant_ratio": 1.0,
+        "cycle_ratio": 1.0555555555555556
+      },
+      {
+        "from_level": 4,
+        "to_level": 5,
+        "exact_invariant_ratio": 1.054054054054054,
+        "cycle_ratio": 1.0526315789473684
+      },
+      {
+        "from_level": 5,
+        "to_level": 6,
+        "exact_invariant_ratio": 1.0,
+        "cycle_ratio": 1.0
+      }
+    ],
+    "5": [
+      {
+        "from_level": 3,
+        "to_level": 4,
+        "exact_invariant_ratio": 1.0533333333333332,
+        "cycle_ratio": 1.1111111111111112
+      },
+      {
+        "from_level": 4,
+        "to_level": 5,
+        "exact_invariant_ratio": 1.0759493670886076,
+        "cycle_ratio": 1.075
+      },
+      {
+        "from_level": 5,
+        "to_level": 6,
+        "exact_invariant_ratio": 1.0,
+        "cycle_ratio": 1.0
+      }
+    ],
+    "6": [
+      {
+        "from_level": 3,
+        "to_level": 4,
+        "exact_invariant_ratio": 1.0747126436781609,
+        "cycle_ratio": 1.1898734177215189
+      },
+      {
+        "from_level": 4,
+        "to_level": 5,
+        "exact_invariant_ratio": 1.085561497326203,
+        "cycle_ratio": 1.0638297872340425
+      },
+      {
+        "from_level": 5,
+        "to_level": 6,
+        "exact_invariant_ratio": 1.0,
+        "cycle_ratio": 1.0
+      }
+    ],
+    "7": [
+      {
+        "from_level": 4,
+        "to_level": 5,
+        "exact_invariant_ratio": 1.0767494356659142,
+        "cycle_ratio": 1.0921658986175116
+      }
+    ],
+    "8": [
+      {
+        "from_level": 4,
+        "to_level": 5,
+        "exact_invariant_ratio": 1.057813911472448,
+        "cycle_ratio": 1.0990654205607477
+      }
+    ]
+  }
+}

@@ -1,0 +1,136 @@
+{
+ "prime_certificates": [
+  {
+   "q": 5,
+   "maskpair": [
+    0,
+    1
+   ],
+   "A": 10,
+   "root_Hq_identity": true,
+   "root_M2_identity": true,
+   "root_comm1_identity": true,
+   "constraint_rank": 9,
+   "comm_vanish": {
+    "1": {
+     "length": 8,
+     "root_identity": true,
+     "rowspace_in_constraints": true,
+     "pair0_difference_form": true
+    },
+    "2": {
+     "length": 12,
+     "root_identity": true,
+     "rowspace_in_constraints": true,
+     "pair0_difference_form": true
+    },
+    "3": {
+     "length": 16,
+     "root_identity": true,
+     "rowspace_in_constraints": true,
+     "pair0_difference_form": true
+    },
+    "4": {
+     "length": 20,
+     "root_identity": true,
+     "rowspace_in_constraints": false,
+     "pair0_difference_form": true
+    }
+   },
+   "module_product": {
+    "length": 25,
+    "root_identity": true,
+    "relation_diff_in_constraint_rowspace": true,
+    "dvec_supported_pair0_identity": true
+   },
+   "Hq_constant_on_b_classes_mod_constraints": true
+  },
+  {
+   "q": 11,
+   "maskpair": [
+    0,
+    1
+   ],
+   "A": 22,
+   "root_Hq_identity": true,
+   "root_M2_identity": true,
+   "root_comm1_identity": true,
+   "constraint_rank": 21,
+   "comm_vanish": {
+    "1": {
+     "length": 8,
+     "root_identity": true,
+     "rowspace_in_constraints": true,
+     "pair0_difference_form": true
+    },
+    "2": {
+     "length": 12,
+     "root_identity": true,
+     "rowspace_in_constraints": true,
+     "pair0_difference_form": true
+    },
+    "3": {
+     "length": 16,
+     "root_identity": true,
+     "rowspace_in_constraints": true,
+     "pair0_difference_form": true
+    },
+    "4": {
+     "length": 20,
+     "root_identity": true,
+     "rowspace_in_constraints": true,
+     "pair0_difference_form": true
+    },
+    "5": {
+     "length": 24,
+     "root_identity": true,
+     "rowspace_in_constraints": true,
+     "pair0_difference_form": true
+    },
+    "6": {
+     "length": 28,
+     "root_identity": true,
+     "rowspace_in_constraints": true,
+     "pair0_difference_form": true
+    },
+    "7": {
+     "length": 32,
+     "root_identity": true,
+     "rowspace_in_constraints": true,
+     "pair0_difference_form": true
+    },
+    "8": {
+     "length": 36,
+     "root_identity": true,
+     "rowspace_in_constraints": true,
+     "pair0_difference_form": true
+    },
+    "9": {
+     "length": 40,
+     "root_identity": true,
+     "rowspace_in_constraints": true,
+     "pair0_difference_form": true
+    },
+    "10": {
+     "length": 44,
+     "root_identity": true,
+     "rowspace_in_constraints": false,
+     "pair0_difference_form": true
+    }
+   },
+   "module_product": {
+    "length": 121,
+    "root_identity": true,
+    "relation_diff_in_constraint_rowspace": true,
+    "dvec_supported_pair0_identity": true
+   },
+   "Hq_constant_on_b_classes_mod_constraints": true
+  }
+ ],
+ "even_flip_span": {
+  "11": {
+   "identity": "(v0+v1)+(v0+v2)-(v1+v2)=2v0",
+   "2_invertible_mod_q": 6
+  }
+ }
+}

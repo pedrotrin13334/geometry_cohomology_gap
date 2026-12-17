@@ -1,0 +1,603 @@
+{
+ "source": "routeB3_counterexamples",
+ "free_group_F2_abelianization": [
+  {
+   "R": 0,
+   "ball": 1,
+   "abelian_values": 1,
+   "L1_max_fiber": 1,
+   "E_inv_over_F": 1.0,
+   "beta": null,
+   "rate_L1": null,
+   "rate_log_E": null
+  },
+  {
+   "R": 1,
+   "ball": 5,
+   "abelian_values": 5,
+   "L1_max_fiber": 1,
+   "E_inv_over_F": 1.0,
+   "beta": 1.6094379124341003,
+   "rate_L1": 0.0,
+   "rate_log_E": 0.0
+  },
+  {
+   "R": 2,
+   "ball": 17,
+   "abelian_values": 13,
+   "L1_max_fiber": 2,
+   "E_inv_over_F": 0.7647058823529411,
+   "beta": 1.416606672028108,
+   "rate_L1": 0.34657359027997264,
+   "rate_log_E": -0.1341319932973397
+  },
+  {
+   "R": 3,
+   "ball": 53,
+   "abelian_values": 25,
+   "L1_max_fiber": 3,
+   "E_inv_over_F": 0.4716981132075472,
+   "beta": 1.3234306378507072,
+   "rate_L1": 0.3662040962227033,
+   "rate_log_E": -0.25047202956130704
+  },
+  {
+   "R": 4,
+   "ball": 161,
+   "abelian_values": 41,
+   "L1_max_fiber": 9,
+   "E_inv_over_F": 0.2546583850931677,
+   "beta": 1.2703510912461158,
+   "rate_L1": 0.5493061443340549,
+   "rate_log_E": -0.3419580745700388
+  },
+  {
+   "R": 5,
+   "ball": 485,
+   "abelian_values": 61,
+   "L1_max_fiber": 19,
+   "E_inv_over_F": 0.12577319587628866,
+   "beta": 1.2368297781874966,
+   "rate_L1": 0.5888877958332881,
+   "rate_log_E": -0.4146550053528344
+  },
+  {
+   "R": 6,
+   "ball": 1457,
+   "abelian_values": 85,
+   "L1_max_fiber": 49,
+   "E_inv_over_F": 0.05833905284831846,
+   "beta": 1.2140224676992009,
+   "rate_L1": 0.6486367163517711,
+   "rate_log_E": -0.4735805916174814
+  },
+  {
+   "R": 7,
+   "ball": 4373,
+   "abelian_values": 113,
+   "L1_max_fiber": 127,
+   "E_inv_over_F": 0.025840384175623142,
+   "beta": 1.1976006502018457,
+   "rate_L1": 0.6920267266369416,
+   "rate_log_E": -0.5222595332429399
+  },
+  {
+   "R": 8,
+   "ball": 13121,
+   "abelian_values": 145,
+   "L1_max_fiber": 361,
+   "E_inv_over_F": 0.011050986967456749,
+   "beta": 1.1852461598882145,
+   "rate_L1": 0.7361097447916101,
+   "rate_log_E": -0.5631544420856427
+  },
+  {
+   "R": 9,
+   "ball": 39365,
+   "abelian_values": 181,
+   "L1_max_fiber": 921,
+   "E_inv_over_F": 0.004597993141115204,
+   "beta": 1.1756258195131741,
+   "rate_L1": 0.7583844484728118,
+   "rate_log_E": -0.5980150382614158
+  },
+  {
+   "R": 10,
+   "ball": 118097,
+   "abelian_values": 221,
+   "L1_max_fiber": 2601,
+   "E_inv_over_F": 0.00187134304851097,
+   "beta": 1.1679261599661288,
+   "rate_L1": 0.7863651265448651,
+   "rate_log_E": -0.6281098898143536
+  }
+ ],
+ "free_ball_formula": [
+  {
+   "R": 0,
+   "free_reduced_ball": 1,
+   "free_sphere": 1
+  },
+  {
+   "R": 1,
+   "free_reduced_ball": 5,
+   "free_sphere": 4
+  },
+  {
+   "R": 2,
+   "free_reduced_ball": 17,
+   "free_sphere": 12
+  },
+  {
+   "R": 3,
+   "free_reduced_ball": 53,
+   "free_sphere": 36
+  },
+  {
+   "R": 4,
+   "free_reduced_ball": 161,
+   "free_sphere": 108
+  },
+  {
+   "R": 5,
+   "free_reduced_ball": 485,
+   "free_sphere": 324
+  },
+  {
+   "R": 6,
+   "free_reduced_ball": 1457,
+   "free_sphere": 972
+  },
+  {
+   "R": 7,
+   "free_reduced_ball": 4373,
+   "free_sphere": 2916
+  },
+  {
+   "R": 8,
+   "free_reduced_ball": 13121,
+   "free_sphere": 8748
+  },
+  {
+   "R": 9,
+   "free_reduced_ball": 39365,
+   "free_sphere": 26244
+  },
+  {
+   "R": 10,
+   "free_reduced_ball": 118097,
+   "free_sphere": 78732
+  }
+ ],
+ "cyclic_C100_radius_growth": [
+  {
+   "R": 0,
+   "ball": 1,
+   "f": 1,
+   "ratio_2step": 5.0
+  },
+  {
+   "R": 1,
+   "ball": 3,
+   "f": 3,
+   "ratio_2step": 2.3333333333333335
+  },
+  {
+   "R": 2,
+   "ball": 5,
+   "f": 5,
+   "ratio_2step": 1.8
+  },
+  {
+   "R": 3,
+   "ball": 7,
+   "f": 7,
+   "ratio_2step": 1.5714285714285714
+  },
+  {
+   "R": 4,
+   "ball": 9,
+   "f": 9,
+   "ratio_2step": 1.4444444444444444
+  },
+  {
+   "R": 5,
+   "ball": 11,
+   "f": 11,
+   "ratio_2step": 1.3636363636363635
+  },
+  {
+   "R": 6,
+   "ball": 13,
+   "f": 13,
+   "ratio_2step": 1.3076923076923077
+  },
+  {
+   "R": 7,
+   "ball": 15,
+   "f": 15,
+   "ratio_2step": 1.2666666666666666
+  },
+  {
+   "R": 8,
+   "ball": 17,
+   "f": 17,
+   "ratio_2step": 1.2352941176470589
+  },
+  {
+   "R": 9,
+   "ball": 19,
+   "f": 19,
+   "ratio_2step": 1.2105263157894737
+  },
+  {
+   "R": 10,
+   "ball": 21,
+   "f": 21,
+   "ratio_2step": 1.1904761904761905
+  },
+  {
+   "R": 11,
+   "ball": 23,
+   "f": 23,
+   "ratio_2step": 1.173913043478261
+  },
+  {
+   "R": 12,
+   "ball": 25,
+   "f": 25,
+   "ratio_2step": 1.16
+  },
+  {
+   "R": 13,
+   "ball": 27,
+   "f": 27,
+   "ratio_2step": 1.1481481481481481
+  },
+  {
+   "R": 14,
+   "ball": 29,
+   "f": 29,
+   "ratio_2step": 1.1379310344827587
+  },
+  {
+   "R": 15,
+   "ball": 31,
+   "f": 31,
+   "ratio_2step": 1.1290322580645162
+  },
+  {
+   "R": 16,
+   "ball": 33,
+   "f": 33,
+   "ratio_2step": 1.121212121212121
+  },
+  {
+   "R": 17,
+   "ball": 35,
+   "f": 35,
+   "ratio_2step": 1.1142857142857143
+  },
+  {
+   "R": 18,
+   "ball": 37,
+   "f": 37,
+   "ratio_2step": 1.1081081081081081
+  },
+  {
+   "R": 19,
+   "ball": 39,
+   "f": 39,
+   "ratio_2step": 1.1025641025641026
+  },
+  {
+   "R": 20,
+   "ball": 41,
+   "f": 41,
+   "ratio_2step": 1.0975609756097562
+  },
+  {
+   "R": 21,
+   "ball": 43,
+   "f": 43,
+   "ratio_2step": 1.0930232558139534
+  },
+  {
+   "R": 22,
+   "ball": 45,
+   "f": 45,
+   "ratio_2step": 1.0888888888888888
+  },
+  {
+   "R": 23,
+   "ball": 47,
+   "f": 47,
+   "ratio_2step": 1.0851063829787233
+  },
+  {
+   "R": 24,
+   "ball": 49,
+   "f": 49,
+   "ratio_2step": 1.0816326530612246
+  },
+  {
+   "R": 25,
+   "ball": 51,
+   "f": 51,
+   "ratio_2step": 1.0784313725490196
+  },
+  {
+   "R": 26,
+   "ball": 53,
+   "f": 53,
+   "ratio_2step": 1.0754716981132075
+  },
+  {
+   "R": 27,
+   "ball": 55,
+   "f": 55,
+   "ratio_2step": 1.0727272727272728
+  },
+  {
+   "R": 28,
+   "ball": 57,
+   "f": 57,
+   "ratio_2step": 1.0701754385964912
+  },
+  {
+   "R": 29,
+   "ball": 59,
+   "f": 59,
+   "ratio_2step": 1.0677966101694916
+  },
+  {
+   "R": 30,
+   "ball": 61,
+   "f": 61,
+   "ratio_2step": 1.0655737704918034
+  },
+  {
+   "R": 31,
+   "ball": 63,
+   "f": 63,
+   "ratio_2step": 1.0634920634920635
+  },
+  {
+   "R": 32,
+   "ball": 65,
+   "f": 65,
+   "ratio_2step": 1.0615384615384615
+  },
+  {
+   "R": 33,
+   "ball": 67,
+   "f": 67,
+   "ratio_2step": 1.0597014925373134
+  },
+  {
+   "R": 34,
+   "ball": 69,
+   "f": 69,
+   "ratio_2step": 1.0579710144927537
+  },
+  {
+   "R": 35,
+   "ball": 71,
+   "f": 71,
+   "ratio_2step": 1.056338028169014
+  },
+  {
+   "R": 36,
+   "ball": 73,
+   "f": 73,
+   "ratio_2step": 1.0547945205479452
+  },
+  {
+   "R": 37,
+   "ball": 75,
+   "f": 75,
+   "ratio_2step": 1.0533333333333332
+  },
+  {
+   "R": 38,
+   "ball": 77,
+   "f": 77,
+   "ratio_2step": 1.051948051948052
+  },
+  {
+   "R": 39,
+   "ball": 79,
+   "f": 79,
+   "ratio_2step": 1.0506329113924051
+  },
+  {
+   "R": 40,
+   "ball": 81,
+   "f": 81,
+   "ratio_2step": 1.0493827160493827
+  },
+  {
+   "R": 41,
+   "ball": 83,
+   "f": 83,
+   "ratio_2step": 1.0481927710843373
+  },
+  {
+   "R": 42,
+   "ball": 85,
+   "f": 85,
+   "ratio_2step": 1.0470588235294118
+  },
+  {
+   "R": 43,
+   "ball": 87,
+   "f": 87,
+   "ratio_2step": 1.0459770114942528
+  },
+  {
+   "R": 44,
+   "ball": 89,
+   "f": 89,
+   "ratio_2step": 1.0449438202247192
+  },
+  {
+   "R": 45,
+   "ball": 91,
+   "f": 91,
+   "ratio_2step": 1.043956043956044
+  },
+  {
+   "R": 46,
+   "ball": 93,
+   "f": 93,
+   "ratio_2step": 1.043010752688172
+  },
+  {
+   "R": 47,
+   "ball": 95,
+   "f": 95,
+   "ratio_2step": 1.0421052631578946
+  },
+  {
+   "R": 48,
+   "ball": 97,
+   "f": 97,
+   "ratio_2step": 1.0309278350515463
+  },
+  {
+   "R": 49,
+   "ball": 99,
+   "f": 99,
+   "ratio_2step": 1.0101010101010102
+  },
+  {
+   "R": 50,
+   "ball": 100,
+   "f": 100,
+   "ratio_2step": 1.0
+  },
+  {
+   "R": 51,
+   "ball": 100,
+   "f": 100,
+   "ratio_2step": 1.0
+  },
+  {
+   "R": 52,
+   "ball": 100,
+   "f": 100,
+   "ratio_2step": 1.0
+  },
+  {
+   "R": 53,
+   "ball": 100,
+   "f": 100,
+   "ratio_2step": 1.0
+  },
+  {
+   "R": 54,
+   "ball": 100,
+   "f": 100,
+   "ratio_2step": 1.0
+  },
+  {
+   "R": 55,
+   "ball": 100,
+   "f": 100,
+   "ratio_2step": 1.0
+  },
+  {
+   "R": 56,
+   "ball": 100,
+   "f": 100,
+   "ratio_2step": 1.0
+  },
+  {
+   "R": 57,
+   "ball": 100,
+   "f": 100,
+   "ratio_2step": 1.0
+  },
+  {
+   "R": 58,
+   "ball": 100,
+   "f": 100,
+   "ratio_2step": 1.0
+  },
+  {
+   "R": 59,
+   "ball": 100,
+   "f": 100,
+   "ratio_2step": null
+  },
+  {
+   "R": 60,
+   "ball": 100,
+   "f": 100,
+   "ratio_2step": null
+  }
+ ],
+ "inverse_expectation_vs_density": [
+  {
+   "R": 4,
+   "beta": 1.0,
+   "design": "mass e^-etaR singletons + one huge fiber",
+   "eta": 0.5,
+   "poly_mass": 0.1353352832366127,
+   "E_inv_over_F": 0.15117216994868052,
+   "log_E_over_R": -0.4723339733410047
+  },
+  {
+   "R": 4,
+   "beta": 1.0,
+   "design": "all fibers of exponential size e^(gamma R), gamma=0.4 beta",
+   "gamma": 0.4,
+   "F": 4.953032424395115,
+   "poly_mass": 0.0,
+   "E_inv_over_F": 0.2018965179946554,
+   "log_E_over_R": -0.4,
+   "implied_class_rate": 0.6
+  },
+  {
+   "R": 8,
+   "beta": 1.0,
+   "design": "mass e^-etaR singletons + one huge fiber",
+   "eta": 0.5,
+   "poly_mass": 0.01831563888873418,
+   "E_inv_over_F": 0.018644957304283363,
+   "log_E_over_R": -0.4977724444103077
+  },
+  {
+   "R": 8,
+   "beta": 1.0,
+   "design": "all fibers of exponential size e^(gamma R), gamma=0.4 beta",
+   "gamma": 0.4,
+   "F": 24.532530197109352,
+   "poly_mass": 0.0,
+   "E_inv_over_F": 0.04076220397836621,
+   "log_E_over_R": -0.4,
+   "implied_class_rate": 0.6
+  },
+  {
+   "R": 12,
+   "beta": 1.0,
+   "design": "mass e^-etaR singletons + one huge fiber",
+   "eta": 0.5,
+   "poly_mass": 0.0024787521766663585,
+   "E_inv_over_F": 0.002484881159039942,
+   "log_E_over_R": -0.4997942036584237
+  },
+  {
+   "R": 12,
+   "beta": 1.0,
+   "design": "all fibers of exponential size e^(gamma R), gamma=0.4 beta",
+   "gamma": 0.4,
+   "F": 121.51041751873497,
+   "poly_mass": 0.0,
+   "E_inv_over_F": 0.008229747049020023,
+   "log_E_over_R": -0.4000000000000001,
+   "implied_class_rate": 0.6
+  }
+ ],
+ "finite_window_note": "Residual finiteness of F_2 gives, for every R0, a finite 2-generated quotient with girth > 2R0-1 whose Cayley ball B_{R0} is the free ball. Hence fixed-radius ball-size/stage-1 data at radii <=R0 cannot distinguish quotients with different later relations; no uniform-in-R bound follows."
+}

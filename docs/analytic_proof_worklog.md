@@ -3359,8 +3359,13 @@ Consequences:
   a separate class, while commutator fibers over nonidentity quotient
   classes are controlled by `|K cap G'|`.
 - For a central extension with `K cap G'=1` (e.g. a central direct
-  factor), every `r_{G,K}(g)=1`, so `|[g]_G|=|[\pi(g)]_Q|` — the
-  exact conjugacy-lifting condition of Lemma 43 holds globally.
+  factor), every `r_{G,K}(g)=1`, so class size is preserved:
+  `|[g]_G|=|[\pi(g)]_Q|`. AUDIT CLARIFICATION: this is NOT uniqueness
+  of a `G`-class over a `Q`-class: for `G=Q x K` there are `|K|`
+  `G`-classes over each `Q`-class, each meeting every `K`-coset in the
+  `Q`-class in exactly one point. "Conjugacy lifting" here means
+  `|[g]_G|=|[\pi(g)]_Q|` (fiber size one per coset), not a bijection of
+  class sets.
 **Audit:** the homomorphism property uses centrality of `K`; the image
 is contained in `G'` because commutators lie in `G'`. No hidden
 hypotheses beyond `K<=Z(G)`. Labelled PROVED.
@@ -3404,10 +3409,13 @@ elements lying in the kernel `N`. This is complementary to Lemma 42:
 For example, if `N` is a direct product of many nonabelian simple
 factors or any kernel with a large number of `N`-classes hit by the
 ball, this screen can reach 17 even when `C_G(N)` is small. In a normal
-series, the same estimate can bound each nonabelian layer term `c_i` by
-`ceil(d_i/|G/N_{i-1}|)` where `d_i` counts internal classes of
-`N_i/N_{i-1}` met by the ball image. If `N` is abelian, `d_N(B)=|B cap N|`
-and this reduces to `ceil(|B cap N|/|G/N|)`, the orbit-size bound.
+series with layers `K_i=N_i/N_{i-1}` in `H_i=G/N_{i-1}`, the same
+estimate bounds each nonabelian layer term `c_i` by
+`ceil(d_{K_i}(L_i)/|G/N_i|)=ceil(d_{K_i}(L_i)/|H_i/K_i|)` (NOT
+`|G/N_{i-1}|`; that would be a weaker valid bound). The sharpened
+Lemma 45 factor is `o_i=[H_i:K_i C_{H_i}(K_i)]`. If `N` is abelian,
+`d_N(B)=|B cap N|` and the single-kernel form reduces to
+`ceil(|B cap N|/|G/N|)`, the orbit-size bound.
 **Audit:** proof is orbit-stabilizer for the action of `G/N` on the set
 of `N`-conjugacy classes plus Lemma 35; no hidden hypotheses beyond
 `N normal` and `1 in B`. Labelled PROVED.
@@ -3464,9 +3472,12 @@ c_N(B)\ \ge\ \max\left\{
 \]
 and the quotient `Q=G/N` is cleared as soon as
 `E_cl^{G/N}(pi B_8) + c_N(B)_lower - 1 >= 17` using either (or the max)
-of the two proved lower bounds. The same replacement of `|H_i|` by
-`[H_i : K_i C_{H_i}(K_i)]` sharpens the nonabelian layer terms in
-Corollary 44.1 and the normal-series bound Corollary 42.1.
+of the two proved lower bounds. For a normal-series layer
+`K_i normal in H_i`, keep the centralizer term `ceil(|L_i||C_{H_i}(K_i)|/|H_i|)`
+of Corollary 42.1 with denominator `|H_i|`, and take its maximum with
+the Lemma 45 fusion term `ceil(d_{K_i}(L_i)/o_i)`, where
+`o_i=[H_i:K_i C_{H_i}(K_i)]`. (Replacing `|H_i|` by `o_i` inside the
+centralizer term is invalid and can only enlarge the unproved number.)
 
 ## Lemma 46 (normal-series layer class-function bound, 2026-12-17)
 **Status: PROVED.** In the normal-series notation of Corollary 35.2,
@@ -3529,23 +3540,25 @@ are met. QED. For a quotient `Q=G_m/N` with ball image `B_Q=pi(B_8)`,
 if `M_Q=max_{x in B_Q}|[x]_Q|`, then
 `E_cl^{G_m}(B_8)>=E_cl^Q(B_Q)>=ceil(|B_Q|/M_Q)` by Lemma 1.
 
-### Corollary 47.1 (class-2 p-group class-size screen)
-If `Q` is a nilpotency-class-2 finite `p`-group (so `Q'<=Z(Q)`), then
-for every `x in Q` the map `q |-> [q,x]` has kernel `C_Q(x)` and image
-`[Q,x] subset Q'`, so
-`|[x]_Q|=[Q:C_Q(x)] <= |Q'|`.
+### Corollary 47.1 (universal derived-class-size screen)
+For ANY finite group `Q` and `x in Q`, the map from right cosets
+`G/C_Q(x)` to `Q'` given by `g C_Q(x) |-> g x g^{-1} x^{-1}=[g,x]`
+is well-defined (if `g'=g c` with `c in C_Q(x)`, then `g' x g'^{-1}x^{-1}
+= g x g^{-1}x^{-1}`) and injective (equality implies
+`g_2^{-1}g_1 in C_Q(x)`). Its image lies in `Q'`, so
+`|[x]_Q|=[Q:C_Q(x)] <= |Q'|` for every finite group `Q` (not only
+class-2 groups).
 Hence for any ball image `B_Q=pi(B_8)`,
 \[
 E_{\mathrm{cl}}^Q(B_Q)\ \ge\ \left\lceil \frac{|B_Q|}{|Q'|}\right\rceil.
 \]
-In particular, a class-2 `p`-group quotient family is cleared when
-`|pi(B_8)| > 16 |Q'|` (i.e. `ceil(|B_Q|/|Q'|)>=17`), complementing the
-derived/quota screens. For general (higher-class) `p`-groups, the
-bound uses `M_Q=max class size` directly; when `M_Q` is small relative
-to `|B_Q|` it clears the quotient.
-**Audit:** proof is a one-line class partition; Corollary 47.1 uses the
-standard commutator-map kernel/image bound valid exactly in class 2.
-Labelled PROVED.
+In particular any quotient family (p-group or not) with
+`|B_Q| > 16 |Q'|` is cleared. For class-2 `p`-groups this gives the
+previous class-2 screen; for general groups it applies universally.
+**Audit:** proof is a one-line class partition plus the injection of
+cosets into `Q'` just proved; valid for all finite groups. (The earlier
+claim that this held only in class 2 was too restrictive.) Labelled
+PROVED.
 
 ## Lemma 48 (split cyclic-by-abelian exact class formula, 2026-12-17)
 **Status: PROVED.** Let `E = M semidirect_A C_r` be a split extension
@@ -3924,7 +3937,7 @@ c_N(B)\ \ge\
 \max\left\{
 \left\lceil\frac{|B\cap N|\,|C_{G_m}(N)|}{|G_m|}\right\rceil,\
 \left\lceil\frac{d_N(B)}{o_N}\right\rceil,\
-t_F^{N}(B)/o_N
+\left\lceil\frac{t_F^{N}(B)}{o_N}\right\rceil
 \right\},
 \]
 with `o_N=[G_m:N C_{G_m}(N)]`, `d_N(B)` internal `N`-class count, and
@@ -4049,8 +4062,10 @@ reaches 17:
    extensions with fixed-point-free action; cyclic/abelian quotient
    affine orbit counts.
 5. **General abelian-kernel / coset-fiber bounds** (Lemma 38,
-   Corollaries 38.2, 43.1): `o_0(B_Q)+sum_D max_q ceil(b_{D,q}/r_D)`
-   for arbitrary actions and normal kernels.
+   Corollaries 38.2, 43.1): for abelian kernels
+   `o_0(B_Q)+sum_{D!=1} max_q ceil(b_{D,q}/r_D)`; for arbitrary normal
+   kernels use the full Corollary 43.1 sum over ALL quotient classes
+   including `D={1}`, i.e. `sum_D max_{q in D} ceil(b_{D,q}/r_D)`.
 6. **Class-size / stratified screens** (Lemmas 47, 52,
    Corollaries 47.1, 47.2, 52.1):
    `sum_u ceil(|B_u|/M_u)` per class-function stratum; for class-2
@@ -4342,12 +4357,15 @@ Apply Lemma 45 to the normal subgroup `K_i` of `H_i` to get
 `c_i >= ceil(d_{K_i}(L_i)/o_i)` (the `H_i`-class count inside `K_i`).
 Then Corollary 35.2 (telescoped Lemma 35 over the normal series) gives
 the final inequality. QED.
-This is the universal collision-weighted normal-series screen; it
-subsumes Lemma 46 (class-function tuples), Lemma 61 (single kernel), and
-the central/upper/lower/exponent-`p`/derived/hypercentral series
-bounds whenever their layer data are replaced by collision sums. It
-also allows different class functions `F_i` on each layer and different
-outer fusion indices `o_i`.
+This is the universal collision-weighted normal-series screen. It
+combines with (does not replace) Lemma 46 (class-function tuples): the
+collision term and the tuple term `t_i` are distinct lower bounds on
+the same layer class count `c_i` and should be combined by taking the
+maximum. It also contains Lemma 61 (single kernel) and the
+central/upper/lower/exponent-`p`/derived/hypercentral series bounds
+whenever their layer data are replaced by collision sums, and allows
+different class functions `F_i` and outer fusion indices `o_i` per
+layer.
 **Audit:** elementary composition of Lemma 60 (applied layerwise to
 each `K_i`), Lemma 45 and Corollary 35.2; all sums are over disjoint
 `K_i`-classes in disjoint layers. No hidden hypotheses beyond a normal
@@ -4434,9 +4452,11 @@ length `<= d`, with derived series
 ball with `1 in B`. Then `E_cl^Q(B)` admits the following proved
 recursive lower bound `L(Q,B)`:
 - **Base `d=1` (abelian):** `L(Q,B)=|B|` (Lemma 3).
-- **Base `d=2` (metabelian):** `L(Q,B)` is the exact affine-orbit
-  formula of Corollary 53.3 (in particular the ceiling screen
-  `sum_{h in Q/Q'} ceil(|B cap C_h|/(tau_h |Q/Q'|))`).
+- **Base `d=2` (metabelian):** define `L(Q,B)` operationally as the
+  computable ceiling screen of Corollary 53.3:
+  `L(Q,B)=sum_{h in Q/Q'} ceil(|B cap C_h|/(tau_h |Q/Q'|))`
+  (which is a proved lower bound from the exact affine-orbit formula;
+  the exact orbit counts `o_h(B)` need not be known).
 - **Step `d>=3`:** put `N=Q^{(d-1)}` (abelian normal) and
   `H=Q/N` (solvable derived length `<=d-1`, quotient map `pi`). Then
   \[
@@ -4559,12 +4579,13 @@ radical, `pi:Q->Q/R`, and `B subset Q` with `1 in B`.
    E_{\mathrm{cl}}^Q(B)\ \ge\ E_{\mathrm{cl}}^{Q/R}(\pi B)
      + \left\lceil\frac{R_{\mathrm{layers}}(B\cap R)}{o_R}\right\rceil -1.
    \]
-4. The quotient `Q/R` is solvable-radical-free; `E_cl^{Q/R}(\pi B)` is
-   bounded below by any of the quotient screens of Theorem 58
-   (class-function tuples, direct/Sylow products, fusion/divisibility,
-   etc.). For `m<=4`, `Q/R=1` (`Q` solvable) and the whole bound is
-   Theorem 64; for general `m`, the non-solvable part is confined to
-   the fixed simple-section pool of Corollary 28.5.
+4. Assume `Q` is a quotient of an `m`-ary level quotient (needed for
+   the simple-section pool). The quotient `Q/R` is solvable-radical-free;
+   `E_cl^{Q/R}(\pi B)` is bounded below by any of the quotient screens
+   of Theorem 58 (class-function tuples, direct/Sylow products,
+   fusion/divisibility, etc.). For `m<=4`, `Q/R=1` (`Q` solvable) and
+   the whole bound is Theorem 64; for general `m`, the non-solvable
+   part is confined to the fixed simple-section pool of Corollary 28.5.
 Proof. Apply Theorem 62 to the finite group `R` and subset `B cap R`
 (Theorem 62 only needs a normal series of the group in question and a
 subset containing `1`), then Lemma 45 to `R normal in Q`, then Lemma 35
@@ -4585,9 +4606,8 @@ and the chief-factor structure theorem). Let `Q` be any finite group and
 \[
 Q=Q_0 \triangleright Q_1 \triangleright \cdots \triangleright Q_s=1
 \]
-a chief series (each `Q_i normal in Q`? more generally `Q_i normal in
-Q_{i-1}` and each chief factor `K_i=Q_{i-1}/Q_i` is a minimal normal
-subgroup of `H_i=Q/Q_i`). By the standard finite-group chief-factor
+a chief series (each `Q_i normal in Q` and each chief factor
+`K_i=Q_{i-1}/Q_i` is a minimal normal subgroup of `H_i=Q/Q_i`). By the standard finite-group chief-factor
 classification, each `K_i` is either elementary abelian (`C_p^r`) or a
 direct power `S^k` of a nonabelian finite simple group `S`. Put
 `B_i=pi_{Q/Q_i}(B)` and `L_i=B_i cap K_i` (the ball elements lying in
@@ -4614,11 +4634,12 @@ plus class-function tuples and collision sums inside `K_i`
   coordinate `S`-class `k`-tuples, so `d_{K_i}(L_i)` is the number of
   distinct coordinate `S`-class tuples of `L_i` (Lemma 57), and a
   product subset gives `d>=prod E_cl^S`.
-Proof. Apply Lemma 35 successively to the extensions
-`Q/Q_{i} -> Q/Q_{i-1}` (equivalently telescope Corollary 35.2 for the
-chief series): `E_cl^{Q/Q_{i-1}}(B_{i-1}) >=
-E_cl^{Q/Q_i}(B_i)+c_i-1`; summing from `i=1` to `s` with
-`Q/Q_s` trivial gives `E_cl^Q(B)>=1+sum_i(c_i-1)`. The stated bounds
+Proof. Apply Lemma 35 successively to the quotient maps
+`Q/Q_{i-1} -> Q/Q_i` with normal kernel `K_i=Q_{i-1}/Q_i`
+(equivalently telescope Corollary 35.2 for the chief series):
+`E_cl^{Q/Q_{i-1}}(B_{i-1}) >= E_cl^{Q/Q_i}(B_i)+c_i-1`; summing from
+`i=1` to `s` with `Q/Q_s` trivial gives
+`E_cl^Q(B)>=1+sum_i(c_i-1)`. The stated bounds
 for `c_i` are Lemmas 42, 45, 51, 61 and Theorem 62; the description of
 `K_i` as elementary abelian or `S^k` is the chief-factor theorem.
 QED.
@@ -4711,3 +4732,1478 @@ order `>=17`, the powers `h^k`, `|k|<=8`, give 17 distinct elements in
 `B_8(P)`). Lemma 55 gives the commutator budget. QED.
 **Audit:** direct consequence of Lemmas 1, 3, 7 and 18; no hidden
 hypotheses. Labelled PROVED.
+
+## Asymptotic route report integration (Routes A/B/C, 2026-12-17)
+Full report: `docs/agent_routes_ab_report.md`; data summary:
+`output/route_ab_data_summary.json`.
+- **RA1 (PROVED):** for a faithful f.g. self-similar group G, the level
+  derived lengths `ell_n` are uniformly bounded iff G is solvable (and
+  the bound equals derived length): G^{(d)}=1 => (G_n)^{(d)}=1; bounded
+  ell_n<=D => G^{(D)}<=intersection St_G(n)=1.
+- **RA2 (=Lemma29), RA3 (=Corollary28.5):** bounded-exponent Burnside
+  excluded; fixed-alphabet composition factors in the finite pool of
+  simple sections of subgroups of S_m.
+- **RA4 (PROVED UNDER HYPOTHESES, literature):** S' (type-poor
+  finite-state exponential-growth => virtually free or solvable) plus
+  free-product / Breuillard-de Cornulier theorems implies T.
+- **RA5 (PROVED UNDER HYPOTHESES):** (Cover)+(L1')+(D') => type-poor =>
+  solvable: exp(c ell_n^2)<=exp(epsilon C n) gives ell_n=o(sqrt n),
+  then (D') forces bounded ell_n, then RA1.
+- **RB1 (PROVED):** transfer shell implication: if
+  f_{W_n}(R_n)>=exp(c R_n) along R_n->infinity then f_G(R_n)>=exp(c R_n).
+- **RB2/RB3 (PROVED UNDER HYPOTHESES):** typical-fiber lemma T gives
+  exp((beta-delta-o(1))R) classes; radius-growth lemma
+  f_{W_m}(2m+2)>=p f_{W_m}(2m) gives f_{W_n}(2n)>=p^{n-m0}.
+- **RB4 (COMPUTATIONAL):** atlas diagonal exact counts/rates/multipliers,
+  free-ball girth 9, depth-4 fiber mass 92.6% in <=8R fibers, margin
+  0.462; supports RB2/RB3, not proof.
+- **RC1 (PROVED UNDER HYPOTHESES):** fixed-radius F_8 does not imply T;
+  one needs a scaled/diagonal statement E_cl^{G_{n_j}}(B_{R_j})>=
+  exp(c R_j) (RC-H1/H2), which then gives T by transfer.
+Open goals recorded there: A-G1..A-G5 (S', D', L1', unbounded-exponent
+p-groups/regular-like, Step-1 rigor), B-G1..B-G4 (radius-growth or T,
+centralizer genericity, density product, length-graded residual loss /
+addressing cost), C-G1..C-G2 (scaled finite-window theorem).
+
+## G3 fork report integration with audit corrections (2026-12-17)
+Report: `docs/agent_g3_state_alphabet_report.md`; scripts/outputs
+`scripts/g3_state_alphabet_audit.py` (+ json),
+`scripts/g3_census_state_audit.py` (+ json),
+`scripts/g3_twin_orbit_random_check.py` (+ json).
+- **Lemma G3-A (PROVED, audited):** under tight budget
+  `E_cl^{G_m}(B_8)=E_P=16`, `S_eff` injects into `P\{1}`, meets at most
+  `r<=16` root `P`-classes; states in the same root class are
+  `G_m`-conjugate (same order/cycle type/abelian images); `G_m` is
+  normally generated by at most `r<=16` elements; every quotient is
+  generated by elements in at most 16 conjugacy classes; every abelian
+  quotient is generated by at most 16 elements. AUDIT: the claim
+  `d(Q)<=16` was removed (normal generation by r elements does not bound
+  abstract minimal generator number, e.g. simple groups); the order
+  bound holds only for images of the state generators, not arbitrary
+  quotient elements.
+- **Lemma G3-B (PROVED):** twin-reduced alphabet bound
+  `A <= sum_{s=1}^N tau_s(P) s ((g+1)^g)^s`; unbounded A implies
+  unbounded state count g or unbounded root group/order orbit degree
+  (conditional reduction to conjugate-generator or G1 sparse-orbit
+  residual).
+- **Lemma G3-C (PROVED):** tight-budget normal-generation /
+  16-class generating property for every quotient (same audit
+  correction).
+- **Computational (COMPUTATIONAL):** 120 rerank cores `g3={2:78,3:40,4:2}`
+  root classes `{1:32,2:67,3:21}` max root-class multiplicity 4, E_P=3
+  mostly; 459 census cores `g3<=3`, 0 twin-compressible; 500 g3>=5 probe
+  records 0 stage1/2; 12/12 random twin-orbit deletions match level2/3
+  orders.
+- Open G3 goals unchanged: uniform g3 threshold; decorated-orbit class
+  splitting (G3-goal2=G1); bound conjugate state generators.
+
+## G2 fork report integration (2026-12-17)
+Report: `docs/agent_g2_delayed_kernel_report.md`; script/output:
+`scripts/g2_delayed_kernel_audit.py`, `output/g2_delayed_kernel_audit.json`.
+- **G2-P1 (PROVED):** for standard odd-q cyclic seeds `P=V semidirect C_q`
+  on `2q` letters and `J=ker(G->P)`, the map
+  `Phi(g)=sum_{a in A} pi_q(section_a(g)) in C_q` is a group homomorphism
+  `J->C_q` invariant under `G`-conjugation, hence a conjugacy invariant on
+  `J`. It vanishes on `w=H^q` (constant on q-cycles gives `q(k0+k1)=0`),
+  consistent with Lemma 24.
+- **G2-P2 (PROVED):** short-relator normal-generation reduction: with free
+  presentation `R=ker(F->P)` normally generated by `Rel`, tight budget
+  kills `theta(r)` for all short `|r|<=8`, so `K=ker(G_m->P)` is normally
+  generated by long-relator images; general budget bounds the number of
+  distinct short-relator kernel classes by `16-E_P`. This formalizes the
+  normal-generation requirement behind Corollary 25.2.
+- **G2-C (COMPUTATIONAL):** exhaustive inversion-parity check over all even
+  masks and rotation parts for standard q=5,9,11 masks: for every nonzero
+  rotation part (including q=9 proper divisors d=3,6) the M-inversion
+  equation `k(a)=-k(M^{-1}a)` has only the zero solution (rotation 0 has
+  nonzero solutions but is 2-element/short-kernel). Removes the composite
+  q=9 caveat for these masks under M-inversion, stated as
+  PROVED UNDER HYPOTHESIS + COMPUTATIONAL.
+- **G2-D / relator accounting (OPEN):** q-primary kernel not proved
+  normally generated by `H^q` alone when H-sections/extra states are
+  allowed; long commutator/module-product relators can carry odd-order
+  images; a unipotent-module construction illustrates why abstract
+  short-relator lifting alone cannot rule out derived-invisible delayed
+  kernels. Remaining tasks recorded: normal generation by `H^q`, derived
+  invisible without M-inversion, extra state generators with distinct
+  roots, and general abelianization class-count threshold for arbitrary
+  section patterns.
+
+## G1 fork report integration (2026-12-17)
+Report: `docs/agent_g1_sparse_orbit_report.md`; script/output:
+`scripts/g1_sparse_orbit_splitting_check.py`,
+`output/g1_sparse_orbit_splitting_check.json` (90 records; m=11,13,17,19,23,29).
+- **Lemma G1.1 (PROVED):** the root-only dihedral `{I,R,S}` template
+  (all transition sections identity, `R`=rotation `r(i)=i+1`,
+  `S`=reflection `s(i)=-i`) has `G_n ≅ D_m` for all `n>=1` (levels
+  stabilize; trivial section-state subgroup, Lemma 17/25).
+- **Lemma G1.2 (PROVED):** for the partial rotation-support template
+  (`R`-sections `R` on `T`, identity elsewhere; `S` root-only) with
+  `0<|T|<m` and `m ∤ |T|` (all prime `m` and nonempty proper `T`), the
+  word `R^m` is a nonidentity element of
+  `ker(G_2->D_m)` (its first-level section is `r^{|T|}≠1`), so
+  `L_2 cap J_2 != {1}` and the Lemma 25 sufficient criterion does not
+  apply; for `m>=11` this delayed kernel word has length `>8` and is
+  invisible in `B_8`.
+- **Lemma G1.3 (PROVED):** for odd `m>=17`, the root-only dihedral ball
+  `B_8(D_m)` with symmetric generators `r,s` has size 32 and meets
+  exactly 10 `D_m`-classes (identity, 8 rotation classes `{r^{±j}}`,
+  1 reflection class).
+- **COMPUTATIONAL:** for nonempty proper `T`, `B_8=731`
+  (`beta~0.823`, last ratio ~1.95). Depth-3 cycle-type + root-class LB:
+  m=11 min16 (exceptions complement_singleton and two random size8/9
+  supports; max25); m=13 min17; m=17 min18; m=19 min18; m=23 min18;
+  m=29 min18. Additional `S` self-sections: `B_8=764/766`, LB 25-28.
+  For m=11 complement case, GAP: `|G_3|≈1.79e24`,
+  `AbelianInvariants(G_3)=[2,121]`.
+- **GOAL/CONJECTURE G1-D (CORRECTED by G1d track):** the original claim
+  "for every odd prime `m>=13` and nonempty proper `T⊂Z/m`" is FALSE as
+  a cycle-type-only statement: at m=13 cosingleton shifts missing
+  `t in {1,2,3,9,10,11}` have LB=16, and m=11 cosingleton shifts have
+  LB 15-16. The revised goal G1-D' is for `m>=17`; m=11,13 low cases
+  need abelianization/exact-class screens; extension to arbitrary sparse
+  large-orbit root actions remains open.
+
+## G3 follow-up report integration (2026-12-17)
+Report: `docs/agent_g3b_report.md`; scripts/outputs:
+`scripts/g3b_abelian_ball_check.py`, `g3b_core_state_audit.py`,
+`g3b_twin_orbit_check.py`, `g3b_high_g3_probe.py` and matching
+`output/g3b_*.json`.
+- **Lemma G3-D (PROVED, audited):** if `G_m` has a surjection onto an
+  elementary abelian `p`-group `V=F_p^d` with `p^d>=17`, then
+  `|pi(B_8)|>=17`, hence `E_cl^{G_m}(B_8)>=17`. Proof by choosing basis
+  images from the generating set and explicit coefficient-box subsets
+  for all cases (d=1,p>=17; p=2,d>=5; p=3,d>=3; p=5,d>=2; p=7,d>=2;
+  p>=11,d>=2). Valid.
+- **Corollary G3-E (PROVED):** in any surviving `E_cl(B_8)<=16`
+  candidate: every elementary abelian quotient has order `<=16`; for
+  every abelian quotient `A`, `dim_{F_p}(A/pA)<=floor(log_p16)`
+  (explicit rank table; no prime `>=17` divides `|A|` or `|G_m^ab|`);
+  for every finite p-group quotient `Q`, `|Q/Phi(Q)|<=16` hence
+  `d(Q)<=4(p=2), <=2(p=3), <=1(p>=5)`; for `p>=17`, `Q=1`; for
+  `p in {5,7,11,13}`, `Q` is trivial or `C_p` (uses all generator images
+  having order `<=16` and lying in the unique order-p subgroup of a
+  cyclic p-group); p=3 at most 2-generated with generator-image orders
+  `<=9`; p=2 at most 4-generated with generator-image orders `<=16`.
+  **AUDIT CORRECTION (G3f-A2):** the generator-image order conclusions in
+  nonabelian p-group quotients are FALSE/unsupported: D64 (d=2) has a
+  generator of order 32 with E_cl(B8)=11<=16. Keep only
+  |Q/Phi(Q)|<=16, rank bounds d<=4/2/1, p>=5 cyclic/abelian consequences
+  and p>=17 Q=1.
+- **Lemma G3-F (PROVED):** tight-budget conjugate-state witness
+  dichotomy: if `s,t in S_eff` have P-conjugate roots and `ell` is
+  minimal root-conjugator state-word length, `u=w t w^{-1}s^{-1}` is a
+  kernel word of length `<=2ell+2`; if nontrivial then `ell>=4` and `u`
+  is a delayed kernel word (G2 residual); if `ell<=3` then `u=1` and
+  `s=w t w^{-1}` is a bounded-length conjugacy relation (`<=7`); it is
+  word-redundant only if `w` avoids `s` (and/or the expressed state),
+  see G3e audit correction S3 counterexample and G3d-5 avoiding form.
+- **Corollary G3-G (PROVED):** tight-budget `g_3>=17` forces two states
+  in one root P-class, hence G3-F dichotomy (short bounded conjugacy relation
+  or delayed kernel); bounded `(g,P)` bounds A via G3-B; unbounded
+  orbit/root data is G1 residual. No numeric universal `g_3<=4` proved.
+- **Computational:** elementary abelian basis ball checks ;
+  120 rerank core state audit (0/120 tight E_P=16; both g3=4 cores
+  non-tight class-rich); 8/8 C3 twin-orbit deletions; 147 high-g3
+  same-class probe tables 0 stage1 (1 stage2 proxy); all computational
+  only.
+
+## Corollary 69 (uniform bound on surviving abelian quotients, 2026-12-17)
+**Status: PROVED.** Let `G_m` be a level quotient with
+`E_cl^{G_m}(B_8)<=16` and let `A` be ANY abelian quotient of `G_m`
+(with the induced generating set from the state generators).
+1. Every state-generator image `a in A` has order `<=16`: otherwise the
+   17 powers `a^j`, `-8<=j<=8`, are distinct elements of `pi(B_8)`
+   (Lemma 7/30) and since abelian classes are singletons,
+   `E_cl^A(B_8(A))>=17`, hence `E_cl^{G_m}(B_8)>=17` (Lemma 1/30).
+2. For every prime `p`, the elementary abelian quotient `A/pA` has
+   order `p^{r_p}<=16` (Lemma G3-D), so
+   `r_2<=4, r_3<=2, r_p<=1 (p=5,7,11,13), r_p=0 (p>=17)`.
+3. Hence the `p`-primary components are generated by at most `r_p`
+   elements of order dividing the `p`-part of numbers `<=16`:
+   `|A_2|<=16^4=2^16`, `|A_3|<=9^2=3^4`, `|A_5|<=5`, `|A_7|<=7`,
+   `|A_{11}|<=11`, `|A_{13}|<=13`, and no prime `>=17` occurs.
+Therefore every abelian quotient of `G_m` has order at most
+\[
+|A|\ \le\ 2^{16}\cdot 3^4\cdot 5\cdot 7\cdot 11\cdot 13
+      \ =\ 26{,}568{,}622{,}080,
+\]
+with the extremal structure bounded by
+`C_{16}^4 x C_9^2 x C_5 x C_7 x C_{11} x C_{13}`. In particular, the
+abelian quotient families of arbitrarily large order or involving any
+prime `>=17` are all cleared; only a finite explicit range of abelian
+quotient orders/exponents can occur in a surviving candidate.
+Proof. (1) is the generator-power argument; (2) applies Lemma G3-D to
+the elementary abelian quotient `A/pA` of `G_m`; (3) uses finite abelian
+`p`-group generation rank `r_p=dim A/pA` and the exponent bounds from
+(1). Multiplying the primary bounds gives the numerical bound. QED.
+**Audit:** direct combination of Lemma 7/30 and Lemma G3-D (proved);
+note the bound is on the whole abelian quotient, not just its
+Frattini quotient, because the generator-order bound `<=16` controls
+the p-power exponents. No hidden hypotheses beyond `A` abelian quotient
+and `E_cl^{G_m}(B_8)<=16`. Labelled PROVED.
+
+## G2 follow-up (G2b) report integration with audit correction (2026-12-17)
+Report: `docs/agent_g2b_report.md`; script/output:
+`scripts/g2b_relation_module_audit.py`, `output/g2b_relation_module_audit.json`.
+- **Lemma G2b-3 (PROVED):** for arbitrary state sets with root outputs in
+  `P=V semidirect C_q`, `kappa:J_2->(Z/q)^A`,
+  `kappa(g)=(pi_q(g|_a))_{a in A}`, is a `G_2`-conjugation-equivariant
+  group homomorphism with `P`-invariant image; `ker(kappa)` is
+  elementary abelian 2-group. Hence odd-order kernel injects under
+  `kappa`.
+- **Lemma G2b-1 (PROVED, exact F_11 linear-algebra certificate):** for
+  the two-state standard q=11 presentation with arbitrary rotation
+  section functions e_H,e_M under tight budget (so M^2 and [M,M^H] lift
+  trivially), exact Gaussian elimination over F_11 shows
+  `kappa([M,M^{H^k}])=0` for k=1..9, k=10 lies in the P-span of
+  `kappa(H^11)`, module-product relator is in that span, and
+  `kappa(J_2)=P.span(kappa(H^11))`. Hence
+  `J_2 = (N cap J_2) * ker(kappa)` with
+  `N=normal_closure_{G_2}(H^11)`, so `J_2/(N cap J_2)` is a 2-group and
+  every odd-order element of `J_2` lies in the normal closure of
+  `H^{11}`. Scope: two-state standard q=11 presentation only; extra
+  roots and q=9 full section constraints remain open.
+- **Lemma G2b-2 (PROVED):** 17-power abelian tariff: if a state image in
+  an abelian quotient has order >=17, its 17 powers in B_8 give 17
+  distinct classes, so E_cl>=17. In particular any cyclic C_{q^2}
+  abelianization factor (generator image order q^2>=25) clears
+  immediately. AUDIT CORRECTION: the claimed consequences "H^q
+  nontrivial in any abelian quotient => ord(chi(H))>=22 (q=11) or >=18
+  (q=9)" were false without a q-primary assumption (e.g. image orders
+  2,4,8,16 or 6 can satisfy chi(H)^q !=1). The valid consequence is
+  only when the actual image order is >=17; the earlier C_{q^2} release
+  (q=11 22, q=9 21, q=5 26) remains valid because those images include
+  a generator of order q^2.
+- **OPEN:** derived-invisible H^11 in G_2' without M-inversion; extra
+  effective state roots; q=9 full section-level constraints; q=5 order
+  <=16 edge.
+
+## G1-D follow-up report integration (2026-12-17)
+Report: `docs/agent_g1d_report.md`; scripts/outputs:
+`g1d_sparse_orbit_check.py`, `g1d_cosingleton_shifts.py`,
+`g1d_singleton_witness_check.py`, `g1d_m11_abelianization_check.py` and
+matching `output/g1d_*.json`.
+- **Lemma G1d-A (PROVED):** for odd prime `m`, nonempty proper
+  `T⊂Z/m`, and `1<=k<m`, the word `R^k` in the `{I,R,S}` template is a
+  single `m^3`-cycle on depth 3 (coordinate formula
+  `R^k(a,b,c)=(a+k,b+N_k(a),c+N_{N_k(a)}(b))` and carry analysis;
+  spot-checked). Valid.
+- **Lemma G1d-B (PROVED):** for `T={0}`, `m>=11` odd prime, and
+  `0<=k<=7`, the cycle types of `S R^k` are explicitly computed
+  (fixed points, `2m^2`-cycles, an `m^2`-cycle for even k, 2-cycles)
+  and the eight types are pairwise distinct.
+- **Lemma G1d-C (PROVED):** for `T={0}`, `k=1,2,3`,
+  `W_k=S R^k S R^k` has root identity and cycle type
+  `m^2(m-k-1)` fixed points plus `k+1` cycles of length `m^2`; the
+  three are distinct/nonidentity.
+- **Theorem G1d-D (PROVED):** for every odd prime `m>=11`, the singleton
+  support `T={0}` template has at least 17 distinct (root `D_m`-class,
+  depth-3 cycle-type) pairs on `B_8` (explicit witnesses `R^k k=1..8`,
+  `S R^k k=0..7`, `W_1..W_3`, identity; counts 17(m=11),18(m=13),20
+  (m>=17)). This analytically clears the singleton `T={0}` template.
+- **Lemma G1d-E (PROVED UNDER HYPOTHESIS):** for m=11, assuming raw
+  R-exponent mod121 and S-parity define a homomorphism
+  `G_3->C_121 x C_2`, the abelianization-augmented tuple gives 67..69
+  values for all low-cycle-type cases; GAP computes
+  `AbelianInvariants(G_3)=[2,121]` for the complement case; full GAP
+  homomorphism check timed out at 180s (hypothesis supported
+  computationally, not proved).
+- **COMPUTATIONAL / CORRECTION:** all singleton shifts have LB 19..24
+  at m=11,13,17; all cosingleton shifts at m=17,19 have LB 17..21;
+  m=13 cosingleton six shifts LB16 and m=11 many shifts LB15-16, so
+  original G1-D for all m>=13 is false. Revised goal **G1-D'**:
+  `m>=17` all proper T; m=11,13 low cases via abelianization/exact
+  classes; m=11,13 abelianization tuple margin 67+; general singleton
+  shifts outside t=0 and cyclic/affine/monomial templates remain open.
+
+## Corollary 70 (uniform Frattini and rank bounds for nilpotent quotients, 2026-12-17)
+**Status: PROVED.** Let `Q` be a finite nilpotent quotient of a level
+quotient `G_m` with `E_cl^{G_m}(B_8)<=16`. Write
+`Q = prod_p Q_p` as the direct product of its Sylow `p`-subgroups. Then:
+1. For every prime `p`, `Q_p/Phi(Q_p)` is an elementary abelian quotient
+   of `G_m`, so by Lemma G3-D its order is `<=16`:
+   `p^{d(Q_p)} <=16`, hence
+   `d(Q_2)<=4`, `d(Q_3)<=2`, `d(Q_p)<=1` for `p=5,7,11,13`, and
+   `Q_p=1` for `p>=17`.
+2. `Q/Phi(Q) = prod_p (Q_p/Phi(Q_p))` has order at most
+   `16*9*5*7*11*13 = 720720`.
+3. The minimal generator number satisfies
+   `d(Q) <= max_p d(Q_p) <= 4` (for coprime direct factors a generating
+   set can be chosen diagonally of size `max_p d(Q_p)`), and `Q` is
+   generated by at most 4 elements, with the Sylow `p`-ranks bounded as
+   in (1).
+Proof. Each projection `Q->Q_p` and quotient `Q->Q_p/Phi(Q_p)` is a
+quotient of `G_m`; the latter is elementary abelian, so Lemma G3-D gives
+`|Q_p/Phi(Q_p)|<=16`. Burnside's basis theorem gives
+`d(Q_p)=dim_{F_p}(Q_p/Phi(Q_p))=log_p|Q_p/Phi(Q_p)|`, yielding the rank
+table and excluding primes `>=17`. Multiplying the primary Frattini
+quotients gives `|Q/Phi(Q)|<=720720`. For `d(Q)`, projections force
+`d(Q)>=d(Q_p)` for each `p`; conversely choosing `max_p d(Q_p)`
+diagonal elements with coordinate generating sets generates each Sylow
+factor and hence `Q`. QED.
+**Audit:** direct application of Lemma G3-D to the elementary abelian
+quotients `Q_p/Phi(Q_p)`, Burnside basis theorem, and coprime direct
+product generation. Valid; note the order of `Q` itself is not bounded
+by this argument (only its Frattini quotient and generator rank).
+Labelled PROVED.
+
+## G3c follow-up report integration (2026-12-17)
+Report: `docs/agent_g3c_report.md`; script/output:
+`scripts/g3c_state_orbit_audit.py`, `output/g3c_state_orbit_audit.json`.
+- **Theorem G3c-1 (PROVED, audited):** tight-budget state-separation
+  tariff: roots inject into `P\{1}`, roots lie in `B_1(P)`, and for each
+  root P-class `C_j`, `n_j<=|C_j cap B_1(P)|`, so
+  `g_3<=sum_j |C_j cap B_1(P)|<=|B_1(P)|-1<=|P|-1`. For every extra
+  state `s` in a root class with representative `s_j` and minimal
+  root-conjugator word length `ell`, `u=w s_j w^{-1}s^{-1}` has root
+  identity and length `<=2ell+2`: if `ell<=3` then `u=1` and `s` is
+  a short bounded-length conjugacy relation (length `<=7`; word-redundant
+  only with an avoiding conjugator; see G3e correction); if `ell>=4`, either `u=1` (long
+  word-redundancy length `>=9`) or `u!=1` is a delayed kernel word of
+  length `>=10`. Corollary G3c-2 gives the bounded-conjugator tariff for
+  `ell<=L`.
+- **Theorem G3c-3 (PROVED, audited):** NO unconditional numeric `g_3`
+  threshold holds under tight budget alone. Explicit automaton:
+  `P=D_29` regular on 58 letters, states =identity plus all 57
+  nonidentity root elements, all trivial sections. Then `G_n~=P`
+  (finite), `B_8=P`, `E_cl=E_P=K(D_29)=16` tight, `g_3=57`, one
+  reflection root class has 29 states (all short bounded conjugacy length
+  <=3; some conjugators are self-using, see G3e S3 caveat); beta(8)=log58/8=0.5076<0.6, saturation=1. Thus any numeric
+  `g_3<=4`/threshold must use stage-1/non-finite hypotheses or exclude
+  root-only/self-conjugator/finite states. Important audit correction to
+  G3 goal formulations.
+- **Proposition G3c-4 (COMPUTATIONAL):** decorated-orbit distinctness
+  alone is insufficient without stage/tight/non-finite hypotheses; 0/120
+  rerank cores twin-compressible, 39/120 multiple orbits; random
+  twin-reduced C2 A=4 tables with distinct decorated orbits have
+  depth-3 LB 2..24.
+- Residual goals recorded: G3c-G1 universal g3 threshold in stage-1
+  unsaturated non-finite window; G3c-G2 conjugate-generator bound
+  excluding self-conjugator/root-only; G3c-G3 decorated-orbit splitting
+  under tight/stage; G3c-G4 small-rank p=2,3 quotient families.
+
+## G2c follow-up report integration (2026-12-17)
+Report: `docs/agent_g2c_report.md`; script/output:
+`scripts/g2c_derived_invisible_audit.py`,
+`output/g2c_derived_invisible_audit.json`.
+- **Lemma G2c-1 (PROVED, audited):** for arbitrary finite state sets
+  with roots in `P=V semidirect C_q` (q odd), `[J_2,J_2]<=ker(kappa)` is
+  elementary abelian 2, and the odd-order subgroup of `J_2` is abelian
+  (injects into `(Z/q)^A`; elementary abelian q for prime q). Extra
+  state roots cannot make the q-primary kernel nonabelian.
+- **Lemma G2c-2 (PROVED, audited):** for standard seeds q=5,9,11, if
+  `chi(H)^q != 1` and `ord(chi(H))<=16` in an abelian quotient, the
+  possible orders are exactly:
+  q=5: {2,4,8,10,16}; q=9: {2,4,6,8,12,16}; q=11: {2,4,8,16}.
+  **AUDIT CORRECTION (G2e-2):** using exp(J_2)|2q these sharpen to
+  q=5 {2,10}, q=9 {2,6}, q=11 {2}; the old lists are supersets only.
+  Orders >=17 clear by the 17-power tariff.
+- **COMPUTATIONAL (major correction to reading G2b-1):** short-relator
+  lifting plus derived-invisible `H^q` is NOT contradictory. Explicit
+  two-active-state automata (states I,H,M; H-sections H on S, identity
+  elsewhere; M root standard translation with identity sections) satisfy
+  M^2=1, [M,M^H]=1 at level2 and H^q !=1 in G_2' (GAP):
+  * q=5, S={0,1,2,3,4}: |G2|=250000, ab=[5], ord(H)=25, H^5 in G2';
+    exact E_cl^{G2}(B8)=29>16 (cycle-type LB16).
+  * q=9, S={0,1,2,4,6,8,10,12,14}: |G2|=223154201664, ab=[9], ord(H)=81,
+    H^9 in G2'; B8=494, cycle-type LB28>16.
+  * q=11, S={0,1,2,4,6,8,10,12,14,16,18}: |G2|=3213750657762304,
+    ab=[11], ord(H)=121, H^11 in G2'; B8=490, cycle-type LB20>16.
+  Thus derived-invisible delayed kernels exist, but are killed by class
+  count screens; remaining G2 residual is the full class-budget
+  condition `E_cl(B8)<=16`, not short relators/abelianization alone.
+- **q=9 constraints (COMPUTATIONAL):** rotation-only constraints leave
+  e_H unconstrained and force e_M=0 on binary transitions; full
+  section-level constraints needed.
+- **OPEN:** class-budget theorem ruling out derived-invisible H^q;
+  extra effective state roots relation module; q=9 full constraints;
+  q=5 order<=16 edge; q=11 exact class enumeration infeasible beyond
+  cycle-type screens.
+
+## G1e follow-up report integration (2026-12-17)
+Report: `docs/agent_g1e_report.md`; scripts/outputs:
+`g1e_singleton_shift_check.py`, `g1e_abelian_maq.py`,
+`g1e_singleton_maq.py`, `g1e_sparse_families_check.py` and matching
+`output/g1e_*.json`.
+- **Lemma G1e-A (PROVED):** general depth-3 cycle-type formula for
+  `P_k=S R^k` in the dihedral `{I,R,S}` template for arbitrary support
+  `T` (odd prime m, 2k<m): cycle type determined by `(delta_k,r_k)`
+  from window counts `N_k(a)`; fixed-root fiber one m^2-cycle or m^2
+  fixed points; active root 2-cycle fibers one 2m^2-cycle each; rest
+  m^2 2-cycles.
+- **Lemma G1e-B (PROVED):** for singleton `T={t}` and every odd prime
+  `m>=13`, the eight cycle types of `S R^k`, k=0..7, are pairwise
+  distinct (explicit eight-case parameter table / interval check;
+  script-verified). At m=11 exceptional collisions exist.
+- **Lemma G1e-C (PROVED):** for singleton `T={t}`, `m>=13`, k=1,2,
+  `W_k=(S R^k)^2` has root identity and cycle type `m^2(m-A_k)` fixed +
+  `A_k` m^2-cycles with `A_1 != A_2`; nonidentity and distinct.
+- **Theorem G1e-D (PROVED):** all singleton supports `T={t}` for odd
+  primes `m>=13` are analytically cleared: witnesses `R^k` (k1..8),
+  `S R^k` (k0..7), `W_1,W_2`, identity give 17 pairs at m=13 and
+  >=17 for m>=17.
+- **Theorem G1e-E (COMPUTATIONAL CERTIFICATE = PROVED via GAP + G2b-2):**
+  GAP `MaximalAbelianQuotient` constructs actual epimorphisms for 19
+  low-LB cases at m=11,13 and all 24 singleton shifts: m=11 invariants
+  [2,121], |Ab|=242, ord(image R)=121; m=13 invariants [2,169], |Ab|=338,
+  ord(image R)=169. Since image R order>=17, 17 powers of R in B_8 give
+  17 distinct classes (G2b-2). Scope listed cases; replaces G1d-E
+  hypothesis for those cases.
+- **COMPUTATIONAL sparse probes:** cyclic C_m m=5 LB17..19 (m=7,11 cap);
+  AGL(1,5) LB18..20 (p=7 cap); monomial d=3 LB12 but beta=.590<.6,
+  d=4,5 LB19. No analytic general theorem for cyclic/affine/monomial yet.
+- Residual G1-D' now: general multi-support T at m>=17 (computations
+  support sampled patterns and all cosingleton shifts m=17,19); full
+  exhaustive m=11,13 beyond scanned low cases; general cyclic/affine/
+  monomial families.
+
+### Corollary 69.2 (abelian quotient exponent and generator-rank structure, 2026-12-17)
+**Status: PROVED.** In the setting of Corollary 69 (any abelian quotient
+`A` of a level quotient `G_m` with `E_cl^{G_m}(B_8)<=16`):
+1. Every state-generator image has order `<=16`, so the exponent of `A`
+   divides `lcm(1,...,16) = 720720`; in particular every cyclic quotient
+   of `G_m` has order `<=720720`.
+2. The minimal number of generators of `A` is
+   `d(A) = max_p r_p(A) <= 4` (not the sum): a finite abelian group's
+   minimal generator number is the maximum of the p-ranks; equivalently
+   `A` is generated by at most 4 elements, and its Sylow p-ranks are
+   bounded by `r_2<=4, r_3<=2, r_p<=1 (p=5,7,11,13), r_p=0 (p>=17)`.
+3. Every homomorphism `chi:G_m->B` into an abelian group has image of
+   exponent dividing `720720` and image structure (as an abelian quotient
+   of `G_m`) satisfying the above bounds.
+Proof. (1) state images have order `<=16` by Corollary 69(1), and they
+generate `A`, so the exponent of `A` divides the lcm of their orders,
+which divides `lcm(1,...,16)`. (2) For a finite abelian group
+`d(A)=max_p dim_{F_p}(A/pA)`; Corollary 69(2) bounds each `r_p`. (3) The
+image of `chi` is an abelian quotient of `G_m`; apply (1)-(2). QED.
+**Audit:** direct from Corollary 69 and standard finite abelian group
+structure; no hidden hypotheses. Labelled PROVED.
+
+## Route A follow-up report integration with audit correction (2026-12-17)
+Report: `docs/agent_routeA_report.md`; script/output:
+`scripts/routeA_type_derived_audit.py`, `output/routeA_type_derived_audit.json`.
+- **Lemma RA6 (PROVED):** bounded-exponent collapse for any infinite
+  f.g. residually finite group with faithful finite filtration generated
+  by <=r images: if exp(G_n)|m uniformly then G finite (restricted
+  Burnside + stable orders + inverse limit). Removes branch/level-
+  transitivity from Lemma29; applies to all infinite finite-state
+  automaton groups; level exponents unbounded.
+- **Lemma RA7 (PROVED AFTER AUDIT CORRECTION):** define
+  `N_S(T)={S-smooth n: tau(n)<=T}`, `M_S(T)=max N_S(T)`,
+  `E_S(T)=lcm N_S(T)`. Any finite group H generated by <=r elements
+  with primes in S and at most T cycle types (faithful permutation
+  action) has exp(H)|E_S(T), |H|<=|R(r,E_S(T))|. AUDIT CORRECTION: the
+  report's earlier `T`-th smallest S-smooth definition was FALSE for
+  multi-prime S (C3 has 2 cycle types but max order3>2); correct proof
+  uses divisor closure: if g has order n, all divisors d|n occur as
+  orders of powers, so tau(n)<=T. Corrected tables recorded in report.
+- **Theorem RA8 (PROVED):** no infinite finite-state automaton group
+  has uniformly bounded level cycle-type count; with prime support S
+  finite (Lemma16/28), tau(G_n) -> infinity. Rules out bounded-type
+  regular-like model including unbounded exponent/nonsolvable;
+  subexponential type growth remains open.
+- **RA8.1 (COMPUTATIONAL):** corrected S-smooth divisor-bounded tables
+  for S={2},{2,3},{2,3,5}; atlas derived2 extraction unaffected.
+- Open Route A gaps unchanged: quantitative L1', D', Step1 support
+  multiplication/Cover, S'.
+
+## Route B/C follow-up report integration (2026-12-17)
+Report: `docs/agent_routeBC_report.md`; script/output:
+`scripts/routeBC_transfer_checks.py`, `output/routeBC_transfer_checks.json`.
+- **Lemma RB5 (PROVED, audited):** for a surjection pi:G->Q of finite
+  groups with kernel K, `f_Q(pi B) <= f_G(B) <= |K| f_Q(pi B)`. Lower
+  is Lemma1; upper: every G-class over a Q-class D meets every K-coset
+  over D (Lemma43) in r>=1 disjoint elements subset of a |K|-element
+  coset, so at most |K| G-classes over D. For level quotients
+  `f_{W_n}(R)<=f_{W_m}(R)<=|K_{m,n}| f_{W_n}(R)`.
+- **Lemma RB6 (PROVED):** ball-level lifting multiplicity bound:
+  `f_Q(R)<=f_G(R)<=L_R f_Q(R)`, L_R max number of G-classes over a met
+  Q-class, L_R<=|K| for finite kernel.
+- **Lemma RB7 (PROVED):** geometric radii `R_{j+1}<=C R_j`: if
+  `f_G(R_j)>=e^{cR_j}` then `f_G(R)>=e^{(c/C)R}` for large R.
+- **Lemma RB8 (PROVED):** shell/diagonal criteria: shell bound =>
+  exponential classes; `f_{W_n}(2n)>=p^n` => all-radii rate logp/4;
+  radius-growth `f_{W_m}(2m+2)>=p f_{W_m}(2m)` => diagonal bound.
+- **Lemma RB9 (PROVED UNDER HYPOTHESES):** typical-fiber T with
+  class-function invariant fibers size <=P(R) on density e^{-delta R}
+  gives classes >=e^{(beta-delta-o(1))R}.
+- **Theorem RC2 (PROVED):** scaled diagonal criterion SD
+  (`E_cl^{G_{n_j}}(B_{R_j})>=e^{cR_j}` on geometric radii) => T at rate
+  >=c/C; fixed R=8 F8 cannot supply this.
+- **Corollary RC3 (PROVED UNDER HYPOTHESES):** converse under
+  `L_{R_j}<=e^{o(R_j)}`; finite-kernel levels have L<=|K_{m,n}|.
+- **COMPUTATIONAL diagnostics:** diagonal exact rates 0.6931,0.8598,
+  0.8762; multipliers; fixed-R stabilization with depth; kernel global
+  bounds vacuous (log|K_{4,5}|~20342 vs class log ratio<=.083), so
+  ball-local multiplicity is the real issue; D4 R=8 mass<=64 =92.6%,
+  lower class bound 189.84 rate .6558; Fink ceiling illustrative.
+- Open Route B/C goals sharpened: B-G1 radius-growth/diagonal; B-G2
+  typical-fiber T; B-G3 centralizer genericity; B-G4 length-graded
+  residual loss/ball-local lifting multiplicity; C-G1 scaled SD;
+  C-G2 converse multiplicity condition.
+
+## G3d follow-up report integration (2026-12-17)
+Report: `docs/agent_g3d_report.md`; script/output:
+`scripts/g3d_stage_root_audit.py`, `output/g3d_stage_root_audit.json`.
+- **Lemma G3d-1 (PROVED, audited):** tight-budget root-cover collapse: if
+  root set `R=pi(S_eff)=P\{1}`, then length-2/3 root relations force
+  `G_m≅P` finite. Hence the D29 root-cover example collapses to finite
+  under ANY tight section assignment; it only refutes an unconditional
+  tight-budget threshold, not a non-finite-window candidate.
+- **Lemma G3d-2 (PROVED):** short-presentation collapse: if root group P
+  has a presentation on state roots normally generated by relators of
+  length `<=8`, tight budget forces `G_m≅P`.
+- **Lemma G3d-3 (PROVED):** if root diameter wrt state generators is
+  `<=2`, tight budget forces `G_m≅P`.
+- **Corollary G3d-4 (PROVED):** tight non-finite candidate must have
+  `g_3=|R|<=|P|/2` (otherwise product set R vs pR^{-1} gives diameter<=2
+  and collapse), root diameter>=3, and root presentation girth/
+  normal-generation length>8.
+- **Lemma G3d-5 (PROVED):** for a minimal generating set S_eff and
+  s,t in same P-class with an avoiding root-conjugator w in
+  S_eff\{s}, u=wtw^{-1}s^{-1} cannot be1 (minimality) and tightness
+  forbids |u|<=8; hence |w|>=4 and u is a delayed kernel word length
+  >=10. Eliminates short/long word-redundancy for avoiding conjugators.
+  Caveat: if every root conjugator uses s, statement is vacuous.
+- **Computational (G3d-6):** exhaustive V4 diameter<=2 check (21/6561
+  tables satisfying short relators all |G2|=4); root-injection
+  decorated-orbit V4 A=5 random tables 125/160 uncapped with LB<17
+  (min4), stage1-like sample LB29; D29 collapse numbers. Confirms
+  decorated-orbit distinctness insufficient without tight/stage.
+- Open G3: numeric stage-1-window g3 threshold now constrained by
+  `g3<=|P|/2`, diameter>=3, girth>8; P-independent conjugate bound
+  with self-conjugator caveat; decorated-orbit splitting under
+  tight/stage; small-rank p=2,3 quotient families.
+
+## Lemma 71 (central state-generator order bound, 2026-12-17)
+**Status: PROVED.** Let `G_m` be a level quotient with
+`E_cl^{G_m}(B_8)<=16`, and let `Q=G_m/N` be any finite quotient with
+images of the state generators `x_s`. Then:
+1. If some `x_s` lies in the centre `Z(Q)`, then `ord(x_s)<=16`.
+2. More generally, if a word `w` of length `<=8` in the state generators
+   evaluates in `Q` to a central element `z`, then the number of distinct
+   powers `z^j` represented by powers/words within `B_8` is bounded by
+   the class budget; in particular a central element represented by a
+   single state generator cannot have order `>=17`.
+3. If a quotient `Q` is generated by central state-generator images
+   (i.e. `Q` is abelian), this recovers Corollary 69(1); in general it
+   controls the central contribution of every generator.
+Proof. (1) If `ord(x_s)>=17`, the 17 elements `x_s^j`, `-8<=j<=8`, are
+represented by words `s^j` of length `|j|<=8`, hence lie in
+`pi(B_8(G_m))=B_8(Q)`, and are pairwise distinct because
+`0<|j-j'|<=16<ord(x_s)`. Since `x_s^j in Z(Q)`, each is a singleton
+`Q`-conjugacy class. Thus `B_8(Q)` meets at least 17 `Q`-classes, so
+`E_cl^Q(B_8(Q))>=17` and by Lemma 1 `E_cl^{G_m}(B_8)>=17`, contradiction.
+(2)-(3) immediate from (1) and the definitions. QED.
+**Audit:** direct power-count and singleton-class argument; no hidden
+hypotheses. Labelled PROVED.
+
+### Corollary 71.1 (central-ball class screen, 2026-12-17)
+**Status: PROVED.** For any finite quotient `Q` of a level quotient with
+`E_cl^{G_m}(B_8)<=16`, one has
+\[
+|B_8(Q)\cap Z(Q)|\le 16.
+\]
+Indeed every element of `B_8(Q) cap Z(Q)` is a singleton `Q`-conjugacy
+class (central elements are conjugate only to themselves), so distinct
+central ball elements give distinct classes meeting `B_8(Q)`. In
+particular:
+- every central word in `B_8(Q)` (a commutator of commuting generator
+  images, a power of a central state image, a central factor element)
+  consumes one class; 17 distinct such elements clear the quotient;
+- this is the `D={1}`/upper-central-layer-1 part of Lemma 33 made
+  explicit as a quotient-family screen.
+Proof. Central elements are singleton classes; apply Lemma 1 and count
+classes met by `B_8(Q)`. QED.
+**Audit:** immediate from centrality; no hidden hypotheses. Labelled
+PROVED.
+
+### Corollary 71.2 (central direct-factor bound, 2026-12-17)
+**Status: PROVED.** Suppose `Q=Q_0 x K` with `K` a central direct factor
+which is a quotient of `G_m` (e.g. `Q` itself and a quotient map that
+projects onto `K`). If `E_cl^{G_m}(B_8)<=16`, then `K` is an abelian
+quotient of `G_m` and therefore obeys Corollary 69/69.2:
+`|K|<=2^16*3^4*5*7*11*13`, `exp(K)` divides `720720`, and `d(K)<=4`.
+Proof. A direct factor is a quotient via projection; `K` is abelian
+(central direct factor in this statement), so Corollary 69 applies to
+the abelian quotient `K` of `G_m`. QED.
+**Audit:** direct from Corollary 69/69.2; note the central direct-factor
+assumption is stronger than needed (any abelian quotient is bounded).
+Labelled PROVED.
+
+## Theorem 72 (gap disjunction for the no-automata-survive theorem T, 2026-12-17)
+**Status: PROVED (conditional implication from the listed proved route
+theorems).** Let `G` be a finite-state Mealy automaton group of
+exponential word growth, with level quotients `G_n`, word balls `B_R`,
+and exact class counts `f_G(R)`. Then T ("`G` has exponential conjugacy
+growth") follows from ANY ONE of the following open hypothesis packages:
+1. **Route A (S'/D' package):** type-poor finite-state exponential-growth
+   automata are virtually free or solvable (S'), together with the
+   finite-level derivation RA5: (Cover)+(L1')+(D') => type-poor =>
+   solvable. By RA4 and the literature theorems (free-product conjugacy
+   growth for virtually free exponential-growth groups;
+   Breuillard-de Cornulier for solvable non-virtually-nilpotent groups),
+   T follows. (Proved reductions: RA1, RA2=Lemma29, RA3=Cor28.5, RA6,
+   RA7 after correction, RA8 bounded-type collapse; remaining L1', D',
+   Step-1 support multiplication/Cover.)
+2. **Route B1 (radius-growth package):** for the compatible level
+   quotients `W_m` there is an absolute `p>1` with
+   `f_{W_m}(2m+2)>=p f_{W_m}(2m)` eventually; then RB8/RB3 gives
+   `f_{W_n}(2n)>=p^{n-m0}`, and transfer RB1 gives exponential class
+   growth of `G` at rate `(log p)/2` (or all-radii rate `log p/4`).
+3. **Route B2 (typical-fiber package):** for an exact class-function
+   invariant on the level ball of density `e^{-delta R}` the fibers have
+   size `poly(R)` with `delta<beta` (lemma T); then RB9 gives
+   `e^{(beta-delta-o(1))R}` classes.
+4. **Route C (scaled diagonal package SD):** there exist geometric radii
+   `R_j`, levels `n_j`, and `c>0` with
+   `E_cl^{G_{n_j}}(B_{R_j})>=e^{c R_j}`; then RC2/RB7 gives exponential
+   class growth at rate `>=c/C` (where `R_{j+1}<=C R_j`).
+Conversely (under small ball-local lifting multiplicity
+`L_{R_j}<=e^{o(R_j)}`), exponential class growth implies SD (RC3).
+Thus the remaining analytic gap for T is exactly the disjunction of
+these packages (or an equivalent quotient-witness/entropy theorem).
+The finite-window target F8 is the `R=8` slice: it follows once the
+residual goals G1-D', G2 (class-budget/derived kernel), and G3 (stage-1
+`g_3` threshold/decorated-orbit split) are closed; F8 alone does not
+imply T without the scaled promotion of package 4.
+Proof. Combine RA4/RA5, RB1-RB3/RB9, RC2, RC3 and Lemma 1 (transfer);
+each implication is already proved in the cited results. QED.
+
+## Route A2 report integration (2026-12-17)
+Report: `docs/agent_routeA2_report.md`; script/output:
+`scripts/routeA2_gap_audit.py`, `output/routeA2_gap_audit.json`.
+- **Lemma RA9 (PROVED, audited):** section word-length bound: for any
+  word w of length<=R in states and inverses and any vertex v, section
+  w|_v is represented by a word of length<=R. Rigorous Step-1 fragment;
+  collision-free ordered support encoding remains open.
+- **Lemma RA10 (PROVED):** in RA7 setting, derived length
+  ell(H)<=Lambda_{r,S}(T)=floor(log2 |R(r,E_S(T))|); derived-series
+  factors give |H|>=2^{ell(H)}.
+- **Corollary RA10.1 (PROVED):** T_*(r,S,d)=min{T: |R(r,E_S(T))|>=2^d}
+  exists; every finite solvable H of rank<=r, primes in S, derived
+  length d acting faithfully has >=T_*(r,S,d) cycle types. Unconditional
+  but non-effective (restricted Burnside bounds non-explicit).
+- **Lemma RA11 (PROVED reduction):** under Cover
+  B_{R_n}(G)->G_n, type-poor tau(G_n)<=e^{eps R_n} gives
+  ell_n<=Lambda_{r,S}(floor(e^{eps R_n})); Route A reduces to explicit
+  finite-group L1-explicit (T_*(r,S,d)>=e^{c d^2}) or D-effective plus
+  effective restricted-Burnside upper bound, together with Cover.
+- **Lemma RA12 (PROVED):** full wreath Q=A wr B (B<=S_r):
+  k(Q)>= (1/|B|) sum_{b in B} k(A)^{c(b)} >= k(A)^r/|B|; for B=S_r,
+  k(Q)>=C(r+k(A)-1,k(A)-1). Class-count bound (not cycle-type), so
+  Step-1 cycle-type multiplication remains open.
+- Open gaps confirmed: S', D', explicit L1'/effective RB rate, Step-1
+  ordered support encoding + Cover.
+
+## Route C2 report integration (2026-12-17)
+Report `docs/agent_routeC2_report.md`; script/output
+`scripts/routeC2_scaled_screen_check.py`, `output/routeC2_scaled_screen_check.json`.
+- **RC2-1 (PROVED, audited):** every screen proved for arbitrary subsets
+  `B∋1` holds for `B=B_R(G_n)` at all `n,R`; threshold corollaries are the
+  `R=8` slice. Audit correction: the report's parenthetical "Lemma 7
+  order bound ord(x)<=2R" was inaccurate; Lemma 7's abelian ball test uses
+  powers `x_i^k` with `|k|<=R` and yields threshold conclusions, not a
+  general order<=2R bound. Patched in report.
+- **RC2-2 (PROVED):** geometric radii `R_{j+1}<=C R_j` and screen term
+  `L_j(n_j,R_j)>=e^{cR_j}` imply `f_G(R)>=e^{(c/C)R}` for large R via
+  transfer + RB7.
+- **RC2-3 (PROVED):** scaled elementary-abelian box statement; at fixed
+  radius `R>=8`, `|pi(B_R)|>=17` when `p^d>=17`; polynomial in R before
+  saturation.
+- **RC2-4 (PROVED):** any abelian quotient A of `G_n` satisfies
+  `|B_R(A)| <= (2R+1)^r = O(R^r)`; abelian screens are at most polynomial
+  in R and never exponential.
+- **RC2-5 (PROVED):** any elementary abelian p-quotient V of `G_n` has
+  `dim V<=r`, `|V|<=p^r` and `p` divides `|P|` (root-prime pool), so its
+  ball is uniformly bounded; elementary abelian screens only give constants.
+- **RC2-6 (PROVED, conditional structural):** exponential promotion must
+  use a nonabelian class-function/cycle-type/character screen, a
+  normal/chief-layer internal class/mass term, kernel/fusion or
+  affine-orbit class count, stratified collision term, or a direct
+  growth-rate theorem.
+- **Open exact gap RC2-MH (GOAL):** radii `R_j->∞` geometric and levels
+  `n_j` with a nonabelian screen term (equivalently
+  `E_cl^{G_{n_j}}(B_{R_j})>=e^{cR_j}`). MH1 level/radius avoiding
+  saturation; MH2 nonabelian exponential term; MH3 promotion by RB7.
+  F8 fixed-radius residual alone cannot supply this.
+
+## G2d report integration (2026-12-17)
+Report `docs/agent_g2d_report.md`; script/output
+`scripts/g2d_derived_invisible_audit.py`, `output/g2d_derived_invisible_audit.json`.
+- **Lemma G2d-1 (PROVED, audited):** for q in {5,9,11}, any finite
+  state set with roots in P_q and level-2 kernel J_2=ker(rho): every
+  odd-order subgroup K<=J_2 injects under kappa into (Z/q)^A (A=2q).
+  Hence K is abelian; for prime q elementary abelian rank <=2q; for
+  q=9 exponent divides 9 and <=18 generators. [J_2,J_2]<=ker(kappa),
+  ker(kappa) elementary abelian 2. Independent of number r of extra
+  effective states. Audit: uses G2b-3(a,c) under its stated arbitrary
+  state-set hypotheses; valid.
+- **Lemma G2d-2 (PROVED; counts by finite enumeration):** root-class
+  monotonicity E_cl^{G_2}(B_8)>=E_P(B_8), with exact E_P(B_8)=8,13,16
+  for q=5,9,11. If equality holds, distinct G_2-classes project to
+  distinct P-classes and every length<=8 root relator is trivial:
+  ker(rho) cap B_8(G_2)={1}. In particular q=11 with E<=16 is forced
+  to E=16 and tight rigidity; delayed kernel must start length>=9.
+  Audit: surjection of met class sets valid; nonidentity kernel element
+  is never conjugate to 1. Counts certified by script enumeration.
+- **Theorem G2d-3 (PROVED BY EXHAUSTIVE FINITE COMPUTATION, audited):**
+  q=5 standard multiset H-section family (M root-only, H sections H on
+  S subset A=10, 1024 masks): exactly 512 commute [M,M^H]=1 (iff
+  bit0=bit1), 510 have H^5!=1. Of these 398 have G_2^ab=[25] and
+  ord(H_ab)=25 so G2b-2 clears with >=17. All 112 derived masks
+  (|S|=5) have B_8=484, group order 250000, 136 classes, exact
+  E_cl^{G_2}(B_8)=29. Therefore E_cl>=17 for all 510; no q=5
+  H-section counterexample with E<=16. Small-order edge (sharpened by G2e-2 to q5 {2,10}, q9 {2,6}, q11 {2}; old {2,4,8,10,16}
+  does not occur in this family.
+- **q=9/q=11 (COMPUTATIONAL only):** q=9 sample of 40 masks (one
+  LB=16 pattern with exact E_cl=24, order 11337408); q=11 sample of 25
+  masks all cycle LB=20. Not proofs for all masks.
+- Open G2 goals: arbitrary extra state roots r<=16 beyond kappa rank
+  cap; exhaustive q=9/q=11 section-level classification; exact q=11
+  class enumeration; long-relator kernel elements outside B_8.
+
+## Route B2 report integration (2026-12-17)
+Report `docs/agent_routeB2_report.md`; script/output
+`scripts/routeB2_fiber_transfer_checks.py`, `output/routeB2_fiber_transfer_checks.json`.
+- **RB10 (PROVED):** inverse-fiber transfer identity
+  #Inv(B)=sum_{x in B} 1/F(Inv(x)) = |B| E[1/F]. For class function
+  Inv, E_cl^G(B)>=#Inv(B), equality if separating. Threshold/bin bounds
+  RB10.3/10.4 follow by fiber counting.
+- **RB11 (PROVED):** ball-local lifting multiplicity
+  t_D<=min(|K|,b_D), f_G(B)<=sum_D min(|K|,b_D)<=min(|K| f_Q(pi B),|B|)
+  <=L_pi(B)f_Q(pi B). Audit: t_D<=|K| proved by representing every
+  G-class over D via xk (k in K); t_D<=b_D by choosing a ball point.
+  valid.
+- **RB12 (PROVED):** tower product sandwich
+  f_{G_s}(B_s)<=f_{G_0}(B_0)<=(prod_i L_i)f_{G_s}(B_s), L_i<=|K_i|.
+- **RB13 (PROVED identity):** exact inverse-fiber criterion
+  (1/R)log f_G(R)=beta_R+(1/R)log E[1/F_R]; typical-fiber T is a
+  sufficient density mechanism, not the only one.
+- **RB14 (PROVED):** residual-loss fiber identity r_g =
+  |[g]_G∩pi^-1(q)| = [pi^-1(C_Q(pi g)):C_G(g)]
+  = |K||C_Q(pi g)|/|C_G(g)| <=|K|, independent of q in D; factor form
+  (|K|/|K∩C_G|)|C_Q:im C_G|.
+- **RB15 (PROVED):** length-graded bound m_g(R)<=sum_{q in D∩pi(B_R)}
+  min(r_g,n_R(q))<=d_R(g) r_g and m_g<=min(d_R g,|B_R|); isolates
+  projected-ball addressing d_R(g), local fiber multiplicity n_R(q),
+  residual-loss factor r_g. Uniform control open.
+- **COMPUTATIONAL D4 R=8:** ball 13121, exact invariants 1107,
+  E[1/F]=0.08437, max fiber 152; exact count vs threshold-64 T bound
+  196.2 (ratio 5.64), threshold-32 bound 345.3, crude ball/M 86.3.
+  Recorded radius ratios only up to R=8 and not at target 2m->2m+2;
+  empirical only. Fixed-R tower ratios do not bound L_R.
+- Open Route B: prove radius-growth at target radii; prove density/
+  inverse-expectation; uniform subexponential control of tower product
+  L_i and centralizer/addressing factors.
+
+## G1f report integration (2026-12-17)
+Report `docs/agent_g1f_report.md`; scripts `scripts/g1f_*.py`, C cores
+`scripts/g1f_census_core.c`, `scripts/g1f_census_split_core.c`; outputs
+`output/g1f_*`.
+- **Lemma G1f-A (PROVED, audited):** exact symbolic depth-3 cycle-type
+  formula for arbitrary words length<=8 in {R,r,S}, via root affine map
+  sigma_w(a)=alpha a+beta mod m and section exponent
+  e_w(a)=sum c eps(sl a+sh); cycle lengths in {1,2,m,m^2,m^3,2m,2m^2}.
+  Self-tested against direct permutations at m=11,13.
+- **Lemma G1f-B (PROVED, audited):** for odd prime m>=11 and proper
+  nonempty T, the four root-identity words 1, RSRS, RSRSrSrS, RRSRRS
+  give at least three distinct root-identity cycle types using
+  z_A=|C∩rho(C)|, z_C<=z_A equality only when zero, and
+  1<=z_B<=m-1; proof valid (z_B=m forces |T| divisible by m via
+  g(a)=eps(a)+eps(-a-1) constant). Checked exhaustively m=11,13 and
+  5000 random supports at m=17.
+- **Theorem G1f-C (PROVED, audited; closes G1-D′):** for every odd
+  prime m>=17 and every nonempty proper T⊂Z/m,
+  E_cl^{G_3}(B_8)>=17. Proof uses truncation tau:G_3->G_2 and section-sum
+  homomorphism Phi(g)=sum_a e_g(a) mod m. phi_T=Phi∘tau:G_3->Z/m has
+  phi_T(R)=|T|, phi_T(S)=0; since 0<|T|<m and m prime, phi_T(R)
+  generates Z/m (order m>=17), and R^j (-8<=j<=8) have pairwise
+  distinct images j|T| mod m. Distinct abelian images cannot be
+  conjugate. Audit: all steps valid; composite extension holds when
+  gcd(m,|T|)=1 and m>=17. No hidden T-shape hypothesis.
+- **Lemma G1f-D (PROVED):** cyclic sparse template m>=17: R^j j=-8..8
+  give 17 distinct root classes in abelian C_m.
+- **Lemma G1f-E (PROVED):** affine rank-one template AGL(1,p), p>=17:
+  H^j gives 16/17 distinct multiplier classes for p=17/p>=19 plus
+  translation class, so >=17 root P-classes.
+- **Exhaustive support census + G1f-F (COMPUTATIONAL CERTIFICATE):**
+  m=11 2046 supports min LB14, 273 LB<17; m=13 8190 supports min LB15,
+  230 LB<17; m=17 131070 supports min LB17, none below. All 503 low
+  cases cleared by actual GAP MaximalAbelianQuotient epimorphisms:
+  m=11 Ab=[2,121], ord(image R)=121; m=13 Ab=[2,169], ord(image R)=169;
+  so 17 powers distinct. All proper supports at m=11,13 cleared.
+- **COMPUTATIONAL:** structured large primes 19,23,29,31 all LB>=17;
+  monomial templates d=3..8: d=3 B8=112 beta .590<.6; d=4..8 tested
+  LB>=19. General analytic monomial family remains GOAL.
+
+## Route C3 report integration (2026-12-17)
+Report `docs/agent_routeC3_report.md`; script/output
+`scripts/routeC3_nonabelian_scaling.py`, `output/routeC3_nonabelian_scaling.json`.
+- **RC3-A (PROVED logical audit):** every screen lower bound >=e^{cR}
+  implies E_cl>=e^{cR}; converse not implied by the screen list.
+  RC2-MH is sufficient for T, not logically equivalent through lossy
+  screens.
+- **Lemma RC3-1 (PROVED):** depth lower bounds. G_n<=W_n=S_d wr...wr S_d;
+  log|G_n|<=C_d(d^n-1), so E_cl>=e^{cR} forces n>=log_d R-O(1);
+  cycle-type-only screens need n>=2 log_d R-O(1) because
+  p(d^n)<=exp(O(d^{n/2})).
+- **Lemma RC3-2 (PROVED):** commutator-ball mass
+  |B_R(Q)| <= (2R+1)^r |B_{2R}(Q)∩Q'|. Exponential word growth plus an
+  R-separating level n(R) forces |B_{2R}(G_{n(R)})∩G_{n(R)}'|
+  >= e^{(beta-o(1))R}.
+- **Cor RC3-2a (PROVED):** if separating levels are class<=2, Q'<=Z(Q)
+  and every element of Q' is a singleton class; hence
+  E_cl(B_{2R})>=|B_{2R}∩Q'|>=e^{(beta-o(1))R}, giving SD/T.
+- **Cor RC3-2b (PROVED counterexample):** nonabelian level kernels/chief
+  factors not forced; binary lamplighter C2 wr Z has exponential word
+  growth and metabelian level quotients with abelian derived subgroup.
+- **Lemma RC3-3 (PROVED):** if N=Q' abelian, o_N=[Q:N C_Q(N)], then
+  c_N(L_R)>=ceil(|L_R|/o_N) and
+  E_cl^Q(B_{2R})>=ceil(|B_R|/((2R+1)^r o_N)). In particular if
+  log o_N=o(R), SD follows. Valid.
+- **Exact missing quantity:** ball-local fusion defect
+  F_N(R)=d_N(L_R)/c_N(L_R) <= min(o_N,|L_R|); sufficient inequality
+  log d_N(L_R)-log F_N(R)>=cR. Global o_N can be exponentially large
+  and is often vacuous. GOAL.
+- **Lemma RC3-4 (PROVED synthesis):** collision inequality
+  2log|(L_i)_u|-logSigma_{i,u}-log o_i>=cR; chief product criterion
+  k>=alpha R, q_j>=2, log o_i=o(R); class-function tuple t>=e^{cR}.
+  None of the inputs is known in general.
+- **Theorem RC3-6 (PROVED UNDER HYPOTHESES):** for lamplighter level
+  quotients under standard normal form N_n=C2^{n-1}, o_n<=2(n-1),
+  geometric radii R_j=2^j, n_j=6R_j yield
+  E_cl^{Q_{n_j}}(B_{R_j}) >= exp((log2/6-o(1))R_j), any
+  c<log2/6 ~0.11552. Conditional; normal form verified only n=6,8,10.
+- **COMPUTATIONAL:** lamplighter Q_n n=6,8,10 (|N|=32,128,512; o=8,8,16;
+  ball∩N at n=10 R=4,6,8,10: 4,10,24,56); atlas cycle-type rates
+  decelerating/saturating, global kernel growth much faster than metric
+  access; alternating tower is not finite-state.
+- Missing disjunction after C3: depth/access (MH1'), ball-local
+  fusion/mass inequality (13), collision/chief-layer/class-function
+  exponential inequality; promotion MH3 already proved.
+
+## G3e report integration (2026-12-17)
+Report `docs/agent_g3e_report.md`; scripts `scripts/g3e_*.py`; outputs
+`output/g3e_boundary_reflection.json`, `g3e_mtwin_orbit_check.json`,
+`g3e_slack_audit.json`.
+- **G3e-1 (PROVED, audited):** under tight zero excess
+  E_cl^{G_m}(B_8)=E_P, every intermediate level is tight,
+  g_j=g_1=|R_1|, pi_j injects S_j onto distinct nontrivial root outputs,
+  no root-identity/duplicate-root effective states; g_3=g_1<=|P|-1.
+- **G3e-2 (PROVED, audited):** under tight + non-finite, with
+  R=pi_m(S_m), B_1(P)={1}∪R∪R^{-1}, one has |B_1(P)|<=|P|/2;
+  writing i=|R∩R^{-1}|, 1+2g_m-i<=|P|/2, hence g_m<=|P|/2-1 and
+  g_m<=(|P|-2)/4 if R∩R^{-1}=∅. Sharpened via symmetric B_1 product
+  set argument; strict failure gives root diameter<=2 and finite
+  stabilization (G3d-3). Valid.
+- **G3e-3 (PROVED):** tight budget gives pi_m:B_k(G_m)->B_k(P)
+  bijection for k<=4; |B_{2k}|<=|B_k(P)|^2 and
+  |B_{2k+1}|<=|B_k(P)||B_{k+1}(P)| for 2k+1<=7; |B_8|>=122 =>
+  |B_4(P)|>=12 and g_m>=2 (g_m=1 gives cyclic ball <=17). Lift count
+  over p∈B_8(P) bounded by factorizations p=ab in B_4(P). Valid.
+- **G3e-4 (PROVED; part3 conditional):** with E<=16, b=16-E_P,
+  nonidentity kernel classes in B_8 <=E-E_P<=b. Root-identity effective
+  states give kernel witnesses in B_1; duplicate-root states give
+  injective per-root witnesses in B_2∩ker. If each kernel class meets
+  ker∩B_2 in <=M elements then per root <=1+bM states, D<=r b M,
+  u<=bM. No numeric M bound proved. Audit: valid, don't overclaim D<=b.
+- **G3e-5 (PROVED, audited with wording fix):** level-m effective
+  columns c_m(a) in C(g_m) with g_{m-1}<=g_m; m-twin P-orbits defined
+  by equivariant bijection, equal columns, and restricted-conjugacy
+  condition (c). Deleting a twin orbit preserves G_m, root P, g_m and
+  B_8/E_cl statistics. In m-twin-reduced automata, P-orbits of size s
+  are at most Λ_s(g_m)=(s!)^{g_m}(g_m+1)^{g_m s}; total letters in
+  orbits <=s0 bounded by sum sΛ_s, independent of |P| for fixed
+  g_m<=g0. Hence unbounded A with bounded g_m forces unbounded P-orbit
+  (sparse large-orbit G1 regime). Audit correction: raw restriction map
+  S_j->S_{j-1} is not injective; g_{j-1}<=g_j follows by lifting
+  effective actions. Patched in report.
+- **Audit corrections to prior G3 claims:** (i) G3c-1 ell<=3 branch
+  only gives bounded conjugacy s=w t w^{-1}; it is NOT word-redundancy
+  if w contains s/t. S3 counterexample s=(01), t=(12), w=st shows
+  t∉<s> yet w s w^{-1}=t, and no word avoiding t conjugates s to t.
+  Use G3d-5 avoiding-conjugator formulation. (ii) G3b rerank E_cl range
+  corrected: 114/120 cores E_cl>=24..85; 6/120 cores have E_cl=6 with
+  order54, ball17, E_P=3, beta=0.354<0.6, not stage1 tight. Shared docs
+  corrected accordingly.
+- **COMPUTATIONAL:** D_m reflection boundary R=all reflections except
+  one, m=29 gives |P|=58, K=16, g_3=28=|P|/2-1, diameter3, B_8=P, tight
+  root-only E=16 (attains G3e-2 equality; finite, beta .5076, sat1).
+  GAP confirms short relators length<=4 present D_m for m=5..29, so
+  tight sections on it collapse (G3d-2). 625/625 level-2 twin
+  compression tests preserve G_2 order (544 non-raw); slack audit
+  38/120 root-identity states, 20/120 duplicate-root extras, all
+  class-rich; E_cl=6 six cores inspected.
+- **Open G3e-O1..O8:** main ones: P-independent g3 threshold/structural
+  tariff under full tight stage window; bound M/slack inflation; sparse
+  large-orbit decorated-orbit splitting (shared G1); self-conjugator
+  same-P-class multiplicity; delayed kernel length 9..16 ball inflation;
+  analytic g3>=3?; small-rank p=2,3 quotients.
+
+## Main-thread strengthening after Route C3 (2026-12-17)
+### Lemma RC3-2' (infinite-group commutator mass; PROVED, audited)
+Let G be any finitely generated group generated by r elements
+g_1,...,g_r, let B_R=B_R(G) be the symmetric word ball, and let
+N normal in G be such that G/N is abelian (in particular N=G').
+Then
+\[
+|B_R(G)| \le (2R+1)^r\, |B_{2R}(G)\cap N|.
+\]
+Proof: Let pi:G->G/N. Every element of pi(B_R) is an integer linear
+combination sum e_i pi(g_i) with sum |e_i|<=R; there are at most
+(2R+1)^r such exponent vectors, so |pi(B_R)|<=(2R+1)^r. For each coset
+q met by pi(B_R), fix x_q in B_R with pi(x_q)=q. The map
+x |-> x x_q^{-1} injects B_R∩pi^{-1}(q) into B_{2R}(G)∩N because
+pi(x x_q^{-1})=1_N and the word length is <=2R. Summing over at most
+(2R+1)^r cosets proves the claim. QED.
+Consequences:
+- Directly for the infinite group (no finite quotient or separating
+  level needed): exponential word growth |B_R(G)|>=e^{βR} implies
+  |B_{2R}(G)∩G'| >= e^{(β-o(1))R}. This strengthens RC3-2, which used
+  separating finite level quotients.
+- More generally every normal subgroup N with abelian quotient has
+  exponential ball intersection at radius 2R.
+- Audit: the map is injective since x x_q^{-1}=y x_q^{-1} => x=y;
+  symmetric ball closed under inverses/products; no finiteness of G
+  used (only finiteness of B_R).
+
+## Route B3 report integration (2026-12-17)
+Report `docs/agent_routeB3_report.md`; scripts `scripts/routeB3_*.py`;
+outputs `output/routeB3_target_radii_D*.json`, `routeB3_lifting_fibers.json`,
+`routeB3_counterexamples.json`.
+- **RB16 (PROVED, audited):** quotient class-increment shell lemma:
+  for surjection H→Q and finite B⊂B',
+  f_H(B')-f_H(B) >= f_Q(πB')-f_Q(πB), hence
+  f_H(B')/f_H(B) >= 1+(q-1)/Λ(B) with q=f_Q(πB')/f_Q(πB),
+  Λ=max_D t_D(B). Tower version f_{G0}(B0')-f_{G0}(B0)>=
+  f_{Gs}(Bs')-f_{Gs}(Bs); cycle-type shell f_H(B')-f_H(B)>=Δτ.
+- **RB17 (PROVED, audited with caveat patch):** improved tower sandwich
+  using Λ_i=max_D t_D instead of b_D:
+  f_{Gs}<=f_{G0}<=(prod Λ_i)f_{Gs}, Λ_i<=L_i(RB12).
+  If f_{G_{i-1}}=f_{G_i} then Λ_i=1. If π injective on ball,
+  b_D=|B_i∩D| and L_i=max min(|K_i|,|B_i∩D|); equals raw max fiber only
+  when b_D<=|K_i| is inactive. Patched in report.
+- **RB18 (PROVED):** ball-fiber residual-loss factorization
+  F_H(g,R)<=r_g F_Q(πg,R); tower F_{G0}<= (prod r_{g_i}) F_{Gs}.
+- **RB19 (PROVED/COMPT):** RB13 equivalence E[1/F]=f/|B|; RB13 lower
+  bound with c>0 is precisely exponential class growth. Poly-fiber
+  density D_P gives E>=D_P/P (strictly stronger); converse false via
+  all-fibers e^{γR} model. Universal E>=1/M_R>=1/|B_R|. Exact target
+  values and mass<=4R computational.
+- **RB20 (PROVED/COMPT):** prod L_i >= prod Λ_i >= f_G0/f_Gs; if bottom
+  fixed/subexp and top exp then product exp. Subexp product at moving
+  levels is exactly rate-preservation (SD↔T), not implied by exp word
+  growth. Counterexamples F2→Z^2, F2×F2→F2. RB12's L_i can be
+  exponential even when Λ small; exact object is Λ_i. Fixed segment
+  product table computational.
+- **RB21 (PROVED criterion + COMPT):** exact shell criterion
+  f_{W_m}(2m+2)/f_{W_m}(2m)>=1+(q_m-1)/Λ_m, q_m =
+  f_{W_{m-1}}(2m+2)/f_{W_{m-1}}(2m); uniform p follows from
+  q_m>=1+(p-1)Λ_m. Target pairs computed: W2 R4->6 f16->55 (3.4375);
+  W3 R6->8 174->913 (5.2471); W4 R8->10 1107->6665 (6.0208); cycle
+  ratios 3.0,4.8608,5.6991. RB16 lower at m=3,4: 1.1136,1.5702 vs naive
+  q/L_b<1. Base saturation at W1=A5 kills quotient-descent proof;
+  sparse superlog level subsequences insufficient; positive-density
+  levels plus RB8/RB7 would promote. No uniform proof yet.
+- **RB22 (PROVED/GOAL):** fixed-window data cannot bound moving radii;
+  F2 residual-finiteness gives finite quotients with girth>2R0 whose
+  R0-ball is free (audit off-by-one patched from >2R0-1). Conditional
+  packages P1 (shell growth), P2 (T+subexp prod Λ at moving levels⇒SD/T),
+  P3 (poly-fiber density⇒exp classes) stated.
+- Open Route B: target-radius growth proof; uniform Λ control/moving
+  level rate preservation; density/centralizer control.
+
+## Route A3 report integration (2026-12-17)
+Report `docs/agent_routeA3_report.md`; scripts `scripts/routeA3_*.py`;
+outputs `output/routeA3_step1_audit.json`, `routeA3_cover_audit.json`,
+`routeA3_finite_group_audit.json`.
+- **RA13 (PROVED, audited):** wreath cycle-type formula: for root
+  permutation sigma and return products h_C on sigma-cycles,
+  lambda_n(g)=disjoint union over C of {ell(C)*m with mult c_m(h_C)}.
+- **RA13.1 (PROVED):** base elements sigma=id have cycle type union of
+  local section types; at most C(t+d-1,d) multisets <t^d for t,d>=2.
+  Ordered support patterns collide: (a,1) and (1,a) at d=2 have same
+  type. Earlier Route A2 ordered-support encoding needs correction.
+- **RA13.2 (PROVED):** exact multiset injectivity criterion (no integer
+  relation with L1<=2d); disjoint non-1 length supports suffice.
+- **RA14 (PROVED UNDER HYPOTHESES):** depth-marked ordered encoding via
+  pure root-layer swaps at incomparable vertices of distinct depths.
+  2-cycles count N_2(I)=sum d^{n-j_i-1}; base-d digits inject subsets ->
+  2^k types. If addressing L_i<=Aj_i+B, cost A k^2/2+Bk: A>0 gives only
+  exp(Theta(sqrt R)), A=0 gives exp(cR). Hypotheses DM0/DM1 explicit.
+- **RA15 (PROVED UNDER HYPOTHESES; threshold corrected by RA24 A5):**
+  multiset type multiplication under independent realization and
+  disjoint length spectra: tau_n(R)>=C(t+k-1,k). With k=R the exact
+  threshold for exp(cR) is positive density t=Omega(R) (constant
+  depending on target rate); t=R^α for α<1 or t=R/log R gives only
+  o(R) log-count (NOT exponential), t=O(log R) subexponential, bounded
+  t polynomial. Earlier A3 statement claiming R^α or cR/logR suffices
+  was false and is withdrawn.
+- **RA16a-c (PROVED):** (a) no universal tau(B_R)<=C|B_R|/R:
+  C2^m disjoint supports of sizes 2,4,...,2^m gives tau=|B_R|,
+  ratio R (abelian); (b) literal O(R) section-support bound false:
+  Bellaterra generator a has support 2^k at level k; (c) bounded
+  activity C (all states all levels supp<=C) gives for words
+  |supp_k(w)|<=CR; Grigorchuk C=2, Bellaterra C=∞.
+- **RA17/RA19 (PROVED; RA17 bound patched):** Cover basics:
+  pi_n(B_R)=B_R(G_n), diameter nondecreasing, Cover iff diam<=R,
+  Cover gives |G_n|<=|B_R(G)|<= (2r+1)^R and tau_n(R)=tau(G_n);
+  without Cover Grigorchuk level4 has full types28 vs ball >=12.
+  Audit patch: sum_{k<=R}(2r)^k <= (2r+1)^R, not (2r)^R.
+  RA19: section word length<=R, eventual target-level support
+  stabilization, element non-collision, cycle-type collisions persist.
+- **RA18 (PROVED UNDER HYPOTHESES):** hypothesis OG (limsup log2|G_n|/n=∞)
+  kills linear-radius Cover. Branch-kernel growth BK
+  (log|G_{n+m}|-log|G_n|>=c d^n) gives log|G_N|>=c' d^{N-m} and Cover
+  radius exponential in N; linear Cover impossible for Grigorchuk/GS3/
+  Basilica/Hanoi-type regular branch groups. Nonlinear Cover makes
+  type-poorness automatic via partition bound exp(O(sqrt R)). Thus
+  branch groups need ball-local Step-1/RA14/RA15, not quotient Cover.
+  Atlas order bits reported: grig 1,3,7,12,22,42; gs3 1,4,11,30,87,258;
+  basilica 1,3,6,12,23,45; hanoi 2,9,29,90; Bellaterra 1,3,5,7,10,...
+  3n-5; odometer diam 4,8,16,32.
+- **RA20 (PROVED):** exact D' reformulation via derived congruence
+  depth delta(k)=min{n:(G_n)^{(k)}!=1}; for non-solvable residually
+  solvable tower, fine monotone delta(k)->∞ and
+  ell_n=1+max{k:delta(k)<=n}. D' rate n^{1/p} equivalent to
+  delta(k)<=C k^p along subsequence.
+- **RA21 (PROVED):** finite p-group ell(H)<=1+floor(log2(log_p|H|))
+  via H^{(k)}<=gamma_{2^k} and |H|>=p^{c}. Verified all 2-groups
+  order<=256 (including 56092 at 256) and 3-groups order<=729.
+- **RA21.1 (PROVED/computational):** for binary tree G_n 2-group,
+  ell_n<=1+floor(log2 b_n); D' ell_n>=c sqrt n requires order bits
+  b_n>=2^{c sqrt n-1}. Bellaterra exact bits 3n-5 n>=4 and ell
+  1,2,2,2,3,3,3,3,3,4,4,4 for n=1..12 (manual to15 bits 34,37,40 dl4).
+  IF O(n) bit growth persists, ell_n=O(log n), refuting unqualified D';
+  D' must be restricted to D'-NF (non-virtually-free) or weakened.
+  Older atlas Theta(sqrt n) extrapolation unsupported/withdrawn.
+- **RA22 (PROVED):** solvable H<=Aut(T_n) has ell(H)<=n M_d,
+  M_d=max derived length solvable subgroup S_d. Combined RA20:
+  trivial lower delta(k)>=ceil(k/M_d); D' asks delta(k)=O(k^2).
+- **Corrected conditional Route A bridge:** type-poor + Cover at R=Cn
+  + L1' + D'-NF -> virtually free (RA4) or solvable (RA1). Need both
+  corrections: D' exclude virtually free; linear Cover fails branch
+  groups, branch case needs ball-local Step-1.
+- **Open A3 obligations O1-O5:** ball-local type supply; Cover/branch
+  replacement; D'-NF delta(k) polynomial; S'-NF and effective L1';
+  quantitative restricted Burnside T_*(r,S,d).
+
+## Route D report integration (2026-12-17)
+Report `docs/agent_routeD_report.md`; script/output
+`scripts/routeD_structure_checks.py`, `output/routeD_structure_checks.json`.
+- **D1 (PROVED, audited):** finite-index conjugacy transfer: normal
+  finite-index K; G-classes meeting K are unions of <=m=[G:K] K-classes;
+  word metrics linear-equivalent. If K has exp conjugacy growth so does G.
+- **D2 (PROVED):** virtually free + level-transitive => rigid vertex
+  stabilizers finite. Proof: infinite rist gives infinite-order x;
+  level-transitivity moves to disjoint subtree y; <x,y>≅Z^2; cannot embed
+  in virtually free group. Valid.
+- **D3/D4 (PROVED):** exp growth + virtually free => exp conjugacy growth
+  (free normal finite-index subgroup rank>=2 + free-group conjugacy
+  count + D1); exp growth + virtually solvable => exp conjugacy growth
+  (normal solvable core K not virtually nilpotent by Gromov, apply
+  Breuillard–de Cornulier to K, transfer D1).
+- **D5 (PROVED):** VF and VS are disjoint under exponential growth (both
+  would make finite-index free subgroup solvable => virtually cyclic =>
+  polynomial growth).
+- **D6 (PROVED):** type-richness (level-type-poor definition corrected
+  to uniform-in-level asymptotic quantifier) implies not subexponential
+  conjugacy growth; conjugate elements have equal cycle type every level.
+- **D7 (PROVED):** abelian level-transitive => trivial rigid stabilizers.
+- **D8 (PROVED):** finite-state + exp growth does not give linear
+  section support: lamplighter generator b has 2^n nontrivial sections at
+  level n.
+- **D9 (PROVED):** Bellaterra C2*C2*C2 has trivial rigid stabilizers
+  (virtually free => finite rist; torsion argument + Kurosh no C2×C2).
+- **D10 (PROVED UNDER HYPOTHESES):** structure hypothesis S'': every
+  exponential-growth f.g. finite-state self-similar level-transitive
+  automaton group is VF, VS, or type-rich => T for level-transitive
+  automaton groups (D3/D4/D6).
+- **Counterexamples/refutations:**
+  - **D11 (PROVED):** 3-state binary automaton A=(B,B), B=(C,A)σ,
+    C=(A,A) (atlas index98/fingerprint a3_af24d37a59) generates Z^2,
+    level-transitive, trivial rigid stabilizers, polynomial growth, not
+    VF; level groups C_{2^{ceil(n/2)}}×C_{2^{floor(n/2)}} order 2^n.
+    Refutes finite-rist=>VF without exponential growth; also shows atlas
+    growth heuristic label "exponential" is level-order not word growth
+    (COMPUTATIONAL).
+  - **D12 (PROVED, literature+check):** lamplighter C2 wr Z
+    a=(b,a)σ,b=(b,a) is exp-growth, solvable, not VF, and has trivial
+    rigid stabilizers (Grigorchuk–Savchuk essential freeness + checks).
+    Refutes finite-rist=>VF even with exponential growth.
+  - **D13 (PROVED REFUTED):** support patterns do NOT inject into cycle
+    types: cycle type is invariant under conjugation moving support and
+    is a multiset union of local types (see also RA13.1); computational
+    collisions Grigorchuk L4, GS3 L3, Bellaterra L5.
+  - **D14 (PROVED):** bounded local type variety gives only colored
+    partition count exp(O(sqrt R)), not exp(cR); needs exponential local
+    sphere type variety (H5). Refutes earlier atlas claim that t_l>=2 on
+    positive-density lengths gives exponential multiset count.
+- **Corrected Route D target:** S'' = exp-growth level-transitive
+  finite-state automaton group is VF, VS, or type-rich. D-B closed as VS
+  branch (D4). D-A dead; replace by D-A' (finite rist => VF or VS, GOAL;
+  H wr Z with finite non-solvable H on d>=5 is open test). D-C
+  (infinite rist and not VS => type-rich, GOAL); conditional support
+  route needs H1 linear support, H2 routing/Cover, H3 fractal
+  self-replication, H4 effective Grigorchuk lemma, H5 type separation.
+  Non-level-transitive automaton groups remain a gap not covered.
+- **COMPUTATIONAL:** Z^2 levels<=10, lamplighter rigid-stab checks/
+  GAP levels6..12 values, support collisions, named-family fits
+  (exp(cR) vs exp(c sqrt R) indistinguishable in windows).
+
+## Route B4 report integration (2026-12-17)
+Report `docs/agent_routeB4_report.md`; scripts `scripts/routeB4_*.py`;
+outputs `output/routeB4_*.json`.
+- **RB23 (PROVED, audited):** ball-point fiber reduction
+  F_H(g,B) <= sum_{q∈D∩B'} min(r_g,n_B(q)) <= min(r_g,N_B)F_Q(πg,B').
+  Density transfer D_H(N_B P)>=D_Q(P)/N_B; if N_B=1 (injective on ball),
+  F_H<=F_Q and D_H(P)>=D_Q(P) with no centralizer loss. Tower product
+  prod N_i version. Kernel criterion N_i(R)<=|K_i∩B_{2R}|, so N_i=1 if
+  kernel girth>2R; cardinal bound N_i(r)<=|B_r|-|B_r'|+1.
+  Audit: valid; sharpens RB18.
+- **RB24 (PROVED, audited):** global lift maximum M_{0,s}=max_D N_D;
+  f0=sum N_D, f0/fs=average N_D, fs<=f0<=M fs, M<=prod Λ_i<=prod L_i.
+  P2_global: f0>=e^{cR} and M<=e^{o(R)} => fs>=e^{(c-o(1))R} => SD/T.
+  Audit: subexp M implies rate preservation; converse not implied
+  (average ratio f0/fs is exact average rate condition; M worst-case).
+  Computed alternating R10 product Λ=549780, global M=2270, avg1333.
+- **RB25 (COMPUTATIONAL + obstruction):** fixed-local-degree d=5
+  2-state automaton tower reproduces alternating behavior; R10 top
+  W4->W3 N=1 while Λ=16, global M=701, product Λ=42880; moving ratio
+  W4/W2 grows 1.52->2.83->9.57 at R6/8/10. Finite-state/bounded degree
+  alone does not force subexp M/product. Audit wording patched:
+  subexp M implies SD, not equivalent to arbitrary rate preservation.
+- **RB26 (PROVED/COMPT):** exact shell split
+  f_H(B')-f_H(B)=A_new+A_split, A_new>=f_Q(πB')-f_Q(πB).
+  At m=2 W1 saturated (A_new=0, all39 split), m=3 355/739 split,
+  m=4 1208/5558 split. Fixed 2-letter suffix injects no old-class set
+  (best ratios .885,.915); direct proof must use local/wreath invariant.
+  Positive-density good levels rho>0 give rate rho log p/2 after RB7;
+  sparse m_j=j^2 gives only exp(O(sqrt R)). Valid.
+- **RB27 (PROVED free group; conditional transfer):** free rank-r
+  group has 1-O(1/R) ball mass in conjugacy fibers O(R^3)
+  (cyclic reduction/short conjugator count). Transfers to quotient under
+  free-conjugacy ball hypothesis; girth alone insufficient (long
+  conjugators). Free vs W4 R10 data computational (fiber max162 vs610,
+  mass<=40 .894 vs .702, deficit136/118097).
+- **RB28 (PROVED/COMPT):** semidirect H_d=(F_2)^d⋊C_q fixed-point-free
+  T has r_t=2^d, N=2, exact class fiber 1; RB18 gives 2^d while
+  RB15/RB23 pointwise gives1. P3' density transfer using prod N_i and
+  bottom density D_{G_s}(P)>=e^{-δR}, prod N_i<=e^{o(R)} gives top
+  density with threshold P*prod N_i=e^{o(R)}, yielding exp classes if
+  δ<β0. Conditional.
+- **Obstruction checklist:** W1 saturation; no fixed suffix injection;
+  product overcount 242x; finite-state moving rate mismatch; residual
+  loss loose; girth not conjugacy reflection; sparse levels insufficient.
+- None closes B-G1..B-G4. Updated exact gates: B-G1 direct/shell split
+  positive-density bound; B-G2 density/short-conjugator or P3'; B-G4
+  subexp global M is sufficient for SD; average f0/fs subexp is
+  equivalent to SD, not implied by exponential word growth.
+
+## G3f report integration (2026-12-17)
+Report `docs/agent_g3f_report.md`; scripts `scripts/g3f_*.py`; outputs
+`output/g3f_*.json`.
+- **G3f-1 (PROVED, audited):** under tight E_cl^{G_m}(B8)=E_P, equivalent:
+  nonidentity kernel word length L∈[9,16] <=> π_m not injective on B8(G_m)
+  <=> |B8(G_m)|>|B8(P)|. Same-root pairs are G_m-conjugate; shortest
+  kernel length etc. Valid.
+- **G3f-2 (COMPUTATIONAL):** dihedral D16->D8 tight E=7 delayed kernel
+  length16 ball inflation 16->17 (fails stage); q11 pure-V Mealy level-2
+  group: tight E=16=E_P, B8=520 vs root466, 54 size-2 fibers with kernel
+  words length12/14/16, B8∩ker={1}, g1=g2=2, beta .7817, ratio1.818,
+  saturation<1/2, yet M_2^2=1 and pure-V sections; Cor25.1 proves
+  stabilization G_n≅G_2. Thus delayed kernels 9..16 not excluded by
+  numerical/tight/class/saturation/ratio inequalities; non-finiteness/G2
+  essential. E_cl=16 exact attributed to prior worklog computation;
+  ball/fiber/stabilization independently checked.
+- **G3f-A1 (PROVED correction):** G3e-2's equivalence non-finite <=>
+  G_m not≅P is false; valid direction non-finite => G_m not≅P.
+  Conclusions of G3e-2/G3d-4 unaffected. Patched G3e report.
+- **G3f-A2 (PROVED correction):** Cor G3-E generator-order bounds in
+  nonabelian p-group quotients false (D64 gen order32, E_cl(B8)=11);
+  retain Frattini/rank bounds and p>=5 cyclic/abelian consequences.
+- **G3f-3 (PROVED):** p=2 d=1 and p=3 d=1 cyclic excluded; p=2 d=4
+  eliminated (if Phi=1 order16; else short Phi element in B4⊂B8 gives
+  E>=17 by Lemma19). Residual p=2 d=2,3 and p=3 d=2.
+- **G3f-4 (PROVED + finite abelian checks):** surviving abelianization
+  forms p=2 d=2: C2^2 or C4×C2; p=2 d=3: C2^3; p=3 d=2: C3^2.
+- **G3f-5 (PROVED):** class-2 quotient Q=G/γ3 order bounds ≤8/16/64/27
+  (hence ≤64). If G class<=2 order≤64 contradicts saturation+|B8|>=122.
+  Thus residual candidate has γ3≠1 and pigeonhole gives x,y∈B8 same Q
+  image, z∈γ3 length≤16: short γ3 class or delayed γ3 kernel word
+  length9..16 (O6 branch). Valid.
+- **G3f-6 (COMPUTATIONAL):** GAP census order729 all504 22 ball windows
+  0 ratio>1.5; order256 all26972 d<=4 0 windows in [122,127]; dihedral
+  scan; canonical minimal generating set caveat.
+- **G3f-7 (PROVED trivial cap/central; COMPT data):** M_2(C)≤|B2|≤
+  (2g_m+1)^2; central kernel M=1; rerank 120 cores M_all max4/M_witness
+  max2; q_ker(B8)<=E_cl-E_P 120/120. Uniform P-independent M open.
+- **G3f-8 (PROVED observation/COMPT):** tight section-column
+  homomorphism from truncated presentation H=F(S_m)/<<relators len<=8>>
+  to G_{m-1}; if H≅P then G_m≅P. Tight non-twin examples exist without
+  splitting (A=4,6 tables); decorated-orbit splitting open.
+- **O1/O7:** q11 pure-V tight numerical stage example g=2 finitely
+  stabilizing shows no purely numerical/tight-stage proof can give
+  g_3>=3 or P-independent threshold; non-finiteness essential.
+
+## Route A5 report integration (2026-12-17)
+Report `docs/agent_routeA5_report.md`; scripts `scripts/routeA5_*.py`;
+outputs `output/routeA5_group_audit.json`, `routeA5_ball_audit.json`,
+`routeA5_lemma_checks.json`.
+- **RA23 (PROVED, audited):** level-localized moved-point depth
+  encoding. Pairwise incomparable vertices distinct depths with
+  level-n fpf localized words w_i (length L_i) give subset products in
+  B_R with moved leaf count sum_{i∈I} d^{n-j_i}; base-d digits inject
+  subsets. Weakens RA14 (no pure swaps/no support in G). Cost L_i<=Aj_i+B
+  gives sqrt-rate if A>0, exp(cR) only A=0. Valid.
+- **RA24 (PROVED UNDER HYPOTHESES) + threshold correction:** level-n
+  localized multiset multiplication under ML1/ML2 gives
+  tau>=C(t+k-1,k). AUDIT CORRECTION: with k=R, t=R^α or t=R/logR gives
+  only o(R) log-count; exp(cR) requires positive-density t=Ω(R)
+  (alpha(epsilon) solving H(alpha/(1+alpha))>=epsilon). Earlier RA15
+  sublinear threshold claims are withdrawn. Localized tables show
+  spectrum collisions (Grigorchuk n4, Basilica n4) and separation on
+  Bellaterra n5.
+- **RA25 (PROVED):** bounded-activity section-word mass
+  sum_{v∈L_k} |w|_v <= C R (C=2 Grigorchuk,1 Basilica,3 GS3; Bellaterra
+  unbounded). Audit caveat: bounds section words/nontrivial sections,
+  not moved leaves (Basilica b has C=1 but moves 2^{n-1} leaves).
+- **RA26 (PROVED):** p-group spectrum cap: on p^r points,
+  disjoint non-1 spectrum family size <=r. Global quotient data attain
+  cap; localized depth-1 families t<=3, so localized supply obstructed.
+- **RA27 (PROVED UNDER HYPOTHESES/COMPT):** if local root projection LS
+  trivial, no pure root swaps; at depth n-1 no nontrivial localized
+  element. Exact checks: pure swaps only at minimal target levels
+  (truncation artifacts) and vanish at n4 Grigorchuk/Basilica, n>=3
+  Bellaterra; GS3 none; LS verified on tested families except Basilica
+  depth1 at n4 (still no pure swap).
+- **RA28 (PROVED UNDER HYPOTHESES; finite-index caveat patched):**
+  branching localization cost <=L_X A^m s at depth m; A>1 affordable only
+  m=O(log_A R). Local section-Cover of remaining depth-r quotient needs
+  R>=c'' d^r under BK for finite-index K comparable to G_r; no deep
+  cover at linear radius; only shallow window r=O(log_d R). A=1 open.
+- **COMPUTATIONAL branch audits:** GS3 corrected recursion
+  t=(a,a^-1,t) validated atlas level6 ball1021/types19 at R8; atlas R14
+  90 types shows ball-local richness despite Cover failure. Localized
+  fpf markers scarce at radii 12-13 (only depth1 for Grigorchuk n5/n6,
+  Bellaterra n6; none Bellaterra n7/GS3 n4; Basilica depths1-3 costs
+  1,8-10,12). Exact RA23 witnesses Grigorchuk n4/Basilica n4; RA24
+  Bellaterra n5 witness cost20.
+- **Verdicts:** O1 ball-local type supply still GOAL (corrected target
+  t=Ω(R) or Ω(R) markers at O(R) cost); O2 branch replacement still
+  conditional/GOAL (shallow window or A=1); pure swaps/spectrum
+  mechanisms mostly obstructed/not sustained.
+
+## G2e report integration (2026-12-17)
+Report `docs/agent_g2e_report.md`; scripts `scripts/g2e_*.py`; outputs
+`output/g2e_*.json`.
+- **G2e-1 (PROVED + finite enum, audited):** root-class tariff. Under
+  E_cl^{G2}(B8)<=16 and standard h,m lifts present, P_q classes met by
+  pi(B8) <=16 and at most 16-E_P outside standard B8 classes. Exact
+  (E_P,slack): q5 (8,8), q9 (13,3; 3 translation classes/27 elems),
+  q11 (16,0; full absorption). Valid.
+- **G2e-2 (PROVED, audited):** exp(P_q)=2q (10,18,22); J2≤P_q^A has
+  exp(J2)|2q. For rotation root H and abelian quotient image order
+  n<=16 with χ(H)^q≠1, n/gcd(n,q)|2q gives sharpened lists q5 {2,10},
+  q9 {2,6}, q11 {2}. Corrects G2c-2 supersets; proof valid.
+- **G2e-3 (PROVED + exhaustive P11 enumeration):** q11 tight extra-root
+  absorption: all state roots in 16 standard classes union U (10296
+  elements); rotation root offset condition gives 615 admissible roots,
+  229 forced short word-redundant (standard word length<=7 plus
+  ker∩B8=1), 386 remaining candidates (348 rot,38 trans). Valid;
+  admissibility necessary not sufficient.
+- **q11 386-root linear/module scan (COMPUTATIONAL):** 72 roots force
+  kappa(H11)=0 on short constraint space and tested long rows zero;
+  2 rank1, 312 rank2; 38 roots show extra long relators yielding module
+  directions not generated by kappa(H11) on sampled solutions. Naive
+  two-state normal-generation does not extend linearly; not a proof.
+- **G2e-4 (PROVED exact Z/9 module + permutation audit):** two-state
+  rotation-only q9 module ranks 16 short, 18 short+H9, 19 all long,
+  no Z/3 torsion; rank-one mod-3-primitive direction supplied by
+  comm3/comm6/module products outside short+H9. Explicit mod3 witness
+  and mod9 lift; g2c binary mask has [M,M^{H^3}] nonidentity order9
+  with kappa (5,4) on letters6,7. Valid exact finite algebra.
+- **G2e-5 (PROVED + COMPUTATIONAL):** q9 binary H-section structural
+  split: all sections lie in C9, J2 embeds (Z/9)^18; H9 constant on two
+  rotation cycles with values counts of S on even/odd mod9; H9=1 iff
+  counts∈{0,9}. Empty/all G2≅P9 (order576,E=13 finite saturated);
+  all-even/odd LB26; visible H9 gives ord χ(H) 27 or81 and tariff >=17.
+  Derived-invisible H9!=1 sector remains GOAL (sample LB16 exact24).
+- **G2e-6 (COMPUTATIONAL exact GAP):** q5 order-10 edge occurs:
+  H root r with all H-sections M, M root m root-only gives |G2|=160,
+  Ab=[2,5], ord(H)=10, exact E_cl(B8)=16, B8=G2 saturated, G3=160
+  finite (outside F8 window). Variant even sections G2=2560 E=18.
+  Unsaturated non-finite q5 edge with E<=16 remains GOAL.
+- **Open G2:** full extra-state class-budget (r<=16), q9 derived-
+  invisible sector, q11 exact classes/long relators, q5 unsaturated
+  non-finite small-order edge.
+
+## Route A4 report integration (2026-12-17)
+Report `docs/agent_routeA4_report.md`; scripts `scripts/routeA4_*.py`;
+outputs `output/routeA4_pgroup_checks.json`, `routeA4_audit.json`.
+- **A4-1 (PROVED):** faithful action cycle type determines element
+  order; τ(P)≥τ_div(n) if element order n; for finite p-group exp p^a,
+  τ≥a+1, regular action τ_reg=a+1. Valid.
+- **A4-2 (PROVED):** finite p-group order p^m, dl=d => m≥2d-1.
+  Induction using d(P)≥2, P'≤Φ, |Φ|≤|P|/p². Valid.
+- **A4-3 (PROVED; standard exact dl cited):** W_n Sylow p-subgroup of
+  S_{p^n}, W_n=W_{n-1} wr C_p, order p^{(p^n-1)/(p-1)}, rank n,
+  dl(W_n)≤n (exact =n standard/check), cycle types = all p-power
+  partitions of p^n, τ(W_n)=b_p(p^n), log b_p(p^n)=Θ(n²). Valid;
+  exact equality dl=n classical, verified small.
+- **A4-4 (PROVED):** faithful p-group action on p^n points conjugates
+  into W_n => dl≤n, exp≤p^n, τ≤b_p(p^n); regular action on p^m points,
+  τ_reg=1+log_p exp. Valid.
+- **A4-5 (PROVED; non-effective):** p-group RA7/RA10.1: τ≤T =>
+  exp|p^{T-1}, |P|≤R(r,p^{T-1}), dl≤floor log2|R|. Define
+  T_*(r,p,d); every rank-r p-group derived length d faithful action
+  has τ≥T_*. L1'-explicit equivalent to effective restricted-Burnside
+  dl(R(r,p^a))=O(sqrt(log a)). Valid.
+- **A4-6 (PROVED barrier):** W_n regular action dl=n, τ_reg=n+1;
+  universal τ≥e^{c dl²} for arbitrary finite p-groups/actions FALSE;
+  fixed rank r and compatible level sequence essential. Valid.
+- **A4-7 (PROVED):** 1+floor log_p exp(P)≤τ(P)≤b_p(N),
+  exp(P)≤p^{floor log_p N}; unbounded dl => unbounded exp => τ→∞. Valid.
+- **A4-8 (PROVED with scope audit correction):** for abstract infinite
+  f.g. torsion p-group, not virtually free; S' reduces to
+  type-poor=>solvable. AUDIT CORRECTION: level quotients all p-groups
+  does NOT imply torsion p-group (Bellaterra C2*C2*C2 virtually free
+  with 2-group quotients; odometer Z with cyclic p^n quotients).
+  Automaton p-group-quotient case must retain VF alternative (D'-NF).
+  Patched report.
+- **A4-9/A4-10 (PROVED / conditional):** p-group acting on p^n points
+  dl(G_n)≤n; depth-linear derived action hypothesis gives linear
+  D' lower bound. Valid.
+- **A4-11 (PROVED UNDER HYPOTHESES):** Cover + p-L1' + p-D' =>
+  S'/T in the torsion p-group case (retain VF branch for p-quotients).
+- **COMPUTATIONAL:** W_n exact cycle types n≤4/2; Grigorchuk/GS3 small
+  level dl/exp/τ; transitive p-groups degrees8,9,16 filtered; small
+  p-group censuses; atlas pgroup_structure_audit fields corrected
+  (d_gap=rank, exponent=v_p|P|). No asymptotic claim from finite data.
+- Open p-group goals: A4-G1 effective p-L1'; A4-G2 p-D' rate; A4-G3
+  Cover/Step1; A4-G4 regular branch derived depth.
+
+## Route B5 report integration (2026-12-17)
+Report `docs/agent_routeB5_report.md`; scripts `scripts/routeB5_*.py`;
+outputs `output/routeB5_tower_metrics.json`,
+`routeB5_short_conjugator.json`, `routeB5_audit.json`.
+- **RB29 (PROVED, audited):** composite point-fiber loss
+  N_{0,s}^{glob}=max_q|B∩π_s^-1(q)|. Direct RB23 gives
+  F_H≤Σ_{q∈D∩B'}min(r_g^glob,n(q))≤min(r_g^glob,N_glob)F_Q and
+  density transfer D_H(N_glob P)≥D_Q(P)/N_glob. N_glob≤prod N_i.
+  P3'' uses N_glob. Also global lift M≤max_D b_D(B)≤max_D|D∩B_s|N_glob.
+  Valid.
+- **RB30 (PROVED/COMPT):** exact shell split
+  A_split=Σ_{D old}(t_D(B')-t_D(B)), A_new=Σ_{D new}t_D(B'),
+  A_split≥Δf-Λ_newΔ_Q. Binary odometer at diagonal R=2m (m≥6):
+  ball/projection injective cyclic intervals, all classes singleton, so
+  Δ_Q=Δf=A_new=4, A_split=0, N=M=1, ratio→1 at positive-density levels.
+  Thus finite-state alone does not force positive A_split or uniform
+  combined shell bound; exponential-growth/rate hypothesis essential.
+  Fixed d=5 target m=4 has A_split=194<337. Valid.
+- **RB31 (PROVED/COMPT):** free products of finite groups have reduced
+  normal form/cyclic reduction; 1-O(1/R) mass in conjugacy fibers
+  O(R^3). Bellaterra C2*C2*C2 finite-state realization matches free
+  product ball R8 at level7; infinite counts R12 ball12286 classes793
+  max fiber64 mass≤48 .9534. Odometer second positive class-fiber
+  example. Valid (theorem for free product/Bellaterra, not arbitrary
+  quotient).
+- **RB32 (PROVED/COMPT):** W3 R8 ball=13121=free ball, yet GAP confirms
+  X conjugate X^-1 and no conjugator length≤10 in exact R10 ball
+  (117961 elements); W4 same free R8 ball with invariant merge and no
+  conjugator≤10. Girth/injective ball does not give short-conjugator
+  control. Point fibers at R10: alternating W4->W1 composite2053,
+  steps (1,32,1452); fixed (1,5,1484); finite degree does not force
+  asymptotic N=1. Valid caveat invariant completeness for W4.
+- **RB33 (PROVED/COMPT/GOAL):** moving M to W1 grows alternating
+  5,62,355,2270; fixed 5,27,125,701. M=2270>N_glob=2053 shows N alone
+  not control M; class-size/class-mass factor needed. Subexp moving
+  M/bottom mass remains rate-preservation GOAL; finite-state alone
+  insufficient.
+- None closes B-G1..B-G4. Refined gates: B-G1 direct wreath/local
+  positive-density shell split (not finite-state-only); B-G2
+  short-conjugator control or subexp composite N_glob; B-G4 structural
+  bound on moving M/class mass.
+
+## Route D2 report integration (2026-12-17)
+Report `docs/agent_routeD2_report.md`; scripts `scripts/routeD2_*.py`;
+outputs `output/routeD2_structure_scan.json`, `routeD2_support_routing.json`,
+`routeD2_reduction_audit.json`.
+- **D2-1/D2-2 (PROVED, audited with scope patch):** finite nonabelian H,
+  infinite B: restricted wreath H wr B is not residually finite; N'=⊕H_b'
+  lies in every finite-index subgroup; every residually finite quotient
+  factors through H^ab wr B (for B=Z metabelian). Since Aut(T_d) is
+  residually finite, no faithful rooted-tree action (self-similar or
+  not) of H wr Z exists. Kills the suggested A5/d≥5 H wr Z D-A′ test.
+  Audit patch: general nonabelian B quotient not necessarily metabelian.
+- **D2-3 (PROVED):** level-transitive G with finite rigid stabilizers:
+  all rist beyond finite level trivial (N_k nonincreasing, equal orders;
+  local transitivity on children forces element fix all tree). Does not
+  imply virtual freeness. Valid.
+- **D2-4 (PROVED partial D-A′):** finite rigid stabilizers + polynomial
+  growth => virtually nilpotent=>VS; uniformly bounded level derived
+  lengths => solvable=>VS. D-A′ remains open; no new counterexample in
+  sweeps.
+- **D2-5/D2-6 (PROVED):** support subadditivity |supp_k(gh)|≤sum;
+  bounded automaton K => |supp_n(w)|≤KR. Standard branch families
+  satisfy H1 (Grigorchuk K2, Basilica K1, GS3 K3, Hanoi K1); Bellaterra,
+  lamplighter, combined Grig+lamplighter, ternary 2-state unbounded.
+- **D2-7 (PROVED/COMPT):** H1 not consequence of finite-state; combined
+  <Grig,lamplighter> gives finite-state level-transitive exp growth,
+  not VS, infinite rigid stabilizers, generator y support2^n. Ternary
+  2-state candidate support3·2^{n-1}; level orders 3,3^4,3^9,3^23,3^64
+  and dl 1..5 computed, non-solvability/infinite rist not proved.
+- **D2-8 (PROVED UNDER HYPOTHESES/COMPT):** RA18 Cover obstruction
+  restated; exact small diameters (Grig 1,4,8,24; Basilica 1,4,8,16;
+  GS3 1,4,12; Hanoi2,10); packing k=Θ(R) local pieces at depth h≥log_d k
+  costs Θ(R log R) under per-placement routing. Valid conditional.
+- **D2-9 (PROVED UNDER HYPOTHESES):** H-local single-vertex exponential
+  cycle-type supply (at radius ≤CR_j) implies type-richness; D14 shows
+  H-local/H5 unavoidable. Remains GOAL.
+- **D2-10/D2-11 (PROVED partial reduction):** counterexamples propagate
+  to finite-index subgroups, exponential quotients, and at least one
+  root section quotient Q_x; Q_x need not level-transitive or
+  self-similar. D-intrans open.
+- **D2-12 (COMPUTATIONAL):** genuine root-transitive non-level-transitive
+  non-metabelian ternary examples and sweep counts. No finite-state
+  self-similar non-level-transitive D-A′ counterexample constructed.
+- **Open Route D:** D-A′ still open but H wr Z test dead; D-C needs
+  H-local/H5; D-intrans partial only.
+
+## Route A6 report integration (2026-12-17)
+Report `docs/agent_routeA6_report.md`; scripts `scripts/routeA6_*.py`;
+outputs `output/routeA6_tables.json`, `routeA6_group_audit.json`.
+- **RA29 (PROVED, audited):** over faithful actions
+  min_X tau(H,X)=o(H) (# distinct element orders), attained by regular
+  action. Thus L1'-all is exactly an element-order lower bound; regular
+  action is worst case, not exception. Valid.
+- **RA30 (PROVED):** o(H)=2 iff finite p-group of exponent p. Exact
+  extrema C_p (ell1,o2), C_{p^a}(ell1,o=a+1), order-p^3 Heisenberg odd p
+  (ell2,o2), D8 (ell2,o3), S4 (ell3,o4); p=2 exponent2 abelian; p=3
+  exponent3 class≤3 -> ell≤2. Valid small-scope.
+- **RA31 (PROVED):** o(H)≤T => Ω(exp H)≤T-1, so exp(H)∈Ω_S(T)
+  {S-smooth m: Ω(m)≤T-1}; |H|≤M_{r,S}(T)=max_{m∈Ω_S(T)}|R(r,m)|,
+  dl≤log2 M. Defines T_*^Ω; every rank-r S-group derived length≥d
+  faithful action has tau≥T_*^Ω. Valid; sharpens RA7 exponent set.
+- **RA32 (PROVED):** p-group order bound |P|≥p^{max(2d-1,2^{d-1})}
+  combining A4-2 and RA21; sharpens T_*(r,p,d) at T=2 using exact
+  R(r,2),R(r,3). Valid.
+- **RA33/RA34 (PROVED):** explicit metabelian bound
+  |H|≤m^{r+C(r,2)m^r}; fixed-d solvable Schreier tower B_d(r,m).
+  Elementary but tower in d, cannot close uniform A-O5. Valid.
+- **RA35 (PROVED automaton bypass):** all level quotients p-groups +
+  linear Cover R_n=O(n) => log_p|G_n|=O(n), RA21 => ell(G_n)=O(log n).
+  Under D'-NF this excludes non-solvable non-VF towers without
+  type-poorness or p-L1'. Branch groups fail linear Cover RA18, so not
+  closed. Valid.
+- **COMPUTATIONAL census:** exhaustive solvable order≤200 min o for
+  ell1..4 =2,2,4,5; selected ell5 o6 order432, ell6 o8 order1296, all
+  rank2 primes{2,3}; makes exp(c ell^2) fixed-rank suspect but no
+  asymptotic family. Exact T_* r=1 and T=2 for r=2..4/S⊂{2,3}; full
+  listed in JSON. Scope caveats respected.
+- **A-O5 status:** restricted Burnside remains genuine obstruction for
+  arbitrary faithful actions/multi-prime; p-group linear-Cover branch
+  bypassed by RA35; branch/multi-prime and effective restricted-Burnside
+  rate remain GOAL A6-G1..G4.

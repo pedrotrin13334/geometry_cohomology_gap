@@ -1,0 +1,3436 @@
+{
+  "E_vs_Omega_tables": {
+    "{2,3,5}": [
+      {
+        "E_S": 1,
+        "E_S_omega": 0,
+        "M_S": 1,
+        "N_S_count": 1,
+        "Omega_max_m": 1,
+        "Omega_max_omega": 0,
+        "Omega_set": [
+          1
+        ],
+        "Omega_set_count": 1,
+        "T": 1
+      },
+      {
+        "E_S": 30,
+        "E_S_omega": 3,
+        "M_S": 5,
+        "N_S_count": 4,
+        "Omega_max_m": 5,
+        "Omega_max_omega": 1,
+        "Omega_set": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "Omega_set_count": 4,
+        "T": 2
+      },
+      {
+        "E_S": 900,
+        "E_S_omega": 6,
+        "M_S": 25,
+        "N_S_count": 7,
+        "Omega_max_m": 25,
+        "Omega_max_omega": 2,
+        "Omega_set": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          9,
+          10,
+          15,
+          25
+        ],
+        "Omega_set_count": 10,
+        "T": 3
+      },
+      {
+        "E_S": 27000,
+        "E_S_omega": 9,
+        "M_S": 125,
+        "N_S_count": 13,
+        "Omega_max_m": 125,
+        "Omega_max_omega": 3,
+        "Omega_set": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          8,
+          9,
+          10,
+          12,
+          15,
+          18,
+          20,
+          25,
+          27,
+          30,
+          45,
+          50,
+          75,
+          125
+        ],
+        "Omega_set_count": 20,
+        "T": 4
+      },
+      {
+        "E_S": 810000,
+        "E_S_omega": 12,
+        "M_S": 625,
+        "N_S_count": 16,
+        "Omega_max_m": 625,
+        "Omega_max_omega": 4,
+        "Omega_set": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          8,
+          9,
+          10,
+          12,
+          15,
+          16,
+          18,
+          20,
+          24,
+          25,
+          27,
+          30,
+          36,
+          40,
+          45,
+          50,
+          54,
+          60,
+          75,
+          81,
+          90,
+          100,
+          125,
+          135,
+          150,
+          225,
+          250,
+          375,
+          625
+        ],
+        "Omega_set_count": 35,
+        "T": 5
+      },
+      {
+        "E_S": 24300000,
+        "E_S_omega": 15,
+        "M_S": 3125,
+        "N_S_count": 25,
+        "Omega_max_m": 3125,
+        "Omega_max_omega": 5,
+        "Omega_set": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          8,
+          9,
+          10,
+          12,
+          15,
+          16,
+          18,
+          20,
+          24,
+          25,
+          27,
+          30,
+          32,
+          36,
+          40,
+          45,
+          48,
+          50,
+          54,
+          60,
+          72,
+          75,
+          80,
+          81,
+          90,
+          100,
+          108,
+          120,
+          125,
+          135,
+          150,
+          162,
+          180,
+          200,
+          225,
+          243,
+          250,
+          270,
+          300,
+          375,
+          405,
+          450,
+          500,
+          625,
+          675,
+          750,
+          1125,
+          1250,
+          1875,
+          3125
+        ],
+        "Omega_set_count": 56,
+        "T": 6
+      },
+      {
+        "E_S": 729000000,
+        "E_S_omega": 18,
+        "M_S": 15625,
+        "N_S_count": 28,
+        "Omega_max_m": 15625,
+        "Omega_max_omega": 6,
+        "Omega_set": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          8,
+          9,
+          10,
+          12,
+          15,
+          16,
+          18,
+          20,
+          24,
+          25,
+          27,
+          30,
+          32,
+          36,
+          40,
+          45,
+          48,
+          50,
+          54,
+          60,
+          64,
+          72,
+          75,
+          80,
+          81,
+          90,
+          96,
+          100,
+          108,
+          120,
+          125,
+          135,
+          144,
+          150,
+          160,
+          162,
+          180,
+          200,
+          216,
+          225,
+          240,
+          243,
+          250,
+          270,
+          300,
+          324,
+          360,
+          375,
+          400,
+          405,
+          450,
+          486,
+          500,
+          540,
+          600,
+          625,
+          675,
+          729,
+          750,
+          810,
+          900,
+          1000,
+          1125,
+          1215,
+          1250,
+          1350,
+          1500,
+          1875,
+          2025,
+          2250,
+          2500,
+          3125,
+          3375,
+          3750,
+          5625,
+          6250,
+          9375,
+          15625
+        ],
+        "Omega_set_count": 84,
+        "T": 7
+      },
+      {
+        "E_S": 21870000000,
+        "E_S_omega": 21,
+        "M_S": 78125,
+        "N_S_count": 38,
+        "Omega_max_m": 78125,
+        "Omega_max_omega": 7,
+        "Omega_set": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          8,
+          9,
+          10,
+          12,
+          15,
+          16,
+          18,
+          20,
+          24,
+          25,
+          27,
+          30,
+          32,
+          36,
+          40,
+          45,
+          48,
+          50,
+          54,
+          60,
+          64,
+          72,
+          75,
+          80,
+          81,
+          90,
+          96,
+          100,
+          108,
+          120,
+          125,
+          128,
+          135,
+          144,
+          150,
+          160,
+          162,
+          180,
+          192,
+          200,
+          216,
+          225,
+          240,
+          243,
+          250,
+          270,
+          288,
+          300,
+          320,
+          324,
+          360,
+          375,
+          400,
+          405,
+          432,
+          450,
+          480,
+          486,
+          500,
+          540,
+          600,
+          625,
+          648,
+          675,
+          720,
+          729,
+          750,
+          800,
+          810,
+          900,
+          972,
+          1000,
+          1080,
+          1125,
+          1200,
+          1215,
+          1250,
+          1350,
+          1458,
+          1500,
+          1620,
+          1800,
+          1875,
+          2000,
+          2025,
+          2187,
+          2250,
+          2430,
+          2500,
+          2700,
+          3000,
+          3125,
+          3375,
+          3645,
+          3750,
+          4050,
+          4500,
+          5000,
+          5625,
+          6075,
+          6250,
+          6750,
+          7500,
+          9375,
+          10125,
+          11250,
+          12500,
+          15625,
+          16875,
+          18750,
+          28125,
+          31250,
+          46875,
+          78125
+        ],
+        "Omega_set_count": 120,
+        "T": 8
+      }
+    ],
+    "{2,3}": [
+      {
+        "E_S": 1,
+        "E_S_omega": 0,
+        "M_S": 1,
+        "N_S_count": 1,
+        "Omega_max_m": 1,
+        "Omega_max_omega": 0,
+        "Omega_set": [
+          1
+        ],
+        "Omega_set_count": 1,
+        "T": 1
+      },
+      {
+        "E_S": 6,
+        "E_S_omega": 2,
+        "M_S": 3,
+        "N_S_count": 3,
+        "Omega_max_m": 3,
+        "Omega_max_omega": 1,
+        "Omega_set": [
+          1,
+          2,
+          3
+        ],
+        "Omega_set_count": 3,
+        "T": 2
+      },
+      {
+        "E_S": 36,
+        "E_S_omega": 4,
+        "M_S": 9,
+        "N_S_count": 5,
+        "Omega_max_m": 9,
+        "Omega_max_omega": 2,
+        "Omega_set": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          9
+        ],
+        "Omega_set_count": 6,
+        "T": 3
+      },
+      {
+        "E_S": 216,
+        "E_S_omega": 6,
+        "M_S": 27,
+        "N_S_count": 8,
+        "Omega_max_m": 27,
+        "Omega_max_omega": 3,
+        "Omega_set": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          8,
+          9,
+          12,
+          18,
+          27
+        ],
+        "Omega_set_count": 10,
+        "T": 4
+      },
+      {
+        "E_S": 1296,
+        "E_S_omega": 8,
+        "M_S": 81,
+        "N_S_count": 10,
+        "Omega_max_m": 81,
+        "Omega_max_omega": 4,
+        "Omega_set": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          8,
+          9,
+          12,
+          16,
+          18,
+          24,
+          27,
+          36,
+          54,
+          81
+        ],
+        "Omega_set_count": 15,
+        "T": 5
+      },
+      {
+        "E_S": 7776,
+        "E_S_omega": 10,
+        "M_S": 243,
+        "N_S_count": 14,
+        "Omega_max_m": 243,
+        "Omega_max_omega": 5,
+        "Omega_set": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          8,
+          9,
+          12,
+          16,
+          18,
+          24,
+          27,
+          32,
+          36,
+          48,
+          54,
+          72,
+          81,
+          108,
+          162,
+          243
+        ],
+        "Omega_set_count": 21,
+        "T": 6
+      },
+      {
+        "E_S": 46656,
+        "E_S_omega": 12,
+        "M_S": 729,
+        "N_S_count": 16,
+        "Omega_max_m": 729,
+        "Omega_max_omega": 6,
+        "Omega_set": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          8,
+          9,
+          12,
+          16,
+          18,
+          24,
+          27,
+          32,
+          36,
+          48,
+          54,
+          64,
+          72,
+          81,
+          96,
+          108,
+          144,
+          162,
+          216,
+          243,
+          324,
+          486,
+          729
+        ],
+        "Omega_set_count": 28,
+        "T": 7
+      },
+      {
+        "E_S": 279936,
+        "E_S_omega": 14,
+        "M_S": 2187,
+        "N_S_count": 20,
+        "Omega_max_m": 2187,
+        "Omega_max_omega": 7,
+        "Omega_set": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          8,
+          9,
+          12,
+          16,
+          18,
+          24,
+          27,
+          32,
+          36,
+          48,
+          54,
+          64,
+          72,
+          81,
+          96,
+          108,
+          128,
+          144,
+          162,
+          192,
+          216,
+          243,
+          288,
+          324,
+          432,
+          486,
+          648,
+          729,
+          972,
+          1458,
+          2187
+        ],
+        "Omega_set_count": 36,
+        "T": 8
+      }
+    ],
+    "{2}": [
+      {
+        "E_S": 1,
+        "E_S_omega": 0,
+        "M_S": 1,
+        "N_S_count": 1,
+        "Omega_max_m": 1,
+        "Omega_max_omega": 0,
+        "Omega_set": [
+          1
+        ],
+        "Omega_set_count": 1,
+        "T": 1
+      },
+      {
+        "E_S": 2,
+        "E_S_omega": 1,
+        "M_S": 2,
+        "N_S_count": 2,
+        "Omega_max_m": 2,
+        "Omega_max_omega": 1,
+        "Omega_set": [
+          1,
+          2
+        ],
+        "Omega_set_count": 2,
+        "T": 2
+      },
+      {
+        "E_S": 4,
+        "E_S_omega": 2,
+        "M_S": 4,
+        "N_S_count": 3,
+        "Omega_max_m": 4,
+        "Omega_max_omega": 2,
+        "Omega_set": [
+          1,
+          2,
+          4
+        ],
+        "Omega_set_count": 3,
+        "T": 3
+      },
+      {
+        "E_S": 8,
+        "E_S_omega": 3,
+        "M_S": 8,
+        "N_S_count": 4,
+        "Omega_max_m": 8,
+        "Omega_max_omega": 3,
+        "Omega_set": [
+          1,
+          2,
+          4,
+          8
+        ],
+        "Omega_set_count": 4,
+        "T": 4
+      },
+      {
+        "E_S": 16,
+        "E_S_omega": 4,
+        "M_S": 16,
+        "N_S_count": 5,
+        "Omega_max_m": 16,
+        "Omega_max_omega": 4,
+        "Omega_set": [
+          1,
+          2,
+          4,
+          8,
+          16
+        ],
+        "Omega_set_count": 5,
+        "T": 5
+      },
+      {
+        "E_S": 32,
+        "E_S_omega": 5,
+        "M_S": 32,
+        "N_S_count": 6,
+        "Omega_max_m": 32,
+        "Omega_max_omega": 5,
+        "Omega_set": [
+          1,
+          2,
+          4,
+          8,
+          16,
+          32
+        ],
+        "Omega_set_count": 6,
+        "T": 6
+      },
+      {
+        "E_S": 64,
+        "E_S_omega": 6,
+        "M_S": 64,
+        "N_S_count": 7,
+        "Omega_max_m": 64,
+        "Omega_max_omega": 6,
+        "Omega_set": [
+          1,
+          2,
+          4,
+          8,
+          16,
+          32,
+          64
+        ],
+        "Omega_set_count": 7,
+        "T": 7
+      },
+      {
+        "E_S": 128,
+        "E_S_omega": 7,
+        "M_S": 128,
+        "N_S_count": 8,
+        "Omega_max_m": 128,
+        "Omega_max_omega": 7,
+        "Omega_set": [
+          1,
+          2,
+          4,
+          8,
+          16,
+          32,
+          64,
+          128
+        ],
+        "Omega_set_count": 8,
+        "T": 8
+      }
+    ],
+    "{3}": [
+      {
+        "E_S": 1,
+        "E_S_omega": 0,
+        "M_S": 1,
+        "N_S_count": 1,
+        "Omega_max_m": 1,
+        "Omega_max_omega": 0,
+        "Omega_set": [
+          1
+        ],
+        "Omega_set_count": 1,
+        "T": 1
+      },
+      {
+        "E_S": 3,
+        "E_S_omega": 1,
+        "M_S": 3,
+        "N_S_count": 2,
+        "Omega_max_m": 3,
+        "Omega_max_omega": 1,
+        "Omega_set": [
+          1,
+          3
+        ],
+        "Omega_set_count": 2,
+        "T": 2
+      },
+      {
+        "E_S": 9,
+        "E_S_omega": 2,
+        "M_S": 9,
+        "N_S_count": 3,
+        "Omega_max_m": 9,
+        "Omega_max_omega": 2,
+        "Omega_set": [
+          1,
+          3,
+          9
+        ],
+        "Omega_set_count": 3,
+        "T": 3
+      },
+      {
+        "E_S": 27,
+        "E_S_omega": 3,
+        "M_S": 27,
+        "N_S_count": 4,
+        "Omega_max_m": 27,
+        "Omega_max_omega": 3,
+        "Omega_set": [
+          1,
+          3,
+          9,
+          27
+        ],
+        "Omega_set_count": 4,
+        "T": 4
+      },
+      {
+        "E_S": 81,
+        "E_S_omega": 4,
+        "M_S": 81,
+        "N_S_count": 5,
+        "Omega_max_m": 81,
+        "Omega_max_omega": 4,
+        "Omega_set": [
+          1,
+          3,
+          9,
+          27,
+          81
+        ],
+        "Omega_set_count": 5,
+        "T": 5
+      },
+      {
+        "E_S": 243,
+        "E_S_omega": 5,
+        "M_S": 243,
+        "N_S_count": 6,
+        "Omega_max_m": 243,
+        "Omega_max_omega": 5,
+        "Omega_set": [
+          1,
+          3,
+          9,
+          27,
+          81,
+          243
+        ],
+        "Omega_set_count": 6,
+        "T": 6
+      },
+      {
+        "E_S": 729,
+        "E_S_omega": 6,
+        "M_S": 729,
+        "N_S_count": 7,
+        "Omega_max_m": 729,
+        "Omega_max_omega": 6,
+        "Omega_set": [
+          1,
+          3,
+          9,
+          27,
+          81,
+          243,
+          729
+        ],
+        "Omega_set_count": 7,
+        "T": 7
+      },
+      {
+        "E_S": 2187,
+        "E_S_omega": 7,
+        "M_S": 2187,
+        "N_S_count": 8,
+        "Omega_max_m": 2187,
+        "Omega_max_omega": 7,
+        "Omega_set": [
+          1,
+          3,
+          9,
+          27,
+          81,
+          243,
+          729,
+          2187
+        ],
+        "Omega_set_count": 8,
+        "T": 8
+      }
+    ]
+  },
+  "T_star_Omega_order": {
+    "{2,3}": {
+      "r=1": [
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 1
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 3,
+          "d": 2
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 3,
+          "d": 3
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 4,
+          "d": 4
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 5,
+          "d": 5
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 5,
+          "d": 6
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 6,
+          "d": 7
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 7,
+          "d": 8
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 7,
+          "d": 9
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 8,
+          "d": 10
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 8,
+          "d": 11
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 9,
+          "d": 12
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 10,
+          "d": 13
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 10,
+          "d": 14
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 11,
+          "d": 15
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "r=2": [
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 1
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 2
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 3
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 4
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 5,
+          "unknown_exponents": [
+            4,
+            6,
+            9
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 6,
+          "unknown_exponents": [
+            4,
+            6,
+            9
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 7,
+          "unknown_exponents": [
+            4,
+            6,
+            9
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 8,
+          "unknown_exponents": [
+            4,
+            6,
+            9
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 9,
+          "unknown_exponents": [
+            4,
+            6,
+            9
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 10,
+          "unknown_exponents": [
+            4,
+            6,
+            9
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 11,
+          "unknown_exponents": [
+            4,
+            6,
+            9
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 12,
+          "unknown_exponents": [
+            4,
+            6,
+            9
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 13,
+          "unknown_exponents": [
+            4,
+            6,
+            9
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 14,
+          "unknown_exponents": [
+            4,
+            6,
+            9
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 15,
+          "unknown_exponents": [
+            4,
+            6,
+            9
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 16,
+          "unknown_exponents": [
+            4,
+            6,
+            9
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 17,
+          "unknown_exponents": [
+            4,
+            6,
+            9
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 18,
+          "unknown_exponents": [
+            4,
+            6,
+            9
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 19,
+          "unknown_exponents": [
+            4,
+            6,
+            9
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 20,
+          "unknown_exponents": [
+            4,
+            6,
+            9
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 21,
+          "unknown_exponents": [
+            4,
+            6,
+            9
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 22,
+          "unknown_exponents": [
+            4,
+            6,
+            9
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 23,
+          "unknown_exponents": [
+            4,
+            6,
+            9
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 24,
+          "unknown_exponents": [
+            4,
+            6,
+            9
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 25,
+          "unknown_exponents": [
+            4,
+            6,
+            9
+          ]
+        }
+      ],
+      "r=3": [
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 1
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 2
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 3
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 4
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 5
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 6
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 7
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 8
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 9
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 10
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 11
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 12,
+          "unknown_exponents": [
+            4,
+            6,
+            9
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 13,
+          "unknown_exponents": [
+            4,
+            6,
+            9
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 14,
+          "unknown_exponents": [
+            4,
+            6,
+            9
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 15,
+          "unknown_exponents": [
+            4,
+            6,
+            9
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 16,
+          "unknown_exponents": [
+            4,
+            6,
+            9
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 17,
+          "unknown_exponents": [
+            4,
+            6,
+            9
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 18,
+          "unknown_exponents": [
+            4,
+            6,
+            9
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 19,
+          "unknown_exponents": [
+            4,
+            6,
+            9
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 20,
+          "unknown_exponents": [
+            4,
+            6,
+            9
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 21,
+          "unknown_exponents": [
+            4,
+            6,
+            9
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 22,
+          "unknown_exponents": [
+            4,
+            6,
+            9
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 23,
+          "unknown_exponents": [
+            4,
+            6,
+            9
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 24,
+          "unknown_exponents": [
+            4,
+            6,
+            9
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 25,
+          "unknown_exponents": [
+            4,
+            6,
+            9
+          ]
+        }
+      ],
+      "r=4": [
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 1
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 2
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 3
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 4
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 5
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 6
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 7
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 8
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 9
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 10
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 11
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 12
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 13
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 14
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 15
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 16
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 17
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 18
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 19
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 20
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 21
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 22
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 23,
+          "unknown_exponents": [
+            4,
+            6,
+            9
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 24,
+          "unknown_exponents": [
+            4,
+            6,
+            9
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 25,
+          "unknown_exponents": [
+            4,
+            6,
+            9
+          ]
+        }
+      ]
+    },
+    "{2}": {
+      "r=1": [
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 1
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 3,
+          "d": 2
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 4,
+          "d": 3
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 5,
+          "d": 4
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 6,
+          "d": 5
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 7,
+          "d": 6
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 8,
+          "d": 7
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 9,
+          "d": 8
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 10,
+          "d": 9
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 11,
+          "d": 10
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "r=2": [
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 1
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 2
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 3,
+          "unknown_exponents": [
+            4
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 4,
+          "unknown_exponents": [
+            4
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 5,
+          "unknown_exponents": [
+            4
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 6,
+          "unknown_exponents": [
+            4
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 7,
+          "unknown_exponents": [
+            4
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 8,
+          "unknown_exponents": [
+            4
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 9,
+          "unknown_exponents": [
+            4
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 10,
+          "unknown_exponents": [
+            4
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 11,
+          "unknown_exponents": [
+            4
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 12,
+          "unknown_exponents": [
+            4
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 13,
+          "unknown_exponents": [
+            4
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 14,
+          "unknown_exponents": [
+            4
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 15,
+          "unknown_exponents": [
+            4
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 16,
+          "unknown_exponents": [
+            4
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 17,
+          "unknown_exponents": [
+            4
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 18,
+          "unknown_exponents": [
+            4
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 19,
+          "unknown_exponents": [
+            4
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 20,
+          "unknown_exponents": [
+            4
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 21,
+          "unknown_exponents": [
+            4
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 22,
+          "unknown_exponents": [
+            4
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 23,
+          "unknown_exponents": [
+            4
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 24,
+          "unknown_exponents": [
+            4
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 25,
+          "unknown_exponents": [
+            4
+          ]
+        }
+      ],
+      "r=3": [
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 1
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 2
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 3
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 4,
+          "unknown_exponents": [
+            4
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 5,
+          "unknown_exponents": [
+            4
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 6,
+          "unknown_exponents": [
+            4
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 7,
+          "unknown_exponents": [
+            4
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 8,
+          "unknown_exponents": [
+            4
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 9,
+          "unknown_exponents": [
+            4
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 10,
+          "unknown_exponents": [
+            4
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 11,
+          "unknown_exponents": [
+            4
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 12,
+          "unknown_exponents": [
+            4
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 13,
+          "unknown_exponents": [
+            4
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 14,
+          "unknown_exponents": [
+            4
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 15,
+          "unknown_exponents": [
+            4
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 16,
+          "unknown_exponents": [
+            4
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 17,
+          "unknown_exponents": [
+            4
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 18,
+          "unknown_exponents": [
+            4
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 19,
+          "unknown_exponents": [
+            4
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 20,
+          "unknown_exponents": [
+            4
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 21,
+          "unknown_exponents": [
+            4
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 22,
+          "unknown_exponents": [
+            4
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 23,
+          "unknown_exponents": [
+            4
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 24,
+          "unknown_exponents": [
+            4
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 25,
+          "unknown_exponents": [
+            4
+          ]
+        }
+      ],
+      "r=4": [
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 1
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 2
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 3
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 4
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 5,
+          "unknown_exponents": [
+            4
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 6,
+          "unknown_exponents": [
+            4
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 7,
+          "unknown_exponents": [
+            4
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 8,
+          "unknown_exponents": [
+            4
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 9,
+          "unknown_exponents": [
+            4
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 10,
+          "unknown_exponents": [
+            4
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 11,
+          "unknown_exponents": [
+            4
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 12,
+          "unknown_exponents": [
+            4
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 13,
+          "unknown_exponents": [
+            4
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 14,
+          "unknown_exponents": [
+            4
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 15,
+          "unknown_exponents": [
+            4
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 16,
+          "unknown_exponents": [
+            4
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 17,
+          "unknown_exponents": [
+            4
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 18,
+          "unknown_exponents": [
+            4
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 19,
+          "unknown_exponents": [
+            4
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 20,
+          "unknown_exponents": [
+            4
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 21,
+          "unknown_exponents": [
+            4
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 22,
+          "unknown_exponents": [
+            4
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 23,
+          "unknown_exponents": [
+            4
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 24,
+          "unknown_exponents": [
+            4
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 25,
+          "unknown_exponents": [
+            4
+          ]
+        }
+      ]
+    },
+    "{3}": {
+      "r=1": [
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 1
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 3,
+          "d": 2
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 3,
+          "d": 3
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 4,
+          "d": 4
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 5,
+          "d": 5
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 5,
+          "d": 6
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 6,
+          "d": 7
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 7,
+          "d": 8
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 7,
+          "d": 9
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 8,
+          "d": 10
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 8,
+          "d": 11
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 9,
+          "d": 12
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 10,
+          "d": 13
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 10,
+          "d": 14
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 11,
+          "d": 15
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "r=2": [
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 1
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 2
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 3
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 4
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 5,
+          "unknown_exponents": [
+            9
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 6,
+          "unknown_exponents": [
+            9
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 7,
+          "unknown_exponents": [
+            9
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 8,
+          "unknown_exponents": [
+            9
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 9,
+          "unknown_exponents": [
+            9
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 10,
+          "unknown_exponents": [
+            9
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 11,
+          "unknown_exponents": [
+            9
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 12,
+          "unknown_exponents": [
+            9
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 13,
+          "unknown_exponents": [
+            9
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 14,
+          "unknown_exponents": [
+            9
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 15,
+          "unknown_exponents": [
+            9
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 16,
+          "unknown_exponents": [
+            9
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 17,
+          "unknown_exponents": [
+            9
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 18,
+          "unknown_exponents": [
+            9
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 19,
+          "unknown_exponents": [
+            9
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 20,
+          "unknown_exponents": [
+            9
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 21,
+          "unknown_exponents": [
+            9
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 22,
+          "unknown_exponents": [
+            9
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 23,
+          "unknown_exponents": [
+            9
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 24,
+          "unknown_exponents": [
+            9
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 25,
+          "unknown_exponents": [
+            9
+          ]
+        }
+      ],
+      "r=3": [
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 1
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 2
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 3
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 4
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 5
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 6
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 7
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 8
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 9
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 10
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 11
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 12,
+          "unknown_exponents": [
+            9
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 13,
+          "unknown_exponents": [
+            9
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 14,
+          "unknown_exponents": [
+            9
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 15,
+          "unknown_exponents": [
+            9
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 16,
+          "unknown_exponents": [
+            9
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 17,
+          "unknown_exponents": [
+            9
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 18,
+          "unknown_exponents": [
+            9
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 19,
+          "unknown_exponents": [
+            9
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 20,
+          "unknown_exponents": [
+            9
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 21,
+          "unknown_exponents": [
+            9
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 22,
+          "unknown_exponents": [
+            9
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 23,
+          "unknown_exponents": [
+            9
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 24,
+          "unknown_exponents": [
+            9
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 25,
+          "unknown_exponents": [
+            9
+          ]
+        }
+      ],
+      "r=4": [
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 1
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 2
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 3
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 4
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 5
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 6
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 7
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 8
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 9
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 10
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 11
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 12
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 13
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 14
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 15
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 16
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 17
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 18
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 19
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 20
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 21
+        },
+        {
+          "T_scope": "exact",
+          "T_star_order_Omega": 2,
+          "d": 22
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 23,
+          "unknown_exponents": [
+            9
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 24,
+          "unknown_exponents": [
+            9
+          ]
+        },
+        {
+          "T_scope": "at_least",
+          "T_star_order_Omega": 3,
+          "d": 25,
+          "unknown_exponents": [
+            9
+          ]
+        }
+      ]
+    }
+  },
+  "T_star_RA7_E_r1": {
+    "{2,3,5}": [
+      {
+        "T_star_RA7_E": 2,
+        "d": 1
+      },
+      {
+        "T_star_RA7_E": 2,
+        "d": 2
+      },
+      {
+        "T_star_RA7_E": 2,
+        "d": 3
+      },
+      {
+        "T_star_RA7_E": 2,
+        "d": 4
+      },
+      {
+        "T_star_RA7_E": 3,
+        "d": 5
+      },
+      {
+        "T_star_RA7_E": 3,
+        "d": 6
+      },
+      {
+        "T_star_RA7_E": 3,
+        "d": 7
+      },
+      {
+        "T_star_RA7_E": 3,
+        "d": 8
+      },
+      {
+        "T_star_RA7_E": 3,
+        "d": 9
+      },
+      {
+        "T_star_RA7_E": 4,
+        "d": 10
+      },
+      {
+        "T_star_RA7_E": 4,
+        "d": 11
+      },
+      {
+        "T_star_RA7_E": 4,
+        "d": 12
+      },
+      {
+        "T_star_RA7_E": 4,
+        "d": 13
+      },
+      {
+        "T_star_RA7_E": 4,
+        "d": 14
+      },
+      {
+        "T_star_RA7_E": 5,
+        "d": 15
+      },
+      {
+        "T_star_RA7_E": 5,
+        "d": 16
+      },
+      {
+        "T_star_RA7_E": 5,
+        "d": 17
+      },
+      {
+        "T_star_RA7_E": 5,
+        "d": 18
+      },
+      {
+        "T_star_RA7_E": 5,
+        "d": 19
+      },
+      {
+        "T_star_RA7_E": 6,
+        "d": 20
+      },
+      {
+        "T_star_RA7_E": 6,
+        "d": 21
+      },
+      {
+        "T_star_RA7_E": 6,
+        "d": 22
+      },
+      {
+        "T_star_RA7_E": 6,
+        "d": 23
+      },
+      {
+        "T_star_RA7_E": 6,
+        "d": 24
+      },
+      {
+        "T_star_RA7_E": 7,
+        "d": 25
+      }
+    ],
+    "{2,3}": [
+      {
+        "T_star_RA7_E": 2,
+        "d": 1
+      },
+      {
+        "T_star_RA7_E": 2,
+        "d": 2
+      },
+      {
+        "T_star_RA7_E": 3,
+        "d": 3
+      },
+      {
+        "T_star_RA7_E": 3,
+        "d": 4
+      },
+      {
+        "T_star_RA7_E": 3,
+        "d": 5
+      },
+      {
+        "T_star_RA7_E": 4,
+        "d": 6
+      },
+      {
+        "T_star_RA7_E": 4,
+        "d": 7
+      },
+      {
+        "T_star_RA7_E": 5,
+        "d": 8
+      },
+      {
+        "T_star_RA7_E": 5,
+        "d": 9
+      },
+      {
+        "T_star_RA7_E": 5,
+        "d": 10
+      },
+      {
+        "T_star_RA7_E": 6,
+        "d": 11
+      },
+      {
+        "T_star_RA7_E": 6,
+        "d": 12
+      },
+      {
+        "T_star_RA7_E": 7,
+        "d": 13
+      },
+      {
+        "T_star_RA7_E": 7,
+        "d": 14
+      },
+      {
+        "T_star_RA7_E": 7,
+        "d": 15
+      },
+      {
+        "T_star_RA7_E": 8,
+        "d": 16
+      },
+      {
+        "T_star_RA7_E": 8,
+        "d": 17
+      },
+      {
+        "T_star_RA7_E": 8,
+        "d": 18
+      },
+      {
+        "T_star_RA7_E": 9,
+        "d": 19
+      },
+      {
+        "T_star_RA7_E": 9,
+        "d": 20
+      },
+      {
+        "T_star_RA7_E": 10,
+        "d": 21
+      },
+      {
+        "T_star_RA7_E": 10,
+        "d": 22
+      },
+      {
+        "T_star_RA7_E": 10,
+        "d": 23
+      },
+      {
+        "T_star_RA7_E": 11,
+        "d": 24
+      },
+      {
+        "T_star_RA7_E": 11,
+        "d": 25
+      }
+    ],
+    "{2}": [
+      {
+        "T_star_RA7_E": 2,
+        "d": 1
+      },
+      {
+        "T_star_RA7_E": 3,
+        "d": 2
+      },
+      {
+        "T_star_RA7_E": 4,
+        "d": 3
+      },
+      {
+        "T_star_RA7_E": 5,
+        "d": 4
+      },
+      {
+        "T_star_RA7_E": 6,
+        "d": 5
+      },
+      {
+        "T_star_RA7_E": 7,
+        "d": 6
+      },
+      {
+        "T_star_RA7_E": 8,
+        "d": 7
+      },
+      {
+        "T_star_RA7_E": 9,
+        "d": 8
+      },
+      {
+        "T_star_RA7_E": 10,
+        "d": 9
+      },
+      {
+        "T_star_RA7_E": 11,
+        "d": 10
+      }
+    ],
+    "{3}": [
+      {
+        "T_star_RA7_E": 2,
+        "d": 1
+      },
+      {
+        "T_star_RA7_E": 3,
+        "d": 2
+      },
+      {
+        "T_star_RA7_E": 3,
+        "d": 3
+      },
+      {
+        "T_star_RA7_E": 4,
+        "d": 4
+      },
+      {
+        "T_star_RA7_E": 5,
+        "d": 5
+      },
+      {
+        "T_star_RA7_E": 5,
+        "d": 6
+      },
+      {
+        "T_star_RA7_E": 6,
+        "d": 7
+      },
+      {
+        "T_star_RA7_E": 7,
+        "d": 8
+      },
+      {
+        "T_star_RA7_E": 7,
+        "d": 9
+      },
+      {
+        "T_star_RA7_E": 8,
+        "d": 10
+      },
+      {
+        "T_star_RA7_E": 8,
+        "d": 11
+      },
+      {
+        "T_star_RA7_E": 9,
+        "d": 12
+      },
+      {
+        "T_star_RA7_E": 10,
+        "d": 13
+      },
+      {
+        "T_star_RA7_E": 10,
+        "d": 14
+      },
+      {
+        "T_star_RA7_E": 11,
+        "d": 15
+      }
+    ]
+  },
+  "definitions": {
+    "E_S(T)": "lcm of S-smooth n with tau(n)<=T (RA7 divisor-bounded)",
+    "Omega(m)": "total number of prime factors with multiplicity",
+    "Omega_S(T)": "S-smooth m with Omega(m)<=T-1 (single-group exponent bound)",
+    "R(r,m)": "largest finite r-generated group of exponent dividing m"
+  },
+  "metabelian_order_bounds": [
+    {
+      "exponent_of_m_in_bound": 6,
+      "log2_order_bound": 6.0,
+      "m": 2,
+      "r": 2
+    },
+    {
+      "exponent_of_m_in_bound": 11,
+      "log2_order_bound": 17.43458750793272,
+      "m": 3,
+      "r": 2
+    },
+    {
+      "exponent_of_m_in_bound": 18,
+      "log2_order_bound": 36.0,
+      "m": 4,
+      "r": 2
+    },
+    {
+      "exponent_of_m_in_bound": 38,
+      "log2_order_bound": 98.22857502740393,
+      "m": 6,
+      "r": 2
+    },
+    {
+      "exponent_of_m_in_bound": 66,
+      "log2_order_bound": 198.0,
+      "m": 8,
+      "r": 2
+    },
+    {
+      "exponent_of_m_in_bound": 146,
+      "log2_order_bound": 523.4045251052888,
+      "m": 12,
+      "r": 2
+    },
+    {
+      "exponent_of_m_in_bound": 578,
+      "log2_order_bound": 2650.1083254168284,
+      "m": 24,
+      "r": 2
+    },
+    {
+      "exponent_of_m_in_bound": 5186,
+      "log2_order_bound": 31997.231057479832,
+      "m": 72,
+      "r": 2
+    },
+    {
+      "exponent_of_m_in_bound": 27,
+      "log2_order_bound": 27.0,
+      "m": 2,
+      "r": 3
+    },
+    {
+      "exponent_of_m_in_bound": 84,
+      "log2_order_bound": 133.1368500605771,
+      "m": 3,
+      "r": 3
+    },
+    {
+      "exponent_of_m_in_bound": 195,
+      "log2_order_bound": 390.0,
+      "m": 4,
+      "r": 3
+    },
+    {
+      "exponent_of_m_in_bound": 651,
+      "log2_order_bound": 1682.8105879694726,
+      "m": 6,
+      "r": 3
+    },
+    {
+      "exponent_of_m_in_bound": 1539,
+      "log2_order_bound": 4617.0,
+      "m": 8,
+      "r": 3
+    },
+    {
+      "exponent_of_m_in_bound": 5187,
+      "log2_order_bound": 18595.200491240637,
+      "m": 12,
+      "r": 3
+    },
+    {
+      "exponent_of_m_in_bound": 41475,
+      "log2_order_bound": 190161.31971740996,
+      "m": 24,
+      "r": 3
+    },
+    {
+      "exponent_of_m_in_bound": 1119747,
+      "log2_order_bound": 6908755.010590024,
+      "m": 72,
+      "r": 3
+    },
+    {
+      "exponent_of_m_in_bound": 100,
+      "log2_order_bound": 100.0,
+      "m": 2,
+      "r": 4
+    },
+    {
+      "exponent_of_m_in_bound": 490,
+      "log2_order_bound": 776.6316253533665,
+      "m": 3,
+      "r": 4
+    },
+    {
+      "exponent_of_m_in_bound": 1540,
+      "log2_order_bound": 3080.0,
+      "m": 4,
+      "r": 4
+    },
+    {
+      "exponent_of_m_in_bound": 7780,
+      "log2_order_bound": 20111.008255610595,
+      "m": 6,
+      "r": 4
+    },
+    {
+      "exponent_of_m_in_bound": 24580,
+      "log2_order_bound": 73740.0,
+      "m": 8,
+      "r": 4
+    },
+    {
+      "exponent_of_m_in_bound": 124420,
+      "log2_order_bound": 446041.03433972626,
+      "m": 12,
+      "r": 4
+    },
+    {
+      "exponent_of_m_in_bound": 1990660,
+      "log2_order_bound": 9127101.451685576,
+      "m": 24,
+      "r": 4
+    },
+    {
+      "exponent_of_m_in_bound": 161243140,
+      "log2_order_bound": 994858080.797063,
+      "m": 72,
+      "r": 4
+    }
+  ],
+  "p_group_T2": [
+    {
+      "log2_R": 1.0,
+      "log_p_R(r,p)": 1,
+      "max_d_Frattini_A4": 1,
+      "max_d_RA21": 1,
+      "max_d_combined": 1,
+      "max_d_order_2d": 1,
+      "p": 2,
+      "r": 1
+    },
+    {
+      "log2_R": 2.0,
+      "log_p_R(r,p)": 2,
+      "max_d_Frattini_A4": 1,
+      "max_d_RA21": 2,
+      "max_d_combined": 1,
+      "max_d_order_2d": 2,
+      "p": 2,
+      "r": 2
+    },
+    {
+      "log2_R": 3.0,
+      "log_p_R(r,p)": 3,
+      "max_d_Frattini_A4": 2,
+      "max_d_RA21": 2,
+      "max_d_combined": 2,
+      "max_d_order_2d": 3,
+      "p": 2,
+      "r": 3
+    },
+    {
+      "log2_R": 4.0,
+      "log_p_R(r,p)": 4,
+      "max_d_Frattini_A4": 2,
+      "max_d_RA21": 3,
+      "max_d_combined": 2,
+      "max_d_order_2d": 4,
+      "p": 2,
+      "r": 4
+    },
+    {
+      "log2_R": 5.0,
+      "log_p_R(r,p)": 5,
+      "max_d_Frattini_A4": 3,
+      "max_d_RA21": 3,
+      "max_d_combined": 3,
+      "max_d_order_2d": 5,
+      "p": 2,
+      "r": 5
+    },
+    {
+      "log2_R": 6.0,
+      "log_p_R(r,p)": 6,
+      "max_d_Frattini_A4": 3,
+      "max_d_RA21": 3,
+      "max_d_combined": 3,
+      "max_d_order_2d": 6,
+      "p": 2,
+      "r": 6
+    },
+    {
+      "log2_R": 7.0,
+      "log_p_R(r,p)": 7,
+      "max_d_Frattini_A4": 4,
+      "max_d_RA21": 3,
+      "max_d_combined": 3,
+      "max_d_order_2d": 7,
+      "p": 2,
+      "r": 7
+    },
+    {
+      "log2_R": 8.0,
+      "log_p_R(r,p)": 8,
+      "max_d_Frattini_A4": 4,
+      "max_d_RA21": 4,
+      "max_d_combined": 4,
+      "max_d_order_2d": 8,
+      "p": 2,
+      "r": 8
+    },
+    {
+      "log2_R": 1.585,
+      "log_p_R(r,p)": 1,
+      "max_d_Frattini_A4": 1,
+      "max_d_RA21": 1,
+      "max_d_combined": 1,
+      "max_d_order_2d": 1,
+      "p": 3,
+      "r": 1
+    },
+    {
+      "log2_R": 4.7549,
+      "log_p_R(r,p)": 3,
+      "max_d_Frattini_A4": 2,
+      "max_d_RA21": 2,
+      "max_d_combined": 2,
+      "max_d_order_2d": 4,
+      "p": 3,
+      "r": 2
+    },
+    {
+      "log2_R": 11.0947,
+      "log_p_R(r,p)": 7,
+      "max_d_Frattini_A4": 4,
+      "max_d_RA21": 3,
+      "max_d_combined": 3,
+      "max_d_order_2d": 11,
+      "p": 3,
+      "r": 3
+    },
+    {
+      "log2_R": 22.1895,
+      "log_p_R(r,p)": 14,
+      "max_d_Frattini_A4": 7,
+      "max_d_RA21": 4,
+      "max_d_combined": 4,
+      "max_d_order_2d": 19,
+      "p": 3,
+      "r": 4
+    },
+    {
+      "log2_R": 39.6241,
+      "log_p_R(r,p)": 25,
+      "max_d_Frattini_A4": 13,
+      "max_d_RA21": 5,
+      "max_d_combined": 5,
+      "max_d_order_2d": 19,
+      "p": 3,
+      "r": 5
+    },
+    {
+      "log2_R": 64.9835,
+      "log_p_R(r,p)": 41,
+      "max_d_Frattini_A4": 19,
+      "max_d_RA21": 6,
+      "max_d_combined": 6,
+      "max_d_order_2d": 19,
+      "p": 3,
+      "r": 6
+    },
+    {
+      "log2_R": 99.8526,
+      "log_p_R(r,p)": 63,
+      "max_d_Frattini_A4": 19,
+      "max_d_RA21": 6,
+      "max_d_combined": 6,
+      "max_d_order_2d": 19,
+      "p": 3,
+      "r": 7
+    },
+    {
+      "log2_R": 145.8166,
+      "log_p_R(r,p)": 92,
+      "max_d_Frattini_A4": 19,
+      "max_d_RA21": 7,
+      "max_d_combined": 7,
+      "max_d_order_2d": 19,
+      "p": 3,
+      "r": 8
+    }
+  ]
+}

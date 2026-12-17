@@ -1,0 +1,325 @@
+{
+ "meta": {
+  "script": "scripts/g2e_q9_module_sections.py",
+  "date": "2026-12-17",
+  "q": 9,
+  "maskpair": [
+   0,
+   3
+  ],
+  "note": "G2e q=9 Z/9 relation module / mod-3 degeneracy audit; no shared docs edited.",
+  "elapsed_seconds": 0.5
+ },
+ "lattice_modules": {
+  "short": {
+   "snf_factor_counts": {
+    "1": 16,
+    "9": 20
+   },
+   "quotient_order": 12157665459056928801,
+   "rank_module_over_Z9": 16
+  },
+  "short_first": {
+   "rank_mod3_rows": 16
+  },
+  "short_plus_H9": {
+   "snf_factor_counts": {
+    "1": 18,
+    "9": 18
+   },
+   "quotient_order": 150094635296999121,
+   "rank_module_over_Z9": 18
+  },
+  "short_plus_H9_first": {
+   "rank_mod3_rows": 18
+  },
+  "all_long_relators": {
+   "snf_factor_counts": {
+    "1": 19,
+    "9": 17
+   },
+   "quotient_order": 16677181699666569,
+   "rank_module_over_Z9": 19
+  },
+  "all_long_relators_first": {
+   "rank_mod3_rows": 19
+  },
+  "extra_rank_of_all_long_over_short_plus_H9": 1
+ },
+ "relator_membership": {
+  "H9": {
+   "in_short_module": false,
+   "in_short_plus_H9_module": true
+  },
+  "comm1": {
+   "in_short_module": true,
+   "in_short_plus_H9_module": true
+  },
+  "comm2": {
+   "in_short_module": true,
+   "in_short_plus_H9_module": true
+  },
+  "comm3": {
+   "in_short_module": false,
+   "in_short_plus_H9_module": false
+  },
+  "comm4": {
+   "in_short_module": true,
+   "in_short_plus_H9_module": true
+  },
+  "comm5": {
+   "in_short_module": true,
+   "in_short_plus_H9_module": true
+  },
+  "comm6": {
+   "in_short_module": false,
+   "in_short_plus_H9_module": false
+  },
+  "comm7": {
+   "in_short_module": true,
+   "in_short_plus_H9_module": true
+  },
+  "comm8": {
+   "in_short_module": true,
+   "in_short_plus_H9_module": true
+  },
+  "modprod0": {
+   "in_short_module": false,
+   "in_short_plus_H9_module": false
+  },
+  "modprod1": {
+   "in_short_module": false,
+   "in_short_plus_H9_module": false
+  },
+  "modprod2": {
+   "in_short_module": false,
+   "in_short_plus_H9_module": false
+  }
+ },
+ "explicit_mod3_witness_and_mod9_lift": {
+  "nullspace_index": 4,
+  "mod3_witness_e_nonzero": [
+   [
+    0,
+    2
+   ],
+   [
+    6,
+    1
+   ]
+  ],
+  "mod3_comm3_value": [
+   [
+    6,
+    2
+   ],
+   [
+    7,
+    1
+   ]
+  ],
+  "mod9_lift_nonzero": [
+   [
+    0,
+    8
+   ],
+   [
+    6,
+    1
+   ]
+  ],
+  "mod9_H9_value_zero": true,
+  "mod9_comm3_value": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2,
+   7,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "mod9_comm3_nonzero": true,
+  "binary_interpretation": "e_H supported on letters 0 and 6 (same residue class mod3, pairs 0 and 3) with opposite values; e_M=0; H^9 kappa vanishes while [M,M^{H^3}] kappa is nonzero."
+ },
+ "binary_H_section_visibility": {
+  "n_random_binary_masks": 200,
+  "counts_nonzero_mod9": {
+   "comm3_nonzero_mod9": 135,
+   "modprod0_nonzero_mod9": 178
+  },
+  "g2c_mask": [
+   0,
+   1,
+   2,
+   4,
+   6,
+   8,
+   10,
+   12,
+   14
+  ],
+  "g2c_mask_kappa_H9": [
+   8,
+   1,
+   8,
+   1,
+   8,
+   1,
+   8,
+   1,
+   8,
+   1,
+   8,
+   1,
+   8,
+   1,
+   8,
+   1,
+   8,
+   1
+  ],
+  "g2c_mask_kappa_comm3": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   5,
+   4,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "g2c_mask_kappa_modprod0": [
+   4,
+   5,
+   0,
+   0,
+   0,
+   0,
+   7,
+   2,
+   0,
+   0,
+   0,
+   0,
+   7,
+   2,
+   0,
+   0,
+   0,
+   0
+  ],
+  "comm3_rows_6_7_coefficients_on_e_H": {
+   "row6": [
+    [
+     0,
+     7
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     5,
+     2
+    ]
+   ],
+   "row7": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     5,
+     7
+    ]
+   ]
+  }
+ },
+ "full_level2_permutation_check_g2c_mask": {
+  "mask": [
+   0,
+   1,
+   2,
+   4,
+   6,
+   8,
+   10,
+   12,
+   14
+  ],
+  "M2_identity": true,
+  "comm1_identity": true,
+  "comm3_identity": false,
+  "comm3_order": 9,
+  "comm3_kappa_vector_from_permutation": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   5,
+   4,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "comm3_kappa_matches_rotation_model": true
+ }
+}

@@ -308,3 +308,432 @@ with its epistemic status in the worklog/status docs:
 Heuristics must never be used as premises in a proof chain. After each new
 lemma, record an audit entry here (or correct the text if an overclaim or
 counterexample is found).
+
+## Audit of Lemmas 33-68 (fork audit integrated 2026-12-17)
+Full independent report: `docs/agent_audit_33_68_report.md`.
+Corrections applied to `docs/analytic_proof_worklog.md`:
+- Cor 44.1 normal-series denominator is `|H_i/K_i|=|G/N_i|`, not
+  `|G/N_{i-1}|`; sharpened Lemma 45 factor `o_i=[H_i:K_i C_{H_i}(K_i)]`.
+- Cor 45.1: do not replace `|H_i|` by `o_i` inside the Cor 42.1
+  centralizer term; keep that term with `|H_i|` and take max with the
+  Lemma 45 fusion term `ceil(d_{K_i}(L_i)/o_i)`.
+- Theorem 67 proof arrow direction fixed to maps
+  `Q/Q_{i-1} -> Q/Q_i`; chief series terms `Q_i normal in Q`.
+- Lemma 43/Cor 43.2 wording: `r_{G,K}(g)=1` is class-size preservation
+  / one intersection point per K-coset, NOT uniqueness of a G-class over
+  a Q-class (counterexample `G=Q x K`).
+- Cor 47.1 strengthened: `|[x]_Q|<=|Q'|` and
+  `E_cl^Q(B_Q)>=ceil(|B_Q|/|Q'|)` hold for ALL finite groups (coset map
+  injection into Q'), not only class 2; class-2 hypothesis removed.
+- Theorem 58 item 5: `o_0+sum_{D!=1}` form requires abelian kernel; use
+  full `sum_{D including {1}} max_q ceil(b_{D,q}/r_D)` for arbitrary
+  normal kernels (Cor 43.1).
+- Lemma 56 third bound wrapped in ceiling `ceil(t_F^N(B)/o_N)`.
+- Theorem 62 prose: collision screen and Lemma 46 class-function tuple
+  bound are distinct and combined by max, not "subsumed".
+- Theorem 64 metabelian base `L(Q,B)` defined operationally as the
+  computable ceiling screen of Cor 53.3.
+- Theorem 66 step 4 adds the needed quotient-of-m-ary-level assumption
+  for the Cor 28.5 simple-section pool.
+All other results 33-68 checked out as PROVED (or proved under stated
+hypotheses).
+
+## Audit of agent follow-up reports (G1/G2/G3, 2026-12-17)
+- **G1 / G1d:** G1.1-G1.3 and G1d-A,B,C,theorem G1d-D valid as proved;
+  G1d-E is PROVED UNDER HYPOTHESIS (full homomorphism check timed out);
+  the original G1-D claim for all m>=13 was FALSE (m=13 cosingleton
+  LB=16; m=11 shifts LB=15-16), corrected to G1-D' for m>=17 plus
+  m=11,13 abelianization cases.
+- **G2 / G2b:** G2-P1/P2 valid; G2b-3 valid; G2b-1 valid as an exact
+  F_11 linear-algebra certificate for the two-state tight q=11
+  presentation (scope caveats stated); G2b-2 17-power tariff valid, but
+  its consequence "H^q nontrivial in any abelian quotient forces image
+  order >=22/18" was corrected (image orders 2,4,8,16,6 can satisfy
+  chi(H)^q !=1); only actual image order >=17 clears; C_{q^2} factors
+  still clear because they force order q^2>=25.
+- **G3 / G3b:** G3-A/B/C valid after removing the false d(Q)<=16 claim;
+  G3-D proof valid (basis coefficient boxes cover all p^d>=17); Cor
+  G3-E valid including the cyclic p-group conclusion via generator-order
+  bounds; G3-F/G3-G valid; Cor 69 (abelian quotient bound
+  |A|<=2^16*3^4*5*7*11*13) follows and is valid.
+
+## Audit addendum 2026-12-17: Route A2 (RA9-RA12)
+- **RA9 (PROVED, audited):** section of word length <=R at any vertex
+  has word length <=R. Correct by induction using
+  (uv)|_v = u|_{v'} v|_a; no hidden hypothesis.
+- **RA10 (PROVED, audited):** ell(H) <= floor(log2 |R(r,E_S(T))|) for
+  solvable finite H with T cycle types under RA7. Correct: derived
+  factors of order >=2 give |H|>=2^ell and RA7 bounds |H|.
+- **RA10.1 (PROVED, audited):** T_*(r,S,d) exists and every such H of
+  derived length d has >=T_* cycle types in any faithful action. Correct.
+  Non-effective because restricted Burnside bounds are non-effective;
+  do not label effective.
+- **RA11 (PROVED reduction, audited):** conditional on Cover and a
+  type-poor ball bound, ell_n <= Lambda(floor(e^{eps R_n})); reduction is
+  valid. Does not prove L1-explicit or D'.
+- **RA12 (PROVED, audited):** full wreath Q=A wr B class lower bound
+  k(Q)>=|B|^{-1} sum_b k(A)^{c(b)} >= k(A)^r/|B|; B=S_r multiset form
+  C(r+k(A)-1,k(A)-1). Correct. It bounds all classes, not distinct
+  cycle types, so does not close Step-1.
+
+## Audit addendum 2026-12-17: Route C2 (RC2-1..RC2-6)
+- **RC2-1 (PROVED, audited with wording correction):** screens proved
+  for arbitrary B∋1 hold uniformly for B_R(G_n); threshold corollaries
+  are R=8 slices. Correction: report initially said Lemma 7 gives
+  ord(x)<=2R for radius-R balls; Lemma 7 is a threshold abelian
+  generator-order statement (testing 2R+1 powers), not a general order
+  bound. Patched in report; conclusion unaffected.
+- **RC2-2 (PROVED):** geometric radii plus screen >=exp(cR_j) gives
+  f_G(R)>=exp((c/C)R) by transfer+RB7. Valid.
+- **RC2-3 (PROVED):** elementary-abelian threshold boxes at R>=8 and
+  polynomial/constant general-R behavior. Valid (does not give exp).
+- **RC2-4 (PROVED):** |B_R(A)|<=(2R+1)^r for any abelian quotient A;
+  consequently abelian screens cannot be exponential. Valid.
+- **RC2-5 (PROVED):** elementary abelian p-quotient V has dim<=r and
+  p| |P|, so uniformly bounded order and ball; only constants. Valid.
+- **RC2-6 (PROVED, conditional structural):** any exponential Route C
+  promotion must use a nonabelian screen term. Conditional on the
+  enumerated proved screen toolkit; not an unconditional theorem about
+  all possible proofs.
+- **RC2-MH (GOAL/open):** existence of geometric R_j and levels n_j with
+  a nonabelian term >=exp(cR_j), equivalently
+  E_cl^{G_{n_j}}(B_{R_j})>=exp(cR_j). Not proved; F8 fixed-R gives only
+  constants/rates not scaling.
+
+## Audit addendum 2026-12-17: G2d
+- **G2d-1 (PROVED):** odd-order K<=J_2 injects under kappa because
+  ker(kappa) is a 2-group; embeds in (Z/q)^{2q}; q=9 Smith normal form
+  generator bound 18. Valid under arbitrary state-set G2b-3 hypotheses.
+- **G2d-2 (PROVED; finite counts):** root-class surjection and equality
+  rigidity; kernel element in B_8 would produce two G_2-classes over
+  the identity P-class. Valid. Counts 8,13,16 certified by enumeration.
+- **G2d-3 (PROVED BY EXHAUSTIVE FINITE COMPUTATION):** scope limited to
+  the q=5 H-section family with M root-only and 1024 binary masks.
+  All 510 short-valid patterns cleared; 112 derived masks exact E=29.
+  Do not extend scope to general extra states or q=9/q=11.
+- q=9/q=11 sampled data remain COMPUTATIONAL, not proofs.
+
+## Audit addendum 2026-12-17: Route B2 (RB10-RB15)
+- **RB10 (PROVED):** fiber-counting identity and threshold corollaries;
+  correct. Infinite tail in RB10.4 is bounded since B finite (M exists).
+- **RB11 (PROVED):** t_D<=|K| via xk representatives; t_D<=b_D; sums
+  valid. L_pi is an upper-control quantity, not determined by quotient
+  class ratios.
+- **RB12 (PROVED):** iterated transfer/sandwich; valid.
+- **RB13 (PROVED identity):** exact criterion; density is sufficient,
+  not necessary.
+- **RB14 (PROVED):** coset count [H:C_G(g)] gives r_g; r_g<=|K|
+  follows both from gK containment and formula. Factor form valid.
+- **RB15 (PROVED):** summing per-q bounds gives min(r_g,n_R(q)); valid
+  and truncated by |B_R|.
+- Diagnostics (D4 table, radius ratios) are COMPUTATIONAL; no target-
+  radius growth or uniform L_i bound proved.
+
+## Audit addendum 2026-12-17: G1f
+- **G1f-A (PROVED):** symbolic cycle-type formula matches direct
+  permutation self-tests; cycle-length list correct for m odd.
+- **G1f-B (PROVED):** z_A/z_C/z_B argument checked; z_B=m forces
+  g constant and m|2|T|, impossible. Finite checks consistent.
+- **G1f-C (PROVED, nonheuristic):** Phi(g)=sum_a e_g(a) is a
+  homomorphism because e_{gh}(a)=e_h(a)+e_g(sigma_h(a)) and sigma_h is
+  a permutation; phi_T(R)=|T| mod m generates Z/m for prime m and
+  0<|T|<m; R^j images pairwise distinct for |j|<=8, m>=17. Distinct
+  abelian images force distinct G_3-conjugacy classes. This genuinely
+  closes G1-D′; no support-shape restriction. Composite m only gives
+  image order m/gcd(m,|T|) and needs gcd=1 for the same conclusion.
+- **G1f-D/E (PROVED):** root class counts in cyclic/affine templates
+  valid; p=17 uses all 16 multiplier residues plus translation.
+- **G1f-F (COMPUTATIONAL CERTIFICATE):** finite GAP abelianization
+  outputs clear the 503 low masks at m=11,13; certificate scope is
+  finite masks, not a substitute for G1f-C at m>=17. Census values
+  are computational lower bounds from canonical B8 words.
+- Monomial d=3..8 and larger structured checks remain COMPUTATIONAL.
+
+## Audit addendum 2026-12-17: Route C3
+- **RC3-A (PROVED):** logical scoring valid; screens imply SD but
+  converse through lossy bounds is not claimed.
+- **RC3-1 (PROVED):** wreath order bound and p(N) bound valid; gives
+  necessary depth n>=log_d R (or 2log_d R for cycle types only).
+- **RC3-2 (PROVED):** fibre injection x->x x_0^{-1} into B_{2R}∩Q'
+  valid; abelian ball bound (2R+1)^r from RC2-4; separating level exists
+  by residual finiteness/trivial intersection stabilizers. Valid.
+- **RC3-2a/b (PROVED):** class-2 derived subgroup central => singleton
+  classes. Lamplighter metabelian quotient derived subgroup abelian and
+  exponential word growth; valid counterexample to "nonabelian forced".
+- **RC3-3 (PROVED):** orbit count inside abelian N: orbit size <=
+  [Q:C_Q(N)]=o_N; formula at radius 2R uses RC3-2. Valid. Caveat:
+  o_N global may be huge; not enough generally.
+- **F_N(R) (GOAL):** exact fusion defect definition correct; no general
+  bound proved.
+- **RC3-4 (PROVED synthesis):** collision/product/tuple forms rest on
+  earlier proved screens; no missing premise claimed.
+- **RC3-6 (PROVED UNDER HYPOTHESES, not unconditional):** word length
+  6m+4<=R, distinct epsilons give 2^{m+1} elements of N_n, N_n abelian
+  orbits <=o_n. Requires standard normal form for all n; computational
+  verification only n=6,8,10. Do not label lamplighter theorem
+  unconditional from this report.
+
+## Audit addendum 2026-12-17: G3e
+- **G3e-1 (PROVED):** tightness squeeze through intermediate levels;
+  Lemma 26(b) forbids root-identity/duplicate-root effective states
+  (they create nonidentity kernel elements in B_1/B_2⊂B_8 over the
+  identity P-class). g_j=g_1 valid.
+- **G3e-2 (PROVED):** B_1(P) > |P|/2 product-set argument yields root
+  diameter<=2, tight G3d-3 gives G_m~=P and finite stabilization.
+  Cardinality formula and bounds valid. Note |P| may be odd; bounds
+  remain real inequalities.
+- **G3e-3 (PROVED):** injectivity pi_m on B_4 from no kernel in B_8;
+  splitting maps inject into pairs; |B_8|>=122 -> |B_4(P)|>=12;
+  g_m=1 cyclic -> |B_8|<=17. Valid.
+- **G3e-4 (PROVED; part3 conditional on M):** q_ker<=E-E_P valid;
+  witnesses in B_1/B_2 kernel; injective per root. No bound on M or
+  intersection size proved; D<=r b M conditional only.
+- **G3e-5 (PROVED with wording correction):** twin definition
+  conditions (a)-(c) support restriction isomorphism; orbit count
+  (s!)^g (g+1)^{gs} and letter bound valid; raw restriction
+  non-injectivity does not affect g_{j-1}<=g_j via lifting. patched in
+  report.
+- **Prior-claim corrections:** S3 self-conjugator shows G3c-1 ell<=3
+  branch is not word-redundancy (G3d-5 avoiding form is correct).
+  Rerank 120 cores: 114 have E_cl 24..85; 6 have E_cl=6, order54,
+  beta<0.6. D_29 boundary and GAP relators computational.
+
+## Audit addendum 2026-12-17: RC3-2' infinite group strengthening
+- **RC3-2' (PROVED):** |B_R(G)| <= (2R+1)^r |B_{2R}(G)∩N| for every
+  normal N with abelian quotient. Exponent-vector bound valid for
+  infinite abelian quotients too (map depends only on integer vector,
+  at most (2R+1)^r possibilities); fiber injection valid with symmetric
+  balls. No separating level needed. Audited clean.
+
+## Audit addendum 2026-12-17: Route B3 (RB16-RB22)
+- **RB16 (PROVED):** new quotient classes lift to distinct new H-classes
+  (projection of conjugacy class is class); ratio bound from t_D≤Λ.
+  Tower/cycle-type corollaries valid.
+- **RB17 (PROVED with correction):** uses Λ_i=max t_D, valid.
+  Correction: L_i on injective ball is max min(|K_i|,|B_i∩D|), not
+  necessarily raw max fiber if |B_i∩D|>|K_i|. Patched report. Numerical
+  tower use (W4→W3 etc.) depends on truncation inactive; kernel large in
+  those computations.
+- **RB18 (PROVED):** per-q summation and π(B_R)=B_R(Q), valid.
+- **RB19 (PROVED/COMPT):** E[1/F]=f/|B| exact; density implication valid;
+  all-fibers model is combinatorial only, not group counterexample.
+  Ivanov-Osin mention remains literature/context, not proof.
+- **RB20 (PROVED/COMPT):** product bound from RB17; F_2→Z^2 and
+  F_2×F_2→F_2 counterexamples valid for implications from exponential
+  word growth alone. W5/W4 invariant counts computational and use atlas
+  separating invariant completeness; else lower-bound diagnostics.
+- **RB21 (PROVED criterion + COMPT):** shell criterion valid. Target data
+  computational. Sparse-level and saturation remarks valid; no B-G1 proof.
+- **RB22 (PROVED/GOAL + off-by-one patch):** residual-finiteness girth
+  must avoid length <=2R0 for ball injectivity; patched. P1-P3 conditional
+  statements valid.
+
+## Audit addendum 2026-12-17: Route A3 (RA13-RA22)
+- **RA13/13.1/13.2 (PROVED):** wreath formula standard; base multiset
+  collapse and collision example valid; multiset injectivity criterion
+  valid (equal partition weight implies sum z_i=0, so positive/negative
+  counts total<=d).
+- **RA14/RA15 (PROVED UNDER HYPOTHESES):** digit encoding and multiset
+  count valid; hypotheses DM0/DM1/TML1/TML2 explicit; no unconditional
+  type-richness claimed.
+- **RA16a-c (PROVED):** disjoint-support abelian example valid;
+  Bellaterra full-support and Grigorchuk C=2 valid; bounded-activity
+  union-over-letter-positions proof valid.
+- **RA17/RA19 (PROVED with bound patch):** Cover equivalences valid;
+  word-count bound corrected from <=(2r)^R to <=(2r+1)^R. Section
+  stability/non-collision valid; cycle-type collisions persist.
+- **RA18 (PROVED UNDER HYPOTHESES):** OG rules out linear Cover; BK
+  telescope gives exponential Cover radius; correctly scoped.
+- **RA20 (PROVED):** delta(k) finite/monotone/unbounded and ell_n
+  formula valid; polynomial rate equivalence valid.
+- **RA21 (PROVED):** H^{(k)}<=gamma_{2^k} induction valid;
+  |H|>=p^c valid; bound and computational verification valid.
+- **RA21.1 (PROVED/computational; conditional refutation):** binary
+  tree group is 2-group; ell<=1+floor(log2 b); O(n) bits -> O(log n)
+  ell. Bellaterra O(n) bits persistence only computational through 15;
+  do not claim unconditional refutation of D', only that unqualified D'
+  must exclude virtually free or be proved on Bellaterra. Atlas
+  Theta(sqrt n) withdrawal appropriate.
+- **RA22 (PROVED):** induction on Aut(T_n)=Aut(T_{n-1})^d ⋊ S_d valid.
+
+## Audit addendum 2026-12-17: Route D
+- **D1–D6 (PROVED):** finite-index transfer, VF/VS conjugacy growth
+  (literature Breuillard–de Cornulier/KPSS/free counting), VF-VS
+  disjointness, type-rich⇒non-subexp classes. Definitions: level-type-poor
+  quantifier fixed; old fixed-level statements caveated.
+- **D7–D9 (PROVED):** abelian level-transitive trivial rist; lamplighter
+  full support; Bellaterra trivial rist via virtually free + torsion +
+  Kurosh. Valid under level-transitivity.
+- **D10 (PROVED UNDER HYPOTHESES):** S''⇒T for level-transitive groups;
+  arbitrary finite-state intransitive case not covered.
+- **D11 (PROVED):** Z^2 automaton recurrences/relations/kernel recursion
+  checked algebraically; order 2^n and regularity valid. Refutes
+  finite-rist⇒VF. Atlas "exponential" is heuristic level-growth label.
+- **D12 (PROVED, literature+finite check):** lamplighter exponential
+  solvable not VF, essential freeness gives trivial rist; valid.
+- **D13/D14 (PROVED REFUTED):** cycle type forgets positions/conjugate
+  supports; bounded local variety gives colored partitions exp(O√R).
+  Earlier atlas positive-density t_l>=2 claim withdrawn. Valid.
+- **D15 (PROVED UNDER HYPOTHESES):** H1-H5 conditional support route;
+  H5 essentially contains the desired exponential type separation, so
+  this is a formulation of missing hypotheses, not independent closure.
+- **Route D corrections:** finite rigid stabilizers≠>virtually free;
+  virtually solvable≠solvable; "finite rist=>finite level stabilizers"
+  false (odometer/lamplighter); support-pattern injection false.
+
+## Audit addendum 2026-12-17: Route B4 (RB23-RB28)
+- **RB23 (PROVED):** pointwise sum min(r_g,n_B(q)) valid from RB14;
+  density transfer valid; N=1 injection removes r_g; tower product;
+  kernel injection N_i<=|K∩B_{2R}| valid; cardinal bound valid.
+- **RB24 (PROVED):** global lift identities and M<=prod Λ valid.
+  P2_global sufficient for SD; note subexp M not equivalent to average
+  f0/fs subexp. Patched wording in RB25.
+- **RB25 (COMPUTATIONAL + tautology obstruction):** fixed-degree tower
+  computational; finite-state axioms alone do not prove subexp M in
+  observed range. Audit correction: M>=f0/fs makes M<=e^{o} sufficient
+  for rate preservation/SD, not equivalent; patched report.
+- **RB26 (PROVED/COMPT):** shell partition and A_new>=Δ_Q valid;
+  positive-density vs sparse bootstrap valid; suffix data computational.
+- **RB27 (PROVED free group; conditional transfer):** counting cyclic
+  cores/conjugators gives O(R^3) fibers on 1-O(1/R) mass; transfer only
+  under free-conjugacy ball hypothesis; girth-only caveat valid.
+- **RB28 (PROVED/COMPT):** semidirect fixed-point-free example exact
+  r_t=2^d, pointwise min bound 1; RB18 loose. P3' conditional; threshold
+  e^{o(R)} must be absorbed into δ margin, stated.
+- No heuristic promoted; B-G1..B-G4 remain open.
+
+## Audit addendum 2026-12-17: G3f
+- **G3f-1 (PROVED):** tight fiber-inflation equivalence valid; no
+  claim that inflation forces classes (false q11 example).
+- **G3f-2 (COMPUTATIONAL with Cor25.1 proof of stabilization):** Dihedral
+  and q11 pure-V data; Cor25.1 hypotheses (pure V sections, M_2^2=1,
+  root involution) checked; exact E_cl=16 attribution to prior worklog,
+  ball/fibers independently verified; scope computational.
+- **G3f-A1 (PROVED correction):** only implication non-finite=>not≅P;
+  patched G3e-2 wording; conclusions unaffected.
+- **G3f-A2 (PROVED correction):** D64 counterexample refutes nonabelian
+  generator-order<=16; p=3 analogous bound argument invalid (no <=16
+  counterexample required to drop claim); rank/Frattini retained.
+- **G3f-3/4/5 (PROVED):** rank elimination, abelianization finite checks,
+  class-2 order bounds and γ3 pigeonhole valid; residual reduction clear.
+- **G3f-6 (COMPUTATIONAL):** canonical one-minimal-generator-set census
+  only; not a general proof.
+- **G3f-7/8 (PROVED trivial/observation + COMPT):** trivial M cap and
+  central M=1 valid; truncated homomorphism valid under tightness;
+  non-twin examples no splitting; open splitting not claimed.
+
+## Audit addendum 2026-12-17: Route A5 (RA23-RA28)
+- **RA23 (PROVED):** disjoint leaf supports, fpf localized elements,
+  moved count sum d^{n-j_i} base-d injective; valid.
+- **RA24 + correction (PROVED UNDER HYPOTHESES):** multiset formula
+  valid; Stirling audit correct: only t=Ω(R) gives exp(cR); earlier
+  RA15 sublinear threshold claims withdrawn and patched in worklog.
+- **RA25 (PROVED):** section-word mass sum<=CR valid; caveat that it
+  does not bound moved leaves is correct.
+- **RA26 (PROVED):** p-group cycle length spectrum ≤r valid for prime d
+  (Aut(T_r) p-group); localized computational cap data scope explicit.
+- **RA27 (PROVED UNDER HYPOTHESES/COMPT):** LS consequences valid;
+  truncation-artifact observation valid; no unconditional absence.
+- **RA28 (PROVED UNDER HYPOTHESES with patch):** localization cost
+  induction valid; local-Cover exponential radius needs finite-index K
+  comparability to G_r; patched report. A=1 open, not claimed.
+- Computational GS3 recursion validation; no heuristic promoted.
+
+## Audit addendum 2026-12-17: G2e
+- **G2e-1 (PROVED):** surjection of class sets onto P classes met by
+  image gives ≤16 and slack 16-E_P; requires standard h,m lifts to
+  include all E_P standard classes, stated. Counts computational.
+- **G2e-2 (PROVED):** exp(P_q)=2q uses fixed-subspace vanishing checked
+  for standard masks; J2 exponent; arithmetic lists sharpened correctly
+  (q9 e.g. excludes 12 because 12/3=4∤18). Patched G2c-2 note.
+- **G2e-3 (PROVED + enum):** q11 tight absorption and offset bound
+  valid; 229 redundancy via ker∩B8=1; 386 candidate set necessary only.
+- **G2e-4 (PROVED exact finite algebra):** SNF ranks 16/18/19 and
+  mod-3 witness verified by script/JSON; binary g2c comm3 order9 check
+  computational; no infinite-family claim.
+- **G2e-5 (PROVED + COMPT):** H9 criterion and boundary cases valid
+  under binary H-section assumption; derived-invisible sector not
+  closed; LB26 computed is a lower bound certificate.
+- **G2e-6 (COMPUTATIONAL exact GAP):** q5 order-10 edge finite/saturated;
+  not a non-finite-window counterexample.
+- q11 386-root scan, q9 random visibility, two-root probe computational
+  only; rowspace vs module caveats respected.
+
+## Audit addendum 2026-12-17: Route A4
+- **A4-1..A4-7 (PROVED):** cycle-type order divisor bound; order vs
+  derived length p^{2d-1}; W_n Sylow structure/cycle types partition
+  bijection/b_p bounds; faithful action embedding bounds; restricted
+  Burnside specialization and effective equivalence; regular W_n
+  counterexample to universal L1'; elementary exponent/type bounds.
+  Exact dl(W_n)=n is classical plus small verification, flagged as such.
+- **A4-8 (PROVED with important audit correction):** abstract infinite
+  torsion p-group not virtually free, correct. **Incorrect parenthetical
+  patched:** p-group level quotients do not imply torsion p-group;
+  Bellaterra C2*C2*C2 (virtually free, 2-group quotients) and odometer
+  (Z, cyclic p^n quotients) are counterexamples. S' in p-quotient
+  automaton case must include VF branch; conditional A4-11 restricted
+  to torsion p-group/non-VF.
+- **A4-9/A4-10/A4-11 (PROVED/conditional):** dl(G_n)≤n from W_n
+  embedding; derived-depth hypothesis gives linear lower D'; conditional
+  closure valid with VF handled separately.
+- **COMPUTATIONAL:** W_n/transitive/small p-group/atlas tables finite,
+  audit catches atlas field labels (d_gap rank, exponent log order).
+
+## Audit addendum 2026-12-17: Route B5 (RB29-RB33)
+- **RB29 (PROVED):** composite fiber N_glob≤prod N_i justified by
+  iterated fiber decomposition; density transfer from RB23; M≤max b_D
+  ≤max|D∩B_s|N_glob valid. Composite vs product numbers computational.
+- **RB30 (PROVED/COMPT):** shell split identities and A_split lower
+  bound valid. Odometer diagonal R=2m m>=6: check 4m+5<2^{m-1} at m=6
+  holds (29<32); injective cyclic intervals, singleton classes,
+  A_split=0 ratio→1. Valid finite-state counterexample to uniform
+  shell/A_split claims without growth hypothesis.
+- **RB31 (PROVED/COMPT):** free product normal forms/conjugacy cyclic
+  reduction counting valid; exceptional mass O(1/R); fiber O(R^3).
+  Bellaterra identification standard; finite-level match computational;
+  scope infinite Bellaterra/free products not arbitrary quotients.
+- **RB32 (PROVED/COMPT):** GAP IsConjugate exact query; BFS no
+  conjugator in ball≤10; relation length caveat; W4 invariant merge
+  subject to completeness caveat. Point fiber data exact permutations.
+- **RB33 (PROVED/COMPT/GOAL):** moving M bounds/data; N_glob<M shows
+  distinct; no closure claimed.
+
+## Audit addendum 2026-12-17: Route D2
+- **D2-1/2 (PROVED with patch):** nonabelian finite H wreath infinite B
+  not residually finite: finite-index normal K, B0 kernel on finite Q,
+  free left action gives commuting equal images => H_x'≤K; N' nontrivial.
+  No faithful tree action of H wr Z since Aut(T_d) residually finite.
+  Patch: for general B, quotient factors through H^ab wr B, not
+  necessarily metabelian; B=Z is metabelian/solvable.
+- **D2-3 (PROVED):** finite rist and level-transitivity => eventually
+  trivial; child transitivity justified because level-transitivity on
+  L_{k+1} sends children over v among themselves fixing v. Valid.
+- **D2-4 (PROVED partial):** polynomial growth=>Gromov; bounded dl=>solvable;
+  no new D-A′ counterexample.
+- **D2-5/6/7 (PROVED/COMPT):** support subadditivity; bounded automata
+  H1; H1 fails Bellaterra/lamplighter/combined group; combined group
+  properties checked. Ternary candidate non-solvability open.
+- **D2-8/9 (PROVED UNDER HYPOTHESES):** Cover/packing and H-local
+  criterion conditional; no closure of D-C claimed.
+- **D2-10/11 (PROVED partial):** finite-index/quotient/section
+  propagation valid; Q_x not necessarily level-transitive/self-similar,
+  D-intrans open.
+- **D2-12 (COMPT):** examples and sweep counts finite only.
+
+## Audit addendum 2026-12-17: Route A6
+- **RA29 (PROVED):** faithful action detects element order via lcm cycle
+  lengths; regular action type depends only on order; min tau=o(H). Valid.
+- **RA30 (PROVED):** o(H)=2 implies unique nonidentity order prime by
+  divisor powers; exact extrema valid; p=2 exp2 abelian; p=3 exp3 class≤3
+  gives ell≤2. Scope no claim for p>=5 ell>=3. Valid.
+- **RA31 (PROVED):** p-power order elements yield 1+Σ e_p distinct
+  orders; exp in Ω_S(T); restricted Burnside B(r,m) bound and threshold
+  valid. Audit checks Ω_S(T)⊂divisors E_S(T) fine.
+- **RA32 (PROVED):** max of two proved order lower bounds; T=2 tables
+  from exact R(r,2),R(r,3) valid.
+- **RA33/RA34 (PROVED):** metabelian commutator-orbit bound and Schreier
+  recurrence valid; tower-in-d caveat stated.
+- **RA35 (PROVED):** linear Cover p-group -> O(log n) derived length via
+  RA21; D'-NF contradiction valid; scope excludes branch groups/VF.
+- **COMPUTATIONAL:** census order≤200 exhaustive, selected larger orders
+  non-exhaustive; no asymptotic overclaim.

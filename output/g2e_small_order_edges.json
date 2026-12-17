@@ -1,0 +1,138 @@
+{
+ "meta": {
+  "script": "scripts/g2e_small_order_edges.py",
+  "date": "2026-12-17",
+  "note": "G2e exponent bound, sharpened edge lists, q=5 order-10 edge audit; no shared docs edited.",
+  "elapsed_seconds": 10.14
+ },
+ "root_group_exponents_and_edge_lists": {
+  "5": {
+   "q": 5,
+   "maskpair": [
+    0,
+    1
+   ],
+   "A": 10,
+   "P_order": 80,
+   "V_rank_log2": 4,
+   "V_size": 16,
+   "diameter_h_m": 7,
+   "exponent_P": 10,
+   "element_order_distribution": {
+    "1": 1,
+    "2": 15,
+    "5": 64
+   },
+   "nonzero_rotation_order_distribution": {
+    "5": 64
+   },
+   "J2_exponent_divides": 10,
+   "sharpened_small_orders_le16_with_chiHq_nontrivial": [
+    2,
+    10
+   ]
+  },
+  "9": {
+   "q": 9,
+   "maskpair": [
+    0,
+    3
+   ],
+   "A": 18,
+   "P_order": 576,
+   "V_rank_log2": 6,
+   "V_size": 64,
+   "diameter_h_m": 12,
+   "exponent_P": 18,
+   "element_order_distribution": {
+    "1": 1,
+    "2": 63,
+    "3": 128,
+    "9": 384
+   },
+   "nonzero_rotation_order_distribution": {
+    "3": 128,
+    "9": 384
+   },
+   "J2_exponent_divides": 18,
+   "sharpened_small_orders_le16_with_chiHq_nontrivial": [
+    2,
+    6
+   ]
+  },
+  "11": {
+   "q": 11,
+   "maskpair": [
+    0,
+    1
+   ],
+   "A": 22,
+   "P_order": 11264,
+   "V_rank_log2": 10,
+   "V_size": 1024,
+   "diameter_h_m": 17,
+   "exponent_P": 22,
+   "element_order_distribution": {
+    "1": 1,
+    "2": 1023,
+    "11": 10240
+   },
+   "nonzero_rotation_order_distribution": {
+    "11": 10240
+   },
+   "J2_exponent_divides": 22,
+   "sharpened_small_orders_le16_with_chiHq_nontrivial": [
+    2
+   ]
+  }
+ },
+ "q5_small_order_edge_examples": {
+  "H_sections_M_all": {
+   "description": "H root r, H-sections M on every letter; M root m root-only.",
+   "python_ball": {
+    "B7": 158,
+    "B8": 160,
+    "ball_sizes": {
+     "1": 4,
+     "2": 10,
+     "3": 22,
+     "4": 44,
+     "5": 83,
+     "6": 141,
+     "7": 158,
+     "8": 160
+    },
+    "root_classes": 8,
+    "distinct_cycle_types": 7,
+    "cycle_type_LB": 16
+   },
+   "gap_level2_exact": "ROWEXACT 160 16 16 160 [ 2, 5 ] 10 10",
+   "gap_level3_full_audit": "ROWEXACT 160 16 16 160 [ 2, 5 ] 10 10"
+  },
+  "H_sections_M_even_letters": {
+   "description": "H root r, H-sections M on even letters only; M root m root-only.",
+   "python_ball": {
+    "B7": 262,
+    "B8": 440,
+    "ball_sizes": {
+     "1": 4,
+     "2": 10,
+     "3": 22,
+     "4": 44,
+     "5": 83,
+     "6": 150,
+     "7": 262,
+     "8": 440
+    },
+    "root_classes": 8,
+    "distinct_cycle_types": 10,
+    "cycle_type_LB": 17
+   },
+   "gap_level2_exact": "ROWEXACT 440 40 18 2560 [ 2, 5 ] 10 10"
+  },
+  "root_identity_extra_state": {
+   "description": "root-only states of roots r,m plus T with root identity and M-sections everywhere.",
+   "gap_exact": "ROWEXACT 160 16 16 160 [ 2, 5 ] 5 5"
+  }
+ }
+}

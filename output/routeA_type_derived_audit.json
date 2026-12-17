@@ -1,0 +1,491 @@
+{
+ "lemma_RA7_tables": {
+  "S={2}": [
+   {
+    "T": 1,
+    "M_S(T)": 1,
+    "E_S(T)": 1
+   },
+   {
+    "T": 2,
+    "M_S(T)": 2,
+    "E_S(T)": 2
+   },
+   {
+    "T": 3,
+    "M_S(T)": 4,
+    "E_S(T)": 4
+   },
+   {
+    "T": 4,
+    "M_S(T)": 8,
+    "E_S(T)": 8
+   },
+   {
+    "T": 5,
+    "M_S(T)": 16,
+    "E_S(T)": 16
+   },
+   {
+    "T": 6,
+    "M_S(T)": 32,
+    "E_S(T)": 32
+   },
+   {
+    "T": 7,
+    "M_S(T)": 64,
+    "E_S(T)": 64
+   },
+   {
+    "T": 8,
+    "M_S(T)": 128,
+    "E_S(T)": 128
+   }
+  ],
+  "S={2,3}": [
+   {
+    "T": 1,
+    "M_S(T)": 1,
+    "E_S(T)": 1
+   },
+   {
+    "T": 2,
+    "M_S(T)": 2,
+    "E_S(T)": 2
+   },
+   {
+    "T": 3,
+    "M_S(T)": 3,
+    "E_S(T)": 6
+   },
+   {
+    "T": 4,
+    "M_S(T)": 4,
+    "E_S(T)": 12
+   },
+   {
+    "T": 5,
+    "M_S(T)": 6,
+    "E_S(T)": 12
+   },
+   {
+    "T": 6,
+    "M_S(T)": 8,
+    "E_S(T)": 24
+   },
+   {
+    "T": 7,
+    "M_S(T)": 9,
+    "E_S(T)": 72
+   },
+   {
+    "T": 8,
+    "M_S(T)": 12,
+    "E_S(T)": 72
+   }
+  ],
+  "S={2,3,5}": [
+   {
+    "T": 1,
+    "M_S(T)": 1,
+    "E_S(T)": 1
+   },
+   {
+    "T": 2,
+    "M_S(T)": 2,
+    "E_S(T)": 2
+   },
+   {
+    "T": 3,
+    "M_S(T)": 3,
+    "E_S(T)": 6
+   },
+   {
+    "T": 4,
+    "M_S(T)": 4,
+    "E_S(T)": 12
+   },
+   {
+    "T": 5,
+    "M_S(T)": 5,
+    "E_S(T)": 60
+   },
+   {
+    "T": 6,
+    "M_S(T)": 6,
+    "E_S(T)": 60
+   },
+   {
+    "T": 7,
+    "M_S(T)": 8,
+    "E_S(T)": 120
+   },
+   {
+    "T": 8,
+    "M_S(T)": 9,
+    "E_S(T)": 360
+   }
+  ]
+ },
+ "atlas_named_families": {
+  "grig012": {
+   "id": 1,
+   "family": "generalized_grigorchuk",
+   "params": "grig012",
+   "degree": 2,
+   "levels": [
+    {
+     "n": 1,
+     "order_bits": 1,
+     "classes": 2,
+     "prime": 2,
+     "exponent": 1,
+     "derived2": 1,
+     "center": 2,
+     "status": "OK"
+    },
+    {
+     "n": 2,
+     "order_bits": 3,
+     "classes": 5,
+     "prime": 2,
+     "exponent": 3,
+     "derived2": 1,
+     "center": 2,
+     "status": "OK"
+    },
+    {
+     "n": 3,
+     "order_bits": 7,
+     "classes": 20,
+     "prime": 2,
+     "exponent": 7,
+     "derived2": 2,
+     "center": 2,
+     "status": "OK"
+    },
+    {
+     "n": 4,
+     "order_bits": 12,
+     "classes": 61,
+     "prime": 2,
+     "exponent": 12,
+     "derived2": 32,
+     "center": 2,
+     "status": "OK"
+    },
+    {
+     "n": 5,
+     "order_bits": 22,
+     "classes": 619,
+     "prime": 2,
+     "exponent": 22,
+     "derived2": 32768,
+     "center": 2,
+     "status": "OK"
+    },
+    {
+     "n": 6,
+     "order_bits": 42,
+     "classes": 0,
+     "prime": 2,
+     "exponent": 42,
+     "derived2": null,
+     "center": null,
+     "status": "ORDERCAP"
+    }
+   ],
+   "growth": {
+    "finite": 0,
+    "metabelian": 0,
+    "heuristic_label": "exponential",
+    "excluded_reason": "heuristic_rate",
+    "alpha": 0.4880945052218034,
+    "class_rate": 1.5571143671370808
+   }
+  },
+  "basilica": {
+   "id": 6,
+   "family": "basilica",
+   "params": "basilica",
+   "degree": 2,
+   "levels": [
+    {
+     "n": 1,
+     "order_bits": 1,
+     "classes": 2,
+     "prime": 2,
+     "exponent": 1,
+     "derived2": 1,
+     "center": 2,
+     "status": "OK"
+    },
+    {
+     "n": 2,
+     "order_bits": 3,
+     "classes": 5,
+     "prime": 2,
+     "exponent": 3,
+     "derived2": 1,
+     "center": 2,
+     "status": "OK"
+    },
+    {
+     "n": 3,
+     "order_bits": 6,
+     "classes": 13,
+     "prime": 2,
+     "exponent": 6,
+     "derived2": 1,
+     "center": 2,
+     "status": "OK"
+    },
+    {
+     "n": 4,
+     "order_bits": 12,
+     "classes": 64,
+     "prime": 2,
+     "exponent": 12,
+     "derived2": 16,
+     "center": 2,
+     "status": "OK"
+    },
+    {
+     "n": 5,
+     "order_bits": 23,
+     "classes": 0,
+     "prime": 2,
+     "exponent": 23,
+     "derived2": null,
+     "center": null,
+     "status": "ORDERCAP"
+    },
+    {
+     "n": 6,
+     "order_bits": 45,
+     "classes": 0,
+     "prime": 2,
+     "exponent": 45,
+     "derived2": null,
+     "center": null,
+     "status": "ORDERCAP"
+    }
+   ],
+   "growth": {
+    "finite": 0,
+    "metabelian": 0,
+    "heuristic_label": "exponential",
+    "excluded_reason": "heuristic_rate",
+    "alpha": 0.75,
+    "class_rate": 1.1352719153426614
+   }
+  },
+  "hanoi3": {
+   "id": 7,
+   "family": "hanoi",
+   "params": "hanoi3",
+   "degree": 3,
+   "levels": [
+    {
+     "n": 1,
+     "order_bits": 2,
+     "classes": 3,
+     "prime": null,
+     "exponent": null,
+     "derived2": 1,
+     "center": 1,
+     "status": "OK"
+    },
+    {
+     "n": 2,
+     "order_bits": 9,
+     "classes": 14,
+     "prime": null,
+     "exponent": null,
+     "derived2": 108,
+     "center": 1,
+     "status": "OK"
+    },
+    {
+     "n": 3,
+     "order_bits": 29,
+     "classes": 0,
+     "prime": null,
+     "exponent": null,
+     "derived2": null,
+     "center": null,
+     "status": "ORDERCAP"
+    },
+    {
+     "n": 4,
+     "order_bits": 90,
+     "classes": 0,
+     "prime": null,
+     "exponent": null,
+     "derived2": null,
+     "center": null,
+     "status": "ORDERCAP"
+    }
+   ],
+   "growth": {
+    "finite": 0,
+    "metabelian": 0,
+    "heuristic_label": "exponential",
+    "excluded_reason": "heuristic_rate",
+    "alpha": 0.4565255874794749,
+    "class_rate": 1.5404450409471486
+   }
+  },
+  "gs3": {
+   "id": 8,
+   "family": "gupta_sidki",
+   "params": "gs3",
+   "degree": 3,
+   "levels": [
+    {
+     "n": 1,
+     "order_bits": 1,
+     "classes": 3,
+     "prime": 3,
+     "exponent": 1,
+     "derived2": 1,
+     "center": 3,
+     "status": "OK"
+    },
+    {
+     "n": 2,
+     "order_bits": 4,
+     "classes": 11,
+     "prime": 3,
+     "exponent": 3,
+     "derived2": 1,
+     "center": 3,
+     "status": "OK"
+    },
+    {
+     "n": 3,
+     "order_bits": 11,
+     "classes": 59,
+     "prime": 3,
+     "exponent": 7,
+     "derived2": 3,
+     "center": 3,
+     "status": "OK"
+    },
+    {
+     "n": 4,
+     "order_bits": 30,
+     "classes": 0,
+     "prime": 3,
+     "exponent": 19,
+     "derived2": null,
+     "center": null,
+     "status": "ORDERCAP"
+    },
+    {
+     "n": 5,
+     "order_bits": 87,
+     "classes": 0,
+     "prime": 3,
+     "exponent": 55,
+     "derived2": null,
+     "center": null,
+     "status": "ORDERCAP"
+    },
+    {
+     "n": 6,
+     "order_bits": 258,
+     "classes": 0,
+     "prime": 3,
+     "exponent": 163,
+     "derived2": null,
+     "center": null,
+     "status": "ORDERCAP"
+    }
+   ],
+   "growth": {
+    "finite": 0,
+    "metabelian": 0,
+    "heuristic_label": "exponential",
+    "excluded_reason": "heuristic_rate",
+    "alpha": 0.7423069058965428,
+    "class_rate": 1.4894625776188049
+   }
+  },
+  "fg": {
+   "id": 9,
+   "family": "fabrykowski_gupta",
+   "params": "fg",
+   "degree": 3,
+   "levels": [
+    {
+     "n": 1,
+     "order_bits": 1,
+     "classes": 3,
+     "prime": 3,
+     "exponent": 1,
+     "derived2": 1,
+     "center": 3,
+     "status": "OK"
+    },
+    {
+     "n": 2,
+     "order_bits": 6,
+     "classes": 17,
+     "prime": 3,
+     "exponent": 4,
+     "derived2": 1,
+     "center": 3,
+     "status": "OK"
+    },
+    {
+     "n": 3,
+     "order_bits": 15,
+     "classes": 169,
+     "prime": 3,
+     "exponent": 10,
+     "derived2": 81,
+     "center": 3,
+     "status": "OK"
+    },
+    {
+     "n": 4,
+     "order_bits": 44,
+     "classes": 0,
+     "prime": 3,
+     "exponent": 28,
+     "derived2": null,
+     "center": null,
+     "status": "ORDERCAP"
+    }
+   ],
+   "growth": {
+    "finite": 0,
+    "metabelian": 0,
+    "heuristic_label": "exponential",
+    "excluded_reason": "heuristic_rate",
+    "alpha": 0.5836793798681982,
+    "class_rate": 2.0156432131274817
+   }
+  }
+ },
+ "atlas_family_counts": {
+  "alternating_tower": 1,
+  "automata2t": 34,
+  "automata3": 42,
+  "automata3t": 43,
+  "automata4b": 25,
+  "basilica": 1,
+  "champion": 2,
+  "fabrykowski_gupta": 1,
+  "generalized_grigorchuk": 368,
+  "gupta_sidki": 1,
+  "hanoi": 1,
+  "wreath_tower": 86
+ },
+ "atlas_growth_labels": {
+  "exponential": 497,
+  "finite": 32,
+  "insufficient": 75
+ }
+}

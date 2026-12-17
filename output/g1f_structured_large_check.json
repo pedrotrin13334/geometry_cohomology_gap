@@ -1,0 +1,1684 @@
+{
+ "description": "Algebraic pair-LB checks on structured supports for larger primes",
+ "canonical_words_used": 731,
+ "results": [
+  {
+   "label": "cosingleton_missing_0",
+   "m": 19,
+   "T_size": 18,
+   "mask": 524286,
+   "lb": 18
+  },
+  {
+   "label": "cosingleton_missing_1",
+   "m": 19,
+   "T_size": 18,
+   "mask": 524285,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_2",
+   "m": 19,
+   "T_size": 18,
+   "mask": 524283,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_3",
+   "m": 19,
+   "T_size": 18,
+   "mask": 524279,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_4",
+   "m": 19,
+   "T_size": 18,
+   "mask": 524271,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_5",
+   "m": 19,
+   "T_size": 18,
+   "mask": 524255,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_6",
+   "m": 19,
+   "T_size": 18,
+   "mask": 524223,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_7",
+   "m": 19,
+   "T_size": 18,
+   "mask": 524159,
+   "lb": 18
+  },
+  {
+   "label": "cosingleton_missing_8",
+   "m": 19,
+   "T_size": 18,
+   "mask": 524031,
+   "lb": 18
+  },
+  {
+   "label": "cosingleton_missing_9",
+   "m": 19,
+   "T_size": 18,
+   "mask": 523775,
+   "lb": 21
+  },
+  {
+   "label": "cosingleton_missing_10",
+   "m": 19,
+   "T_size": 18,
+   "mask": 523263,
+   "lb": 18
+  },
+  {
+   "label": "cosingleton_missing_11",
+   "m": 19,
+   "T_size": 18,
+   "mask": 522239,
+   "lb": 18
+  },
+  {
+   "label": "cosingleton_missing_12",
+   "m": 19,
+   "T_size": 18,
+   "mask": 520191,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_13",
+   "m": 19,
+   "T_size": 18,
+   "mask": 516095,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_14",
+   "m": 19,
+   "T_size": 18,
+   "mask": 507903,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_15",
+   "m": 19,
+   "T_size": 18,
+   "mask": 491519,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_16",
+   "m": 19,
+   "T_size": 18,
+   "mask": 458751,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_17",
+   "m": 19,
+   "T_size": 18,
+   "mask": 393215,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_18",
+   "m": 19,
+   "T_size": 18,
+   "mask": 262143,
+   "lb": 18
+  },
+  {
+   "label": "nearfull_miss_interval_2_start0",
+   "m": 19,
+   "T_size": 17,
+   "mask": 524284,
+   "lb": 18
+  },
+  {
+   "label": "nearfull_miss_interval_2_start1",
+   "m": 19,
+   "T_size": 17,
+   "mask": 524281,
+   "lb": 19
+  },
+  {
+   "label": "nearfull_miss_interval_3_start0",
+   "m": 19,
+   "T_size": 16,
+   "mask": 524280,
+   "lb": 18
+  },
+  {
+   "label": "nearfull_miss_interval_3_start1",
+   "m": 19,
+   "T_size": 16,
+   "mask": 524273,
+   "lb": 18
+  },
+  {
+   "label": "nearfull_miss_interval_4_start0",
+   "m": 19,
+   "T_size": 15,
+   "mask": 524272,
+   "lb": 18
+  },
+  {
+   "label": "nearfull_miss_interval_4_start1",
+   "m": 19,
+   "T_size": 15,
+   "mask": 524257,
+   "lb": 19
+  },
+  {
+   "label": "nearfull_miss_pair_0_2",
+   "m": 19,
+   "T_size": 17,
+   "mask": 524282,
+   "lb": 18
+  },
+  {
+   "label": "nearfull_miss_pair_0_3",
+   "m": 19,
+   "T_size": 17,
+   "mask": 524278,
+   "lb": 18
+  },
+  {
+   "label": "interval_len_1",
+   "m": 19,
+   "T_size": 1,
+   "mask": 1,
+   "lb": 23
+  },
+  {
+   "label": "interval_len_2",
+   "m": 19,
+   "T_size": 2,
+   "mask": 3,
+   "lb": 24
+  },
+  {
+   "label": "interval_len_3",
+   "m": 19,
+   "T_size": 3,
+   "mask": 7,
+   "lb": 25
+  },
+  {
+   "label": "interval_len_4",
+   "m": 19,
+   "T_size": 4,
+   "mask": 15,
+   "lb": 25
+  },
+  {
+   "label": "interval_len_5",
+   "m": 19,
+   "T_size": 5,
+   "mask": 31,
+   "lb": 25
+  },
+  {
+   "label": "interval_len_9",
+   "m": 19,
+   "T_size": 9,
+   "mask": 511,
+   "lb": 21
+  },
+  {
+   "label": "interval_len_14",
+   "m": 19,
+   "T_size": 14,
+   "mask": 16383,
+   "lb": 18
+  },
+  {
+   "label": "interval_len_16",
+   "m": 19,
+   "T_size": 16,
+   "mask": 65535,
+   "lb": 18
+  },
+  {
+   "label": "interval_len_17",
+   "m": 19,
+   "T_size": 17,
+   "mask": 131071,
+   "lb": 18
+  },
+  {
+   "label": "periodic_mod2_res0",
+   "m": 19,
+   "T_size": 10,
+   "mask": 349525,
+   "lb": 22
+  },
+  {
+   "label": "periodic_mod2_res1",
+   "m": 19,
+   "T_size": 9,
+   "mask": 174762,
+   "lb": 23
+  },
+  {
+   "label": "periodic_mod3_res0",
+   "m": 19,
+   "T_size": 7,
+   "mask": 299593,
+   "lb": 23
+  },
+  {
+   "label": "periodic_mod3_res1",
+   "m": 19,
+   "T_size": 6,
+   "mask": 74898,
+   "lb": 24
+  },
+  {
+   "label": "periodic_mod3_res2",
+   "m": 19,
+   "T_size": 6,
+   "mask": 149796,
+   "lb": 24
+  },
+  {
+   "label": "random_0_size1",
+   "m": 19,
+   "T_size": 1,
+   "mask": 8,
+   "lb": 23
+  },
+  {
+   "label": "random_1_size9",
+   "m": 19,
+   "T_size": 9,
+   "mask": 303849,
+   "lb": 25
+  },
+  {
+   "label": "random_2_size15",
+   "m": 19,
+   "T_size": 15,
+   "mask": 130911,
+   "lb": 20
+  },
+  {
+   "label": "random_3_size10",
+   "m": 19,
+   "T_size": 10,
+   "mask": 15790,
+   "lb": 23
+  },
+  {
+   "label": "random_4_size1",
+   "m": 19,
+   "T_size": 1,
+   "mask": 4,
+   "lb": 23
+  },
+  {
+   "label": "random_5_size16",
+   "m": 19,
+   "T_size": 16,
+   "mask": 456695,
+   "lb": 19
+  },
+  {
+   "label": "random_6_size16",
+   "m": 19,
+   "T_size": 16,
+   "mask": 253947,
+   "lb": 18
+  },
+  {
+   "label": "random_8_size10",
+   "m": 19,
+   "T_size": 10,
+   "mask": 321807,
+   "lb": 23
+  },
+  {
+   "label": "random_9_size4",
+   "m": 19,
+   "T_size": 4,
+   "mask": 156,
+   "lb": 25
+  },
+  {
+   "label": "random_10_size13",
+   "m": 19,
+   "T_size": 13,
+   "mask": 32638,
+   "lb": 22
+  },
+  {
+   "label": "random_11_size8",
+   "m": 19,
+   "T_size": 8,
+   "mask": 303832,
+   "lb": 23
+  },
+  {
+   "label": "cosingleton_missing_0",
+   "m": 23,
+   "T_size": 22,
+   "mask": 8388606,
+   "lb": 18
+  },
+  {
+   "label": "cosingleton_missing_1",
+   "m": 23,
+   "T_size": 22,
+   "mask": 8388605,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_2",
+   "m": 23,
+   "T_size": 22,
+   "mask": 8388603,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_3",
+   "m": 23,
+   "T_size": 22,
+   "mask": 8388599,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_4",
+   "m": 23,
+   "T_size": 22,
+   "mask": 8388591,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_5",
+   "m": 23,
+   "T_size": 22,
+   "mask": 8388575,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_6",
+   "m": 23,
+   "T_size": 22,
+   "mask": 8388543,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_7",
+   "m": 23,
+   "T_size": 22,
+   "mask": 8388479,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_8",
+   "m": 23,
+   "T_size": 22,
+   "mask": 8388351,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_9",
+   "m": 23,
+   "T_size": 22,
+   "mask": 8388095,
+   "lb": 18
+  },
+  {
+   "label": "cosingleton_missing_10",
+   "m": 23,
+   "T_size": 22,
+   "mask": 8387583,
+   "lb": 18
+  },
+  {
+   "label": "cosingleton_missing_11",
+   "m": 23,
+   "T_size": 22,
+   "mask": 8386559,
+   "lb": 21
+  },
+  {
+   "label": "cosingleton_missing_12",
+   "m": 23,
+   "T_size": 22,
+   "mask": 8384511,
+   "lb": 18
+  },
+  {
+   "label": "cosingleton_missing_13",
+   "m": 23,
+   "T_size": 22,
+   "mask": 8380415,
+   "lb": 18
+  },
+  {
+   "label": "cosingleton_missing_14",
+   "m": 23,
+   "T_size": 22,
+   "mask": 8372223,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_15",
+   "m": 23,
+   "T_size": 22,
+   "mask": 8355839,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_16",
+   "m": 23,
+   "T_size": 22,
+   "mask": 8323071,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_17",
+   "m": 23,
+   "T_size": 22,
+   "mask": 8257535,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_18",
+   "m": 23,
+   "T_size": 22,
+   "mask": 8126463,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_19",
+   "m": 23,
+   "T_size": 22,
+   "mask": 7864319,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_20",
+   "m": 23,
+   "T_size": 22,
+   "mask": 7340031,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_21",
+   "m": 23,
+   "T_size": 22,
+   "mask": 6291455,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_22",
+   "m": 23,
+   "T_size": 22,
+   "mask": 4194303,
+   "lb": 18
+  },
+  {
+   "label": "nearfull_miss_interval_2_start0",
+   "m": 23,
+   "T_size": 21,
+   "mask": 8388604,
+   "lb": 18
+  },
+  {
+   "label": "nearfull_miss_interval_2_start1",
+   "m": 23,
+   "T_size": 21,
+   "mask": 8388601,
+   "lb": 19
+  },
+  {
+   "label": "nearfull_miss_interval_3_start0",
+   "m": 23,
+   "T_size": 20,
+   "mask": 8388600,
+   "lb": 18
+  },
+  {
+   "label": "nearfull_miss_interval_3_start1",
+   "m": 23,
+   "T_size": 20,
+   "mask": 8388593,
+   "lb": 18
+  },
+  {
+   "label": "nearfull_miss_interval_4_start0",
+   "m": 23,
+   "T_size": 19,
+   "mask": 8388592,
+   "lb": 18
+  },
+  {
+   "label": "nearfull_miss_interval_4_start1",
+   "m": 23,
+   "T_size": 19,
+   "mask": 8388577,
+   "lb": 19
+  },
+  {
+   "label": "nearfull_miss_pair_0_2",
+   "m": 23,
+   "T_size": 21,
+   "mask": 8388602,
+   "lb": 18
+  },
+  {
+   "label": "nearfull_miss_pair_0_3",
+   "m": 23,
+   "T_size": 21,
+   "mask": 8388598,
+   "lb": 18
+  },
+  {
+   "label": "interval_len_1",
+   "m": 23,
+   "T_size": 1,
+   "mask": 1,
+   "lb": 23
+  },
+  {
+   "label": "interval_len_2",
+   "m": 23,
+   "T_size": 2,
+   "mask": 3,
+   "lb": 24
+  },
+  {
+   "label": "interval_len_3",
+   "m": 23,
+   "T_size": 3,
+   "mask": 7,
+   "lb": 25
+  },
+  {
+   "label": "interval_len_5",
+   "m": 23,
+   "T_size": 5,
+   "mask": 31,
+   "lb": 25
+  },
+  {
+   "label": "interval_len_11",
+   "m": 23,
+   "T_size": 11,
+   "mask": 2047,
+   "lb": 21
+  },
+  {
+   "label": "interval_len_17",
+   "m": 23,
+   "T_size": 17,
+   "mask": 131071,
+   "lb": 18
+  },
+  {
+   "label": "interval_len_20",
+   "m": 23,
+   "T_size": 20,
+   "mask": 1048575,
+   "lb": 18
+  },
+  {
+   "label": "interval_len_21",
+   "m": 23,
+   "T_size": 21,
+   "mask": 2097151,
+   "lb": 18
+  },
+  {
+   "label": "periodic_mod2_res0",
+   "m": 23,
+   "T_size": 12,
+   "mask": 5592405,
+   "lb": 22
+  },
+  {
+   "label": "periodic_mod2_res1",
+   "m": 23,
+   "T_size": 11,
+   "mask": 2796202,
+   "lb": 23
+  },
+  {
+   "label": "periodic_mod3_res0",
+   "m": 23,
+   "T_size": 8,
+   "mask": 2396745,
+   "lb": 22
+  },
+  {
+   "label": "periodic_mod3_res1",
+   "m": 23,
+   "T_size": 8,
+   "mask": 4793490,
+   "lb": 22
+  },
+  {
+   "label": "periodic_mod3_res2",
+   "m": 23,
+   "T_size": 7,
+   "mask": 1198372,
+   "lb": 23
+  },
+  {
+   "label": "random_0_size18",
+   "m": 23,
+   "T_size": 18,
+   "mask": 7454207,
+   "lb": 19
+  },
+  {
+   "label": "random_1_size14",
+   "m": 23,
+   "T_size": 14,
+   "mask": 4038413,
+   "lb": 21
+  },
+  {
+   "label": "random_2_size16",
+   "m": 23,
+   "T_size": 16,
+   "mask": 7240437,
+   "lb": 20
+  },
+  {
+   "label": "random_3_size5",
+   "m": 23,
+   "T_size": 5,
+   "mask": 2196544,
+   "lb": 25
+  },
+  {
+   "label": "random_4_size2",
+   "m": 23,
+   "T_size": 2,
+   "mask": 4194560,
+   "lb": 28
+  },
+  {
+   "label": "random_5_size21",
+   "m": 23,
+   "T_size": 21,
+   "mask": 8388349,
+   "lb": 17
+  },
+  {
+   "label": "random_6_size8",
+   "m": 23,
+   "T_size": 8,
+   "mask": 323666,
+   "lb": 23
+  },
+  {
+   "label": "random_7_size2",
+   "m": 23,
+   "T_size": 2,
+   "mask": 16386,
+   "lb": 25
+  },
+  {
+   "label": "random_8_size17",
+   "m": 23,
+   "T_size": 17,
+   "mask": 8346349,
+   "lb": 19
+  },
+  {
+   "label": "random_9_size1",
+   "m": 23,
+   "T_size": 1,
+   "mask": 32,
+   "lb": 23
+  },
+  {
+   "label": "random_10_size5",
+   "m": 23,
+   "T_size": 5,
+   "mask": 614464,
+   "lb": 27
+  },
+  {
+   "label": "random_11_size3",
+   "m": 23,
+   "T_size": 3,
+   "mask": 98816,
+   "lb": 28
+  },
+  {
+   "label": "cosingleton_missing_0",
+   "m": 29,
+   "T_size": 28,
+   "mask": 536870910,
+   "lb": 18
+  },
+  {
+   "label": "cosingleton_missing_1",
+   "m": 29,
+   "T_size": 28,
+   "mask": 536870909,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_2",
+   "m": 29,
+   "T_size": 28,
+   "mask": 536870907,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_3",
+   "m": 29,
+   "T_size": 28,
+   "mask": 536870903,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_4",
+   "m": 29,
+   "T_size": 28,
+   "mask": 536870895,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_5",
+   "m": 29,
+   "T_size": 28,
+   "mask": 536870879,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_6",
+   "m": 29,
+   "T_size": 28,
+   "mask": 536870847,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_7",
+   "m": 29,
+   "T_size": 28,
+   "mask": 536870783,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_8",
+   "m": 29,
+   "T_size": 28,
+   "mask": 536870655,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_9",
+   "m": 29,
+   "T_size": 28,
+   "mask": 536870399,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_10",
+   "m": 29,
+   "T_size": 28,
+   "mask": 536869887,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_11",
+   "m": 29,
+   "T_size": 28,
+   "mask": 536868863,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_12",
+   "m": 29,
+   "T_size": 28,
+   "mask": 536866815,
+   "lb": 18
+  },
+  {
+   "label": "cosingleton_missing_13",
+   "m": 29,
+   "T_size": 28,
+   "mask": 536862719,
+   "lb": 18
+  },
+  {
+   "label": "cosingleton_missing_14",
+   "m": 29,
+   "T_size": 28,
+   "mask": 536854527,
+   "lb": 21
+  },
+  {
+   "label": "cosingleton_missing_15",
+   "m": 29,
+   "T_size": 28,
+   "mask": 536838143,
+   "lb": 18
+  },
+  {
+   "label": "cosingleton_missing_16",
+   "m": 29,
+   "T_size": 28,
+   "mask": 536805375,
+   "lb": 18
+  },
+  {
+   "label": "cosingleton_missing_17",
+   "m": 29,
+   "T_size": 28,
+   "mask": 536739839,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_18",
+   "m": 29,
+   "T_size": 28,
+   "mask": 536608767,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_19",
+   "m": 29,
+   "T_size": 28,
+   "mask": 536346623,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_20",
+   "m": 29,
+   "T_size": 28,
+   "mask": 535822335,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_21",
+   "m": 29,
+   "T_size": 28,
+   "mask": 534773759,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_22",
+   "m": 29,
+   "T_size": 28,
+   "mask": 532676607,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_23",
+   "m": 29,
+   "T_size": 28,
+   "mask": 528482303,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_24",
+   "m": 29,
+   "T_size": 28,
+   "mask": 520093695,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_25",
+   "m": 29,
+   "T_size": 28,
+   "mask": 503316479,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_26",
+   "m": 29,
+   "T_size": 28,
+   "mask": 469762047,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_27",
+   "m": 29,
+   "T_size": 28,
+   "mask": 402653183,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_28",
+   "m": 29,
+   "T_size": 28,
+   "mask": 268435455,
+   "lb": 18
+  },
+  {
+   "label": "nearfull_miss_interval_2_start0",
+   "m": 29,
+   "T_size": 27,
+   "mask": 536870908,
+   "lb": 18
+  },
+  {
+   "label": "nearfull_miss_interval_2_start1",
+   "m": 29,
+   "T_size": 27,
+   "mask": 536870905,
+   "lb": 19
+  },
+  {
+   "label": "nearfull_miss_interval_3_start0",
+   "m": 29,
+   "T_size": 26,
+   "mask": 536870904,
+   "lb": 18
+  },
+  {
+   "label": "nearfull_miss_interval_3_start1",
+   "m": 29,
+   "T_size": 26,
+   "mask": 536870897,
+   "lb": 18
+  },
+  {
+   "label": "nearfull_miss_interval_4_start0",
+   "m": 29,
+   "T_size": 25,
+   "mask": 536870896,
+   "lb": 18
+  },
+  {
+   "label": "nearfull_miss_interval_4_start1",
+   "m": 29,
+   "T_size": 25,
+   "mask": 536870881,
+   "lb": 19
+  },
+  {
+   "label": "nearfull_miss_pair_0_2",
+   "m": 29,
+   "T_size": 27,
+   "mask": 536870906,
+   "lb": 18
+  },
+  {
+   "label": "nearfull_miss_pair_0_3",
+   "m": 29,
+   "T_size": 27,
+   "mask": 536870902,
+   "lb": 18
+  },
+  {
+   "label": "interval_len_1",
+   "m": 29,
+   "T_size": 1,
+   "mask": 1,
+   "lb": 23
+  },
+  {
+   "label": "interval_len_2",
+   "m": 29,
+   "T_size": 2,
+   "mask": 3,
+   "lb": 24
+  },
+  {
+   "label": "interval_len_3",
+   "m": 29,
+   "T_size": 3,
+   "mask": 7,
+   "lb": 25
+  },
+  {
+   "label": "interval_len_5",
+   "m": 29,
+   "T_size": 5,
+   "mask": 31,
+   "lb": 25
+  },
+  {
+   "label": "interval_len_7",
+   "m": 29,
+   "T_size": 7,
+   "mask": 127,
+   "lb": 25
+  },
+  {
+   "label": "interval_len_14",
+   "m": 29,
+   "T_size": 14,
+   "mask": 16383,
+   "lb": 21
+  },
+  {
+   "label": "interval_len_21",
+   "m": 29,
+   "T_size": 21,
+   "mask": 2097151,
+   "lb": 18
+  },
+  {
+   "label": "interval_len_26",
+   "m": 29,
+   "T_size": 26,
+   "mask": 67108863,
+   "lb": 18
+  },
+  {
+   "label": "interval_len_27",
+   "m": 29,
+   "T_size": 27,
+   "mask": 134217727,
+   "lb": 18
+  },
+  {
+   "label": "periodic_mod2_res0",
+   "m": 29,
+   "T_size": 15,
+   "mask": 357913941,
+   "lb": 22
+  },
+  {
+   "label": "periodic_mod2_res1",
+   "m": 29,
+   "T_size": 14,
+   "mask": 178956970,
+   "lb": 23
+  },
+  {
+   "label": "periodic_mod3_res0",
+   "m": 29,
+   "T_size": 10,
+   "mask": 153391689,
+   "lb": 22
+  },
+  {
+   "label": "periodic_mod3_res1",
+   "m": 29,
+   "T_size": 10,
+   "mask": 306783378,
+   "lb": 22
+  },
+  {
+   "label": "periodic_mod3_res2",
+   "m": 29,
+   "T_size": 9,
+   "mask": 76695844,
+   "lb": 23
+  },
+  {
+   "label": "random_0_size23",
+   "m": 29,
+   "T_size": 23,
+   "mask": 535523007,
+   "lb": 20
+  },
+  {
+   "label": "random_1_size4",
+   "m": 29,
+   "T_size": 4,
+   "mask": 67126016,
+   "lb": 28
+  },
+  {
+   "label": "random_2_size12",
+   "m": 29,
+   "T_size": 12,
+   "mask": 329953412,
+   "lb": 22
+  },
+  {
+   "label": "random_3_size26",
+   "m": 29,
+   "T_size": 26,
+   "mask": 530579199,
+   "lb": 17
+  },
+  {
+   "label": "random_4_size17",
+   "m": 29,
+   "T_size": 17,
+   "mask": 92009890,
+   "lb": 23
+  },
+  {
+   "label": "random_5_size13",
+   "m": 29,
+   "T_size": 13,
+   "mask": 168852821,
+   "lb": 22
+  },
+  {
+   "label": "random_6_size18",
+   "m": 29,
+   "T_size": 18,
+   "mask": 125236438,
+   "lb": 22
+  },
+  {
+   "label": "random_7_size8",
+   "m": 29,
+   "T_size": 8,
+   "mask": 71582086,
+   "lb": 24
+  },
+  {
+   "label": "random_8_size17",
+   "m": 29,
+   "T_size": 17,
+   "mask": 307227004,
+   "lb": 21
+  },
+  {
+   "label": "random_9_size27",
+   "m": 29,
+   "T_size": 27,
+   "mask": 534511615,
+   "lb": 17
+  },
+  {
+   "label": "random_10_size14",
+   "m": 29,
+   "T_size": 14,
+   "mask": 65550570,
+   "lb": 22
+  },
+  {
+   "label": "random_11_size19",
+   "m": 29,
+   "T_size": 19,
+   "mask": 393869681,
+   "lb": 22
+  },
+  {
+   "label": "cosingleton_missing_0",
+   "m": 31,
+   "T_size": 30,
+   "mask": 2147483646,
+   "lb": 18
+  },
+  {
+   "label": "cosingleton_missing_1",
+   "m": 31,
+   "T_size": 30,
+   "mask": 2147483645,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_2",
+   "m": 31,
+   "T_size": 30,
+   "mask": 2147483643,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_3",
+   "m": 31,
+   "T_size": 30,
+   "mask": 2147483639,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_4",
+   "m": 31,
+   "T_size": 30,
+   "mask": 2147483631,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_5",
+   "m": 31,
+   "T_size": 30,
+   "mask": 2147483615,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_6",
+   "m": 31,
+   "T_size": 30,
+   "mask": 2147483583,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_7",
+   "m": 31,
+   "T_size": 30,
+   "mask": 2147483519,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_8",
+   "m": 31,
+   "T_size": 30,
+   "mask": 2147483391,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_9",
+   "m": 31,
+   "T_size": 30,
+   "mask": 2147483135,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_10",
+   "m": 31,
+   "T_size": 30,
+   "mask": 2147482623,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_11",
+   "m": 31,
+   "T_size": 30,
+   "mask": 2147481599,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_12",
+   "m": 31,
+   "T_size": 30,
+   "mask": 2147479551,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_13",
+   "m": 31,
+   "T_size": 30,
+   "mask": 2147475455,
+   "lb": 18
+  },
+  {
+   "label": "cosingleton_missing_14",
+   "m": 31,
+   "T_size": 30,
+   "mask": 2147467263,
+   "lb": 18
+  },
+  {
+   "label": "cosingleton_missing_15",
+   "m": 31,
+   "T_size": 30,
+   "mask": 2147450879,
+   "lb": 21
+  },
+  {
+   "label": "cosingleton_missing_16",
+   "m": 31,
+   "T_size": 30,
+   "mask": 2147418111,
+   "lb": 18
+  },
+  {
+   "label": "cosingleton_missing_17",
+   "m": 31,
+   "T_size": 30,
+   "mask": 2147352575,
+   "lb": 18
+  },
+  {
+   "label": "cosingleton_missing_18",
+   "m": 31,
+   "T_size": 30,
+   "mask": 2147221503,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_19",
+   "m": 31,
+   "T_size": 30,
+   "mask": 2146959359,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_20",
+   "m": 31,
+   "T_size": 30,
+   "mask": 2146435071,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_21",
+   "m": 31,
+   "T_size": 30,
+   "mask": 2145386495,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_22",
+   "m": 31,
+   "T_size": 30,
+   "mask": 2143289343,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_23",
+   "m": 31,
+   "T_size": 30,
+   "mask": 2139095039,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_24",
+   "m": 31,
+   "T_size": 30,
+   "mask": 2130706431,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_25",
+   "m": 31,
+   "T_size": 30,
+   "mask": 2113929215,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_26",
+   "m": 31,
+   "T_size": 30,
+   "mask": 2080374783,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_27",
+   "m": 31,
+   "T_size": 30,
+   "mask": 2013265919,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_28",
+   "m": 31,
+   "T_size": 30,
+   "mask": 1879048191,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_29",
+   "m": 31,
+   "T_size": 30,
+   "mask": 1610612735,
+   "lb": 17
+  },
+  {
+   "label": "cosingleton_missing_30",
+   "m": 31,
+   "T_size": 30,
+   "mask": 1073741823,
+   "lb": 18
+  },
+  {
+   "label": "nearfull_miss_interval_2_start0",
+   "m": 31,
+   "T_size": 29,
+   "mask": 2147483644,
+   "lb": 18
+  },
+  {
+   "label": "nearfull_miss_interval_2_start1",
+   "m": 31,
+   "T_size": 29,
+   "mask": 2147483641,
+   "lb": 19
+  },
+  {
+   "label": "nearfull_miss_interval_3_start0",
+   "m": 31,
+   "T_size": 28,
+   "mask": 2147483640,
+   "lb": 18
+  },
+  {
+   "label": "nearfull_miss_interval_3_start1",
+   "m": 31,
+   "T_size": 28,
+   "mask": 2147483633,
+   "lb": 18
+  },
+  {
+   "label": "nearfull_miss_interval_4_start0",
+   "m": 31,
+   "T_size": 27,
+   "mask": 2147483632,
+   "lb": 18
+  },
+  {
+   "label": "nearfull_miss_interval_4_start1",
+   "m": 31,
+   "T_size": 27,
+   "mask": 2147483617,
+   "lb": 19
+  },
+  {
+   "label": "nearfull_miss_pair_0_2",
+   "m": 31,
+   "T_size": 29,
+   "mask": 2147483642,
+   "lb": 18
+  },
+  {
+   "label": "nearfull_miss_pair_0_3",
+   "m": 31,
+   "T_size": 29,
+   "mask": 2147483638,
+   "lb": 18
+  },
+  {
+   "label": "interval_len_1",
+   "m": 31,
+   "T_size": 1,
+   "mask": 1,
+   "lb": 23
+  },
+  {
+   "label": "interval_len_2",
+   "m": 31,
+   "T_size": 2,
+   "mask": 3,
+   "lb": 24
+  },
+  {
+   "label": "interval_len_3",
+   "m": 31,
+   "T_size": 3,
+   "mask": 7,
+   "lb": 25
+  },
+  {
+   "label": "interval_len_5",
+   "m": 31,
+   "T_size": 5,
+   "mask": 31,
+   "lb": 25
+  },
+  {
+   "label": "interval_len_7",
+   "m": 31,
+   "T_size": 7,
+   "mask": 127,
+   "lb": 25
+  },
+  {
+   "label": "interval_len_15",
+   "m": 31,
+   "T_size": 15,
+   "mask": 32767,
+   "lb": 21
+  },
+  {
+   "label": "interval_len_23",
+   "m": 31,
+   "T_size": 23,
+   "mask": 8388607,
+   "lb": 18
+  },
+  {
+   "label": "interval_len_28",
+   "m": 31,
+   "T_size": 28,
+   "mask": 268435455,
+   "lb": 18
+  },
+  {
+   "label": "interval_len_29",
+   "m": 31,
+   "T_size": 29,
+   "mask": 536870911,
+   "lb": 18
+  },
+  {
+   "label": "periodic_mod2_res0",
+   "m": 31,
+   "T_size": 16,
+   "mask": 1431655765,
+   "lb": 22
+  },
+  {
+   "label": "periodic_mod2_res1",
+   "m": 31,
+   "T_size": 15,
+   "mask": 715827882,
+   "lb": 23
+  },
+  {
+   "label": "periodic_mod3_res0",
+   "m": 31,
+   "T_size": 11,
+   "mask": 1227133513,
+   "lb": 23
+  },
+  {
+   "label": "periodic_mod3_res1",
+   "m": 31,
+   "T_size": 10,
+   "mask": 306783378,
+   "lb": 24
+  },
+  {
+   "label": "periodic_mod3_res2",
+   "m": 31,
+   "T_size": 10,
+   "mask": 613566756,
+   "lb": 24
+  },
+  {
+   "label": "random_0_size23",
+   "m": 31,
+   "T_size": 23,
+   "mask": 1807577599,
+   "lb": 21
+  },
+  {
+   "label": "random_1_size6",
+   "m": 31,
+   "T_size": 6,
+   "mask": 343934240,
+   "lb": 27
+  },
+  {
+   "label": "random_2_size9",
+   "m": 31,
+   "T_size": 9,
+   "mask": 35064835,
+   "lb": 25
+  },
+  {
+   "label": "random_3_size2",
+   "m": 31,
+   "T_size": 2,
+   "mask": 1152,
+   "lb": 24
+  },
+  {
+   "label": "random_4_size13",
+   "m": 31,
+   "T_size": 13,
+   "mask": 355222985,
+   "lb": 22
+  },
+  {
+   "label": "random_5_size28",
+   "m": 31,
+   "T_size": 28,
+   "mask": 1342169087,
+   "lb": 19
+  },
+  {
+   "label": "random_6_size25",
+   "m": 31,
+   "T_size": 25,
+   "mask": 1988097503,
+   "lb": 19
+  },
+  {
+   "label": "random_7_size13",
+   "m": 31,
+   "T_size": 13,
+   "mask": 510796856,
+   "lb": 26
+  },
+  {
+   "label": "random_8_size12",
+   "m": 31,
+   "T_size": 12,
+   "mask": 620800691,
+   "lb": 25
+  },
+  {
+   "label": "random_9_size24",
+   "m": 31,
+   "T_size": 24,
+   "mask": 2143283098,
+   "lb": 19
+  },
+  {
+   "label": "random_10_size5",
+   "m": 31,
+   "T_size": 5,
+   "mask": 339869952,
+   "lb": 25
+  },
+  {
+   "label": "random_11_size8",
+   "m": 31,
+   "T_size": 8,
+   "mask": 454164498,
+   "lb": 27
+  }
+ ],
+ "summary": {
+  "19": {
+   "n_patterns": 52,
+   "min_lb": 17,
+   "max_lb": 25,
+   "below_17": 0
+  },
+  "23": {
+   "n_patterns": 56,
+   "min_lb": 17,
+   "max_lb": 28,
+   "below_17": 0
+  },
+  "29": {
+   "n_patterns": 63,
+   "min_lb": 17,
+   "max_lb": 28,
+   "below_17": 0
+  },
+  "31": {
+   "n_patterns": 65,
+   "min_lb": 17,
+   "max_lb": 27,
+   "below_17": 0
+  }
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "source": "routeB4_kernel_splitting",
+ "W4_ball_radius10": {
+  "0": 1,
+  "1": 4,
+  "2": 12,
+  "3": 36,
+  "4": 108,
+  "5": 324,
+  "6": 972,
+  "7": 2916,
+  "8": 8748,
+  "9": 26226,
+  "10": 78614
+ },
+ "relator_count": 82,
+ "relator_count_cyclic": 40,
+ "relator_length_hist": {
+  "18": 2,
+  "20": 38
+ },
+ "W4_broken_sample": 0,
+ "W5_broken_count": 0,
+ "W5_broken_sample": [],
+ "W5_injective_on_radius10_ball": true,
+ "W6_broken_count": 0,
+ "W6_broken_sample": [],
+ "W6_injective_on_radius10_ball": true,
+ "wall_s": 4.812716722488403
+}

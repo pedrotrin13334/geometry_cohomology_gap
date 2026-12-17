@@ -1,0 +1,1858 @@
+{
+ "activity_and_mass_checks": {
+  "grigorchuk": {
+   "activity_profile_levels_1_to_5": {
+    "1": [
+     0,
+     2,
+     2,
+     1
+    ],
+    "2": [
+     0,
+     2,
+     1,
+     2
+    ],
+    "3": [
+     0,
+     1,
+     2,
+     2
+    ],
+    "4": [
+     0,
+     2,
+     2,
+     1
+    ],
+    "5": [
+     0,
+     2,
+     1,
+     2
+    ]
+   },
+   "C_observed_levels_1_to_5": 2,
+   "random_mass_checks": [
+    {
+     "R": 2,
+     "level": 1,
+     "mass": 3,
+     "sum_letter_activity": 3,
+     "mass_equals_activity_sum": true,
+     "bound_C_R": 4,
+     "violates_bound": false
+    },
+    {
+     "R": 4,
+     "level": 1,
+     "mass": 5,
+     "sum_letter_activity": 5,
+     "mass_equals_activity_sum": true,
+     "bound_C_R": 8,
+     "violates_bound": false
+    },
+    {
+     "R": 2,
+     "level": 4,
+     "mass": 3,
+     "sum_letter_activity": 3,
+     "mass_equals_activity_sum": true,
+     "bound_C_R": 4,
+     "violates_bound": false
+    },
+    {
+     "R": 6,
+     "level": 3,
+     "mass": 7,
+     "sum_letter_activity": 7,
+     "mass_equals_activity_sum": true,
+     "bound_C_R": 12,
+     "violates_bound": false
+    },
+    {
+     "R": 3,
+     "level": 1,
+     "mass": 6,
+     "sum_letter_activity": 6,
+     "mass_equals_activity_sum": true,
+     "bound_C_R": 6,
+     "violates_bound": false
+    },
+    {
+     "R": 6,
+     "level": 3,
+     "mass": 4,
+     "sum_letter_activity": 4,
+     "mass_equals_activity_sum": true,
+     "bound_C_R": 12,
+     "violates_bound": false
+    }
+   ],
+   "all_mass_equal_activity_sum": true,
+   "any_bound_violation": false
+  },
+  "basilica": {
+   "activity_profile_levels_1_to_5": {
+    "1": [
+     1,
+     1
+    ],
+    "2": [
+     1,
+     1
+    ],
+    "3": [
+     1,
+     1
+    ],
+    "4": [
+     1,
+     1
+    ],
+    "5": [
+     1,
+     1
+    ]
+   },
+   "C_observed_levels_1_to_5": 1,
+   "random_mass_checks": [
+    {
+     "R": 5,
+     "level": 1,
+     "mass": 5,
+     "sum_letter_activity": 5,
+     "mass_equals_activity_sum": true,
+     "bound_C_R": 5,
+     "violates_bound": false
+    },
+    {
+     "R": 5,
+     "level": 2,
+     "mass": 5,
+     "sum_letter_activity": 5,
+     "mass_equals_activity_sum": true,
+     "bound_C_R": 5,
+     "violates_bound": false
+    },
+    {
+     "R": 5,
+     "level": 4,
+     "mass": 5,
+     "sum_letter_activity": 5,
+     "mass_equals_activity_sum": true,
+     "bound_C_R": 5,
+     "violates_bound": false
+    },
+    {
+     "R": 3,
+     "level": 3,
+     "mass": 3,
+     "sum_letter_activity": 3,
+     "mass_equals_activity_sum": true,
+     "bound_C_R": 3,
+     "violates_bound": false
+    },
+    {
+     "R": 7,
+     "level": 2,
+     "mass": 7,
+     "sum_letter_activity": 7,
+     "mass_equals_activity_sum": true,
+     "bound_C_R": 7,
+     "violates_bound": false
+    },
+    {
+     "R": 2,
+     "level": 4,
+     "mass": 2,
+     "sum_letter_activity": 2,
+     "mass_equals_activity_sum": true,
+     "bound_C_R": 2,
+     "violates_bound": false
+    }
+   ],
+   "all_mass_equal_activity_sum": true,
+   "any_bound_violation": false
+  },
+  "bellaterra": {
+   "activity_profile_levels_1_to_5": {
+    "1": [
+     2,
+     2,
+     2
+    ],
+    "2": [
+     4,
+     4,
+     4
+    ],
+    "3": [
+     8,
+     8,
+     8
+    ],
+    "4": [
+     16,
+     16,
+     16
+    ],
+    "5": [
+     32,
+     32,
+     32
+    ]
+   },
+   "C_observed_levels_1_to_5": 32,
+   "random_mass_checks": [
+    {
+     "R": 4,
+     "level": 2,
+     "mass": 16,
+     "sum_letter_activity": 16,
+     "mass_equals_activity_sum": true,
+     "bound_C_R": 128,
+     "violates_bound": false
+    },
+    {
+     "R": 6,
+     "level": 4,
+     "mass": 96,
+     "sum_letter_activity": 96,
+     "mass_equals_activity_sum": true,
+     "bound_C_R": 192,
+     "violates_bound": false
+    },
+    {
+     "R": 5,
+     "level": 2,
+     "mass": 20,
+     "sum_letter_activity": 20,
+     "mass_equals_activity_sum": true,
+     "bound_C_R": 160,
+     "violates_bound": false
+    },
+    {
+     "R": 5,
+     "level": 3,
+     "mass": 40,
+     "sum_letter_activity": 40,
+     "mass_equals_activity_sum": true,
+     "bound_C_R": 160,
+     "violates_bound": false
+    },
+    {
+     "R": 3,
+     "level": 1,
+     "mass": 6,
+     "sum_letter_activity": 6,
+     "mass_equals_activity_sum": true,
+     "bound_C_R": 96,
+     "violates_bound": false
+    },
+    {
+     "R": 7,
+     "level": 1,
+     "mass": 14,
+     "sum_letter_activity": 14,
+     "mass_equals_activity_sum": true,
+     "bound_C_R": 224,
+     "violates_bound": false
+    }
+   ],
+   "all_mass_equal_activity_sum": true,
+   "any_bound_violation": false
+  },
+  "gs3": {
+   "activity_profile_levels_1_to_5": {
+    "1": [
+     0,
+     0,
+     3,
+     3
+    ],
+    "2": [
+     0,
+     0,
+     3,
+     3
+    ],
+    "3": [
+     0,
+     0,
+     3,
+     3
+    ],
+    "4": [
+     0,
+     0,
+     3,
+     3
+    ],
+    "5": [
+     0,
+     0,
+     3,
+     3
+    ]
+   },
+   "C_observed_levels_1_to_5": 3,
+   "random_mass_checks": [
+    {
+     "R": 6,
+     "level": 4,
+     "mass": 12,
+     "sum_letter_activity": 12,
+     "mass_equals_activity_sum": true,
+     "bound_C_R": 18,
+     "violates_bound": false
+    },
+    {
+     "R": 7,
+     "level": 3,
+     "mass": 15,
+     "sum_letter_activity": 15,
+     "mass_equals_activity_sum": true,
+     "bound_C_R": 21,
+     "violates_bound": false
+    },
+    {
+     "R": 4,
+     "level": 1,
+     "mass": 6,
+     "sum_letter_activity": 6,
+     "mass_equals_activity_sum": true,
+     "bound_C_R": 12,
+     "violates_bound": false
+    },
+    {
+     "R": 6,
+     "level": 2,
+     "mass": 6,
+     "sum_letter_activity": 6,
+     "mass_equals_activity_sum": true,
+     "bound_C_R": 18,
+     "violates_bound": false
+    },
+    {
+     "R": 7,
+     "level": 1,
+     "mass": 9,
+     "sum_letter_activity": 9,
+     "mass_equals_activity_sum": true,
+     "bound_C_R": 21,
+     "violates_bound": false
+    },
+    {
+     "R": 6,
+     "level": 2,
+     "mass": 9,
+     "sum_letter_activity": 9,
+     "mass_equals_activity_sum": true,
+     "bound_C_R": 18,
+     "violates_bound": false
+    }
+   ],
+   "all_mass_equal_activity_sum": true,
+   "any_bound_violation": false
+  }
+ },
+ "RA23_RA24_witnesses": {
+  "grigorchuk_n4_RA23": {
+   "depth1_vertex": "1",
+   "depth1_min_len": 8,
+   "depth1_local_type": [
+    4,
+    4
+   ],
+   "depth2_vertex": "00",
+   "depth2_min_len": 16,
+   "depth2_local_type": [
+    2,
+    2
+   ],
+   "incomparable": true,
+   "subsets": [
+    {
+     "use_depth1": false,
+     "use_depth2": false,
+     "moved_points": 0,
+     "cycle_type": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "cost_sum_bound": 0
+    },
+    {
+     "use_depth1": false,
+     "use_depth2": true,
+     "moved_points": 4,
+     "cycle_type": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      2
+     ],
+     "cost_sum_bound": 16
+    },
+    {
+     "use_depth1": true,
+     "use_depth2": false,
+     "moved_points": 8,
+     "cycle_type": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      4,
+      4
+     ],
+     "cost_sum_bound": 8
+    },
+    {
+     "use_depth1": true,
+     "use_depth2": true,
+     "moved_points": 12,
+     "cycle_type": [
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      4,
+      4
+     ],
+     "cost_sum_bound": 24
+    }
+   ],
+   "distinct_cycle_types": 4,
+   "expected": 4,
+   "pass": true
+  },
+  "basilica_n4_RA23": {
+   "depth1_vertex": "1",
+   "depth1_min_len": 1,
+   "depth1_local_type": [
+    2,
+    2,
+    4
+   ],
+   "depth2_vertex": "00",
+   "depth2_min_len": 10,
+   "depth2_local_type": [
+    2,
+    2
+   ],
+   "subsets": [
+    {
+     "use_depth1": false,
+     "use_depth2": false,
+     "moved_points": 0,
+     "cycle_type": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "cost_sum_bound": 0
+    },
+    {
+     "use_depth1": false,
+     "use_depth2": true,
+     "moved_points": 4,
+     "cycle_type": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      2
+     ],
+     "cost_sum_bound": 10
+    },
+    {
+     "use_depth1": true,
+     "use_depth2": false,
+     "moved_points": 8,
+     "cycle_type": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      4
+     ],
+     "cost_sum_bound": 1
+    },
+    {
+     "use_depth1": true,
+     "use_depth2": true,
+     "moved_points": 12,
+     "cycle_type": [
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      4
+     ],
+     "cost_sum_bound": 11
+    }
+   ],
+   "distinct_cycle_types": 4,
+   "expected": 4,
+   "pass": true
+  },
+  "bellaterra_n5_RA24": {
+   "local_types": [
+    [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    [
+     4,
+     4,
+     4,
+     4
+    ],
+    [
+     8,
+     8
+    ]
+   ],
+   "local_type_lengths_at_0": [
+    10,
+    10,
+    10
+   ],
+   "local_type_lengths_at_1": [
+    10,
+    10,
+    10
+   ],
+   "pairs": [
+    {
+     "type_at_0": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "type_at_1": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "len_0": 10,
+     "len_1": 10,
+     "cost_bound": 20,
+     "global_cycle_type": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ]
+    },
+    {
+     "type_at_0": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "type_at_1": [
+      4,
+      4,
+      4,
+      4
+     ],
+     "len_0": 10,
+     "len_1": 10,
+     "cost_bound": 20,
+     "global_cycle_type": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      4,
+      4,
+      4,
+      4
+     ]
+    },
+    {
+     "type_at_0": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "type_at_1": [
+      8,
+      8
+     ],
+     "len_0": 10,
+     "len_1": 10,
+     "cost_bound": 20,
+     "global_cycle_type": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      8,
+      8
+     ]
+    },
+    {
+     "type_at_0": [
+      4,
+      4,
+      4,
+      4
+     ],
+     "type_at_1": [
+      4,
+      4,
+      4,
+      4
+     ],
+     "len_0": 10,
+     "len_1": 10,
+     "cost_bound": 20,
+     "global_cycle_type": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+     ]
+    },
+    {
+     "type_at_0": [
+      4,
+      4,
+      4,
+      4
+     ],
+     "type_at_1": [
+      8,
+      8
+     ],
+     "len_0": 10,
+     "len_1": 10,
+     "cost_bound": 20,
+     "global_cycle_type": [
+      4,
+      4,
+      4,
+      4,
+      8,
+      8
+     ]
+    },
+    {
+     "type_at_0": [
+      8,
+      8
+     ],
+     "type_at_1": [
+      8,
+      8
+     ],
+     "len_0": 10,
+     "len_1": 10,
+     "cost_bound": 20,
+     "global_cycle_type": [
+      8,
+      8,
+      8,
+      8
+     ]
+    }
+   ],
+   "num_pairs": 6,
+   "num_distinct_global_types": 6,
+   "expected_multisets_C(3+2-1,2)": 6,
+   "pass": true,
+   "spectra_disjoint": true
+  },
+  "RA23_base_d_subsets": [
+   {
+    "d": 2,
+    "k": 8,
+    "num_subsets": 256,
+    "distinct_sums": 256,
+    "injective": true
+   },
+   {
+    "d": 3,
+    "k": 5,
+    "num_subsets": 32,
+    "distinct_sums": 32,
+    "injective": true
+   }
+  ]
+ },
+ "RA15_threshold_correction_table": {
+  "k": 1000,
+  "rows": [
+   {
+    "label": "t=2 (bounded)",
+    "asymptotic_class": "subexponential",
+    "points": [
+     {
+      "R": 1000,
+      "t": 2,
+      "rate_logM_over_R": 0.00690875
+     },
+     {
+      "R": 1000000,
+      "t": 2,
+      "rate_logM_over_R": 1.382e-05
+     },
+     {
+      "R": 1000000000,
+      "t": 2,
+      "rate_logM_over_R": 2e-08
+     }
+    ]
+   },
+   {
+    "label": "t=sqrt(R)",
+    "asymptotic_class": "subexponential",
+    "points": [
+     {
+      "R": 1000,
+      "t": 31,
+      "rate_logM_over_R": 0.13303477
+     },
+     {
+      "R": 1000000,
+      "t": 1000,
+      "rate_logM_over_R": 0.00789697
+     },
+     {
+      "R": 1000000000,
+      "t": 31622,
+      "rate_logM_over_R": 0.00035926
+     }
+    ]
+   },
+   {
+    "label": "t=R/log R",
+    "asymptotic_class": "subexponential",
+    "points": [
+     {
+      "R": 1000,
+      "t": 144,
+      "rate_logM_over_R": 0.42755734
+     },
+     {
+      "R": 1000000,
+      "t": 72382,
+      "rate_logM_over_R": 0.26499188
+     },
+     {
+      "R": 1000000000,
+      "t": 48254942,
+      "rate_logM_over_R": 0.19567404
+     }
+    ]
+   },
+   {
+    "label": "t=0.01 R",
+    "asymptotic_class": "exponential(const rate)",
+    "points": [
+     {
+      "R": 1000,
+      "t": 10,
+      "rate_logM_over_R": 0.04941283
+     },
+     {
+      "R": 1000000,
+      "t": 10000,
+      "rate_logM_over_R": 0.0560914
+     },
+     {
+      "R": 1000000000,
+      "t": 10000000,
+      "rate_logM_over_R": 0.05610152
+     }
+    ]
+   },
+   {
+    "label": "t=0.05 R",
+    "asymptotic_class": "exponential(const rate)",
+    "points": [
+     {
+      "R": 1000,
+      "t": 50,
+      "rate_logM_over_R": 0.19511954
+     },
+     {
+      "R": 1000000,
+      "t": 50000,
+      "rate_logM_over_R": 0.20100694
+     },
+     {
+      "R": 1000000000,
+      "t": 50000000,
+      "rate_logM_over_R": 0.20101627
+     }
+    ]
+   },
+   {
+    "label": "t=0.1 R",
+    "asymptotic_class": "exponential(const rate)",
+    "points": [
+     {
+      "R": 1000,
+      "t": 100,
+      "rate_logM_over_R": 0.3295271
+     },
+     {
+      "R": 1000000,
+      "t": 100000,
+      "rate_logM_over_R": 0.33509068
+     },
+     {
+      "R": 1000000000,
+      "t": 100000000,
+      "rate_logM_over_R": 0.33509969
+     }
+    ]
+   }
+  ],
+  "note": "Exact Stirling/lgamma evaluation: t=R^alpha (alpha<1) and t=R/log R give log C(t+k-1,k)=o(R); exponential rate requires t=Omega(R) with constant depending on the target rate."
+ },
+ "RA26_spectrum_cap_audit": {
+  "rows": [
+   {
+    "family": "grigorchuk",
+    "level": 2,
+    "degree_r_exponent": 2,
+    "observed_max_disjoint_spectrum_family": 2,
+    "violates_RA26_cap": false
+   },
+   {
+    "family": "grigorchuk",
+    "level": 3,
+    "degree_r_exponent": 3,
+    "observed_max_disjoint_spectrum_family": 3,
+    "violates_RA26_cap": false
+   },
+   {
+    "family": "grigorchuk",
+    "level": 4,
+    "degree_r_exponent": 4,
+    "observed_max_disjoint_spectrum_family": 3,
+    "violates_RA26_cap": false
+   },
+   {
+    "family": "basilica",
+    "level": 2,
+    "degree_r_exponent": 2,
+    "observed_max_disjoint_spectrum_family": 2,
+    "violates_RA26_cap": false
+   },
+   {
+    "family": "basilica",
+    "level": 3,
+    "degree_r_exponent": 3,
+    "observed_max_disjoint_spectrum_family": 3,
+    "violates_RA26_cap": false
+   },
+   {
+    "family": "basilica",
+    "level": 4,
+    "degree_r_exponent": 4,
+    "observed_max_disjoint_spectrum_family": 4,
+    "violates_RA26_cap": false
+   },
+   {
+    "family": "bellaterra",
+    "level": 2,
+    "degree_r_exponent": 2,
+    "observed_max_disjoint_spectrum_family": 2,
+    "violates_RA26_cap": false
+   },
+   {
+    "family": "bellaterra",
+    "level": 3,
+    "degree_r_exponent": 3,
+    "observed_max_disjoint_spectrum_family": 3,
+    "violates_RA26_cap": false
+   },
+   {
+    "family": "bellaterra",
+    "level": 4,
+    "degree_r_exponent": 4,
+    "observed_max_disjoint_spectrum_family": 4,
+    "violates_RA26_cap": false
+   },
+   {
+    "family": "bellaterra",
+    "level": 5,
+    "degree_r_exponent": 5,
+    "observed_max_disjoint_spectrum_family": 5,
+    "violates_RA26_cap": false
+   },
+   {
+    "family": "bellaterra",
+    "level": 6,
+    "degree_r_exponent": 6,
+    "observed_max_disjoint_spectrum_family": 6,
+    "violates_RA26_cap": false
+   },
+   {
+    "family": "gs3",
+    "level": 2,
+    "degree_r_exponent": 2,
+    "observed_max_disjoint_spectrum_family": 1,
+    "violates_RA26_cap": false
+   },
+   {
+    "family": "gs3",
+    "level": 3,
+    "degree_r_exponent": 3,
+    "observed_max_disjoint_spectrum_family": 2,
+    "violates_RA26_cap": false
+   }
+  ],
+  "any_violation": false
+ },
+ "RA27_audit": {
+  "pure_root_layer_witness_rows": [
+   {
+    "family": "grigorchuk",
+    "level": 2,
+    "depth": 1,
+    "witness_vertices": 2,
+    "num_vertices": 2,
+    "min_len": 1
+   },
+   {
+    "family": "grigorchuk",
+    "level": 3,
+    "depth": 1,
+    "witness_vertices": 2,
+    "num_vertices": 2,
+    "min_len": 1
+   },
+   {
+    "family": "grigorchuk",
+    "level": 3,
+    "depth": 2,
+    "witness_vertices": 4,
+    "num_vertices": 4,
+    "min_len": 1
+   },
+   {
+    "family": "grigorchuk",
+    "level": 4,
+    "depth": 1,
+    "witness_vertices": 0,
+    "num_vertices": 2,
+    "min_len": null
+   },
+   {
+    "family": "grigorchuk",
+    "level": 4,
+    "depth": 2,
+    "witness_vertices": 0,
+    "num_vertices": 4,
+    "min_len": null
+   },
+   {
+    "family": "grigorchuk",
+    "level": 4,
+    "depth": 3,
+    "witness_vertices": 0,
+    "num_vertices": 8,
+    "min_len": null
+   },
+   {
+    "family": "basilica",
+    "level": 2,
+    "depth": 1,
+    "witness_vertices": 2,
+    "num_vertices": 2,
+    "min_len": 1
+   },
+   {
+    "family": "basilica",
+    "level": 3,
+    "depth": 1,
+    "witness_vertices": 2,
+    "num_vertices": 2,
+    "min_len": 1
+   },
+   {
+    "family": "basilica",
+    "level": 3,
+    "depth": 2,
+    "witness_vertices": 0,
+    "num_vertices": 4,
+    "min_len": null
+   },
+   {
+    "family": "basilica",
+    "level": 4,
+    "depth": 1,
+    "witness_vertices": 0,
+    "num_vertices": 2,
+    "min_len": null
+   },
+   {
+    "family": "basilica",
+    "level": 4,
+    "depth": 2,
+    "witness_vertices": 0,
+    "num_vertices": 4,
+    "min_len": null
+   },
+   {
+    "family": "basilica",
+    "level": 4,
+    "depth": 3,
+    "witness_vertices": 0,
+    "num_vertices": 8,
+    "min_len": null
+   },
+   {
+    "family": "bellaterra",
+    "level": 2,
+    "depth": 1,
+    "witness_vertices": 2,
+    "num_vertices": 2,
+    "min_len": 1
+   },
+   {
+    "family": "bellaterra",
+    "level": 3,
+    "depth": 1,
+    "witness_vertices": 0,
+    "num_vertices": 2,
+    "min_len": null
+   },
+   {
+    "family": "bellaterra",
+    "level": 3,
+    "depth": 2,
+    "witness_vertices": 0,
+    "num_vertices": 4,
+    "min_len": null
+   },
+   {
+    "family": "bellaterra",
+    "level": 4,
+    "depth": 1,
+    "witness_vertices": 0,
+    "num_vertices": 2,
+    "min_len": null
+   },
+   {
+    "family": "bellaterra",
+    "level": 4,
+    "depth": 2,
+    "witness_vertices": 0,
+    "num_vertices": 4,
+    "min_len": null
+   },
+   {
+    "family": "bellaterra",
+    "level": 4,
+    "depth": 3,
+    "witness_vertices": 0,
+    "num_vertices": 8,
+    "min_len": null
+   },
+   {
+    "family": "bellaterra",
+    "level": 5,
+    "depth": 1,
+    "witness_vertices": 0,
+    "num_vertices": 2,
+    "min_len": null
+   },
+   {
+    "family": "bellaterra",
+    "level": 5,
+    "depth": 2,
+    "witness_vertices": 0,
+    "num_vertices": 4,
+    "min_len": null
+   },
+   {
+    "family": "bellaterra",
+    "level": 5,
+    "depth": 3,
+    "witness_vertices": 0,
+    "num_vertices": 8,
+    "min_len": null
+   },
+   {
+    "family": "bellaterra",
+    "level": 5,
+    "depth": 4,
+    "witness_vertices": 0,
+    "num_vertices": 16,
+    "min_len": null
+   },
+   {
+    "family": "bellaterra",
+    "level": 6,
+    "depth": 1,
+    "witness_vertices": 0,
+    "num_vertices": 2,
+    "min_len": null
+   },
+   {
+    "family": "bellaterra",
+    "level": 6,
+    "depth": 2,
+    "witness_vertices": 0,
+    "num_vertices": 4,
+    "min_len": null
+   },
+   {
+    "family": "bellaterra",
+    "level": 6,
+    "depth": 3,
+    "witness_vertices": 0,
+    "num_vertices": 8,
+    "min_len": null
+   },
+   {
+    "family": "bellaterra",
+    "level": 6,
+    "depth": 4,
+    "witness_vertices": 0,
+    "num_vertices": 16,
+    "min_len": null
+   },
+   {
+    "family": "bellaterra",
+    "level": 6,
+    "depth": 5,
+    "witness_vertices": 0,
+    "num_vertices": 32,
+    "min_len": null
+   },
+   {
+    "family": "gs3",
+    "level": 2,
+    "depth": 1,
+    "witness_vertices": 0,
+    "num_vertices": 3,
+    "min_len": null
+   },
+   {
+    "family": "gs3",
+    "level": 3,
+    "depth": 1,
+    "witness_vertices": 0,
+    "num_vertices": 3,
+    "min_len": null
+   },
+   {
+    "family": "gs3",
+    "level": 3,
+    "depth": 2,
+    "witness_vertices": 0,
+    "num_vertices": 9,
+    "min_len": null
+   }
+  ],
+  "local_root_action_rows_depth_le2": [
+   {
+    "family": "grigorchuk",
+    "level": 2,
+    "vertex": "0",
+    "depth": 1,
+    "num_supported_nonid": 1,
+    "nontrivial_local_root_perms": {
+     "10": 1
+    }
+   },
+   {
+    "family": "grigorchuk",
+    "level": 2,
+    "vertex": "1",
+    "depth": 1,
+    "num_supported_nonid": 1,
+    "nontrivial_local_root_perms": {
+     "10": 3
+    }
+   },
+   {
+    "family": "grigorchuk",
+    "level": 3,
+    "vertex": "0",
+    "depth": 1,
+    "num_supported_nonid": 7,
+    "nontrivial_local_root_perms": {
+     "10": 1
+    }
+   },
+   {
+    "family": "grigorchuk",
+    "level": 3,
+    "vertex": "1",
+    "depth": 1,
+    "num_supported_nonid": 7,
+    "nontrivial_local_root_perms": {
+     "10": 3
+    }
+   },
+   {
+    "family": "grigorchuk",
+    "level": 3,
+    "vertex": "00",
+    "depth": 2,
+    "num_supported_nonid": 1,
+    "nontrivial_local_root_perms": {
+     "10": 3
+    }
+   },
+   {
+    "family": "grigorchuk",
+    "level": 3,
+    "vertex": "01",
+    "depth": 2,
+    "num_supported_nonid": 1,
+    "nontrivial_local_root_perms": {
+     "10": 5
+    }
+   },
+   {
+    "family": "grigorchuk",
+    "level": 3,
+    "vertex": "10",
+    "depth": 2,
+    "num_supported_nonid": 1,
+    "nontrivial_local_root_perms": {
+     "10": 1
+    }
+   },
+   {
+    "family": "grigorchuk",
+    "level": 3,
+    "vertex": "11",
+    "depth": 2,
+    "num_supported_nonid": 1,
+    "nontrivial_local_root_perms": {
+     "10": 7
+    }
+   },
+   {
+    "family": "grigorchuk",
+    "level": 4,
+    "vertex": "0",
+    "depth": 1,
+    "num_supported_nonid": 15,
+    "nontrivial_local_root_perms": {}
+   },
+   {
+    "family": "grigorchuk",
+    "level": 4,
+    "vertex": "1",
+    "depth": 1,
+    "num_supported_nonid": 15,
+    "nontrivial_local_root_perms": {}
+   },
+   {
+    "family": "grigorchuk",
+    "level": 4,
+    "vertex": "00",
+    "depth": 2,
+    "num_supported_nonid": 1,
+    "nontrivial_local_root_perms": {}
+   },
+   {
+    "family": "grigorchuk",
+    "level": 4,
+    "vertex": "01",
+    "depth": 2,
+    "num_supported_nonid": 1,
+    "nontrivial_local_root_perms": {}
+   },
+   {
+    "family": "grigorchuk",
+    "level": 4,
+    "vertex": "10",
+    "depth": 2,
+    "num_supported_nonid": 1,
+    "nontrivial_local_root_perms": {}
+   },
+   {
+    "family": "grigorchuk",
+    "level": 4,
+    "vertex": "11",
+    "depth": 2,
+    "num_supported_nonid": 1,
+    "nontrivial_local_root_perms": {}
+   },
+   {
+    "family": "basilica",
+    "level": 2,
+    "vertex": "0",
+    "depth": 1,
+    "num_supported_nonid": 1,
+    "nontrivial_local_root_perms": {
+     "10": 3
+    }
+   },
+   {
+    "family": "basilica",
+    "level": 2,
+    "vertex": "1",
+    "depth": 1,
+    "num_supported_nonid": 1,
+    "nontrivial_local_root_perms": {
+     "10": 1
+    }
+   },
+   {
+    "family": "basilica",
+    "level": 3,
+    "vertex": "0",
+    "depth": 1,
+    "num_supported_nonid": 3,
+    "nontrivial_local_root_perms": {
+     "10": 3
+    }
+   },
+   {
+    "family": "basilica",
+    "level": 3,
+    "vertex": "1",
+    "depth": 1,
+    "num_supported_nonid": 3,
+    "nontrivial_local_root_perms": {
+     "10": 1
+    }
+   },
+   {
+    "family": "basilica",
+    "level": 3,
+    "vertex": "00",
+    "depth": 2,
+    "num_supported_nonid": 0,
+    "nontrivial_local_root_perms": {}
+   },
+   {
+    "family": "basilica",
+    "level": 3,
+    "vertex": "01",
+    "depth": 2,
+    "num_supported_nonid": 0,
+    "nontrivial_local_root_perms": {}
+   },
+   {
+    "family": "basilica",
+    "level": 3,
+    "vertex": "10",
+    "depth": 2,
+    "num_supported_nonid": 0,
+    "nontrivial_local_root_perms": {}
+   },
+   {
+    "family": "basilica",
+    "level": 3,
+    "vertex": "11",
+    "depth": 2,
+    "num_supported_nonid": 0,
+    "nontrivial_local_root_perms": {}
+   },
+   {
+    "family": "basilica",
+    "level": 4,
+    "vertex": "0",
+    "depth": 1,
+    "num_supported_nonid": 31,
+    "nontrivial_local_root_perms": {
+     "10": 3
+    }
+   },
+   {
+    "family": "basilica",
+    "level": 4,
+    "vertex": "1",
+    "depth": 1,
+    "num_supported_nonid": 31,
+    "nontrivial_local_root_perms": {
+     "10": 1
+    }
+   },
+   {
+    "family": "basilica",
+    "level": 4,
+    "vertex": "00",
+    "depth": 2,
+    "num_supported_nonid": 1,
+    "nontrivial_local_root_perms": {}
+   },
+   {
+    "family": "basilica",
+    "level": 4,
+    "vertex": "01",
+    "depth": 2,
+    "num_supported_nonid": 1,
+    "nontrivial_local_root_perms": {}
+   },
+   {
+    "family": "basilica",
+    "level": 4,
+    "vertex": "10",
+    "depth": 2,
+    "num_supported_nonid": 1,
+    "nontrivial_local_root_perms": {}
+   },
+   {
+    "family": "basilica",
+    "level": 4,
+    "vertex": "11",
+    "depth": 2,
+    "num_supported_nonid": 1,
+    "nontrivial_local_root_perms": {}
+   },
+   {
+    "family": "bellaterra",
+    "level": 2,
+    "vertex": "0",
+    "depth": 1,
+    "num_supported_nonid": 1,
+    "nontrivial_local_root_perms": {
+     "10": 1
+    }
+   },
+   {
+    "family": "bellaterra",
+    "level": 2,
+    "vertex": "1",
+    "depth": 1,
+    "num_supported_nonid": 1,
+    "nontrivial_local_root_perms": {
+     "10": 1
+    }
+   },
+   {
+    "family": "bellaterra",
+    "level": 3,
+    "vertex": "0",
+    "depth": 1,
+    "num_supported_nonid": 1,
+    "nontrivial_local_root_perms": {}
+   },
+   {
+    "family": "bellaterra",
+    "level": 3,
+    "vertex": "1",
+    "depth": 1,
+    "num_supported_nonid": 1,
+    "nontrivial_local_root_perms": {}
+   },
+   {
+    "family": "bellaterra",
+    "level": 3,
+    "vertex": "00",
+    "depth": 2,
+    "num_supported_nonid": 0,
+    "nontrivial_local_root_perms": {}
+   },
+   {
+    "family": "bellaterra",
+    "level": 3,
+    "vertex": "01",
+    "depth": 2,
+    "num_supported_nonid": 0,
+    "nontrivial_local_root_perms": {}
+   },
+   {
+    "family": "bellaterra",
+    "level": 3,
+    "vertex": "10",
+    "depth": 2,
+    "num_supported_nonid": 0,
+    "nontrivial_local_root_perms": {}
+   },
+   {
+    "family": "bellaterra",
+    "level": 3,
+    "vertex": "11",
+    "depth": 2,
+    "num_supported_nonid": 0,
+    "nontrivial_local_root_perms": {}
+   },
+   {
+    "family": "bellaterra",
+    "level": 4,
+    "vertex": "0",
+    "depth": 1,
+    "num_supported_nonid": 3,
+    "nontrivial_local_root_perms": {}
+   },
+   {
+    "family": "bellaterra",
+    "level": 4,
+    "vertex": "1",
+    "depth": 1,
+    "num_supported_nonid": 3,
+    "nontrivial_local_root_perms": {}
+   },
+   {
+    "family": "bellaterra",
+    "level": 4,
+    "vertex": "00",
+    "depth": 2,
+    "num_supported_nonid": 0,
+    "nontrivial_local_root_perms": {}
+   },
+   {
+    "family": "bellaterra",
+    "level": 4,
+    "vertex": "01",
+    "depth": 2,
+    "num_supported_nonid": 0,
+    "nontrivial_local_root_perms": {}
+   },
+   {
+    "family": "bellaterra",
+    "level": 4,
+    "vertex": "10",
+    "depth": 2,
+    "num_supported_nonid": 0,
+    "nontrivial_local_root_perms": {}
+   },
+   {
+    "family": "bellaterra",
+    "level": 4,
+    "vertex": "11",
+    "depth": 2,
+    "num_supported_nonid": 0,
+    "nontrivial_local_root_perms": {}
+   },
+   {
+    "family": "bellaterra",
+    "level": 5,
+    "vertex": "0",
+    "depth": 1,
+    "num_supported_nonid": 7,
+    "nontrivial_local_root_perms": {}
+   },
+   {
+    "family": "bellaterra",
+    "level": 5,
+    "vertex": "1",
+    "depth": 1,
+    "num_supported_nonid": 7,
+    "nontrivial_local_root_perms": {}
+   },
+   {
+    "family": "bellaterra",
+    "level": 5,
+    "vertex": "00",
+    "depth": 2,
+    "num_supported_nonid": 0,
+    "nontrivial_local_root_perms": {}
+   },
+   {
+    "family": "bellaterra",
+    "level": 5,
+    "vertex": "01",
+    "depth": 2,
+    "num_supported_nonid": 0,
+    "nontrivial_local_root_perms": {}
+   },
+   {
+    "family": "bellaterra",
+    "level": 5,
+    "vertex": "10",
+    "depth": 2,
+    "num_supported_nonid": 0,
+    "nontrivial_local_root_perms": {}
+   },
+   {
+    "family": "bellaterra",
+    "level": 5,
+    "vertex": "11",
+    "depth": 2,
+    "num_supported_nonid": 0,
+    "nontrivial_local_root_perms": {}
+   },
+   {
+    "family": "bellaterra",
+    "level": 6,
+    "vertex": "0",
+    "depth": 1,
+    "num_supported_nonid": 7,
+    "nontrivial_local_root_perms": {}
+   },
+   {
+    "family": "bellaterra",
+    "level": 6,
+    "vertex": "1",
+    "depth": 1,
+    "num_supported_nonid": 7,
+    "nontrivial_local_root_perms": {}
+   },
+   {
+    "family": "bellaterra",
+    "level": 6,
+    "vertex": "00",
+    "depth": 2,
+    "num_supported_nonid": 0,
+    "nontrivial_local_root_perms": {}
+   },
+   {
+    "family": "bellaterra",
+    "level": 6,
+    "vertex": "01",
+    "depth": 2,
+    "num_supported_nonid": 0,
+    "nontrivial_local_root_perms": {}
+   },
+   {
+    "family": "bellaterra",
+    "level": 6,
+    "vertex": "10",
+    "depth": 2,
+    "num_supported_nonid": 0,
+    "nontrivial_local_root_perms": {}
+   },
+   {
+    "family": "bellaterra",
+    "level": 6,
+    "vertex": "11",
+    "depth": 2,
+    "num_supported_nonid": 0,
+    "nontrivial_local_root_perms": {}
+   },
+   {
+    "family": "gs3",
+    "level": 2,
+    "vertex": "0",
+    "depth": 1,
+    "num_supported_nonid": 0,
+    "nontrivial_local_root_perms": {}
+   },
+   {
+    "family": "gs3",
+    "level": 2,
+    "vertex": "1",
+    "depth": 1,
+    "num_supported_nonid": 0,
+    "nontrivial_local_root_perms": {}
+   },
+   {
+    "family": "gs3",
+    "level": 2,
+    "vertex": "2",
+    "depth": 1,
+    "num_supported_nonid": 0,
+    "nontrivial_local_root_perms": {}
+   },
+   {
+    "family": "gs3",
+    "level": 3,
+    "vertex": "0",
+    "depth": 1,
+    "num_supported_nonid": 2,
+    "nontrivial_local_root_perms": {}
+   },
+   {
+    "family": "gs3",
+    "level": 3,
+    "vertex": "1",
+    "depth": 1,
+    "num_supported_nonid": 2,
+    "nontrivial_local_root_perms": {}
+   },
+   {
+    "family": "gs3",
+    "level": 3,
+    "vertex": "2",
+    "depth": 1,
+    "num_supported_nonid": 2,
+    "nontrivial_local_root_perms": {}
+   },
+   {
+    "family": "gs3",
+    "level": 3,
+    "vertex": "00",
+    "depth": 2,
+    "num_supported_nonid": 0,
+    "nontrivial_local_root_perms": {}
+   },
+   {
+    "family": "gs3",
+    "level": 3,
+    "vertex": "01",
+    "depth": 2,
+    "num_supported_nonid": 0,
+    "nontrivial_local_root_perms": {}
+   },
+   {
+    "family": "gs3",
+    "level": 3,
+    "vertex": "02",
+    "depth": 2,
+    "num_supported_nonid": 0,
+    "nontrivial_local_root_perms": {}
+   },
+   {
+    "family": "gs3",
+    "level": 3,
+    "vertex": "10",
+    "depth": 2,
+    "num_supported_nonid": 0,
+    "nontrivial_local_root_perms": {}
+   },
+   {
+    "family": "gs3",
+    "level": 3,
+    "vertex": "11",
+    "depth": 2,
+    "num_supported_nonid": 0,
+    "nontrivial_local_root_perms": {}
+   },
+   {
+    "family": "gs3",
+    "level": 3,
+    "vertex": "12",
+    "depth": 2,
+    "num_supported_nonid": 0,
+    "nontrivial_local_root_perms": {}
+   },
+   {
+    "family": "gs3",
+    "level": 3,
+    "vertex": "20",
+    "depth": 2,
+    "num_supported_nonid": 0,
+    "nontrivial_local_root_perms": {}
+   },
+   {
+    "family": "gs3",
+    "level": 3,
+    "vertex": "21",
+    "depth": 2,
+    "num_supported_nonid": 0,
+    "nontrivial_local_root_perms": {}
+   },
+   {
+    "family": "gs3",
+    "level": 3,
+    "vertex": "22",
+    "depth": 2,
+    "num_supported_nonid": 0,
+    "nontrivial_local_root_perms": {}
+   }
+  ]
+ }
+}

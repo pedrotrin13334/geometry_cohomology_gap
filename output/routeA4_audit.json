@@ -1,0 +1,784 @@
+{
+ "sources": [
+  "output/routeA4_pgroup_checks.json",
+  "output/pgroup_structure_audit.json"
+ ],
+ "sylow_partition_audit": {
+  "all_checks_pass": true,
+  "records": [
+   {
+    "p": 2,
+    "n": 1,
+    "degree": 2,
+    "group_order": 2,
+    "expected_order": 2,
+    "tau_enum": 2,
+    "poly_partition_count": 2,
+    "tau_equals_partitions": true,
+    "partition_lower_bound": 1,
+    "partition_upper_bound": 8,
+    "partition_within_elementary_bounds": true,
+    "regular_action_tau": 2
+   },
+   {
+    "p": 2,
+    "n": 2,
+    "degree": 4,
+    "group_order": 8,
+    "expected_order": 8,
+    "tau_enum": 4,
+    "poly_partition_count": 4,
+    "tau_equals_partitions": true,
+    "partition_lower_bound": 1,
+    "partition_upper_bound": 64,
+    "partition_within_elementary_bounds": true,
+    "regular_action_tau": 3
+   },
+   {
+    "p": 2,
+    "n": 3,
+    "degree": 8,
+    "group_order": 128,
+    "expected_order": 128,
+    "tau_enum": 10,
+    "poly_partition_count": 10,
+    "tau_equals_partitions": true,
+    "partition_lower_bound": 1,
+    "partition_upper_bound": 1024,
+    "partition_within_elementary_bounds": true,
+    "regular_action_tau": 4
+   },
+   {
+    "p": 2,
+    "n": 4,
+    "degree": 16,
+    "group_order": 32768,
+    "expected_order": 32768,
+    "tau_enum": 36,
+    "poly_partition_count": 36,
+    "tau_equals_partitions": true,
+    "partition_lower_bound": 2,
+    "partition_upper_bound": 32768,
+    "partition_within_elementary_bounds": true,
+    "regular_action_tau": 5
+   },
+   {
+    "p": 3,
+    "n": 1,
+    "degree": 3,
+    "group_order": 3,
+    "expected_order": 3,
+    "tau_enum": 2,
+    "poly_partition_count": 2,
+    "tau_equals_partitions": true,
+    "partition_lower_bound": 1,
+    "partition_upper_bound": 27,
+    "partition_within_elementary_bounds": true,
+    "regular_action_tau": 2
+   },
+   {
+    "p": 3,
+    "n": 2,
+    "degree": 9,
+    "group_order": 81,
+    "expected_order": 81,
+    "tau_enum": 5,
+    "poly_partition_count": 5,
+    "tau_equals_partitions": true,
+    "partition_lower_bound": 1,
+    "partition_upper_bound": 729,
+    "partition_within_elementary_bounds": true,
+    "regular_action_tau": 3
+   }
+  ],
+  "regular_vs_tree_ratios": [
+   {
+    "p": 2,
+    "n": 1,
+    "tau_tree": 2,
+    "tau_regular": 2,
+    "ratio": 1.0
+   },
+   {
+    "p": 2,
+    "n": 2,
+    "tau_tree": 4,
+    "tau_regular": 3,
+    "ratio": 1.3333333333333333
+   },
+   {
+    "p": 2,
+    "n": 3,
+    "tau_tree": 10,
+    "tau_regular": 4,
+    "ratio": 2.5
+   },
+   {
+    "p": 2,
+    "n": 4,
+    "tau_tree": 36,
+    "tau_regular": 5,
+    "ratio": 7.2
+   },
+   {
+    "p": 3,
+    "n": 1,
+    "tau_tree": 2,
+    "tau_regular": 2,
+    "ratio": 1.0
+   },
+   {
+    "p": 3,
+    "n": 2,
+    "tau_tree": 5,
+    "tau_regular": 3,
+    "ratio": 1.6666666666666667
+   }
+  ],
+  "note": "W_n tree action realizes all p-power partitions of p^n (tau=b_p(p^n)); its regular action realizes only orders (tau=n+1). Same group, same derived length n, different faithful actions; any L1-type bound must specify the action."
+ },
+ "named_p_automata_audit": {
+  "records": [
+   {
+    "group": "grigorchuk",
+    "level": 1,
+    "degree": 2,
+    "p": 2,
+    "order": 2,
+    "order_log_p": 1,
+    "exponent": 2,
+    "exponent_log_p": 1,
+    "derived_length": 1,
+    "class_count": 2,
+    "cycle_types_full": 2,
+    "regular_action_tau": 2,
+    "census_mode": "FULL",
+    "partition_upper": 2,
+    "checks": {
+     "dl_le_level_depth": true,
+     "exponent_log_le_depth": true,
+     "tau_ge_regular": true,
+     "tau_le_partition": true,
+     "log_tau_over_ell_sq": 0.6931471805599453,
+     "tau_over_regular": 1.0
+    }
+   },
+   {
+    "group": "grigorchuk",
+    "level": 2,
+    "degree": 4,
+    "p": 2,
+    "order": 8,
+    "order_log_p": 3,
+    "exponent": 4,
+    "exponent_log_p": 2,
+    "derived_length": 2,
+    "class_count": 5,
+    "cycle_types_full": 4,
+    "regular_action_tau": 3,
+    "census_mode": "FULL",
+    "partition_upper": 4,
+    "checks": {
+     "dl_le_level_depth": true,
+     "exponent_log_le_depth": true,
+     "tau_ge_regular": true,
+     "tau_le_partition": true,
+     "log_tau_over_ell_sq": 0.34657359027997264,
+     "tau_over_regular": 1.3333333333333333
+    }
+   },
+   {
+    "group": "grigorchuk",
+    "level": 3,
+    "degree": 8,
+    "p": 2,
+    "order": 128,
+    "order_log_p": 7,
+    "exponent": 8,
+    "exponent_log_p": 3,
+    "derived_length": 3,
+    "class_count": 20,
+    "cycle_types_full": 10,
+    "regular_action_tau": 4,
+    "census_mode": "FULL",
+    "partition_upper": 10,
+    "checks": {
+     "dl_le_level_depth": true,
+     "exponent_log_le_depth": true,
+     "tau_ge_regular": true,
+     "tau_le_partition": true,
+     "log_tau_over_ell_sq": 0.2558427881104495,
+     "tau_over_regular": 2.5
+    }
+   },
+   {
+    "group": "grigorchuk",
+    "level": 4,
+    "degree": 16,
+    "p": 2,
+    "order": 4096,
+    "order_log_p": 12,
+    "exponent": 8,
+    "exponent_log_p": 3,
+    "derived_length": 3,
+    "class_count": 61,
+    "cycle_types_full": 28,
+    "regular_action_tau": 4,
+    "census_mode": "FULL",
+    "partition_upper": 36,
+    "checks": {
+     "dl_le_level_depth": true,
+     "exponent_log_le_depth": true,
+     "tau_ge_regular": true,
+     "tau_le_partition": true,
+     "log_tau_over_ell_sq": 0.37024494557502263,
+     "tau_over_regular": 7.0
+    }
+   },
+   {
+    "group": "grigorchuk",
+    "level": 5,
+    "degree": 32,
+    "p": 2,
+    "order": 4194304,
+    "order_log_p": 22,
+    "exponent": 16,
+    "exponent_log_p": 4,
+    "derived_length": 4,
+    "class_count": null,
+    "cycle_types_full": null,
+    "regular_action_tau": 5,
+    "census_mode": "PCOLINE",
+    "partition_upper": 202,
+    "checks": {
+     "dl_le_level_depth": true,
+     "exponent_log_le_depth": true
+    }
+   },
+   {
+    "group": "gs3",
+    "level": 1,
+    "degree": 3,
+    "p": 3,
+    "order": 3,
+    "order_log_p": 1,
+    "exponent": 3,
+    "exponent_log_p": 1,
+    "derived_length": 1,
+    "class_count": 3,
+    "cycle_types_full": 2,
+    "regular_action_tau": 2,
+    "census_mode": "FULL",
+    "partition_upper": 2,
+    "checks": {
+     "dl_le_level_depth": true,
+     "exponent_log_le_depth": true,
+     "tau_ge_regular": true,
+     "tau_le_partition": true,
+     "log_tau_over_ell_sq": 0.6931471805599453,
+     "tau_over_regular": 1.0
+    }
+   },
+   {
+    "group": "gs3",
+    "level": 2,
+    "degree": 9,
+    "p": 3,
+    "order": 27,
+    "order_log_p": 3,
+    "exponent": 3,
+    "exponent_log_p": 1,
+    "derived_length": 2,
+    "class_count": 11,
+    "cycle_types_full": 3,
+    "regular_action_tau": 2,
+    "census_mode": "FULL",
+    "partition_upper": 5,
+    "checks": {
+     "dl_le_level_depth": true,
+     "exponent_log_le_depth": true,
+     "tau_ge_regular": true,
+     "tau_le_partition": true,
+     "log_tau_over_ell_sq": 0.27465307216702745,
+     "tau_over_regular": 1.5
+    }
+   },
+   {
+    "group": "gs3",
+    "level": 3,
+    "degree": 27,
+    "p": 3,
+    "order": 2187,
+    "order_log_p": 7,
+    "exponent": 9,
+    "exponent_log_p": 2,
+    "derived_length": 3,
+    "class_count": 59,
+    "cycle_types_full": 7,
+    "regular_action_tau": 3,
+    "census_mode": "FULL",
+    "partition_upper": 23,
+    "checks": {
+     "dl_le_level_depth": true,
+     "exponent_log_le_depth": true,
+     "tau_ge_regular": true,
+     "tau_le_partition": true,
+     "log_tau_over_ell_sq": 0.2162122387839237,
+     "tau_over_regular": 2.3333333333333335
+    }
+   }
+  ],
+  "all_bound_checks_pass": true,
+  "grigorchuk_full_sequence": [
+   [
+    1,
+    1,
+    1,
+    2,
+    2
+   ],
+   [
+    2,
+    2,
+    2,
+    4,
+    3
+   ],
+   [
+    3,
+    3,
+    3,
+    10,
+    4
+   ],
+   [
+    4,
+    3,
+    3,
+    28,
+    4
+   ],
+   [
+    5,
+    4,
+    4,
+    null,
+    5
+   ]
+  ],
+  "gs3_full_sequence": [
+   [
+    1,
+    1,
+    1,
+    2,
+    2
+   ],
+   [
+    2,
+    2,
+    1,
+    3,
+    2
+   ],
+   [
+    3,
+    3,
+    2,
+    7,
+    3
+   ]
+  ]
+ },
+ "regular_like_examples": {
+  "regular_heisenberg_27": {
+   "order": 27,
+   "exponent": 3,
+   "derived_length": 2,
+   "cycle_types_regular": 2,
+   "degree": 27
+  },
+  "degree8_dl2_min": {
+   "id": 4,
+   "order": 8,
+   "order_log_p": 3,
+   "exponent_log_p": 2,
+   "generator_rank": 2,
+   "cycle_types": 3
+  },
+  "degree9_dl2_min": {
+   "id": 7,
+   "order": 27,
+   "order_log_p": 3,
+   "exponent_log_p": 1,
+   "generator_rank": 2,
+   "cycle_types": 3
+  },
+  "degree16_dl3_min": {
+   "id": 341,
+   "order": 128,
+   "order_log_p": 7,
+   "exponent_log_p": 3,
+   "generator_rank": 3,
+   "cycle_types": 6
+  },
+  "note": "Single-level regular-like p-groups exist at every degree p^n (regular action of any p-group of order p^n embeds in W_n after conjugation). The obstruction is compatibility of a whole level sequence with fixed state count r and self-similarity."
+ },
+ "transitive_pgroup_audit": {
+  "summaries": [
+   {
+    "degree": 8,
+    "p": 2,
+    "catalog_total": 50,
+    "unfiltered_pgroups": 26,
+    "filtered_pgroups": 26,
+    "order_cap": 0,
+    "rank_cap": 0,
+    "records_included": 26,
+    "by_derived_length": {
+     "1": {
+      "count": 3,
+      "min_tau": 2,
+      "min_example": {
+       "id": 3,
+       "order": 8,
+       "order_log_p": 3,
+       "exponent_log_p": 1,
+       "generator_rank": 3,
+       "cycle_types": 2
+      },
+      "max_tau": 4
+     },
+     "2": {
+      "count": 22,
+      "min_tau": 3,
+      "min_example": {
+       "id": 4,
+       "order": 8,
+       "order_log_p": 3,
+       "exponent_log_p": 2,
+       "generator_rank": 2,
+       "cycle_types": 3
+      },
+      "max_tau": 8
+     },
+     "3": {
+      "count": 1,
+      "min_tau": 10,
+      "min_example": {
+       "id": 35,
+       "order": 128,
+       "order_log_p": 7,
+       "exponent_log_p": 3,
+       "generator_rank": 3,
+       "cycle_types": 10
+      },
+      "max_tau": 10
+     }
+    },
+    "violations_cycle_ge_regular": 0,
+    "violations_cycle_le_partition": 0,
+    "violations_dl_le_depth": 0
+   },
+   {
+    "degree": 9,
+    "p": 3,
+    "catalog_total": 34,
+    "unfiltered_pgroups": 5,
+    "filtered_pgroups": 5,
+    "order_cap": 0,
+    "rank_cap": 0,
+    "records_included": 5,
+    "by_derived_length": {
+     "1": {
+      "count": 2,
+      "min_tau": 2,
+      "min_example": {
+       "id": 2,
+       "order": 9,
+       "order_log_p": 2,
+       "exponent_log_p": 1,
+       "generator_rank": 2,
+       "cycle_types": 2
+      },
+      "max_tau": 3
+     },
+     "2": {
+      "count": 3,
+      "min_tau": 3,
+      "min_example": {
+       "id": 7,
+       "order": 27,
+       "order_log_p": 3,
+       "exponent_log_p": 1,
+       "generator_rank": 2,
+       "cycle_types": 3
+      },
+      "max_tau": 5
+     }
+    },
+    "violations_cycle_ge_regular": 0,
+    "violations_cycle_le_partition": 0,
+    "violations_dl_le_depth": 0
+   },
+   {
+    "degree": 16,
+    "p": 2,
+    "catalog_total": 1954,
+    "unfiltered_pgroups": 1427,
+    "filtered_pgroups": 1001,
+    "order_cap": 4096,
+    "rank_cap": 3,
+    "records_included": 1001,
+    "by_derived_length": {
+     "1": {
+      "count": 4,
+      "min_tau": 3,
+      "min_example": {
+       "id": 2,
+       "order": 16,
+       "order_log_p": 4,
+       "exponent_log_p": 2,
+       "generator_rank": 3,
+       "cycle_types": 3
+      },
+      "max_tau": 5
+     },
+     "2": {
+      "count": 444,
+      "min_tau": 3,
+      "min_example": {
+       "id": 7,
+       "order": 16,
+       "order_log_p": 4,
+       "exponent_log_p": 2,
+       "generator_rank": 3,
+       "cycle_types": 3
+      },
+      "max_tau": 21
+     },
+     "3": {
+      "count": 553,
+      "min_tau": 6,
+      "min_example": {
+       "id": 341,
+       "order": 128,
+       "order_log_p": 7,
+       "exponent_log_p": 3,
+       "generator_rank": 3,
+       "cycle_types": 6
+      },
+      "max_tau": 29
+     }
+    },
+    "violations_cycle_ge_regular": 0,
+    "violations_cycle_le_partition": 0,
+    "violations_dl_le_depth": 0
+   }
+  ],
+  "total_violations_cycle_ge_regular": 0,
+  "total_violations_cycle_le_partition": 0,
+  "total_violations_dl_le_depth": 0,
+  "minimum_tau_by_degree_dl": {
+   "8": {
+    "1": 2,
+    "2": 3,
+    "3": 10
+   },
+   "9": {
+    "1": 2,
+    "2": 3
+   },
+   "16": {
+    "1": 3,
+    "2": 3,
+    "3": 6
+   }
+  }
+ },
+ "small_pgroup_census_audit": {
+  "records": [
+   {
+    "p": 2,
+    "order": 2,
+    "order_log_p": 1,
+    "num_groups": 1,
+    "max_derived_length": 1,
+    "min_exponent_log_at_maxdl": 1,
+    "example_smallgroup_id": 1,
+    "order_bound_violations": 0
+   },
+   {
+    "p": 2,
+    "order": 4,
+    "order_log_p": 2,
+    "num_groups": 2,
+    "max_derived_length": 1,
+    "min_exponent_log_at_maxdl": 1,
+    "example_smallgroup_id": 2,
+    "order_bound_violations": 0
+   },
+   {
+    "p": 2,
+    "order": 8,
+    "order_log_p": 3,
+    "num_groups": 5,
+    "max_derived_length": 2,
+    "min_exponent_log_at_maxdl": 2,
+    "example_smallgroup_id": 3,
+    "order_bound_violations": 0
+   },
+   {
+    "p": 2,
+    "order": 16,
+    "order_log_p": 4,
+    "num_groups": 14,
+    "max_derived_length": 2,
+    "min_exponent_log_at_maxdl": 2,
+    "example_smallgroup_id": 3,
+    "order_bound_violations": 0
+   },
+   {
+    "p": 2,
+    "order": 32,
+    "order_log_p": 5,
+    "num_groups": 51,
+    "max_derived_length": 2,
+    "min_exponent_log_at_maxdl": 2,
+    "example_smallgroup_id": 2,
+    "order_bound_violations": 0
+   },
+   {
+    "p": 2,
+    "order": 64,
+    "order_log_p": 6,
+    "num_groups": 267,
+    "max_derived_length": 2,
+    "min_exponent_log_at_maxdl": 2,
+    "example_smallgroup_id": 23,
+    "order_bound_violations": 0
+   },
+   {
+    "p": 2,
+    "order": 128,
+    "order_log_p": 7,
+    "num_groups": 2328,
+    "max_derived_length": 3,
+    "min_exponent_log_at_maxdl": 3,
+    "example_smallgroup_id": 134,
+    "order_bound_violations": 0
+   },
+   {
+    "p": 3,
+    "order": 3,
+    "order_log_p": 1,
+    "num_groups": 1,
+    "max_derived_length": 1,
+    "min_exponent_log_at_maxdl": 1,
+    "example_smallgroup_id": 1,
+    "order_bound_violations": 0
+   },
+   {
+    "p": 3,
+    "order": 9,
+    "order_log_p": 2,
+    "num_groups": 2,
+    "max_derived_length": 1,
+    "min_exponent_log_at_maxdl": 1,
+    "example_smallgroup_id": 2,
+    "order_bound_violations": 0
+   },
+   {
+    "p": 3,
+    "order": 27,
+    "order_log_p": 3,
+    "num_groups": 5,
+    "max_derived_length": 2,
+    "min_exponent_log_at_maxdl": 1,
+    "example_smallgroup_id": 3,
+    "order_bound_violations": 0
+   },
+   {
+    "p": 3,
+    "order": 81,
+    "order_log_p": 4,
+    "num_groups": 15,
+    "max_derived_length": 2,
+    "min_exponent_log_at_maxdl": 1,
+    "example_smallgroup_id": 12,
+    "order_bound_violations": 0
+   },
+   {
+    "p": 3,
+    "order": 243,
+    "order_log_p": 5,
+    "num_groups": 67,
+    "max_derived_length": 2,
+    "min_exponent_log_at_maxdl": 1,
+    "example_smallgroup_id": 37,
+    "order_bound_violations": 0
+   },
+   {
+    "p": 3,
+    "order": 729,
+    "order_log_p": 6,
+    "num_groups": 504,
+    "max_derived_length": 2,
+    "min_exponent_log_at_maxdl": 1,
+    "example_smallgroup_id": 122,
+    "order_bound_violations": 0
+   }
+  ],
+  "total_order_bound_violations": 0,
+  "warnings": [
+   "p=3 order 27 already attains derived length 2 with exponent 3 (a=1<d=2); no universal exponent >= p^d bound for p-groups of unbounded rank.",
+   "For p=2 the smallest derived-length-3 examples appear at order 2^7 with exponent 2^3; small-group data do not give an asymptotic exponent/derived-length law."
+  ]
+ },
+ "atlas_pgroup_audit": {
+  "num_atlas_pgroups": 129,
+  "field_audit": "pgroup_structure_audit.json field 'd_gap' is the Frattini generator rank dim(P/Phi(P)); field 'exponent' is v_p(|P|), the p-adic order valuation, not the group exponent. Derived length and actual group exponent were not recomputed for the 129 atlas records here.",
+  "order_val_matches_order_log_count": 129,
+  "order_val_mismatches": 0,
+  "order_bound_generator_rank_violations": [],
+  "order_bound_generator_rank_ok": true,
+  "by_generator_rank_order_log": {
+   "1": {
+    "count": 15,
+    "min_order_log_p": 1,
+    "max_order_log_p": 3
+   },
+   "2": {
+    "count": 79,
+    "min_order_log_p": 2,
+    "max_order_log_p": 15
+   },
+   "3": {
+    "count": 35,
+    "min_order_log_p": 3,
+    "max_order_log_p": 8
+   }
+  },
+  "p_counts": {
+   "2": 107,
+   "3": 22
+  },
+  "note": "All 129 atlas level-3 p-group quotients have order at least p^(generator rank); their orders range up to p^15 (2-groups) and p^9 (3-groups). Actual group exponents are not stored in this JSON; the named-family and small-group tables above supply exact exponent data."
+ },
+ "adversarial_audit": {
+  "L1_universal_pgroup_failure": {
+   "family": "W_n in regular action, n >= 1",
+   "derived_length": "n",
+   "cycle_types": "n+1",
+   "proof": "exp(W_n)=p^n (verified n<=4, standard induction) so the regular action has exactly #element orders = n+1 cycle types, while dl(W_n)=n. Any bound tau >= exp(c dl^2) with c>0 fails for large n. Generator rank(W_n)=n (verified n<=4, standard), so this family has unbounded rank and does not refute a fixed-r automaton version."
+  },
+  "single_level_regular_like_exists": "Regular D8/order-8 (degree 8, dl 2, tau 3), order-27 exponent-3 transitive (degree 9, dl 2, tau 3), and regular Heisenberg (degree 27, dl 2, tau 2) show low-type p-groups occur at individual levels; they are subgroups of the appropriate Sylow W_n after conjugation. Compatibility and fixed rank r are essential.",
+  "bounded_exponent": "RA6/L29 excludes a compatible sequence of fixed-rank, bounded-exponent level quotients. The remaining p-group case must have fixed p, fixed r, unbounded exponent, and subexponential type/ball counts on Cover radii.",
+  "domain_constraints_used": [
+   "fixed state count r bounds d(P_n) <= r",
+   "fixed prime support {p} (single-prime p-group case)",
+   "level actions are faithful on p^n points (binary/ternary tree p-ary case), so dl(P_n) <= n",
+   "compatibility across n is not used by single-level bounds and remains the open bridge"
+  ]
+ }
+}

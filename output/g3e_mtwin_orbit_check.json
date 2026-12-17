@@ -1,0 +1,217 @@
+{
+ "A_level2_mtwin_compression": {
+  "alphabet": 4,
+  "P": "C2",
+  "state_roots": "id, tau, tau",
+  "n_tables": 625,
+  "n_level2_twin": 625,
+  "n_matched_orders": 625,
+  "all_orders_match": true,
+  "n_raw_twin": 81,
+  "n_level2_twin_not_raw_twin": 544,
+  "order_histogram_full_G2": {
+   "2": 257,
+   "8": 272,
+   "4": 96
+  },
+  "mismatch_examples": [],
+  "nonraw_level2_twin_example": {
+   "trans": [
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     2
+    ]
+   ],
+   "full_order": 8,
+   "deleted_order": 8,
+   "raw_twin": false,
+   "level2_twin": true,
+   "note": "Rows 1 and 2 have same root tau; columns at 0 vs 2 (and 1 vs 3) have equal root classes but use different raw state names 1 vs 2."
+  }
+ },
+ "B_orbit_count_bound": {
+  "transitive_action_counts": [
+   {
+    "group": "S3",
+    "generator_number_g": 2,
+    "degree_s": 2,
+    "n_homomorphisms": 2,
+    "tau_s_types": 1,
+    "bound_s_fact_pow_g": 4,
+    "bound_holds": true,
+    "column_capacity_g_plus_1_pow_g": 9,
+    "Lambda_s_g": 324
+   },
+   {
+    "group": "S3",
+    "generator_number_g": 2,
+    "degree_s": 3,
+    "n_homomorphisms": 10,
+    "tau_s_types": 1,
+    "bound_s_fact_pow_g": 36,
+    "bound_holds": true,
+    "column_capacity_g_plus_1_pow_g": 9,
+    "Lambda_s_g": 26244
+   },
+   {
+    "group": "V4",
+    "generator_number_g": 2,
+    "degree_s": 2,
+    "n_homomorphisms": 4,
+    "tau_s_types": 3,
+    "bound_s_fact_pow_g": 4,
+    "bound_holds": true,
+    "column_capacity_g_plus_1_pow_g": 9,
+    "Lambda_s_g": 324
+   },
+   {
+    "group": "V4",
+    "generator_number_g": 2,
+    "degree_s": 3,
+    "n_homomorphisms": 10,
+    "tau_s_types": 0,
+    "bound_s_fact_pow_g": 36,
+    "bound_holds": true,
+    "column_capacity_g_plus_1_pow_g": 9,
+    "Lambda_s_g": 26244
+   },
+   {
+    "group": "C2^3",
+    "generator_number_g": 3,
+    "degree_s": 2,
+    "n_homomorphisms": 8,
+    "tau_s_types": 7,
+    "bound_s_fact_pow_g": 8,
+    "bound_holds": true,
+    "column_capacity_g_plus_1_pow_g": 64,
+    "Lambda_s_g": 32768
+   },
+   {
+    "group": "C2^3",
+    "generator_number_g": 3,
+    "degree_s": 3,
+    "n_homomorphisms": 22,
+    "tau_s_types": 0,
+    "bound_s_fact_pow_g": 216,
+    "bound_holds": true,
+    "column_capacity_g_plus_1_pow_g": 64,
+    "Lambda_s_g": 56623104
+   }
+  ],
+  "C2_d_degree2_family": [
+   {
+    "d": 1,
+    "g": 1,
+    "tau_2_expected_2^d_minus_1": 1,
+    "bound_2_fact_pow_d": 2,
+    "bound_holds": true
+   },
+   {
+    "d": 2,
+    "g": 2,
+    "tau_2_expected_2^d_minus_1": 3,
+    "bound_2_fact_pow_d": 4,
+    "bound_holds": true
+   },
+   {
+    "d": 3,
+    "g": 3,
+    "tau_2_expected_2^d_minus_1": 7,
+    "bound_2_fact_pow_d": 8,
+    "bound_holds": true
+   },
+   {
+    "d": 4,
+    "g": 4,
+    "tau_2_expected_2^d_minus_1": 15,
+    "bound_2_fact_pow_d": 16,
+    "bound_holds": true
+   },
+   {
+    "d": 5,
+    "g": 5,
+    "tau_2_expected_2^d_minus_1": 31,
+    "bound_2_fact_pow_d": 32,
+    "bound_holds": true
+   }
+  ]
+ },
+ "C_self_conjugator_audit_S3": {
+  "group": "S3",
+  "generators_s_t": {
+   "s": [
+    1,
+    0,
+    2
+   ],
+   "t": [
+    0,
+    2,
+    1
+   ]
+  },
+  "words_len_le_3_conjugating_s_t": [
+   {
+    "word": "st",
+    "length": 2,
+    "contains_other_state": true,
+    "conjugates": "s -> t"
+   },
+   {
+    "word": "ts",
+    "length": 2,
+    "contains_other_state": true,
+    "conjugates": "t -> s"
+   },
+   {
+    "word": "sts",
+    "length": 3,
+    "contains_other_state": true,
+    "conjugates": "s -> t"
+   },
+   {
+    "word": "sts",
+    "length": 3,
+    "contains_other_state": true,
+    "conjugates": "t -> s"
+   },
+   {
+    "word": "tst",
+    "length": 3,
+    "contains_other_state": true,
+    "conjugates": "s -> t"
+   },
+   {
+    "word": "tst",
+    "length": 3,
+    "contains_other_state": true,
+    "conjugates": "t -> s"
+   }
+  ],
+  "n_found": 6,
+  "avoiding_target_t_conjugator_s_to_t_exists": false,
+  "avoiding_target_s_conjugator_t_to_s_exists": false,
+  "t_in_subgroup_generated_by_s": false,
+  "w_s_t_s": [
+   2,
+   1,
+   0
+  ],
+  "relation_w_s_w_inv_eq_t_holds": true,
+  "audit_conclusion": "t = (s t s) s (s t s)^{-1}: a length-3 conjugator containing t itself shows G3c-1's 'short word-redundancy' conclusion is not valid without an avoiding-conjugator (or minimal-generating-set) hypothesis; t is not in <s>, and no conjugator avoiding t exists. G3d-5's avoiding formulation is the valid one."
+ }
+}

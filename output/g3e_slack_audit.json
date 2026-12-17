@@ -1,0 +1,175 @@
+{
+ "n_cores": 120,
+ "g3_distribution": {
+  "2": 78,
+  "3": 40,
+  "4": 2
+ },
+ "g1_distribution": {
+  "2": 64,
+  "3": 20,
+  "1": 36
+ },
+ "u_root_identity_effective_distribution": {
+  "0": 82,
+  "1": 38
+ },
+ "d_extra_distribution": {
+  "0": 100,
+  "1": 18,
+  "2": 2
+ },
+ "E_P_distribution": {
+  "3": 119,
+  "4": 1
+ },
+ "n_tight_EP16": 0,
+ "n_survive_Ecl_le_16": 6,
+ "n_with_extra_duplicate_root_states": 20,
+ "n_with_root_identity_effective_states": 38,
+ "min_Ecl_among_extra_duplicate": 30,
+ "min_kernel_excess_among_extra_duplicate": 27,
+ "kernel_excess_ge_d_extra_all": true,
+ "records_with_duplicates": [
+  {
+   "core_id": "6d8bf16dd2b9",
+   "A": 3,
+   "S": 4,
+   "g3": 4,
+   "g1_distinct_nonid_roots": 2,
+   "u_root_identity_effective_states": 0,
+   "d_extra_duplicate_root_states": 2,
+   "E_P": 3,
+   "E_cl": 52,
+   "slack_b_16_minus_EP": 13,
+   "kernel_class_excess_Ecl_minus_EP": 49,
+   "tight_EP16": false,
+   "survives_Ecl_le_16": false
+  },
+  {
+   "core_id": "d43cff8e0445",
+   "A": 3,
+   "S": 4,
+   "g3": 4,
+   "g1_distinct_nonid_roots": 2,
+   "u_root_identity_effective_states": 0,
+   "d_extra_duplicate_root_states": 2,
+   "E_P": 3,
+   "E_cl": 57,
+   "slack_b_16_minus_EP": 13,
+   "kernel_class_excess_Ecl_minus_EP": 54,
+   "tight_EP16": false,
+   "survives_Ecl_le_16": false
+  },
+  {
+   "core_id": "cb2754f581ed",
+   "A": 3,
+   "S": 3,
+   "g3": 3,
+   "g1_distinct_nonid_roots": 2,
+   "u_root_identity_effective_states": 0,
+   "d_extra_duplicate_root_states": 1,
+   "E_P": 3,
+   "E_cl": 30,
+   "slack_b_16_minus_EP": 13,
+   "kernel_class_excess_Ecl_minus_EP": 27,
+   "tight_EP16": false,
+   "survives_Ecl_le_16": false
+  },
+  {
+   "core_id": "6ac5a1bccf03",
+   "A": 3,
+   "S": 3,
+   "g3": 3,
+   "g1_distinct_nonid_roots": 2,
+   "u_root_identity_effective_states": 0,
+   "d_extra_duplicate_root_states": 1,
+   "E_P": 3,
+   "E_cl": 31,
+   "slack_b_16_minus_EP": 13,
+   "kernel_class_excess_Ecl_minus_EP": 28,
+   "tight_EP16": false,
+   "survives_Ecl_le_16": false
+  },
+  {
+   "core_id": "e80dcf735a57",
+   "A": 3,
+   "S": 3,
+   "g3": 3,
+   "g1_distinct_nonid_roots": 2,
+   "u_root_identity_effective_states": 0,
+   "d_extra_duplicate_root_states": 1,
+   "E_P": 3,
+   "E_cl": 31,
+   "slack_b_16_minus_EP": 13,
+   "kernel_class_excess_Ecl_minus_EP": 28,
+   "tight_EP16": false,
+   "survives_Ecl_le_16": false
+  },
+  {
+   "core_id": "25e820d68965",
+   "A": 3,
+   "S": 3,
+   "g3": 3,
+   "g1_distinct_nonid_roots": 2,
+   "u_root_identity_effective_states": 0,
+   "d_extra_duplicate_root_states": 1,
+   "E_P": 3,
+   "E_cl": 33,
+   "slack_b_16_minus_EP": 13,
+   "kernel_class_excess_Ecl_minus_EP": 30,
+   "tight_EP16": false,
+   "survives_Ecl_le_16": false
+  },
+  {
+   "core_id": "54a41d50203a",
+   "A": 4,
+   "S": 3,
+   "g3": 3,
+   "g1_distinct_nonid_roots": 2,
+   "u_root_identity_effective_states": 0,
+   "d_extra_duplicate_root_states": 1,
+   "E_P": 3,
+   "E_cl": 33,
+   "slack_b_16_minus_EP": 13,
+   "kernel_class_excess_Ecl_minus_EP": 30,
+   "tight_EP16": false,
+   "survives_Ecl_le_16": false
+  },
+  {
+   "core_id": "57d68148d86c",
+   "A": 3,
+   "S": 4,
+   "g3": 3,
+   "g1_distinct_nonid_roots": 2,
+   "u_root_identity_effective_states": 0,
+   "d_extra_duplicate_root_states": 1,
+   "E_P": 3,
+   "E_cl": 33,
+   "slack_b_16_minus_EP": 13,
+   "kernel_class_excess_Ecl_minus_EP": 30,
+   "tight_EP16": false,
+   "survives_Ecl_le_16": false
+  }
+ ],
+ "low_Ecl_records_summary": {
+  "count": 6,
+  "E_cl_values": [
+   6
+  ],
+  "g3_values": [
+   2
+  ],
+  "E_P_values": [
+   3
+  ],
+  "d_extra_values": [
+   0
+  ],
+  "u_values": [
+   0
+  ],
+  "note": "These 6 cores (A=3/4, l3_order=54, l3_ball=17, beta=log17/8=0.354<0.6) fail the stage-1 beta threshold (proxy_stage1=False); none is tight zero-excess (E_cl=6 vs E_P=3) and none has duplicate-root extra states."
+ },
+ "conclusion": "All 120 exact rerank cores are non-tight (0 with E_P=16); 114 have E_cl>=24>16 and 6 have E_cl=6 but fail stage-1 (beta=0.354<0.6, l3_order=54, no duplicate-root states). Extra duplicate-root effective states occur only in 20 cores (d_extra<=2), all class-rich with E_cl>=30; root-identity effective states occur in 38 cores, also class-rich. The corpus gives no example of cheap slack inflation under E_cl<=16 + stage window."
+}

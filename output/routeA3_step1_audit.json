@@ -1,0 +1,259 @@
+{
+ "wreath_formula_checks": [
+  {
+   "d": 2,
+   "checked": 26,
+   "violations": 0
+  },
+  {
+   "d": 3,
+   "checked": 1296,
+   "violations": 0
+  }
+ ],
+ "multiset_collapse": {
+  "d=2": {
+   "local_type_count": 3,
+   "ordered_tuples": 9,
+   "multiset_tuples": 6,
+   "distinct_global_types": 6,
+   "multiset_union_distinct": 6
+  },
+  "d=3": {
+   "local_type_count": 3,
+   "ordered_tuples": 27,
+   "multiset_tuples": 10,
+   "distinct_global_types": 10,
+   "multiset_union_distinct": 10
+  },
+  "explicit_collision": {
+   "description": "base elements (a,1) and (1,a) in C2^{2} on depth-2 binary tree",
+   "cycle_type_block0": [
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "cycle_type_block1": [
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "equal": true
+  },
+  "spectrum_rule": {
+   "statement": "non-1 length supports disjoint => union recovers multiplicity vector",
+   "example_types": [
+    [
+     [
+      2,
+      1
+     ]
+    ],
+    [
+     [
+      3,
+      1
+     ]
+    ]
+   ],
+   "example_ok": true
+  }
+ },
+ "depth_marking": {
+  "d": 2,
+  "n": 5,
+  "depths": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "antichain": true,
+  "subsets": 16,
+  "distinct_cycle_types": 16,
+  "injective": true,
+  "two_cycle_counts": {
+   "0": 0,
+   "1": 8,
+   "2": 4,
+   "3": 12,
+   "4": 2,
+   "5": 10,
+   "6": 6,
+   "7": 14,
+   "8": 1,
+   "9": 9,
+   "10": 5,
+   "11": 13,
+   "12": 3,
+   "13": 11,
+   "14": 7,
+   "15": 15
+  },
+  "decode_formula": "sum_{j selected} 2^{n-j-1}"
+ },
+ "ball_over_R_counterexample": {
+  "group": "C2^6 disjoint-support faithful action on 126 points",
+  "derived_length": 1,
+  "supports": [
+   2,
+   4,
+   8,
+   16,
+   32,
+   64
+  ],
+  "rows": [
+   {
+    "R": 1,
+    "ball_size": 7,
+    "types": 7,
+    "ball_over_R": 7.0,
+    "ratio_types_to_ball_over_R": 1.0,
+    "all_distinct": true
+   },
+   {
+    "R": 2,
+    "ball_size": 22,
+    "types": 22,
+    "ball_over_R": 11.0,
+    "ratio_types_to_ball_over_R": 2.0,
+    "all_distinct": true
+   },
+   {
+    "R": 3,
+    "ball_size": 42,
+    "types": 42,
+    "ball_over_R": 14.0,
+    "ratio_types_to_ball_over_R": 3.0,
+    "all_distinct": true
+   },
+   {
+    "R": 4,
+    "ball_size": 57,
+    "types": 57,
+    "ball_over_R": 14.25,
+    "ratio_types_to_ball_over_R": 4.0,
+    "all_distinct": true
+   },
+   {
+    "R": 5,
+    "ball_size": 63,
+    "types": 63,
+    "ball_over_R": 12.6,
+    "ratio_types_to_ball_over_R": 5.0,
+    "all_distinct": true
+   },
+   {
+    "R": 6,
+    "ball_size": 64,
+    "types": 64,
+    "ball_over_R": 10.666666666666666,
+    "ratio_types_to_ball_over_R": 6.0,
+    "all_distinct": true
+   }
+  ]
+ },
+ "automata_support": {
+  "grig": {
+   "state_support_by_depth_0_to_8": {
+    "a": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "b": [
+     1,
+     2,
+     2,
+     1,
+     2,
+     2,
+     1,
+     2,
+     2
+    ],
+    "c": [
+     1,
+     2,
+     1,
+     2,
+     2,
+     1,
+     2,
+     2,
+     1
+    ],
+    "d": [
+     1,
+     1,
+     2,
+     2,
+     1,
+     2,
+     2,
+     1,
+     2
+    ]
+   },
+   "max_single_state_support": 2
+  },
+  "bell": {
+   "state_support_by_depth_0_to_8": {
+    "a": [
+     1,
+     2,
+     4,
+     8,
+     16,
+     32,
+     64,
+     128,
+     256
+    ],
+    "b": [
+     1,
+     2,
+     4,
+     8,
+     16,
+     32,
+     64,
+     128,
+     256
+    ],
+    "c": [
+     1,
+     2,
+     4,
+     8,
+     16,
+     32,
+     64,
+     128,
+     256
+    ]
+   },
+   "max_single_state_support": 256
+  },
+  "grig_bounded_activity_C": 2,
+  "grig_word_support_bound": "any word length R has <= 2R nontrivial sections at each level",
+  "bell_full_support": "generator a has all 2^k depth-k sections equal to a/b/c (nonidentity), so supp_k(a)=2^k"
+ }
+}

@@ -1,0 +1,229 @@
+{
+ "source": "routeB5_audit",
+ "all_checks_ok": true,
+ "count_M_checks": 198,
+ "count_composite_N_checks": 22,
+ "count_shell_checks": 54,
+ "composite_N_comparisons": [
+  {
+   "model": "alternating",
+   "R": 0,
+   "prod_step_N": 1,
+   "composite_N_W4_W1": 1,
+   "overcount_factor": 1.0,
+   "M_global_W4_W1": 1,
+   "ok": true
+  },
+  {
+   "model": "alternating",
+   "R": 1,
+   "prod_step_N": 1,
+   "composite_N_W4_W1": 1,
+   "overcount_factor": 1.0,
+   "M_global_W4_W1": 2,
+   "ok": true
+  },
+  {
+   "model": "alternating",
+   "R": 2,
+   "prod_step_N": 2,
+   "composite_N_W4_W1": 2,
+   "overcount_factor": 1.0,
+   "M_global_W4_W1": 4,
+   "ok": true
+  },
+  {
+   "model": "alternating",
+   "R": 3,
+   "prod_step_N": 6,
+   "composite_N_W4_W1": 3,
+   "overcount_factor": 2.0,
+   "M_global_W4_W1": 6,
+   "ok": true
+  },
+  {
+   "model": "alternating",
+   "R": 4,
+   "prod_step_N": 10,
+   "composite_N_W4_W1": 6,
+   "overcount_factor": 1.6666666666666667,
+   "M_global_W4_W1": 10,
+   "ok": true
+  },
+  {
+   "model": "alternating",
+   "R": 5,
+   "prod_step_N": 36,
+   "composite_N_W4_W1": 14,
+   "overcount_factor": 2.5714285714285716,
+   "M_global_W4_W1": 22,
+   "ok": true
+  },
+  {
+   "model": "alternating",
+   "R": 6,
+   "prod_step_N": 135,
+   "composite_N_W4_W1": 37,
+   "overcount_factor": 3.6486486486486487,
+   "M_global_W4_W1": 62,
+   "ok": true
+  },
+  {
+   "model": "alternating",
+   "R": 7,
+   "prod_step_N": 560,
+   "composite_N_W4_W1": 92,
+   "overcount_factor": 6.086956521739131,
+   "M_global_W4_W1": 140,
+   "ok": true
+  },
+  {
+   "model": "alternating",
+   "R": 8,
+   "prod_step_N": 2376,
+   "composite_N_W4_W1": 255,
+   "overcount_factor": 9.31764705882353,
+   "M_global_W4_W1": 355,
+   "ok": true
+  },
+  {
+   "model": "alternating",
+   "R": 9,
+   "prod_step_N": 11340,
+   "composite_N_W4_W1": 705,
+   "overcount_factor": 16.085106382978722,
+   "M_global_W4_W1": 897,
+   "ok": true
+  },
+  {
+   "model": "alternating",
+   "R": 10,
+   "prod_step_N": 46464,
+   "composite_N_W4_W1": 2053,
+   "overcount_factor": 22.63224549439844,
+   "M_global_W4_W1": 2270,
+   "ok": true
+  },
+  {
+   "model": "fixed5",
+   "R": 0,
+   "prod_step_N": 1,
+   "composite_N_W4_W1": 1,
+   "overcount_factor": 1.0,
+   "M_global_W4_W1": 1,
+   "ok": true
+  },
+  {
+   "model": "fixed5",
+   "R": 1,
+   "prod_step_N": 1,
+   "composite_N_W4_W1": 1,
+   "overcount_factor": 1.0,
+   "M_global_W4_W1": 1,
+   "ok": true
+  },
+  {
+   "model": "fixed5",
+   "R": 2,
+   "prod_step_N": 2,
+   "composite_N_W4_W1": 2,
+   "overcount_factor": 1.0,
+   "M_global_W4_W1": 2,
+   "ok": true
+  },
+  {
+   "model": "fixed5",
+   "R": 3,
+   "prod_step_N": 3,
+   "composite_N_W4_W1": 3,
+   "overcount_factor": 1.0,
+   "M_global_W4_W1": 3,
+   "ok": true
+  },
+  {
+   "model": "fixed5",
+   "R": 4,
+   "prod_step_N": 5,
+   "composite_N_W4_W1": 5,
+   "overcount_factor": 1.0,
+   "M_global_W4_W1": 5,
+   "ok": true
+  },
+  {
+   "model": "fixed5",
+   "R": 5,
+   "prod_step_N": 24,
+   "composite_N_W4_W1": 12,
+   "overcount_factor": 2.0,
+   "M_global_W4_W1": 12,
+   "ok": true
+  },
+  {
+   "model": "fixed5",
+   "R": 6,
+   "prod_step_N": 54,
+   "composite_N_W4_W1": 27,
+   "overcount_factor": 2.0,
+   "M_global_W4_W1": 28,
+   "ok": true
+  },
+  {
+   "model": "fixed5",
+   "R": 7,
+   "prod_step_N": 140,
+   "composite_N_W4_W1": 72,
+   "overcount_factor": 1.9444444444444444,
+   "M_global_W4_W1": 54,
+   "ok": true
+  },
+  {
+   "model": "fixed5",
+   "R": 8,
+   "prod_step_N": 432,
+   "composite_N_W4_W1": 216,
+   "overcount_factor": 2.0,
+   "M_global_W4_W1": 125,
+   "ok": true
+  },
+  {
+   "model": "fixed5",
+   "R": 9,
+   "prod_step_N": 1620,
+   "composite_N_W4_W1": 540,
+   "overcount_factor": 3.0,
+   "M_global_W4_W1": 292,
+   "ok": true
+  },
+  {
+   "model": "fixed5",
+   "R": 10,
+   "prod_step_N": 7260,
+   "composite_N_W4_W1": 1484,
+   "overcount_factor": 4.892183288409703,
+   "M_global_W4_W1": 701,
+   "ok": true
+  }
+ ],
+ "odometer_ok": true,
+ "witness_flags_ok": true,
+ "free_product_summary": {
+  "8": {
+   "ball": 766,
+   "classes": 89,
+   "max_fiber": 16,
+   "mass_le_4R": 1.0
+  },
+  "10": {
+   "ball": 3070,
+   "classes": 255,
+   "max_fiber": 32,
+   "mass_le_4R": 1.0
+  },
+  "12": {
+   "ball": 12286,
+   "classes": 793,
+   "max_fiber": 64,
+   "mass_le_4R": 0.9533615497314016
+  }
+ }
+}

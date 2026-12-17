@@ -1,0 +1,25 @@
+{
+ "m": {
+  "11": {
+   "n_checked": 2046,
+   "fail_ge": 0,
+   "fail_eqpos": 0,
+   "fail_B_zero_or_m": 0,
+   "fail_distinct_lt3": 0
+  },
+  "13": {
+   "n_checked": 8190,
+   "fail_ge": 0,
+   "fail_eqpos": 0,
+   "fail_B_zero_or_m": 0,
+   "fail_distinct_lt3": 0
+  },
+  "17_random5000": {
+   "n_checked": 5000,
+   "fail_ge": 0,
+   "fail_eqpos": 0,
+   "fail_B_zero_or_m": 0,
+   "fail_distinct_lt3": 0
+  }
+ }
+}

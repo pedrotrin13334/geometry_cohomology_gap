@@ -1,0 +1,157 @@
+{
+ "records": [
+  {
+   "case": 0,
+   "cols": [
+    0,
+    1,
+    1
+   ],
+   "order_before": {
+    "2": 81,
+    "3": 19683
+   },
+   "order_after": {
+    "2": 81,
+    "3": 19683
+   },
+   "match_level2": true,
+   "match_level3": true,
+   "both_capped": false
+  },
+  {
+   "case": 1,
+   "cols": [
+    0,
+    1,
+    1
+   ],
+   "order_before": {
+    "2": 81,
+    "3": 19683
+   },
+   "order_after": {
+    "2": 81,
+    "3": 19683
+   },
+   "match_level2": true,
+   "match_level3": true,
+   "both_capped": false
+  },
+  {
+   "case": 2,
+   "cols": [
+    0,
+    0,
+    1
+   ],
+   "order_before": {
+    "2": 81,
+    "3": 19683
+   },
+   "order_after": {
+    "2": 81,
+    "3": 19683
+   },
+   "match_level2": true,
+   "match_level3": true,
+   "both_capped": false
+  },
+  {
+   "case": 3,
+   "cols": [
+    0,
+    0,
+    1
+   ],
+   "order_before": {
+    "2": 81,
+    "3": 19683
+   },
+   "order_after": {
+    "2": 81,
+    "3": 19683
+   },
+   "match_level2": true,
+   "match_level3": true,
+   "both_capped": false
+  },
+  {
+   "case": 4,
+   "cols": [
+    1,
+    1,
+    1
+   ],
+   "order_before": {
+    "2": 3,
+    "3": 3
+   },
+   "order_after": {
+    "2": 3,
+    "3": 3
+   },
+   "match_level2": true,
+   "match_level3": true,
+   "both_capped": false
+  },
+  {
+   "case": 5,
+   "cols": [
+    0,
+    0,
+    1
+   ],
+   "order_before": {
+    "2": 81,
+    "3": 19683
+   },
+   "order_after": {
+    "2": 81,
+    "3": 19683
+   },
+   "match_level2": true,
+   "match_level3": true,
+   "both_capped": false
+  },
+  {
+   "case": 6,
+   "cols": [
+    1,
+    0,
+    1
+   ],
+   "order_before": {
+    "2": 81,
+    "3": 19683
+   },
+   "order_after": {
+    "2": 81,
+    "3": 19683
+   },
+   "match_level2": true,
+   "match_level3": true,
+   "both_capped": false
+  },
+  {
+   "case": 7,
+   "cols": [
+    0,
+    0,
+    0
+   ],
+   "order_before": {
+    "2": 9,
+    "3": 9
+   },
+   "order_after": {
+    "2": 9,
+    "3": 9
+   },
+   "match_level2": true,
+   "match_level3": true,
+   "both_capped": false
+  }
+ ],
+ "all_match": true
+}

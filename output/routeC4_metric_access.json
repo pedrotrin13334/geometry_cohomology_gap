@@ -1,0 +1,985 @@
+{
+ "generated": "2026-12-17T16:27:03Z",
+ "source": "routeC4_metric_access",
+ "lamplighter_metric_access": {
+  "n": 10,
+  "N_rank": 9,
+  "o_N_action_image": 16,
+  "action_companion_ok": true,
+  "rows": [
+   {
+    "R": 4,
+    "layer_mass": 4,
+    "log2_layer": 2.0,
+    "log2_over_R": 0.5,
+    "c3_analytic_lb": 2,
+    "improved_construction_bits": 1.0,
+    "improved_construction_p": 0,
+    "improved_construction_s": 1,
+    "improved_construction_count": 2,
+    "actual_over_C3": 2.0
+   },
+   {
+    "R": 5,
+    "layer_mass": 4,
+    "log2_layer": 2.0,
+    "log2_over_R": 0.4,
+    "c3_analytic_lb": 2,
+    "improved_construction_bits": 1.0,
+    "improved_construction_p": 0,
+    "improved_construction_s": 1,
+    "improved_construction_count": 2,
+    "actual_over_C3": 2.0
+   },
+   {
+    "R": 6,
+    "layer_mass": 10,
+    "log2_layer": 3.321928094887362,
+    "log2_over_R": 0.5536546824812271,
+    "c3_analytic_lb": 2,
+    "improved_construction_bits": 1.584962500721156,
+    "improved_construction_p": 1,
+    "improved_construction_s": 1,
+    "improved_construction_count": 3,
+    "actual_over_C3": 5.0
+   },
+   {
+    "R": 7,
+    "layer_mass": 10,
+    "log2_layer": 3.321928094887362,
+    "log2_over_R": 0.4745611564124803,
+    "c3_analytic_lb": 2,
+    "improved_construction_bits": 1.584962500721156,
+    "improved_construction_p": 1,
+    "improved_construction_s": 1,
+    "improved_construction_count": 3,
+    "actual_over_C3": 5.0
+   },
+   {
+    "R": 8,
+    "layer_mass": 24,
+    "log2_layer": 4.584962500721156,
+    "log2_over_R": 0.5731203125901445,
+    "c3_analytic_lb": 2,
+    "improved_construction_bits": 2.0,
+    "improved_construction_p": 2,
+    "improved_construction_s": 1,
+    "improved_construction_count": 4,
+    "actual_over_C3": 12.0
+   },
+   {
+    "R": 9,
+    "layer_mass": 24,
+    "log2_layer": 4.584962500721156,
+    "log2_over_R": 0.5094402778579062,
+    "c3_analytic_lb": 2,
+    "improved_construction_bits": 2.0,
+    "improved_construction_p": 2,
+    "improved_construction_s": 1,
+    "improved_construction_count": 4,
+    "actual_over_C3": 12.0
+   },
+   {
+    "R": 10,
+    "layer_mass": 56,
+    "log2_layer": 5.807354922057604,
+    "log2_over_R": 0.5807354922057604,
+    "c3_analytic_lb": 4,
+    "improved_construction_bits": 2.321928094887362,
+    "improved_construction_p": 3,
+    "improved_construction_s": 1,
+    "improved_construction_count": 5,
+    "actual_over_C3": 14.0
+   },
+   {
+    "R": 11,
+    "layer_mass": 56,
+    "log2_layer": 5.807354922057604,
+    "log2_over_R": 0.5279413565506913,
+    "c3_analytic_lb": 4,
+    "improved_construction_bits": 2.321928094887362,
+    "improved_construction_p": 3,
+    "improved_construction_s": 1,
+    "improved_construction_count": 5,
+    "actual_over_C3": 14.0
+   },
+   {
+    "R": 12,
+    "layer_mass": 125,
+    "log2_layer": 6.965784284662087,
+    "log2_over_R": 0.5804820237218405,
+    "c3_analytic_lb": 4,
+    "improved_construction_bits": 2.807354922057604,
+    "improved_construction_p": 2,
+    "improved_construction_s": 2,
+    "improved_construction_count": 7,
+    "actual_over_C3": 31.25
+   }
+  ],
+  "construction_check": {
+   "R": 12,
+   "p": 3,
+   "s": 1,
+   "subsets_tested": 5,
+   "distinct_keys": 5,
+   "all_in_ball": true,
+   "max_dist": 10,
+   "predicted_count": 5,
+   "word_cost_bound": 10
+  },
+  "seconds": 0.79
+ },
+ "cyclotomic_metric_access": [
+  {
+   "d": 4,
+   "group_order": 240,
+   "rows": [
+    {
+     "R": 1,
+     "layer_mass": 2,
+     "log2_layer": 1.0,
+     "log2_over_R": 1.0,
+     "F_N": 1.0
+    },
+    {
+     "R": 2,
+     "layer_mass": 2,
+     "log2_layer": 1.0,
+     "log2_over_R": 0.5,
+     "F_N": 1.0
+    },
+    {
+     "R": 3,
+     "layer_mass": 4,
+     "log2_layer": 2.0,
+     "log2_over_R": 0.6666666666666666,
+     "F_N": 2.0
+    },
+    {
+     "R": 4,
+     "layer_mass": 6,
+     "log2_layer": 2.584962500721156,
+     "log2_over_R": 0.646240625180289,
+     "F_N": 3.0
+    },
+    {
+     "R": 5,
+     "layer_mass": 8,
+     "log2_layer": 3.0,
+     "log2_over_R": 0.6,
+     "F_N": 4.0
+    },
+    {
+     "R": 6,
+     "layer_mass": 12,
+     "log2_layer": 3.584962500721156,
+     "log2_over_R": 0.5974937501201927,
+     "F_N": 6.0
+    },
+    {
+     "R": 7,
+     "layer_mass": 15,
+     "log2_layer": 3.9068905956085187,
+     "log2_over_R": 0.5581272279440741,
+     "F_N": 7.5
+    },
+    {
+     "R": 8,
+     "layer_mass": 16,
+     "log2_layer": 4.0,
+     "log2_over_R": 0.5,
+     "F_N": 8.0
+    },
+    {
+     "R": 9,
+     "layer_mass": 16,
+     "log2_layer": 4.0,
+     "log2_over_R": 0.4444444444444444,
+     "F_N": 8.0
+    }
+   ]
+  },
+  {
+   "d": 5,
+   "group_order": 992,
+   "rows": [
+    {
+     "R": 1,
+     "layer_mass": 2,
+     "log2_layer": 1.0,
+     "log2_over_R": 1.0,
+     "F_N": 1.0
+    },
+    {
+     "R": 2,
+     "layer_mass": 2,
+     "log2_layer": 1.0,
+     "log2_over_R": 0.5,
+     "F_N": 1.0
+    },
+    {
+     "R": 3,
+     "layer_mass": 4,
+     "log2_layer": 2.0,
+     "log2_over_R": 0.6666666666666666,
+     "F_N": 2.0
+    },
+    {
+     "R": 4,
+     "layer_mass": 6,
+     "log2_layer": 2.584962500721156,
+     "log2_over_R": 0.646240625180289,
+     "F_N": 3.0
+    },
+    {
+     "R": 5,
+     "layer_mass": 8,
+     "log2_layer": 3.0,
+     "log2_over_R": 0.6,
+     "F_N": 4.0
+    },
+    {
+     "R": 6,
+     "layer_mass": 13,
+     "log2_layer": 3.700439718141092,
+     "log2_over_R": 0.6167399530235154,
+     "F_N": 6.5
+    },
+    {
+     "R": 7,
+     "layer_mass": 17,
+     "log2_layer": 4.087462841250339,
+     "log2_over_R": 0.5839232630357627,
+     "F_N": 8.5
+    },
+    {
+     "R": 8,
+     "layer_mass": 22,
+     "log2_layer": 4.459431618637297,
+     "log2_over_R": 0.5574289523296622,
+     "F_N": 11.0
+    },
+    {
+     "R": 9,
+     "layer_mass": 27,
+     "log2_layer": 4.754887502163468,
+     "log2_over_R": 0.5283208335737187,
+     "F_N": 13.5
+    },
+    {
+     "R": 10,
+     "layer_mass": 31,
+     "log2_layer": 4.954196310386875,
+     "log2_over_R": 0.49541963103868747,
+     "F_N": 15.5
+    }
+   ]
+  },
+  {
+   "d": 6,
+   "group_order": 4032,
+   "rows": [
+    {
+     "R": 1,
+     "layer_mass": 2,
+     "log2_layer": 1.0,
+     "log2_over_R": 1.0,
+     "F_N": 1.0
+    },
+    {
+     "R": 2,
+     "layer_mass": 2,
+     "log2_layer": 1.0,
+     "log2_over_R": 0.5,
+     "F_N": 1.0
+    },
+    {
+     "R": 3,
+     "layer_mass": 4,
+     "log2_layer": 2.0,
+     "log2_over_R": 0.6666666666666666,
+     "F_N": 2.0
+    },
+    {
+     "R": 4,
+     "layer_mass": 6,
+     "log2_layer": 2.584962500721156,
+     "log2_over_R": 0.646240625180289,
+     "F_N": 3.0
+    },
+    {
+     "R": 5,
+     "layer_mass": 8,
+     "log2_layer": 3.0,
+     "log2_over_R": 0.6,
+     "F_N": 4.0
+    },
+    {
+     "R": 6,
+     "layer_mass": 13,
+     "log2_layer": 3.700439718141092,
+     "log2_over_R": 0.6167399530235154,
+     "F_N": 6.5
+    },
+    {
+     "R": 7,
+     "layer_mass": 18,
+     "log2_layer": 4.169925001442312,
+     "log2_over_R": 0.5957035716346161,
+     "F_N": 9.0
+    },
+    {
+     "R": 8,
+     "layer_mass": 25,
+     "log2_layer": 4.643856189774724,
+     "log2_over_R": 0.5804820237218405,
+     "F_N": 12.5
+    },
+    {
+     "R": 9,
+     "layer_mass": 35,
+     "log2_layer": 5.129283016944966,
+     "log2_over_R": 0.5699203352161074,
+     "F_N": 17.5
+    },
+    {
+     "R": 10,
+     "layer_mass": 44,
+     "log2_layer": 5.459431618637297,
+     "log2_over_R": 0.5459431618637297,
+     "F_N": 22.0
+    }
+   ]
+  },
+  {
+   "d": 7,
+   "group_order": 16256,
+   "rows": [
+    {
+     "R": 1,
+     "layer_mass": 2,
+     "log2_layer": 1.0,
+     "log2_over_R": 1.0,
+     "F_N": 1.0
+    },
+    {
+     "R": 2,
+     "layer_mass": 2,
+     "log2_layer": 1.0,
+     "log2_over_R": 0.5,
+     "F_N": 1.0
+    },
+    {
+     "R": 3,
+     "layer_mass": 4,
+     "log2_layer": 2.0,
+     "log2_over_R": 0.6666666666666666,
+     "F_N": 2.0
+    },
+    {
+     "R": 4,
+     "layer_mass": 6,
+     "log2_layer": 2.584962500721156,
+     "log2_over_R": 0.646240625180289,
+     "F_N": 3.0
+    },
+    {
+     "R": 5,
+     "layer_mass": 8,
+     "log2_layer": 3.0,
+     "log2_over_R": 0.6,
+     "F_N": 4.0
+    },
+    {
+     "R": 6,
+     "layer_mass": 13,
+     "log2_layer": 3.700439718141092,
+     "log2_over_R": 0.6167399530235154,
+     "F_N": 6.5
+    },
+    {
+     "R": 7,
+     "layer_mass": 18,
+     "log2_layer": 4.169925001442312,
+     "log2_over_R": 0.5957035716346161,
+     "F_N": 9.0
+    },
+    {
+     "R": 8,
+     "layer_mass": 26,
+     "log2_layer": 4.700439718141092,
+     "log2_over_R": 0.5875549647676365,
+     "F_N": 13.0
+    },
+    {
+     "R": 9,
+     "layer_mass": 37,
+     "log2_layer": 5.20945336562895,
+     "log2_over_R": 0.57882815173655,
+     "F_N": 18.5
+    },
+    {
+     "R": 10,
+     "layer_mass": 49,
+     "log2_layer": 5.614709844115208,
+     "log2_over_R": 0.5614709844115209,
+     "F_N": 24.5
+    }
+   ]
+  },
+  {
+   "d": 8,
+   "group_order": 65280,
+   "rows": [
+    {
+     "R": 1,
+     "layer_mass": 2,
+     "log2_layer": 1.0,
+     "log2_over_R": 1.0,
+     "F_N": 1.0
+    },
+    {
+     "R": 2,
+     "layer_mass": 2,
+     "log2_layer": 1.0,
+     "log2_over_R": 0.5,
+     "F_N": 1.0
+    },
+    {
+     "R": 3,
+     "layer_mass": 4,
+     "log2_layer": 2.0,
+     "log2_over_R": 0.6666666666666666,
+     "F_N": 2.0
+    },
+    {
+     "R": 4,
+     "layer_mass": 6,
+     "log2_layer": 2.584962500721156,
+     "log2_over_R": 0.646240625180289,
+     "F_N": 3.0
+    },
+    {
+     "R": 5,
+     "layer_mass": 8,
+     "log2_layer": 3.0,
+     "log2_over_R": 0.6,
+     "F_N": 4.0
+    },
+    {
+     "R": 6,
+     "layer_mass": 13,
+     "log2_layer": 3.700439718141092,
+     "log2_over_R": 0.6167399530235154,
+     "F_N": 6.5
+    },
+    {
+     "R": 7,
+     "layer_mass": 18,
+     "log2_layer": 4.169925001442312,
+     "log2_over_R": 0.5957035716346161,
+     "F_N": 9.0
+    },
+    {
+     "R": 8,
+     "layer_mass": 26,
+     "log2_layer": 4.700439718141092,
+     "log2_over_R": 0.5875549647676365,
+     "F_N": 13.0
+    },
+    {
+     "R": 9,
+     "layer_mass": 38,
+     "log2_layer": 5.247927513443585,
+     "log2_over_R": 0.5831030570492872,
+     "F_N": 19.0
+    },
+    {
+     "R": 10,
+     "layer_mass": 53,
+     "log2_layer": 5.727920454563199,
+     "log2_over_R": 0.5727920454563199,
+     "F_N": 26.5
+    }
+   ]
+  },
+  {
+   "d": 9,
+   "group_order": 261632,
+   "rows": [
+    {
+     "R": 1,
+     "layer_mass": 2,
+     "log2_layer": 1.0,
+     "log2_over_R": 1.0,
+     "F_N": 1.0
+    },
+    {
+     "R": 2,
+     "layer_mass": 2,
+     "log2_layer": 1.0,
+     "log2_over_R": 0.5,
+     "F_N": 1.0
+    },
+    {
+     "R": 3,
+     "layer_mass": 4,
+     "log2_layer": 2.0,
+     "log2_over_R": 0.6666666666666666,
+     "F_N": 2.0
+    },
+    {
+     "R": 4,
+     "layer_mass": 6,
+     "log2_layer": 2.584962500721156,
+     "log2_over_R": 0.646240625180289,
+     "F_N": 3.0
+    },
+    {
+     "R": 5,
+     "layer_mass": 8,
+     "log2_layer": 3.0,
+     "log2_over_R": 0.6,
+     "F_N": 4.0
+    },
+    {
+     "R": 6,
+     "layer_mass": 13,
+     "log2_layer": 3.700439718141092,
+     "log2_over_R": 0.6167399530235154,
+     "F_N": 6.5
+    },
+    {
+     "R": 7,
+     "layer_mass": 18,
+     "log2_layer": 4.169925001442312,
+     "log2_over_R": 0.5957035716346161,
+     "F_N": 9.0
+    },
+    {
+     "R": 8,
+     "layer_mass": 26,
+     "log2_layer": 4.700439718141092,
+     "log2_over_R": 0.5875549647676365,
+     "F_N": 13.0
+    }
+   ]
+  }
+ ],
+ "branch_layer_access": [
+  {
+   "name": "basilica",
+   "level": 3,
+   "group_order": 64,
+   "N_order": 8,
+   "N_abelian": true,
+   "access_rows": [
+    {
+     "R": 4,
+     "ball_size": 28,
+     "layer_mass": 3,
+     "layer_over_ball": 0.10714285714285714,
+     "log2_layer": 1.584962500721156,
+     "d_N": 3,
+     "c_N": 2,
+     "F_N": 1.5
+    },
+    {
+     "R": 5,
+     "ball_size": 41,
+     "layer_mass": 3,
+     "layer_over_ball": 0.07317073170731707,
+     "log2_layer": 1.584962500721156,
+     "d_N": 3,
+     "c_N": 2,
+     "F_N": 1.5
+    },
+    {
+     "R": 6,
+     "ball_size": 54,
+     "layer_mass": 7,
+     "layer_over_ball": 0.12962962962962962,
+     "log2_layer": 2.807354922057604,
+     "d_N": 7,
+     "c_N": 3,
+     "F_N": 2.3333333333333335
+    },
+    {
+     "R": 7,
+     "ball_size": 62,
+     "layer_mass": 7,
+     "layer_over_ball": 0.11290322580645161,
+     "log2_layer": 2.807354922057604,
+     "d_N": 7,
+     "c_N": 3,
+     "F_N": 2.3333333333333335
+    },
+    {
+     "R": 8,
+     "ball_size": 64,
+     "layer_mass": 8,
+     "layer_over_ball": 0.125,
+     "log2_layer": 3.0,
+     "d_N": 8,
+     "c_N": 4,
+     "F_N": 2.0
+    }
+   ]
+  },
+  {
+   "name": "basilica",
+   "level": 4,
+   "group_order": 4096,
+   "N_order": 256,
+   "N_abelian": false,
+   "access_rows": [
+    {
+     "R": 4,
+     "ball_size": 89,
+     "layer_mass": 5,
+     "layer_over_ball": 0.056179775280898875,
+     "log2_layer": 2.321928094887362,
+     "d_N": 5,
+     "c_N": 3,
+     "F_N": 1.6666666666666667
+    },
+    {
+     "R": 5,
+     "ball_size": 181,
+     "layer_mass": 5,
+     "layer_over_ball": 0.027624309392265192,
+     "log2_layer": 2.321928094887362,
+     "d_N": 5,
+     "c_N": 3,
+     "F_N": 1.6666666666666667
+    },
+    {
+     "R": 6,
+     "ball_size": 343,
+     "layer_mass": 15,
+     "layer_over_ball": 0.043731778425655975,
+     "log2_layer": 3.9068905956085187,
+     "d_N": 13,
+     "c_N": 5,
+     "F_N": 2.6
+    },
+    {
+     "R": 7,
+     "ball_size": 607,
+     "layer_mass": 15,
+     "layer_over_ball": 0.02471169686985173,
+     "log2_layer": 3.9068905956085187,
+     "d_N": 13,
+     "c_N": 5,
+     "F_N": 2.6
+    },
+    {
+     "R": 8,
+     "ball_size": 988,
+     "layer_mass": 94,
+     "layer_over_ball": 0.0951417004048583,
+     "log2_layer": 6.554588851677638,
+     "d_N": 26,
+     "c_N": 9,
+     "F_N": 2.888888888888889
+    }
+   ]
+  },
+  {
+   "name": "grig012",
+   "level": 3,
+   "group_order": 128,
+   "N_order": 16,
+   "N_abelian": false,
+   "access_rows": [
+    {
+     "R": 4,
+     "ball_size": 39,
+     "layer_mass": 5,
+     "layer_over_ball": 0.1282051282051282,
+     "log2_layer": 2.321928094887362,
+     "d_N": 4,
+     "c_N": 4,
+     "F_N": 1.0
+    },
+    {
+     "R": 5,
+     "ball_size": 59,
+     "layer_mass": 9,
+     "layer_over_ball": 0.15254237288135594,
+     "log2_layer": 3.169925001442312,
+     "d_N": 7,
+     "c_N": 4,
+     "F_N": 1.75
+    },
+    {
+     "R": 6,
+     "ball_size": 83,
+     "layer_mass": 9,
+     "layer_over_ball": 0.10843373493975904,
+     "log2_layer": 3.169925001442312,
+     "d_N": 7,
+     "c_N": 4,
+     "F_N": 1.75
+    },
+    {
+     "R": 7,
+     "ball_size": 111,
+     "layer_mass": 11,
+     "layer_over_ball": 0.0990990990990991,
+     "log2_layer": 3.4594316186372973,
+     "d_N": 7,
+     "c_N": 4,
+     "F_N": 1.75
+    },
+    {
+     "R": 8,
+     "ball_size": 128,
+     "layer_mass": 16,
+     "layer_over_ball": 0.125,
+     "log2_layer": 4.0,
+     "d_N": 10,
+     "c_N": 6,
+     "F_N": 1.6666666666666667
+    }
+   ]
+  },
+  {
+   "name": "grig012",
+   "level": 4,
+   "group_order": 4096,
+   "N_order": 512,
+   "N_abelian": false,
+   "access_rows": [
+    {
+     "R": 4,
+     "ball_size": 40,
+     "layer_mass": 6,
+     "layer_over_ball": 0.15,
+     "log2_layer": 2.584962500721156,
+     "d_N": 6,
+     "c_N": 4,
+     "F_N": 1.5
+    },
+    {
+     "R": 5,
+     "ball_size": 68,
+     "layer_mass": 11,
+     "layer_over_ball": 0.16176470588235295,
+     "log2_layer": 3.4594316186372973,
+     "d_N": 11,
+     "c_N": 4,
+     "F_N": 2.75
+    },
+    {
+     "R": 6,
+     "ball_size": 108,
+     "layer_mass": 11,
+     "layer_over_ball": 0.10185185185185185,
+     "log2_layer": 3.4594316186372973,
+     "d_N": 11,
+     "c_N": 4,
+     "F_N": 2.75
+    },
+    {
+     "R": 7,
+     "ball_size": 176,
+     "layer_mass": 16,
+     "layer_over_ball": 0.09090909090909091,
+     "log2_layer": 4.0,
+     "d_N": 11,
+     "c_N": 4,
+     "F_N": 2.75
+    },
+    {
+     "R": 8,
+     "ball_size": 268,
+     "layer_mass": 36,
+     "layer_over_ball": 0.13432835820895522,
+     "log2_layer": 5.169925001442312,
+     "d_N": 20,
+     "c_N": 9,
+     "F_N": 2.2222222222222223
+    }
+   ]
+  },
+  {
+   "name": "gs3",
+   "level": 2,
+   "group_order": 27,
+   "N_order": 3,
+   "N_abelian": true,
+   "access_rows": [
+    {
+     "R": 4,
+     "ball_size": 27,
+     "layer_mass": 3,
+     "layer_over_ball": 0.1111111111111111,
+     "log2_layer": 1.584962500721156,
+     "d_N": 3,
+     "c_N": 3,
+     "F_N": 1.0
+    },
+    {
+     "R": 5,
+     "ball_size": 27,
+     "layer_mass": 3,
+     "layer_over_ball": 0.1111111111111111,
+     "log2_layer": 1.584962500721156,
+     "d_N": 3,
+     "c_N": 3,
+     "F_N": 1.0
+    },
+    {
+     "R": 6,
+     "ball_size": 27,
+     "layer_mass": 3,
+     "layer_over_ball": 0.1111111111111111,
+     "log2_layer": 1.584962500721156,
+     "d_N": 3,
+     "c_N": 3,
+     "F_N": 1.0
+    },
+    {
+     "R": 7,
+     "ball_size": 27,
+     "layer_mass": 3,
+     "layer_over_ball": 0.1111111111111111,
+     "log2_layer": 1.584962500721156,
+     "d_N": 3,
+     "c_N": 3,
+     "F_N": 1.0
+    },
+    {
+     "R": 8,
+     "ball_size": 27,
+     "layer_mass": 3,
+     "layer_over_ball": 0.1111111111111111,
+     "log2_layer": 1.584962500721156,
+     "d_N": 3,
+     "c_N": 3,
+     "F_N": 1.0
+    }
+   ]
+  },
+  {
+   "name": "gs3",
+   "level": 3,
+   "group_order": 2187,
+   "N_order": 243,
+   "N_abelian": false,
+   "access_rows": [
+    {
+     "R": 4,
+     "ball_size": 61,
+     "layer_mass": 9,
+     "layer_over_ball": 0.14754098360655737,
+     "log2_layer": 3.169925001442312,
+     "d_N": 9,
+     "c_N": 3,
+     "F_N": 3.0
+    },
+    {
+     "R": 5,
+     "ball_size": 125,
+     "layer_mass": 17,
+     "layer_over_ball": 0.136,
+     "log2_layer": 4.087462841250339,
+     "d_N": 17,
+     "c_N": 3,
+     "F_N": 5.666666666666667
+    },
+    {
+     "R": 6,
+     "ball_size": 245,
+     "layer_mass": 25,
+     "layer_over_ball": 0.10204081632653061,
+     "log2_layer": 4.643856189774724,
+     "d_N": 25,
+     "c_N": 7,
+     "F_N": 3.5714285714285716
+    },
+    {
+     "R": 7,
+     "ball_size": 445,
+     "layer_mass": 43,
+     "layer_over_ball": 0.09662921348314607,
+     "log2_layer": 5.426264754702098,
+     "d_N": 31,
+     "c_N": 7,
+     "F_N": 4.428571428571429
+    },
+    {
+     "R": 8,
+     "ball_size": 793,
+     "layer_mass": 91,
+     "layer_over_ball": 0.11475409836065574,
+     "log2_layer": 6.507794640198696,
+     "d_N": 67,
+     "c_N": 15,
+     "F_N": 4.466666666666667
+    }
+   ]
+  }
+ ],
+ "naive_addressing_obstruction": {
+  "comment": "distinct-depth disjoint conjugate addressing; partition growth",
+  "rows": [
+   {
+    "R": 4,
+    "subset_count": 7,
+    "log2_count": 2.807354922057604,
+    "log2_over_R": 0.701838730514401
+   },
+   {
+    "R": 8,
+    "subset_count": 25,
+    "log2_count": 4.643856189774724,
+    "log2_over_R": 0.5804820237218405
+   },
+   {
+    "R": 12,
+    "subset_count": 70,
+    "log2_count": 6.129283016944966,
+    "log2_over_R": 0.5107735847454139
+   },
+   {
+    "R": 16,
+    "subset_count": 169,
+    "log2_count": 7.400879436282184,
+    "log2_over_R": 0.4625549647676365
+   },
+   {
+    "R": 20,
+    "subset_count": 371,
+    "log2_count": 8.535275376620802,
+    "log2_over_R": 0.4267637688310401
+   },
+   {
+    "R": 24,
+    "subset_count": 762,
+    "log2_count": 9.573647187493322,
+    "log2_over_R": 0.39890196614555506
+   },
+   {
+    "R": 28,
+    "subset_count": 1483,
+    "log2_count": 10.53430288245463,
+    "log2_over_R": 0.3762251029448082
+   },
+   {
+    "R": 32,
+    "subset_count": 2765,
+    "log2_count": 11.43306376512207,
+    "log2_over_R": 0.35728324266006467
+   },
+   {
+    "R": 40,
+    "subset_count": 8697,
+    "log2_count": 13.086302118782553,
+    "log2_over_R": 0.32715755296956384
+   }
+  ]
+ },
+ "seconds": 0.8
+}

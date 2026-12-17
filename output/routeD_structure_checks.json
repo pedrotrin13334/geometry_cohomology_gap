@@ -1,0 +1,1006 @@
+{
+ "source": "routeD_structure_checks",
+ "z2_automaton98": {
+  "automaton_index_sweep3": 98,
+  "fingerprint": "a3_af24d37a59",
+  "recursion": {
+   "A": "(B,B), root id",
+   "B": "(C,A) sigma, root swap",
+   "C": "(A,A), root id"
+  },
+  "level_rows": [
+   {
+    "n": 1,
+    "order": 2,
+    "order_is_2_pow_n": true,
+    "transitive": true,
+    "generators_commute": true,
+    "exponent": 2,
+    "predicted_invariant_ceil_floor": [
+     2,
+     1
+    ],
+    "relation_C_eq_A_m2_B_m2": true,
+    "block_supported_level1_count": null
+   },
+   {
+    "n": 2,
+    "order": 4,
+    "order_is_2_pow_n": true,
+    "transitive": true,
+    "generators_commute": true,
+    "exponent": 2,
+    "predicted_invariant_ceil_floor": [
+     2,
+     2
+    ],
+    "relation_C_eq_A_m2_B_m2": true,
+    "block_supported_level1_count": 1
+   },
+   {
+    "n": 3,
+    "order": 8,
+    "order_is_2_pow_n": true,
+    "transitive": true,
+    "generators_commute": true,
+    "exponent": 4,
+    "predicted_invariant_ceil_floor": [
+     4,
+     2
+    ],
+    "relation_C_eq_A_m2_B_m2": true,
+    "block_supported_level1_count": 1
+   },
+   {
+    "n": 4,
+    "order": 16,
+    "order_is_2_pow_n": true,
+    "transitive": true,
+    "generators_commute": true,
+    "exponent": 4,
+    "predicted_invariant_ceil_floor": [
+     4,
+     4
+    ],
+    "relation_C_eq_A_m2_B_m2": true,
+    "block_supported_level1_count": 1
+   },
+   {
+    "n": 5,
+    "order": 32,
+    "order_is_2_pow_n": true,
+    "transitive": true,
+    "generators_commute": true,
+    "exponent": 8,
+    "predicted_invariant_ceil_floor": [
+     8,
+     4
+    ],
+    "relation_C_eq_A_m2_B_m2": true,
+    "block_supported_level1_count": 1
+   },
+   {
+    "n": 6,
+    "order": 64,
+    "order_is_2_pow_n": true,
+    "transitive": true,
+    "generators_commute": true,
+    "exponent": 8,
+    "predicted_invariant_ceil_floor": [
+     8,
+     8
+    ],
+    "relation_C_eq_A_m2_B_m2": true,
+    "block_supported_level1_count": 1
+   },
+   {
+    "n": 7,
+    "order": 128,
+    "order_is_2_pow_n": true,
+    "transitive": true,
+    "generators_commute": true,
+    "exponent": 16,
+    "predicted_invariant_ceil_floor": [
+     16,
+     8
+    ],
+    "relation_C_eq_A_m2_B_m2": true,
+    "block_supported_level1_count": 1
+   },
+   {
+    "n": 8,
+    "order": 256,
+    "order_is_2_pow_n": true,
+    "transitive": true,
+    "generators_commute": true,
+    "exponent": 16,
+    "predicted_invariant_ceil_floor": [
+     16,
+     16
+    ],
+    "relation_C_eq_A_m2_B_m2": true,
+    "block_supported_level1_count": 1
+   },
+   {
+    "n": 9,
+    "order": 512,
+    "order_is_2_pow_n": true,
+    "transitive": true,
+    "generators_commute": true,
+    "exponent": 32,
+    "predicted_invariant_ceil_floor": [
+     32,
+     16
+    ],
+    "relation_C_eq_A_m2_B_m2": true,
+    "block_supported_level1_count": 1
+   },
+   {
+    "n": 10,
+    "order": 1024,
+    "order_is_2_pow_n": true,
+    "transitive": true,
+    "generators_commute": true,
+    "exponent": 32,
+    "predicted_invariant_ceil_floor": [
+     32,
+     32
+    ],
+    "relation_C_eq_A_m2_B_m2": true,
+    "block_supported_level1_count": 1
+   }
+  ],
+  "ball_growth_level10": [
+   {
+    "R": 1,
+    "ball": 7
+   },
+   {
+    "R": 2,
+    "ball": 25
+   },
+   {
+    "R": 3,
+    "ball": 53
+   },
+   {
+    "R": 4,
+    "ball": 91
+   },
+   {
+    "R": 5,
+    "ball": 139
+   },
+   {
+    "R": 6,
+    "ball": 197
+   },
+   {
+    "R": 7,
+    "ball": 265
+   },
+   {
+    "R": 8,
+    "ball": 342
+   },
+   {
+    "R": 9,
+    "ball": 424
+   },
+   {
+    "R": 10,
+    "ball": 504
+   },
+   {
+    "R": 11,
+    "ball": 582
+   },
+   {
+    "R": 12,
+    "ball": 660
+   },
+   {
+    "R": 13,
+    "ball": 738
+   },
+   {
+    "R": 14,
+    "ball": 814
+   },
+   {
+    "R": 15,
+    "ball": 890
+   },
+   {
+    "R": 16,
+    "ball": 964
+   },
+   {
+    "R": 17,
+    "ball": 1010
+   },
+   {
+    "R": 18,
+    "ball": 1024
+   },
+   {
+    "R": 19,
+    "ball": 1024
+   }
+  ],
+  "wreath_model_collision": [
+   {
+    "n": 3,
+    "positions": 4,
+    "support_patterns": 16,
+    "distinct_cycle_types": 5,
+    "max_patterns_per_type": 3
+   },
+   {
+    "n": 4,
+    "positions": 8,
+    "support_patterns": 256,
+    "distinct_cycle_types": 9,
+    "max_patterns_per_type": 28
+   }
+  ],
+  "conclusion": "G is a quotient of Z^2 (the relations [A,B]=1 and C=A^-2 B^-2 hold at every level, hence in G), and the recursive kernel computation gives G_n = C_{2^ceil(n/2)} x C_{2^floor(n/2)}, so G = Z^2 exactly. It is level-transitive, has trivial rigid stabilizers, polynomial word growth, and is not virtually free."
+ },
+ "lamplighter": {
+  "automaton_index_sweep3": 687,
+  "recursion": {
+   "a": "(b,a) sigma",
+   "b": "(b,a)"
+  },
+  "level_rows": [
+   {
+    "n": 1,
+    "order": 2,
+    "transitive": true,
+    "block_supported_level1_count": null,
+    "cylinder_fixers_level1": null
+   },
+   {
+    "n": 2,
+    "order": 8,
+    "transitive": true,
+    "block_supported_level1_count": 2,
+    "cylinder_fixers_level1": 2
+   },
+   {
+    "n": 3,
+    "order": 32,
+    "transitive": true,
+    "block_supported_level1_count": 2,
+    "cylinder_fixers_level1": 2
+   },
+   {
+    "n": 4,
+    "order": 64,
+    "transitive": true,
+    "block_supported_level1_count": 1,
+    "cylinder_fixers_level1": 0
+   },
+   {
+    "n": 5,
+    "order": 256,
+    "transitive": true,
+    "block_supported_level1_count": 2,
+    "cylinder_fixers_level1": 2
+   },
+   {
+    "n": 6,
+    "order": 512,
+    "transitive": true,
+    "block_supported_level1_count": 1,
+    "cylinder_fixers_level1": 0
+   },
+   {
+    "n": 7,
+    "order": 1024,
+    "transitive": true,
+    "block_supported_level1_count": 1,
+    "cylinder_fixers_level1": 0
+   }
+  ],
+  "sigma_equals_root_flip_level6": true,
+  "conjugate_lamp_coordinate_sets_level6": [
+   {
+    "k": 0,
+    "distinct_changed_coordinate_sets": 1,
+    "changed_coordinate_sets": [
+     [
+      0
+     ]
+    ]
+   },
+   {
+    "k": 1,
+    "distinct_changed_coordinate_sets": 1,
+    "changed_coordinate_sets": [
+     [
+      0,
+      1
+     ]
+    ]
+   },
+   {
+    "k": 2,
+    "distinct_changed_coordinate_sets": 1,
+    "changed_coordinate_sets": [
+     [
+      0,
+      2
+     ]
+    ]
+   },
+   {
+    "k": 3,
+    "distinct_changed_coordinate_sets": 1,
+    "changed_coordinate_sets": [
+     [
+      0,
+      1,
+      2,
+      3
+     ]
+    ]
+   },
+   {
+    "k": 4,
+    "distinct_changed_coordinate_sets": 1,
+    "changed_coordinate_sets": [
+     [
+      0,
+      4
+     ]
+    ]
+   }
+  ],
+  "gap_checks_outside_stabilizer_size": {
+   "n6": 1,
+   "n7": 1,
+   "n8": 1,
+   "n9": 2,
+   "n10": 1,
+   "n11": 1,
+   "n12": 1
+  },
+  "literature_note": "a=(b,a)sigma, b=(b,a) is the Grigorchuk-Zuk lamplighter automaton generating C2 wr Z; its action on the binary tree boundary is essentially free (Grigorchuk-Savchuk, Contemp. Math. 611, Prop. 3.7-3.8), so all rigid vertex stabilizers are trivial."
+ },
+ "support_pattern_tests": [
+  {
+   "name": "Grigorchuk",
+   "level": 4,
+   "degree": 16,
+   "group_order_at_level": 4096,
+   "ball_rows": [
+    {
+     "R": 1,
+     "ball": 5,
+     "distinct_cycle_types": 5,
+     "distinct_support_patterns": 2
+    },
+    {
+     "R": 2,
+     "ball": 11,
+     "distinct_cycle_types": 8,
+     "distinct_support_patterns": 3
+    },
+    {
+     "R": 3,
+     "ball": 23,
+     "distinct_cycle_types": 8,
+     "distinct_support_patterns": 6
+    },
+    {
+     "R": 4,
+     "ball": 40,
+     "distinct_cycle_types": 12,
+     "distinct_support_patterns": 8
+    },
+    {
+     "R": 5,
+     "ball": 68,
+     "distinct_cycle_types": 12,
+     "distinct_support_patterns": 14
+    },
+    {
+     "R": 6,
+     "ball": 108,
+     "distinct_cycle_types": 12,
+     "distinct_support_patterns": 20
+    },
+    {
+     "R": 7,
+     "ball": 176,
+     "distinct_cycle_types": 12,
+     "distinct_support_patterns": 32
+    }
+   ],
+   "final_ball_size": 176,
+   "final_distinct_cycle_types": 12,
+   "final_distinct_support_patterns": 32,
+   "cycle_types_with_multiple_support_patterns": 11,
+   "support_patterns_with_multiple_cycle_types": 30,
+   "max_support_patterns_per_cycle_type": 16,
+   "max_cycle_types_per_support_pattern": 5,
+   "injection_holds_on_ball": false
+  },
+  {
+   "name": "GS3",
+   "level": 3,
+   "degree": 27,
+   "group_order_at_level": 2187,
+   "ball_rows": [
+    {
+     "R": 1,
+     "ball": 5,
+     "distinct_cycle_types": 3,
+     "distinct_support_patterns": 2
+    },
+    {
+     "R": 2,
+     "ball": 13,
+     "distinct_cycle_types": 4,
+     "distinct_support_patterns": 4
+    },
+    {
+     "R": 3,
+     "ball": 29,
+     "distinct_cycle_types": 4,
+     "distinct_support_patterns": 8
+    },
+    {
+     "R": 4,
+     "ball": 61,
+     "distinct_cycle_types": 6,
+     "distinct_support_patterns": 16
+    },
+    {
+     "R": 5,
+     "ball": 125,
+     "distinct_cycle_types": 6,
+     "distinct_support_patterns": 34
+    }
+   ],
+   "final_ball_size": 125,
+   "final_distinct_cycle_types": 6,
+   "final_distinct_support_patterns": 34,
+   "cycle_types_with_multiple_support_patterns": 5,
+   "support_patterns_with_multiple_cycle_types": 20,
+   "max_support_patterns_per_cycle_type": 21,
+   "max_cycle_types_per_support_pattern": 4,
+   "injection_holds_on_ball": false
+  },
+  {
+   "name": "Bellaterra",
+   "level": 5,
+   "degree": 32,
+   "group_order_at_level": 1024,
+   "ball_rows": [
+    {
+     "R": 1,
+     "ball": 4,
+     "distinct_cycle_types": 3,
+     "distinct_support_patterns": 4
+    },
+    {
+     "R": 2,
+     "ball": 10,
+     "distinct_cycle_types": 5,
+     "distinct_support_patterns": 10
+    },
+    {
+     "R": 3,
+     "ball": 22,
+     "distinct_cycle_types": 5,
+     "distinct_support_patterns": 22
+    },
+    {
+     "R": 4,
+     "ball": 46,
+     "distinct_cycle_types": 7,
+     "distinct_support_patterns": 46
+    },
+    {
+     "R": 5,
+     "ball": 89,
+     "distinct_cycle_types": 8,
+     "distinct_support_patterns": 89
+    },
+    {
+     "R": 6,
+     "ball": 165,
+     "distinct_cycle_types": 10,
+     "distinct_support_patterns": 165
+    },
+    {
+     "R": 7,
+     "ball": 284,
+     "distinct_cycle_types": 10,
+     "distinct_support_patterns": 284
+    },
+    {
+     "R": 8,
+     "ball": 458,
+     "distinct_cycle_types": 12,
+     "distinct_support_patterns": 458
+    }
+   ],
+   "final_ball_size": 458,
+   "final_distinct_cycle_types": 12,
+   "final_distinct_support_patterns": 458,
+   "cycle_types_with_multiple_support_patterns": 11,
+   "support_patterns_with_multiple_cycle_types": 0,
+   "max_support_patterns_per_cycle_type": 148,
+   "max_cycle_types_per_support_pattern": 1,
+   "injection_holds_on_ball": false
+  }
+ ],
+ "named_family_type_fits": {
+  "bellaterra": {
+   "rows": [
+    [
+     0,
+     1,
+     1
+    ],
+    [
+     1,
+     4,
+     3
+    ],
+    [
+     2,
+     10,
+     5
+    ],
+    [
+     3,
+     22,
+     5
+    ],
+    [
+     4,
+     46,
+     7
+    ],
+    [
+     5,
+     94,
+     8
+    ],
+    [
+     6,
+     190,
+     10
+    ],
+    [
+     7,
+     382,
+     11
+    ],
+    [
+     8,
+     766,
+     13
+    ]
+   ],
+   "fit_log_count_vs_R": {
+    "slope": 0.2668990728767093,
+    "intercept": 0.6666558782182086,
+    "r2": 0.8446412672505623
+   },
+   "fit_log_count_vs_sqrt_R": {
+    "slope": 0.8772246842130187,
+    "intercept": 0.14491592947737897,
+    "r2": 0.9819501813749225
+   }
+  },
+  "gs3": {
+   "rows": [
+    [
+     1,
+     5,
+     3
+    ],
+    [
+     2,
+     13,
+     4
+    ],
+    [
+     3,
+     29,
+     4
+    ],
+    [
+     4,
+     61,
+     7
+    ],
+    [
+     5,
+     125,
+     7
+    ],
+    [
+     6,
+     253,
+     11
+    ],
+    [
+     7,
+     509,
+     11
+    ],
+    [
+     8,
+     1021,
+     19
+    ]
+   ],
+   "fit_log_count_vs_R": {
+    "slope": 0.2501618348442399,
+    "intercept": 0.8121780974236328,
+    "r2": 0.9559966036666752
+   },
+   "fit_log_count_vs_sqrt_R": {
+    "slope": 0.9585639630808558,
+    "intercept": -0.015886706556702546,
+    "r2": 0.9238283321815142
+   }
+  },
+  "basilica": {
+   "rows": [
+    [
+     1,
+     5,
+     3
+    ],
+    [
+     2,
+     17,
+     6
+    ],
+    [
+     3,
+     53,
+     8
+    ],
+    [
+     4,
+     153,
+     12
+    ],
+    [
+     5,
+     421,
+     18
+    ],
+    [
+     6,
+     1125,
+     25
+    ],
+    [
+     7,
+     2945,
+     41
+    ],
+    [
+     8,
+     7543,
+     58
+    ],
+    [
+     10,
+     46891,
+     116
+    ],
+    [
+     11,
+     114451,
+     168
+    ],
+    [
+     12,
+     200000,
+     245
+    ]
+   ],
+   "fit_log_count_vs_R": {
+    "slope": 0.38701133787441305,
+    "intercept": 0.9102738797362675,
+    "r2": 0.996519793269816
+   },
+   "fit_log_count_vs_sqrt_R": {
+    "slope": 1.7804745071747616,
+    "intercept": -0.9108080476178899,
+    "r2": 0.9854458173512485
+   }
+  },
+  "hanoi3": {
+   "rows": [
+    [
+     1,
+     4,
+     2
+    ],
+    [
+     2,
+     10,
+     3
+    ],
+    [
+     3,
+     22,
+     4
+    ],
+    [
+     4,
+     46,
+     5
+    ],
+    [
+     5,
+     94,
+     6
+    ],
+    [
+     6,
+     190,
+     9
+    ],
+    [
+     7,
+     382,
+     11
+    ],
+    [
+     8,
+     766,
+     13
+    ],
+    [
+     9,
+     1534,
+     16
+    ],
+    [
+     10,
+     3014,
+     25
+    ],
+    [
+     11,
+     5870,
+     33
+    ],
+    [
+     12,
+     11414,
+     44
+    ],
+    [
+     13,
+     21992,
+     53
+    ],
+    [
+     14,
+     42188,
+     73
+    ]
+   ],
+   "fit_log_count_vs_R": {
+    "slope": 0.2685116671590341,
+    "intercept": 0.5056077475072063,
+    "r2": 0.9961724708965247
+   },
+   "fit_log_count_vs_sqrt_R": {
+    "slope": 1.3090947525116425,
+    "intercept": -0.9025483725517218,
+    "r2": 0.9717926189886186
+   }
+  },
+  "fg": {
+   "rows": [
+    [
+     1,
+     5,
+     3
+    ],
+    [
+     2,
+     13,
+     4
+    ],
+    [
+     3,
+     29,
+     4
+    ],
+    [
+     4,
+     61,
+     6
+    ],
+    [
+     5,
+     125,
+     6
+    ],
+    [
+     6,
+     253,
+     7
+    ],
+    [
+     7,
+     509,
+     7
+    ],
+    [
+     8,
+     1021,
+     10
+    ],
+    [
+     9,
+     2045,
+     10
+    ],
+    [
+     10,
+     4013,
+     16
+    ],
+    [
+     11,
+     7621,
+     16
+    ],
+    [
+     12,
+     14437,
+     25
+    ],
+    [
+     13,
+     27141,
+     25
+    ],
+    [
+     14,
+     50837,
+     30
+    ]
+   ],
+   "fit_log_count_vs_R": {
+    "slope": 0.17534480504568006,
+    "intercept": 0.9231880271103163,
+    "r2": 0.974856242952464
+   },
+   "fit_log_count_vs_sqrt_R": {
+    "slope": 0.8481400180719696,
+    "intercept": 0.021223138484471438,
+    "r2": 0.9360802857222021
+   }
+  },
+  "bellaterra_m8_json": {
+   "rows": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     6,
+     10
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     8,
+     13
+    ],
+    [
+     9,
+     13
+    ],
+    [
+     10,
+     19
+    ],
+    [
+     11,
+     22
+    ],
+    [
+     12,
+     27
+    ],
+    [
+     13,
+     29
+    ],
+    [
+     14,
+     33
+    ]
+   ],
+   "fit_log_count_vs_R": {
+    "slope": 0.20241083391459938,
+    "intercept": 0.8743468675957371,
+    "r2": 0.9094781119758939
+   },
+   "fit_log_count_vs_sqrt_R": {
+    "slope": 0.8903653969442419,
+    "intercept": 0.11895590896485775,
+    "r2": 0.987650363441509
+   }
+  }
+ },
+ "sweep_abelian_scan": {
+  "sweep_total_fingerprints": 42,
+  "level4_order16_abelian_regular_candidates": [
+   {
+    "fingerprint": "a3_06f2a7088a",
+    "orders_levels": [
+     2,
+     4,
+     8,
+     16
+    ],
+    "abelian_invariants_level4": "16",
+    "all_orders_2_pow_n": true
+   },
+   {
+    "fingerprint": "a3_af24d37a59",
+    "orders_levels": [
+     2,
+     4,
+     8,
+     16
+    ],
+    "abelian_invariants_level4": "4,4",
+    "all_orders_2_pow_n": true
+   }
+  ],
+  "atlas_growth_row_automaton98": {
+   "name": "a3_af24d37a59",
+   "degree": 2,
+   "heuristic_label": "exponential",
+   "excluded": 1,
+   "excluded_reason": "heuristic_rate",
+   "order_rate": 0.6931471805599453,
+   "class_rate": 0.6931471805599453,
+   "metabelian": 1,
+   "finite": 0
+  },
+  "note": "The atlas growth table labels a3_af24d37a59 'exponential' although the group is Z^2 (polynomial word growth); the heuristic growth screen measures level-order/class growth with respect to level n, not word-ball growth in R."
+ }
+}

@@ -1,0 +1,138 @@
+{
+ "cases": [
+  {
+   "q": 5,
+   "maskpair": [
+    0,
+    1
+   ],
+   "S": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "A": 10,
+   "S_size": 5,
+   "S_even_count": 3,
+   "S_odd_count": 2,
+   "M2_identity_depth2": true,
+   "comm_M_MH_identity_depth2": true,
+   "H_order_depth2": 25,
+   "Hq_nontrivial": true,
+   "ball_sizes": {
+    "1": 4,
+    "2": 10,
+    "3": 22,
+    "4": 44,
+    "5": 84,
+    "6": 155,
+    "7": 278,
+    "8": 484
+   },
+   "B8": 484,
+   "root_classes": 8,
+   "distinct_cycle_types": 7,
+   "cycle_type_LB": 16,
+   "gap": {
+    "seconds": 30.47,
+    "returncode": 0,
+    "GAPINFO": "Size 250000 Ab [ 5 ] OrdH 25 HqDer true",
+    "GAPEXACT": "Ball 484 ClassesMet 29 GroupClasses 136"
+   }
+  },
+  {
+   "q": 9,
+   "maskpair": [
+    0,
+    3
+   ],
+   "S": [
+    0,
+    1,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14
+   ],
+   "A": 18,
+   "S_size": 9,
+   "S_even_count": 8,
+   "S_odd_count": 1,
+   "M2_identity_depth2": true,
+   "comm_M_MH_identity_depth2": true,
+   "H_order_depth2": 81,
+   "Hq_nontrivial": true,
+   "ball_sizes": {
+    "1": 4,
+    "2": 10,
+    "3": 22,
+    "4": 44,
+    "5": 84,
+    "6": 155,
+    "7": 278,
+    "8": 494
+   },
+   "B8": 494,
+   "root_classes": 13,
+   "distinct_cycle_types": 10,
+   "cycle_type_LB": 28,
+   "gap": {
+    "seconds": 2.09,
+    "returncode": 0,
+    "GAPINFO": "Size 223154201664 Ab [ 9 ] OrdH 81 HqDer true"
+   }
+  },
+  {
+   "q": 11,
+   "maskpair": [
+    0,
+    1
+   ],
+   "S": [
+    0,
+    1,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16,
+    18
+   ],
+   "A": 22,
+   "S_size": 11,
+   "S_even_count": 10,
+   "S_odd_count": 1,
+   "M2_identity_depth2": true,
+   "comm_M_MH_identity_depth2": true,
+   "H_order_depth2": 121,
+   "Hq_nontrivial": true,
+   "ball_sizes": {
+    "1": 4,
+    "2": 10,
+    "3": 22,
+    "4": 44,
+    "5": 84,
+    "6": 155,
+    "7": 278,
+    "8": 490
+   },
+   "B8": 490,
+   "root_classes": 16,
+   "distinct_cycle_types": 5,
+   "cycle_type_LB": 20,
+   "gap": {
+    "seconds": 2.15,
+    "returncode": 0,
+    "GAPINFO": "Size 3213750657762304 Ab [ 11 ] OrdH 121 HqDer true"
+   }
+  }
+ ]
+}

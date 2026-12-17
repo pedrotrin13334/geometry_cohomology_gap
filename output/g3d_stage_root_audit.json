@@ -1,0 +1,276 @@
+{
+ "A_diameter2_collapse_V4": {
+  "total_tables": 6561,
+  "tables_satisfying_V4_short_relators": 21,
+  "level2_order_histogram": {
+   "4": 21
+  },
+  "all_orders_4": true,
+  "non_collapse_examples": [],
+  "note": "diameter<=2 tight-budget collapse validation: any table satisfying the length<=4 defining relators of V4 has G2~=V4 finite."
+ },
+ "B_root_injection_decorated_V4A5": {
+  "n_trials": 240,
+  "n_capped": 80,
+  "n_uncapped": 160,
+  "min_LB_uncapped": 4,
+  "max_LB_uncapped": 39,
+  "n_LB_lt_17": 125,
+  "n_stage1like_beta_ratio": 1,
+  "stage1like_min_LB": 29,
+  "low_LB_examples": [
+   {
+    "trial": 10,
+    "capped": false,
+    "ball": 256,
+    "beta": 0.6931471805599453,
+    "last_ratio": 1.0078740157480315,
+    "LB": 14,
+    "prob": 0.2,
+    "trans": [
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      3,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      3,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   {
+    "trial": 91,
+    "capped": false,
+    "ball": 256,
+    "beta": 0.6931471805599453,
+    "last_ratio": 1.0078740157480315,
+    "LB": 14,
+    "prob": 0.16,
+    "trans": [
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      3,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      3,
+      0
+     ]
+    ]
+   },
+   {
+    "trial": 160,
+    "capped": false,
+    "ball": 256,
+    "beta": 0.6931471805599453,
+    "last_ratio": 1.0078740157480315,
+    "LB": 14,
+    "prob": 0.12,
+    "trans": [
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      2,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      2,
+      0
+     ]
+    ]
+   },
+   {
+    "trial": 173,
+    "capped": false,
+    "ball": 256,
+    "beta": 0.6931471805599453,
+    "last_ratio": 1.0078740157480315,
+    "LB": 14,
+    "prob": 0.25,
+    "trans": [
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      3
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      3,
+      0,
+      0
+     ]
+    ]
+   },
+   {
+    "trial": 0,
+    "capped": false,
+    "ball": 64,
+    "beta": 0.5198603854199589,
+    "last_ratio": 1.0,
+    "LB": 10,
+    "prob": 0.08,
+    "trans": [
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      3,
+      0,
+      2
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ]
+   }
+  ],
+  "stage1like_examples": [
+   {
+    "trial": 61,
+    "capped": false,
+    "ball": 1120,
+    "beta": 0.8776354955361425,
+    "last_ratio": 1.5426997245179064,
+    "LB": 29,
+    "prob": 0.08,
+    "trans": [
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      3,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    ]
+   }
+  ],
+  "structurally_root_injective": true,
+  "orbit_sizes": [
+   1,
+   4
+  ],
+  "decorated_orbits_distinct": true,
+  "note": "P=V4 on 5 letters (regular 4-orbit + fixed letter), active roots are the three nonidentity elements (injective); orbits have distinct sizes so decorated orbits are automatically non-twin."
+ },
+ "C_D29_root_cover_collapse": {
+  "P": "D_29",
+  "P_order": 58,
+  "K(D_29)": 16,
+  "root_cover_size_if_g3_57": 57,
+  "P_minus_1_size": 57,
+  "collapse_theorem": "Lemma G3d-1: root set P\\{1} under tight budget forces G_m~=P (finite), for ANY section assignment.",
+  "conclusion": "The D29 high-g3 example cannot have non-finite level growth under tight E_cl=E_P=16; it is excluded from the stage-1 non-finite window, not a genuine counterexample there."
+ }
+}

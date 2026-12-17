@@ -1,0 +1,283 @@
+{
+ "inversion_parity": [
+  {
+   "q": 5,
+   "mask_pairs": [
+    0,
+    1
+   ],
+   "alphabet": 10,
+   "rows": [
+    {
+     "rotation": 0,
+     "even_masks": 16,
+     "masks_with_nonzero_solution": 12,
+     "max_free_components": 2,
+     "example": [
+      0,
+      10,
+      2
+     ]
+    },
+    {
+     "rotation": 1,
+     "even_masks": 16,
+     "masks_with_nonzero_solution": 0,
+     "max_free_components": 0,
+     "example": null
+    },
+    {
+     "rotation": 2,
+     "even_masks": 16,
+     "masks_with_nonzero_solution": 0,
+     "max_free_components": 0,
+     "example": null
+    },
+    {
+     "rotation": 3,
+     "even_masks": 16,
+     "masks_with_nonzero_solution": 0,
+     "max_free_components": 0,
+     "example": null
+    },
+    {
+     "rotation": 4,
+     "even_masks": 16,
+     "masks_with_nonzero_solution": 0,
+     "max_free_components": 0,
+     "example": null
+    }
+   ],
+   "nonzero_rotation_solution_exists": false,
+   "rot0_solution_examples": [
+    {
+     "masks": 12,
+     "example": [
+      0,
+      10,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "q": 9,
+   "mask_pairs": [
+    0,
+    3
+   ],
+   "alphabet": 18,
+   "rows": [
+    {
+     "rotation": 0,
+     "even_masks": 256,
+     "masks_with_nonzero_solution": 192,
+     "max_free_components": 2,
+     "example": [
+      0,
+      18,
+      2
+     ]
+    },
+    {
+     "rotation": 1,
+     "even_masks": 256,
+     "masks_with_nonzero_solution": 0,
+     "max_free_components": 0,
+     "example": null
+    },
+    {
+     "rotation": 2,
+     "even_masks": 256,
+     "masks_with_nonzero_solution": 0,
+     "max_free_components": 0,
+     "example": null
+    },
+    {
+     "rotation": 3,
+     "even_masks": 256,
+     "masks_with_nonzero_solution": 0,
+     "max_free_components": 0,
+     "example": null
+    },
+    {
+     "rotation": 4,
+     "even_masks": 256,
+     "masks_with_nonzero_solution": 0,
+     "max_free_components": 0,
+     "example": null
+    },
+    {
+     "rotation": 5,
+     "even_masks": 256,
+     "masks_with_nonzero_solution": 0,
+     "max_free_components": 0,
+     "example": null
+    },
+    {
+     "rotation": 6,
+     "even_masks": 256,
+     "masks_with_nonzero_solution": 0,
+     "max_free_components": 0,
+     "example": null
+    },
+    {
+     "rotation": 7,
+     "even_masks": 256,
+     "masks_with_nonzero_solution": 0,
+     "max_free_components": 0,
+     "example": null
+    },
+    {
+     "rotation": 8,
+     "even_masks": 256,
+     "masks_with_nonzero_solution": 0,
+     "max_free_components": 0,
+     "example": null
+    }
+   ],
+   "nonzero_rotation_solution_exists": false,
+   "rot0_solution_examples": [
+    {
+     "masks": 192,
+     "example": [
+      0,
+      18,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "q": 11,
+   "mask_pairs": [
+    0,
+    1
+   ],
+   "alphabet": 22,
+   "rows": [
+    {
+     "rotation": 0,
+     "even_masks": 1024,
+     "masks_with_nonzero_solution": 768,
+     "max_free_components": 2,
+     "example": [
+      0,
+      22,
+      2
+     ]
+    },
+    {
+     "rotation": 1,
+     "even_masks": 1024,
+     "masks_with_nonzero_solution": 0,
+     "max_free_components": 0,
+     "example": null
+    },
+    {
+     "rotation": 2,
+     "even_masks": 1024,
+     "masks_with_nonzero_solution": 0,
+     "max_free_components": 0,
+     "example": null
+    },
+    {
+     "rotation": 3,
+     "even_masks": 1024,
+     "masks_with_nonzero_solution": 0,
+     "max_free_components": 0,
+     "example": null
+    },
+    {
+     "rotation": 4,
+     "even_masks": 1024,
+     "masks_with_nonzero_solution": 0,
+     "max_free_components": 0,
+     "example": null
+    },
+    {
+     "rotation": 5,
+     "even_masks": 1024,
+     "masks_with_nonzero_solution": 0,
+     "max_free_components": 0,
+     "example": null
+    },
+    {
+     "rotation": 6,
+     "even_masks": 1024,
+     "masks_with_nonzero_solution": 0,
+     "max_free_components": 0,
+     "example": null
+    },
+    {
+     "rotation": 7,
+     "even_masks": 1024,
+     "masks_with_nonzero_solution": 0,
+     "max_free_components": 0,
+     "example": null
+    },
+    {
+     "rotation": 8,
+     "even_masks": 1024,
+     "masks_with_nonzero_solution": 0,
+     "max_free_components": 0,
+     "example": null
+    },
+    {
+     "rotation": 9,
+     "even_masks": 1024,
+     "masks_with_nonzero_solution": 0,
+     "max_free_components": 0,
+     "example": null
+    },
+    {
+     "rotation": 10,
+     "even_masks": 1024,
+     "masks_with_nonzero_solution": 0,
+     "max_free_components": 0,
+     "example": null
+    }
+   ],
+   "nonzero_rotation_solution_exists": false,
+   "rot0_solution_examples": [
+    {
+     "masks": 768,
+     "example": [
+      0,
+      22,
+      2
+     ]
+    }
+   ]
+  }
+ ],
+ "pure_v_q11": {
+  "H_order_level2": 11,
+  "H11_identity": true,
+  "M2_order2": true
+ },
+ "relator_lengths": {
+  "q11_standard": {
+   "short_le_8": [
+    "m^2 (len 2)",
+    "[m,m^h] (len 8)"
+   ],
+   "long_gt_8": [
+    "h^11 (len 11)",
+    "[m,m^{h^k}] k=2..5 (len 4k+4 >= 12)",
+    "module product prod_{i=0}^{10} m_i (long)"
+   ]
+  },
+  "q9_standard_mask0_3": {
+   "short_le_8": [
+    "m^2 (len 2)",
+    "[m,m^h] (len 8)"
+   ],
+   "long_gt_8": [
+    "h^9 (len 9)",
+    "[m,m^{h^k}] k>=2 (len >= 12)",
+    "3 module product relations (length > 8)"
+   ]
+  }
+ }
+}

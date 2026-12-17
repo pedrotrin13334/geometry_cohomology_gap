@@ -1,0 +1,100 @@
+{
+ "meta": {
+  "script": "scripts/g2e_root_class_tariff.py",
+  "date": "2026-12-17",
+  "note": "Root-class tariff certificate; no shared docs edited."
+ },
+ "root_class_tariff": {
+  "5": {
+   "q": 5,
+   "maskpair": [
+    0,
+    1
+   ],
+   "A": 10,
+   "P_order": 80,
+   "diameter_standard_h_m": 7,
+   "P_conjugacy_classes": 8,
+   "B8_size": 80,
+   "E_P_B8_exact": 8,
+   "slack_16_minus_E_P": 8,
+   "B8_class_size_distribution": {
+    "1": 1,
+    "5": 3,
+    "16": 4
+   },
+   "all_class_size_distribution": {
+    "1": 1,
+    "5": 3,
+    "16": 4
+   },
+   "excluded_P_classes": 0,
+   "excluded_elements": 0,
+   "excluded_class_types": {},
+   "all_P_classes_met_by_B8": true,
+   "note": "Every element of B_8(G_2), in particular every state generator (length 1), projects into B_8(P_q) under the standard h,m word metric only if its root word uses h,m; for general extra roots the valid statement is: B_8(G_2) meets at most 16 P_q-classes in total, and the standard h,m lifts already meet E_P distinct ones, so at most 16-E_P additional P_q-classes can occur. For q=11 the slack is 0, forcing absorption into the 16 standard classes."
+  },
+  "9": {
+   "q": 9,
+   "maskpair": [
+    0,
+    3
+   ],
+   "A": 18,
+   "P_order": 576,
+   "diameter_standard_h_m": 12,
+   "P_conjugacy_classes": 16,
+   "B8_size": 342,
+   "E_P_B8_exact": 13,
+   "slack_16_minus_E_P": 3,
+   "B8_class_size_distribution": {
+    "1": 1,
+    "9": 4,
+    "64": 8
+   },
+   "all_class_size_distribution": {
+    "1": 1,
+    "9": 7,
+    "64": 8
+   },
+   "excluded_P_classes": 3,
+   "excluded_elements": 27,
+   "excluded_class_types": {
+    "translation": 3
+   },
+   "all_P_classes_met_by_B8": false,
+   "note": "Every element of B_8(G_2), in particular every state generator (length 1), projects into B_8(P_q) under the standard h,m word metric only if its root word uses h,m; for general extra roots the valid statement is: B_8(G_2) meets at most 16 P_q-classes in total, and the standard h,m lifts already meet E_P distinct ones, so at most 16-E_P additional P_q-classes can occur. For q=11 the slack is 0, forcing absorption into the 16 standard classes."
+  },
+  "11": {
+   "q": 11,
+   "maskpair": [
+    0,
+    1
+   ],
+   "A": 22,
+   "P_order": 11264,
+   "diameter_standard_h_m": 17,
+   "P_conjugacy_classes": 104,
+   "B8_size": 466,
+   "E_P_B8_exact": 16,
+   "slack_16_minus_E_P": 0,
+   "B8_class_size_distribution": {
+    "1": 1,
+    "11": 5,
+    "1024": 10
+   },
+   "all_class_size_distribution": {
+    "1": 1,
+    "11": 93,
+    "1024": 10
+   },
+   "excluded_P_classes": 88,
+   "excluded_elements": 968,
+   "excluded_class_types": {
+    "translation": 88
+   },
+   "all_P_classes_met_by_B8": false,
+   "note": "Every element of B_8(G_2), in particular every state generator (length 1), projects into B_8(P_q) under the standard h,m word metric only if its root word uses h,m; for general extra roots the valid statement is: B_8(G_2) meets at most 16 P_q-classes in total, and the standard h,m lifts already meet E_P distinct ones, so at most 16-E_P additional P_q-classes can occur. For q=11 the slack is 0, forcing absorption into the 16 standard classes."
+  }
+ }
+}

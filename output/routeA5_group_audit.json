@@ -1,0 +1,6842 @@
+{
+ "generated_note": "exact finite-level permutation quotients",
+ "families": {
+  "grigorchuk": {
+   "2": {
+    "level": 2,
+    "degree": 4,
+    "order": 8,
+    "log2_order": 3.0,
+    "capped": false,
+    "num_cycle_types": 4,
+    "cycle_types": [
+     {
+      "type": [
+       4
+      ],
+      "count": 2
+     },
+     {
+      "type": [
+       2,
+       2
+      ],
+      "count": 3
+     },
+     {
+      "type": [
+       1,
+       1,
+       2
+      ],
+      "count": 2
+     },
+     {
+      "type": [
+       1,
+       1,
+       1,
+       1
+      ],
+      "count": 1
+     }
+    ],
+    "max_disjoint_non1_spectrum_family": [
+     {
+      "cycle_type": [
+       4
+      ],
+      "spectrum": [
+       4
+      ]
+     },
+     {
+      "cycle_type": [
+       2,
+       2
+      ],
+      "spectrum": [
+       2
+      ]
+     }
+    ],
+    "pgroup_spectrum_cap_r": 2,
+    "pure_root_layer_witnesses": [
+     {
+      "depth": 1,
+      "num_vertices": 2,
+      "num_witness_vertices": 2,
+      "min_len": 1,
+      "best_vertex": "0"
+     }
+    ],
+    "localized_vertices": [
+     {
+      "vertex": "0",
+      "depth": 1,
+      "num_supported_nonid": 1,
+      "num_local_types": 1,
+      "min_len_by_type": [
+       [
+        [
+         2
+        ],
+        1
+       ]
+      ],
+      "nontrivial_local_types": [
+       [
+        [
+         2
+        ],
+        1
+       ]
+      ],
+      "nontrivial_local_root_perms": {
+       "10": 1
+      },
+      "max_disjoint_spectrum_local_types": [
+       {
+        "cycle_type": [
+         2
+        ],
+        "spectrum": [
+         2
+        ]
+       }
+      ],
+      "multiset_injectivity_test": {
+       "t": 1,
+       "k": 2,
+       "num_multisets": 1,
+       "num_distinct_unions": 1,
+       "injective": true,
+       "collisions_sample": []
+      }
+     },
+     {
+      "vertex": "1",
+      "depth": 1,
+      "num_supported_nonid": 1,
+      "num_local_types": 1,
+      "min_len_by_type": [
+       [
+        [
+         2
+        ],
+        3
+       ]
+      ],
+      "nontrivial_local_types": [
+       [
+        [
+         2
+        ],
+        3
+       ]
+      ],
+      "nontrivial_local_root_perms": {
+       "10": 3
+      },
+      "max_disjoint_spectrum_local_types": [
+       {
+        "cycle_type": [
+         2
+        ],
+        "spectrum": [
+         2
+        ]
+       }
+      ],
+      "multiset_injectivity_test": {
+       "t": 1,
+       "k": 2,
+       "num_multisets": 1,
+       "num_distinct_unions": 1,
+       "injective": true,
+       "collisions_sample": []
+      }
+     }
+    ],
+    "seconds": 0.0
+   },
+   "3": {
+    "level": 3,
+    "degree": 8,
+    "order": 128,
+    "log2_order": 7.0,
+    "capped": false,
+    "num_cycle_types": 10,
+    "cycle_types": [
+     {
+      "type": [
+       8
+      ],
+      "count": 16
+     },
+     {
+      "type": [
+       4,
+       4
+      ],
+      "count": 28
+     },
+     {
+      "type": [
+       2,
+       2,
+       4
+      ],
+      "count": 28
+     },
+     {
+      "type": [
+       1,
+       1,
+       2,
+       4
+      ],
+      "count": 8
+     },
+     {
+      "type": [
+       2,
+       2,
+       2,
+       2
+      ],
+      "count": 17
+     },
+     {
+      "type": [
+       1,
+       1,
+       1,
+       1,
+       4
+      ],
+      "count": 4
+     },
+     {
+      "type": [
+       1,
+       1,
+       2,
+       2,
+       2
+      ],
+      "count": 12
+     },
+     {
+      "type": [
+       1,
+       1,
+       1,
+       1,
+       2,
+       2
+      ],
+      "count": 10
+     },
+     {
+      "type": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       2
+      ],
+      "count": 4
+     },
+     {
+      "type": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "count": 1
+     }
+    ],
+    "max_disjoint_non1_spectrum_family": [
+     {
+      "cycle_type": [
+       8
+      ],
+      "spectrum": [
+       8
+      ]
+     },
+     {
+      "cycle_type": [
+       4,
+       4
+      ],
+      "spectrum": [
+       4
+      ]
+     },
+     {
+      "cycle_type": [
+       2,
+       2,
+       2,
+       2
+      ],
+      "spectrum": [
+       2
+      ]
+     }
+    ],
+    "pgroup_spectrum_cap_r": 3,
+    "pure_root_layer_witnesses": [
+     {
+      "depth": 1,
+      "num_vertices": 2,
+      "num_witness_vertices": 2,
+      "min_len": 1,
+      "best_vertex": "0"
+     },
+     {
+      "depth": 2,
+      "num_vertices": 4,
+      "num_witness_vertices": 4,
+      "min_len": 1,
+      "best_vertex": "10"
+     }
+    ],
+    "localized_vertices": [
+     {
+      "vertex": "0",
+      "depth": 1,
+      "num_supported_nonid": 7,
+      "num_local_types": 3,
+      "min_len_by_type": [
+       [
+        [
+         2,
+         2
+        ],
+        1
+       ],
+       [
+        [
+         1,
+         1,
+         2
+        ],
+        3
+       ],
+       [
+        [
+         4
+        ],
+        4
+       ]
+      ],
+      "nontrivial_local_types": [
+       [
+        [
+         2,
+         2
+        ],
+        1
+       ],
+       [
+        [
+         1,
+         1,
+         2
+        ],
+        3
+       ],
+       [
+        [
+         4
+        ],
+        4
+       ]
+      ],
+      "nontrivial_local_root_perms": {
+       "10": 1
+      },
+      "max_disjoint_spectrum_local_types": [
+       {
+        "cycle_type": [
+         2,
+         2
+        ],
+        "spectrum": [
+         2
+        ]
+       },
+       {
+        "cycle_type": [
+         4
+        ],
+        "spectrum": [
+         4
+        ]
+       }
+      ],
+      "multiset_injectivity_test": {
+       "t": 3,
+       "k": 2,
+       "num_multisets": 6,
+       "num_distinct_unions": 6,
+       "injective": true,
+       "collisions_sample": []
+      }
+     },
+     {
+      "vertex": "1",
+      "depth": 1,
+      "num_supported_nonid": 7,
+      "num_local_types": 3,
+      "min_len_by_type": [
+       [
+        [
+         1,
+         1,
+         2
+        ],
+        1
+       ],
+       [
+        [
+         2,
+         2
+        ],
+        3
+       ],
+       [
+        [
+         4
+        ],
+        4
+       ]
+      ],
+      "nontrivial_local_types": [
+       [
+        [
+         1,
+         1,
+         2
+        ],
+        1
+       ],
+       [
+        [
+         2,
+         2
+        ],
+        3
+       ],
+       [
+        [
+         4
+        ],
+        4
+       ]
+      ],
+      "nontrivial_local_root_perms": {
+       "10": 3
+      },
+      "max_disjoint_spectrum_local_types": [
+       {
+        "cycle_type": [
+         1,
+         1,
+         2
+        ],
+        "spectrum": [
+         2
+        ]
+       },
+       {
+        "cycle_type": [
+         4
+        ],
+        "spectrum": [
+         4
+        ]
+       }
+      ],
+      "multiset_injectivity_test": {
+       "t": 3,
+       "k": 2,
+       "num_multisets": 6,
+       "num_distinct_unions": 6,
+       "injective": true,
+       "collisions_sample": []
+      }
+     },
+     {
+      "vertex": "00",
+      "depth": 2,
+      "num_supported_nonid": 1,
+      "num_local_types": 1,
+      "min_len_by_type": [
+       [
+        [
+         2
+        ],
+        3
+       ]
+      ],
+      "nontrivial_local_types": [
+       [
+        [
+         2
+        ],
+        3
+       ]
+      ],
+      "nontrivial_local_root_perms": {
+       "10": 3
+      },
+      "max_disjoint_spectrum_local_types": [
+       {
+        "cycle_type": [
+         2
+        ],
+        "spectrum": [
+         2
+        ]
+       }
+      ]
+     },
+     {
+      "vertex": "01",
+      "depth": 2,
+      "num_supported_nonid": 1,
+      "num_local_types": 1,
+      "min_len_by_type": [
+       [
+        [
+         2
+        ],
+        5
+       ]
+      ],
+      "nontrivial_local_types": [
+       [
+        [
+         2
+        ],
+        5
+       ]
+      ],
+      "nontrivial_local_root_perms": {
+       "10": 5
+      },
+      "max_disjoint_spectrum_local_types": [
+       {
+        "cycle_type": [
+         2
+        ],
+        "spectrum": [
+         2
+        ]
+       }
+      ]
+     },
+     {
+      "vertex": "10",
+      "depth": 2,
+      "num_supported_nonid": 1,
+      "num_local_types": 1,
+      "min_len_by_type": [
+       [
+        [
+         2
+        ],
+        1
+       ]
+      ],
+      "nontrivial_local_types": [
+       [
+        [
+         2
+        ],
+        1
+       ]
+      ],
+      "nontrivial_local_root_perms": {
+       "10": 1
+      },
+      "max_disjoint_spectrum_local_types": [
+       {
+        "cycle_type": [
+         2
+        ],
+        "spectrum": [
+         2
+        ]
+       }
+      ]
+     },
+     {
+      "vertex": "11",
+      "depth": 2,
+      "num_supported_nonid": 1,
+      "num_local_types": 1,
+      "min_len_by_type": [
+       [
+        [
+         2
+        ],
+        7
+       ]
+      ],
+      "nontrivial_local_types": [
+       [
+        [
+         2
+        ],
+        7
+       ]
+      ],
+      "nontrivial_local_root_perms": {
+       "10": 7
+      },
+      "max_disjoint_spectrum_local_types": [
+       {
+        "cycle_type": [
+         2
+        ],
+        "spectrum": [
+         2
+        ]
+       }
+      ]
+     }
+    ],
+    "seconds": 0.0
+   },
+   "4": {
+    "level": 4,
+    "degree": 16,
+    "order": 4096,
+    "log2_order": 12.0,
+    "capped": false,
+    "num_cycle_types": 28,
+    "cycle_types": [
+     {
+      "type": [
+       8,
+       8
+      ],
+      "count": 768
+     },
+     {
+      "type": [
+       4,
+       4,
+       8
+      ],
+      "count": 512
+     },
+     {
+      "type": [
+       2,
+       2,
+       4,
+       8
+      ],
+      "count": 128
+     },
+     {
+      "type": [
+       4,
+       4,
+       4,
+       4
+      ],
+      "count": 208
+     },
+     {
+      "type": [
+       1,
+       1,
+       2,
+       4,
+       8
+      ],
+      "count": 128
+     },
+     {
+      "type": [
+       2,
+       2,
+       2,
+       2,
+       8
+      ],
+      "count": 64
+     },
+     {
+      "type": [
+       2,
+       2,
+       4,
+       4,
+       4
+      ],
+      "count": 832
+     },
+     {
+      "type": [
+       1,
+       1,
+       2,
+       2,
+       2,
+       8
+      ],
+      "count": 64
+     },
+     {
+      "type": [
+       1,
+       1,
+       2,
+       4,
+       4,
+       4
+      ],
+      "count": 64
+     },
+     {
+      "type": [
+       2,
+       2,
+       2,
+       2,
+       4,
+       4
+      ],
+      "count": 312
+     },
+     {
+      "type": [
+       1,
+       1,
+       1,
+       1,
+       2,
+       2,
+       8
+      ],
+      "count": 64
+     },
+     {
+      "type": [
+       1,
+       1,
+       2,
+       2,
+       2,
+       4,
+       4
+      ],
+      "count": 96
+     },
+     {
+      "type": [
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       4
+      ],
+      "count": 96
+     },
+     {
+      "type": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       2,
+       8
+      ],
+      "count": 64
+     },
+     {
+      "type": [
+       1,
+       1,
+       1,
+       1,
+       2,
+       2,
+       4,
+       4
+      ],
+      "count": 80
+     },
+     {
+      "type": [
+       1,
+       1,
+       2,
+       2,
+       2,
+       2,
+       2,
+       4
+      ],
+      "count": 64
+     },
+     {
+      "type": [
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2
+      ],
+      "count": 113
+     },
+     {
+      "type": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       2,
+       4,
+       4
+      ],
+      "count": 32
+     },
+     {
+      "type": [
+       1,
+       1,
+       1,
+       1,
+       2,
+       2,
+       2,
+       2,
+       4
+      ],
+      "count": 64
+     },
+     {
+      "type": [
+       1,
+       1,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2
+      ],
+      "count": 48
+     },
+     {
+      "type": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       4,
+       4
+      ],
+      "count": 24
+     },
+     {
+      "type": [
+       1,
+       1,
+       1,
+       1,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2
+      ],
+      "count": 132
+     },
+     {
+      "type": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       2,
+       2,
+       4
+      ],
+      "count": 32
+     },
+     {
+      "type": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       2,
+       2,
+       2,
+       2,
+       2
+      ],
+      "count": 64
+     },
+     {
+      "type": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       2,
+       2,
+       2,
+       2
+      ],
+      "count": 22
+     },
+     {
+      "type": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       2,
+       2,
+       2
+      ],
+      "count": 16
+     },
+     {
+      "type": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       2,
+       2
+      ],
+      "count": 4
+     },
+     {
+      "type": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "count": 1
+     }
+    ],
+    "max_disjoint_non1_spectrum_family": [
+     {
+      "cycle_type": [
+       8,
+       8
+      ],
+      "spectrum": [
+       8
+      ]
+     },
+     {
+      "cycle_type": [
+       4,
+       4,
+       4,
+       4
+      ],
+      "spectrum": [
+       4
+      ]
+     },
+     {
+      "cycle_type": [
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2
+      ],
+      "spectrum": [
+       2
+      ]
+     }
+    ],
+    "pgroup_spectrum_cap_r": 4,
+    "pure_root_layer_witnesses": [
+     {
+      "depth": 1,
+      "num_vertices": 2,
+      "num_witness_vertices": 0,
+      "min_len": null,
+      "best_vertex": null
+     },
+     {
+      "depth": 2,
+      "num_vertices": 4,
+      "num_witness_vertices": 0,
+      "min_len": null,
+      "best_vertex": null
+     },
+     {
+      "depth": 3,
+      "num_vertices": 8,
+      "num_witness_vertices": 0,
+      "min_len": null,
+      "best_vertex": null
+     }
+    ],
+    "localized_vertices": [
+     {
+      "vertex": "0",
+      "depth": 1,
+      "num_supported_nonid": 15,
+      "num_local_types": 4,
+      "min_len_by_type": [
+       [
+        [
+         1,
+         1,
+         2,
+         2,
+         2
+        ],
+        3
+       ],
+       [
+        [
+         4,
+         4
+        ],
+        8
+       ],
+       [
+        [
+         1,
+         1,
+         1,
+         1,
+         2,
+         2
+        ],
+        16
+       ],
+       [
+        [
+         2,
+         2,
+         2,
+         2
+        ],
+        16
+       ]
+      ],
+      "nontrivial_local_types": [
+       [
+        [
+         1,
+         1,
+         2,
+         2,
+         2
+        ],
+        3
+       ],
+       [
+        [
+         4,
+         4
+        ],
+        8
+       ],
+       [
+        [
+         1,
+         1,
+         1,
+         1,
+         2,
+         2
+        ],
+        16
+       ],
+       [
+        [
+         2,
+         2,
+         2,
+         2
+        ],
+        16
+       ]
+      ],
+      "nontrivial_local_root_perms": {},
+      "max_disjoint_spectrum_local_types": [
+       {
+        "cycle_type": [
+         1,
+         1,
+         2,
+         2,
+         2
+        ],
+        "spectrum": [
+         2
+        ]
+       },
+       {
+        "cycle_type": [
+         4,
+         4
+        ],
+        "spectrum": [
+         4
+        ]
+       }
+      ],
+      "multiset_injectivity_test": {
+       "t": 4,
+       "k": 2,
+       "num_multisets": 10,
+       "num_distinct_unions": 9,
+       "injective": false,
+       "collisions_sample": [
+        {
+         "types_a": [
+          [
+           1,
+           1,
+           2,
+           2,
+           2
+          ],
+          [
+           1,
+           1,
+           2,
+           2,
+           2
+          ]
+         ],
+         "types_b": [
+          [
+           1,
+           1,
+           1,
+           1,
+           2,
+           2
+          ],
+          [
+           2,
+           2,
+           2,
+           2
+          ]
+         ],
+         "union": [
+          [
+           1,
+           4
+          ],
+          [
+           2,
+           6
+          ]
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "vertex": "1",
+      "depth": 1,
+      "num_supported_nonid": 15,
+      "num_local_types": 4,
+      "min_len_by_type": [
+       [
+        [
+         1,
+         1,
+         2,
+         2,
+         2
+        ],
+        1
+       ],
+       [
+        [
+         4,
+         4
+        ],
+        8
+       ],
+       [
+        [
+         1,
+         1,
+         1,
+         1,
+         2,
+         2
+        ],
+        16
+       ],
+       [
+        [
+         2,
+         2,
+         2,
+         2
+        ],
+        16
+       ]
+      ],
+      "nontrivial_local_types": [
+       [
+        [
+         1,
+         1,
+         2,
+         2,
+         2
+        ],
+        1
+       ],
+       [
+        [
+         4,
+         4
+        ],
+        8
+       ],
+       [
+        [
+         1,
+         1,
+         1,
+         1,
+         2,
+         2
+        ],
+        16
+       ],
+       [
+        [
+         2,
+         2,
+         2,
+         2
+        ],
+        16
+       ]
+      ],
+      "nontrivial_local_root_perms": {},
+      "max_disjoint_spectrum_local_types": [
+       {
+        "cycle_type": [
+         1,
+         1,
+         2,
+         2,
+         2
+        ],
+        "spectrum": [
+         2
+        ]
+       },
+       {
+        "cycle_type": [
+         4,
+         4
+        ],
+        "spectrum": [
+         4
+        ]
+       }
+      ],
+      "multiset_injectivity_test": {
+       "t": 4,
+       "k": 2,
+       "num_multisets": 10,
+       "num_distinct_unions": 9,
+       "injective": false,
+       "collisions_sample": [
+        {
+         "types_a": [
+          [
+           1,
+           1,
+           2,
+           2,
+           2
+          ],
+          [
+           1,
+           1,
+           2,
+           2,
+           2
+          ]
+         ],
+         "types_b": [
+          [
+           1,
+           1,
+           1,
+           1,
+           2,
+           2
+          ],
+          [
+           2,
+           2,
+           2,
+           2
+          ]
+         ],
+         "union": [
+          [
+           1,
+           4
+          ],
+          [
+           2,
+           6
+          ]
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "vertex": "00",
+      "depth": 2,
+      "num_supported_nonid": 1,
+      "num_local_types": 1,
+      "min_len_by_type": [
+       [
+        [
+         2,
+         2
+        ],
+        16
+       ]
+      ],
+      "nontrivial_local_types": [
+       [
+        [
+         2,
+         2
+        ],
+        16
+       ]
+      ],
+      "nontrivial_local_root_perms": {},
+      "max_disjoint_spectrum_local_types": [
+       {
+        "cycle_type": [
+         2,
+         2
+        ],
+        "spectrum": [
+         2
+        ]
+       }
+      ]
+     },
+     {
+      "vertex": "01",
+      "depth": 2,
+      "num_supported_nonid": 1,
+      "num_local_types": 1,
+      "min_len_by_type": [
+       [
+        [
+         2,
+         2
+        ],
+        16
+       ]
+      ],
+      "nontrivial_local_types": [
+       [
+        [
+         2,
+         2
+        ],
+        16
+       ]
+      ],
+      "nontrivial_local_root_perms": {},
+      "max_disjoint_spectrum_local_types": [
+       {
+        "cycle_type": [
+         2,
+         2
+        ],
+        "spectrum": [
+         2
+        ]
+       }
+      ]
+     },
+     {
+      "vertex": "10",
+      "depth": 2,
+      "num_supported_nonid": 1,
+      "num_local_types": 1,
+      "min_len_by_type": [
+       [
+        [
+         2,
+         2
+        ],
+        16
+       ]
+      ],
+      "nontrivial_local_types": [
+       [
+        [
+         2,
+         2
+        ],
+        16
+       ]
+      ],
+      "nontrivial_local_root_perms": {},
+      "max_disjoint_spectrum_local_types": [
+       {
+        "cycle_type": [
+         2,
+         2
+        ],
+        "spectrum": [
+         2
+        ]
+       }
+      ]
+     },
+     {
+      "vertex": "11",
+      "depth": 2,
+      "num_supported_nonid": 1,
+      "num_local_types": 1,
+      "min_len_by_type": [
+       [
+        [
+         2,
+         2
+        ],
+        16
+       ]
+      ],
+      "nontrivial_local_types": [
+       [
+        [
+         2,
+         2
+        ],
+        16
+       ]
+      ],
+      "nontrivial_local_root_perms": {},
+      "max_disjoint_spectrum_local_types": [
+       {
+        "cycle_type": [
+         2,
+         2
+        ],
+        "spectrum": [
+         2
+        ]
+       }
+      ]
+     },
+     {
+      "vertex": "000",
+      "depth": 3,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "001",
+      "depth": 3,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "010",
+      "depth": 3,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "011",
+      "depth": 3,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "100",
+      "depth": 3,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "101",
+      "depth": 3,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "110",
+      "depth": 3,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "111",
+      "depth": 3,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     }
+    ],
+    "seconds": 0.09
+   }
+  },
+  "basilica": {
+   "2": {
+    "level": 2,
+    "degree": 4,
+    "order": 8,
+    "log2_order": 3.0,
+    "capped": false,
+    "num_cycle_types": 4,
+    "cycle_types": [
+     {
+      "type": [
+       4
+      ],
+      "count": 2
+     },
+     {
+      "type": [
+       2,
+       2
+      ],
+      "count": 3
+     },
+     {
+      "type": [
+       1,
+       1,
+       2
+      ],
+      "count": 2
+     },
+     {
+      "type": [
+       1,
+       1,
+       1,
+       1
+      ],
+      "count": 1
+     }
+    ],
+    "max_disjoint_non1_spectrum_family": [
+     {
+      "cycle_type": [
+       4
+      ],
+      "spectrum": [
+       4
+      ]
+     },
+     {
+      "cycle_type": [
+       2,
+       2
+      ],
+      "spectrum": [
+       2
+      ]
+     }
+    ],
+    "pgroup_spectrum_cap_r": 2,
+    "pure_root_layer_witnesses": [
+     {
+      "depth": 1,
+      "num_vertices": 2,
+      "num_witness_vertices": 2,
+      "min_len": 1,
+      "best_vertex": "1"
+     }
+    ],
+    "localized_vertices": [
+     {
+      "vertex": "0",
+      "depth": 1,
+      "num_supported_nonid": 1,
+      "num_local_types": 1,
+      "min_len_by_type": [
+       [
+        [
+         2
+        ],
+        3
+       ]
+      ],
+      "nontrivial_local_types": [
+       [
+        [
+         2
+        ],
+        3
+       ]
+      ],
+      "nontrivial_local_root_perms": {
+       "10": 3
+      },
+      "max_disjoint_spectrum_local_types": [
+       {
+        "cycle_type": [
+         2
+        ],
+        "spectrum": [
+         2
+        ]
+       }
+      ],
+      "multiset_injectivity_test": {
+       "t": 1,
+       "k": 2,
+       "num_multisets": 1,
+       "num_distinct_unions": 1,
+       "injective": true,
+       "collisions_sample": []
+      }
+     },
+     {
+      "vertex": "1",
+      "depth": 1,
+      "num_supported_nonid": 1,
+      "num_local_types": 1,
+      "min_len_by_type": [
+       [
+        [
+         2
+        ],
+        1
+       ]
+      ],
+      "nontrivial_local_types": [
+       [
+        [
+         2
+        ],
+        1
+       ]
+      ],
+      "nontrivial_local_root_perms": {
+       "10": 1
+      },
+      "max_disjoint_spectrum_local_types": [
+       {
+        "cycle_type": [
+         2
+        ],
+        "spectrum": [
+         2
+        ]
+       }
+      ],
+      "multiset_injectivity_test": {
+       "t": 1,
+       "k": 2,
+       "num_multisets": 1,
+       "num_distinct_unions": 1,
+       "injective": true,
+       "collisions_sample": []
+      }
+     }
+    ],
+    "seconds": 0.0
+   },
+   "3": {
+    "level": 3,
+    "degree": 8,
+    "order": 64,
+    "log2_order": 6.0,
+    "capped": false,
+    "num_cycle_types": 7,
+    "cycle_types": [
+     {
+      "type": [
+       8
+      ],
+      "count": 16
+     },
+     {
+      "type": [
+       4,
+       4
+      ],
+      "count": 4
+     },
+     {
+      "type": [
+       2,
+       2,
+       4
+      ],
+      "count": 16
+     },
+     {
+      "type": [
+       1,
+       1,
+       2,
+       4
+      ],
+      "count": 8
+     },
+     {
+      "type": [
+       2,
+       2,
+       2,
+       2
+      ],
+      "count": 9
+     },
+     {
+      "type": [
+       1,
+       1,
+       1,
+       1,
+       2,
+       2
+      ],
+      "count": 10
+     },
+     {
+      "type": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "count": 1
+     }
+    ],
+    "max_disjoint_non1_spectrum_family": [
+     {
+      "cycle_type": [
+       8
+      ],
+      "spectrum": [
+       8
+      ]
+     },
+     {
+      "cycle_type": [
+       4,
+       4
+      ],
+      "spectrum": [
+       4
+      ]
+     },
+     {
+      "cycle_type": [
+       2,
+       2,
+       2,
+       2
+      ],
+      "spectrum": [
+       2
+      ]
+     }
+    ],
+    "pgroup_spectrum_cap_r": 3,
+    "pure_root_layer_witnesses": [
+     {
+      "depth": 1,
+      "num_vertices": 2,
+      "num_witness_vertices": 2,
+      "min_len": 1,
+      "best_vertex": "1"
+     },
+     {
+      "depth": 2,
+      "num_vertices": 4,
+      "num_witness_vertices": 0,
+      "min_len": null,
+      "best_vertex": null
+     }
+    ],
+    "localized_vertices": [
+     {
+      "vertex": "0",
+      "depth": 1,
+      "num_supported_nonid": 3,
+      "num_local_types": 1,
+      "min_len_by_type": [
+       [
+        [
+         2,
+         2
+        ],
+        3
+       ]
+      ],
+      "nontrivial_local_types": [
+       [
+        [
+         2,
+         2
+        ],
+        3
+       ]
+      ],
+      "nontrivial_local_root_perms": {
+       "10": 3
+      },
+      "max_disjoint_spectrum_local_types": [
+       {
+        "cycle_type": [
+         2,
+         2
+        ],
+        "spectrum": [
+         2
+        ]
+       }
+      ],
+      "multiset_injectivity_test": {
+       "t": 1,
+       "k": 2,
+       "num_multisets": 1,
+       "num_distinct_unions": 1,
+       "injective": true,
+       "collisions_sample": []
+      }
+     },
+     {
+      "vertex": "1",
+      "depth": 1,
+      "num_supported_nonid": 3,
+      "num_local_types": 1,
+      "min_len_by_type": [
+       [
+        [
+         2,
+         2
+        ],
+        1
+       ]
+      ],
+      "nontrivial_local_types": [
+       [
+        [
+         2,
+         2
+        ],
+        1
+       ]
+      ],
+      "nontrivial_local_root_perms": {
+       "10": 1
+      },
+      "max_disjoint_spectrum_local_types": [
+       {
+        "cycle_type": [
+         2,
+         2
+        ],
+        "spectrum": [
+         2
+        ]
+       }
+      ],
+      "multiset_injectivity_test": {
+       "t": 1,
+       "k": 2,
+       "num_multisets": 1,
+       "num_distinct_unions": 1,
+       "injective": true,
+       "collisions_sample": []
+      }
+     },
+     {
+      "vertex": "00",
+      "depth": 2,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {},
+      "max_disjoint_spectrum_local_types": []
+     },
+     {
+      "vertex": "01",
+      "depth": 2,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {},
+      "max_disjoint_spectrum_local_types": []
+     },
+     {
+      "vertex": "10",
+      "depth": 2,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {},
+      "max_disjoint_spectrum_local_types": []
+     },
+     {
+      "vertex": "11",
+      "depth": 2,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {},
+      "max_disjoint_spectrum_local_types": []
+     }
+    ],
+    "seconds": 0.0
+   },
+   "4": {
+    "level": 4,
+    "degree": 16,
+    "order": 4096,
+    "log2_order": 12.0,
+    "capped": false,
+    "num_cycle_types": 21,
+    "cycle_types": [
+     {
+      "type": [
+       16
+      ],
+      "count": 1024
+     },
+     {
+      "type": [
+       8,
+       8
+      ],
+      "count": 256
+     },
+     {
+      "type": [
+       2,
+       2,
+       4,
+       8
+      ],
+      "count": 512
+     },
+     {
+      "type": [
+       4,
+       4,
+       4,
+       4
+      ],
+      "count": 272
+     },
+     {
+      "type": [
+       1,
+       1,
+       2,
+       4,
+       8
+      ],
+      "count": 256
+     },
+     {
+      "type": [
+       2,
+       2,
+       2,
+       2,
+       8
+      ],
+      "count": 128
+     },
+     {
+      "type": [
+       2,
+       2,
+       4,
+       4,
+       4
+      ],
+      "count": 128
+     },
+     {
+      "type": [
+       2,
+       2,
+       2,
+       2,
+       4,
+       4
+      ],
+      "count": 552
+     },
+     {
+      "type": [
+       1,
+       1,
+       1,
+       1,
+       2,
+       2,
+       8
+      ],
+      "count": 128
+     },
+     {
+      "type": [
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       4
+      ],
+      "count": 160
+     },
+     {
+      "type": [
+       1,
+       1,
+       1,
+       1,
+       2,
+       2,
+       4,
+       4
+      ],
+      "count": 112
+     },
+     {
+      "type": [
+       1,
+       1,
+       2,
+       2,
+       2,
+       2,
+       2,
+       4
+      ],
+      "count": 64
+     },
+     {
+      "type": [
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2
+      ],
+      "count": 41
+     },
+     {
+      "type": [
+       1,
+       1,
+       1,
+       1,
+       2,
+       2,
+       2,
+       2,
+       4
+      ],
+      "count": 192
+     },
+     {
+      "type": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       4,
+       4
+      ],
+      "count": 8
+     },
+     {
+      "type": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       2,
+       2,
+       2,
+       4
+      ],
+      "count": 64
+     },
+     {
+      "type": [
+       1,
+       1,
+       1,
+       1,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2
+      ],
+      "count": 92
+     },
+     {
+      "type": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       2,
+       2,
+       4
+      ],
+      "count": 32
+     },
+     {
+      "type": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       2,
+       2,
+       2,
+       2
+      ],
+      "count": 62
+     },
+     {
+      "type": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       2,
+       2
+      ],
+      "count": 12
+     },
+     {
+      "type": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "count": 1
+     }
+    ],
+    "max_disjoint_non1_spectrum_family": [
+     {
+      "cycle_type": [
+       16
+      ],
+      "spectrum": [
+       16
+      ]
+     },
+     {
+      "cycle_type": [
+       8,
+       8
+      ],
+      "spectrum": [
+       8
+      ]
+     },
+     {
+      "cycle_type": [
+       4,
+       4,
+       4,
+       4
+      ],
+      "spectrum": [
+       4
+      ]
+     },
+     {
+      "cycle_type": [
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2
+      ],
+      "spectrum": [
+       2
+      ]
+     }
+    ],
+    "pgroup_spectrum_cap_r": 4,
+    "pure_root_layer_witnesses": [
+     {
+      "depth": 1,
+      "num_vertices": 2,
+      "num_witness_vertices": 0,
+      "min_len": null,
+      "best_vertex": null
+     },
+     {
+      "depth": 2,
+      "num_vertices": 4,
+      "num_witness_vertices": 0,
+      "min_len": null,
+      "best_vertex": null
+     },
+     {
+      "depth": 3,
+      "num_vertices": 8,
+      "num_witness_vertices": 0,
+      "min_len": null,
+      "best_vertex": null
+     }
+    ],
+    "localized_vertices": [
+     {
+      "vertex": "0",
+      "depth": 1,
+      "num_supported_nonid": 31,
+      "num_local_types": 4,
+      "min_len_by_type": [
+       [
+        [
+         2,
+         2,
+         4
+        ],
+        3
+       ],
+       [
+        [
+         1,
+         1,
+         1,
+         1,
+         2,
+         2
+        ],
+        4
+       ],
+       [
+        [
+         2,
+         2,
+         2,
+         2
+        ],
+        6
+       ],
+       [
+        [
+         4,
+         4
+        ],
+        6
+       ]
+      ],
+      "nontrivial_local_types": [
+       [
+        [
+         2,
+         2,
+         4
+        ],
+        3
+       ],
+       [
+        [
+         1,
+         1,
+         1,
+         1,
+         2,
+         2
+        ],
+        4
+       ],
+       [
+        [
+         2,
+         2,
+         2,
+         2
+        ],
+        6
+       ],
+       [
+        [
+         4,
+         4
+        ],
+        6
+       ]
+      ],
+      "nontrivial_local_root_perms": {
+       "10": 3
+      },
+      "max_disjoint_spectrum_local_types": [
+       {
+        "cycle_type": [
+         1,
+         1,
+         1,
+         1,
+         2,
+         2
+        ],
+        "spectrum": [
+         2
+        ]
+       },
+       {
+        "cycle_type": [
+         4,
+         4
+        ],
+        "spectrum": [
+         4
+        ]
+       }
+      ],
+      "multiset_injectivity_test": {
+       "t": 4,
+       "k": 2,
+       "num_multisets": 10,
+       "num_distinct_unions": 9,
+       "injective": false,
+       "collisions_sample": [
+        {
+         "types_a": [
+          [
+           2,
+           2,
+           4
+          ],
+          [
+           2,
+           2,
+           4
+          ]
+         ],
+         "types_b": [
+          [
+           2,
+           2,
+           2,
+           2
+          ],
+          [
+           4,
+           4
+          ]
+         ],
+         "union": [
+          [
+           2,
+           4
+          ],
+          [
+           4,
+           2
+          ]
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "vertex": "1",
+      "depth": 1,
+      "num_supported_nonid": 31,
+      "num_local_types": 4,
+      "min_len_by_type": [
+       [
+        [
+         2,
+         2,
+         4
+        ],
+        1
+       ],
+       [
+        [
+         1,
+         1,
+         1,
+         1,
+         2,
+         2
+        ],
+        2
+       ],
+       [
+        [
+         2,
+         2,
+         2,
+         2
+        ],
+        6
+       ],
+       [
+        [
+         4,
+         4
+        ],
+        6
+       ]
+      ],
+      "nontrivial_local_types": [
+       [
+        [
+         2,
+         2,
+         4
+        ],
+        1
+       ],
+       [
+        [
+         1,
+         1,
+         1,
+         1,
+         2,
+         2
+        ],
+        2
+       ],
+       [
+        [
+         2,
+         2,
+         2,
+         2
+        ],
+        6
+       ],
+       [
+        [
+         4,
+         4
+        ],
+        6
+       ]
+      ],
+      "nontrivial_local_root_perms": {
+       "10": 1
+      },
+      "max_disjoint_spectrum_local_types": [
+       {
+        "cycle_type": [
+         1,
+         1,
+         1,
+         1,
+         2,
+         2
+        ],
+        "spectrum": [
+         2
+        ]
+       },
+       {
+        "cycle_type": [
+         4,
+         4
+        ],
+        "spectrum": [
+         4
+        ]
+       }
+      ],
+      "multiset_injectivity_test": {
+       "t": 4,
+       "k": 2,
+       "num_multisets": 10,
+       "num_distinct_unions": 9,
+       "injective": false,
+       "collisions_sample": [
+        {
+         "types_a": [
+          [
+           2,
+           2,
+           4
+          ],
+          [
+           2,
+           2,
+           4
+          ]
+         ],
+         "types_b": [
+          [
+           2,
+           2,
+           2,
+           2
+          ],
+          [
+           4,
+           4
+          ]
+         ],
+         "union": [
+          [
+           2,
+           4
+          ],
+          [
+           4,
+           2
+          ]
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "vertex": "00",
+      "depth": 2,
+      "num_supported_nonid": 1,
+      "num_local_types": 1,
+      "min_len_by_type": [
+       [
+        [
+         2,
+         2
+        ],
+        10
+       ]
+      ],
+      "nontrivial_local_types": [
+       [
+        [
+         2,
+         2
+        ],
+        10
+       ]
+      ],
+      "nontrivial_local_root_perms": {},
+      "max_disjoint_spectrum_local_types": [
+       {
+        "cycle_type": [
+         2,
+         2
+        ],
+        "spectrum": [
+         2
+        ]
+       }
+      ]
+     },
+     {
+      "vertex": "01",
+      "depth": 2,
+      "num_supported_nonid": 1,
+      "num_local_types": 1,
+      "min_len_by_type": [
+       [
+        [
+         2,
+         2
+        ],
+        8
+       ]
+      ],
+      "nontrivial_local_types": [
+       [
+        [
+         2,
+         2
+        ],
+        8
+       ]
+      ],
+      "nontrivial_local_root_perms": {},
+      "max_disjoint_spectrum_local_types": [
+       {
+        "cycle_type": [
+         2,
+         2
+        ],
+        "spectrum": [
+         2
+        ]
+       }
+      ]
+     },
+     {
+      "vertex": "10",
+      "depth": 2,
+      "num_supported_nonid": 1,
+      "num_local_types": 1,
+      "min_len_by_type": [
+       [
+        [
+         2,
+         2
+        ],
+        8
+       ]
+      ],
+      "nontrivial_local_types": [
+       [
+        [
+         2,
+         2
+        ],
+        8
+       ]
+      ],
+      "nontrivial_local_root_perms": {},
+      "max_disjoint_spectrum_local_types": [
+       {
+        "cycle_type": [
+         2,
+         2
+        ],
+        "spectrum": [
+         2
+        ]
+       }
+      ]
+     },
+     {
+      "vertex": "11",
+      "depth": 2,
+      "num_supported_nonid": 1,
+      "num_local_types": 1,
+      "min_len_by_type": [
+       [
+        [
+         2,
+         2
+        ],
+        8
+       ]
+      ],
+      "nontrivial_local_types": [
+       [
+        [
+         2,
+         2
+        ],
+        8
+       ]
+      ],
+      "nontrivial_local_root_perms": {},
+      "max_disjoint_spectrum_local_types": [
+       {
+        "cycle_type": [
+         2,
+         2
+        ],
+        "spectrum": [
+         2
+        ]
+       }
+      ]
+     },
+     {
+      "vertex": "000",
+      "depth": 3,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "001",
+      "depth": 3,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "010",
+      "depth": 3,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "011",
+      "depth": 3,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "100",
+      "depth": 3,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "101",
+      "depth": 3,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "110",
+      "depth": 3,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "111",
+      "depth": 3,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     }
+    ],
+    "seconds": 0.1
+   }
+  },
+  "bellaterra": {
+   "2": {
+    "level": 2,
+    "degree": 4,
+    "order": 8,
+    "log2_order": 3.0,
+    "capped": false,
+    "num_cycle_types": 4,
+    "cycle_types": [
+     {
+      "type": [
+       4
+      ],
+      "count": 2
+     },
+     {
+      "type": [
+       2,
+       2
+      ],
+      "count": 3
+     },
+     {
+      "type": [
+       1,
+       1,
+       2
+      ],
+      "count": 2
+     },
+     {
+      "type": [
+       1,
+       1,
+       1,
+       1
+      ],
+      "count": 1
+     }
+    ],
+    "max_disjoint_non1_spectrum_family": [
+     {
+      "cycle_type": [
+       4
+      ],
+      "spectrum": [
+       4
+      ]
+     },
+     {
+      "cycle_type": [
+       2,
+       2
+      ],
+      "spectrum": [
+       2
+      ]
+     }
+    ],
+    "pgroup_spectrum_cap_r": 2,
+    "pure_root_layer_witnesses": [
+     {
+      "depth": 1,
+      "num_vertices": 2,
+      "num_witness_vertices": 2,
+      "min_len": 1,
+      "best_vertex": "0"
+     }
+    ],
+    "localized_vertices": [
+     {
+      "vertex": "0",
+      "depth": 1,
+      "num_supported_nonid": 1,
+      "num_local_types": 1,
+      "min_len_by_type": [
+       [
+        [
+         2
+        ],
+        1
+       ]
+      ],
+      "nontrivial_local_types": [
+       [
+        [
+         2
+        ],
+        1
+       ]
+      ],
+      "nontrivial_local_root_perms": {
+       "10": 1
+      },
+      "max_disjoint_spectrum_local_types": [
+       {
+        "cycle_type": [
+         2
+        ],
+        "spectrum": [
+         2
+        ]
+       }
+      ],
+      "multiset_injectivity_test": {
+       "t": 1,
+       "k": 2,
+       "num_multisets": 1,
+       "num_distinct_unions": 1,
+       "injective": true,
+       "collisions_sample": []
+      }
+     },
+     {
+      "vertex": "1",
+      "depth": 1,
+      "num_supported_nonid": 1,
+      "num_local_types": 1,
+      "min_len_by_type": [
+       [
+        [
+         2
+        ],
+        1
+       ]
+      ],
+      "nontrivial_local_types": [
+       [
+        [
+         2
+        ],
+        1
+       ]
+      ],
+      "nontrivial_local_root_perms": {
+       "10": 1
+      },
+      "max_disjoint_spectrum_local_types": [
+       {
+        "cycle_type": [
+         2
+        ],
+        "spectrum": [
+         2
+        ]
+       }
+      ],
+      "multiset_injectivity_test": {
+       "t": 1,
+       "k": 2,
+       "num_multisets": 1,
+       "num_distinct_unions": 1,
+       "injective": true,
+       "collisions_sample": []
+      }
+     }
+    ],
+    "seconds": 0.0
+   },
+   "3": {
+    "level": 3,
+    "degree": 8,
+    "order": 32,
+    "log2_order": 5.0,
+    "capped": false,
+    "num_cycle_types": 6,
+    "cycle_types": [
+     {
+      "type": [
+       8
+      ],
+      "count": 8
+     },
+     {
+      "type": [
+       4,
+       4
+      ],
+      "count": 8
+     },
+     {
+      "type": [
+       2,
+       2,
+       2,
+       2
+      ],
+      "count": 5
+     },
+     {
+      "type": [
+       1,
+       1,
+       2,
+       2,
+       2
+      ],
+      "count": 8
+     },
+     {
+      "type": [
+       1,
+       1,
+       1,
+       1,
+       2,
+       2
+      ],
+      "count": 2
+     },
+     {
+      "type": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "count": 1
+     }
+    ],
+    "max_disjoint_non1_spectrum_family": [
+     {
+      "cycle_type": [
+       8
+      ],
+      "spectrum": [
+       8
+      ]
+     },
+     {
+      "cycle_type": [
+       4,
+       4
+      ],
+      "spectrum": [
+       4
+      ]
+     },
+     {
+      "cycle_type": [
+       2,
+       2,
+       2,
+       2
+      ],
+      "spectrum": [
+       2
+      ]
+     }
+    ],
+    "pgroup_spectrum_cap_r": 3,
+    "pure_root_layer_witnesses": [
+     {
+      "depth": 1,
+      "num_vertices": 2,
+      "num_witness_vertices": 0,
+      "min_len": null,
+      "best_vertex": null
+     },
+     {
+      "depth": 2,
+      "num_vertices": 4,
+      "num_witness_vertices": 0,
+      "min_len": null,
+      "best_vertex": null
+     }
+    ],
+    "localized_vertices": [
+     {
+      "vertex": "0",
+      "depth": 1,
+      "num_supported_nonid": 1,
+      "num_local_types": 1,
+      "min_len_by_type": [
+       [
+        [
+         2,
+         2
+        ],
+        4
+       ]
+      ],
+      "nontrivial_local_types": [
+       [
+        [
+         2,
+         2
+        ],
+        4
+       ]
+      ],
+      "nontrivial_local_root_perms": {},
+      "max_disjoint_spectrum_local_types": [
+       {
+        "cycle_type": [
+         2,
+         2
+        ],
+        "spectrum": [
+         2
+        ]
+       }
+      ],
+      "multiset_injectivity_test": {
+       "t": 1,
+       "k": 2,
+       "num_multisets": 1,
+       "num_distinct_unions": 1,
+       "injective": true,
+       "collisions_sample": []
+      }
+     },
+     {
+      "vertex": "1",
+      "depth": 1,
+      "num_supported_nonid": 1,
+      "num_local_types": 1,
+      "min_len_by_type": [
+       [
+        [
+         2,
+         2
+        ],
+        4
+       ]
+      ],
+      "nontrivial_local_types": [
+       [
+        [
+         2,
+         2
+        ],
+        4
+       ]
+      ],
+      "nontrivial_local_root_perms": {},
+      "max_disjoint_spectrum_local_types": [
+       {
+        "cycle_type": [
+         2,
+         2
+        ],
+        "spectrum": [
+         2
+        ]
+       }
+      ],
+      "multiset_injectivity_test": {
+       "t": 1,
+       "k": 2,
+       "num_multisets": 1,
+       "num_distinct_unions": 1,
+       "injective": true,
+       "collisions_sample": []
+      }
+     },
+     {
+      "vertex": "00",
+      "depth": 2,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {},
+      "max_disjoint_spectrum_local_types": []
+     },
+     {
+      "vertex": "01",
+      "depth": 2,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {},
+      "max_disjoint_spectrum_local_types": []
+     },
+     {
+      "vertex": "10",
+      "depth": 2,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {},
+      "max_disjoint_spectrum_local_types": []
+     },
+     {
+      "vertex": "11",
+      "depth": 2,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {},
+      "max_disjoint_spectrum_local_types": []
+     }
+    ],
+    "seconds": 0.0
+   },
+   "4": {
+    "level": 4,
+    "degree": 16,
+    "order": 128,
+    "log2_order": 7.0,
+    "capped": false,
+    "num_cycle_types": 9,
+    "cycle_types": [
+     {
+      "type": [
+       16
+      ],
+      "count": 32
+     },
+     {
+      "type": [
+       8,
+       8
+      ],
+      "count": 32
+     },
+     {
+      "type": [
+       4,
+       4,
+       4,
+       4
+      ],
+      "count": 12
+     },
+     {
+      "type": [
+       2,
+       2,
+       2,
+       2,
+       4,
+       4
+      ],
+      "count": 4
+     },
+     {
+      "type": [
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2
+      ],
+      "count": 9
+     },
+     {
+      "type": [
+       1,
+       1,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2
+      ],
+      "count": 32
+     },
+     {
+      "type": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       4,
+       4
+      ],
+      "count": 4
+     },
+     {
+      "type": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       2,
+       2,
+       2,
+       2
+      ],
+      "count": 2
+     },
+     {
+      "type": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "count": 1
+     }
+    ],
+    "max_disjoint_non1_spectrum_family": [
+     {
+      "cycle_type": [
+       16
+      ],
+      "spectrum": [
+       16
+      ]
+     },
+     {
+      "cycle_type": [
+       8,
+       8
+      ],
+      "spectrum": [
+       8
+      ]
+     },
+     {
+      "cycle_type": [
+       4,
+       4,
+       4,
+       4
+      ],
+      "spectrum": [
+       4
+      ]
+     },
+     {
+      "cycle_type": [
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2
+      ],
+      "spectrum": [
+       2
+      ]
+     }
+    ],
+    "pgroup_spectrum_cap_r": 4,
+    "pure_root_layer_witnesses": [
+     {
+      "depth": 1,
+      "num_vertices": 2,
+      "num_witness_vertices": 0,
+      "min_len": null,
+      "best_vertex": null
+     },
+     {
+      "depth": 2,
+      "num_vertices": 4,
+      "num_witness_vertices": 0,
+      "min_len": null,
+      "best_vertex": null
+     },
+     {
+      "depth": 3,
+      "num_vertices": 8,
+      "num_witness_vertices": 0,
+      "min_len": null,
+      "best_vertex": null
+     }
+    ],
+    "localized_vertices": [
+     {
+      "vertex": "0",
+      "depth": 1,
+      "num_supported_nonid": 3,
+      "num_local_types": 2,
+      "min_len_by_type": [
+       [
+        [
+         4,
+         4
+        ],
+        6
+       ],
+       [
+        [
+         2,
+         2,
+         2,
+         2
+        ],
+        8
+       ]
+      ],
+      "nontrivial_local_types": [
+       [
+        [
+         4,
+         4
+        ],
+        6
+       ],
+       [
+        [
+         2,
+         2,
+         2,
+         2
+        ],
+        8
+       ]
+      ],
+      "nontrivial_local_root_perms": {},
+      "max_disjoint_spectrum_local_types": [
+       {
+        "cycle_type": [
+         4,
+         4
+        ],
+        "spectrum": [
+         4
+        ]
+       },
+       {
+        "cycle_type": [
+         2,
+         2,
+         2,
+         2
+        ],
+        "spectrum": [
+         2
+        ]
+       }
+      ],
+      "multiset_injectivity_test": {
+       "t": 2,
+       "k": 2,
+       "num_multisets": 3,
+       "num_distinct_unions": 3,
+       "injective": true,
+       "collisions_sample": []
+      }
+     },
+     {
+      "vertex": "1",
+      "depth": 1,
+      "num_supported_nonid": 3,
+      "num_local_types": 2,
+      "min_len_by_type": [
+       [
+        [
+         4,
+         4
+        ],
+        6
+       ],
+       [
+        [
+         2,
+         2,
+         2,
+         2
+        ],
+        8
+       ]
+      ],
+      "nontrivial_local_types": [
+       [
+        [
+         4,
+         4
+        ],
+        6
+       ],
+       [
+        [
+         2,
+         2,
+         2,
+         2
+        ],
+        8
+       ]
+      ],
+      "nontrivial_local_root_perms": {},
+      "max_disjoint_spectrum_local_types": [
+       {
+        "cycle_type": [
+         4,
+         4
+        ],
+        "spectrum": [
+         4
+        ]
+       },
+       {
+        "cycle_type": [
+         2,
+         2,
+         2,
+         2
+        ],
+        "spectrum": [
+         2
+        ]
+       }
+      ],
+      "multiset_injectivity_test": {
+       "t": 2,
+       "k": 2,
+       "num_multisets": 3,
+       "num_distinct_unions": 3,
+       "injective": true,
+       "collisions_sample": []
+      }
+     },
+     {
+      "vertex": "00",
+      "depth": 2,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {},
+      "max_disjoint_spectrum_local_types": []
+     },
+     {
+      "vertex": "01",
+      "depth": 2,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {},
+      "max_disjoint_spectrum_local_types": []
+     },
+     {
+      "vertex": "10",
+      "depth": 2,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {},
+      "max_disjoint_spectrum_local_types": []
+     },
+     {
+      "vertex": "11",
+      "depth": 2,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {},
+      "max_disjoint_spectrum_local_types": []
+     },
+     {
+      "vertex": "000",
+      "depth": 3,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "001",
+      "depth": 3,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "010",
+      "depth": 3,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "011",
+      "depth": 3,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "100",
+      "depth": 3,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "101",
+      "depth": 3,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "110",
+      "depth": 3,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "111",
+      "depth": 3,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     }
+    ],
+    "seconds": 0.0
+   },
+   "5": {
+    "level": 5,
+    "degree": 32,
+    "order": 1024,
+    "log2_order": 10.0,
+    "capped": false,
+    "num_cycle_types": 16,
+    "cycle_types": [
+     {
+      "type": [
+       32
+      ],
+      "count": 256
+     },
+     {
+      "type": [
+       16,
+       16
+      ],
+      "count": 256
+     },
+     {
+      "type": [
+       8,
+       8,
+       8,
+       8
+      ],
+      "count": 96
+     },
+     {
+      "type": [
+       4,
+       4,
+       4,
+       4,
+       8,
+       8
+      ],
+      "count": 32
+     },
+     {
+      "type": [
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4
+      ],
+      "count": 40
+     },
+     {
+      "type": [
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       8,
+       8
+      ],
+      "count": 8
+     },
+     {
+      "type": [
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       4,
+       4,
+       4,
+       4
+      ],
+      "count": 4
+     },
+     {
+      "type": [
+       1,
+       1,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       4,
+       4,
+       4,
+       4
+      ],
+      "count": 128
+     },
+     {
+      "type": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       2,
+       2,
+       2,
+       2,
+       8,
+       8
+      ],
+      "count": 16
+     },
+     {
+      "type": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       2,
+       2,
+       2,
+       2,
+       4,
+       4,
+       4,
+       4
+      ],
+      "count": 8
+     },
+     {
+      "type": [
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2
+      ],
+      "count": 33
+     },
+     {
+      "type": [
+       1,
+       1,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2
+      ],
+      "count": 128
+     },
+     {
+      "type": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       8,
+       8
+      ],
+      "count": 8
+     },
+     {
+      "type": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       4,
+       4,
+       4,
+       4
+      ],
+      "count": 4
+     },
+     {
+      "type": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2
+      ],
+      "count": 6
+     },
+     {
+      "type": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "count": 1
+     }
+    ],
+    "max_disjoint_non1_spectrum_family": [
+     {
+      "cycle_type": [
+       32
+      ],
+      "spectrum": [
+       32
+      ]
+     },
+     {
+      "cycle_type": [
+       16,
+       16
+      ],
+      "spectrum": [
+       16
+      ]
+     },
+     {
+      "cycle_type": [
+       8,
+       8,
+       8,
+       8
+      ],
+      "spectrum": [
+       8
+      ]
+     },
+     {
+      "cycle_type": [
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4
+      ],
+      "spectrum": [
+       4
+      ]
+     },
+     {
+      "cycle_type": [
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2
+      ],
+      "spectrum": [
+       2
+      ]
+     }
+    ],
+    "pgroup_spectrum_cap_r": 5,
+    "pure_root_layer_witnesses": [
+     {
+      "depth": 1,
+      "num_vertices": 2,
+      "num_witness_vertices": 0,
+      "min_len": null,
+      "best_vertex": null
+     },
+     {
+      "depth": 2,
+      "num_vertices": 4,
+      "num_witness_vertices": 0,
+      "min_len": null,
+      "best_vertex": null
+     },
+     {
+      "depth": 3,
+      "num_vertices": 8,
+      "num_witness_vertices": 0,
+      "min_len": null,
+      "best_vertex": null
+     },
+     {
+      "depth": 4,
+      "num_vertices": 16,
+      "num_witness_vertices": 0,
+      "min_len": null,
+      "best_vertex": null
+     }
+    ],
+    "localized_vertices": [
+     {
+      "vertex": "0",
+      "depth": 1,
+      "num_supported_nonid": 7,
+      "num_local_types": 3,
+      "min_len_by_type": [
+       [
+        [
+         2,
+         2,
+         2,
+         2,
+         2,
+         2,
+         2,
+         2
+        ],
+        10
+       ],
+       [
+        [
+         4,
+         4,
+         4,
+         4
+        ],
+        10
+       ],
+       [
+        [
+         8,
+         8
+        ],
+        10
+       ]
+      ],
+      "nontrivial_local_types": [
+       [
+        [
+         2,
+         2,
+         2,
+         2,
+         2,
+         2,
+         2,
+         2
+        ],
+        10
+       ],
+       [
+        [
+         4,
+         4,
+         4,
+         4
+        ],
+        10
+       ],
+       [
+        [
+         8,
+         8
+        ],
+        10
+       ]
+      ],
+      "nontrivial_local_root_perms": {},
+      "max_disjoint_spectrum_local_types": [
+       {
+        "cycle_type": [
+         2,
+         2,
+         2,
+         2,
+         2,
+         2,
+         2,
+         2
+        ],
+        "spectrum": [
+         2
+        ]
+       },
+       {
+        "cycle_type": [
+         4,
+         4,
+         4,
+         4
+        ],
+        "spectrum": [
+         4
+        ]
+       },
+       {
+        "cycle_type": [
+         8,
+         8
+        ],
+        "spectrum": [
+         8
+        ]
+       }
+      ],
+      "multiset_injectivity_test": {
+       "t": 3,
+       "k": 2,
+       "num_multisets": 6,
+       "num_distinct_unions": 6,
+       "injective": true,
+       "collisions_sample": []
+      }
+     },
+     {
+      "vertex": "1",
+      "depth": 1,
+      "num_supported_nonid": 7,
+      "num_local_types": 3,
+      "min_len_by_type": [
+       [
+        [
+         2,
+         2,
+         2,
+         2,
+         2,
+         2,
+         2,
+         2
+        ],
+        10
+       ],
+       [
+        [
+         4,
+         4,
+         4,
+         4
+        ],
+        10
+       ],
+       [
+        [
+         8,
+         8
+        ],
+        10
+       ]
+      ],
+      "nontrivial_local_types": [
+       [
+        [
+         2,
+         2,
+         2,
+         2,
+         2,
+         2,
+         2,
+         2
+        ],
+        10
+       ],
+       [
+        [
+         4,
+         4,
+         4,
+         4
+        ],
+        10
+       ],
+       [
+        [
+         8,
+         8
+        ],
+        10
+       ]
+      ],
+      "nontrivial_local_root_perms": {},
+      "max_disjoint_spectrum_local_types": [
+       {
+        "cycle_type": [
+         2,
+         2,
+         2,
+         2,
+         2,
+         2,
+         2,
+         2
+        ],
+        "spectrum": [
+         2
+        ]
+       },
+       {
+        "cycle_type": [
+         4,
+         4,
+         4,
+         4
+        ],
+        "spectrum": [
+         4
+        ]
+       },
+       {
+        "cycle_type": [
+         8,
+         8
+        ],
+        "spectrum": [
+         8
+        ]
+       }
+      ],
+      "multiset_injectivity_test": {
+       "t": 3,
+       "k": 2,
+       "num_multisets": 6,
+       "num_distinct_unions": 6,
+       "injective": true,
+       "collisions_sample": []
+      }
+     },
+     {
+      "vertex": "00",
+      "depth": 2,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {},
+      "max_disjoint_spectrum_local_types": []
+     },
+     {
+      "vertex": "01",
+      "depth": 2,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {},
+      "max_disjoint_spectrum_local_types": []
+     },
+     {
+      "vertex": "10",
+      "depth": 2,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {},
+      "max_disjoint_spectrum_local_types": []
+     },
+     {
+      "vertex": "11",
+      "depth": 2,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {},
+      "max_disjoint_spectrum_local_types": []
+     },
+     {
+      "vertex": "000",
+      "depth": 3,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "001",
+      "depth": 3,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "010",
+      "depth": 3,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "011",
+      "depth": 3,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "100",
+      "depth": 3,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "101",
+      "depth": 3,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "110",
+      "depth": 3,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "111",
+      "depth": 3,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "0000",
+      "depth": 4,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "0001",
+      "depth": 4,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "0010",
+      "depth": 4,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "0011",
+      "depth": 4,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "0100",
+      "depth": 4,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "0101",
+      "depth": 4,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "0110",
+      "depth": 4,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "0111",
+      "depth": 4,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "1000",
+      "depth": 4,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "1001",
+      "depth": 4,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "1010",
+      "depth": 4,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "1011",
+      "depth": 4,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "1100",
+      "depth": 4,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "1101",
+      "depth": 4,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "1110",
+      "depth": 4,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "1111",
+      "depth": 4,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     }
+    ],
+    "seconds": 0.04
+   },
+   "6": {
+    "level": 6,
+    "degree": 64,
+    "order": 8192,
+    "log2_order": 13.0,
+    "capped": false,
+    "num_cycle_types": 24,
+    "cycle_types": [
+     {
+      "type": [
+       64
+      ],
+      "count": 2048
+     },
+     {
+      "type": [
+       32,
+       32
+      ],
+      "count": 2048
+     },
+     {
+      "type": [
+       16,
+       16,
+       16,
+       16
+      ],
+      "count": 768
+     },
+     {
+      "type": [
+       8,
+       8,
+       8,
+       8,
+       16,
+       16
+      ],
+      "count": 256
+     },
+     {
+      "type": [
+       8,
+       8,
+       8,
+       8,
+       8,
+       8,
+       8,
+       8
+      ],
+      "count": 320
+     },
+     {
+      "type": [
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       16,
+       16
+      ],
+      "count": 64
+     },
+     {
+      "type": [
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       8,
+       8,
+       8,
+       8
+      ],
+      "count": 32
+     },
+     {
+      "type": [
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       4,
+       4,
+       4,
+       4,
+       16,
+       16
+      ],
+      "count": 64
+     },
+     {
+      "type": [
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4
+      ],
+      "count": 136
+     },
+     {
+      "type": [
+       1,
+       1,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       4,
+       4,
+       4,
+       4,
+       8,
+       8,
+       8,
+       8
+      ],
+      "count": 1024
+     },
+     {
+      "type": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       2,
+       2,
+       2,
+       2,
+       4,
+       4,
+       4,
+       4,
+       8,
+       8,
+       8,
+       8
+      ],
+      "count": 64
+     },
+     {
+      "type": [
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       8,
+       8,
+       8,
+       8
+      ],
+      "count": 8
+     },
+     {
+      "type": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       4,
+       4,
+       4,
+       4,
+       16,
+       16
+      ],
+      "count": 64
+     },
+     {
+      "type": [
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4
+      ],
+      "count": 4
+     },
+     {
+      "type": [
+       1,
+       1,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4
+      ],
+      "count": 512
+     },
+     {
+      "type": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       16,
+       16
+      ],
+      "count": 64
+     },
+     {
+      "type": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       8,
+       8,
+       8,
+       8
+      ],
+      "count": 16
+     },
+     {
+      "type": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4
+      ],
+      "count": 40
+     },
+     {
+      "type": [
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2
+      ],
+      "count": 129
+     },
+     {
+      "type": [
+       1,
+       1,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2
+      ],
+      "count": 512
+     },
+     {
+      "type": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       8,
+       8,
+       8,
+       8
+      ],
+      "count": 8
+     },
+     {
+      "type": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4
+      ],
+      "count": 4
+     },
+     {
+      "type": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2
+      ],
+      "count": 6
+     },
+     {
+      "type": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "count": 1
+     }
+    ],
+    "max_disjoint_non1_spectrum_family": [
+     {
+      "cycle_type": [
+       64
+      ],
+      "spectrum": [
+       64
+      ]
+     },
+     {
+      "cycle_type": [
+       32,
+       32
+      ],
+      "spectrum": [
+       32
+      ]
+     },
+     {
+      "cycle_type": [
+       16,
+       16,
+       16,
+       16
+      ],
+      "spectrum": [
+       16
+      ]
+     },
+     {
+      "cycle_type": [
+       8,
+       8,
+       8,
+       8,
+       8,
+       8,
+       8,
+       8
+      ],
+      "spectrum": [
+       8
+      ]
+     },
+     {
+      "cycle_type": [
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4,
+       4
+      ],
+      "spectrum": [
+       4
+      ]
+     },
+     {
+      "cycle_type": [
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2
+      ],
+      "spectrum": [
+       2
+      ]
+     }
+    ],
+    "pgroup_spectrum_cap_r": 6,
+    "pure_root_layer_witnesses": [
+     {
+      "depth": 1,
+      "num_vertices": 2,
+      "num_witness_vertices": 0,
+      "min_len": null,
+      "best_vertex": null
+     },
+     {
+      "depth": 2,
+      "num_vertices": 4,
+      "num_witness_vertices": 0,
+      "min_len": null,
+      "best_vertex": null
+     },
+     {
+      "depth": 3,
+      "num_vertices": 8,
+      "num_witness_vertices": 0,
+      "min_len": null,
+      "best_vertex": null
+     },
+     {
+      "depth": 4,
+      "num_vertices": 16,
+      "num_witness_vertices": 0,
+      "min_len": null,
+      "best_vertex": null
+     },
+     {
+      "depth": 5,
+      "num_vertices": 32,
+      "num_witness_vertices": 0,
+      "min_len": null,
+      "best_vertex": null
+     }
+    ],
+    "localized_vertices": [
+     {
+      "vertex": "0",
+      "depth": 1,
+      "num_supported_nonid": 7,
+      "num_local_types": 3,
+      "min_len_by_type": [
+       [
+        [
+         8,
+         8,
+         8,
+         8
+        ],
+        10
+       ],
+       [
+        [
+         2,
+         2,
+         2,
+         2,
+         2,
+         2,
+         2,
+         2,
+         2,
+         2,
+         2,
+         2,
+         2,
+         2,
+         2,
+         2
+        ],
+        14
+       ],
+       [
+        [
+         4,
+         4,
+         4,
+         4,
+         4,
+         4,
+         4,
+         4
+        ],
+        14
+       ]
+      ],
+      "nontrivial_local_types": [
+       [
+        [
+         8,
+         8,
+         8,
+         8
+        ],
+        10
+       ],
+       [
+        [
+         2,
+         2,
+         2,
+         2,
+         2,
+         2,
+         2,
+         2,
+         2,
+         2,
+         2,
+         2,
+         2,
+         2,
+         2,
+         2
+        ],
+        14
+       ],
+       [
+        [
+         4,
+         4,
+         4,
+         4,
+         4,
+         4,
+         4,
+         4
+        ],
+        14
+       ]
+      ],
+      "nontrivial_local_root_perms": {},
+      "max_disjoint_spectrum_local_types": [
+       {
+        "cycle_type": [
+         8,
+         8,
+         8,
+         8
+        ],
+        "spectrum": [
+         8
+        ]
+       },
+       {
+        "cycle_type": [
+         2,
+         2,
+         2,
+         2,
+         2,
+         2,
+         2,
+         2,
+         2,
+         2,
+         2,
+         2,
+         2,
+         2,
+         2,
+         2
+        ],
+        "spectrum": [
+         2
+        ]
+       },
+       {
+        "cycle_type": [
+         4,
+         4,
+         4,
+         4,
+         4,
+         4,
+         4,
+         4
+        ],
+        "spectrum": [
+         4
+        ]
+       }
+      ],
+      "multiset_injectivity_test": {
+       "t": 3,
+       "k": 2,
+       "num_multisets": 6,
+       "num_distinct_unions": 6,
+       "injective": true,
+       "collisions_sample": []
+      }
+     },
+     {
+      "vertex": "1",
+      "depth": 1,
+      "num_supported_nonid": 7,
+      "num_local_types": 3,
+      "min_len_by_type": [
+       [
+        [
+         8,
+         8,
+         8,
+         8
+        ],
+        10
+       ],
+       [
+        [
+         2,
+         2,
+         2,
+         2,
+         2,
+         2,
+         2,
+         2,
+         2,
+         2,
+         2,
+         2,
+         2,
+         2,
+         2,
+         2
+        ],
+        14
+       ],
+       [
+        [
+         4,
+         4,
+         4,
+         4,
+         4,
+         4,
+         4,
+         4
+        ],
+        14
+       ]
+      ],
+      "nontrivial_local_types": [
+       [
+        [
+         8,
+         8,
+         8,
+         8
+        ],
+        10
+       ],
+       [
+        [
+         2,
+         2,
+         2,
+         2,
+         2,
+         2,
+         2,
+         2,
+         2,
+         2,
+         2,
+         2,
+         2,
+         2,
+         2,
+         2
+        ],
+        14
+       ],
+       [
+        [
+         4,
+         4,
+         4,
+         4,
+         4,
+         4,
+         4,
+         4
+        ],
+        14
+       ]
+      ],
+      "nontrivial_local_root_perms": {},
+      "max_disjoint_spectrum_local_types": [
+       {
+        "cycle_type": [
+         8,
+         8,
+         8,
+         8
+        ],
+        "spectrum": [
+         8
+        ]
+       },
+       {
+        "cycle_type": [
+         2,
+         2,
+         2,
+         2,
+         2,
+         2,
+         2,
+         2,
+         2,
+         2,
+         2,
+         2,
+         2,
+         2,
+         2,
+         2
+        ],
+        "spectrum": [
+         2
+        ]
+       },
+       {
+        "cycle_type": [
+         4,
+         4,
+         4,
+         4,
+         4,
+         4,
+         4,
+         4
+        ],
+        "spectrum": [
+         4
+        ]
+       }
+      ],
+      "multiset_injectivity_test": {
+       "t": 3,
+       "k": 2,
+       "num_multisets": 6,
+       "num_distinct_unions": 6,
+       "injective": true,
+       "collisions_sample": []
+      }
+     },
+     {
+      "vertex": "00",
+      "depth": 2,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {},
+      "max_disjoint_spectrum_local_types": []
+     },
+     {
+      "vertex": "01",
+      "depth": 2,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {},
+      "max_disjoint_spectrum_local_types": []
+     },
+     {
+      "vertex": "10",
+      "depth": 2,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {},
+      "max_disjoint_spectrum_local_types": []
+     },
+     {
+      "vertex": "11",
+      "depth": 2,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {},
+      "max_disjoint_spectrum_local_types": []
+     },
+     {
+      "vertex": "000",
+      "depth": 3,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "001",
+      "depth": 3,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "010",
+      "depth": 3,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "011",
+      "depth": 3,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "100",
+      "depth": 3,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "101",
+      "depth": 3,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "110",
+      "depth": 3,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "111",
+      "depth": 3,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "0000",
+      "depth": 4,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "0001",
+      "depth": 4,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "0010",
+      "depth": 4,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "0011",
+      "depth": 4,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "0100",
+      "depth": 4,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "0101",
+      "depth": 4,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "0110",
+      "depth": 4,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "0111",
+      "depth": 4,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "1000",
+      "depth": 4,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "1001",
+      "depth": 4,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "1010",
+      "depth": 4,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "1011",
+      "depth": 4,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "1100",
+      "depth": 4,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "1101",
+      "depth": 4,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "1110",
+      "depth": 4,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "1111",
+      "depth": 4,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "00000",
+      "depth": 5,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "00001",
+      "depth": 5,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "00010",
+      "depth": 5,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "00011",
+      "depth": 5,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "00100",
+      "depth": 5,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "00101",
+      "depth": 5,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "00110",
+      "depth": 5,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "00111",
+      "depth": 5,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "01000",
+      "depth": 5,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "01001",
+      "depth": 5,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "01010",
+      "depth": 5,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "01011",
+      "depth": 5,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "01100",
+      "depth": 5,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "01101",
+      "depth": 5,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "01110",
+      "depth": 5,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "01111",
+      "depth": 5,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "10000",
+      "depth": 5,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "10001",
+      "depth": 5,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "10010",
+      "depth": 5,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "10011",
+      "depth": 5,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "10100",
+      "depth": 5,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "10101",
+      "depth": 5,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "10110",
+      "depth": 5,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "10111",
+      "depth": 5,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "11000",
+      "depth": 5,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "11001",
+      "depth": 5,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "11010",
+      "depth": 5,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "11011",
+      "depth": 5,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "11100",
+      "depth": 5,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "11101",
+      "depth": 5,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "11110",
+      "depth": 5,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     },
+     {
+      "vertex": "11111",
+      "depth": 5,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {}
+     }
+    ],
+    "seconds": 0.79
+   }
+  },
+  "gs3": {
+   "2": {
+    "level": 2,
+    "degree": 9,
+    "order": 27,
+    "log2_order": 4.7549,
+    "capped": false,
+    "num_cycle_types": 3,
+    "cycle_types": [
+     {
+      "type": [
+       3,
+       3,
+       3
+      ],
+      "count": 20
+     },
+     {
+      "type": [
+       1,
+       1,
+       1,
+       3,
+       3
+      ],
+      "count": 6
+     },
+     {
+      "type": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "count": 1
+     }
+    ],
+    "max_disjoint_non1_spectrum_family": [
+     {
+      "cycle_type": [
+       3,
+       3,
+       3
+      ],
+      "spectrum": [
+       3
+      ]
+     }
+    ],
+    "pgroup_spectrum_cap_r": 2,
+    "pure_root_layer_witnesses": [
+     {
+      "depth": 1,
+      "num_vertices": 3,
+      "num_witness_vertices": 0,
+      "min_len": null,
+      "best_vertex": null
+     }
+    ],
+    "localized_vertices": [
+     {
+      "vertex": "0",
+      "depth": 1,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {},
+      "max_disjoint_spectrum_local_types": [],
+      "multiset_injectivity_test": {
+       "t": 0,
+       "k": 3,
+       "num_multisets": 0,
+       "num_distinct_unions": 0,
+       "injective": true,
+       "collisions_sample": []
+      }
+     },
+     {
+      "vertex": "1",
+      "depth": 1,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {},
+      "max_disjoint_spectrum_local_types": [],
+      "multiset_injectivity_test": {
+       "t": 0,
+       "k": 3,
+       "num_multisets": 0,
+       "num_distinct_unions": 0,
+       "injective": true,
+       "collisions_sample": []
+      }
+     },
+     {
+      "vertex": "2",
+      "depth": 1,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {},
+      "max_disjoint_spectrum_local_types": [],
+      "multiset_injectivity_test": {
+       "t": 0,
+       "k": 3,
+       "num_multisets": 0,
+       "num_distinct_unions": 0,
+       "injective": true,
+       "collisions_sample": []
+      }
+     }
+    ],
+    "seconds": 0.0
+   },
+   "3": {
+    "level": 3,
+    "degree": 27,
+    "order": 2187,
+    "log2_order": 11.0947,
+    "capped": false,
+    "num_cycle_types": 7,
+    "cycle_types": [
+     {
+      "type": [
+       9,
+       9,
+       9
+      ],
+      "count": 324
+     },
+     {
+      "type": [
+       3,
+       3,
+       3,
+       9,
+       9
+      ],
+      "count": 972
+     },
+     {
+      "type": [
+       3,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3
+      ],
+      "count": 440
+     },
+     {
+      "type": [
+       1,
+       1,
+       1,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3
+      ],
+      "count": 324
+     },
+     {
+      "type": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3
+      ],
+      "count": 120
+     },
+     {
+      "type": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       3,
+       3,
+       3
+      ],
+      "count": 6
+     },
+     {
+      "type": [
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      "count": 1
+     }
+    ],
+    "max_disjoint_non1_spectrum_family": [
+     {
+      "cycle_type": [
+       9,
+       9,
+       9
+      ],
+      "spectrum": [
+       9
+      ]
+     },
+     {
+      "cycle_type": [
+       3,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3
+      ],
+      "spectrum": [
+       3
+      ]
+     }
+    ],
+    "pgroup_spectrum_cap_r": 3,
+    "pure_root_layer_witnesses": [
+     {
+      "depth": 1,
+      "num_vertices": 3,
+      "num_witness_vertices": 0,
+      "min_len": null,
+      "best_vertex": null
+     },
+     {
+      "depth": 2,
+      "num_vertices": 9,
+      "num_witness_vertices": 0,
+      "min_len": null,
+      "best_vertex": null
+     }
+    ],
+    "localized_vertices": [
+     {
+      "vertex": "0",
+      "depth": 1,
+      "num_supported_nonid": 2,
+      "num_local_types": 1,
+      "min_len_by_type": [
+       [
+        [
+         3,
+         3,
+         3
+        ],
+        12
+       ]
+      ],
+      "nontrivial_local_types": [
+       [
+        [
+         3,
+         3,
+         3
+        ],
+        12
+       ]
+      ],
+      "nontrivial_local_root_perms": {},
+      "max_disjoint_spectrum_local_types": [
+       {
+        "cycle_type": [
+         3,
+         3,
+         3
+        ],
+        "spectrum": [
+         3
+        ]
+       }
+      ],
+      "multiset_injectivity_test": {
+       "t": 1,
+       "k": 3,
+       "num_multisets": 1,
+       "num_distinct_unions": 1,
+       "injective": true,
+       "collisions_sample": []
+      }
+     },
+     {
+      "vertex": "1",
+      "depth": 1,
+      "num_supported_nonid": 2,
+      "num_local_types": 1,
+      "min_len_by_type": [
+       [
+        [
+         3,
+         3,
+         3
+        ],
+        12
+       ]
+      ],
+      "nontrivial_local_types": [
+       [
+        [
+         3,
+         3,
+         3
+        ],
+        12
+       ]
+      ],
+      "nontrivial_local_root_perms": {},
+      "max_disjoint_spectrum_local_types": [
+       {
+        "cycle_type": [
+         3,
+         3,
+         3
+        ],
+        "spectrum": [
+         3
+        ]
+       }
+      ],
+      "multiset_injectivity_test": {
+       "t": 1,
+       "k": 3,
+       "num_multisets": 1,
+       "num_distinct_unions": 1,
+       "injective": true,
+       "collisions_sample": []
+      }
+     },
+     {
+      "vertex": "2",
+      "depth": 1,
+      "num_supported_nonid": 2,
+      "num_local_types": 1,
+      "min_len_by_type": [
+       [
+        [
+         3,
+         3,
+         3
+        ],
+        12
+       ]
+      ],
+      "nontrivial_local_types": [
+       [
+        [
+         3,
+         3,
+         3
+        ],
+        12
+       ]
+      ],
+      "nontrivial_local_root_perms": {},
+      "max_disjoint_spectrum_local_types": [
+       {
+        "cycle_type": [
+         3,
+         3,
+         3
+        ],
+        "spectrum": [
+         3
+        ]
+       }
+      ],
+      "multiset_injectivity_test": {
+       "t": 1,
+       "k": 3,
+       "num_multisets": 1,
+       "num_distinct_unions": 1,
+       "injective": true,
+       "collisions_sample": []
+      }
+     },
+     {
+      "vertex": "00",
+      "depth": 2,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {},
+      "max_disjoint_spectrum_local_types": []
+     },
+     {
+      "vertex": "01",
+      "depth": 2,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {},
+      "max_disjoint_spectrum_local_types": []
+     },
+     {
+      "vertex": "02",
+      "depth": 2,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {},
+      "max_disjoint_spectrum_local_types": []
+     },
+     {
+      "vertex": "10",
+      "depth": 2,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {},
+      "max_disjoint_spectrum_local_types": []
+     },
+     {
+      "vertex": "11",
+      "depth": 2,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {},
+      "max_disjoint_spectrum_local_types": []
+     },
+     {
+      "vertex": "12",
+      "depth": 2,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {},
+      "max_disjoint_spectrum_local_types": []
+     },
+     {
+      "vertex": "20",
+      "depth": 2,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {},
+      "max_disjoint_spectrum_local_types": []
+     },
+     {
+      "vertex": "21",
+      "depth": 2,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {},
+      "max_disjoint_spectrum_local_types": []
+     },
+     {
+      "vertex": "22",
+      "depth": 2,
+      "num_supported_nonid": 0,
+      "num_local_types": 0,
+      "min_len_by_type": [],
+      "nontrivial_local_types": [],
+      "nontrivial_local_root_perms": {},
+      "max_disjoint_spectrum_local_types": []
+     }
+    ],
+    "seconds": 0.06
+   }
+  }
+ }
+}

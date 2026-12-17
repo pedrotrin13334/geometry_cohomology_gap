@@ -1,0 +1,624 @@
+{
+ "elementary_abelian_basis_ball8": [
+  {
+   "p": 2,
+   "d": 1,
+   "order": 2,
+   "ball8_basis": 2,
+   "order_ge17": false,
+   "passes_threshold": true
+  },
+  {
+   "p": 2,
+   "d": 2,
+   "order": 4,
+   "ball8_basis": 4,
+   "order_ge17": false,
+   "passes_threshold": true
+  },
+  {
+   "p": 2,
+   "d": 3,
+   "order": 8,
+   "ball8_basis": 8,
+   "order_ge17": false,
+   "passes_threshold": true
+  },
+  {
+   "p": 2,
+   "d": 4,
+   "order": 16,
+   "ball8_basis": 16,
+   "order_ge17": false,
+   "passes_threshold": true
+  },
+  {
+   "p": 2,
+   "d": 5,
+   "order": 32,
+   "ball8_basis": 32,
+   "order_ge17": true,
+   "passes_threshold": true
+  },
+  {
+   "p": 2,
+   "d": 6,
+   "order": 64,
+   "ball8_basis": 64,
+   "order_ge17": true,
+   "passes_threshold": true
+  },
+  {
+   "p": 2,
+   "d": 7,
+   "order": 128,
+   "ball8_basis": 128,
+   "order_ge17": true,
+   "passes_threshold": true
+  },
+  {
+   "p": 2,
+   "d": 8,
+   "order": 256,
+   "ball8_basis": 256,
+   "order_ge17": true,
+   "passes_threshold": true
+  },
+  {
+   "p": 2,
+   "d": 9,
+   "order": 512,
+   "ball8_basis": 511,
+   "order_ge17": true,
+   "passes_threshold": true
+  },
+  {
+   "p": 3,
+   "d": 1,
+   "order": 3,
+   "ball8_basis": 3,
+   "order_ge17": false,
+   "passes_threshold": true
+  },
+  {
+   "p": 3,
+   "d": 2,
+   "order": 9,
+   "ball8_basis": 9,
+   "order_ge17": false,
+   "passes_threshold": true
+  },
+  {
+   "p": 3,
+   "d": 3,
+   "order": 27,
+   "ball8_basis": 27,
+   "order_ge17": true,
+   "passes_threshold": true
+  },
+  {
+   "p": 3,
+   "d": 4,
+   "order": 81,
+   "ball8_basis": 81,
+   "order_ge17": true,
+   "passes_threshold": true
+  },
+  {
+   "p": 3,
+   "d": 5,
+   "order": 243,
+   "ball8_basis": 243,
+   "order_ge17": true,
+   "passes_threshold": true
+  },
+  {
+   "p": 3,
+   "d": 6,
+   "order": 729,
+   "ball8_basis": 729,
+   "order_ge17": true,
+   "passes_threshold": true
+  },
+  {
+   "p": 5,
+   "d": 1,
+   "order": 5,
+   "ball8_basis": 5,
+   "order_ge17": false,
+   "passes_threshold": true
+  },
+  {
+   "p": 5,
+   "d": 2,
+   "order": 25,
+   "ball8_basis": 25,
+   "order_ge17": true,
+   "passes_threshold": true
+  },
+  {
+   "p": 5,
+   "d": 3,
+   "order": 125,
+   "ball8_basis": 125,
+   "order_ge17": true,
+   "passes_threshold": true
+  },
+  {
+   "p": 5,
+   "d": 4,
+   "order": 625,
+   "ball8_basis": 625,
+   "order_ge17": true,
+   "passes_threshold": true
+  },
+  {
+   "p": 7,
+   "d": 1,
+   "order": 7,
+   "ball8_basis": 7,
+   "order_ge17": false,
+   "passes_threshold": true
+  },
+  {
+   "p": 7,
+   "d": 2,
+   "order": 49,
+   "ball8_basis": 49,
+   "order_ge17": true,
+   "passes_threshold": true
+  },
+  {
+   "p": 7,
+   "d": 3,
+   "order": 343,
+   "ball8_basis": 335,
+   "order_ge17": true,
+   "passes_threshold": true
+  },
+  {
+   "p": 11,
+   "d": 1,
+   "order": 11,
+   "ball8_basis": 11,
+   "order_ge17": false,
+   "passes_threshold": true
+  },
+  {
+   "p": 11,
+   "d": 2,
+   "order": 121,
+   "ball8_basis": 109,
+   "order_ge17": true,
+   "passes_threshold": true
+  },
+  {
+   "p": 13,
+   "d": 1,
+   "order": 13,
+   "ball8_basis": 13,
+   "order_ge17": false,
+   "passes_threshold": true
+  },
+  {
+   "p": 13,
+   "d": 2,
+   "order": 169,
+   "ball8_basis": 129,
+   "order_ge17": true,
+   "passes_threshold": true
+  },
+  {
+   "p": 17,
+   "d": 1,
+   "order": 17,
+   "ball8_basis": 17,
+   "order_ge17": true,
+   "passes_threshold": true
+  },
+  {
+   "p": 17,
+   "d": 2,
+   "order": 289,
+   "ball8_basis": 145,
+   "order_ge17": true,
+   "passes_threshold": true
+  },
+  {
+   "p": 19,
+   "d": 1,
+   "order": 19,
+   "ball8_basis": 17,
+   "order_ge17": true,
+   "passes_threshold": true
+  },
+  {
+   "p": 19,
+   "d": 2,
+   "order": 361,
+   "ball8_basis": 145,
+   "order_ge17": true,
+   "passes_threshold": true
+  },
+  {
+   "p": 23,
+   "d": 1,
+   "order": 23,
+   "ball8_basis": 17,
+   "order_ge17": true,
+   "passes_threshold": true
+  },
+  {
+   "p": 23,
+   "d": 2,
+   "order": 529,
+   "ball8_basis": 145,
+   "order_ge17": true,
+   "passes_threshold": true
+  }
+ ],
+ "all_elem_order_ge17_ball_ge17": true,
+ "cyclic_basis_and_small_subset_search": [
+  {
+   "n": 1,
+   "single_ball": 1,
+   "min_ball_subsets_upto3": 1,
+   "best_gens": [
+    1
+   ]
+  },
+  {
+   "n": 2,
+   "single_ball": 2,
+   "min_ball_subsets_upto3": 2,
+   "best_gens": [
+    1
+   ]
+  },
+  {
+   "n": 3,
+   "single_ball": 3,
+   "min_ball_subsets_upto3": 3,
+   "best_gens": [
+    1
+   ]
+  },
+  {
+   "n": 4,
+   "single_ball": 4,
+   "min_ball_subsets_upto3": 4,
+   "best_gens": [
+    1
+   ]
+  },
+  {
+   "n": 5,
+   "single_ball": 5,
+   "min_ball_subsets_upto3": 5,
+   "best_gens": [
+    1
+   ]
+  },
+  {
+   "n": 6,
+   "single_ball": 6,
+   "min_ball_subsets_upto3": 6,
+   "best_gens": [
+    1
+   ]
+  },
+  {
+   "n": 7,
+   "single_ball": 7,
+   "min_ball_subsets_upto3": 7,
+   "best_gens": [
+    1
+   ]
+  },
+  {
+   "n": 8,
+   "single_ball": 8,
+   "min_ball_subsets_upto3": 8,
+   "best_gens": [
+    1
+   ]
+  },
+  {
+   "n": 9,
+   "single_ball": 9,
+   "min_ball_subsets_upto3": 9,
+   "best_gens": [
+    1
+   ]
+  },
+  {
+   "n": 10,
+   "single_ball": 10,
+   "min_ball_subsets_upto3": 10,
+   "best_gens": [
+    1
+   ]
+  },
+  {
+   "n": 11,
+   "single_ball": 11,
+   "min_ball_subsets_upto3": 11,
+   "best_gens": [
+    1
+   ]
+  },
+  {
+   "n": 12,
+   "single_ball": 12,
+   "min_ball_subsets_upto3": 12,
+   "best_gens": [
+    1
+   ]
+  },
+  {
+   "n": 13,
+   "single_ball": 13,
+   "min_ball_subsets_upto3": 13,
+   "best_gens": [
+    1
+   ]
+  },
+  {
+   "n": 14,
+   "single_ball": 14,
+   "min_ball_subsets_upto3": 14,
+   "best_gens": [
+    1
+   ]
+  },
+  {
+   "n": 15,
+   "single_ball": 15,
+   "min_ball_subsets_upto3": 15,
+   "best_gens": [
+    1
+   ]
+  },
+  {
+   "n": 16,
+   "single_ball": 16,
+   "min_ball_subsets_upto3": 16,
+   "best_gens": [
+    1
+   ]
+  },
+  {
+   "n": 17,
+   "single_ball": 17,
+   "min_ball_subsets_upto3": 17,
+   "best_gens": [
+    1
+   ]
+  },
+  {
+   "n": 18,
+   "single_ball": 17,
+   "min_ball_subsets_upto3": 17,
+   "best_gens": [
+    1
+   ]
+  },
+  {
+   "n": 19,
+   "single_ball": 17,
+   "min_ball_subsets_upto3": 17,
+   "best_gens": [
+    1
+   ]
+  },
+  {
+   "n": 20,
+   "single_ball": 17,
+   "min_ball_subsets_upto3": 17,
+   "best_gens": [
+    1
+   ]
+  },
+  {
+   "n": 21,
+   "single_ball": 17,
+   "min_ball_subsets_upto3": 17,
+   "best_gens": [
+    1
+   ]
+  },
+  {
+   "n": 22,
+   "single_ball": 17,
+   "min_ball_subsets_upto3": 17,
+   "best_gens": [
+    1
+   ]
+  },
+  {
+   "n": 23,
+   "single_ball": 17,
+   "min_ball_subsets_upto3": 17,
+   "best_gens": [
+    1
+   ]
+  },
+  {
+   "n": 24,
+   "single_ball": 17,
+   "min_ball_subsets_upto3": 17,
+   "best_gens": [
+    1
+   ]
+  },
+  {
+   "n": 25,
+   "single_ball": 17,
+   "min_ball_subsets_upto3": 17,
+   "best_gens": [
+    1
+   ]
+  },
+  {
+   "n": 26,
+   "single_ball": 17,
+   "min_ball_subsets_upto3": 17,
+   "best_gens": [
+    1
+   ]
+  },
+  {
+   "n": 27,
+   "single_ball": 17,
+   "min_ball_subsets_upto3": 17,
+   "best_gens": [
+    1
+   ]
+  },
+  {
+   "n": 28,
+   "single_ball": 17,
+   "min_ball_subsets_upto3": 17,
+   "best_gens": [
+    1
+   ]
+  },
+  {
+   "n": 29,
+   "single_ball": 17,
+   "min_ball_subsets_upto3": 17,
+   "best_gens": [
+    1
+   ]
+  },
+  {
+   "n": 30,
+   "single_ball": 17,
+   "min_ball_subsets_upto3": 17,
+   "best_gens": [
+    1
+   ]
+  },
+  {
+   "n": 31,
+   "single_ball": 17
+  },
+  {
+   "n": 32,
+   "single_ball": 17
+  },
+  {
+   "n": 33,
+   "single_ball": 17
+  },
+  {
+   "n": 34,
+   "single_ball": 17
+  },
+  {
+   "n": 35,
+   "single_ball": 17
+  },
+  {
+   "n": 36,
+   "single_ball": 17
+  },
+  {
+   "n": 37,
+   "single_ball": 17
+  },
+  {
+   "n": 38,
+   "single_ball": 17
+  },
+  {
+   "n": 39,
+   "single_ball": 17
+  },
+  {
+   "n": 40,
+   "single_ball": 17
+  },
+  {
+   "n": 41,
+   "single_ball": 17
+  },
+  {
+   "n": 42,
+   "single_ball": 17
+  },
+  {
+   "n": 43,
+   "single_ball": 17
+  },
+  {
+   "n": 44,
+   "single_ball": 17
+  },
+  {
+   "n": 45,
+   "single_ball": 17
+  },
+  {
+   "n": 46,
+   "single_ball": 17
+  },
+  {
+   "n": 47,
+   "single_ball": 17
+  },
+  {
+   "n": 48,
+   "single_ball": 17
+  },
+  {
+   "n": 49,
+   "single_ball": 17
+  },
+  {
+   "n": 50,
+   "single_ball": 17
+  },
+  {
+   "n": 51,
+   "single_ball": 17
+  },
+  {
+   "n": 52,
+   "single_ball": 17
+  },
+  {
+   "n": 53,
+   "single_ball": 17
+  },
+  {
+   "n": 54,
+   "single_ball": 17
+  },
+  {
+   "n": 55,
+   "single_ball": 17
+  },
+  {
+   "n": 56,
+   "single_ball": 17
+  },
+  {
+   "n": 57,
+   "single_ball": 17
+  },
+  {
+   "n": 58,
+   "single_ball": 17
+  },
+  {
+   "n": 59,
+   "single_ball": 17
+  },
+  {
+   "n": 60,
+   "single_ball": 17
+  }
+ ],
+ "cyclic_order_ge17_with_ball_le16": []
+}

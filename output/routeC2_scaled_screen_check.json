@@ -1,0 +1,177 @@
+{
+ "abelian_bound_checks": [
+  {
+   "group": "C2^4",
+   "r": 4,
+   "R": 1,
+   "ball_size": 5,
+   "poly_bound_2R1_pow_r": 81,
+   "within_bound": true
+  },
+  {
+   "group": "C2^4",
+   "r": 4,
+   "R": 2,
+   "ball_size": 11,
+   "poly_bound_2R1_pow_r": 625,
+   "within_bound": true
+  },
+  {
+   "group": "C2^4",
+   "r": 4,
+   "R": 4,
+   "ball_size": 16,
+   "poly_bound_2R1_pow_r": 6561,
+   "within_bound": true
+  },
+  {
+   "group": "C2^4",
+   "r": 4,
+   "R": 8,
+   "ball_size": 16,
+   "poly_bound_2R1_pow_r": 83521,
+   "within_bound": true
+  },
+  {
+   "group": "C3^2",
+   "r": 2,
+   "R": 1,
+   "ball_size": 5,
+   "poly_bound_2R1_pow_r": 9,
+   "within_bound": true
+  },
+  {
+   "group": "C3^2",
+   "r": 2,
+   "R": 2,
+   "ball_size": 9,
+   "poly_bound_2R1_pow_r": 25,
+   "within_bound": true
+  },
+  {
+   "group": "C3^2",
+   "r": 2,
+   "R": 4,
+   "ball_size": 9,
+   "poly_bound_2R1_pow_r": 81,
+   "within_bound": true
+  },
+  {
+   "group": "C3^2",
+   "r": 2,
+   "R": 8,
+   "ball_size": 9,
+   "poly_bound_2R1_pow_r": 289,
+   "within_bound": true
+  },
+  {
+   "group": "C5 x C7",
+   "r": 2,
+   "R": 1,
+   "ball_size": 5,
+   "poly_bound_2R1_pow_r": 9,
+   "within_bound": true
+  },
+  {
+   "group": "C5 x C7",
+   "r": 2,
+   "R": 2,
+   "ball_size": 13,
+   "poly_bound_2R1_pow_r": 25,
+   "within_bound": true
+  },
+  {
+   "group": "C5 x C7",
+   "r": 2,
+   "R": 4,
+   "ball_size": 31,
+   "poly_bound_2R1_pow_r": 81,
+   "within_bound": true
+  },
+  {
+   "group": "C5 x C7",
+   "r": 2,
+   "R": 8,
+   "ball_size": 35,
+   "poly_bound_2R1_pow_r": 289,
+   "within_bound": true
+  },
+  {
+   "group": "C5 x C7 x C11 x C13",
+   "r": 4,
+   "R": 1,
+   "ball_size": 9,
+   "poly_bound_2R1_pow_r": 81,
+   "within_bound": true
+  },
+  {
+   "group": "C5 x C7 x C11 x C13",
+   "r": 4,
+   "R": 2,
+   "ball_size": 41,
+   "poly_bound_2R1_pow_r": 625,
+   "within_bound": true
+  },
+  {
+   "group": "C5 x C7 x C11 x C13",
+   "r": 4,
+   "R": 4,
+   "ball_size": 303,
+   "poly_bound_2R1_pow_r": 6561,
+   "within_bound": true
+  },
+  {
+   "group": "C5 x C7 x C11 x C13",
+   "r": 4,
+   "R": 8,
+   "ball_size": 2233,
+   "poly_bound_2R1_pow_r": 83521,
+   "within_bound": true
+  }
+ ],
+ "nonabelian_small": [],
+ "free_l1_counts": {
+  "r2_R2": 13,
+  "r2_R4": 41,
+  "r2_R8": 145,
+  "r3_R2": 25,
+  "r3_R4": 129,
+  "r3_R8": 833,
+  "r4_R2": 41,
+  "r4_R4": 321,
+  "r4_R8": 3649
+ },
+ "elementary_abelian_order17_min": [
+  {
+   "p": 2,
+   "min_d_for_order_ge17": 5,
+   "min_order": 32
+  },
+  {
+   "p": 3,
+   "min_d_for_order_ge17": 3,
+   "min_order": 27
+  },
+  {
+   "p": 5,
+   "min_d_for_order_ge17": 2,
+   "min_order": 25
+  },
+  {
+   "p": 7,
+   "min_d_for_order_ge17": 2,
+   "min_order": 49
+  },
+  {
+   "p": 11,
+   "min_d_for_order_ge17": 2,
+   "min_order": 121
+  },
+  {
+   "p": 13,
+   "min_d_for_order_ge17": 2,
+   "min_order": 169
+  }
+ ],
+ "note": "All outputs are diagnostic checks for Route C2; polynomial bound proof is in docs/agent_routeC2_report.md."
+}

@@ -1,0 +1,279 @@
+[
+ {
+  "T_size": 10,
+  "T": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "B8": 731,
+  "cycle_type_Pclass_LB": 16,
+  "expTuple_count": 69,
+  "conflict12": 0,
+  "pattern": "complement_singleton"
+ },
+ {
+  "T_size": 8,
+  "T": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   9,
+   10
+  ],
+  "B8": 731,
+  "cycle_type_Pclass_LB": 16,
+  "expTuple_count": 69,
+  "conflict12": 0,
+  "pattern": "rand_k8_1"
+ },
+ {
+  "T_size": 9,
+  "T": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   10
+  ],
+  "B8": 731,
+  "cycle_type_Pclass_LB": 16,
+  "expTuple_count": 69,
+  "conflict12": 0,
+  "pattern": "rand_k9_0"
+ },
+ {
+  "T_size": 10,
+  "T": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "B8": 731,
+  "cycle_type_Pclass_LB": 16,
+  "expTuple_count": 69,
+  "conflict12": 0,
+  "pattern": "cosingleton_missing_0"
+ },
+ {
+  "T_size": 10,
+  "T": [
+   0,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "B8": 731,
+  "cycle_type_Pclass_LB": 15,
+  "expTuple_count": 67,
+  "conflict12": 0,
+  "pattern": "cosingleton_missing_1"
+ },
+ {
+  "T_size": 10,
+  "T": [
+   0,
+   1,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "B8": 731,
+  "cycle_type_Pclass_LB": 15,
+  "expTuple_count": 67,
+  "conflict12": 0,
+  "pattern": "cosingleton_missing_2"
+ },
+ {
+  "T_size": 10,
+  "T": [
+   0,
+   1,
+   2,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "B8": 731,
+  "cycle_type_Pclass_LB": 16,
+  "expTuple_count": 69,
+  "conflict12": 0,
+  "pattern": "cosingleton_missing_3"
+ },
+ {
+  "T_size": 10,
+  "T": [
+   0,
+   1,
+   2,
+   3,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "B8": 731,
+  "cycle_type_Pclass_LB": 16,
+  "expTuple_count": 69,
+  "conflict12": 0,
+  "pattern": "cosingleton_missing_4"
+ },
+ {
+  "T_size": 10,
+  "T": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "B8": 731,
+  "cycle_type_Pclass_LB": 18,
+  "expTuple_count": 75,
+  "conflict12": 0,
+  "pattern": "cosingleton_missing_5"
+ },
+ {
+  "T_size": 10,
+  "T": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   7,
+   8,
+   9,
+   10
+  ],
+  "B8": 731,
+  "cycle_type_Pclass_LB": 16,
+  "expTuple_count": 69,
+  "conflict12": 0,
+  "pattern": "cosingleton_missing_6"
+ },
+ {
+  "T_size": 10,
+  "T": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   8,
+   9,
+   10
+  ],
+  "B8": 731,
+  "cycle_type_Pclass_LB": 16,
+  "expTuple_count": 69,
+  "conflict12": 0,
+  "pattern": "cosingleton_missing_7"
+ },
+ {
+  "T_size": 10,
+  "T": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   9,
+   10
+  ],
+  "B8": 731,
+  "cycle_type_Pclass_LB": 15,
+  "expTuple_count": 67,
+  "conflict12": 0,
+  "pattern": "cosingleton_missing_8"
+ },
+ {
+  "T_size": 10,
+  "T": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   10
+  ],
+  "B8": 731,
+  "cycle_type_Pclass_LB": 15,
+  "expTuple_count": 67,
+  "conflict12": 0,
+  "pattern": "cosingleton_missing_9"
+ },
+ {
+  "T_size": 10,
+  "T": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "B8": 731,
+  "cycle_type_Pclass_LB": 16,
+  "expTuple_count": 69,
+  "conflict12": 0,
+  "pattern": "cosingleton_missing_10"
+ }
+]
