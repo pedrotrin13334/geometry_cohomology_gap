@@ -1,0 +1,704 @@
+{
+ "pary_partition_caps": {
+  "2": [
+   {
+    "r": 1,
+    "N": 2,
+    "B_exact": 2,
+    "log2_B_exact": 1.0,
+    "upper_product": 2,
+    "log2_upper_product": 1.0,
+    "log_p_upper_bound_rr1_over_2": 1
+   },
+   {
+    "r": 2,
+    "N": 4,
+    "B_exact": 4,
+    "log2_B_exact": 2.0,
+    "upper_product": 6,
+    "log2_upper_product": 2.585,
+    "log_p_upper_bound_rr1_over_2": 3
+   },
+   {
+    "r": 3,
+    "N": 8,
+    "B_exact": 10,
+    "log2_B_exact": 3.3219,
+    "upper_product": 30,
+    "log2_upper_product": 4.9069,
+    "log_p_upper_bound_rr1_over_2": 6
+   },
+   {
+    "r": 4,
+    "N": 16,
+    "B_exact": 36,
+    "log2_B_exact": 5.1699,
+    "upper_product": 270,
+    "log2_upper_product": 8.0768,
+    "log_p_upper_bound_rr1_over_2": 10
+   },
+   {
+    "r": 5,
+    "N": 32,
+    "B_exact": 202,
+    "log2_B_exact": 7.6582,
+    "upper_product": 4590,
+    "log2_upper_product": 12.1643,
+    "log_p_upper_bound_rr1_over_2": 15
+   },
+   {
+    "r": 6,
+    "N": 64,
+    "B_exact": 1828,
+    "log2_B_exact": 10.8361,
+    "upper_product": 151470,
+    "log2_upper_product": 17.2087,
+    "log_p_upper_bound_rr1_over_2": 21
+   },
+   {
+    "r": 7,
+    "N": 128,
+    "B_exact": 27338,
+    "log2_B_exact": 14.7386,
+    "upper_product": 9845550,
+    "log2_upper_product": 23.231,
+    "log_p_upper_bound_rr1_over_2": 28
+   },
+   {
+    "r": 8,
+    "N": 256,
+    "B_exact": 692004,
+    "log2_B_exact": 19.4004,
+    "upper_product": 1270075950,
+    "log2_upper_product": 30.2423,
+    "log_p_upper_bound_rr1_over_2": 36
+   },
+   {
+    "r": 9,
+    "N": 512,
+    "B_exact": 30251722,
+    "log2_B_exact": 24.8505,
+    "upper_product": 326409519150,
+    "log2_upper_product": 38.2479,
+    "log_p_upper_bound_rr1_over_2": 45
+   },
+   {
+    "r": 10,
+    "N": 1024,
+    "B_exact": 2320518948,
+    "log2_B_exact": 31.1118,
+    "upper_product": 167448083323950,
+    "log2_upper_product": 47.2507,
+    "log_p_upper_bound_rr1_over_2": 55
+   }
+  ],
+  "3": [
+   {
+    "r": 1,
+    "N": 3,
+    "B_exact": 2,
+    "log2_B_exact": 1.0,
+    "upper_product": 2,
+    "log2_upper_product": 1.0,
+    "log_p_upper_bound_rr1_over_2": 1
+   },
+   {
+    "r": 2,
+    "N": 9,
+    "B_exact": 5,
+    "log2_B_exact": 2.3219,
+    "upper_product": 8,
+    "log2_upper_product": 3.0,
+    "log_p_upper_bound_rr1_over_2": 3
+   },
+   {
+    "r": 3,
+    "N": 27,
+    "B_exact": 23,
+    "log2_B_exact": 4.5236,
+    "upper_product": 80,
+    "log2_upper_product": 6.3219,
+    "log_p_upper_bound_rr1_over_2": 6
+   },
+   {
+    "r": 4,
+    "N": 81,
+    "B_exact": 239,
+    "log2_B_exact": 7.9009,
+    "upper_product": 2240,
+    "log2_upper_product": 11.1293,
+    "log_p_upper_bound_rr1_over_2": 10
+   },
+   {
+    "r": 5,
+    "N": 243,
+    "B_exact": 5828,
+    "log2_B_exact": 12.5088,
+    "upper_product": 183680,
+    "log2_upper_product": 17.4868,
+    "log_p_upper_bound_rr1_over_2": 15
+   },
+   {
+    "r": 6,
+    "N": 729,
+    "B_exact": 342383,
+    "log2_B_exact": 18.3853,
+    "upper_product": 44817920,
+    "log2_upper_product": 25.4176,
+    "log_p_upper_bound_rr1_over_2": 21
+   },
+   {
+    "r": 7,
+    "N": 2187,
+    "B_exact": 50110484,
+    "log2_B_exact": 25.5786,
+    "upper_product": 32717081600,
+    "log2_upper_product": 34.9293,
+    "log_p_upper_bound_rr1_over_2": 28
+   },
+   {
+    "r": 8,
+    "N": 6561,
+    "B_exact": 18757984046,
+    "log2_B_exact": 34.1268,
+    "upper_product": 71584974540800,
+    "log2_upper_product": 46.0247,
+    "log_p_upper_bound_rr1_over_2": 36
+   },
+   {
+    "r": 9,
+    "N": 19683,
+    "B_exact": 18318289003448,
+    "log2_B_exact": 44.0583,
+    "upper_product": 469740602936729600,
+    "log2_upper_product": 58.7046,
+    "log_p_upper_bound_rr1_over_2": 45
+   },
+   {
+    "r": 10,
+    "N": 59049,
+    "B_exact": 47398244089264547,
+    "log2_B_exact": 55.3957,
+    "upper_product": 9246374028206585446400,
+    "log2_upper_product": 72.9694,
+    "log_p_upper_bound_rr1_over_2": 55
+   }
+  ]
+ },
+ "global_quotient_type_cap_checks": {
+  "grigorchuk": [
+   {
+    "level": 2,
+    "tau_G_n": 4,
+    "B_p_pr": 4,
+    "satisfies_cap": true,
+    "ratio_tau_over_cap": 1.0
+   },
+   {
+    "level": 3,
+    "tau_G_n": 10,
+    "B_p_pr": 10,
+    "satisfies_cap": true,
+    "ratio_tau_over_cap": 1.0
+   },
+   {
+    "level": 4,
+    "tau_G_n": 28,
+    "B_p_pr": 36,
+    "satisfies_cap": true,
+    "ratio_tau_over_cap": 0.7778
+   }
+  ],
+  "basilica": [
+   {
+    "level": 2,
+    "tau_G_n": 4,
+    "B_p_pr": 4,
+    "satisfies_cap": true,
+    "ratio_tau_over_cap": 1.0
+   },
+   {
+    "level": 3,
+    "tau_G_n": 7,
+    "B_p_pr": 10,
+    "satisfies_cap": true,
+    "ratio_tau_over_cap": 0.7
+   },
+   {
+    "level": 4,
+    "tau_G_n": 21,
+    "B_p_pr": 36,
+    "satisfies_cap": true,
+    "ratio_tau_over_cap": 0.5833
+   }
+  ],
+  "bellaterra": [
+   {
+    "level": 2,
+    "tau_G_n": 4,
+    "B_p_pr": 4,
+    "satisfies_cap": true,
+    "ratio_tau_over_cap": 1.0
+   },
+   {
+    "level": 3,
+    "tau_G_n": 6,
+    "B_p_pr": 10,
+    "satisfies_cap": true,
+    "ratio_tau_over_cap": 0.6
+   },
+   {
+    "level": 4,
+    "tau_G_n": 9,
+    "B_p_pr": 36,
+    "satisfies_cap": true,
+    "ratio_tau_over_cap": 0.25
+   },
+   {
+    "level": 5,
+    "tau_G_n": 16,
+    "B_p_pr": 202,
+    "satisfies_cap": true,
+    "ratio_tau_over_cap": 0.0792
+   },
+   {
+    "level": 6,
+    "tau_G_n": 24,
+    "B_p_pr": 1828,
+    "satisfies_cap": true,
+    "ratio_tau_over_cap": 0.0131
+   }
+  ],
+  "gs3": [
+   {
+    "level": 2,
+    "tau_G_n": 3,
+    "B_p_pr": 5,
+    "satisfies_cap": true,
+    "ratio_tau_over_cap": 0.6
+   },
+   {
+    "level": 3,
+    "tau_G_n": 7,
+    "B_p_pr": 23,
+    "satisfies_cap": true,
+    "ratio_tau_over_cap": 0.3043
+   }
+  ]
+ },
+ "window_lower_thresholds": {
+  "2": [
+   {
+    "R": 1000,
+    "p": 2,
+    "required_r_from_upper_bound_c1": 4,
+    "log_p_R_over_loglog_note": "r(r+1)/2 >= log_p R, so r=Omega(sqrt(log R))"
+   },
+   {
+    "R": 1000000,
+    "p": 2,
+    "required_r_from_upper_bound_c1": 6,
+    "log_p_R_over_loglog_note": "r(r+1)/2 >= log_p R, so r=Omega(sqrt(log R))"
+   },
+   {
+    "R": 1000000000,
+    "p": 2,
+    "required_r_from_upper_bound_c1": 8,
+    "log_p_R_over_loglog_note": "r(r+1)/2 >= log_p R, so r=Omega(sqrt(log R))"
+   },
+   {
+    "R": 1000000000000,
+    "p": 2,
+    "required_r_from_upper_bound_c1": 9,
+    "log_p_R_over_loglog_note": "r(r+1)/2 >= log_p R, so r=Omega(sqrt(log R))"
+   },
+   {
+    "R": 1000000000000000000,
+    "p": 2,
+    "required_r_from_upper_bound_c1": 11,
+    "log_p_R_over_loglog_note": "r(r+1)/2 >= log_p R, so r=Omega(sqrt(log R))"
+   }
+  ],
+  "3": [
+   {
+    "R": 1000,
+    "p": 3,
+    "required_r_from_upper_bound_c1": 4,
+    "log_p_R_over_loglog_note": "r(r+1)/2 >= log_p R, so r=Omega(sqrt(log R))"
+   },
+   {
+    "R": 1000000,
+    "p": 3,
+    "required_r_from_upper_bound_c1": 5,
+    "log_p_R_over_loglog_note": "r(r+1)/2 >= log_p R, so r=Omega(sqrt(log R))"
+   },
+   {
+    "R": 1000000000,
+    "p": 3,
+    "required_r_from_upper_bound_c1": 6,
+    "log_p_R_over_loglog_note": "r(r+1)/2 >= log_p R, so r=Omega(sqrt(log R))"
+   },
+   {
+    "R": 1000000000000,
+    "p": 3,
+    "required_r_from_upper_bound_c1": 7,
+    "log_p_R_over_loglog_note": "r(r+1)/2 >= log_p R, so r=Omega(sqrt(log R))"
+   },
+   {
+    "R": 1000000000000000000,
+    "p": 3,
+    "required_r_from_upper_bound_c1": 9,
+    "log_p_R_over_loglog_note": "r(r+1)/2 >= log_p R, so r=Omega(sqrt(log R))"
+   }
+  ]
+ },
+ "depth_marker_budget_from_A5": {
+  "grigorchuk_n5": {
+   "target_level": 5,
+   "min_fpf_len_by_depth": {
+    "1": 8
+   },
+   "budget_rows": [
+    {
+     "R": 8,
+     "max_depth_markers": 1,
+     "cost_used": 8,
+     "k_over_R": 0.125
+    },
+    {
+     "R": 12,
+     "max_depth_markers": 1,
+     "cost_used": 8,
+     "k_over_R": 0.0833
+    },
+    {
+     "R": 16,
+     "max_depth_markers": 1,
+     "cost_used": 8,
+     "k_over_R": 0.0625
+    },
+    {
+     "R": 24,
+     "max_depth_markers": 1,
+     "cost_used": 8,
+     "k_over_R": 0.0417
+    },
+    {
+     "R": 50,
+     "max_depth_markers": 1,
+     "cost_used": 8,
+     "k_over_R": 0.02
+    },
+    {
+     "R": 100,
+     "max_depth_markers": 1,
+     "cost_used": 8,
+     "k_over_R": 0.01
+    },
+    {
+     "R": 200,
+     "max_depth_markers": 1,
+     "cost_used": 8,
+     "k_over_R": 0.005
+    }
+   ],
+   "obstruction_note": "RA29 proves no Omega(R) distinct marker depths can have total word cost O(R) in any fg finite-state faithful self-similar group at a common target level."
+  },
+  "grigorchuk_n6": {
+   "target_level": 6,
+   "min_fpf_len_by_depth": {
+    "1": 8
+   },
+   "budget_rows": [
+    {
+     "R": 8,
+     "max_depth_markers": 1,
+     "cost_used": 8,
+     "k_over_R": 0.125
+    },
+    {
+     "R": 12,
+     "max_depth_markers": 1,
+     "cost_used": 8,
+     "k_over_R": 0.0833
+    },
+    {
+     "R": 16,
+     "max_depth_markers": 1,
+     "cost_used": 8,
+     "k_over_R": 0.0625
+    },
+    {
+     "R": 24,
+     "max_depth_markers": 1,
+     "cost_used": 8,
+     "k_over_R": 0.0417
+    },
+    {
+     "R": 50,
+     "max_depth_markers": 1,
+     "cost_used": 8,
+     "k_over_R": 0.02
+    },
+    {
+     "R": 100,
+     "max_depth_markers": 1,
+     "cost_used": 8,
+     "k_over_R": 0.01
+    },
+    {
+     "R": 200,
+     "max_depth_markers": 1,
+     "cost_used": 8,
+     "k_over_R": 0.005
+    }
+   ],
+   "obstruction_note": "RA29 proves no Omega(R) distinct marker depths can have total word cost O(R) in any fg finite-state faithful self-similar group at a common target level."
+  },
+  "basilica_n5": {
+   "target_level": 5,
+   "min_fpf_len_by_depth": {
+    "1": 1,
+    "2": 8,
+    "3": 12
+   },
+   "budget_rows": [
+    {
+     "R": 8,
+     "max_depth_markers": 1,
+     "cost_used": 1,
+     "k_over_R": 0.125
+    },
+    {
+     "R": 12,
+     "max_depth_markers": 2,
+     "cost_used": 9,
+     "k_over_R": 0.1667
+    },
+    {
+     "R": 16,
+     "max_depth_markers": 2,
+     "cost_used": 9,
+     "k_over_R": 0.125
+    },
+    {
+     "R": 24,
+     "max_depth_markers": 3,
+     "cost_used": 21,
+     "k_over_R": 0.125
+    },
+    {
+     "R": 50,
+     "max_depth_markers": 3,
+     "cost_used": 21,
+     "k_over_R": 0.06
+    },
+    {
+     "R": 100,
+     "max_depth_markers": 3,
+     "cost_used": 21,
+     "k_over_R": 0.03
+    },
+    {
+     "R": 200,
+     "max_depth_markers": 3,
+     "cost_used": 21,
+     "k_over_R": 0.015
+    }
+   ],
+   "obstruction_note": "RA29 proves no Omega(R) distinct marker depths can have total word cost O(R) in any fg finite-state faithful self-similar group at a common target level."
+  },
+  "bellaterra_n6": {
+   "target_level": 6,
+   "min_fpf_len_by_depth": {
+    "1": 10
+   },
+   "budget_rows": [
+    {
+     "R": 8,
+     "max_depth_markers": 0,
+     "cost_used": 0,
+     "k_over_R": 0.0
+    },
+    {
+     "R": 12,
+     "max_depth_markers": 1,
+     "cost_used": 10,
+     "k_over_R": 0.0833
+    },
+    {
+     "R": 16,
+     "max_depth_markers": 1,
+     "cost_used": 10,
+     "k_over_R": 0.0625
+    },
+    {
+     "R": 24,
+     "max_depth_markers": 1,
+     "cost_used": 10,
+     "k_over_R": 0.0417
+    },
+    {
+     "R": 50,
+     "max_depth_markers": 1,
+     "cost_used": 10,
+     "k_over_R": 0.02
+    },
+    {
+     "R": 100,
+     "max_depth_markers": 1,
+     "cost_used": 10,
+     "k_over_R": 0.01
+    },
+    {
+     "R": 200,
+     "max_depth_markers": 1,
+     "cost_used": 10,
+     "k_over_R": 0.005
+    }
+   ],
+   "obstruction_note": "RA29 proves no Omega(R) distinct marker depths can have total word cost O(R) in any fg finite-state faithful self-similar group at a common target level."
+  },
+  "bellaterra_n7": {
+   "target_level": 7,
+   "min_fpf_len_by_depth": {},
+   "budget_rows": [
+    {
+     "R": 8,
+     "max_depth_markers": 0,
+     "cost_used": 0,
+     "k_over_R": 0.0
+    },
+    {
+     "R": 12,
+     "max_depth_markers": 0,
+     "cost_used": 0,
+     "k_over_R": 0.0
+    },
+    {
+     "R": 16,
+     "max_depth_markers": 0,
+     "cost_used": 0,
+     "k_over_R": 0.0
+    },
+    {
+     "R": 24,
+     "max_depth_markers": 0,
+     "cost_used": 0,
+     "k_over_R": 0.0
+    },
+    {
+     "R": 50,
+     "max_depth_markers": 0,
+     "cost_used": 0,
+     "k_over_R": 0.0
+    },
+    {
+     "R": 100,
+     "max_depth_markers": 0,
+     "cost_used": 0,
+     "k_over_R": 0.0
+    },
+    {
+     "R": 200,
+     "max_depth_markers": 0,
+     "cost_used": 0,
+     "k_over_R": 0.0
+    }
+   ],
+   "obstruction_note": "RA29 proves no Omega(R) distinct marker depths can have total word cost O(R) in any fg finite-state faithful self-similar group at a common target level."
+  },
+  "gs3_n4": {
+   "target_level": 4,
+   "min_fpf_len_by_depth": {},
+   "budget_rows": [
+    {
+     "R": 8,
+     "max_depth_markers": 0,
+     "cost_used": 0,
+     "k_over_R": 0.0
+    },
+    {
+     "R": 12,
+     "max_depth_markers": 0,
+     "cost_used": 0,
+     "k_over_R": 0.0
+    },
+    {
+     "R": 16,
+     "max_depth_markers": 0,
+     "cost_used": 0,
+     "k_over_R": 0.0
+    },
+    {
+     "R": 24,
+     "max_depth_markers": 0,
+     "cost_used": 0,
+     "k_over_R": 0.0
+    },
+    {
+     "R": 50,
+     "max_depth_markers": 0,
+     "cost_used": 0,
+     "k_over_R": 0.0
+    },
+    {
+     "R": 100,
+     "max_depth_markers": 0,
+     "cost_used": 0,
+     "k_over_R": 0.0
+    },
+    {
+     "R": 200,
+     "max_depth_markers": 0,
+     "cost_used": 0,
+     "k_over_R": 0.0
+    }
+   ],
+   "obstruction_note": "RA29 proves no Omega(R) distinct marker depths can have total word cost O(R) in any fg finite-state faithful self-similar group at a common target level."
+  }
+ },
+ "notes": [
+  "B_p(p^r) counts partitions of p^r into powers of p; it bounds the cycle-type count of any p-group on p^r points.",
+  "Elementary bound: B_p(p^r) <= prod_{j=0}^{r-1}(p^j+1) <= p^{r(r+1)/2}, hence log_p B_p(p^r) <= r(r+1)/2.",
+  "Exact DP values computed for r <= 10 only (light run)."
+ ],
+ "localized_type_cap_examples": [
+  {
+   "family": "grigorchuk",
+   "target_level": 6,
+   "vertex_depth": 1,
+   "remaining_depth_r": 5,
+   "observed_local_types": 10,
+   "B_p_pr_cap": 202,
+   "observed_le_cap": true
+  },
+  {
+   "family": "basilica",
+   "target_level": 6,
+   "vertex_depth": 1,
+   "remaining_depth_r": 5,
+   "observed_local_types": 14,
+   "B_p_pr_cap": 202,
+   "observed_le_cap": true
+  },
+  {
+   "family": "gs3",
+   "target_level": 4,
+   "vertex_depth": 1,
+   "remaining_depth_r": 3,
+   "observed_local_types": 1,
+   "B_p_pr_cap": 23,
+   "observed_le_cap": true
+  },
+  {
+   "family": "bellaterra",
+   "target_level": 6,
+   "vertex_depth": 1,
+   "remaining_depth_r": 5,
+   "observed_local_types": 3,
+   "B_p_pr_cap": 202,
+   "observed_le_cap": true
+  }
+ ]
+}

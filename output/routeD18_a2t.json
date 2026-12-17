@@ -1,0 +1,316 @@
+{
+ "A_to_G_injectivity_scan": {
+  "label": "COMPUTATIONAL CERTIFICATE (exhaustive per fixed length k)",
+  "max_syllable_length_tested": 28,
+  "meaning": "A bad state is a canonical normal form all of whose iterated section states have trivial root permutation; equivalently an element of canonical syllable length k acting trivially on the rooted tree, i.e. a nontrivial kernel element of A -> G.  Reverse BFS from root-nontrivial states computes the exact set of bad states at each k.",
+  "per_length": {
+   "1": {
+    "canonical_states": 6,
+    "kernel_candidates_bad": 0,
+    "max_distance_to_root_nontrivial": 1,
+    "root_trivial_states": 1
+   },
+   "10": {
+    "canonical_states": 128,
+    "kernel_candidates_bad": 0,
+    "max_distance_to_root_nontrivial": 1,
+    "root_trivial_states": 20
+   },
+   "11": {
+    "canonical_states": 192,
+    "kernel_candidates_bad": 0,
+    "max_distance_to_root_nontrivial": 2,
+    "root_trivial_states": 32
+   },
+   "12": {
+    "canonical_states": 256,
+    "kernel_candidates_bad": 0,
+    "max_distance_to_root_nontrivial": 3,
+    "root_trivial_states": 44
+   },
+   "13": {
+    "canonical_states": 384,
+    "kernel_candidates_bad": 0,
+    "max_distance_to_root_nontrivial": 3,
+    "root_trivial_states": 64
+   },
+   "14": {
+    "canonical_states": 512,
+    "kernel_candidates_bad": 0,
+    "max_distance_to_root_nontrivial": 1,
+    "root_trivial_states": 84
+   },
+   "15": {
+    "canonical_states": 768,
+    "kernel_candidates_bad": 0,
+    "max_distance_to_root_nontrivial": 3,
+    "root_trivial_states": 128
+   },
+   "16": {
+    "canonical_states": 1024,
+    "kernel_candidates_bad": 0,
+    "max_distance_to_root_nontrivial": 3,
+    "root_trivial_states": 172
+   },
+   "17": {
+    "canonical_states": 1536,
+    "kernel_candidates_bad": 0,
+    "max_distance_to_root_nontrivial": 3,
+    "root_trivial_states": 256
+   },
+   "18": {
+    "canonical_states": 2048,
+    "kernel_candidates_bad": 0,
+    "max_distance_to_root_nontrivial": 1,
+    "root_trivial_states": 340
+   },
+   "19": {
+    "canonical_states": 3072,
+    "kernel_candidates_bad": 0,
+    "max_distance_to_root_nontrivial": 3,
+    "root_trivial_states": 512
+   },
+   "2": {
+    "canonical_states": 8,
+    "kernel_candidates_bad": 0,
+    "max_distance_to_root_nontrivial": 0,
+    "root_trivial_states": 0
+   },
+   "20": {
+    "canonical_states": 4096,
+    "kernel_candidates_bad": 0,
+    "max_distance_to_root_nontrivial": 4,
+    "root_trivial_states": 684
+   },
+   "21": {
+    "canonical_states": 6144,
+    "kernel_candidates_bad": 0,
+    "max_distance_to_root_nontrivial": 4,
+    "root_trivial_states": 1024
+   },
+   "22": {
+    "canonical_states": 8192,
+    "kernel_candidates_bad": 0,
+    "max_distance_to_root_nontrivial": 1,
+    "root_trivial_states": 1364
+   },
+   "23": {
+    "canonical_states": 12288,
+    "kernel_candidates_bad": 0,
+    "max_distance_to_root_nontrivial": 4,
+    "root_trivial_states": 2048
+   },
+   "24": {
+    "canonical_states": 16384,
+    "kernel_candidates_bad": 0,
+    "max_distance_to_root_nontrivial": 4,
+    "root_trivial_states": 2732
+   },
+   "25": {
+    "canonical_states": 24576,
+    "kernel_candidates_bad": 0,
+    "max_distance_to_root_nontrivial": 4,
+    "root_trivial_states": 4096
+   },
+   "26": {
+    "canonical_states": 32768,
+    "kernel_candidates_bad": 0,
+    "max_distance_to_root_nontrivial": 1,
+    "root_trivial_states": 5460
+   },
+   "27": {
+    "canonical_states": 49152,
+    "kernel_candidates_bad": 0,
+    "max_distance_to_root_nontrivial": 4,
+    "root_trivial_states": 8192
+   },
+   "28": {
+    "canonical_states": 65536,
+    "kernel_candidates_bad": 0,
+    "max_distance_to_root_nontrivial": 5,
+    "root_trivial_states": 10924
+   },
+   "3": {
+    "canonical_states": 12,
+    "kernel_candidates_bad": 0,
+    "max_distance_to_root_nontrivial": 1,
+    "root_trivial_states": 2
+   },
+   "4": {
+    "canonical_states": 16,
+    "kernel_candidates_bad": 0,
+    "max_distance_to_root_nontrivial": 1,
+    "root_trivial_states": 4
+   },
+   "5": {
+    "canonical_states": 24,
+    "kernel_candidates_bad": 0,
+    "max_distance_to_root_nontrivial": 1,
+    "root_trivial_states": 4
+   },
+   "6": {
+    "canonical_states": 32,
+    "kernel_candidates_bad": 0,
+    "max_distance_to_root_nontrivial": 1,
+    "root_trivial_states": 4
+   },
+   "7": {
+    "canonical_states": 48,
+    "kernel_candidates_bad": 0,
+    "max_distance_to_root_nontrivial": 1,
+    "root_trivial_states": 8
+   },
+   "8": {
+    "canonical_states": 64,
+    "kernel_candidates_bad": 0,
+    "max_distance_to_root_nontrivial": 2,
+    "root_trivial_states": 12
+   },
+   "9": {
+    "canonical_states": 96,
+    "kernel_candidates_bad": 0,
+    "max_distance_to_root_nontrivial": 2,
+    "root_trivial_states": 16
+   }
+  },
+  "total_bad_kernel_candidates": 0,
+  "total_root_trivial_states_tested": 38227,
+  "total_states_tested": 229362
+ },
+ "canonical_form_checks": {
+  "(zc)^2": {
+   "canonical_form": "([], 0)",
+   "reduces_to_identity": true
+  },
+  "[z,u]": {
+   "canonical_form": "([], 0)",
+   "reduces_to_identity": true
+  },
+  "c^3": {
+   "canonical_form": "([], 0)",
+   "reduces_to_identity": true
+  },
+  "section_preserves_length_and_start": {
+   "all_ok": true,
+   "checked_section_transitions": 126
+  },
+  "u^2": {
+   "canonical_form": "([], 0)",
+   "reduces_to_identity": true
+  },
+  "z^2": {
+   "canonical_form": "([], 0)",
+   "reduces_to_identity": true
+  }
+ },
+ "source": "routeD18_a2t",
+ "status": {
+  "A_to_G_injective": "OPEN for all n.  Exact finite-state scan finds no kernel element of canonical syllable length <= 28.  If true, a2t_a15 is virtually free non-elementary/non-solvable and resolves D-A' positively.",
+  "H_to_G_injective": "FALSE (PROVED: u^2 != 1 in H, u^2 = 1 in G)",
+  "a2t_a15_classification": "G infinite (A24).  ell(G)>=5 (A25).  Trivial rigid stabilizers all vertices (D16-7).  G is a quotient of the virtually free non-elementary amalgam A=S3 *_<z> V4.  Solvable vs non-solvable, virtually free, and D-A' remain conditional on A -> G injectivity.",
+  "kernel_of_H_to_G": "Contains normal closure of u^2.  Factoring by <<u^2>> gives A = S3 *_<z> V4; whether ker(H->G) equals <<u^2>> is equivalent to injectivity of A -> G."
+ },
+ "word_level_results": {
+  "H_non_injectivity": {
+   "H_presentation": "<S3,y | y z y^{-1}=s>, S3=<z,s | z^2=s^2=(zs)^3=1>",
+   "c_zs_in_S3": "c=zs; in S3, c z c^{-1}=s (using z^2=s^2=(zs)^3=1)",
+   "kernel_element": "u^2 in ker(H -> G)",
+   "label": "PROVED: H -> G is not injective",
+   "u_commutes_with_z_in_H": "u=c^{-1}y => u z u^{-1}=c^{-1} s c = z",
+   "u_infinite_order_in_H": "In HNN normal form over S3 with stable letter y, the word u^n=(c^{-1}y)^n contains no y^{-1}; no Britton pinch y w y^{-1} (w in <z>) or y^{-1} w y (w in <s>) can occur, so u^n != 1 for every n>=1."
+  },
+  "c3_sections": {
+   "label": "PROVED all-n (D17; re-verified here)",
+   "root_is_id": true,
+   "sec0_equals_c3": true,
+   "sec1_equals_z_c3_z": true,
+   "sec2_equals_c3": true
+  },
+  "corrected_amalgam_A": {
+   "consequence_if_injective": "If A -> G is injective then G ~= A is virtually free non-elementary, hence non-solvable and satisfies D-A'.",
+   "definition": "A = H / <<u^2>> = <S3,u | u^2=1, [z,u]=1> = S3 *_<z> V4, V4=<z,u> ~= C2 x C2.",
+   "label": "PROVED quotient structure / injectivity OPEN",
+   "map_A_to_G": "Well-defined since G satisfies z^2=1, c^3=1, (zc)^2=s^2=1, u^2=1, [z,u]=1.  It is surjective because y = c u.",
+   "non_elementary": "Contains <c,u> ~= C3 * C2: any alternating reduced word in c^{+-1} and u is a reduced amalgam normal form.",
+   "virtually_free": true
+  },
+  "u2_sections": {
+   "all_three_equal_u2_in_G_using_[z,u]=1": "sections are u^2, (zu)^2, u^2 and (zu)^2 = u^2 since z^2=1,[z,u]=1.",
+   "label": "PROVED all-n; minimal-level + faithfulness gives u^2=1",
+   "root": [
+    0,
+    1,
+    2
+   ],
+   "sec0_equals_u2": true,
+   "sec1_equals_(zu)^2": true,
+   "sec2_equals_u2": true,
+   "sections": [
+    "yzYzyyzYzy",
+    "zyzYzyzyzYzy",
+    "yzYzyyzYzy"
+   ]
+  },
+  "u_commutator_identity": {
+   "[z,u]_equals_c^3_literally": true,
+   "consequence": "[z,u]=1 in G because c^3=1 (D17); z^2=1 gives (zu)^2=u^2.",
+   "label": "PROVED"
+  },
+  "u_exact_order2": {
+   "finite_level_orders_c_n1_7": {
+    "1": 3,
+    "2": 3,
+    "3": 3,
+    "4": 3,
+    "5": 3,
+    "6": 3,
+    "7": 3
+   },
+   "finite_level_orders_u2_n1_7": {
+    "1": 1,
+    "2": 1,
+    "3": 1,
+    "4": 1,
+    "5": 1,
+    "6": 1,
+    "7": 1
+   },
+   "finite_level_orders_u_n1_7": {
+    "1": 2,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "5": 2,
+    "6": 2,
+    "7": 2
+   },
+   "label": "PROVED (all-n) + COMPUTATIONAL corroboration",
+   "statement": "u != 1 since root(u) = tau_z = (0 2); u^2 = 1 all-n; hence u has exact order 2."
+  },
+  "u_sections": {
+   "label": "PROVED exact word identities",
+   "root": [
+    2,
+    1,
+    0
+   ],
+   "root_equals_tau_z": true,
+   "sec0_equals_u": true,
+   "sec1_equals_zu": true,
+   "sec2_equals_u": true,
+   "sections": [
+    "yzYzy",
+    "zyzYzy",
+    "yzYzy"
+   ]
+  },
+  "words": {
+   "[z,u]": "zyzYzyzYzyzY",
+   "c=[z,y]=zs": "zyzY",
+   "c^3": "zyzYzyzYzyzY",
+   "s=yzy^{-1}": "yzY",
+   "u=c^{-1}y": "yzYzy",
+   "u^2": "yzYzyyzYzy"
+  }
+ }
+}

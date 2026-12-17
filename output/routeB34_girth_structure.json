@@ -1,0 +1,213 @@
+{
+ "source": "routeB34_girth_structure",
+ "improved_stability": {
+  "max_len": 8,
+  "max_m": 28,
+  "threshold": "m > len+5",
+  "pair_comparisons": 691112,
+  "failures": 0,
+  "all_ok": true,
+  "failure_examples": []
+ },
+ "cross_parity": {
+  "by_length": {
+   "1": {
+    "mod_odd": 11,
+    "mod_even": 12,
+    "count": 0,
+    "examples": []
+   },
+   "2": {
+    "mod_odd": 13,
+    "mod_even": 14,
+    "count": 0,
+    "examples": []
+   },
+   "3": {
+    "mod_odd": 15,
+    "mod_even": 16,
+    "count": 0,
+    "examples": []
+   },
+   "4": {
+    "mod_odd": 17,
+    "mod_even": 18,
+    "count": 0,
+    "examples": []
+   },
+   "5": {
+    "mod_odd": 19,
+    "mod_even": 20,
+    "count": 0,
+    "examples": []
+   },
+   "6": {
+    "mod_odd": 21,
+    "mod_even": 22,
+    "count": 0,
+    "examples": []
+   },
+   "7": {
+    "mod_odd": 23,
+    "mod_even": 24,
+    "count": 0,
+    "examples": []
+   },
+   "8": {
+    "mod_odd": 25,
+    "mod_even": 26,
+    "count": 16,
+    "examples": [
+     {
+      "word": "XYXyXYXy",
+      "identity_odd": true,
+      "identity_even": false
+     },
+     {
+      "word": "XYxyXYxy",
+      "identity_odd": false,
+      "identity_even": true
+     },
+     {
+      "word": "XyXYXyXY",
+      "identity_odd": true,
+      "identity_even": false
+     },
+     {
+      "word": "XyxYXyxY",
+      "identity_odd": false,
+      "identity_even": true
+     }
+    ]
+   }
+  },
+  "first_difference_examples": [
+   {
+    "word": "XYXyXYXy",
+    "identity_odd": true,
+    "identity_even": false
+   },
+   {
+    "word": "XYxyXYxy",
+    "identity_odd": false,
+    "identity_even": true
+   },
+   {
+    "word": "XyXYXyXY",
+    "identity_odd": true,
+    "identity_even": false
+   },
+   {
+    "word": "XyxYXyxY",
+    "identity_odd": false,
+    "identity_even": true
+   }
+  ]
+ },
+ "exact_depth_bfs": {
+  "depth_parameters": 14,
+  "max_radius_tested": 30,
+  "radius_reached": {
+   "0": 30,
+   "1": 30
+  },
+  "min_length_by_exact_last_depth": {
+   "0": 1,
+   "1": 1,
+   "2": 2,
+   "3": 4,
+   "4": 7,
+   "5": 14,
+   "6": 12,
+   "8": 26
+  },
+  "per_start": {
+   "0": {
+    "to_0": {
+     "0": 1,
+     "1": 2,
+     "2": 4,
+     "3": 5,
+     "4": 9,
+     "5": 15,
+     "6": 14,
+     "8": 28
+    },
+    "to_1": {
+     "0": 1,
+     "1": 1,
+     "2": 3,
+     "3": 4,
+     "4": 8,
+     "5": 14,
+     "6": 13,
+     "8": 27
+    }
+   },
+   "1": {
+    "to_0": {
+     "0": 1,
+     "1": 1,
+     "2": 3,
+     "3": 4,
+     "4": 8,
+     "5": 14,
+     "6": 13,
+     "8": 27
+    },
+    "to_1": {
+     "0": 1,
+     "1": 2,
+     "2": 2,
+     "3": 5,
+     "4": 7,
+     "5": 15,
+     "6": 12,
+     "8": 26
+    }
+   }
+  },
+  "old_bound_ok": true,
+  "depth7_attained": false,
+  "max_depth_attained": 8,
+  "note": "BFS in 14-coordinate truncation to radius 30; entries are shortest word lengths for exact last target depth k."
+ },
+ "h2_search": {
+  "max_len": 48,
+  "max_level_scanned": 16,
+  "words_checked": 20388,
+  "survivors_ff_ge_4_or_none": 44,
+  "shortest_by_level": {
+   "2": {
+    "shortest_length": 6,
+    "word": "yyxyyx",
+    "word_full": "yyxyyx",
+    "identity_in_A5_to_A_ff_plus_3": true
+   },
+   "3": {
+    "shortest_length": 7,
+    "word": "Xyyyyyx",
+    "word_full": "Xyyyyyx",
+    "identity_in_A5_to_A_ff_plus_3": true
+   },
+   "5": {
+    "shortest_length": 37,
+    "word": "Xyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyx",
+    "word_full": "Xyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyx",
+    "identity_in_A5_to_A_ff_plus_3": true
+   }
+  },
+  "level4_or6_within_max_len": false,
+  "note": "Exhaustive over reduced words with exactly two X-type letters; A5-residue prefilter is exact since first-failure>=2 requires identity in W1=A5."
+ },
+ "h2_witness": {
+  "word": "Xyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyx",
+  "word_interpretation": "X Y^{-35} X^{-1}",
+  "length": 37,
+  "first_failure_through_10": 5,
+  "identity_in_A5_A6_A7_A8": true,
+  "note": "Conjugate of Y^{-35}; lies in K_5, length 37 > g5<=35. Shows the h=2 structural local-identity condition is sharp and that h=2 words can be kernel words at level 5."
+ },
+ "status": "Improved stability threshold proved m>len+5; exact-depth BFS and h=2 search unchanged; no superlinear/exponential kernel girth lower bound obtained; g_j>=c^j remains GOAL.",
+ "seconds": 6.33
+}

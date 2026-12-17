@@ -1,0 +1,17 @@
+{
+ "generated": "2026-12-17T17:46:08Z",
+ "source": "routeC16_p2_full_scan",
+ "order": 256,
+ "first_ids_1_20000": {
+  "done_line": "DONE hits=0",
+  "hits": []
+ },
+ "second_ids_20001_56092": {
+  "gap_returncode": 0,
+  "done_line": "DONE hits=0",
+  "hits": []
+ },
+ "total_hits_o_le_4": 0,
+ "note": "Full SmallGroups scan of all 56092 order-256 2-groups found no group with nonabelian Q' and o_{Q'}<=4; does not prove o_{Q'}>=8 for all 2-groups (higher orders unscanned).",
+ "seconds": 35.22
+}

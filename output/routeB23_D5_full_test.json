@@ -1,0 +1,13 @@
+{
+ "source": "routeB23_D5_full_test",
+ "C3_generators": 128,
+ "C3_lift_failures": 0,
+ "gens4_count": 349,
+ "gens4_quotient_lifts": 128,
+ "gens4_kernel_generators": 221,
+ "D5_pass_count": 349,
+ "D5_fail_count": 0,
+ "D5_fail_examples": [],
+ "surjective_D5": true,
+ "seconds": 29.65
+}

@@ -1,0 +1,122 @@
+{
+ "source": "routeD11_audit",
+ "a3_cafed_symbolic": {
+  "exact_identities": {
+   "A^2": {
+    "identity": true,
+    "states": 3
+   },
+   "B^2": {
+    "identity": true,
+    "states": 3
+   },
+   "C^2": {
+    "identity": true,
+    "states": 3
+   },
+   "(BC)^2": {
+    "identity": true,
+    "states": 4
+   },
+   "[C,S]=(CS)^2": {
+    "identity": true,
+    "states": 4
+   }
+  },
+  "sections": {
+   "A": [
+    "C",
+    "B"
+   ],
+   "B": [
+    "A",
+    "A"
+   ],
+   "C": [
+    "A",
+    "A"
+   ],
+   "S=BC": [
+    "AA",
+    "AA"
+   ]
+  },
+  "structural_consequence": {
+   "A_recursion": "A=(C,B)=(C,SC)",
+   "B_recursion": "B=(A,A)sigma",
+   "C_recursion": "C=(A,A)",
+   "S_recursion": "S=BC=(1,1)sigma (pure root swap, since sections are A^2=1)",
+   "commutation": "[C,S]=1 and B=SC, so B,C,S generate C2 x C2"
+  }
+ },
+ "a3_cafed_kernels_levels_2_9": [
+  {
+   "level": 2,
+   "degree": 4,
+   "group_order": 8,
+   "outside_block_kernel_0": 2,
+   "outside_block_kernel_1": 2
+  },
+  {
+   "level": 3,
+   "degree": 8,
+   "group_order": 64,
+   "outside_block_kernel_0": 4,
+   "outside_block_kernel_1": 4
+  },
+  {
+   "level": 4,
+   "degree": 16,
+   "group_order": 128,
+   "outside_block_kernel_0": 1,
+   "outside_block_kernel_1": 1
+  },
+  {
+   "level": 5,
+   "degree": 32,
+   "group_order": 512,
+   "outside_block_kernel_0": 2,
+   "outside_block_kernel_1": 2
+  },
+  {
+   "level": 6,
+   "degree": 64,
+   "group_order": 1024,
+   "outside_block_kernel_0": 1,
+   "outside_block_kernel_1": 1
+  },
+  {
+   "level": 7,
+   "degree": 128,
+   "group_order": 2048,
+   "outside_block_kernel_0": 1,
+   "outside_block_kernel_1": 1
+  },
+  {
+   "level": 8,
+   "degree": 256,
+   "group_order": 4096,
+   "outside_block_kernel_0": 1,
+   "outside_block_kernel_1": 1
+  },
+  {
+   "level": 9,
+   "degree": 512,
+   "group_order": 16384,
+   "outside_block_kernel_0": 2,
+   "outside_block_kernel_1": 2
+  }
+ ],
+ "a2t_a15_depth2_descriptor_closure": {
+  "6": {
+   "words_checked": 63,
+   "distinct_descriptors": 63,
+   "conflicts": 0
+  },
+  "7": {
+   "words_checked": 127,
+   "distinct_descriptors": 122,
+   "conflicts": 4
+  }
+ }
+}

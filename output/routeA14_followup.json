@@ -1,0 +1,270 @@
+{
+ "generated_by": "scripts/routeA14_followup.py",
+ "a2t_a15_qfixed": {
+  "rows_k0_7": [
+   {
+    "k": 0,
+    "length": 1,
+    "root": [
+     0,
+     2,
+     1
+    ],
+    "fixed_letter": 0,
+    "Y_count_mod2": 1,
+    "Q_fixed": 1,
+    "count_rj_fixed_eq_2_mod2": 0,
+    "Q_fixed_formula_matches": true
+   },
+   {
+    "k": 1,
+    "length": 2,
+    "root": [
+     2,
+     1,
+     0
+    ],
+    "fixed_letter": 1,
+    "Y_count_mod2": 1,
+    "Q_fixed": 0,
+    "count_rj_fixed_eq_2_mod2": 1,
+    "Q_fixed_formula_matches": true
+   },
+   {
+    "k": 2,
+    "length": 4,
+    "root": [
+     0,
+     2,
+     1
+    ],
+    "fixed_letter": 0,
+    "Y_count_mod2": 1,
+    "Q_fixed": 0,
+    "count_rj_fixed_eq_2_mod2": 1,
+    "Q_fixed_formula_matches": true
+   },
+   {
+    "k": 3,
+    "length": 8,
+    "root": [
+     2,
+     1,
+     0
+    ],
+    "fixed_letter": 1,
+    "Y_count_mod2": 1,
+    "Q_fixed": 0,
+    "count_rj_fixed_eq_2_mod2": 1,
+    "Q_fixed_formula_matches": true
+   },
+   {
+    "k": 4,
+    "length": 16,
+    "root": [
+     0,
+     2,
+     1
+    ],
+    "fixed_letter": 0,
+    "Y_count_mod2": 1,
+    "Q_fixed": 0,
+    "count_rj_fixed_eq_2_mod2": 1,
+    "Q_fixed_formula_matches": true
+   },
+   {
+    "k": 5,
+    "length": 32,
+    "root": [
+     2,
+     1,
+     0
+    ],
+    "fixed_letter": 1,
+    "Y_count_mod2": 1,
+    "Q_fixed": 0,
+    "count_rj_fixed_eq_2_mod2": 1,
+    "Q_fixed_formula_matches": true
+   },
+   {
+    "k": 6,
+    "length": 64,
+    "root": [
+     0,
+     2,
+     1
+    ],
+    "fixed_letter": 0,
+    "Y_count_mod2": 1,
+    "Q_fixed": 0,
+    "count_rj_fixed_eq_2_mod2": 1,
+    "Q_fixed_formula_matches": true
+   },
+   {
+    "k": 7,
+    "length": 128,
+    "root": [
+     2,
+     1,
+     0
+    ],
+    "fixed_letter": 1,
+    "Y_count_mod2": 1,
+    "Q_fixed": 0,
+    "count_rj_fixed_eq_2_mod2": 1,
+    "Q_fixed_formula_matches": true
+   }
+  ],
+  "Q_fixed_even_for_k_ge_1": true,
+  "formula": "Q_fixed(w) = #y(w) + #{j: r_j(f) == 2} mod 2, where r_j is the root permutation of the suffix after position j and f is the fixed root letter; this is a 3-state suffix automaton because only the image r_j(f) is needed.",
+  "status": "Q_fixed=0 verified k=1..7; a proof that the 3-state suffix count stays even for all k has not been obtained. Local full-suffix type closure has conflicts (A13); GOAL/COMPUTATIONAL."
+ },
+ "a3_cafed_length12_search": {
+  "level": 8,
+  "max_letter_length": 12,
+  "num_reduced_F_words": 1592,
+  "identity_hits": [
+   "ABCABCABCABC",
+   "BABCABCABCAC",
+   "CABCABCABCAB",
+   "BCABCABCABCA"
+  ],
+  "hits_exact_infinite_checks": [
+   {
+    "syllables": "ABCABCABCABC",
+    "letters": [
+     0,
+     1,
+     2,
+     0,
+     1,
+     2,
+     0,
+     1,
+     2,
+     0,
+     1,
+     2
+    ],
+    "exact_check": {
+     "identity": true,
+     "states": 13
+    }
+   },
+   {
+    "syllables": "BABCABCABCAC",
+    "letters": [
+     1,
+     0,
+     1,
+     2,
+     0,
+     1,
+     2,
+     0,
+     1,
+     2,
+     0,
+     2
+    ],
+    "exact_check": {
+     "identity": true,
+     "states": 13
+    }
+   },
+   {
+    "syllables": "CABCABCABCAB",
+    "letters": [
+     2,
+     0,
+     1,
+     2,
+     0,
+     1,
+     2,
+     0,
+     1,
+     2,
+     0,
+     1
+    ],
+    "exact_check": {
+     "identity": true,
+     "states": 13
+    }
+   },
+   {
+    "syllables": "BCABCABCABCA",
+    "letters": [
+     1,
+     2,
+     0,
+     1,
+     2,
+     0,
+     1,
+     2,
+     0,
+     1,
+     2,
+     0
+    ],
+    "exact_check": {
+     "identity": true,
+     "states": 13
+    }
+   }
+  ],
+  "all_hits_exact_identities": true,
+  "conclusion": "extra relators found: length-12 hits are exact infinite-group identities, so F->G is NOT injective; at least (ABC)^4=1 holds."
+ },
+ "a3_cafed_status": "PROVED F->G is NOT injective: length-12 reduced-F relators including (ABC)^4=1 are exact identities in G. G is a proper quotient of F=C2*(C2xC2); solvable/VF/infinite status of G (infinite from level orders) remains open, with ell=3 through level6.",
+ "CSP_status": {
+  "gs3_r3": {
+   "level4_containment": true,
+   "level4_detail": "|G4''|=3^13=1594323, |pi4 St3|=3^12=531441",
+   "structural_proof": "not obtained; branching over G' and G'' branching do not by themselves give level-stabilizer containment. Need all-level lift or explicit GS3 CSP."
+  },
+  "fg_r3": {
+   "order_allows": true,
+   "containment": null,
+   "note": "pc LevelStabilizer containment timed out at 8s; quotient-map attempt also timed out; OPEN."
+  },
+  "grigorchuk_r4": {
+   "containment": null,
+   "note": "K_5' vs pi5 St4 (order1024) not computed; OPEN."
+  }
+ },
+ "basilica_status": {
+  "log2_Bprime_exponents": [
+   {
+    "n": 2,
+    "log2_Bprime": 1,
+    "excess_over_2_prev": null
+   },
+   {
+    "n": 3,
+    "log2_Bprime": 3,
+    "excess_over_2_prev": 1
+   },
+   {
+    "n": 4,
+    "log2_Bprime": 8,
+    "excess_over_2_prev": 2
+   },
+   {
+    "n": 5,
+    "log2_Bprime": 18,
+    "excess_over_2_prev": 2
+   },
+   {
+    "n": 6,
+    "log2_Bprime": 39,
+    "excess_over_2_prev": 3
+   }
+  ],
+  "candidate_excess_formula": "e_n - 2 e_{n-1} = 1,2,2,3 for n=3..6 (matches ceil((n-1)/2) for n=2..6; n=5 ceil2=2, n=6 ceil2.5=3)",
+  "WB_R": "ell_{n+3} >= ell_n+2; verified n=1..5; GOAL",
+  "note": "branching inclusion (B_{n-1}')^2<=B_n' gives monotonicity; excess order comes from abelianization interaction but no derived-depth proof."
+ }
+}

@@ -1,0 +1,1129 @@
+{
+ "rows": [
+  {
+   "B8": 201,
+   "G3_order": 816293376,
+   "E_cl_exact": 17,
+   "E_cl_ge17": true,
+   "gap_sec": 1.4181342124938965,
+   "index": 0,
+   "SH": [
+    0,
+    0,
+    0
+   ],
+   "ST": [
+    2,
+    0,
+    1
+   ],
+   "LB": 13,
+   "B8_from_screen": 201,
+   "ratio_8_7": 1.5461538461538462,
+   "beta": 0.6629131135073845,
+   "level2": {
+    "capped": false,
+    "G2_order": 648,
+    "B8_image": 170,
+    "E_cl_level2_quotient": 13
+   }
+  },
+  {
+   "B8": 201,
+   "G3_order": 816293376,
+   "E_cl_exact": 17,
+   "E_cl_ge17": true,
+   "gap_sec": 1.3440361022949219,
+   "index": 1,
+   "SH": [
+    0,
+    0,
+    0
+   ],
+   "ST": [
+    2,
+    1,
+    0
+   ],
+   "LB": 13,
+   "B8_from_screen": 201,
+   "ratio_8_7": 1.5461538461538462,
+   "beta": 0.6629131135073845,
+   "level2": {
+    "capped": false,
+    "G2_order": 648,
+    "B8_image": 170,
+    "E_cl_level2_quotient": 13
+   }
+  },
+  {
+   "B8": 229,
+   "G3_order": 1632586752,
+   "E_cl_exact": 16,
+   "E_cl_ge17": false,
+   "gap_sec": 1.3418664932250977,
+   "G4_order": 3263548471397396012655968256,
+   "G4_gt_G3": true,
+   "G4_sec": 0.9959442615509033,
+   "index": 2,
+   "SH": [
+    0,
+    0,
+    1
+   ],
+   "ST": [
+    2,
+    0,
+    1
+   ],
+   "LB": 16,
+   "B8_from_screen": 229,
+   "ratio_8_7": 1.6357142857142857,
+   "beta": 0.67921525044428,
+   "level2": {
+    "capped": false,
+    "G2_order": 1296,
+    "B8_image": 170,
+    "E_cl_level2_quotient": 12
+   }
+  },
+  {
+   "B8": 229,
+   "G3_order": 1632586752,
+   "E_cl_exact": 16,
+   "E_cl_ge17": false,
+   "gap_sec": 1.3545465469360352,
+   "G4_order": 3263548471397396012655968256,
+   "G4_gt_G3": true,
+   "G4_sec": 0.9170656204223633,
+   "index": 3,
+   "SH": [
+    0,
+    0,
+    1
+   ],
+   "ST": [
+    2,
+    1,
+    0
+   ],
+   "LB": 16,
+   "B8_from_screen": 229,
+   "ratio_8_7": 1.6357142857142857,
+   "beta": 0.67921525044428,
+   "level2": {
+    "capped": false,
+    "G2_order": 1296,
+    "B8_image": 170,
+    "E_cl_level2_quotient": 12
+   }
+  },
+  {
+   "B8": 201,
+   "G3_order": 816293376,
+   "E_cl_exact": 17,
+   "E_cl_ge17": true,
+   "gap_sec": 1.32999587059021,
+   "index": 4,
+   "SH": [
+    0,
+    2,
+    1
+   ],
+   "ST": [
+    0,
+    0,
+    0
+   ],
+   "LB": 13,
+   "B8_from_screen": 201,
+   "ratio_8_7": 1.5461538461538462,
+   "beta": 0.6629131135073845,
+   "level2": {
+    "capped": false,
+    "G2_order": 648,
+    "B8_image": 170,
+    "E_cl_level2_quotient": 13
+   }
+  },
+  {
+   "B8": 201,
+   "G3_order": 816293376,
+   "E_cl_exact": 17,
+   "E_cl_ge17": true,
+   "gap_sec": 1.3069326877593994,
+   "index": 5,
+   "SH": [
+    0,
+    2,
+    1
+   ],
+   "ST": [
+    0,
+    2,
+    2
+   ],
+   "LB": 13,
+   "B8_from_screen": 201,
+   "ratio_8_7": 1.5461538461538462,
+   "beta": 0.6629131135073845,
+   "level2": {
+    "capped": false,
+    "G2_order": 648,
+    "B8_image": 170,
+    "E_cl_level2_quotient": 13
+   }
+  },
+  {
+   "B8": 229,
+   "G3_order": 1632586752,
+   "E_cl_exact": 16,
+   "E_cl_ge17": false,
+   "gap_sec": 1.3805978298187256,
+   "G4_order": 3263548471397396012655968256,
+   "G4_gt_G3": true,
+   "G4_sec": 0.9193081855773926,
+   "index": 6,
+   "SH": [
+    0,
+    2,
+    1
+   ],
+   "ST": [
+    2,
+    0,
+    0
+   ],
+   "LB": 16,
+   "B8_from_screen": 229,
+   "ratio_8_7": 1.6357142857142857,
+   "beta": 0.67921525044428,
+   "level2": {
+    "capped": false,
+    "G2_order": 1296,
+    "B8_image": 170,
+    "E_cl_level2_quotient": 12
+   }
+  },
+  {
+   "B8": 229,
+   "G3_order": 1632586752,
+   "E_cl_exact": 16,
+   "E_cl_ge17": false,
+   "gap_sec": 1.3599741458892822,
+   "G4_order": 3263548471397396012655968256,
+   "G4_gt_G3": true,
+   "G4_sec": 0.9175910949707031,
+   "index": 7,
+   "SH": [
+    0,
+    2,
+    1
+   ],
+   "ST": [
+    2,
+    2,
+    2
+   ],
+   "LB": 16,
+   "B8_from_screen": 229,
+   "ratio_8_7": 1.6357142857142857,
+   "beta": 0.67921525044428,
+   "level2": {
+    "capped": false,
+    "G2_order": 1296,
+    "B8_image": 170,
+    "E_cl_level2_quotient": 12
+   }
+  },
+  {
+   "B8": 201,
+   "G3_order": 816293376,
+   "E_cl_exact": 17,
+   "E_cl_ge17": true,
+   "gap_sec": 1.4025144577026367,
+   "index": 8,
+   "SH": [
+    1,
+    1,
+    0
+   ],
+   "ST": [
+    2,
+    0,
+    1
+   ],
+   "LB": 13,
+   "B8_from_screen": 201,
+   "ratio_8_7": 1.5461538461538462,
+   "beta": 0.6629131135073845,
+   "level2": {
+    "capped": false,
+    "G2_order": 648,
+    "B8_image": 170,
+    "E_cl_level2_quotient": 13
+   }
+  },
+  {
+   "B8": 201,
+   "G3_order": 816293376,
+   "E_cl_exact": 17,
+   "E_cl_ge17": true,
+   "gap_sec": 1.39503812789917,
+   "index": 9,
+   "SH": [
+    1,
+    1,
+    0
+   ],
+   "ST": [
+    2,
+    1,
+    0
+   ],
+   "LB": 13,
+   "B8_from_screen": 201,
+   "ratio_8_7": 1.5461538461538462,
+   "beta": 0.6629131135073845,
+   "level2": {
+    "capped": false,
+    "G2_order": 648,
+    "B8_image": 170,
+    "E_cl_level2_quotient": 13
+   }
+  },
+  {
+   "B8": 229,
+   "G3_order": 1632586752,
+   "E_cl_exact": 16,
+   "E_cl_ge17": false,
+   "gap_sec": 1.3904764652252197,
+   "G4_order": 3263548471397396012655968256,
+   "G4_gt_G3": true,
+   "G4_sec": 0.9486322402954102,
+   "index": 10,
+   "SH": [
+    1,
+    1,
+    1
+   ],
+   "ST": [
+    2,
+    0,
+    1
+   ],
+   "LB": 16,
+   "B8_from_screen": 229,
+   "ratio_8_7": 1.6357142857142857,
+   "beta": 0.67921525044428,
+   "level2": {
+    "capped": false,
+    "G2_order": 1296,
+    "B8_image": 170,
+    "E_cl_level2_quotient": 12
+   }
+  },
+  {
+   "B8": 229,
+   "G3_order": 1632586752,
+   "E_cl_exact": 16,
+   "E_cl_ge17": false,
+   "gap_sec": 1.3683650493621826,
+   "G4_order": 3263548471397396012655968256,
+   "G4_gt_G3": true,
+   "G4_sec": 0.9594721794128418,
+   "index": 11,
+   "SH": [
+    1,
+    1,
+    1
+   ],
+   "ST": [
+    2,
+    1,
+    0
+   ],
+   "LB": 16,
+   "B8_from_screen": 229,
+   "ratio_8_7": 1.6357142857142857,
+   "beta": 0.67921525044428,
+   "level2": {
+    "capped": false,
+    "G2_order": 1296,
+    "B8_image": 170,
+    "E_cl_level2_quotient": 12
+   }
+  },
+  {
+   "B8": 201,
+   "G3_order": 816293376,
+   "E_cl_exact": 17,
+   "E_cl_ge17": true,
+   "gap_sec": 1.3414738178253174,
+   "index": 12,
+   "SH": [
+    2,
+    0,
+    1
+   ],
+   "ST": [
+    0,
+    0,
+    0
+   ],
+   "LB": 13,
+   "B8_from_screen": 201,
+   "ratio_8_7": 1.5461538461538462,
+   "beta": 0.6629131135073845,
+   "level2": {
+    "capped": false,
+    "G2_order": 648,
+    "B8_image": 170,
+    "E_cl_level2_quotient": 13
+   }
+  },
+  {
+   "B8": 201,
+   "G3_order": 816293376,
+   "E_cl_exact": 17,
+   "E_cl_ge17": true,
+   "gap_sec": 1.3333477973937988,
+   "index": 13,
+   "SH": [
+    2,
+    0,
+    1
+   ],
+   "ST": [
+    0,
+    2,
+    2
+   ],
+   "LB": 13,
+   "B8_from_screen": 201,
+   "ratio_8_7": 1.5461538461538462,
+   "beta": 0.6629131135073845,
+   "level2": {
+    "capped": false,
+    "G2_order": 648,
+    "B8_image": 170,
+    "E_cl_level2_quotient": 13
+   }
+  },
+  {
+   "B8": 229,
+   "G3_order": 1632586752,
+   "E_cl_exact": 16,
+   "E_cl_ge17": false,
+   "gap_sec": 1.3932888507843018,
+   "G4_order": 3263548471397396012655968256,
+   "G4_gt_G3": true,
+   "G4_sec": 0.9602525234222412,
+   "index": 14,
+   "SH": [
+    2,
+    0,
+    1
+   ],
+   "ST": [
+    2,
+    0,
+    0
+   ],
+   "LB": 16,
+   "B8_from_screen": 229,
+   "ratio_8_7": 1.6357142857142857,
+   "beta": 0.67921525044428,
+   "level2": {
+    "capped": false,
+    "G2_order": 1296,
+    "B8_image": 170,
+    "E_cl_level2_quotient": 12
+   }
+  },
+  {
+   "B8": 229,
+   "G3_order": 1632586752,
+   "E_cl_exact": 16,
+   "E_cl_ge17": false,
+   "gap_sec": 1.3712799549102783,
+   "G4_order": 3263548471397396012655968256,
+   "G4_gt_G3": true,
+   "G4_sec": 0.9368600845336914,
+   "index": 15,
+   "SH": [
+    2,
+    0,
+    1
+   ],
+   "ST": [
+    2,
+    2,
+    2
+   ],
+   "LB": 16,
+   "B8_from_screen": 229,
+   "ratio_8_7": 1.6357142857142857,
+   "beta": 0.67921525044428,
+   "level2": {
+    "capped": false,
+    "G2_order": 1296,
+    "B8_image": 170,
+    "E_cl_level2_quotient": 12
+   }
+  }
+ ],
+ "n_rows": 16,
+ "n_below17": 8,
+ "below17_E_cl_values": [
+  16
+ ],
+ "below17_B8_values": [
+  229
+ ],
+ "below17_all_G4_gt_G3": true,
+ "below17_G4_orders": [
+  3263548471397396012655968256
+ ],
+ "all_finite_G3": true,
+ "nonfinite_word_proofs": [
+  {
+   "index": 2,
+   "word": "abb",
+   "w_orders_depth1_to_5": [
+    2,
+    4,
+    8,
+    16,
+    32
+   ],
+   "orders_at_least_2_to_d": true,
+   "section_recursion_checks": [
+    {
+     "depth": 2,
+     "w2_root_trivial": true,
+     "fixed_branches": [
+      0,
+      1,
+      2
+     ],
+     "branches_with_section_equal_w": [
+      0,
+      1
+     ]
+    },
+    {
+     "depth": 3,
+     "w2_root_trivial": true,
+     "fixed_branches": [
+      0,
+      1,
+      2
+     ],
+     "branches_with_section_equal_w": [
+      0
+     ]
+    },
+    {
+     "depth": 4,
+     "w2_root_trivial": true,
+     "fixed_branches": [
+      0,
+      1,
+      2
+     ],
+     "branches_with_section_equal_w": [
+      0
+     ]
+    }
+   ],
+   "all_recursions_hold": true,
+   "proof_sketch": "w has root of order 2; w^2 has trivial root and a fixed-letter section equal to w. Hence ord(W_d) >= 2*ord(W_{d-1}) (exact doubling observed), base ord(W_1)=2, so ord(W_d)>=2^d and |G_d| is unbounded. Therefore the level tower is non-finite."
+  },
+  {
+   "index": 3,
+   "word": "abb",
+   "w_orders_depth1_to_5": [
+    2,
+    4,
+    8,
+    16,
+    32
+   ],
+   "orders_at_least_2_to_d": true,
+   "section_recursion_checks": [
+    {
+     "depth": 2,
+     "w2_root_trivial": true,
+     "fixed_branches": [
+      0,
+      1,
+      2
+     ],
+     "branches_with_section_equal_w": [
+      0,
+      1
+     ]
+    },
+    {
+     "depth": 3,
+     "w2_root_trivial": true,
+     "fixed_branches": [
+      0,
+      1,
+      2
+     ],
+     "branches_with_section_equal_w": [
+      0
+     ]
+    },
+    {
+     "depth": 4,
+     "w2_root_trivial": true,
+     "fixed_branches": [
+      0,
+      1,
+      2
+     ],
+     "branches_with_section_equal_w": [
+      0
+     ]
+    }
+   ],
+   "all_recursions_hold": true,
+   "proof_sketch": "w has root of order 2; w^2 has trivial root and a fixed-letter section equal to w. Hence ord(W_d) >= 2*ord(W_{d-1}) (exact doubling observed), base ord(W_1)=2, so ord(W_d)>=2^d and |G_d| is unbounded. Therefore the level tower is non-finite."
+  },
+  {
+   "index": 6,
+   "word": "aab",
+   "w_orders_depth1_to_5": [
+    2,
+    4,
+    8,
+    16,
+    32
+   ],
+   "orders_at_least_2_to_d": true,
+   "section_recursion_checks": [
+    {
+     "depth": 2,
+     "w2_root_trivial": true,
+     "fixed_branches": [
+      0,
+      1,
+      2
+     ],
+     "branches_with_section_equal_w": [
+      1,
+      2
+     ]
+    },
+    {
+     "depth": 3,
+     "w2_root_trivial": true,
+     "fixed_branches": [
+      0,
+      1,
+      2
+     ],
+     "branches_with_section_equal_w": [
+      2
+     ]
+    },
+    {
+     "depth": 4,
+     "w2_root_trivial": true,
+     "fixed_branches": [
+      0,
+      1,
+      2
+     ],
+     "branches_with_section_equal_w": [
+      2
+     ]
+    }
+   ],
+   "all_recursions_hold": true,
+   "proof_sketch": "w has root of order 2; w^2 has trivial root and a fixed-letter section equal to w. Hence ord(W_d) >= 2*ord(W_{d-1}) (exact doubling observed), base ord(W_1)=2, so ord(W_d)>=2^d and |G_d| is unbounded. Therefore the level tower is non-finite."
+  },
+  {
+   "index": 7,
+   "word": "aab",
+   "w_orders_depth1_to_5": [
+    2,
+    4,
+    8,
+    16,
+    32
+   ],
+   "orders_at_least_2_to_d": true,
+   "section_recursion_checks": [
+    {
+     "depth": 2,
+     "w2_root_trivial": true,
+     "fixed_branches": [
+      0,
+      1,
+      2
+     ],
+     "branches_with_section_equal_w": [
+      1,
+      2
+     ]
+    },
+    {
+     "depth": 3,
+     "w2_root_trivial": true,
+     "fixed_branches": [
+      0,
+      1,
+      2
+     ],
+     "branches_with_section_equal_w": [
+      1,
+      2
+     ]
+    },
+    {
+     "depth": 4,
+     "w2_root_trivial": true,
+     "fixed_branches": [
+      0,
+      1,
+      2
+     ],
+     "branches_with_section_equal_w": [
+      1,
+      2
+     ]
+    }
+   ],
+   "all_recursions_hold": true,
+   "proof_sketch": "w has root of order 2; w^2 has trivial root and a fixed-letter section equal to w. Hence ord(W_d) >= 2*ord(W_{d-1}) (exact doubling observed), base ord(W_1)=2, so ord(W_d)>=2^d and |G_d| is unbounded. Therefore the level tower is non-finite."
+  },
+  {
+   "index": 10,
+   "word": "abb",
+   "w_orders_depth1_to_5": [
+    2,
+    4,
+    8,
+    16,
+    32
+   ],
+   "orders_at_least_2_to_d": true,
+   "section_recursion_checks": [
+    {
+     "depth": 2,
+     "w2_root_trivial": true,
+     "fixed_branches": [
+      0,
+      1,
+      2
+     ],
+     "branches_with_section_equal_w": [
+      0,
+      1
+     ]
+    },
+    {
+     "depth": 3,
+     "w2_root_trivial": true,
+     "fixed_branches": [
+      0,
+      1,
+      2
+     ],
+     "branches_with_section_equal_w": [
+      0,
+      1
+     ]
+    },
+    {
+     "depth": 4,
+     "w2_root_trivial": true,
+     "fixed_branches": [
+      0,
+      1,
+      2
+     ],
+     "branches_with_section_equal_w": [
+      0,
+      1
+     ]
+    }
+   ],
+   "all_recursions_hold": true,
+   "proof_sketch": "w has root of order 2; w^2 has trivial root and a fixed-letter section equal to w. Hence ord(W_d) >= 2*ord(W_{d-1}) (exact doubling observed), base ord(W_1)=2, so ord(W_d)>=2^d and |G_d| is unbounded. Therefore the level tower is non-finite."
+  },
+  {
+   "index": 11,
+   "word": "abb",
+   "w_orders_depth1_to_5": [
+    2,
+    4,
+    8,
+    16,
+    32
+   ],
+   "orders_at_least_2_to_d": true,
+   "section_recursion_checks": [
+    {
+     "depth": 2,
+     "w2_root_trivial": true,
+     "fixed_branches": [
+      0,
+      1,
+      2
+     ],
+     "branches_with_section_equal_w": [
+      0,
+      1
+     ]
+    },
+    {
+     "depth": 3,
+     "w2_root_trivial": true,
+     "fixed_branches": [
+      0,
+      1,
+      2
+     ],
+     "branches_with_section_equal_w": [
+      0,
+      1
+     ]
+    },
+    {
+     "depth": 4,
+     "w2_root_trivial": true,
+     "fixed_branches": [
+      0,
+      1,
+      2
+     ],
+     "branches_with_section_equal_w": [
+      0,
+      1
+     ]
+    }
+   ],
+   "all_recursions_hold": true,
+   "proof_sketch": "w has root of order 2; w^2 has trivial root and a fixed-letter section equal to w. Hence ord(W_d) >= 2*ord(W_{d-1}) (exact doubling observed), base ord(W_1)=2, so ord(W_d)>=2^d and |G_d| is unbounded. Therefore the level tower is non-finite."
+  },
+  {
+   "index": 14,
+   "word": "aab",
+   "w_orders_depth1_to_5": [
+    2,
+    4,
+    8,
+    16,
+    32
+   ],
+   "orders_at_least_2_to_d": true,
+   "section_recursion_checks": [
+    {
+     "depth": 2,
+     "w2_root_trivial": true,
+     "fixed_branches": [
+      0,
+      1,
+      2
+     ],
+     "branches_with_section_equal_w": [
+      1,
+      2
+     ]
+    },
+    {
+     "depth": 3,
+     "w2_root_trivial": true,
+     "fixed_branches": [
+      0,
+      1,
+      2
+     ],
+     "branches_with_section_equal_w": [
+      2
+     ]
+    },
+    {
+     "depth": 4,
+     "w2_root_trivial": true,
+     "fixed_branches": [
+      0,
+      1,
+      2
+     ],
+     "branches_with_section_equal_w": [
+      2
+     ]
+    }
+   ],
+   "all_recursions_hold": true,
+   "proof_sketch": "w has root of order 2; w^2 has trivial root and a fixed-letter section equal to w. Hence ord(W_d) >= 2*ord(W_{d-1}) (exact doubling observed), base ord(W_1)=2, so ord(W_d)>=2^d and |G_d| is unbounded. Therefore the level tower is non-finite."
+  },
+  {
+   "index": 15,
+   "word": "aab",
+   "w_orders_depth1_to_5": [
+    2,
+    4,
+    8,
+    16,
+    32
+   ],
+   "orders_at_least_2_to_d": true,
+   "section_recursion_checks": [
+    {
+     "depth": 2,
+     "w2_root_trivial": true,
+     "fixed_branches": [
+      0,
+      1,
+      2
+     ],
+     "branches_with_section_equal_w": [
+      1,
+      2
+     ]
+    },
+    {
+     "depth": 3,
+     "w2_root_trivial": true,
+     "fixed_branches": [
+      0,
+      1,
+      2
+     ],
+     "branches_with_section_equal_w": [
+      1,
+      2
+     ]
+    },
+    {
+     "depth": 4,
+     "w2_root_trivial": true,
+     "fixed_branches": [
+      0,
+      1,
+      2
+     ],
+     "branches_with_section_equal_w": [
+      1,
+      2
+     ]
+    }
+   ],
+   "all_recursions_hold": true,
+   "proof_sketch": "w has root of order 2; w^2 has trivial root and a fixed-letter section equal to w. Hence ord(W_d) >= 2*ord(W_{d-1}) (exact doubling observed), base ord(W_1)=2, so ord(W_d)>=2^d and |G_d| is unbounded. Therefore the level tower is non-finite."
+  }
+ ],
+ "all_below17_word_checks": true,
+ "F8_counterexample_rows": [
+  {
+   "index": 2,
+   "SH": [
+    0,
+    0,
+    1
+   ],
+   "ST": [
+    2,
+    0,
+    1
+   ],
+   "beta": 0.67921525044428,
+   "beta_gt_0_6": true,
+   "ratio_8_7": 1.6357142857142857,
+   "ratio_gt_1_5": true,
+   "B8": 229,
+   "G3_order": 1632586752,
+   "saturation": 1.4026819690865652e-07,
+   "saturation_lt_half": true,
+   "E_cl_exact": 16,
+   "E_cl_lt_17": true,
+   "nonfinite_tower": true,
+   "all_F8_hypotheses_and_failure": true
+  },
+  {
+   "index": 3,
+   "SH": [
+    0,
+    0,
+    1
+   ],
+   "ST": [
+    2,
+    1,
+    0
+   ],
+   "beta": 0.67921525044428,
+   "beta_gt_0_6": true,
+   "ratio_8_7": 1.6357142857142857,
+   "ratio_gt_1_5": true,
+   "B8": 229,
+   "G3_order": 1632586752,
+   "saturation": 1.4026819690865652e-07,
+   "saturation_lt_half": true,
+   "E_cl_exact": 16,
+   "E_cl_lt_17": true,
+   "nonfinite_tower": true,
+   "all_F8_hypotheses_and_failure": true
+  },
+  {
+   "index": 6,
+   "SH": [
+    0,
+    2,
+    1
+   ],
+   "ST": [
+    2,
+    0,
+    0
+   ],
+   "beta": 0.67921525044428,
+   "beta_gt_0_6": true,
+   "ratio_8_7": 1.6357142857142857,
+   "ratio_gt_1_5": true,
+   "B8": 229,
+   "G3_order": 1632586752,
+   "saturation": 1.4026819690865652e-07,
+   "saturation_lt_half": true,
+   "E_cl_exact": 16,
+   "E_cl_lt_17": true,
+   "nonfinite_tower": true,
+   "all_F8_hypotheses_and_failure": true
+  },
+  {
+   "index": 7,
+   "SH": [
+    0,
+    2,
+    1
+   ],
+   "ST": [
+    2,
+    2,
+    2
+   ],
+   "beta": 0.67921525044428,
+   "beta_gt_0_6": true,
+   "ratio_8_7": 1.6357142857142857,
+   "ratio_gt_1_5": true,
+   "B8": 229,
+   "G3_order": 1632586752,
+   "saturation": 1.4026819690865652e-07,
+   "saturation_lt_half": true,
+   "E_cl_exact": 16,
+   "E_cl_lt_17": true,
+   "nonfinite_tower": true,
+   "all_F8_hypotheses_and_failure": true
+  },
+  {
+   "index": 10,
+   "SH": [
+    1,
+    1,
+    1
+   ],
+   "ST": [
+    2,
+    0,
+    1
+   ],
+   "beta": 0.67921525044428,
+   "beta_gt_0_6": true,
+   "ratio_8_7": 1.6357142857142857,
+   "ratio_gt_1_5": true,
+   "B8": 229,
+   "G3_order": 1632586752,
+   "saturation": 1.4026819690865652e-07,
+   "saturation_lt_half": true,
+   "E_cl_exact": 16,
+   "E_cl_lt_17": true,
+   "nonfinite_tower": true,
+   "all_F8_hypotheses_and_failure": true
+  },
+  {
+   "index": 11,
+   "SH": [
+    1,
+    1,
+    1
+   ],
+   "ST": [
+    2,
+    1,
+    0
+   ],
+   "beta": 0.67921525044428,
+   "beta_gt_0_6": true,
+   "ratio_8_7": 1.6357142857142857,
+   "ratio_gt_1_5": true,
+   "B8": 229,
+   "G3_order": 1632586752,
+   "saturation": 1.4026819690865652e-07,
+   "saturation_lt_half": true,
+   "E_cl_exact": 16,
+   "E_cl_lt_17": true,
+   "nonfinite_tower": true,
+   "all_F8_hypotheses_and_failure": true
+  },
+  {
+   "index": 14,
+   "SH": [
+    2,
+    0,
+    1
+   ],
+   "ST": [
+    2,
+    0,
+    0
+   ],
+   "beta": 0.67921525044428,
+   "beta_gt_0_6": true,
+   "ratio_8_7": 1.6357142857142857,
+   "ratio_gt_1_5": true,
+   "B8": 229,
+   "G3_order": 1632586752,
+   "saturation": 1.4026819690865652e-07,
+   "saturation_lt_half": true,
+   "E_cl_exact": 16,
+   "E_cl_lt_17": true,
+   "nonfinite_tower": true,
+   "all_F8_hypotheses_and_failure": true
+  },
+  {
+   "index": 15,
+   "SH": [
+    2,
+    0,
+    1
+   ],
+   "ST": [
+    2,
+    2,
+    2
+   ],
+   "beta": 0.67921525044428,
+   "beta_gt_0_6": true,
+   "ratio_8_7": 1.6357142857142857,
+   "ratio_gt_1_5": true,
+   "B8": 229,
+   "G3_order": 1632586752,
+   "saturation": 1.4026819690865652e-07,
+   "saturation_lt_half": true,
+   "E_cl_exact": 16,
+   "E_cl_lt_17": true,
+   "nonfinite_tower": true,
+   "all_F8_hypotheses_and_failure": true
+  }
+ ],
+ "n_F8_counterexamples": 8,
+ "conclusion": "All 16 rows resolved. Rows with B8=201 have E_cl=17; the 8 rows with B8=229 have exact E_cl=16<17 and satisfy every F8 stage-window hypothesis, including a rigorously proved non-finite tower via w=a b^2. They are genuine counterexamples to F8 as stated.",
+ "seconds": 29.414199113845825
+}

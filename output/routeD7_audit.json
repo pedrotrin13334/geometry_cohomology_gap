@@ -1,0 +1,436 @@
+{
+ "source": "routeD7_audit",
+ "level4_ball_type_stats": {
+  "a2t_0a03c6c6c6": {
+   "level": 4,
+   "degree": 81,
+   "ball_elements": 217,
+   "closed": false,
+   "rows": [
+    {
+     "R": 1,
+     "sphere_elements": 4,
+     "sphere_types": 2,
+     "new_types": 2,
+     "cumulative_types": 2,
+     "log_new_over_R": 0.6931
+    },
+    {
+     "R": 2,
+     "sphere_elements": 8,
+     "sphere_types": 3,
+     "new_types": 2,
+     "cumulative_types": 4,
+     "log_new_over_R": 0.3466
+    },
+    {
+     "R": 3,
+     "sphere_elements": 13,
+     "sphere_types": 3,
+     "new_types": 0,
+     "cumulative_types": 4,
+     "log_new_over_R": 0.0
+    },
+    {
+     "R": 4,
+     "sphere_elements": 22,
+     "sphere_types": 6,
+     "new_types": 2,
+     "cumulative_types": 6,
+     "log_new_over_R": 0.1733
+    },
+    {
+     "R": 5,
+     "sphere_elements": 29,
+     "sphere_types": 4,
+     "new_types": 0,
+     "cumulative_types": 6,
+     "log_new_over_R": 0.0
+    },
+    {
+     "R": 6,
+     "sphere_elements": 38,
+     "sphere_types": 7,
+     "new_types": 1,
+     "cumulative_types": 7,
+     "log_new_over_R": 0.0
+    },
+    {
+     "R": 7,
+     "sphere_elements": 46,
+     "sphere_types": 4,
+     "new_types": 1,
+     "cumulative_types": 8,
+     "log_new_over_R": 0.0
+    },
+    {
+     "R": 8,
+     "sphere_elements": 56,
+     "sphere_types": 8,
+     "new_types": 2,
+     "cumulative_types": 10,
+     "log_new_over_R": 0.0866
+    }
+   ]
+  },
+  "a2t_a15d2e5ada": {
+   "level": 4,
+   "degree": 81,
+   "ball_elements": 892,
+   "closed": false,
+   "rows": [
+    {
+     "R": 1,
+     "sphere_elements": 4,
+     "sphere_types": 2,
+     "new_types": 2,
+     "cumulative_types": 2,
+     "log_new_over_R": 0.6931
+    },
+    {
+     "R": 2,
+     "sphere_elements": 10,
+     "sphere_types": 4,
+     "new_types": 4,
+     "cumulative_types": 6,
+     "log_new_over_R": 0.6931
+    },
+    {
+     "R": 3,
+     "sphere_elements": 24,
+     "sphere_types": 4,
+     "new_types": 2,
+     "cumulative_types": 8,
+     "log_new_over_R": 0.231
+    },
+    {
+     "R": 4,
+     "sphere_elements": 58,
+     "sphere_types": 9,
+     "new_types": 5,
+     "cumulative_types": 13,
+     "log_new_over_R": 0.4024
+    },
+    {
+     "R": 5,
+     "sphere_elements": 113,
+     "sphere_types": 7,
+     "new_types": 3,
+     "cumulative_types": 16,
+     "log_new_over_R": 0.2197
+    },
+    {
+     "R": 6,
+     "sphere_elements": 192,
+     "sphere_types": 11,
+     "new_types": 2,
+     "cumulative_types": 18,
+     "log_new_over_R": 0.1155
+    },
+    {
+     "R": 7,
+     "sphere_elements": 236,
+     "sphere_types": 7,
+     "new_types": 0,
+     "cumulative_types": 18,
+     "log_new_over_R": 0.0
+    },
+    {
+     "R": 8,
+     "sphere_elements": 254,
+     "sphere_types": 12,
+     "new_types": 2,
+     "cumulative_types": 20,
+     "log_new_over_R": 0.0866
+    }
+   ]
+  },
+  "a2t_78170470ab": {
+   "level": 4,
+   "degree": 81,
+   "ball_elements": 909,
+   "closed": false,
+   "rows": [
+    {
+     "R": 1,
+     "sphere_elements": 4,
+     "sphere_types": 2,
+     "new_types": 2,
+     "cumulative_types": 2,
+     "log_new_over_R": 0.6931
+    },
+    {
+     "R": 2,
+     "sphere_elements": 8,
+     "sphere_types": 1,
+     "new_types": 1,
+     "cumulative_types": 3,
+     "log_new_over_R": 0.0
+    },
+    {
+     "R": 3,
+     "sphere_elements": 16,
+     "sphere_types": 3,
+     "new_types": 0,
+     "cumulative_types": 3,
+     "log_new_over_R": 0.0
+    },
+    {
+     "R": 4,
+     "sphere_elements": 32,
+     "sphere_types": 4,
+     "new_types": 2,
+     "cumulative_types": 5,
+     "log_new_over_R": 0.1733
+    },
+    {
+     "R": 5,
+     "sphere_elements": 64,
+     "sphere_types": 5,
+     "new_types": 0,
+     "cumulative_types": 5,
+     "log_new_over_R": 0.0
+    },
+    {
+     "R": 6,
+     "sphere_elements": 124,
+     "sphere_types": 3,
+     "new_types": 2,
+     "cumulative_types": 7,
+     "log_new_over_R": 0.1155
+    },
+    {
+     "R": 7,
+     "sphere_elements": 228,
+     "sphere_types": 7,
+     "new_types": 0,
+     "cumulative_types": 7,
+     "log_new_over_R": 0.0
+    },
+    {
+     "R": 8,
+     "sphere_elements": 432,
+     "sphere_types": 10,
+     "new_types": 4,
+     "cumulative_types": 11,
+     "log_new_over_R": 0.1733
+    }
+   ]
+  }
+ },
+ "orbit_profiles_levels_1_5": {
+  "a2t_0a03c6c6c6": [
+   {
+    "level": 1,
+    "degree": 3,
+    "orbit_count": 1,
+    "orbit_sizes": [
+     3
+    ]
+   },
+   {
+    "level": 2,
+    "degree": 9,
+    "orbit_count": 2,
+    "orbit_sizes": [
+     3,
+     6
+    ]
+   },
+   {
+    "level": 3,
+    "degree": 27,
+    "orbit_count": 4,
+    "orbit_sizes": [
+     3,
+     6,
+     6,
+     12
+    ]
+   },
+   {
+    "level": 4,
+    "degree": 81,
+    "orbit_count": 8,
+    "orbit_sizes": [
+     3,
+     6,
+     6,
+     6,
+     12,
+     12,
+     12,
+     24
+    ]
+   },
+   {
+    "level": 5,
+    "degree": 243,
+    "orbit_count": 16,
+    "orbit_sizes": [
+     3,
+     6,
+     6,
+     6,
+     6,
+     12,
+     12,
+     12,
+     12,
+     12,
+     12,
+     24,
+     24,
+     24,
+     24,
+     48
+    ]
+   }
+  ],
+  "a2t_a15d2e5ada": [
+   {
+    "level": 1,
+    "degree": 3,
+    "orbit_count": 1,
+    "orbit_sizes": [
+     3
+    ]
+   },
+   {
+    "level": 2,
+    "degree": 9,
+    "orbit_count": 2,
+    "orbit_sizes": [
+     3,
+     6
+    ]
+   },
+   {
+    "level": 3,
+    "degree": 27,
+    "orbit_count": 4,
+    "orbit_sizes": [
+     3,
+     6,
+     6,
+     12
+    ]
+   },
+   {
+    "level": 4,
+    "degree": 81,
+    "orbit_count": 9,
+    "orbit_sizes": [
+     3,
+     6,
+     6,
+     6,
+     6,
+     6,
+     12,
+     12,
+     24
+    ]
+   },
+   {
+    "level": 5,
+    "degree": 243,
+    "orbit_count": 20,
+    "orbit_sizes": [
+     3,
+     6,
+     6,
+     6,
+     6,
+     6,
+     6,
+     6,
+     6,
+     12,
+     12,
+     12,
+     12,
+     12,
+     12,
+     12,
+     12,
+     24,
+     24,
+     48
+    ]
+   }
+  ],
+  "a2t_78170470ab": [
+   {
+    "level": 1,
+    "degree": 3,
+    "orbit_count": 1,
+    "orbit_sizes": [
+     3
+    ]
+   },
+   {
+    "level": 2,
+    "degree": 9,
+    "orbit_count": 1,
+    "orbit_sizes": [
+     9
+    ]
+   },
+   {
+    "level": 3,
+    "degree": 27,
+    "orbit_count": 1,
+    "orbit_sizes": [
+     27
+    ]
+   },
+   {
+    "level": 4,
+    "degree": 81,
+    "orbit_count": 1,
+    "orbit_sizes": [
+     81
+    ]
+   },
+   {
+    "level": 5,
+    "degree": 243,
+    "orbit_count": 1,
+    "orbit_sizes": [
+     243
+    ]
+   }
+  ]
+ },
+ "basilica_derived_gap_check": [
+  {
+   "level": 2,
+   "G_order": 8,
+   "D_order": 2,
+   "D_mingen": 1,
+   "D_ab": "[ 2 ]"
+  },
+  {
+   "level": 3,
+   "G_order": 64,
+   "D_order": 8,
+   "D_mingen": 3,
+   "D_ab": "[ 2, 2, 2 ]"
+  },
+  {
+   "level": 4,
+   "G_order": 4096,
+   "D_order": 256,
+   "D_mingen": 3,
+   "D_ab": "[ 2, 2, 4 ]"
+  },
+  {
+   "level": 5,
+   "G_order": 8388608,
+   "D_order": 262144,
+   "D_mingen": 3,
+   "D_ab": "[ 4, 4, 4 ]"
+  }
+ ]
+}

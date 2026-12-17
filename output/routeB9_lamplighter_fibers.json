@@ -1,0 +1,301 @@
+{
+ "source": "routeB9_lamplighter_fibers",
+ "runs": [
+  {
+   "n": 4,
+   "degree": 16,
+   "Rmax": 12,
+   "rows": [
+    {
+     "R": 0,
+     "ball": 1,
+     "N_glob": 1,
+     "distinct_quotient_points": 1
+    },
+    {
+     "R": 1,
+     "ball": 5,
+     "N_glob": 2,
+     "distinct_quotient_points": 4
+    },
+    {
+     "R": 2,
+     "ball": 14,
+     "N_glob": 3,
+     "distinct_quotient_points": 7
+    },
+    {
+     "R": 3,
+     "ball": 32,
+     "N_glob": 8,
+     "distinct_quotient_points": 8
+    },
+    {
+     "R": 4,
+     "ball": 53,
+     "N_glob": 8,
+     "distinct_quotient_points": 8
+    },
+    {
+     "R": 5,
+     "ball": 63,
+     "N_glob": 8,
+     "distinct_quotient_points": 8
+    },
+    {
+     "R": 6,
+     "ball": 64,
+     "N_glob": 8,
+     "distinct_quotient_points": 8
+    },
+    {
+     "R": 7,
+     "ball": 64,
+     "N_glob": 8,
+     "distinct_quotient_points": 8
+    }
+   ],
+   "seconds": 0.001
+  },
+  {
+   "n": 6,
+   "degree": 64,
+   "Rmax": 10,
+   "rows": [
+    {
+     "R": 0,
+     "ball": 1,
+     "N_glob": 1,
+     "distinct_quotient_points": 1
+    },
+    {
+     "R": 1,
+     "ball": 5,
+     "N_glob": 1,
+     "distinct_quotient_points": 5
+    },
+    {
+     "R": 2,
+     "ball": 15,
+     "N_glob": 2,
+     "distinct_quotient_points": 14
+    },
+    {
+     "R": 3,
+     "ball": 39,
+     "N_glob": 2,
+     "distinct_quotient_points": 32
+    },
+    {
+     "R": 4,
+     "ball": 88,
+     "N_glob": 3,
+     "distinct_quotient_points": 53
+    },
+    {
+     "R": 5,
+     "ball": 180,
+     "N_glob": 5,
+     "distinct_quotient_points": 63
+    },
+    {
+     "R": 6,
+     "ball": 328,
+     "N_glob": 8,
+     "distinct_quotient_points": 64
+    },
+    {
+     "R": 7,
+     "ball": 464,
+     "N_glob": 8,
+     "distinct_quotient_points": 64
+    },
+    {
+     "R": 8,
+     "ball": 512,
+     "N_glob": 8,
+     "distinct_quotient_points": 64
+    },
+    {
+     "R": 9,
+     "ball": 512,
+     "N_glob": 8,
+     "distinct_quotient_points": 64
+    }
+   ],
+   "seconds": 0.004
+  },
+  {
+   "n": 8,
+   "degree": 256,
+   "Rmax": 12,
+   "rows": [
+    {
+     "R": 0,
+     "ball": 1,
+     "N_glob": 1,
+     "distinct_quotient_points": 1
+    },
+    {
+     "R": 1,
+     "ball": 5,
+     "N_glob": 1,
+     "distinct_quotient_points": 5
+    },
+    {
+     "R": 2,
+     "ball": 15,
+     "N_glob": 1,
+     "distinct_quotient_points": 15
+    },
+    {
+     "R": 3,
+     "ball": 39,
+     "N_glob": 1,
+     "distinct_quotient_points": 39
+    },
+    {
+     "R": 4,
+     "ball": 91,
+     "N_glob": 2,
+     "distinct_quotient_points": 88
+    },
+    {
+     "R": 5,
+     "ball": 201,
+     "N_glob": 2,
+     "distinct_quotient_points": 180
+    },
+    {
+     "R": 6,
+     "ball": 421,
+     "N_glob": 2,
+     "distinct_quotient_points": 328
+    },
+    {
+     "R": 7,
+     "ball": 851,
+     "N_glob": 4,
+     "distinct_quotient_points": 464
+    },
+    {
+     "R": 8,
+     "ball": 1440,
+     "N_glob": 4,
+     "distinct_quotient_points": 512
+    },
+    {
+     "R": 9,
+     "ball": 1870,
+     "N_glob": 4,
+     "distinct_quotient_points": 512
+    },
+    {
+     "R": 10,
+     "ball": 2021,
+     "N_glob": 4,
+     "distinct_quotient_points": 512
+    },
+    {
+     "R": 11,
+     "ball": 2047,
+     "N_glob": 4,
+     "distinct_quotient_points": 512
+    },
+    {
+     "R": 12,
+     "ball": 2048,
+     "N_glob": 4,
+     "distinct_quotient_points": 512
+    }
+   ],
+   "seconds": 0.022
+  },
+  {
+   "n": 10,
+   "degree": 1024,
+   "Rmax": 12,
+   "rows": [
+    {
+     "R": 0,
+     "ball": 1,
+     "N_glob": 1,
+     "distinct_quotient_points": 1
+    },
+    {
+     "R": 1,
+     "ball": 5,
+     "N_glob": 1,
+     "distinct_quotient_points": 5
+    },
+    {
+     "R": 2,
+     "ball": 15,
+     "N_glob": 1,
+     "distinct_quotient_points": 15
+    },
+    {
+     "R": 3,
+     "ball": 39,
+     "N_glob": 1,
+     "distinct_quotient_points": 39
+    },
+    {
+     "R": 4,
+     "ball": 92,
+     "N_glob": 2,
+     "distinct_quotient_points": 91
+    },
+    {
+     "R": 5,
+     "ball": 208,
+     "N_glob": 2,
+     "distinct_quotient_points": 201
+    },
+    {
+     "R": 6,
+     "ball": 452,
+     "N_glob": 2,
+     "distinct_quotient_points": 421
+    },
+    {
+     "R": 7,
+     "ball": 964,
+     "N_glob": 2,
+     "distinct_quotient_points": 851
+    },
+    {
+     "R": 8,
+     "ball": 1952,
+     "N_glob": 3,
+     "distinct_quotient_points": 1440
+    },
+    {
+     "R": 9,
+     "ball": 3728,
+     "N_glob": 5,
+     "distinct_quotient_points": 1870
+    },
+    {
+     "R": 10,
+     "ball": 6576,
+     "N_glob": 6,
+     "distinct_quotient_points": 2021
+    },
+    {
+     "R": 11,
+     "ball": 9436,
+     "N_glob": 6,
+     "distinct_quotient_points": 2047
+    },
+    {
+     "R": 12,
+     "ball": 11519,
+     "N_glob": 8,
+     "distinct_quotient_points": 2048
+    }
+   ],
+   "seconds": 0.222
+  }
+ ]
+}

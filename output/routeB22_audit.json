@@ -1,0 +1,53 @@
+{
+ "source": "routeB22_audit",
+ "all_checks_ok": true,
+ "checks": {
+  "B21_audit_ok": true,
+  "K2_ball_counts": true,
+  "K3_ball_counts": true,
+  "D5_kernel_power_probe": true,
+  "K4_trivial_through_R10_from_g4_gt_20": true
+ },
+ "K2_counts": {
+  "0": 1,
+  "1": 1,
+  "2": 1,
+  "3": 3,
+  "4": 3,
+  "5": 3,
+  "6": 3,
+  "7": 3,
+  "8": 3,
+  "9": 3,
+  "10": 5,
+  "11": 5,
+  "12": 7
+ },
+ "K3_counts": {
+  "0": 1,
+  "1": 1,
+  "2": 1,
+  "3": 1,
+  "4": 1,
+  "5": 1,
+  "6": 1,
+  "7": 1,
+  "8": 1,
+  "9": 3,
+  "10": 3
+ },
+ "D5_probe": [
+  {
+   "exponent": 27,
+   "liftable": true,
+   "message": "bad_cycles=0",
+   "seconds": 0.98
+  },
+  {
+   "exponent": 54,
+   "liftable": true,
+   "message": "bad_cycles=0",
+   "seconds": 1.0
+  }
+ ]
+}

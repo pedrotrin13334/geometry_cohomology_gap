@@ -1,0 +1,408 @@
+{
+ "generated_by": "scripts/routeA17_followup.py",
+ "a3_cafed_p_search_syllable12": {
+  "candidates_syllable_le_12": 3640,
+  "hits_letter_length_ge_13": [
+   {
+    "sequence": [
+     [
+      "Q1",
+      [
+       1,
+       1
+      ]
+     ],
+     [
+      "Q2",
+      "B"
+     ],
+     [
+      "Q1",
+      [
+       1,
+       1
+      ]
+     ],
+     [
+      "Q2",
+      "B"
+     ],
+     [
+      "Q1",
+      [
+       1,
+       1
+      ]
+     ],
+     [
+      "Q2",
+      "B"
+     ],
+     [
+      "Q1",
+      [
+       1,
+       1
+      ]
+     ],
+     [
+      "Q2",
+      "B"
+     ]
+    ],
+    "letters": [
+     0,
+     1,
+     2,
+     0,
+     1,
+     0,
+     1,
+     2,
+     0,
+     1,
+     0,
+     1,
+     2,
+     0,
+     1,
+     0,
+     1,
+     2,
+     0,
+     1
+    ],
+    "length": 20
+   },
+   {
+    "sequence": [
+     [
+      "Q2",
+      "B"
+     ],
+     [
+      "Q1",
+      [
+       1,
+       1
+      ]
+     ],
+     [
+      "Q2",
+      "B"
+     ],
+     [
+      "Q1",
+      [
+       1,
+       1
+      ]
+     ],
+     [
+      "Q2",
+      "B"
+     ],
+     [
+      "Q1",
+      [
+       1,
+       1
+      ]
+     ],
+     [
+      "Q2",
+      "B"
+     ],
+     [
+      "Q1",
+      [
+       1,
+       1
+      ]
+     ]
+    ],
+    "letters": [
+     1,
+     0,
+     1,
+     2,
+     0,
+     1,
+     0,
+     1,
+     2,
+     0,
+     1,
+     0,
+     1,
+     2,
+     0,
+     1,
+     0,
+     1,
+     2,
+     0
+    ],
+    "length": 20
+   }
+  ],
+  "hit_lengths": {
+   "20": 2
+  },
+  "new_hits_beyond_length20": [],
+  "conclusion": "even at syllable<=12 (3640 candidates) the only level-8 hits are the two exact length-20 relators (ABCAB)^4 and (BABCA)^4 already certified."
+ },
+ "a3_cafed_level_data": {
+  "orders_1_9": [
+   2,
+   8,
+   64,
+   128,
+   512,
+   1024,
+   2048,
+   4096,
+   16384
+  ],
+  "log2_orders_1_9": [
+   1,
+   3,
+   6,
+   7,
+   9,
+   10,
+   11,
+   12,
+   14
+  ],
+  "ell_1_9": [
+   1,
+   2,
+   2,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "derived_sizes_level8": [
+   4096,
+   512,
+   32,
+   1
+  ],
+  "derived_sizes_level9": [
+   16384,
+   2048,
+   64,
+   1
+  ],
+  "note": "level9 order exponent jumps from 12 to 14 (not 13), while ell stays 3; finite-level data only.",
+  "status": "G proper quotient of P (and P2 if P2 larger); ell=3 through n=9; finite/infinite solvable length3 vs non-solvable quotient remains GOAL."
+ },
+ "a2t_a15_aggregate_profile": {
+  "rows_k0_10": [
+   {
+    "k": 0,
+    "length": 1,
+    "root": [
+     0,
+     2,
+     1
+    ],
+    "y_parity": 1,
+    "C_mod2": [
+     0,
+     0,
+     1
+    ]
+   },
+   {
+    "k": 1,
+    "length": 2,
+    "root": [
+     2,
+     1,
+     0
+    ],
+    "y_parity": 1,
+    "C_mod2": [
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "k": 2,
+    "length": 4,
+    "root": [
+     0,
+     2,
+     1
+    ],
+    "y_parity": 1,
+    "C_mod2": [
+     1,
+     1,
+     0
+    ]
+   },
+   {
+    "k": 3,
+    "length": 8,
+    "root": [
+     2,
+     1,
+     0
+    ],
+    "y_parity": 1,
+    "C_mod2": [
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "k": 4,
+    "length": 16,
+    "root": [
+     0,
+     2,
+     1
+    ],
+    "y_parity": 1,
+    "C_mod2": [
+     1,
+     1,
+     0
+    ]
+   },
+   {
+    "k": 5,
+    "length": 32,
+    "root": [
+     2,
+     1,
+     0
+    ],
+    "y_parity": 1,
+    "C_mod2": [
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "k": 6,
+    "length": 64,
+    "root": [
+     0,
+     2,
+     1
+    ],
+    "y_parity": 1,
+    "C_mod2": [
+     1,
+     1,
+     0
+    ]
+   },
+   {
+    "k": 7,
+    "length": 128,
+    "root": [
+     2,
+     1,
+     0
+    ],
+    "y_parity": 1,
+    "C_mod2": [
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "k": 8,
+    "length": 256,
+    "root": [
+     0,
+     2,
+     1
+    ],
+    "y_parity": 1,
+    "C_mod2": [
+     1,
+     1,
+     0
+    ]
+   },
+   {
+    "k": 9,
+    "length": 512,
+    "root": [
+     2,
+     1,
+     0
+    ],
+    "y_parity": 1,
+    "C_mod2": [
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "k": 10,
+    "length": 1024,
+    "root": [
+     0,
+     2,
+     1
+    ],
+    "y_parity": 1,
+    "C_mod2": [
+     1,
+     1,
+     0
+    ]
+   }
+  ],
+  "period2_after_k2": true,
+  "even_profile": [
+   [
+    0,
+    2,
+    1
+   ],
+   1,
+   [
+    1,
+    1,
+    0
+   ]
+  ],
+  "odd_profile": [
+   [
+    2,
+    1,
+    0
+   ],
+   1,
+   [
+    0,
+    1,
+    1
+   ]
+  ],
+  "Q_fixed_even_check": true,
+  "status": "aggregate profile (root,y parity,C mod2) is period2 for k>=2 through k=10 and Q_fixed=0 for k=1..10; all-k proof/counterexample still GOAL (profile map not closed, D10)."
+ },
+ "CSP_Basilica_status": {
+  "gs3_r3": "level4 containment true; structural lift OPEN",
+  "fg_r3": "light pc containment timed out; OPEN",
+  "grigorchuk_r4": "not computed; OPEN",
+  "basilica_WB_R": "ell_{n+3}>=ell_n+2 verified n=1..5; GOAL"
+ }
+}

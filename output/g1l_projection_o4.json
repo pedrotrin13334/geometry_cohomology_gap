@@ -1,0 +1,75 @@
+{
+ "lemma_G1l_A_projection_statement": "orbit restriction pi_j: G_3(A)->G_3(O_j) is surjective with pi_j(B8(A))=B8(O_j); distinct quotient classes imply distinct full classes, so E_cl(A)>=E_cl(O_j).",
+ "multi_orbit_natural_closure_categories": [
+  {
+   "m": 5,
+   "num_orbits": 2,
+   "category_combinations": 9,
+   "counts": {
+    "nonempty_closed_projection_natural": 5,
+    "nonempty_closed_full_empty_union": 3,
+    "all_empty_twin_stage_fail": 1
+   }
+  },
+  {
+   "m": 5,
+   "num_orbits": 3,
+   "category_combinations": 27,
+   "counts": {
+    "nonempty_closed_projection_natural": 19,
+    "nonempty_closed_full_empty_union": 7,
+    "all_empty_twin_stage_fail": 1
+   }
+  },
+  {
+   "m": 7,
+   "num_orbits": 2,
+   "category_combinations": 9,
+   "counts": {
+    "nonempty_closed_projection_natural": 5,
+    "nonempty_closed_full_empty_union": 3,
+    "all_empty_twin_stage_fail": 1
+   }
+  },
+  {
+   "m": 7,
+   "num_orbits": 3,
+   "category_combinations": 27,
+   "counts": {
+    "nonempty_closed_projection_natural": 19,
+    "nonempty_closed_full_empty_union": 7,
+    "all_empty_twin_stage_fail": 1
+   }
+  },
+  {
+   "m": 9,
+   "num_orbits": 2,
+   "category_combinations": 9,
+   "counts": {
+    "nonempty_closed_projection_natural": 5,
+    "nonempty_closed_full_empty_union": 3,
+    "all_empty_twin_stage_fail": 1
+   }
+  },
+  {
+   "m": 9,
+   "num_orbits": 3,
+   "category_combinations": 27,
+   "counts": {
+    "nonempty_closed_projection_natural": 19,
+    "nonempty_closed_full_empty_union": 7,
+    "all_empty_twin_stage_fail": 1
+   }
+  }
+ ],
+ "standard_dihedral_decorated_closure": {
+  "natural_partial_all_m_ge_4_PROVED": true,
+  "full_empty_union_odd_m_ge_5_even_m_ge_6_PROVED": true,
+  "even_m4_full_empty_stage_fail": true,
+  "all_empty_rootonly_stage_fail_or_compress": true,
+  "regular_Rsub_coset_PROVED": true,
+  "open_regular_arbitrary_partial": true,
+  "open_non_orbit_preserving_decorated_columns": true
+ },
+ "seconds": 5.53131103515625e-05
+}

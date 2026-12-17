@@ -1,0 +1,59 @@
+{
+ "source": "routeB20_audit",
+ "all_checks_ok": true,
+ "checks": {
+  "B19_audit_ok": true,
+  "cycle_recurrence_verified_D1_4": true,
+  "surjectivity_D2_D3_verified": true,
+  "commutator_image_sizes": true,
+  "cycle_values": true
+ },
+ "cycle_values_D1_6": [
+  {
+   "D": 1,
+   "c": 3
+  },
+  {
+   "D": 2,
+   "c": 16
+  },
+  {
+   "D": 3,
+   "c": 110
+  },
+  {
+   "D": 4,
+   "c": 878
+  },
+  {
+   "D": 5,
+   "c": 7900
+  },
+  {
+   "D": 6,
+   "c": 78998
+  }
+ ],
+ "formula_summary": [
+  {
+   "D": 2,
+   "m": 6,
+   "c_lower": 3,
+   "Ca": 9,
+   "K_fixed_size_digits": 7,
+   "commutator_image_size": 40,
+   "surjectivity_matches": true,
+   "quotient_image_size": 3
+  },
+  {
+   "D": 3,
+   "m": 7,
+   "c_lower": 16,
+   "Ca": 36,
+   "K_fixed_size_digits": 53,
+   "commutator_image_size": 70,
+   "surjectivity_matches": true,
+   "quotient_image_size": 3499200
+  }
+ ]
+}

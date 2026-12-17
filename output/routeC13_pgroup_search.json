@@ -1,0 +1,116 @@
+{
+ "generated": "2026-12-17T17:35:49Z",
+ "source": "routeC13_pgroup_search",
+ "gap_returncode": 0,
+ "orders_scanned": [
+  16,
+  32,
+  64,
+  128,
+  27,
+  81,
+  243
+ ],
+ "hits_total": 14,
+ "by_order": {
+  "128": {
+   "count_hits": 14,
+   "min_o_N": 8,
+   "example_ids": [
+    134,
+    135,
+    136,
+    137,
+    928
+   ]
+  }
+ },
+ "hits": [
+  {
+   "order": 128,
+   "id": 134,
+   "derived_order": 16,
+   "o_N": 8
+  },
+  {
+   "order": 128,
+   "id": 135,
+   "derived_order": 16,
+   "o_N": 8
+  },
+  {
+   "order": 128,
+   "id": 136,
+   "derived_order": 16,
+   "o_N": 8
+  },
+  {
+   "order": 128,
+   "id": 137,
+   "derived_order": 16,
+   "o_N": 8
+  },
+  {
+   "order": 128,
+   "id": 928,
+   "derived_order": 16,
+   "o_N": 8
+  },
+  {
+   "order": 128,
+   "id": 929,
+   "derived_order": 16,
+   "o_N": 8
+  },
+  {
+   "order": 128,
+   "id": 930,
+   "derived_order": 16,
+   "o_N": 8
+  },
+  {
+   "order": 128,
+   "id": 931,
+   "derived_order": 16,
+   "o_N": 8
+  },
+  {
+   "order": 128,
+   "id": 932,
+   "derived_order": 16,
+   "o_N": 8
+  },
+  {
+   "order": 128,
+   "id": 933,
+   "derived_order": 16,
+   "o_N": 8
+  },
+  {
+   "order": 128,
+   "id": 934,
+   "derived_order": 16,
+   "o_N": 8
+  },
+  {
+   "order": 128,
+   "id": 935,
+   "derived_order": 16,
+   "o_N": 8
+  },
+  {
+   "order": 128,
+   "id": 936,
+   "derived_order": 16,
+   "o_N": 8
+  },
+  {
+   "order": 128,
+   "id": 937,
+   "derived_order": 16,
+   "o_N": 8
+  }
+ ],
+ "observation": "No p-group of order <=128 (p=2) or <=243 (p=3) had Q' nonabelian and o_{Q'}<=4; the smallest 2-group hits (order 128) all have o_{Q'}=8.",
+ "seconds": 2.96
+}

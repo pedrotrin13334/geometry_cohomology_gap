@@ -1,0 +1,541 @@
+{
+ "generated_by": "scripts/routeA28_candidates.py",
+ "automata": {
+  "a3_b6433869c4": "A=(B,A), B=(C,B)sigma, C=(A,A)sigma",
+  "a3_cc0577ec6c": "A=(C,B), B=(B,A)sigma, C=(B,A)"
+ },
+ "candidates": {
+  "a3_b6433869c4": {
+   "orders_and_cycles_levels_1_12": {
+    "1": {
+     "ord": {
+      "A": 1,
+      "B": 2,
+      "C": 2,
+      "AB": 2,
+      "AC": 2,
+      "BC": 1
+     },
+     "AB_cycles": 1,
+     "AC_cycles": 1
+    },
+    "2": {
+     "ord": {
+      "A": 2,
+      "B": 2,
+      "C": 2,
+      "AB": 4,
+      "AC": 4,
+      "BC": 2
+     },
+     "AB_cycles": 1,
+     "AC_cycles": 1
+    },
+    "3": {
+     "ord": {
+      "A": 2,
+      "B": 4,
+      "C": 2,
+      "AB": 8,
+      "AC": 8,
+      "BC": 4
+     },
+     "AB_cycles": 1,
+     "AC_cycles": 1
+    },
+    "4": {
+     "ord": {
+      "A": 4,
+      "B": 8,
+      "C": 2,
+      "AB": 16,
+      "AC": 16,
+      "BC": 8
+     },
+     "AB_cycles": 1,
+     "AC_cycles": 1
+    },
+    "5": {
+     "ord": {
+      "A": 8,
+      "B": 16,
+      "C": 4,
+      "AB": 32,
+      "AC": 32,
+      "BC": 16
+     },
+     "AB_cycles": 1,
+     "AC_cycles": 1
+    },
+    "6": {
+     "ord": {
+      "A": 16,
+      "B": 32,
+      "C": 8,
+      "AB": 64,
+      "AC": 64,
+      "BC": 32
+     },
+     "AB_cycles": 1,
+     "AC_cycles": 1
+    },
+    "7": {
+     "ord": {
+      "A": 32,
+      "B": 64,
+      "C": 16,
+      "AB": 128,
+      "AC": 128,
+      "BC": 64
+     },
+     "AB_cycles": 1,
+     "AC_cycles": 1
+    },
+    "8": {
+     "ord": {
+      "A": 64,
+      "B": 128,
+      "C": 32,
+      "AB": 256,
+      "AC": 256,
+      "BC": 128
+     },
+     "AB_cycles": 1,
+     "AC_cycles": 1
+    },
+    "9": {
+     "ord": {
+      "A": 128,
+      "B": 256,
+      "C": 64,
+      "AB": 512,
+      "AC": 512,
+      "BC": 256
+     },
+     "AB_cycles": 1,
+     "AC_cycles": 1
+    },
+    "10": {
+     "ord": {
+      "A": 256,
+      "B": 512,
+      "C": 128,
+      "AB": 1024,
+      "AC": 1024,
+      "BC": 512
+     },
+     "AB_cycles": 1,
+     "AC_cycles": 1
+    },
+    "11": {
+     "ord": {
+      "A": 512,
+      "B": 1024,
+      "C": 256,
+      "AB": 2048,
+      "AC": 2048,
+      "BC": 1024
+     },
+     "AB_cycles": 1,
+     "AC_cycles": 1
+    },
+    "12": {
+     "ord": {
+      "A": 1024,
+      "B": 2048,
+      "C": 512,
+      "AB": 4096,
+      "AC": 4096,
+      "BC": 2048
+     },
+     "AB_cycles": 1,
+     "AC_cycles": 1
+    }
+   },
+   "symbolic_sections": {
+    "A": {
+     "root_swap": false,
+     "sections": [
+      "B",
+      "A"
+     ]
+    },
+    "B": {
+     "root_swap": true,
+     "sections": [
+      "C",
+      "B"
+     ]
+    },
+    "C": {
+     "root_swap": true,
+     "sections": [
+      "A",
+      "A"
+     ]
+    },
+    "AB": {
+     "root_swap": true,
+     "sections": [
+      "AC",
+      "BB"
+     ]
+    },
+    "AC": {
+     "root_swap": true,
+     "sections": [
+      "AA",
+      "BA"
+     ]
+    },
+    "BC": {
+     "root_swap": false,
+     "sections": [
+      "BA",
+      "CA"
+     ]
+    },
+    "BB": {
+     "root_swap": false,
+     "sections": [
+      "BC",
+      "CB"
+     ]
+    },
+    "AA": {
+     "root_swap": false,
+     "sections": [
+      "BB",
+      "AA"
+     ]
+    },
+    "CC": {
+     "root_swap": false,
+     "sections": [
+      "AA",
+      "AA"
+     ]
+    }
+   },
+   "parity_full_cycle_analysis": {
+    "generators_with_root_swap": [
+     "B",
+     "C"
+    ],
+    "section_sum_M_columns": {
+     "A": [
+      1,
+      1,
+      0
+     ],
+     "B": [
+      0,
+      1,
+      1
+     ],
+     "C": [
+      0,
+      0,
+      0
+     ]
+    },
+    "vectors_with_all_iterates_root_swap": [
+     {
+      "v_ABC": [
+       1,
+       1,
+       0
+      ],
+      "orbit_under_M": [
+       [
+        1,
+        1,
+        0
+       ],
+       [
+        1,
+        0,
+        1
+       ]
+      ]
+     },
+     {
+      "v_ABC": [
+       1,
+       0,
+       1
+      ],
+      "orbit_under_M": [
+       [
+        1,
+        0,
+        1
+       ],
+       [
+        1,
+        1,
+        0
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "a3_cc0577ec6c": {
+   "orders_and_cycles_levels_1_12": {
+    "1": {
+     "ord": {
+      "A": 1,
+      "B": 2,
+      "C": 1,
+      "AB": 2,
+      "AC": 1,
+      "BC": 2
+     },
+     "AB_cycles": 1,
+     "AC_cycles": 2
+    },
+    "2": {
+     "ord": {
+      "A": 2,
+      "B": 4,
+      "C": 2,
+      "AB": 2,
+      "AC": 2,
+      "BC": 2
+     },
+     "AB_cycles": 2,
+     "AC_cycles": 2
+    },
+    "3": {
+     "ord": {
+      "A": 4,
+      "B": 4,
+      "C": 4,
+      "AB": 2,
+      "AC": 2,
+      "BC": 4
+     },
+     "AB_cycles": 4,
+     "AC_cycles": 4
+    },
+    "4": {
+     "ord": {
+      "A": 4,
+      "B": 4,
+      "C": 4,
+      "AB": 4,
+      "AC": 4,
+      "BC": 4
+     },
+     "AB_cycles": 6,
+     "AC_cycles": 6
+    },
+    "5": {
+     "ord": {
+      "A": 4,
+      "B": 8,
+      "C": 4,
+      "AB": 4,
+      "AC": 4,
+      "BC": 8
+     },
+     "AB_cycles": 10,
+     "AC_cycles": 10
+    },
+    "6": {
+     "ord": {
+      "A": 8,
+      "B": 8,
+      "C": 8,
+      "AB": 8,
+      "AC": 8,
+      "BC": 8
+     },
+     "AB_cycles": 14,
+     "AC_cycles": 14
+    },
+    "7": {
+     "ord": {
+      "A": 8,
+      "B": 16,
+      "C": 8,
+      "AB": 8,
+      "AC": 8,
+      "BC": 16
+     },
+     "AB_cycles": 22,
+     "AC_cycles": 22
+    },
+    "8": {
+     "ord": {
+      "A": 16,
+      "B": 16,
+      "C": 16,
+      "AB": 16,
+      "AC": 16,
+      "BC": 16
+     },
+     "AB_cycles": 34,
+     "AC_cycles": 34
+    },
+    "9": {
+     "ord": {
+      "A": 16,
+      "B": 32,
+      "C": 16,
+      "AB": 16,
+      "AC": 16,
+      "BC": 32
+     },
+     "AB_cycles": 58,
+     "AC_cycles": 58
+    },
+    "10": {
+     "ord": {
+      "A": 32,
+      "B": 32,
+      "C": 32,
+      "AB": 32,
+      "AC": 32,
+      "BC": 32
+     },
+     "AB_cycles": 94,
+     "AC_cycles": 94
+    },
+    "11": {
+     "ord": {
+      "A": 32,
+      "B": 64,
+      "C": 32,
+      "AB": 32,
+      "AC": 32,
+      "BC": 64
+     },
+     "AB_cycles": 152,
+     "AC_cycles": 152
+    },
+    "12": {
+     "ord": {
+      "A": 64,
+      "B": 64,
+      "C": 64,
+      "AB": 64,
+      "AC": 64,
+      "BC": 64
+     },
+     "AB_cycles": 240,
+     "AC_cycles": 240
+    }
+   },
+   "symbolic_sections": {
+    "A": {
+     "root_swap": false,
+     "sections": [
+      "C",
+      "B"
+     ]
+    },
+    "B": {
+     "root_swap": true,
+     "sections": [
+      "B",
+      "A"
+     ]
+    },
+    "C": {
+     "root_swap": false,
+     "sections": [
+      "B",
+      "A"
+     ]
+    },
+    "AB": {
+     "root_swap": true,
+     "sections": [
+      "BB",
+      "CA"
+     ]
+    },
+    "AC": {
+     "root_swap": false,
+     "sections": [
+      "CB",
+      "BA"
+     ]
+    },
+    "BC": {
+     "root_swap": true,
+     "sections": [
+      "BB",
+      "AA"
+     ]
+    },
+    "BB": {
+     "root_swap": false,
+     "sections": [
+      "AB",
+      "BA"
+     ]
+    },
+    "AA": {
+     "root_swap": false,
+     "sections": [
+      "CC",
+      "BB"
+     ]
+    },
+    "CC": {
+     "root_swap": false,
+     "sections": [
+      "BB",
+      "AA"
+     ]
+    }
+   },
+   "parity_full_cycle_analysis": {
+    "generators_with_root_swap": [
+     "B"
+    ],
+    "section_sum_M_columns": {
+     "A": [
+      0,
+      1,
+      1
+     ],
+     "B": [
+      1,
+      1,
+      0
+     ],
+     "C": [
+      1,
+      1,
+      0
+     ]
+    },
+    "vectors_with_all_iterates_root_swap": []
+   }
+  }
+ },
+ "all_n_results": {
+  "a3_b6433869c4": {
+   "status": "PROVED: AB and AC are full 2^n-cycles for all n, hence infinite order (ord_n=2^n for all n)",
+   "proof": "For a root-swap binary tree automorphism g with sections s0,s1, g is a full 2^n-cycle on level n iff phi(g)=s1*s0 is a full 2^{n-1}-cycle on level n-1.  The mod-2 exponent vector of phi(w) equals M*(exp(w) mod 2), where M is linear because summing the exponent vectors of the two sections is unaffected by swapping sections.  For a3_b6433869c4, M columns are A->(1,1,0),B->(0,1,1),C->(0,0,0) and the root-swap functional is eps(x,y,z)=y+z. The vectors (1,1,0)=exp(AB), (1,0,1)=exp(AC) map to each other under M and both have eps=1; hence phi^k(AB) and phi^k(AC) have root swap for all k>=0.  By induction on n using the criterion, AB and AC are single 2^n-cycles for every level n.  In particular they have infinite order.",
+   "infinite_order_elements": [
+    "AB",
+    "AC"
+   ],
+   "orders_all_n": "ord_n(AB)=ord_n(AC)=2^n for all n>=1"
+  },
+  "a3_cc0577ec6c": {
+   "status": "PROVED negative full-cycle statement; infinite order/classification otherwise OPEN",
+   "proof": "For a3_cc0577ec6c the mod-2 section-sum map M has columns A->(0,1,1),B->(1,1,0),C->(1,1,0) and the root-swap functional is eps(x,y,z)=y.  Exhausting the 8 vectors in F2^3 shows no vector has eps(M^k v)=1 for all k>=0.  By the same full-cycle criterion, no element of the group acts as a single 2^n-cycle on every level n."
+  },
+  "finite_patterns_computational": {
+   "a3_b6433869c4": "Levels 1..12 exact orders continue log2 ord_n(A)=n-2, ord_n(B)=n-1, ord_n(C)=n-3, ord_n(AB)=ord_n(AC)=n, ord_n(BC)=n-1 (n sufficiently large; see table); AB and AC are single 2^n-cycles through n=12 (the all-n proof above covers AB, AC).",
+   "a3_cc0577ec6c": "Levels 1..12 exact orders: at even n=2m, all six tested orders equal 2^m; at odd n=2m+1, A,C,AB,AC have order 2^m and B,BC have order 2^{m+1} (verified n<=12, COMPUTATIONAL pattern only, not proved all-n)."
+  },
+  "classification_open": "Solvability, virtual freeness, all-n derived length ell_n=1+floor(n/2), and all-n branching remain OPEN for both candidates.  Algebraic recursions above settle full-cycle infinite order for a3_b's AB/AC only.  D'-NF compatibility remains conditional on the linear ell pattern (n<=7 exact, A26/A27)."
+ }
+}

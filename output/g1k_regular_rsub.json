@@ -1,0 +1,150 @@
+{
+ "presentation_checks": [
+  {
+   "m": 5,
+   "x_m_is_identity": true,
+   "yxyx_base_vector": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "yxyx_constant_one": true,
+   "yxyx_central": true
+  },
+  {
+   "m": 7,
+   "x_m_is_identity": true,
+   "yxyx_base_vector": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "yxyx_constant_one": true,
+   "yxyx_central": true
+  },
+  {
+   "m": 9,
+   "x_m_is_identity": true,
+   "yxyx_base_vector": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "yxyx_constant_one": true,
+   "yxyx_central": true
+  }
+ ],
+ "all_presentation_checks_ok": true,
+ "combinatorial_pair_counts": [
+  {
+   "m": 5,
+   "pair_count": 20
+  },
+  {
+   "m": 7,
+   "pair_count": 35
+  },
+  {
+   "m": 9,
+   "pair_count": 47
+  },
+  {
+   "m": 11,
+   "pair_count": 55
+  },
+  {
+   "m": 13,
+   "pair_count": 59
+  },
+  {
+   "m": 15,
+   "pair_count": 63
+  },
+  {
+   "m": 17,
+   "pair_count": 65
+  }
+ ],
+ "comparison_with_exact_E_cl": [
+  {
+   "m": 5,
+   "combinatorial_pair_count": 20,
+   "exact_E_cl_regular_Rsub": 20,
+   "match": true
+  },
+  {
+   "m": 7,
+   "combinatorial_pair_count": 35,
+   "exact_E_cl_regular_Rsub": 35,
+   "match": true
+  },
+  {
+   "m": 9,
+   "combinatorial_pair_count": 47,
+   "exact_E_cl_regular_Rsub": 47,
+   "match": true
+  },
+  {
+   "m": 11,
+   "combinatorial_pair_count": 55,
+   "exact_E_cl_regular_Rsub": 55,
+   "match": true
+  },
+  {
+   "m": 13,
+   "combinatorial_pair_count": 59,
+   "exact_E_cl_regular_Rsub": 59,
+   "match": true
+  },
+  {
+   "m": 15,
+   "combinatorial_pair_count": 63,
+   "exact_E_cl_regular_Rsub": 63,
+   "match": true
+  },
+  {
+   "m": 17,
+   "combinatorial_pair_count": 65,
+   "exact_E_cl_regular_Rsub": 65,
+   "match": true
+  }
+ ],
+ "all_comparisons_match": true,
+ "min_pair_count_odd_m_5_to_17": 20,
+ "W17_distinct_proof_reference": "g1k_two_orbit.json lemma_G1k_B_17_word_witness",
+ "conclusion": "Lemma G1k-D PROVED: for every odd m>=5 the regular dihedral template with T=<r> has E_cl>=17; exact E_cl equals the combinatorial pair count and matches exact computations at m=5..17.",
+ "seconds": 0.2792510986328125
+}

@@ -1,0 +1,543 @@
+{
+ "cyclic_large_orbit": [
+  {
+   "m": 17,
+   "distinct_roots_from_17_powers": 17,
+   "clears_17": true
+  },
+  {
+   "m": 18,
+   "distinct_roots_from_17_powers": 17,
+   "clears_17": true
+  },
+  {
+   "m": 19,
+   "distinct_roots_from_17_powers": 17,
+   "clears_17": true
+  },
+  {
+   "m": 20,
+   "distinct_roots_from_17_powers": 17,
+   "clears_17": true
+  },
+  {
+   "m": 21,
+   "distinct_roots_from_17_powers": 17,
+   "clears_17": true
+  },
+  {
+   "m": 22,
+   "distinct_roots_from_17_powers": 17,
+   "clears_17": true
+  },
+  {
+   "m": 23,
+   "distinct_roots_from_17_powers": 17,
+   "clears_17": true
+  },
+  {
+   "m": 24,
+   "distinct_roots_from_17_powers": 17,
+   "clears_17": true
+  },
+  {
+   "m": 25,
+   "distinct_roots_from_17_powers": 17,
+   "clears_17": true
+  },
+  {
+   "m": 26,
+   "distinct_roots_from_17_powers": 17,
+   "clears_17": true
+  },
+  {
+   "m": 27,
+   "distinct_roots_from_17_powers": 17,
+   "clears_17": true
+  },
+  {
+   "m": 28,
+   "distinct_roots_from_17_powers": 17,
+   "clears_17": true
+  },
+  {
+   "m": 29,
+   "distinct_roots_from_17_powers": 17,
+   "clears_17": true
+  },
+  {
+   "m": 30,
+   "distinct_roots_from_17_powers": 17,
+   "clears_17": true
+  },
+  {
+   "m": 31,
+   "distinct_roots_from_17_powers": 17,
+   "clears_17": true
+  },
+  {
+   "m": 32,
+   "distinct_roots_from_17_powers": 17,
+   "clears_17": true
+  },
+  {
+   "m": 33,
+   "distinct_roots_from_17_powers": 17,
+   "clears_17": true
+  },
+  {
+   "m": 34,
+   "distinct_roots_from_17_powers": 17,
+   "clears_17": true
+  },
+  {
+   "m": 35,
+   "distinct_roots_from_17_powers": 17,
+   "clears_17": true
+  },
+  {
+   "m": 36,
+   "distinct_roots_from_17_powers": 17,
+   "clears_17": true
+  },
+  {
+   "m": 37,
+   "distinct_roots_from_17_powers": 17,
+   "clears_17": true
+  },
+  {
+   "m": 38,
+   "distinct_roots_from_17_powers": 17,
+   "clears_17": true
+  },
+  {
+   "m": 39,
+   "distinct_roots_from_17_powers": 17,
+   "clears_17": true
+  },
+  {
+   "m": 40,
+   "distinct_roots_from_17_powers": 17,
+   "clears_17": true
+  },
+  {
+   "m": 41,
+   "distinct_roots_from_17_powers": 17,
+   "clears_17": true
+  },
+  {
+   "m": 42,
+   "distinct_roots_from_17_powers": 17,
+   "clears_17": true
+  },
+  {
+   "m": 43,
+   "distinct_roots_from_17_powers": 17,
+   "clears_17": true
+  },
+  {
+   "m": 44,
+   "distinct_roots_from_17_powers": 17,
+   "clears_17": true
+  },
+  {
+   "m": 45,
+   "distinct_roots_from_17_powers": 17,
+   "clears_17": true
+  },
+  {
+   "m": 46,
+   "distinct_roots_from_17_powers": 17,
+   "clears_17": true
+  },
+  {
+   "m": 47,
+   "distinct_roots_from_17_powers": 17,
+   "clears_17": true
+  },
+  {
+   "m": 48,
+   "distinct_roots_from_17_powers": 17,
+   "clears_17": true
+  },
+  {
+   "m": 49,
+   "distinct_roots_from_17_powers": 17,
+   "clears_17": true
+  },
+  {
+   "m": 50,
+   "distinct_roots_from_17_powers": 17,
+   "clears_17": true
+  }
+ ],
+ "affine_large_orbit": [
+  {
+   "p": 17,
+   "primitive_a": 3,
+   "multiplier_classes": 16,
+   "plus_translation_class": 17,
+   "clears_17": true
+  },
+  {
+   "p": 19,
+   "primitive_a": 2,
+   "multiplier_classes": 17,
+   "plus_translation_class": 18,
+   "clears_17": true
+  },
+  {
+   "p": 23,
+   "primitive_a": 5,
+   "multiplier_classes": 17,
+   "plus_translation_class": 18,
+   "clears_17": true
+  },
+  {
+   "p": 29,
+   "primitive_a": 2,
+   "multiplier_classes": 17,
+   "plus_translation_class": 18,
+   "clears_17": true
+  },
+  {
+   "p": 31,
+   "primitive_a": 3,
+   "multiplier_classes": 17,
+   "plus_translation_class": 18,
+   "clears_17": true
+  },
+  {
+   "p": 37,
+   "primitive_a": 2,
+   "multiplier_classes": 17,
+   "plus_translation_class": 18,
+   "clears_17": true
+  },
+  {
+   "p": 41,
+   "primitive_a": 6,
+   "multiplier_classes": 17,
+   "plus_translation_class": 18,
+   "clears_17": true
+  },
+  {
+   "p": 43,
+   "primitive_a": 3,
+   "multiplier_classes": 17,
+   "plus_translation_class": 18,
+   "clears_17": true
+  },
+  {
+   "p": 47,
+   "primitive_a": 5,
+   "multiplier_classes": 17,
+   "plus_translation_class": 18,
+   "clears_17": true
+  }
+ ],
+ "monomial_large_orbit": [
+  {
+   "d": 17,
+   "distinct_rotation_classes": 17,
+   "clears_17": true
+  },
+  {
+   "d": 18,
+   "distinct_rotation_classes": 17,
+   "clears_17": true
+  },
+  {
+   "d": 19,
+   "distinct_rotation_classes": 17,
+   "clears_17": true
+  },
+  {
+   "d": 20,
+   "distinct_rotation_classes": 17,
+   "clears_17": true
+  },
+  {
+   "d": 21,
+   "distinct_rotation_classes": 17,
+   "clears_17": true
+  },
+  {
+   "d": 22,
+   "distinct_rotation_classes": 17,
+   "clears_17": true
+  },
+  {
+   "d": 23,
+   "distinct_rotation_classes": 17,
+   "clears_17": true
+  },
+  {
+   "d": 24,
+   "distinct_rotation_classes": 17,
+   "clears_17": true
+  },
+  {
+   "d": 25,
+   "distinct_rotation_classes": 17,
+   "clears_17": true
+  },
+  {
+   "d": 26,
+   "distinct_rotation_classes": 17,
+   "clears_17": true
+  },
+  {
+   "d": 27,
+   "distinct_rotation_classes": 17,
+   "clears_17": true
+  },
+  {
+   "d": 28,
+   "distinct_rotation_classes": 17,
+   "clears_17": true
+  },
+  {
+   "d": 29,
+   "distinct_rotation_classes": 17,
+   "clears_17": true
+  },
+  {
+   "d": 30,
+   "distinct_rotation_classes": 17,
+   "clears_17": true
+  },
+  {
+   "d": 31,
+   "distinct_rotation_classes": 17,
+   "clears_17": true
+  },
+  {
+   "d": 32,
+   "distinct_rotation_classes": 17,
+   "clears_17": true
+  },
+  {
+   "d": 33,
+   "distinct_rotation_classes": 17,
+   "clears_17": true
+  },
+  {
+   "d": 34,
+   "distinct_rotation_classes": 17,
+   "clears_17": true
+  },
+  {
+   "d": 35,
+   "distinct_rotation_classes": 17,
+   "clears_17": true
+  },
+  {
+   "d": 36,
+   "distinct_rotation_classes": 17,
+   "clears_17": true
+  },
+  {
+   "d": 37,
+   "distinct_rotation_classes": 17,
+   "clears_17": true
+  },
+  {
+   "d": 38,
+   "distinct_rotation_classes": 17,
+   "clears_17": true
+  },
+  {
+   "d": 39,
+   "distinct_rotation_classes": 17,
+   "clears_17": true
+  },
+  {
+   "d": 40,
+   "distinct_rotation_classes": 17,
+   "clears_17": true
+  },
+  {
+   "d": 41,
+   "distinct_rotation_classes": 17,
+   "clears_17": true
+  },
+  {
+   "d": 42,
+   "distinct_rotation_classes": 17,
+   "clears_17": true
+  },
+  {
+   "d": 43,
+   "distinct_rotation_classes": 17,
+   "clears_17": true
+  },
+  {
+   "d": 44,
+   "distinct_rotation_classes": 17,
+   "clears_17": true
+  },
+  {
+   "d": 45,
+   "distinct_rotation_classes": 17,
+   "clears_17": true
+  },
+  {
+   "d": 46,
+   "distinct_rotation_classes": 17,
+   "clears_17": true
+  },
+  {
+   "d": 47,
+   "distinct_rotation_classes": 17,
+   "clears_17": true
+  },
+  {
+   "d": 48,
+   "distinct_rotation_classes": 17,
+   "clears_17": true
+  },
+  {
+   "d": 49,
+   "distinct_rotation_classes": 17,
+   "clears_17": true
+  },
+  {
+   "d": 50,
+   "distinct_rotation_classes": 17,
+   "clears_17": true
+  },
+  {
+   "d": 51,
+   "distinct_rotation_classes": 17,
+   "clears_17": true
+  },
+  {
+   "d": 52,
+   "distinct_rotation_classes": 17,
+   "clears_17": true
+  },
+  {
+   "d": 53,
+   "distinct_rotation_classes": 17,
+   "clears_17": true
+  },
+  {
+   "d": 54,
+   "distinct_rotation_classes": 17,
+   "clears_17": true
+  },
+  {
+   "d": 55,
+   "distinct_rotation_classes": 17,
+   "clears_17": true
+  },
+  {
+   "d": 56,
+   "distinct_rotation_classes": 17,
+   "clears_17": true
+  },
+  {
+   "d": 57,
+   "distinct_rotation_classes": 17,
+   "clears_17": true
+  },
+  {
+   "d": 58,
+   "distinct_rotation_classes": 17,
+   "clears_17": true
+  },
+  {
+   "d": 59,
+   "distinct_rotation_classes": 17,
+   "clears_17": true
+  },
+  {
+   "d": 60,
+   "distinct_rotation_classes": 17,
+   "clears_17": true
+  }
+ ],
+ "dihedral_lift_classification": {
+  "max_m": 201,
+  "cleared_d_ge_5": 10032,
+  "residual_d_eq_3": 68,
+  "residual_examples": [
+   {
+    "m": 3,
+    "|T|": 1,
+    "d": 3,
+    "O": 9,
+    "phi_R_order": 9
+   },
+   {
+    "m": 3,
+    "|T|": 2,
+    "d": 3,
+    "O": 9,
+    "phi_R_order": 9
+   },
+   {
+    "m": 9,
+    "|T|": 3,
+    "d": 3,
+    "O": 27,
+    "phi_R_order": 9
+   },
+   {
+    "m": 9,
+    "|T|": 6,
+    "d": 3,
+    "O": 27,
+    "phi_R_order": 9
+   },
+   {
+    "m": 15,
+    "|T|": 5,
+    "d": 3,
+    "O": 45,
+    "phi_R_order": 9
+   },
+   {
+    "m": 15,
+    "|T|": 10,
+    "d": 3,
+    "O": 45,
+    "phi_R_order": 9
+   },
+   {
+    "m": 21,
+    "|T|": 7,
+    "d": 3,
+    "O": 63,
+    "phi_R_order": 9
+   },
+   {
+    "m": 21,
+    "|T|": 14,
+    "d": 3,
+    "O": 63,
+    "phi_R_order": 9
+   },
+   {
+    "m": 27,
+    "|T|": 9,
+    "d": 3,
+    "O": 81,
+    "phi_R_order": 9
+   },
+   {
+    "m": 27,
+    "|T|": 18,
+    "d": 3,
+    "O": 81,
+    "phi_R_order": 9
+   }
+  ],
+  "residual_form": "m=3c, |T|=c or 2c (c odd), including m=3"
+ },
+ "abelian_root_bounded_g_note": {
+  "statement": "For abelian root P with E_cl^P(B_8)<=16, every state root image has order <=16 (L7/Cor69.2); if g_m<=g0 bounded then P is a quotient of a product of <=g0 cyclic groups of order <=16, hence |P|<=16^{g0} (sharper via lcm); regular orbit size |P| is bounded.",
+  "status": "PROVED (from L7/Cor69.2)"
+ }
+}

@@ -50,6 +50,8 @@ def root_of_word(d, word):
     mp = {'H': H, 'h': hi, 'T': T}
     r = (0, tuple([0] * d))
     for ch in word:
+        if ch == '1':
+            continue
         r = compose_root(d, mp[ch], r)
     return r
 
@@ -129,13 +131,11 @@ def monomial_root_table(d_max=40):
 
 
 def exhaustive_pair_supports_d4_d5():
-    import g1_e_sparse_families_check as sf  # note actual module name below
-    # dynamic import with real filename
     import importlib
     sf = importlib.import_module('g1e_sparse_families_check')
     summary = {}
     all_records = []
-    for d in (4, 5):
+    for d in (3, 4, 5):
         rows = []
         for mask in range(1, (1 << d) - 1):
             pset = {i for i in range(d) if mask >> i & 1}

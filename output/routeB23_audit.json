@@ -1,0 +1,17 @@
+{
+ "source": "routeB23_audit",
+ "all_checks_ok": true,
+ "checks": {
+  "B22_audit_ok": true,
+  "D5_generator_counts": true,
+  "D5_all_349_lift": true
+ },
+ "D5_summary": {
+  "C3_generators": 128,
+  "gens4_count": 349,
+  "gens4_kernel_generators": 221,
+  "D5_pass_count": 349,
+  "D5_fail_count": 0,
+  "surjective_D5": true
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "source": "routeB9_centralizer_structure",
+ "W_word": [
+  3,
+  3,
+  0,
+  1,
+  0,
+  3,
+  0,
+  1,
+  0,
+  1
+ ],
+ "depths": {
+  "1": {
+   "N": 5,
+   "commutes_with_X": true,
+   "commutes_with_Y": true,
+   "is_identity": true,
+   "X_order": 3,
+   "W_equals_X_power": 0
+  },
+  "2": {
+   "N": 30,
+   "commutes_with_X": true,
+   "commutes_with_Y": false,
+   "is_identity": false,
+   "X_order": 9,
+   "W_equals_X_power": null,
+   "centralizer_ball_counts_to10": {
+    "0": 1,
+    "1": 3,
+    "2": 5,
+    "3": 7,
+    "4": 9,
+    "5": 9,
+    "6": 9,
+    "7": 9,
+    "8": 9,
+    "9": 9,
+    "10": 11
+   },
+   "centralizer_set_count_ball10": 11,
+   "truncated_XaWb_count": 11,
+   "commuter_set_equals_truncated": true,
+   "truncated_elements_missing_from_commuters": 0
+  },
+  "3": {
+   "N": 210,
+   "commutes_with_X": true,
+   "commutes_with_Y": false,
+   "is_identity": false,
+   "X_order": 27,
+   "W_equals_X_power": null,
+   "centralizer_ball_counts_to10": {
+    "0": 1,
+    "1": 3,
+    "2": 5,
+    "3": 7,
+    "4": 9,
+    "5": 11,
+    "6": 13,
+    "7": 15,
+    "8": 17,
+    "9": 19,
+    "10": 23
+   },
+   "centralizer_set_count_ball10": 23,
+   "truncated_XaWb_count": 23,
+   "commuter_set_equals_truncated": true,
+   "truncated_elements_missing_from_commuters": 0
+  },
+  "4": {
+   "N": 1680,
+   "commutes_with_X": true,
+   "commutes_with_Y": false,
+   "is_identity": false,
+   "X_order": 81,
+   "W_equals_X_power": null
+  },
+  "5": {
+   "N": 15120,
+   "commutes_with_X": true,
+   "commutes_with_Y": false,
+   "is_identity": false,
+   "X_order": 243,
+   "W_equals_X_power": null
+  },
+  "6": {
+   "N": 151200,
+   "commutes_with_X": true,
+   "commutes_with_Y": false,
+   "is_identity": false,
+   "X_order": 729,
+   "W_equals_X_power": null
+  }
+ },
+ "wall_s": 1.93
+}

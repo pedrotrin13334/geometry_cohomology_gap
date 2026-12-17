@@ -1,0 +1,281 @@
+{
+ "source": "routeB32_class_increment",
+ "statement": "For R>=G_j=2L_j+2 at a prime-power level j, f_{W_j}(R)-f_{W_{j-1}}(R) >= min(2L_j/5, floor(R/G_j)), improving RB112.4's +1 to one new class per support size k.",
+ "bounds_at_sample_R": [
+  {
+   "R": 100,
+   "active_level_count": 2,
+   "rb112_4_baseline_new_classes": 2,
+   "sharpened_new_classes_lower_bound": 3,
+   "ratio_over_baseline": 1.5,
+   "active_levels": [
+    {
+     "j": 3,
+     "m": 7,
+     "L": 5,
+     "split_word_length": 12,
+     "one_orbit_fixed_points": 2,
+     "max_products_by_radius": 8,
+     "new_classes_lower_bound": 2
+    },
+    {
+     "j": 5,
+     "m": 9,
+     "L": 35,
+     "split_word_length": 72,
+     "one_orbit_fixed_points": 14,
+     "max_products_by_radius": 1,
+     "new_classes_lower_bound": 1
+    }
+   ]
+  },
+  {
+   "R": 1000,
+   "active_level_count": 3,
+   "rb112_4_baseline_new_classes": 3,
+   "sharpened_new_classes_lower_bound": 16,
+   "ratio_over_baseline": 5.333333333333333,
+   "active_levels": [
+    {
+     "j": 3,
+     "m": 7,
+     "L": 5,
+     "split_word_length": 12,
+     "one_orbit_fixed_points": 2,
+     "max_products_by_radius": 83,
+     "new_classes_lower_bound": 2
+    },
+    {
+     "j": 5,
+     "m": 9,
+     "L": 35,
+     "split_word_length": 72,
+     "one_orbit_fixed_points": 14,
+     "max_products_by_radius": 13,
+     "new_classes_lower_bound": 13
+    },
+    {
+     "j": 7,
+     "m": 11,
+     "L": 315,
+     "split_word_length": 632,
+     "one_orbit_fixed_points": 126,
+     "max_products_by_radius": 1,
+     "new_classes_lower_bound": 1
+    }
+   ]
+  },
+  {
+   "R": 10000,
+   "active_level_count": 4,
+   "rb112_4_baseline_new_classes": 4,
+   "sharpened_new_classes_lower_bound": 32,
+   "ratio_over_baseline": 8.0,
+   "active_levels": [
+    {
+     "j": 3,
+     "m": 7,
+     "L": 5,
+     "split_word_length": 12,
+     "one_orbit_fixed_points": 2,
+     "max_products_by_radius": 833,
+     "new_classes_lower_bound": 2
+    },
+    {
+     "j": 5,
+     "m": 9,
+     "L": 35,
+     "split_word_length": 72,
+     "one_orbit_fixed_points": 14,
+     "max_products_by_radius": 138,
+     "new_classes_lower_bound": 14
+    },
+    {
+     "j": 7,
+     "m": 11,
+     "L": 315,
+     "split_word_length": 632,
+     "one_orbit_fixed_points": 126,
+     "max_products_by_radius": 15,
+     "new_classes_lower_bound": 15
+    },
+    {
+     "j": 9,
+     "m": 13,
+     "L": 3465,
+     "split_word_length": 6932,
+     "one_orbit_fixed_points": 1386,
+     "max_products_by_radius": 1,
+     "new_classes_lower_bound": 1
+    }
+   ]
+  },
+  {
+   "R": 100000,
+   "active_level_count": 5,
+   "rb112_4_baseline_new_classes": 5,
+   "sharpened_new_classes_lower_bound": 157,
+   "ratio_over_baseline": 31.4,
+   "active_levels": [
+    {
+     "j": 3,
+     "m": 7,
+     "L": 5,
+     "split_word_length": 12,
+     "one_orbit_fixed_points": 2,
+     "max_products_by_radius": 8333,
+     "new_classes_lower_bound": 2
+    },
+    {
+     "j": 5,
+     "m": 9,
+     "L": 35,
+     "split_word_length": 72,
+     "one_orbit_fixed_points": 14,
+     "max_products_by_radius": 1388,
+     "new_classes_lower_bound": 14
+    },
+    {
+     "j": 7,
+     "m": 11,
+     "L": 315,
+     "split_word_length": 632,
+     "one_orbit_fixed_points": 126,
+     "max_products_by_radius": 158,
+     "new_classes_lower_bound": 126
+    },
+    {
+     "j": 9,
+     "m": 13,
+     "L": 3465,
+     "split_word_length": 6932,
+     "one_orbit_fixed_points": 1386,
+     "max_products_by_radius": 14,
+     "new_classes_lower_bound": 14
+    },
+    {
+     "j": 13,
+     "m": 17,
+     "L": 45045,
+     "split_word_length": 90092,
+     "one_orbit_fixed_points": 18018,
+     "max_products_by_radius": 1,
+     "new_classes_lower_bound": 1
+    }
+   ]
+  }
+ ],
+ "small_R_table": [
+  {
+   "R": 12,
+   "active_levels": 1,
+   "sharpened_new_classes_lower_bound": 1,
+   "f_WD_lower_bound_at_D_ge_61": 2
+  },
+  {
+   "R": 20,
+   "active_levels": 1,
+   "sharpened_new_classes_lower_bound": 1,
+   "f_WD_lower_bound_at_D_ge_61": 2
+  },
+  {
+   "R": 50,
+   "active_levels": 1,
+   "sharpened_new_classes_lower_bound": 2,
+   "f_WD_lower_bound_at_D_ge_61": 3
+  },
+  {
+   "R": 72,
+   "active_levels": 2,
+   "sharpened_new_classes_lower_bound": 3,
+   "f_WD_lower_bound_at_D_ge_61": 4
+  },
+  {
+   "R": 100,
+   "active_levels": 2,
+   "sharpened_new_classes_lower_bound": 3,
+   "f_WD_lower_bound_at_D_ge_61": 4
+  },
+  {
+   "R": 200,
+   "active_levels": 2,
+   "sharpened_new_classes_lower_bound": 4,
+   "f_WD_lower_bound_at_D_ge_61": 5
+  }
+ ],
+ "lamplighter_diagonal_shell": [
+  {
+   "n": 5,
+   "order": 256,
+   "saturation_radius": 8,
+   "R_diag": 10,
+   "R_diag_next": 12,
+   "f_at_R0": 28,
+   "f_at_R1": 28,
+   "shell_increment": 0,
+   "shell_ratio": 1.0,
+   "note": "saturated"
+  },
+  {
+   "n": 6,
+   "order": 512,
+   "saturation_radius": 8,
+   "R_diag": 12,
+   "R_diag_next": 14,
+   "f_at_R0": 32,
+   "f_at_R1": 32,
+   "shell_increment": 0,
+   "shell_ratio": 1.0,
+   "note": "saturated"
+  },
+  {
+   "n": 7,
+   "order": 1024,
+   "saturation_radius": 10,
+   "R_diag": 14,
+   "R_diag_next": 16,
+   "f_at_R0": 40,
+   "f_at_R1": 40,
+   "shell_increment": 0,
+   "shell_ratio": 1.0,
+   "note": "saturated"
+  },
+  {
+   "n": 8,
+   "order": 2048,
+   "saturation_radius": 12,
+   "R_diag": 16,
+   "R_diag_next": 18,
+   "f_at_R0": 56,
+   "f_at_R1": null,
+   "shell_increment": null,
+   "shell_ratio": null,
+   "note": "data_missing_or_not_saturated"
+  },
+  {
+   "n": 9,
+   "order": 8192,
+   "saturation_radius": 16,
+   "R_diag": 18,
+   "R_diag_next": 20,
+   "f_at_R0": null,
+   "f_at_R1": null,
+   "shell_increment": null,
+   "shell_ratio": null,
+   "note": "data_missing_or_not_saturated"
+  },
+  {
+   "n": 10,
+   "order": 16384,
+   "saturation_radius": 16,
+   "R_diag": 20,
+   "R_diag_next": 22,
+   "f_at_R0": null,
+   "f_at_R1": null,
+   "shell_increment": null,
+   "shell_ratio": null,
+   "note": "data_missing_or_not_saturated"
+  }
+ ],
+ "caveat": "Sharpened class increments are at most Theta(sqrt R) summed over levels near L_j~sqrt R, far below the exponential free shell count; this does not prove D_f(R)=o(R) or RB53.2 and is not a finite-state shell counterexample."
+}

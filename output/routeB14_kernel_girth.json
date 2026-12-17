@@ -1,0 +1,128 @@
+{
+ "source": "routeB14_kernel_girth",
+ "equivalence": "|B_R(W_D)|>|B_R(W_{D-1})| iff g_D<=2R",
+ "rows": [
+  {
+   "D": 2,
+   "first_radius_ball_increase": 2,
+   "difference_is_nonzero_at_R": true,
+   "g_D_le": 4,
+   "g_D_gt": 2,
+   "ball_pairs_R4_R6_R8_R10": {
+    "4": [
+     149,
+     51
+    ],
+    "6": [
+     1229,
+     60
+    ],
+    "8": [
+     10061,
+     60
+    ],
+    "10": [
+     82141,
+     60
+    ]
+   }
+  },
+  {
+   "D": 3,
+   "first_radius_ball_increase": 3,
+   "difference_is_nonzero_at_R": true,
+   "g_D_le": 6,
+   "g_D_gt": 4,
+   "ball_pairs_R4_R6_R8_R10": {
+    "4": [
+     161,
+     149
+    ],
+    "6": [
+     1457,
+     1229
+    ],
+    "8": [
+     13121,
+     10061
+    ],
+    "10": [
+     117961,
+     82141
+    ]
+   }
+  },
+  {
+   "D": 4,
+   "first_radius_ball_increase": null,
+   "difference_is_nonzero_at_R": false,
+   "g_D_gt_observed": 20,
+   "ball_pairs_R4_R6_R8_R10": {
+    "4": [
+     161,
+     161
+    ],
+    "6": [
+     1457,
+     1457
+    ],
+    "8": [
+     13121,
+     13121
+    ],
+    "10": [
+     117961,
+     117961
+    ]
+   }
+  },
+  {
+   "D": 5,
+   "first_radius_ball_increase": null,
+   "difference_is_nonzero_at_R": false,
+   "g_D_gt_observed": 20,
+   "ball_pairs_R4_R6_R8_R10": {
+    "4": [
+     161,
+     161
+    ],
+    "6": [
+     1457,
+     1457
+    ],
+    "8": [
+     13121,
+     13121
+    ],
+    "10": [
+     117961,
+     117961
+    ]
+   }
+  },
+  {
+   "D": 6,
+   "first_radius_ball_increase": null,
+   "difference_is_nonzero_at_R": false,
+   "g_D_gt_observed": 20,
+   "ball_pairs_R4_R6_R8_R10": {
+    "4": [
+     161,
+     161
+    ],
+    "6": [
+     1457,
+     1457
+    ],
+    "8": [
+     13121,
+     13121
+    ],
+    "10": [
+     117961,
+     117961
+    ]
+   }
+  }
+ ]
+}

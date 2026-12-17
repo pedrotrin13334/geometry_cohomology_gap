@@ -1,0 +1,79 @@
+{
+ "source": "routeB13_audit",
+ "all_checks_ok": true,
+ "checks": {
+  "GAP_W2_group_order": true,
+  "GAP_W2_centralizer_order": true,
+  "GAP_centralizer_structure": true,
+  "XWVZ_index_108": true,
+  "B12_audit_ok": true,
+  "V_Z_parity_D100_ok": true,
+  "free_deficits_monotone": true,
+  "stabilization_depth_3_R_le_10": true,
+  "class_counts_monotone": true
+ },
+ "centralizer_gap": {
+  "GORDER": 362797056000000,
+  "CORDER": 3499200,
+  "DERC": 129600,
+  "ABINV": "[ 3, 9 ]",
+  "EXPC": 180,
+  "NILP": false,
+  "SOLV": false,
+  "DGEN": 2
+ },
+ "deficit_summary": [
+  {
+   "R": 4,
+   "free_ball": 161,
+   "deficits": {
+    "1": 110,
+    "2": 12,
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 0
+   },
+   "observed_stabilization_depth": 3
+  },
+  {
+   "R": 6,
+   "free_ball": 1457,
+   "deficits": {
+    "1": 1397,
+    "2": 228,
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 0
+   },
+   "observed_stabilization_depth": 3
+  },
+  {
+   "R": 8,
+   "free_ball": 13121,
+   "deficits": {
+    "1": 13061,
+    "2": 3060,
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 0
+   },
+   "observed_stabilization_depth": 3
+  },
+  {
+   "R": 10,
+   "free_ball": 118097,
+   "deficits": {
+    "1": 118037,
+    "2": 35956,
+    "3": 136,
+    "4": 136,
+    "5": 136,
+    "6": 136
+   },
+   "observed_stabilization_depth": 3
+  }
+ ]
+}

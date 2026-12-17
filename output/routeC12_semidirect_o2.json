@@ -1,0 +1,23 @@
+{
+ "generated": "2026-12-17T17:32:26Z",
+ "source": "routeC12_semidirect_o2",
+ "p": 3,
+ "m": 3,
+ "Q_order": 162,
+ "W_order": 81,
+ "derived_subgroup_order": 81,
+ "derived_equals_W": true,
+ "N_equals_Q_prime": true,
+ "C_Q_W_size": 3,
+ "Z_W_size": 3,
+ "o_W_exact": 2.0,
+ "max_inner_W_class": 9,
+ "max_Q_class_in_W": 18,
+ "W_class_count_under_W": 17,
+ "W_class_count_under_Q": 10,
+ "F_W_full": 1.7,
+ "inner_defect_formula_p_pow_m_minus_1": 9,
+ "certificate_ok": true,
+ "family_proof_note": "For odd p and m=p^e, W=C_p wr C_m; alpha(a)=a^-1, alpha(b)=b^-1 induces -1 on W/W'=C_p x C_m, hence Q'=W'[W,alpha]=W and o_W=2. Max inner class=p^{m-1}.",
+ "seconds": 0.011
+}

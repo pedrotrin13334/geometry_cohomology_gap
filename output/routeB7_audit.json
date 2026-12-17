@@ -1,0 +1,58 @@
+{
+ "source": "routeB7_audit",
+ "all_checks_ok": true,
+ "checks": {
+  "shell_mechanism_identities": true,
+  "a5_ball_saturated_R6": true,
+  "fiber_and_class_bounds": true,
+  "D4_injective_implies_M1_zero": true,
+  "D2_saturated_implies_M1_all": true
+ },
+ "target_shell_summary": {
+  "2": {
+   "R0": 4,
+   "R1": 6,
+   "old_f": 16,
+   "new_f": 39,
+   "Delta_f": 39,
+   "M1_new_lift_over_old_quotient_point": 39,
+   "M2_quotient_class_enlargement": 0,
+   "M3_new_quotient_class": 0,
+   "new_quotient_points": 9,
+   "new_quotient_points_old_class": 9,
+   "new_quotient_points_new_class": 0
+  },
+  "3": {
+   "R0": 6,
+   "R1": 8,
+   "old_f": 174,
+   "new_f": 739,
+   "Delta_f": 739,
+   "M1_new_lift_over_old_quotient_point": 129,
+   "M2_quotient_class_enlargement": 226,
+   "M3_new_quotient_class": 384,
+   "new_quotient_points": 8832,
+   "new_quotient_points_old_class": 5816,
+   "new_quotient_points_new_class": 3016
+  },
+  "4": {
+   "R0": 8,
+   "R1": 10,
+   "old_f": 1107,
+   "new_f": 5558,
+   "Delta_f": 5558,
+   "M1_new_lift_over_old_quotient_point": 0,
+   "M2_quotient_class_enlargement": 1208,
+   "M3_new_quotient_class": 4350,
+   "new_quotient_points": 104840,
+   "new_quotient_points_old_class": 52502,
+   "new_quotient_points_new_class": 52338
+  }
+ },
+ "a5_ball_sizes": {
+  "4": 51,
+  "6": 60,
+  "8": 60,
+  "10": 60
+ }
+}

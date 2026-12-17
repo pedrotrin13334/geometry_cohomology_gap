@@ -1,0 +1,89 @@
+{
+ "source": "routeB20_commutator",
+ "cycle_recurrence_rows": [
+  {
+   "D": 1,
+   "m": 5,
+   "cycles_actual": 3,
+   "cycles_recurrence": 3
+  },
+  {
+   "D": 2,
+   "m": 6,
+   "cycles_actual": 16,
+   "cycles_recurrence": 16
+  },
+  {
+   "D": 3,
+   "m": 7,
+   "cycles_actual": 110,
+   "cycles_recurrence": 110
+  },
+  {
+   "D": 4,
+   "m": 8,
+   "cycles_actual": 878,
+   "cycles_recurrence": 878
+  }
+ ],
+ "formula_rows": [
+  {
+   "D": 2,
+   "m": 6,
+   "c_lower": 3,
+   "Am": 360,
+   "Ca": 9,
+   "K_fixed_size_digits": 7,
+   "K_fixed_equals_known_C_ratio": true,
+   "commutator_image_size": 40,
+   "unit_fraction": "1/(Ca * Am^(c_lower-1))",
+   "predicted_C_if_surjective": 3499200,
+   "known_C": 3499200,
+   "surjectivity_matches": true,
+   "quotient_image_size": 3
+  },
+  {
+   "D": 3,
+   "m": 7,
+   "c_lower": 16,
+   "Am": 2520,
+   "Ca": 36,
+   "K_fixed_size_digits": 53,
+   "K_fixed_equals_known_C_ratio": true,
+   "commutator_image_size": 70,
+   "unit_fraction": "1/(Ca * Am^(c_lower-1))",
+   "predicted_C_if_surjective": 132214588660391176200902794165299510352281600000000000000000,
+   "known_C": 132214588660391176200902794165299510352281600000000000000000,
+   "surjectivity_matches": true,
+   "quotient_image_size": 3499200
+  }
+ ],
+ "cycle_values_D1_6": [
+  {
+   "D": 1,
+   "c": 3
+  },
+  {
+   "D": 2,
+   "c": 16
+  },
+  {
+   "D": 3,
+   "c": 110
+  },
+  {
+   "D": 4,
+   "c": 878
+  },
+  {
+   "D": 5,
+   "c": 7900
+  },
+  {
+   "D": 6,
+   "c": 78998
+  }
+ ],
+ "all_cycle_checks": true,
+ "all_surjectivity_checks": true
+}

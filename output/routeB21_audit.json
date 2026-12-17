@@ -1,0 +1,63 @@
+{
+ "source": "routeB21_audit",
+ "all_checks_ok": true,
+ "checks": {
+  "D4_surjectivity_all_generators_lift": true,
+  "corrected_commutator_products": true,
+  "corrected_D2_D3_match_GAP": true,
+  "D2_image_corrected_5184000": true,
+  "D4_predicted_C_digits_531": true,
+  "B20_cycle_values_preserved": true,
+  "K2_ball_counts": true
+ },
+ "D4_lift_summary": {
+  "gap_generator_count": 128,
+  "pass_count": 128,
+  "fail_count": 0,
+  "surjective_D4": true
+ },
+ "corrected_formula_summary": [
+  {
+   "D": 2,
+   "m": 6,
+   "N_lower": 5,
+   "c_lower": 3,
+   "K_fixed_size_digits": 7,
+   "commutator_image_size_digits": 7,
+   "predicted_C_digits": 7
+  },
+  {
+   "D": 3,
+   "m": 7,
+   "N_lower": 30,
+   "c_lower": 16,
+   "K_fixed_size_digits": 53,
+   "commutator_image_size_digits": 50,
+   "predicted_C_digits": 60
+  },
+  {
+   "D": 4,
+   "m": 8,
+   "N_lower": 210,
+   "c_lower": 110,
+   "K_fixed_size_digits": 472,
+   "commutator_image_size_digits": 433,
+   "predicted_C_digits": 531
+  }
+ ],
+ "K2_ball": {
+  "0": 1,
+  "1": 1,
+  "2": 1,
+  "3": 3,
+  "4": 3,
+  "5": 3,
+  "6": 3,
+  "7": 3,
+  "8": 3,
+  "9": 3,
+  "10": 5,
+  "11": 5,
+  "12": 7
+ }
+}

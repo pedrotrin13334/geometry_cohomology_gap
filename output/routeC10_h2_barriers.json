@@ -1,0 +1,150 @@
+{
+ "generated": "2026-12-17T17:24:38Z",
+ "source": "routeC10_h2_barriers",
+ "coordinate_product_dilution": [
+  {
+   "n": 1,
+   "alphabet_a": 4,
+   "log_max_product_order": 1.3862943611198906,
+   "a_pow_n": 4,
+   "ratio_log_order_over_an": 0.34657359027997264
+  },
+  {
+   "n": 2,
+   "alphabet_a": 4,
+   "log_max_product_order": 4.1588830833596715,
+   "a_pow_n": 16,
+   "ratio_log_order_over_an": 0.25993019270997947
+  },
+  {
+   "n": 3,
+   "alphabet_a": 4,
+   "log_max_product_order": 9.704060527839234,
+   "a_pow_n": 64,
+   "ratio_log_order_over_an": 0.15162594574748803
+  },
+  {
+   "n": 4,
+   "alphabet_a": 4,
+   "log_max_product_order": 20.79441541679836,
+   "a_pow_n": 256,
+   "ratio_log_order_over_an": 0.08122818522186859
+  },
+  {
+   "n": 5,
+   "alphabet_a": 4,
+   "log_max_product_order": 42.97512519471661,
+   "a_pow_n": 1024,
+   "ratio_log_order_over_an": 0.04196789569796544
+  },
+  {
+   "n": 6,
+   "alphabet_a": 4,
+   "log_max_product_order": 87.3365447505531,
+   "a_pow_n": 4096,
+   "ratio_log_order_over_an": 0.021322398620740503
+  },
+  {
+   "n": 7,
+   "alphabet_a": 4,
+   "log_max_product_order": 176.0593838622261,
+   "a_pow_n": 16384,
+   "ratio_log_order_over_an": 0.010745812003309698
+  },
+  {
+   "n": 8,
+   "alphabet_a": 4,
+   "log_max_product_order": 353.5050620855721,
+   "a_pow_n": 65536,
+   "ratio_log_order_over_an": 0.005394059174889711
+  },
+  {
+   "n": 9,
+   "alphabet_a": 4,
+   "log_max_product_order": 708.3964185322641,
+   "a_pow_n": 262144,
+   "ratio_log_order_over_an": 0.002702317880753571
+  },
+  {
+   "n": 10,
+   "alphabet_a": 4,
+   "log_max_product_order": 1418.1791314256482,
+   "a_pow_n": 1048576,
+   "ratio_log_order_over_an": 0.0013524810137039644
+  }
+ ],
+ "interleaved_level_dilution": [
+  {
+   "n": 2,
+   "factor_depth": 1,
+   "log_max_interleaved_order": 1.3862943611198906,
+   "a_pow_n": 4,
+   "ratio_log_order_over_an": 0.34657359027997264
+  },
+  {
+   "n": 4,
+   "factor_depth": 2,
+   "log_max_interleaved_order": 4.1588830833596715,
+   "a_pow_n": 16,
+   "ratio_log_order_over_an": 0.25993019270997947
+  },
+  {
+   "n": 6,
+   "factor_depth": 3,
+   "log_max_interleaved_order": 9.704060527839234,
+   "a_pow_n": 64,
+   "ratio_log_order_over_an": 0.15162594574748803
+  },
+  {
+   "n": 8,
+   "factor_depth": 4,
+   "log_max_interleaved_order": 20.79441541679836,
+   "a_pow_n": 256,
+   "ratio_log_order_over_an": 0.08122818522186859
+  },
+  {
+   "n": 10,
+   "factor_depth": 5,
+   "log_max_interleaved_order": 42.97512519471661,
+   "a_pow_n": 1024,
+   "ratio_log_order_over_an": 0.04196789569796544
+  },
+  {
+   "n": 12,
+   "factor_depth": 6,
+   "log_max_interleaved_order": 87.3365447505531,
+   "a_pow_n": 4096,
+   "ratio_log_order_over_an": 0.021322398620740503
+  },
+  {
+   "n": 14,
+   "factor_depth": 7,
+   "log_max_interleaved_order": 176.0593838622261,
+   "a_pow_n": 16384,
+   "ratio_log_order_over_an": 0.010745812003309698
+  },
+  {
+   "n": 16,
+   "factor_depth": 8,
+   "log_max_interleaved_order": 353.5050620855721,
+   "a_pow_n": 65536,
+   "ratio_log_order_over_an": 0.005394059174889711
+  },
+  {
+   "n": 18,
+   "factor_depth": 9,
+   "log_max_interleaved_order": 708.3964185322641,
+   "a_pow_n": 262144,
+   "ratio_log_order_over_an": 0.002702317880753571
+  },
+  {
+   "n": 20,
+   "factor_depth": 10,
+   "log_max_interleaved_order": 1418.1791314256482,
+   "a_pow_n": 1048576,
+   "ratio_log_order_over_an": 0.0013524810137039644
+  }
+ ],
+ "barrier_statement": "Independent coordinate or level-splitting direct products of finite-state factors dilute critical entropy: log order grows like max(a_i^n) or exp(C p_max n), strictly slower than a^n=(prod a_i)^n or a^n. Thus they cannot produce an exponential-growth positive-entropy H2 counterexample.",
+ "seconds": 0.0
+}

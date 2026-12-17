@@ -1,0 +1,243 @@
+{
+ "source": "routeB10_audit",
+ "all_checks_ok": true,
+ "checks": {
+  "section_induction_D2_30_all_free_trivial": true,
+  "section_special_points_stabilize_5_from_D3": true,
+  "section_token_schedules_stable_D4_D30": true,
+  "centralizer_W_checks_D1_6": true,
+  "centralizer_truncated_equality_W2_W3": true,
+  "shell_recurrence_checks": true,
+  "corrected_composite_sandwich": true,
+  "B9_min_claim_explicitly_false": true
+ },
+ "min_claim_witness": {
+  "model": "alternating",
+  "D": 3,
+  "quotient_level": 1,
+  "R": 10,
+  "N_first_step": 32,
+  "N_second_step": 1452,
+  "min_of_steps": 32,
+  "composite_N": 2053,
+  "product_upper": 46464
+ },
+ "corrected_sandwich_rows": [
+  {
+   "model": "alternating",
+   "D": 3,
+   "R": 4,
+   "N_Dplus1_Dminus2": 5,
+   "N_composite": 6,
+   "N_first": 2,
+   "product": 10,
+   "min_bound": 5,
+   "ok": true
+  },
+  {
+   "model": "alternating",
+   "D": 3,
+   "R": 6,
+   "N_Dplus1_Dminus2": 27,
+   "N_composite": 37,
+   "N_first": 5,
+   "product": 135,
+   "min_bound": 27,
+   "ok": true
+  },
+  {
+   "model": "alternating",
+   "D": 3,
+   "R": 8,
+   "N_Dplus1_Dminus2": 216,
+   "N_composite": 255,
+   "N_first": 11,
+   "product": 2376,
+   "min_bound": 216,
+   "ok": true
+  },
+  {
+   "model": "alternating",
+   "D": 3,
+   "R": 10,
+   "N_Dplus1_Dminus2": 1452,
+   "N_composite": 2053,
+   "N_first": 32,
+   "product": 46464,
+   "min_bound": 1452,
+   "ok": true
+  },
+  {
+   "model": "alternating",
+   "D": 4,
+   "R": 4,
+   "N_Dplus1_Dminus2": 2,
+   "N_composite": 2,
+   "N_first": 1,
+   "product": 2,
+   "min_bound": 2,
+   "ok": true
+  },
+  {
+   "model": "alternating",
+   "D": 4,
+   "R": 6,
+   "N_Dplus1_Dminus2": 5,
+   "N_composite": 5,
+   "N_first": 1,
+   "product": 5,
+   "min_bound": 5,
+   "ok": true
+  },
+  {
+   "model": "alternating",
+   "D": 4,
+   "R": 8,
+   "N_Dplus1_Dminus2": 11,
+   "N_composite": 11,
+   "N_first": 1,
+   "product": 11,
+   "min_bound": 11,
+   "ok": true
+  },
+  {
+   "model": "alternating",
+   "D": 4,
+   "R": 10,
+   "N_Dplus1_Dminus2": 32,
+   "N_composite": 32,
+   "N_first": 1,
+   "product": 32,
+   "min_bound": 32,
+   "ok": true
+  },
+  {
+   "model": "fixed5",
+   "D": 3,
+   "R": 4,
+   "N_Dplus1_Dminus2": 5,
+   "N_composite": 5,
+   "N_first": 1,
+   "product": 5,
+   "min_bound": 5,
+   "ok": true
+  },
+  {
+   "model": "fixed5",
+   "D": 3,
+   "R": 6,
+   "N_Dplus1_Dminus2": 27,
+   "N_composite": 27,
+   "N_first": 2,
+   "product": 54,
+   "min_bound": 27,
+   "ok": true
+  },
+  {
+   "model": "fixed5",
+   "D": 3,
+   "R": 8,
+   "N_Dplus1_Dminus2": 216,
+   "N_composite": 216,
+   "N_first": 2,
+   "product": 432,
+   "min_bound": 216,
+   "ok": true
+  },
+  {
+   "model": "fixed5",
+   "D": 3,
+   "R": 10,
+   "N_Dplus1_Dminus2": 1452,
+   "N_composite": 1484,
+   "N_first": 5,
+   "product": 7260,
+   "min_bound": 1452,
+   "ok": true
+  },
+  {
+   "model": "fixed5",
+   "D": 4,
+   "R": 4,
+   "N_Dplus1_Dminus2": 1,
+   "N_composite": 1,
+   "N_first": 1,
+   "product": 1,
+   "min_bound": 1,
+   "ok": true
+  },
+  {
+   "model": "fixed5",
+   "D": 4,
+   "R": 6,
+   "N_Dplus1_Dminus2": 2,
+   "N_composite": 2,
+   "N_first": 1,
+   "product": 2,
+   "min_bound": 2,
+   "ok": true
+  },
+  {
+   "model": "fixed5",
+   "D": 4,
+   "R": 8,
+   "N_Dplus1_Dminus2": 2,
+   "N_composite": 2,
+   "N_first": 1,
+   "product": 2,
+   "min_bound": 2,
+   "ok": true
+  },
+  {
+   "model": "fixed5",
+   "D": 4,
+   "R": 10,
+   "N_Dplus1_Dminus2": 5,
+   "N_composite": 5,
+   "N_first": 1,
+   "product": 5,
+   "min_bound": 5,
+   "ok": true
+  }
+ ],
+ "section_summary": {
+  "Dmax": 30,
+  "num_depths": 29,
+  "special_counts": {
+   "2": 3,
+   "3": 5,
+   "4": 5,
+   "5": 5,
+   "30": 5
+  }
+ },
+ "shell_recurrence": [
+  {
+   "D": 2,
+   "Delta_f_D": 39,
+   "Delta_f_Q": 0,
+   "E_lift": 0,
+   "M1": 39,
+   "M2": 0,
+   "S_D": 39
+  },
+  {
+   "D": 3,
+   "Delta_f_D": 739,
+   "Delta_f_Q": 100,
+   "E_lift": 284,
+   "M1": 129,
+   "M2": 226,
+   "S_D": 639
+  },
+  {
+   "D": 4,
+   "Delta_f_D": 5558,
+   "Delta_f_Q": 3644,
+   "E_lift": 706,
+   "M1": 0,
+   "M2": 1208,
+   "S_D": 1914
+  }
+ ]
+}

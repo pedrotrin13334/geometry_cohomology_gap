@@ -1,0 +1,51 @@
+{
+ "source": "routeD13_audit",
+ "xor_group_normalization": {
+  "3": {
+   "T_order": 8,
+   "T_first_bit_zero_order": 4,
+   "A_B_C_S_normalize_T": {
+    "A": true,
+    "B": true,
+    "C": true,
+    "S": true
+   },
+   "d_in_T": true,
+   "N_order": 4,
+   "N_subset_T": true,
+   "N_equals_T0": true,
+   "G_order": 64
+  },
+  "4": {
+   "T_order": 16,
+   "T_first_bit_zero_order": 8,
+   "A_B_C_S_normalize_T": {
+    "A": true,
+    "B": true,
+    "C": true,
+    "S": true
+   },
+   "d_in_T": true,
+   "N_order": 8,
+   "N_subset_T": true,
+   "N_equals_T0": true,
+   "G_order": 128
+  },
+  "5": {
+   "T_order": 32,
+   "T_first_bit_zero_order": 16,
+   "A_B_C_S_normalize_T": {
+    "A": true,
+    "B": true,
+    "C": true,
+    "S": true
+   },
+   "d_in_T": true,
+   "N_order": 16,
+   "N_subset_T": true,
+   "N_equals_T0": true,
+   "G_order": 512
+  }
+ },
+ "structure_note": "T is the elementary abelian group of bitwise XOR translations (spherically homogeneous diagonal swaps) at finite level; A,C,S normalize T, d=[A,S] lies in T, N is the first-bit-zero subgroup T^0 and is abelian."
+}

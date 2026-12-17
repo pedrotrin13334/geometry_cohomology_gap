@@ -1,0 +1,118 @@
+{
+ "source": "routeB33_shell",
+ "lamplighter_diagonal_extended": {
+  "5": {
+   "n": 5,
+   "order": 256,
+   "diameter": 8,
+   "R_diag": 10,
+   "R_diag_next": 12,
+   "f_R0": 28,
+   "f_R1": 28,
+   "shell_increment": 0,
+   "shell_ratio": 1.0,
+   "saturated": true
+  },
+  "6": {
+   "n": 6,
+   "order": 512,
+   "diameter": 8,
+   "R_diag": 12,
+   "R_diag_next": 14,
+   "f_R0": 32,
+   "f_R1": 32,
+   "shell_increment": 0,
+   "shell_ratio": 1.0,
+   "saturated": true
+  },
+  "7": {
+   "n": 7,
+   "order": 1024,
+   "diameter": 10,
+   "R_diag": 14,
+   "R_diag_next": 16,
+   "f_R0": 40,
+   "f_R1": 40,
+   "shell_increment": 0,
+   "shell_ratio": 1.0,
+   "saturated": true
+  },
+  "8": {
+   "n": 8,
+   "order": 2048,
+   "diameter": 12,
+   "R_diag": 16,
+   "R_diag_next": 18,
+   "f_R0": 56,
+   "f_R1": 56,
+   "shell_increment": 0,
+   "shell_ratio": 1.0,
+   "saturated": true
+  },
+  "9": {
+   "n": 9,
+   "order": 8192,
+   "diameter": 16,
+   "R_diag": 18,
+   "R_diag_next": 20,
+   "f_R0": 128,
+   "f_R1": 128,
+   "shell_increment": 0,
+   "shell_ratio": 1.0,
+   "saturated": true
+  },
+  "10": {
+   "n": 10,
+   "order": 16384,
+   "diameter": 16,
+   "R_diag": 20,
+   "R_diag_next": 22,
+   "f_R0": 160,
+   "f_R1": 160,
+   "shell_increment": 0,
+   "shell_ratio": 1.0,
+   "saturated": true
+  }
+ },
+ "all_lamplighter_diagonals_saturated_ratio_one": true,
+ "b32_class_increment_bound": "f_{W_j}(R)-f_{W_{j-1}}(R) >= min(2L_j/5, floor(R/(2L_j+2))); Theta(sqrt R) total, o(R)",
+ "status": "No finite-state exponential shell counterexample: lamplighter Q_5..Q_10 diagonal radii are saturated with shell ratio 1; nilpotent/solvable finite towers have polynomial word growth; the odometer is polynomial. B-G1 remains open.",
+ "b32_small_R_table": [
+  {
+   "R": 12,
+   "active_levels": 1,
+   "sharpened_new_classes_lower_bound": 1,
+   "f_WD_lower_bound_at_D_ge_61": 2
+  },
+  {
+   "R": 20,
+   "active_levels": 1,
+   "sharpened_new_classes_lower_bound": 1,
+   "f_WD_lower_bound_at_D_ge_61": 2
+  },
+  {
+   "R": 50,
+   "active_levels": 1,
+   "sharpened_new_classes_lower_bound": 2,
+   "f_WD_lower_bound_at_D_ge_61": 3
+  },
+  {
+   "R": 72,
+   "active_levels": 2,
+   "sharpened_new_classes_lower_bound": 3,
+   "f_WD_lower_bound_at_D_ge_61": 4
+  },
+  {
+   "R": 100,
+   "active_levels": 2,
+   "sharpened_new_classes_lower_bound": 3,
+   "f_WD_lower_bound_at_D_ge_61": 4
+  },
+  {
+   "R": 200,
+   "active_levels": 2,
+   "sharpened_new_classes_lower_bound": 4,
+   "f_WD_lower_bound_at_D_ge_61": 5
+  }
+ ]
+}

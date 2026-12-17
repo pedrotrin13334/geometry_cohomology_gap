@@ -1,0 +1,15 @@
+{
+ "source": "routeB30_audit",
+ "all_checks_ok": true,
+ "checks": {
+  "B29_audit_ok": true,
+  "D_delta_lower_consistent_B13": true,
+  "D_delta_lower_formula": true,
+  "explicit_witnesses_valid": true,
+  "j3_split_alpha_count": true,
+  "j4_split_trivial": true,
+  "j5_split_beats_M": true,
+  "h5_upper_improved_from_81_to_72": true,
+  "arithmetic_ordY_and_M": true
+ }
+}

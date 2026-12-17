@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "script": "scripts/g2g_q11_twokernel_extras.py",
+  "date": "2026-12-17",
+  "scope": "q11 delayed 2-kernel, multiple extra states, exact class implications",
+  "no_shared_docs_modified": true,
+  "elapsed_seconds": 9.52
+ },
+ "two_extra_root_probes": [
+  {
+   "p1_d": 7,
+   "p2_d": 7,
+   "minlen1": 8,
+   "minlen2": 8,
+   "n_words_len4": 3201,
+   "n_ref_relations": 2251,
+   "constraint_rank": 67,
+   "dim_solution_E": 21,
+   "all_roots_identity": true,
+   "all_tested_relators_zero_on_E": true,
+   "nonzero_on_E_names": [],
+   "probe_index": 0,
+   "group_pair": "zero-zero"
+  },
+  {
+   "p1_d": 2,
+   "p2_d": 7,
+   "minlen1": 8,
+   "minlen2": 8,
+   "n_words_len4": 3201,
+   "n_ref_relations": 1762,
+   "constraint_rank": 67,
+   "dim_solution_E": 21,
+   "all_roots_identity": true,
+   "all_tested_relators_zero_on_E": true,
+   "nonzero_on_E_names": [],
+   "probe_index": 1,
+   "group_pair": "zero-zero"
+  },
+  {
+   "p1_d": 4,
+   "p2_d": 7,
+   "minlen1": 8,
+   "minlen2": 8,
+   "n_words_len4": 3201,
+   "n_ref_relations": 1943,
+   "constraint_rank": 67,
+   "dim_solution_E": 21,
+   "all_roots_identity": true,
+   "all_tested_relators_zero_on_E": true,
+   "nonzero_on_E_names": [],
+   "probe_index": 2,
+   "group_pair": "zero-zero"
+  },
+  {
+   "p1_d": 3,
+   "p2_d": 9,
+   "minlen1": 8,
+   "minlen2": 8,
+   "n_words_len4": 3201,
+   "n_ref_relations": 2190,
+   "constraint_rank": 67,
+   "dim_solution_E": 21,
+   "all_roots_identity": true,
+   "all_tested_relators_zero_on_E": true,
+   "nonzero_on_E_names": [],
+   "probe_index": 3,
+   "group_pair": "zero-zero"
+  },
+  {
+   "p1_d": 7,
+   "p2_d": 6,
+   "minlen1": 8,
+   "minlen2": 8,
+   "n_words_len4": 3201,
+   "n_ref_relations": 2000,
+   "constraint_rank": 67,
+   "dim_solution_E": 21,
+   "all_roots_identity": true,
+   "all_tested_relators_zero_on_E": true,
+   "nonzero_on_E_names": [],
+   "probe_index": 4,
+   "group_pair": "zero-fail"
+  }
+ ],
+ "exact_class_implications": {
+  "remaining_candidates": 386,
+  "remaining_minlen_distribution": {
+   "8": 94,
+   "9": 96,
+   "10": 88,
+   "11": 56,
+   "12": 36,
+   "13": 14,
+   "14": 2
+  },
+  "zero_roots": 72,
+  "module_failure_roots": 38,
+  "tight_E16_consequences": [
+   "Lemma G2d-2: E_cl=16 is forced; all root relators length<=8 trivialize in G_2; ker(rho) cap B_8 = {1}.",
+   "Lemma G2e-3: state roots inject into U (16 P11 classes); admissible extra roots 615, 229 minlen<=7 word-redundant, 386 remaining minlen>=8.",
+   "Lemma G2f-2/scan: for 72 roots all standard and S long relators have kappa=0 on triple E; hence the q-primary kernel of that triple is trivial and only elementary abelian 2-kernel directions can remain.",
+   "Tight fiber conjugacy (Lemma 27): any x,y in B_8 with P11-conjugate roots are G2-conjugate. In particular each effective extra state S is G2-conjugate to a standard word lift w of its root p in B_8, hence has the same order and level-2 cycle type; minlen(p)<=7 forces S=w exactly, while minlen(p)>=8 allows only conjugacy, not equality."
+  ],
+  "g2f_72_summary": {
+   "count": 72,
+   "all_tested_relators_zero_on_E": 72,
+   "some_standard_relator_nonzero_on_E": 0,
+   "standard_relator_not_in_H11_rowspace_count": 0,
+   "standard_module_larger_than_H11_count": 0,
+   "S_targets_add_directions_count": 0,
+   "S_target_outside_standard_module_count": 0,
+   "zero_on_E_names_counter": {
+    "H11": 72,
+    "min_word_rel": 72,
+    "S11": 72,
+    "offset_sq": 72,
+    "comm1": 72,
+    "comm2": 72,
+    "comm3": 72,
+    "comm4": 72,
+    "comm5": 72,
+    "comm6": 72,
+    "comm7": 72,
+    "comm8": 72,
+    "comm9": 72,
+    "comm10": 72,
+    "modprod": 72
+   }
+  },
+  "g2f_38_summary": {
+   "count": 38,
+   "all_tested_relators_zero_on_E": 0,
+   "some_standard_relator_nonzero_on_E": 38,
+   "standard_relator_not_in_H11_rowspace_count": 0,
+   "standard_module_larger_than_H11_count": 0,
+   "S_targets_add_directions_count": 8,
+   "S_target_outside_standard_module_count": 8,
+   "zero_on_E_names_counter": {
+    "comm1": 38,
+    "comm2": 38,
+    "comm3": 38,
+    "comm4": 38,
+    "comm5": 38,
+    "comm6": 38,
+    "comm7": 38,
+    "comm8": 38,
+    "comm9": 38,
+    "offset_sq": 24
+   }
+  }
+ },
+ "two_kernel_visibility_reduction": {
+  "ker_kappa_structure": "elementary abelian 2-group (G2b-3(c))",
+  "visible_case_proof": "If H^11 is nontrivial 2-kernel and visible in an abelian quotient chi, then chi(H)^11=chi(H^11) has order 2 and chi(H) maps onto the rotation P11^ab of order 11, so ord(chi(H))=22>=17; the 17 powers H^e (-8<=e<=8) clear E_cl(B>=17 by G2b-2. The same holds for S^11 for any rotation-root extra state S.",
+  "derived_invisible_case": "Remains the only residual 2-kernel case; needs a class-budget argument for nontrivial elements of ker(kappa) <= V_11^A outside B_8 (length>=9).",
+  "multiple_extra_state_scope": "Individual triples {H,M,S_i} satisfy the G2f constraints, but relators involving two extra states are new. Five exact two-extra-root probes are recorded above."
+ }
+}

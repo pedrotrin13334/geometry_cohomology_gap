@@ -1,0 +1,616 @@
+{
+ "GS3_D_C_rigid_section": {
+  "claim": "h=(g0,1,1) is an exact rigid element in rist_G(0) (formal verification); finite-level order is 3 at levels 3-4 and 9 at levels 5-8.",
+  "formal_sections": {
+   "h_root_perm": [
+    0,
+    1,
+    2
+   ],
+   "h_word": "tATATATAtAtA",
+   "section0_word": "aaTAAt",
+   "section_words": [
+    "aaTAAt",
+    "1",
+    "1"
+   ],
+   "sections_1_2_trivial": true
+  },
+  "g0_order_by_level": {
+   "3": 3,
+   "4": 9,
+   "5": 9,
+   "6": 9,
+   "7": 9,
+   "8": 9
+  },
+  "h_finite_levels": {
+   "3": {
+    "fixes_other_branches_pointwise": true,
+    "nontrivial": true,
+    "nontrivial_sections": [
+     0
+    ],
+    "order": 3,
+    "root_sig": [
+     0,
+     1,
+     2
+    ]
+   },
+   "4": {
+    "fixes_other_branches_pointwise": true,
+    "nontrivial": true,
+    "nontrivial_sections": [
+     0
+    ],
+    "order": 3,
+    "root_sig": [
+     0,
+     1,
+     2
+    ]
+   },
+   "5": {
+    "fixes_other_branches_pointwise": true,
+    "nontrivial": true,
+    "nontrivial_sections": [
+     0
+    ],
+    "order": 9,
+    "root_sig": [
+     0,
+     1,
+     2
+    ]
+   },
+   "6": {
+    "fixes_other_branches_pointwise": true,
+    "nontrivial": true,
+    "nontrivial_sections": [
+     0
+    ],
+    "order": 9,
+    "root_sig": [
+     0,
+     1,
+     2
+    ]
+   },
+   "7": {
+    "fixes_other_branches_pointwise": true,
+    "nontrivial": true,
+    "nontrivial_sections": [
+     0
+    ],
+    "order": 9,
+    "root_sig": [
+     0,
+     1,
+     2
+    ]
+   },
+   "8": {
+    "fixes_other_branches_pointwise": true,
+    "nontrivial": true,
+    "nontrivial_sections": [
+     0
+    ],
+    "order": 9,
+    "root_sig": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  "labels": "PROVED (formal sections), COMPUTATIONAL finite levels"
+ },
+ "a2t_a15_D_intrans_gap": {
+  "gap_available": true,
+  "labels": "COMPUTATIONAL (GAP levels 4-7)",
+  "note": "Each level-4..7 branch-0 rigid stabilizer has order 2 and its nontrivial element projects trivially to level n-1; the finite-level rigid stabilizers are transient kernels, not compatible non-Archimedean elements.",
+  "returncode": 0,
+  "rows": [
+   {
+    "generator_order": 2,
+    "level": 4,
+    "nontrivial_projection_to_level_n_minus_1": false,
+    "rist_branch0_order": 2
+   },
+   {
+    "generator_order": 2,
+    "level": 5,
+    "nontrivial_projection_to_level_n_minus_1": false,
+    "rist_branch0_order": 2
+   },
+   {
+    "generator_order": 2,
+    "level": 6,
+    "nontrivial_projection_to_level_n_minus_1": false,
+    "rist_branch0_order": 2
+   },
+   {
+    "generator_order": 2,
+    "level": 7,
+    "nontrivial_projection_to_level_n_minus_1": false,
+    "rist_branch0_order": 2
+   }
+  ]
+ },
+ "candidates_D_A_prime": {
+  "a3_6ca04abc9f": {
+   "basilica_pair": "p=AB=(q,1), q=CB=(p,1)sigma",
+   "finite_levels": {
+    "2": {
+     "order": 8
+    },
+    "3": {
+     "derived_layer_orders": [
+      128,
+      16,
+      2,
+      1
+     ],
+     "order": 128
+    },
+    "4": {
+     "order": 8192
+    }
+   },
+   "labels": "PROVED (infinite order via p^{2^{k+1}}=((p^{2^k},p^{2^k}),1)), COMPUTATIONAL finite-level checks",
+   "recursions": "A=(C,A), B=(B,A), C=(A,A)sigma",
+   "rigid_checks": {
+    "p2_recursion_checks": {
+     "2": {
+      "inner_sec0_root_id": true,
+      "inner_sections_equal_p_level_n_minus_2": true,
+      "matches_p2_eq_(((p,p),1))": true,
+      "root_id": true,
+      "section1_id": true
+     },
+     "3": {
+      "inner_sec0_root_id": true,
+      "inner_sections_equal_p_level_n_minus_2": true,
+      "matches_p2_eq_(((p,p),1))": true,
+      "root_id": true,
+      "section1_id": true
+     },
+     "4": {
+      "inner_sec0_root_id": true,
+      "inner_sections_equal_p_level_n_minus_2": true,
+      "matches_p2_eq_(((p,p),1))": true,
+      "root_id": true,
+      "section1_id": true
+     },
+     "5": {
+      "inner_sec0_root_id": true,
+      "inner_sections_equal_p_level_n_minus_2": true,
+      "matches_p2_eq_(((p,p),1))": true,
+      "root_id": true,
+      "section1_id": true
+     },
+     "6": {
+      "inner_sec0_root_id": true,
+      "inner_sections_equal_p_level_n_minus_2": true,
+      "matches_p2_eq_(((p,p),1))": true,
+      "root_id": true,
+      "section1_id": true
+     },
+     "8": {
+      "inner_sec0_root_id": true,
+      "inner_sections_equal_p_level_n_minus_2": true,
+      "matches_p2_eq_(((p,p),1))": true,
+      "root_id": true,
+      "section1_id": true
+     }
+    },
+    "p_power_nontrivial_level_2k_plus_2": {
+     "2": {
+      "exponent": 1,
+      "k": 0,
+      "nontrivial": true,
+      "order_at_level": 2
+     },
+     "4": {
+      "exponent": 2,
+      "k": 1,
+      "nontrivial": true,
+      "order_at_level": 2
+     },
+     "6": {
+      "exponent": 4,
+      "k": 2,
+      "nontrivial": true,
+      "order_at_level": 2
+     },
+     "8": {
+      "exponent": 8,
+      "k": 3,
+      "nontrivial": true,
+      "order_at_level": 2
+     }
+    },
+    "p_support_checks": {
+     "2": {
+      "p_nontrivial": true,
+      "p_root_sig": [
+       0,
+       1
+      ],
+      "p_section1_identity": true
+     },
+     "3": {
+      "p_nontrivial": true,
+      "p_root_sig": [
+       0,
+       1
+      ],
+      "p_section1_identity": true
+     },
+     "4": {
+      "p_nontrivial": true,
+      "p_root_sig": [
+       0,
+       1
+      ],
+      "p_section1_identity": true
+     },
+     "5": {
+      "p_nontrivial": true,
+      "p_root_sig": [
+       0,
+       1
+      ],
+      "p_section1_identity": true
+     },
+     "6": {
+      "p_nontrivial": true,
+      "p_root_sig": [
+       0,
+       1
+      ],
+      "p_section1_identity": true
+     },
+     "8": {
+      "p_nontrivial": true,
+      "p_root_sig": [
+       0,
+       1
+      ],
+      "p_section1_identity": true
+     }
+    }
+   },
+   "verdict": "p=AB is an infinite-order element of rist(0); infinite rigid stabilizer; contains Basilica H=<p,q>; not a finite-rigid D-A' counterexample."
+  },
+  "a3_8217003050": {
+   "checks": {
+    "identities": {
+     "2": {
+      "T2": true,
+      "T_pure_root_swap": true,
+      "a2_secs_(y,yinv)": true,
+      "a_eq_Tu": true,
+      "a_root_sigma_secs_(w,T)": true,
+      "u2": true,
+      "u_eq_(w,T)": true,
+      "w2": true,
+      "w_eq_(u,T)": true,
+      "y2_secs_(a,ainv)": true,
+      "y_eq_CAinv": true,
+      "y_eq_Tw": true,
+      "y_root_sigma_secs_(u,T)": true
+     },
+     "3": {
+      "T2": true,
+      "T_pure_root_swap": true,
+      "a2_secs_(y,yinv)": true,
+      "a_eq_Tu": true,
+      "a_root_sigma_secs_(w,T)": true,
+      "u2": true,
+      "u_eq_(w,T)": true,
+      "w2": true,
+      "w_eq_(u,T)": true,
+      "y2_secs_(a,ainv)": true,
+      "y_eq_CAinv": true,
+      "y_eq_Tw": true,
+      "y_root_sigma_secs_(u,T)": true
+     },
+     "4": {
+      "T2": true,
+      "T_pure_root_swap": true,
+      "a2_secs_(y,yinv)": true,
+      "a_eq_Tu": true,
+      "a_root_sigma_secs_(w,T)": true,
+      "u2": true,
+      "u_eq_(w,T)": true,
+      "w2": true,
+      "w_eq_(u,T)": true,
+      "y2_secs_(a,ainv)": true,
+      "y_eq_CAinv": true,
+      "y_eq_Tw": true,
+      "y_root_sigma_secs_(u,T)": true
+     },
+     "5": {
+      "T2": true,
+      "T_pure_root_swap": true,
+      "a2_secs_(y,yinv)": true,
+      "a_eq_Tu": true,
+      "a_root_sigma_secs_(w,T)": true,
+      "u2": true,
+      "u_eq_(w,T)": true,
+      "w2": true,
+      "w_eq_(u,T)": true,
+      "y2_secs_(a,ainv)": true,
+      "y_eq_CAinv": true,
+      "y_eq_Tw": true,
+      "y_root_sigma_secs_(u,T)": true
+     },
+     "6": {
+      "T2": true,
+      "T_pure_root_swap": true,
+      "a2_secs_(y,yinv)": true,
+      "a_eq_Tu": true,
+      "a_root_sigma_secs_(w,T)": true,
+      "u2": true,
+      "u_eq_(w,T)": true,
+      "w2": true,
+      "w_eq_(u,T)": true,
+      "y2_secs_(a,ainv)": true,
+      "y_eq_CAinv": true,
+      "y_eq_Tw": true,
+      "y_root_sigma_secs_(u,T)": true
+     }
+    },
+    "x_support": {
+     "2": {
+      "fixes_branch1_pointwise": true,
+      "nontrivial": true,
+      "root_sig": [
+       0,
+       1
+      ],
+      "style_order": 2
+     },
+     "3": {
+      "fixes_branch1_pointwise": true,
+      "nontrivial": true,
+      "root_sig": [
+       0,
+       1
+      ],
+      "style_order": 4
+     },
+     "4": {
+      "fixes_branch1_pointwise": true,
+      "nontrivial": true,
+      "root_sig": [
+       0,
+       1
+      ],
+      "style_order": 8
+     },
+     "5": {
+      "fixes_branch1_pointwise": true,
+      "nontrivial": true,
+      "root_sig": [
+       0,
+       1
+      ],
+      "style_order": 16
+     },
+     "6": {
+      "fixes_branch1_pointwise": true,
+      "nontrivial": true,
+      "root_sig": [
+       0,
+       1
+      ],
+      "style_order": 32
+     }
+    },
+    "y_power_nontriv": {
+     "1": {
+      "exponent": 1,
+      "k": 0,
+      "nontrivial": true,
+      "order": 2
+     },
+     "2": {
+      "exponent": 2,
+      "k": 1,
+      "nontrivial": true,
+      "order": 2
+     },
+     "3": {
+      "exponent": 4,
+      "k": 2,
+      "nontrivial": true,
+      "order": 2
+     },
+     "4": {
+      "exponent": 8,
+      "k": 3,
+      "nontrivial": true,
+      "order": 2
+     },
+     "5": {
+      "exponent": 16,
+      "k": 4,
+      "nontrivial": true,
+      "order": 2
+     }
+    }
+   },
+   "finite_levels": {
+    "2": {
+     "order": 8
+    },
+    "3": {
+     "derived_layer_orders": [
+      128,
+      16,
+      2,
+      1
+     ],
+     "order": 128
+    },
+    "4": {
+     "order": 8192
+    }
+   },
+   "labels": "PROVED (all-level recurrence), COMPUTATIONAL levels 2-6",
+   "recursions": "A=(C,B)sigma, B=(B,A)sigma, C=(B,A)",
+   "structural_relations": "T=BC^-1 pure root swap; u=AB^-1, w=BA^-1 with u=(w,T), w=(u,T), u^2=w^2=T^2=1; y=CA^-1=T w=(u,T)sigma; a=T u=(w,T)sigma; y^2=(a,a^-1), a^2=(y,y^-1); x=(C,B)(A,B)^-1=(y,1) in rist(0).",
+   "verdict": "y has infinite order (y^{2^k} nontrivial at level k+1 by the mutual recurrence with a); x=(y,1) is an infinite-order element of rist(0). Infinite rigid stabilizer; not a finite-rigid D-A' counterexample."
+  },
+  "a4b_60262579db": {
+   "basilica_pair": "same A,B,C states; p=AB=(q,1), q=CB=(p,1)sigma",
+   "decoded_states": "A=(C,A), B=(B,A), C=(A,A)sigma, X3=(A,A) (root id)",
+   "finite_level3_note": "level3 subgroup equals a3_6ca (order 128); level4 order 16384 (doubles at level4)",
+   "finite_levels": {
+    "2": {
+     "order": 8
+    },
+    "3": {
+     "derived_layer_orders": [
+      128,
+      16,
+      2,
+      1
+     ],
+     "order": 128
+    },
+    "4": {
+     "order": 16384
+    }
+   },
+   "labels": "PROVED (inherited rigid element), COMPUTATIONAL",
+   "rigid_checks": {
+    "p2_recursion_checks": {
+     "2": {
+      "inner_sec0_root_id": true,
+      "inner_sections_equal_p_level_n_minus_2": true,
+      "matches_p2_eq_(((p,p),1))": true,
+      "root_id": true,
+      "section1_id": true
+     },
+     "3": {
+      "inner_sec0_root_id": true,
+      "inner_sections_equal_p_level_n_minus_2": true,
+      "matches_p2_eq_(((p,p),1))": true,
+      "root_id": true,
+      "section1_id": true
+     },
+     "4": {
+      "inner_sec0_root_id": true,
+      "inner_sections_equal_p_level_n_minus_2": true,
+      "matches_p2_eq_(((p,p),1))": true,
+      "root_id": true,
+      "section1_id": true
+     },
+     "5": {
+      "inner_sec0_root_id": true,
+      "inner_sections_equal_p_level_n_minus_2": true,
+      "matches_p2_eq_(((p,p),1))": true,
+      "root_id": true,
+      "section1_id": true
+     },
+     "6": {
+      "inner_sec0_root_id": true,
+      "inner_sections_equal_p_level_n_minus_2": true,
+      "matches_p2_eq_(((p,p),1))": true,
+      "root_id": true,
+      "section1_id": true
+     },
+     "8": {
+      "inner_sec0_root_id": true,
+      "inner_sections_equal_p_level_n_minus_2": true,
+      "matches_p2_eq_(((p,p),1))": true,
+      "root_id": true,
+      "section1_id": true
+     }
+    },
+    "p_power_nontrivial_level_2k_plus_2": {
+     "2": {
+      "exponent": 1,
+      "k": 0,
+      "nontrivial": true,
+      "order_at_level": 2
+     },
+     "4": {
+      "exponent": 2,
+      "k": 1,
+      "nontrivial": true,
+      "order_at_level": 2
+     },
+     "6": {
+      "exponent": 4,
+      "k": 2,
+      "nontrivial": true,
+      "order_at_level": 2
+     },
+     "8": {
+      "exponent": 8,
+      "k": 3,
+      "nontrivial": true,
+      "order_at_level": 2
+     }
+    },
+    "p_support_checks": {
+     "2": {
+      "p_nontrivial": true,
+      "p_root_sig": [
+       0,
+       1
+      ],
+      "p_section1_identity": true
+     },
+     "3": {
+      "p_nontrivial": true,
+      "p_root_sig": [
+       0,
+       1
+      ],
+      "p_section1_identity": true
+     },
+     "4": {
+      "p_nontrivial": true,
+      "p_root_sig": [
+       0,
+       1
+      ],
+      "p_section1_identity": true
+     },
+     "5": {
+      "p_nontrivial": true,
+      "p_root_sig": [
+       0,
+       1
+      ],
+      "p_section1_identity": true
+     },
+     "6": {
+      "p_nontrivial": true,
+      "p_root_sig": [
+       0,
+       1
+      ],
+      "p_section1_identity": true
+     },
+     "8": {
+      "p_nontrivial": true,
+      "p_root_sig": [
+       0,
+       1
+      ],
+      "p_section1_identity": true
+     }
+    }
+   },
+   "verdict": "contains the a3_6ca subgroup and its infinite-order p=AB in rist(0); infinite rigid stabilizer; not a finite-rigid D-A' counterexample."
+  }
+ },
+ "source": "routeD14_audit"
+}

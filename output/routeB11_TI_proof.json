@@ -1,0 +1,75 @@
+{
+ "source": "routeB11_TI_proof",
+ "Dmax": 100,
+ "parity_rule": "m even -> append 1 to all five families; m odd -> append (1,m-1,0,m-1,0)",
+ "all_constructed_points_match_actual_suffix_preimages": true,
+ "all_sections_free_trivial": true,
+ "all_token_schedules_stable_vs_D4": true,
+ "selected_rows": [
+  {
+   "D": 3,
+   "local_degree_appended": null,
+   "actual_special_count": 5,
+   "constructed_matches_actual": true,
+   "sections_free_trivial": true,
+   "schedule_stable_vs_D4": true
+  },
+  {
+   "D": 4,
+   "local_degree_appended": 7,
+   "actual_special_count": 5,
+   "constructed_matches_actual": true,
+   "sections_free_trivial": true,
+   "schedule_stable_vs_D4": true
+  },
+  {
+   "D": 5,
+   "local_degree_appended": 8,
+   "actual_special_count": 5,
+   "constructed_matches_actual": true,
+   "sections_free_trivial": true,
+   "schedule_stable_vs_D4": true
+  },
+  {
+   "D": 6,
+   "local_degree_appended": 9,
+   "actual_special_count": 5,
+   "constructed_matches_actual": true,
+   "sections_free_trivial": true,
+   "schedule_stable_vs_D4": true
+  },
+  {
+   "D": 10,
+   "local_degree_appended": 13,
+   "actual_special_count": 5,
+   "constructed_matches_actual": true,
+   "sections_free_trivial": true,
+   "schedule_stable_vs_D4": true
+  },
+  {
+   "D": 20,
+   "local_degree_appended": 23,
+   "actual_special_count": 5,
+   "constructed_matches_actual": true,
+   "sections_free_trivial": true,
+   "schedule_stable_vs_D4": true
+  },
+  {
+   "D": 50,
+   "local_degree_appended": 53,
+   "actual_special_count": 5,
+   "constructed_matches_actual": true,
+   "sections_free_trivial": true,
+   "schedule_stable_vs_D4": true
+  },
+  {
+   "D": 100,
+   "local_degree_appended": 103,
+   "actual_special_count": 5,
+   "constructed_matches_actual": true,
+   "sections_free_trivial": true,
+   "schedule_stable_vs_D4": true
+  }
+ ],
+ "wall_s": 0.027
+}

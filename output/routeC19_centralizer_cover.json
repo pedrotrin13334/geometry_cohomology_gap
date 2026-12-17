@@ -1,0 +1,220 @@
+{
+ "generated": "2026-12-17T18:16:48Z",
+ "source": "routeC19_centralizer_cover",
+ "groups": [
+  {
+   "label": "basilica_L4",
+   "group_order": 4096,
+   "N_order": 256,
+   "N2_order": 16,
+   "o_N": 16.0,
+   "diameter": 16,
+   "num_abelian_subgroups": 3461,
+   "max_abelian_order": 64,
+   "rows": [
+    {
+     "R": 12,
+     "L_size": 209,
+     "N_order": 256,
+     "N2_order": 16,
+     "o_N": 16.0,
+     "global_d_over_N2": 13.0625,
+     "best_abelian_A_d_lower": 9.75,
+     "best_abelian_A_detail_size_inter_index": [
+      64,
+      39,
+      4
+     ],
+     "best_abelian_A_c_lower": 0.609375,
+     "best_CN_A_d_lower": 9.75,
+     "best_CN_A_detail": [
+      64,
+      64,
+      39,
+      4
+     ],
+     "best_CN_A_c_lower": 0.609375
+    },
+    {
+     "R": 16,
+     "L_size": 256,
+     "N_order": 256,
+     "N2_order": 16,
+     "o_N": 16.0,
+     "global_d_over_N2": 16.0,
+     "best_abelian_A_d_lower": 16.0,
+     "best_abelian_A_detail_size_inter_index": [
+      64,
+      64,
+      4
+     ],
+     "best_abelian_A_c_lower": 1.0,
+     "best_CN_A_d_lower": 16.0,
+     "best_CN_A_detail": [
+      64,
+      64,
+      64,
+      4
+     ],
+     "best_CN_A_c_lower": 1.0
+    }
+   ],
+   "seconds": 1.91
+  },
+  {
+   "label": "grig012_L4",
+   "group_order": 4096,
+   "N_order": 512,
+   "N2_order": 32,
+   "o_N": 8.0,
+   "diameter": 24,
+   "num_abelian_subgroups": 3444,
+   "max_abelian_order": 128,
+   "rows": [
+    {
+     "R": 12,
+     "L_size": 153,
+     "N_order": 512,
+     "N2_order": 32,
+     "o_N": 8.0,
+     "global_d_over_N2": 4.78125,
+     "best_abelian_A_d_lower": 8.75,
+     "best_abelian_A_detail_size_inter_index": [
+      128,
+      35,
+      4
+     ],
+     "best_abelian_A_c_lower": 1.09375,
+     "best_CN_A_d_lower": 8.75,
+     "best_CN_A_detail": [
+      128,
+      128,
+      35,
+      4
+     ],
+     "best_CN_A_c_lower": 1.09375
+    },
+    {
+     "R": 16,
+     "L_size": 382,
+     "N_order": 512,
+     "N2_order": 32,
+     "o_N": 8.0,
+     "global_d_over_N2": 11.9375,
+     "best_abelian_A_d_lower": 24.75,
+     "best_abelian_A_detail_size_inter_index": [
+      128,
+      99,
+      4
+     ],
+     "best_abelian_A_c_lower": 3.09375,
+     "best_CN_A_d_lower": 24.75,
+     "best_CN_A_detail": [
+      128,
+      128,
+      99,
+      4
+     ],
+     "best_CN_A_c_lower": 3.09375
+    }
+   ],
+   "seconds": 3.64
+  },
+  {
+   "label": "gs3_L3",
+   "group_order": 2187,
+   "N_order": 243,
+   "N2_order": 3,
+   "o_N": 9.0,
+   "diameter": 12,
+   "num_abelian_subgroups": 764,
+   "max_abelian_order": 81,
+   "rows": [
+    {
+     "R": 10,
+     "L_size": 215,
+     "N_order": 243,
+     "N2_order": 3,
+     "o_N": 9.0,
+     "global_d_over_N2": 71.66666666666667,
+     "best_abelian_A_d_lower": 20.333333333333332,
+     "best_abelian_A_detail_size_inter_index": [
+      81,
+      61,
+      3
+     ],
+     "best_abelian_A_c_lower": 2.259259259259259,
+     "best_CN_A_d_lower": 23.88888888888889,
+     "best_CN_A_detail": [
+      27,
+      243,
+      215,
+      9
+     ],
+     "best_CN_A_c_lower": 2.6543209876543212
+    },
+    {
+     "R": 12,
+     "L_size": 243,
+     "N_order": 243,
+     "N2_order": 3,
+     "o_N": 9.0,
+     "global_d_over_N2": 81.0,
+     "best_abelian_A_d_lower": 27.0,
+     "best_abelian_A_detail_size_inter_index": [
+      81,
+      81,
+      3
+     ],
+     "best_abelian_A_c_lower": 3.0,
+     "best_CN_A_d_lower": 27.0,
+     "best_CN_A_detail": [
+      81,
+      81,
+      81,
+      3
+     ],
+     "best_CN_A_c_lower": 3.0
+    }
+   ],
+   "seconds": 2.91
+  },
+  {
+   "label": "a2t_e18bc378b8_L2",
+   "group_order": 324,
+   "N_order": 81,
+   "N2_order": 9,
+   "o_N": 4.0,
+   "diameter": 10,
+   "num_abelian_subgroups": 46,
+   "max_abelian_order": 27,
+   "rows": [
+    {
+     "R": 9,
+     "L_size": 81,
+     "N_order": 81,
+     "N2_order": 9,
+     "o_N": 4.0,
+     "global_d_over_N2": 9.0,
+     "best_abelian_A_d_lower": 9.0,
+     "best_abelian_A_detail_size_inter_index": [
+      27,
+      27,
+      3
+     ],
+     "best_abelian_A_c_lower": 2.25,
+     "best_CN_A_d_lower": 9.0,
+     "best_CN_A_detail": [
+      27,
+      27,
+      27,
+      3
+     ],
+     "best_CN_A_c_lower": 2.25
+    }
+   ],
+   "seconds": 0.02
+  }
+ ],
+ "seconds": 8.49
+}

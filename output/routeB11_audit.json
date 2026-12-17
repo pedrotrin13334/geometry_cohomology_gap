@@ -1,0 +1,172 @@
+{
+ "source": "routeB11_audit",
+ "all_checks_ok": true,
+ "checks": {
+  "TI_constructed_points_match_actual_D3_100": true,
+  "TI_sections_free_D3_100": true,
+  "TI_schedules_stable_D4_100": true,
+  "V_commutes_X_W3_6": true,
+  "W_commutes_X_D3_6": true,
+  "W_V_noncommute_W2": true,
+  "XW_not_exhaust_R12": true,
+  "XWV_covers_25_of_27_R12": true,
+  "B10_shell_recurrence_still_checked": true,
+  "B10_audit_all_ok": true
+ },
+ "TI_selected": [
+  {
+   "D": 3,
+   "local_degree_appended": null,
+   "actual_special_count": 5,
+   "constructed_matches_actual": true,
+   "sections_free_trivial": true,
+   "schedule_stable_vs_D4": true
+  },
+  {
+   "D": 4,
+   "local_degree_appended": 7,
+   "actual_special_count": 5,
+   "constructed_matches_actual": true,
+   "sections_free_trivial": true,
+   "schedule_stable_vs_D4": true
+  },
+  {
+   "D": 5,
+   "local_degree_appended": 8,
+   "actual_special_count": 5,
+   "constructed_matches_actual": true,
+   "sections_free_trivial": true,
+   "schedule_stable_vs_D4": true
+  },
+  {
+   "D": 6,
+   "local_degree_appended": 9,
+   "actual_special_count": 5,
+   "constructed_matches_actual": true,
+   "sections_free_trivial": true,
+   "schedule_stable_vs_D4": true
+  },
+  {
+   "D": 10,
+   "local_degree_appended": 13,
+   "actual_special_count": 5,
+   "constructed_matches_actual": true,
+   "sections_free_trivial": true,
+   "schedule_stable_vs_D4": true
+  },
+  {
+   "D": 20,
+   "local_degree_appended": 23,
+   "actual_special_count": 5,
+   "constructed_matches_actual": true,
+   "sections_free_trivial": true,
+   "schedule_stable_vs_D4": true
+  },
+  {
+   "D": 50,
+   "local_degree_appended": 53,
+   "actual_special_count": 5,
+   "constructed_matches_actual": true,
+   "sections_free_trivial": true,
+   "schedule_stable_vs_D4": true
+  },
+  {
+   "D": 100,
+   "local_degree_appended": 103,
+   "actual_special_count": 5,
+   "constructed_matches_actual": true,
+   "sections_free_trivial": true,
+   "schedule_stable_vs_D4": true
+  }
+ ],
+ "centralizer": {
+  "W2_commuter_counts_by_R": {
+   "0": 1,
+   "1": 3,
+   "2": 5,
+   "3": 7,
+   "4": 9,
+   "5": 9,
+   "6": 9,
+   "7": 9,
+   "8": 9,
+   "9": 9,
+   "10": 11,
+   "11": 17,
+   "12": 27
+  },
+  "subgroup_size_X_W": 27,
+  "subgroup_size_X_W_V": 6480,
+  "W2_commuters_R12": 27,
+  "inside_X_W": 19,
+  "inside_X_W_V": 25,
+  "outside_X_W_V": [
+   {
+    "R": 12,
+    "word": [
+     1,
+     1,
+     0,
+     0,
+     3,
+     3,
+     2,
+     3,
+     3,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "R": 12,
+    "word": [
+     3,
+     3,
+     2,
+     1,
+     1,
+     0,
+     1,
+     1,
+     2,
+     2,
+     3,
+     3
+    ]
+   }
+  ]
+ },
+ "shell_recurrence_rows": [
+  {
+   "D": 2,
+   "R0": 4,
+   "Delta_f_D": 39,
+   "Delta_f_Q": 0,
+   "E_lift": 0,
+   "M1": 39,
+   "M2": 0,
+   "S_D": 39
+  },
+  {
+   "D": 3,
+   "R0": 6,
+   "Delta_f_D": 739,
+   "Delta_f_Q": 100,
+   "E_lift": 284,
+   "M1": 129,
+   "M2": 226,
+   "S_D": 639
+  },
+  {
+   "D": 4,
+   "R0": 8,
+   "Delta_f_D": 5558,
+   "Delta_f_Q": 3644,
+   "E_lift": 706,
+   "M1": 0,
+   "M2": 1208,
+   "S_D": 1914
+  }
+ ]
+}

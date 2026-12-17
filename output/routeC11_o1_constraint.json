@@ -1,0 +1,72 @@
+{
+ "generated": "2026-12-17T17:27:22Z",
+ "source": "routeC11_o1_constraint",
+ "theorem": "Let Q be a finite solvable group and N=Q' nonabelian. Then o_N=[Q:N C_Q(N)] > 1. Proof: if o_N=1 then Q=N C_Q(N)=N C; N and C commute, so N=Q'=N'[C,C] and [C,C]<=N cap C=Z(N); hence N=N' Z(N), so N/Z(N) equals its own derived subgroup and is a finite solvable perfect group, hence trivial; then N=Z(N) is abelian, contradiction.",
+ "branch_rows": [
+  {
+   "label": "basilica_L3",
+   "N_order": 8,
+   "N2_order": 1,
+   "N_abelian": true,
+   "o_N": 4.0,
+   "H_V": 4.0,
+   "o_N_gt_1_when_N_nonabelian": true
+  },
+  {
+   "label": "basilica_L4",
+   "N_order": 256,
+   "N2_order": 16,
+   "N_abelian": false,
+   "o_N": 16.0,
+   "H_V": 4.0,
+   "o_N_gt_1_when_N_nonabelian": true
+  },
+  {
+   "label": "grig012_L3",
+   "N_order": 16,
+   "N2_order": 2,
+   "N_abelian": false,
+   "o_N": 8.0,
+   "H_V": 4.0,
+   "o_N_gt_1_when_N_nonabelian": true
+  },
+  {
+   "label": "grig012_L4",
+   "N_order": 512,
+   "N2_order": 32,
+   "N_abelian": false,
+   "o_N": 8.0,
+   "H_V": 8.0,
+   "o_N_gt_1_when_N_nonabelian": true
+  },
+  {
+   "label": "gs3_L2",
+   "N_order": 3,
+   "N2_order": 1,
+   "N_abelian": true,
+   "o_N": 1.0,
+   "H_V": 1.0,
+   "o_N_gt_1_when_N_nonabelian": true
+  },
+  {
+   "label": "gs3_L3",
+   "N_order": 243,
+   "N2_order": 3,
+   "N_abelian": false,
+   "o_N": 9.0,
+   "H_V": 9.0,
+   "o_N_gt_1_when_N_nonabelian": true
+  },
+  {
+   "label": "a2t_e18bc378b8_L2",
+   "N_order": 81,
+   "N2_order": 9,
+   "N_abelian": false,
+   "o_N": 4.0,
+   "H_V": 4.0,
+   "o_N_gt_1_when_N_nonabelian": true
+  }
+ ],
+ "wreath_note": "In C8-6 Q=N x C_p with N=C_p wr C_{p^e} (nonabelian): Q'=N' is abelian, so N is NOT Q'. The trivial outer index o_N=1 occurs for a non-derived normal subgroup, not for the derived subgroup used in Route C C-MH2.",
+ "seconds": 0.0
+}

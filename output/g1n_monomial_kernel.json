@@ -1,0 +1,169 @@
+{
+ "lemma_G1n_A_reduction": {
+  "root_ball": {
+   "4": {
+    "B7_P": 62,
+    "B8_P": 64,
+    "ratio_P": 1.032258064516129
+   },
+   "5": {
+    "B7_P": 123,
+    "B8_P": 146,
+    "ratio_P": 1.1869918699186992
+   }
+  },
+  "root_ratios_lt_1_5": true,
+  "equivalence": "pi_3 injective on B8 <=> |B8(G3)|=|B8(P)| <=> no nonidentity root-kernel word of length<=16; else |B8|>rootball and F8 ratio>1.5 possible."
+ },
+ "stored_low_tables_kernel_branch": [
+  {
+   "d": 4,
+   "SH": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "ST": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "B8": 128,
+   "LB": 16,
+   "ratio": 1.032258064516129,
+   "beta": 0.6065037829899521,
+   "G3_order": 128,
+   "exact_E_cl": 26,
+   "level2_quotient": {
+    "capped": false,
+    "G_order": 128,
+    "B8_image": 128,
+    "E_cl_level2_quotient": 26
+   }
+  },
+  {
+   "d": 4,
+   "SH": [
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1
+   ],
+   "ST": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "B8": 128,
+   "LB": 16,
+   "ratio": 1.032258064516129,
+   "beta": 0.6065037829899521,
+   "G3_order": 128,
+   "exact_E_cl": 26,
+   "level2_quotient": {
+    "capped": false,
+    "G_order": 128,
+    "B8_image": 128,
+    "E_cl_level2_quotient": 26
+   }
+  },
+  {
+   "d": 4,
+   "SH": [
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0
+   ],
+   "ST": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "B8": 128,
+   "LB": 16,
+   "ratio": 1.032258064516129,
+   "beta": 0.6065037829899521,
+   "G3_order": 128,
+   "exact_E_cl": 26,
+   "level2_quotient": {
+    "capped": false,
+    "G_order": 128,
+    "B8_image": 128,
+    "E_cl_level2_quotient": 26
+   }
+  },
+  {
+   "d": 4,
+   "SH": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "ST": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "B8": 128,
+   "LB": 16,
+   "ratio": 1.032258064516129,
+   "beta": 0.6065037829899521,
+   "G3_order": 128,
+   "exact_E_cl": 26,
+   "level2_quotient": {
+    "capped": false,
+    "G_order": 128,
+    "B8_image": 128,
+    "E_cl_level2_quotient": 26
+   }
+  }
+ ],
+ "stored_low_tables_rootball_branch_count": 52,
+ "all_kernel_branch_exact_E_cl_ge_17": true,
+ "all_kernel_branch_level2_ge_17": true,
+ "conclusion": {
+  "kernel_branch_reduced_to_B8_gt_rootball": true,
+  "stored_kernel_branch_all_E_cl26_or_more": true,
+  "all_table_uniform_proof": "GOAL"
+ },
+ "seconds": 0.21758341789245605
+}

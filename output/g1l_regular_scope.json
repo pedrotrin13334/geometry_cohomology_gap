@@ -1,0 +1,429 @@
+{
+ "Phi2_order_exceptions_regular": {
+  "1": [
+   {
+    "a": 0,
+    "b": 1,
+    "k": 1,
+    "ord_t": 1
+   },
+   {
+    "a": 1,
+    "b": 0,
+    "k": 1,
+    "ord_t": 1
+   },
+   {
+    "a": 1,
+    "b": 1,
+    "k": 2,
+    "ord_t": 1
+   }
+  ],
+  "2": [
+   {
+    "a": 0,
+    "b": 1,
+    "k": 1,
+    "ord_t": 4
+   },
+   {
+    "a": 1,
+    "b": 0,
+    "k": 1,
+    "ord_t": 4
+   },
+   {
+    "a": 1,
+    "b": 1,
+    "k": 2,
+    "ord_t": 2
+   },
+   {
+    "a": 1,
+    "b": 2,
+    "k": 3,
+    "ord_t": 4
+   },
+   {
+    "a": 2,
+    "b": 1,
+    "k": 3,
+    "ord_t": 4
+   }
+  ],
+  "3": [
+   {
+    "a": 1,
+    "b": 2,
+    "k": 3,
+    "ord_t": 3
+   },
+   {
+    "a": 2,
+    "b": 1,
+    "k": 3,
+    "ord_t": 3
+   }
+  ],
+  "4": [
+   {
+    "a": 1,
+    "b": 1,
+    "k": 2,
+    "ord_t": 8
+   },
+   {
+    "a": 1,
+    "b": 3,
+    "k": 4,
+    "ord_t": 4
+   },
+   {
+    "a": 3,
+    "b": 1,
+    "k": 4,
+    "ord_t": 4
+   },
+   {
+    "a": 3,
+    "b": 3,
+    "k": 6,
+    "ord_t": 8
+   }
+  ],
+  "5": [
+   {
+    "a": 1,
+    "b": 4,
+    "k": 5,
+    "ord_t": 5
+   },
+   {
+    "a": 2,
+    "b": 3,
+    "k": 5,
+    "ord_t": 5
+   },
+   {
+    "a": 3,
+    "b": 2,
+    "k": 5,
+    "ord_t": 5
+   },
+   {
+    "a": 4,
+    "b": 1,
+    "k": 5,
+    "ord_t": 5
+   }
+  ],
+  "6": [
+   {
+    "a": 1,
+    "b": 5,
+    "k": 6,
+    "ord_t": 6
+   },
+   {
+    "a": 4,
+    "b": 5,
+    "k": 9,
+    "ord_t": 4
+   },
+   {
+    "a": 5,
+    "b": 1,
+    "k": 6,
+    "ord_t": 6
+   },
+   {
+    "a": 5,
+    "b": 4,
+    "k": 9,
+    "ord_t": 4
+   }
+  ],
+  "7": [
+   {
+    "a": 1,
+    "b": 6,
+    "k": 7,
+    "ord_t": 7
+   },
+   {
+    "a": 2,
+    "b": 5,
+    "k": 7,
+    "ord_t": 7
+   },
+   {
+    "a": 3,
+    "b": 4,
+    "k": 7,
+    "ord_t": 7
+   },
+   {
+    "a": 4,
+    "b": 3,
+    "k": 7,
+    "ord_t": 7
+   },
+   {
+    "a": 5,
+    "b": 2,
+    "k": 7,
+    "ord_t": 7
+   },
+   {
+    "a": 6,
+    "b": 1,
+    "k": 7,
+    "ord_t": 7
+   }
+  ],
+  "8": [
+   {
+    "a": 1,
+    "b": 7,
+    "k": 8,
+    "ord_t": 8
+   },
+   {
+    "a": 3,
+    "b": 5,
+    "k": 8,
+    "ord_t": 8
+   },
+   {
+    "a": 5,
+    "b": 3,
+    "k": 8,
+    "ord_t": 8
+   },
+   {
+    "a": 7,
+    "b": 1,
+    "k": 8,
+    "ord_t": 8
+   }
+  ],
+  "12": [
+   {
+    "a": 7,
+    "b": 11,
+    "k": 18,
+    "ord_t": 8
+   },
+   {
+    "a": 11,
+    "b": 7,
+    "k": 18,
+    "ord_t": 8
+   }
+  ]
+ },
+ "exception_d_beyond_17": [],
+ "exception_d_max_lt_18": true,
+ "regular_Rsub_presentation_checks": [
+  {
+   "m": 4,
+   "O": 4,
+   "x_m_is_identity": true,
+   "yxyx_constant_one": true,
+   "yxyx_base": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "m": 5,
+   "O": 5,
+   "x_m_is_identity": true,
+   "yxyx_constant_one": true,
+   "yxyx_base": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "m": 6,
+   "O": 6,
+   "x_m_is_identity": true,
+   "yxyx_constant_one": true,
+   "yxyx_base": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "m": 7,
+   "O": 7,
+   "x_m_is_identity": true,
+   "yxyx_constant_one": true,
+   "yxyx_base": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "m": 8,
+   "O": 8,
+   "x_m_is_identity": true,
+   "yxyx_constant_one": true,
+   "yxyx_base": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "m": 9,
+   "O": 9,
+   "x_m_is_identity": true,
+   "yxyx_constant_one": true,
+   "yxyx_base": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  }
+ ],
+ "regular_Rsub_all_presentation_ok": true,
+ "regular_Rsub_W17_even_m_ge_8_distinct17": true,
+ "regular_Rsub_m6_W18_distinct": 17,
+ "even_regular_exact_rows_m4_m6_m8": [
+  {
+   "m": 4,
+   "name": "m4_Rsub",
+   "O": 4,
+   "B8": 32,
+   "ratio_8_7": 1.0,
+   "beta": 0.4332169878499658,
+   "E_cl": 14,
+   "E_cl_ge_17": false
+  },
+  {
+   "m": 4,
+   "name": "m4_mixed",
+   "O": 8,
+   "B8": 59,
+   "ratio_8_7": 1.1346153846153846,
+   "beta": 0.509692180488215,
+   "E_cl": 38,
+   "E_cl_ge_17": true
+  },
+  {
+   "m": 6,
+   "name": "m6_Rsub",
+   "O": 6,
+   "B8": 72,
+   "ratio_8_7": 1.0140845070422535,
+   "beta": 0.5345832648770069,
+   "E_cl": 27,
+   "E_cl_ge_17": true
+  },
+  {
+   "m": 6,
+   "name": "m6_mixed",
+   "O": 12,
+   "B8": 88,
+   "ratio_8_7": 1.1578947368421053,
+   "beta": 0.5596671018097759,
+   "E_cl": 45,
+   "E_cl_ge_17": true
+  },
+  {
+   "m": 8,
+   "name": "m8_Rsub",
+   "O": 8,
+   "B8": 122,
+   "ratio_8_7": 1.1090909090909091,
+   "beta": 0.6005026305916571,
+   "E_cl": 41,
+   "E_cl_ge_17": true
+  },
+  {
+   "m": 8,
+   "name": "m8_mixed",
+   "O": 16,
+   "B8": 116,
+   "ratio_8_7": 1.16,
+   "beta": 0.5941987738882956,
+   "E_cl": 52,
+   "E_cl_ge_17": true
+  }
+ ],
+ "odd_regular_exact_min_E_cl_loaded": 20,
+ "conclusion": {
+  "regular_nonexception_ord_ge9_PROVED": true,
+  "regular_d1_Rsub_sRcoset_PROVED_odd_m_ge5_even_m_ge6": true,
+  "regular_m4_d1_stage_fail": true,
+  "exceptional_d_2_3_4_5_6_7_8_12_computational_only": true
+ },
+ "seconds": 0.5732436180114746
+}

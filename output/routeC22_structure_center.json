@@ -1,0 +1,115 @@
+{
+ "generated": "2026-12-17T19:19:29Z",
+ "source": "routeC22_structure_center",
+ "S1_small_levels": [
+  {
+   "level": 2,
+   "G_order": 8,
+   "N_order": 2,
+   "Q_order": 4,
+   "coset_order_a": 2,
+   "coset_order_b": 2,
+   "matches_S1": true
+  },
+  {
+   "level": 3,
+   "G_order": 64,
+   "N_order": 8,
+   "Q_order": 8,
+   "coset_order_a": 4,
+   "coset_order_b": 2,
+   "matches_S1": true
+  },
+  {
+   "level": 4,
+   "G_order": 4096,
+   "N_order": 256,
+   "Q_order": 16,
+   "coset_order_a": 4,
+   "coset_order_b": 4,
+   "matches_S1": true
+  }
+ ],
+ "order_recurrence": [
+  {
+   "n": 2,
+   "pred_log2_N": 1,
+   "pred_log2_G": 3,
+   "known_log2_G": 3,
+   "matches": true,
+   "pred_coset_orders": [
+    2,
+    2
+   ]
+  },
+  {
+   "n": 3,
+   "pred_log2_N": 3,
+   "pred_log2_G": 6,
+   "known_log2_G": 6,
+   "matches": true,
+   "pred_coset_orders": [
+    4,
+    2
+   ]
+  },
+  {
+   "n": 4,
+   "pred_log2_N": 8,
+   "pred_log2_G": 12,
+   "known_log2_G": 12,
+   "matches": true,
+   "pred_coset_orders": [
+    4,
+    4
+   ]
+  },
+  {
+   "n": 5,
+   "pred_log2_N": 18,
+   "pred_log2_G": 23,
+   "known_log2_G": 23,
+   "matches": true,
+   "pred_coset_orders": [
+    8,
+    4
+   ]
+  },
+  {
+   "n": 6,
+   "pred_log2_N": 39,
+   "pred_log2_G": 45,
+   "known_log2_G": 45,
+   "matches": true,
+   "pred_coset_orders": [
+    8,
+    8
+   ]
+  }
+ ],
+ "section_identity_checks": {
+  "b_sections": true,
+  "a_inv_b_a_sections": true,
+  "a2_sections": true,
+  "commutator_c_sections": true
+ },
+ "conjugation_formula_checks": {
+  "tested": true,
+  "a_conj_formula": true,
+  "b_conj_formula": true
+ },
+ "level4_center_base": {
+  "G4_order": 4096,
+  "N4_order": 256,
+  "N4_min_gens": 3,
+  "CG_N_order": 4,
+  "Z_N_order": 4,
+  "CG_N_equals_Z_N": true,
+  "H4_order": 2,
+  "Z_G_order": 2,
+  "Z_G_equals_H4": true,
+  "Z_G_subset_N4": true,
+  "Z_N_subset_N4_prime": true
+ },
+ "seconds": 0.21
+}

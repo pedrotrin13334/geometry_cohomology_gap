@@ -1,0 +1,294 @@
+{
+ "a2t_a15_states": "x=(x,x,y)rho, y=(y,y,x)tau, rho=(0 2 1), tau=(1 2)",
+ "branch_fixity_checks": {
+  "4": {
+   "0": {
+    "fixpointwise_count": 8,
+    "violations_trivial_level_n_minus_2": 0
+   },
+   "1": {
+    "fixpointwise_count": 8,
+    "violations_trivial_level_n_minus_2": 0
+   },
+   "2": {
+    "fixpointwise_count": 8,
+    "violations_trivial_level_n_minus_2": 0
+   }
+  },
+  "5": {
+   "0": {
+    "fixpointwise_count": 8,
+    "violations_trivial_level_n_minus_2": 0
+   },
+   "1": {
+    "fixpointwise_count": 8,
+    "violations_trivial_level_n_minus_2": 0
+   },
+   "2": {
+    "fixpointwise_count": 8,
+    "violations_trivial_level_n_minus_2": 0
+   }
+  }
+ },
+ "exact_involution_z": {
+  "label": "PROVED",
+  "proof": "In standard product convention, y^{-1} has sections (y^{-1}, x^{-1}, y^{-1}) and root tau=(1 2). Hence z=x y^{-1} has root tau=(0 2) and sections (z, y x^{-1}, z)=(z,z^{-1},z). Thus z^2 has root id and sections (z^2,z^{-2},z^2). If w=z^2 were nontrivial, let m be its minimal nontrivial level (m>=2 since root id); a moved word a.u of length m yields a moved suffix u of length m-1 by section w at branch a (a section is w or w^{-1}), contradicting minimality. Hence z^2=1, z^{-1}=z, and z=(z,z,z) with root (0 2).",
+  "y_recursion_checks": {
+   "3": {
+    "root_perm": [
+     0,
+     2,
+     1
+    ],
+    "sections_equal_(y,y,x)": true
+   },
+   "4": {
+    "root_perm": [
+     0,
+     2,
+     1
+    ],
+    "sections_equal_(y,y,x)": true
+   }
+  },
+  "z_checks": {
+   "2": {
+    "root_perm": [
+     2,
+     1,
+     0
+    ],
+    "sections_all_equal_z_prev": [
+     true,
+     true,
+     true
+    ],
+    "z_squared_identity": true
+   },
+   "3": {
+    "root_perm": [
+     2,
+     1,
+     0
+    ],
+    "sections_all_equal_z_prev": [
+     true,
+     true,
+     true
+    ],
+    "z_squared_identity": true
+   },
+   "4": {
+    "root_perm": [
+     2,
+     1,
+     0
+    ],
+    "sections_all_equal_z_prev": [
+     true,
+     true,
+     true
+    ],
+    "z_squared_identity": true
+   }
+  },
+  "z_word": "x y^-1"
+ },
+ "kernel_decomposition": {
+  "3": {
+   "group_order": 192,
+   "kernel_order": 4,
+   "nonzero_elements": [
+    {
+     "moved_parents": 4,
+     "top_branches": [
+      0,
+      1
+     ]
+    },
+    {
+     "moved_parents": 4,
+     "top_branches": [
+      0,
+      2
+     ]
+    },
+    {
+     "moved_parents": 4,
+     "top_branches": [
+      1,
+      2
+     ]
+    }
+   ],
+   "single_branch_block_count": 0,
+   "single_branch_block_orders": {}
+  },
+  "4": {
+   "group_order": 1536,
+   "kernel_order": 8,
+   "nonzero_elements": [
+    {
+     "moved_parents": 8,
+     "top_branches": [
+      1,
+      2
+     ]
+    },
+    {
+     "moved_parents": 12,
+     "top_branches": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "moved_parents": 4,
+     "top_branches": [
+      2
+     ]
+    },
+    {
+     "moved_parents": 4,
+     "top_branches": [
+      1
+     ]
+    },
+    {
+     "moved_parents": 8,
+     "top_branches": [
+      0,
+      2
+     ]
+    },
+    {
+     "moved_parents": 8,
+     "top_branches": [
+      0,
+      1
+     ]
+    },
+    {
+     "moved_parents": 4,
+     "top_branches": [
+      0
+     ]
+    }
+   ],
+   "single_branch_block_count": 3,
+   "single_branch_block_orders": {
+    "0": 2,
+    "1": 2,
+    "2": 2
+   }
+  },
+  "5": {
+   "group_order": 12288,
+   "kernel_order": 8,
+   "nonzero_elements": [
+    {
+     "moved_parents": 16,
+     "top_branches": [
+      0,
+      1
+     ]
+    },
+    {
+     "moved_parents": 16,
+     "top_branches": [
+      1,
+      2
+     ]
+    },
+    {
+     "moved_parents": 8,
+     "top_branches": [
+      2
+     ]
+    },
+    {
+     "moved_parents": 24,
+     "top_branches": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "moved_parents": 16,
+     "top_branches": [
+      0,
+      2
+     ]
+    },
+    {
+     "moved_parents": 8,
+     "top_branches": [
+      1
+     ]
+    },
+    {
+     "moved_parents": 8,
+     "top_branches": [
+      0
+     ]
+    }
+   ],
+   "single_branch_block_count": 3,
+   "single_branch_block_orders": {
+    "0": 2,
+    "1": 2,
+    "2": 2
+   }
+  }
+ },
+ "kernel_recurrence_checks": {
+  "K3_complement_elements_identified": true,
+  "K4_block_sections_equal_K3_complement": {
+   "0": {
+    "equals_u3_complement": true,
+    "section_is_in_K3": true
+   },
+   "1": {
+    "equals_u3_complement": true,
+    "section_is_in_K3": true
+   },
+   "2": {
+    "equals_u3_complement": true,
+    "section_is_in_K3": true
+   }
+  },
+  "K4_is_product_of_three_branch_blocks": true,
+  "K5_block_sections_equal_K4_complement_product": {
+   "0": {
+    "equals_complement_product_in_K4": true,
+    "section_is_in_K4": true,
+    "section_moved_parents": 8
+   },
+   "1": {
+    "equals_complement_product_in_K4": true,
+    "section_is_in_K4": true,
+    "section_moved_parents": 8
+   },
+   "2": {
+    "equals_complement_product_in_K4": true,
+    "section_is_in_K4": true,
+    "section_moved_parents": 8
+   }
+  },
+  "K5_is_product_of_three_branch_blocks": true
+ },
+ "rigid_stabilizer_all_n_theorem": {
+  "depends_on": "D15-4 (PROVED) + A24 Lemma1 (PROVED)",
+  "label": "PROVED",
+  "proof": "Let g in rist_G(v). Then g fixes pointwise at least one first-level branch b (indeed all branches outside the top-level branch containing v). For every n, the image g_n in G_n fixes branch b pointwise on level n. By D15-4 (proved from A24 Lemma 1, T_b^2=id on positive words), g_n acts trivially on level n-2. Given any level m, take n=m+2: g acts trivially on level m. Since G acts faithfully on the infinite tree, g=1. QED.",
+  "statement": "For every vertex v of the ternary tree, rist_G(v)={1}. In particular the compatible/infinite rigid stabilizer is trivial."
+ },
+ "source": "routeD16_a2t",
+ "status": {
+  "D6_D_tame_type_rich": "Trivial rigid stabilizers rule out applying the D-C infinite-rigid-stabilizer route to a2t_a15, but do not decide tame/solvable vs type-rich nor D-intrans/D6-D. OPEN/GOAL.",
+  "K_n_decomposition": "K_3 order 4; K_4,K_5 order 8 = C2^3 with three single-branch blocks; sections at branch a equal the complement product u_{n-1,a}; verified n=3,4,5. All-n inductive proof OPEN/GOAL.",
+  "rigid_stabilizer": "trivial all vertices PROVED"
+ }
+}

@@ -1,0 +1,143 @@
+{
+ "generated_by": "scripts/routeA27_csp.py",
+ "GS3_CSP": {
+  "status": "PROVED (computational certificate + exact finite lower bound)",
+  "relators_checked_in_infinite_FR_group": 60,
+  "relator_check_failures": 0,
+  "source_of_relator_list": "base relators of the standard FR L-presentation of Gupta-Sidki G(3), converted to two generators via t2=a^-1 t a, t3=a^-2 t a^2; only non-sigma-iterated relators are used (a finite subset of true relations)",
+  "level3_log3": {
+   "G": 7,
+   "Gprime": 5,
+   "Gsecond": 1,
+   "G_over_Gsecond": 6,
+   "G_ab": [
+    3,
+    3
+   ],
+   "Gprime_ab": [
+    3,
+    3,
+    3,
+    3
+   ]
+  },
+  "module_upper_bound": {
+   "ring": "Z[C3^2]",
+   "rank_generators": 9,
+   "fox_relation_vectors": 65,
+   "quotient": {
+    "rank": 9,
+    "invariants": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     3,
+     3,
+     3,
+     3
+    ],
+    "order": 81,
+    "matrix_shape": [
+     567,
+     9
+    ]
+   },
+   "module_order": 81
+  },
+  "conclusion": "Let H be the 2-generator group presented by the finite relator subset; all relators hold in G, so H surjects onto G. H_ab=C3^2 and H'/H'' is a quotient of Z[C3^2]/J of order 3^4=81, hence |G/G''| <= 3^2*3^4=3^6=729. Since G_3/G_3'' also has order 3^6=729 and G/G'' surjects onto it, equality holds and St_G(3) <= G'' (CSP r=3).",
+  "verified_consequence": "St(3) <= G'' for Gupta-Sidki G(3)"
+ },
+ "FG_CSP": {
+  "status": "PROVED (computational certificate + exact finite lower bound)",
+  "relators_checked_in_infinite_FR_group": 14,
+  "relator_check_failures": 0,
+  "generator_orders": [
+   3,
+   3
+  ],
+  "source_of_relator_list": "base FR L-presentation relators of Fabrykowski-Gupta G(3) plus their first sigma-images (a finite subset of true relations); sigma(a)=r^(a^-1), sigma(r)=r. Note sigma(a^3)=(a r^3 a^-1) yields r^3=1 in any group satisfying the subset.",
+  "level3_log3": {
+   "G": 10,
+   "Gprime": 8,
+   "Gsecond": 4,
+   "G_over_Gsecond": 6,
+   "G_ab": [
+    3,
+    3
+   ],
+   "Gprime_ab": [
+    3,
+    3,
+    3,
+    3
+   ]
+  },
+  "module_upper_bound": {
+   "ring": "Z[C3^2]",
+   "rank_generators": 9,
+   "fox_relation_vectors": 16,
+   "quotient": {
+    "rank": 9,
+    "invariants": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     3,
+     3,
+     3,
+     3
+    ],
+    "order": 81,
+    "matrix_shape": [
+     135,
+     9
+    ]
+   },
+   "module_order": 81
+  },
+  "conclusion": "Same metabelian argument: |G/G''| <= 3^2*3^4=3^6=729; G_3/G_3'' has order 3^6=729 (G_3 order 3^10, G_3'' order 3^4), so equality holds and St_G(3) <= G''. For FG the branching subgroup is K=G' (index 9), so K'=G'' and CSP r=3 is proved.",
+  "verified_consequence": "St(3) <= G'' = K' for Fabrykowski-Gupta G(3)"
+ },
+ "Grigorchuk_CSP": {
+  "status": "OPEN / GOAL",
+  "finite_level_data": {
+   "G_level_log2_[n,G,Gp,Gpp]": [
+    [
+     3,
+     7,
+     4,
+     1
+    ],
+    [
+     4,
+     12,
+     9,
+     5
+    ],
+    [
+     5,
+     22,
+     19,
+     15
+    ]
+   ],
+   "K_level_log2_[n,K,Kp]": [
+    [
+     4,
+     8,
+     4
+    ],
+    [
+     5,
+     18,
+     12
+    ]
+   ]
+  },
+  "interpretation": "G_4/G_4'', G_5/G_5'' (and G_6/G_6'') have order 2^7=128. Route A27's Fox certificate (scripts/routeA27_grig.py) proves 128 <= |G/G''| <= 256, leaving St(4)<=G'' open (it would follow if the upper bound were tightened to 128). Original CSP St(r)<=K' (K branching index 16) remains open; finite K' data are included for reference."
+ }
+}

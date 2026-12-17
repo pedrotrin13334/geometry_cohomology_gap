@@ -1,0 +1,72 @@
+{
+ "source": "routeB14_search_R13",
+ "D": 2,
+ "length": 13,
+ "total_reduced_words": 2125764,
+ "commuter_words_found": 804,
+ "unique_commuter_perms_found": 49,
+ "commuters_outside_XWVZ": [
+  [
+   1,
+   0,
+   1,
+   2,
+   2,
+   3,
+   2,
+   2,
+   1,
+   2,
+   2,
+   3,
+   3
+  ],
+  [
+   1,
+   1,
+   0,
+   0,
+   3,
+   0,
+   0,
+   1,
+   0,
+   0,
+   3,
+   2,
+   3
+  ],
+  [
+   1,
+   1,
+   0,
+   0,
+   3,
+   2,
+   1,
+   0,
+   0,
+   3,
+   0,
+   0,
+   3
+  ],
+  [
+   1,
+   2,
+   2,
+   1,
+   2,
+   2,
+   3,
+   0,
+   1,
+   2,
+   2,
+   3,
+   3
+  ]
+ ],
+ "subgroup_size_XWVZ": 32400,
+ "seconds": 12.47
+}

@@ -1,0 +1,153 @@
+{
+ "live_gap_records": [
+  {
+   "tag": "m3_mask1",
+   "size": 4374,
+   "abelian_invariants": "[2, 9]",
+   "imR_order": 9,
+   "imS_order": 2,
+   "range_order": 18
+  },
+  {
+   "tag": "m3_mask2",
+   "size": 4374,
+   "abelian_invariants": "[2, 9]",
+   "imR_order": 9,
+   "imS_order": 2,
+   "range_order": 18
+  },
+  {
+   "tag": "m3_mask3",
+   "size": 4374,
+   "abelian_invariants": "[2, 9]",
+   "imR_order": 9,
+   "imS_order": 2,
+   "range_order": 18
+  },
+  {
+   "tag": "m3_mask4",
+   "size": 4374,
+   "abelian_invariants": "[2, 9]",
+   "imR_order": 9,
+   "imS_order": 2,
+   "range_order": 18
+  },
+  {
+   "tag": "m3_mask5",
+   "size": 4374,
+   "abelian_invariants": "[2, 9]",
+   "imR_order": 9,
+   "imS_order": 2,
+   "range_order": 18
+  },
+  {
+   "tag": "m3_mask6",
+   "size": 4374,
+   "abelian_invariants": "[2, 9]",
+   "imR_order": 9,
+   "imS_order": 2,
+   "range_order": 18
+  },
+  {
+   "tag": "m5_0",
+   "size": 97656250,
+   "abelian_invariants": "[2, 25]",
+   "imR_order": 25,
+   "imS_order": 2,
+   "range_order": 50
+  },
+  {
+   "tag": "m5_1_2",
+   "size": 97656250,
+   "abelian_invariants": "[2, 25]",
+   "imR_order": 25,
+   "imS_order": 2,
+   "range_order": 50
+  },
+  {
+   "tag": "m5_0_1_3",
+   "size": 97656250,
+   "abelian_invariants": "[2, 25]",
+   "imR_order": 25,
+   "imS_order": 2,
+   "range_order": 50
+  },
+  {
+   "tag": "m5_2_3",
+   "size": 97656250,
+   "abelian_invariants": "[2, 25]",
+   "imR_order": 25,
+   "imS_order": 2,
+   "range_order": 50
+  },
+  {
+   "tag": "m5_2_4",
+   "size": 97656250,
+   "abelian_invariants": "[2, 25]",
+   "imR_order": 25,
+   "imS_order": 2,
+   "range_order": 50
+  }
+ ],
+ "live_gap_seconds": 1.2047247886657715,
+ "m5_full_30_supports_earlier_observation": {
+  "n_supports": 30,
+  "all_identical": true,
+  "size": 97656250,
+  "abelian_invariants": "[ 2, 25 ]",
+  "imR_order": 25,
+  "imS_order": 2,
+  "range_order": 50
+ },
+ "m9_recorded_samples_earlier_in_session": [
+  {
+   "T": [
+    0,
+    1,
+    2
+   ],
+   "size": 188286357654,
+   "abelian_invariants": "[ 2, 27 ]",
+   "imR_order": 27,
+   "imS_order": 2,
+   "range_order": 54
+  },
+  {
+   "T": [
+    0,
+    3,
+    6
+   ],
+   "size": 354294,
+   "abelian_invariants": "[ 2, 27 ]",
+   "imR_order": 27,
+   "imS_order": 2,
+   "range_order": 54
+  },
+  {
+   "T": [
+    0,
+    1,
+    3
+   ],
+   "size": 188286357654,
+   "abelian_invariants": "[ 2, 27 ]",
+   "imR_order": 27,
+   "imS_order": 2,
+   "range_order": 54
+  },
+  {
+   "T": [
+    4,
+    5,
+    6
+   ],
+   "size": 188286357654,
+   "abelian_invariants": "[ 2, 27 ]",
+   "imR_order": 27,
+   "imS_order": 2,
+   "range_order": 54
+  }
+ ],
+ "note": "m9 runs used degree 729 m^3 permutation representation; recorded to avoid rerunning heavy GAP computation."
+}

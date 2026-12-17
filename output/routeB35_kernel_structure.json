@@ -1,0 +1,167 @@
+{
+ "source": "routeB35_kernel_structure",
+ "mod5_residue_census": {
+  "0": {
+   "h": 0,
+   "patterns": 5,
+   "W1_identity": 1,
+   "W2_identity_given_W1": 1,
+   "examples_W2": [
+    ""
+   ]
+  },
+  "1": {
+   "h": 1,
+   "patterns": 50,
+   "W1_identity": 0,
+   "W2_identity_given_W1": 0,
+   "examples_W2": []
+  },
+  "2": {
+   "h": 2,
+   "patterns": 500,
+   "W1_identity": 20,
+   "W2_identity_given_W1": 10,
+   "examples_W2": [
+    "Xx",
+    "YXxYYYY",
+    "YYXxYYY",
+    "YYYXxYY",
+    "YYYYXxY",
+    "xX"
+   ]
+  },
+  "3": {
+   "h": 3,
+   "patterns": 5000,
+   "W1_identity": 80,
+   "W2_identity_given_W1": 0,
+   "examples_W2": []
+  },
+  "4": {
+   "h": 4,
+   "patterns": 50000,
+   "W1_identity": 1040,
+   "W2_identity_given_W1": 190,
+   "examples_W2": [
+    "XXxx",
+    "XYXxYYYYx",
+    "XYYXxYYYx",
+    "XYYYXxYYx",
+    "XYYYYXxYx",
+    "YXXxxYYYY"
+   ]
+  },
+  "5": {
+   "h": 5,
+   "patterns": 500000,
+   "W1_identity": 8320,
+   "W2_identity_given_W1": 0,
+   "examples_W2": []
+  },
+  "6": {
+   "h": 6,
+   "patterns": 5000000,
+   "W1_identity": 87360,
+   "W2_identity_given_W1": 4420,
+   "examples_W2": [
+    "XXXxxx",
+    "XXxXxx",
+    "XXxxXx",
+    "XXxxxX",
+    "XXxxYXxYYYY",
+    "XXxxYxXYYYY"
+   ]
+  }
+ },
+ "h4_W3_minimal": {
+  "W2_patterns": 190,
+  "W3_compatible_groups": 10,
+  "minimal_W3_trivial_length": 39,
+  "witnesses": [
+   {
+    "signs": [
+     1,
+     1,
+     -1,
+     -1
+    ],
+    "r5": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "r7": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "residues_mod35": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "length": 39
+   },
+   {
+    "signs": [
+     -1,
+     -1,
+     1,
+     1
+    ],
+    "r5": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "r7": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "residues_mod35": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "length": 39
+   }
+  ],
+  "example_word": "XXYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYxx",
+  "example_length": 39,
+  "example_first_failure": 5,
+  "consequence": "Every reduced h=4 word trivial in W_3 has length >= 39; hence no h=4 word of length <= 26 lies in K_4, and no h=4 word of length <= 34 lies in K_5 or deeper."
+ },
+ "h3_exhaustive_reduced_scan": {
+  "max_length": 34,
+  "reduced_h3_words": 4939666,
+  "pass_W1_A5": 88000,
+  "pass_W2": 0,
+  "consistency_with_h3_census": true
+ },
+ "parity_model_lemmas": {
+  "P_odd_h2_classification": "PROVED: if a word with exactly two X-type letters is the identity in P_odd=<a,b> on Z (b:n->n+1, a=(0 1 2)), its net b-exponent is 0 and it is a product of two conjugates b^s a^{+-1} b^{-s}, i.e. two 3-cycles on intervals {s,s+1,s+2}.  Identity forces equal intervals and opposite orientation, hence a_1=0 and the word is freely trivial.",
+  "P_odd_h3_classification": "PROVED: identity in P_odd forces net exponent 0 and a product of three interval 3-cycles = id.  Looking at the leftmost point of the union of supports, only cycles starting at the minimal s can move it; cancellation forces all three cycles to have that same interval, hence the word is conjugate to X^3 or X^{-3}.",
+  "stability_correspondence": "For a reduced word w of length L and odd m>L+5, w=1 in A_m iff w=1 in P_odd (bounded displacement, no wrap, net exponent |E|<=L<m).",
+  "consequence": "Every non-free h=2 kernel word w at level j>=2, and every h=3 kernel word at level j>=3, satisfies j <= |w|+3. For h=3, the W2 census in fact excludes j>=3 entirely (the only P_odd-identity h=3 words are conjugates of X^{+-3}, which have first failure 2)."
+ },
+ "statements": {
+  "h3_h5_obstruction": "PROVED (finite certificate over residues mod 5): no word with exactly 3 or 5 X-type letters is trivial in W_2. Hence any kernel word with h in {3,5} has first failure exactly 2; there is no K_j word with h in {3,5} for j>=3.",
+  "h4_min_length": "PROVED (mod-5/mod-7 CRT certificate): every h=4 word trivial in W_3 has reduced length >= 39.  The unique minimal residue pattern is (++--), all exponents 0 mod 35, giving X X Y^{35} X^{-1} X^{-1} (length 39, K_5).",
+  "scope": "These are structural restrictions on the small-X sector; they do not give a subexponential or cR product bound for arbitrary large-X K_j^alpha (h>=6 remains unrestricted; h=6 has 4,420 mod-5 W2-trivial patterns)."
+ },
+ "seconds": 4.2
+}

@@ -1,0 +1,70 @@
+{
+ "generated": "2026-12-17T17:31:35Z",
+ "source": "routeC12_basilica_wb",
+ "recursion": "a=(1,b)sigma, b=(1,a); c=[a,b]=a b a^-1 b^-1",
+ "checks": [
+  {
+   "name": "c=[a,b]",
+   "word": "abAB",
+   "section0": "baB",
+   "section1": "A",
+   "expected0": "baB",
+   "expected1": "A",
+   "ok": true,
+   "root_fixing": true
+  },
+  {
+   "name": "[a^2,b]",
+   "word": "aabAAB",
+   "section0": "1",
+   "section1": "baBA",
+   "expected0": "1",
+   "expected1": "baBA",
+   "ok": true,
+   "root_fixing": true
+  },
+  {
+   "name": "a^{-1}[a^2,b]a",
+   "word": "abAABa",
+   "section0": "baBA",
+   "section1": "1",
+   "expected0": "baBA",
+   "expected1": "1",
+   "ok": true,
+   "root_fixing": true
+  },
+  {
+   "name": "a^{-1} c a",
+   "word": "bABa",
+   "section0": "A",
+   "section1": "a",
+   "expected0": "A",
+   "expected1": "a",
+   "ok": true,
+   "root_fixing": true
+  },
+  {
+   "name": "a^2",
+   "word": "aa",
+   "section0": "b",
+   "section1": "b",
+   "expected0": "b",
+   "expected1": "b",
+   "ok": true,
+   "root_fixing": true
+  },
+  {
+   "name": "b",
+   "word": "b",
+   "section0": "1",
+   "section1": "a",
+   "expected0": "1",
+   "expected1": "a",
+   "ok": true,
+   "root_fixing": true
+  }
+ ],
+ "all_ok": true,
+ "proof_outline": "d=[a^2,b] in G' has sections (1,c^-1); d^{a^-1} has sections (c^-1,1). Conjugation by a^2=(b,b) gives first-coordinate conjugation by b; by c^{a^-1}=(a^-1,a) gives first-coordinate conjugation by a^-1 (and its inverse by a). Since G' is the normal closure of c under G, (c^g,1) and (1,c^g) lie in psi(G') for all g in G; products give G' x G' <= psi(G').",
+ "seconds": 0.0
+}

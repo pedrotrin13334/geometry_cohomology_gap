@@ -1,0 +1,154 @@
+{
+ "generated": "2026-12-17T17:48:09Z",
+ "source": "routeC17_p2_module",
+ "num_ideals": 7,
+ "surviving_modules_with_cocycle_conditions": [
+  {
+   "ideal_dim": 2,
+   "module_dim": 2,
+   "ideal_basis": [
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     1,
+     1
+    ]
+   ],
+   "u1_in_vM": true,
+   "v1_in_uM": true,
+   "u1_equals_v1": true,
+   "uv1_zero": true
+  },
+  {
+   "ideal_dim": 3,
+   "module_dim": 1,
+   "ideal_basis": [
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     1,
+     1
+    ]
+   ],
+   "u1_in_vM": true,
+   "v1_in_uM": true,
+   "u1_equals_v1": true,
+   "uv1_zero": true
+  }
+ ],
+ "surviving_dimensions": [
+  1,
+  2
+ ],
+ "all_nonzero_module_summary": [
+  {
+   "module_dim": 4,
+   "ideal_dim": 0,
+   "u1_in_vM": false,
+   "v1_in_uM": false,
+   "u1_equals_v1": false,
+   "uv1_zero": false
+  },
+  {
+   "module_dim": 3,
+   "ideal_dim": 1,
+   "u1_in_vM": false,
+   "v1_in_uM": false,
+   "u1_equals_v1": false,
+   "uv1_zero": true
+  },
+  {
+   "module_dim": 2,
+   "ideal_dim": 2,
+   "u1_in_vM": false,
+   "v1_in_uM": true,
+   "u1_equals_v1": false,
+   "uv1_zero": true
+  },
+  {
+   "module_dim": 2,
+   "ideal_dim": 2,
+   "u1_in_vM": true,
+   "v1_in_uM": false,
+   "u1_equals_v1": false,
+   "uv1_zero": true
+  },
+  {
+   "module_dim": 2,
+   "ideal_dim": 2,
+   "u1_in_vM": true,
+   "v1_in_uM": true,
+   "u1_equals_v1": true,
+   "uv1_zero": true
+  },
+  {
+   "module_dim": 1,
+   "ideal_dim": 3,
+   "u1_in_vM": true,
+   "v1_in_uM": true,
+   "u1_equals_v1": true,
+   "uv1_zero": true
+  }
+ ],
+ "seconds": 0.027
+}

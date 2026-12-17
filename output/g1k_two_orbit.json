@@ -1,0 +1,296 @@
+{
+ "lemma_G1k_A_orbit_sums": {
+  "odd_m_checked_max": 61,
+  "d_ge_3_parameter_pairs_checked": 41528,
+  "all_order_d2_and_18_images_ok": true,
+  "bad": []
+ },
+ "lemma_G1k_B_17_word_witness": {
+  "words": [
+   "",
+   "R",
+   "S",
+   "r",
+   "RR",
+   "RS",
+   "Sr",
+   "rr",
+   "RRS",
+   "Srr",
+   "RSRS",
+   "RSrS",
+   "SrSr",
+   "RRSRS",
+   "RRSrS",
+   "RSrrS",
+   "SrSrr"
+  ],
+  "symbolic_pairs": [
+   {
+    "word": "",
+    "alpha": 1,
+    "beta": 0,
+    "n": 0
+   },
+   {
+    "word": "R",
+    "alpha": 1,
+    "beta": 1,
+    "n": 1
+   },
+   {
+    "word": "S",
+    "alpha": -1,
+    "beta": 0,
+    "n": 0
+   },
+   {
+    "word": "r",
+    "alpha": 1,
+    "beta": -1,
+    "n": -1
+   },
+   {
+    "word": "RR",
+    "alpha": 1,
+    "beta": 2,
+    "n": 2
+   },
+   {
+    "word": "RS",
+    "alpha": -1,
+    "beta": -1,
+    "n": 1
+   },
+   {
+    "word": "Sr",
+    "alpha": -1,
+    "beta": -1,
+    "n": -1
+   },
+   {
+    "word": "rr",
+    "alpha": 1,
+    "beta": -2,
+    "n": -2
+   },
+   {
+    "word": "RRS",
+    "alpha": -1,
+    "beta": -2,
+    "n": 2
+   },
+   {
+    "word": "Srr",
+    "alpha": -1,
+    "beta": -2,
+    "n": -2
+   },
+   {
+    "word": "RSRS",
+    "alpha": 1,
+    "beta": 0,
+    "n": 2
+   },
+   {
+    "word": "RSrS",
+    "alpha": 1,
+    "beta": 2,
+    "n": 0
+   },
+   {
+    "word": "SrSr",
+    "alpha": 1,
+    "beta": 0,
+    "n": -2
+   },
+   {
+    "word": "RRSRS",
+    "alpha": 1,
+    "beta": 1,
+    "n": 3
+   },
+   {
+    "word": "RRSrS",
+    "alpha": 1,
+    "beta": 3,
+    "n": 1
+   },
+   {
+    "word": "RSrrS",
+    "alpha": 1,
+    "beta": 3,
+    "n": -1
+   },
+   {
+    "word": "SrSrr",
+    "alpha": 1,
+    "beta": -1,
+    "n": -3
+   }
+  ],
+  "forbidden_odd_divisors": [
+   1,
+   3,
+   5
+  ],
+  "identical_symbolic_pairs": [],
+  "m5_distinct_pairs": 17,
+  "m5_pairs": [
+   [
+    [
+     "rot",
+     0
+    ],
+    0
+   ],
+   [
+    [
+     "rot",
+     1
+    ],
+    1
+   ],
+   [
+    [
+     "refl"
+    ],
+    0
+   ],
+   [
+    [
+     "rot",
+     1
+    ],
+    4
+   ],
+   [
+    [
+     "rot",
+     2
+    ],
+    2
+   ],
+   [
+    [
+     "refl"
+    ],
+    1
+   ],
+   [
+    [
+     "refl"
+    ],
+    4
+   ],
+   [
+    [
+     "rot",
+     2
+    ],
+    3
+   ],
+   [
+    [
+     "refl"
+    ],
+    2
+   ],
+   [
+    [
+     "refl"
+    ],
+    3
+   ],
+   [
+    [
+     "rot",
+     0
+    ],
+    2
+   ],
+   [
+    [
+     "rot",
+     2
+    ],
+    0
+   ],
+   [
+    [
+     "rot",
+     0
+    ],
+    3
+   ],
+   [
+    [
+     "rot",
+     1
+    ],
+    3
+   ],
+   [
+    [
+     "rot",
+     2
+    ],
+    1
+   ],
+   [
+    [
+     "rot",
+     2
+    ],
+    4
+   ],
+   [
+    [
+     "rot",
+     1
+    ],
+    2
+   ]
+  ],
+  "all_odd_m_5_to_201_distinct17": true,
+  "bad_m": [],
+  "proof_note": "For odd m>=7 none of the collision moduli (all nonzero differences are <=6) divides m; m=5 is checked directly."
+ },
+ "empty_twin_reference": [
+  {
+   "m": 5,
+   "root_B8_classes": 4
+  },
+  {
+   "m": 7,
+   "root_B8_classes": 5
+  },
+  {
+   "m": 9,
+   "root_B8_classes": 6
+  },
+  {
+   "m": 11,
+   "root_B8_classes": 7
+  },
+  {
+   "m": 13,
+   "root_B8_classes": 8
+  },
+  {
+   "m": 17,
+   "root_B8_classes": 10
+  },
+  {
+   "m": 21,
+   "root_B8_classes": 10
+  }
+ ],
+ "conclusion": {
+  "odd_two_orbit_nonempty_T_Ecl_ge_17_PROVED": true,
+  "d_ge_3_bound": 18,
+  "d_eq_1_bound": 17,
+  "even_m_residual": "GOAL (orbit sums cover d odd>=3 and d>=4 even; d=2/d=1 even not handled here)"
+ },
+ "seconds": 0.12337231636047363
+}

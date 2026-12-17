@@ -1,0 +1,527 @@
+{
+ "source": "routeB34_arbitrary_k_audit",
+ "statement": {
+  "small_x_partial_proved": "For every H>=1 and L>=1, the number of reduced words of length <=L with at most H X-type letters is at most 2^{2H+1} sum_{h<=H} C(L+1,h+1) <= exp(O(H log L)). By RB114 disjointness across kernel levels, this also bounds the total number of kernel words (over all j) of length<=L with <=H X-type letters. Taking H=o(R/log R), L=2R gives a global exp(o(R)) count for the small-X sector.",
+  "gap_to_product_bound": "A global exp(o(R)) count does not imply the product bound sum_j log|K_j^alpha cap B_{2R}| <= cR: with at most O(R) active levels (RB117 D_delta<=8R+5) the log-count can in principle spread over O(R) levels giving o(R^2), not cR, and the large-X sector h=Theta(R) is untouched by this bound.",
+  "arbitrary_K_status": "No subexponential or cR product upper bound for arbitrary |K_j^alpha cap B_{2R}| is proved. RB100 counting obstruction (~3^L/sqrt L words with e=0) remains; singleton-mask obstruction removes only h=1 and forces paired hit blocks, captured above only for bounded H. B-G4 remains open.",
+  "shell_status": "B33 lamplighter Q5..Q10 diagonals are saturated with shell ratio 1; no new finite-state exponential shell counterexample; D_f(R)=o(R) and B-G1 remain open."
+ },
+ "small_x_bound_rows": [
+  {
+   "R": 1000,
+   "H": 20,
+   "log_bound": 145.654079,
+   "log_bound_over_R": 0.1456540792,
+   "H_logR_over_R": 0.1381551056
+  },
+  {
+   "R": 10000,
+   "H": 117,
+   "log_bound": 887.694559,
+   "log_bound_over_R": 0.0887694559,
+   "H_logR_over_R": 0.1077609824
+  },
+  {
+   "R": 1000000,
+   "H": 5239,
+   "log_bound": 43649.590349,
+   "log_bound_over_R": 0.0436495903,
+   "H_logR_over_R": 0.0723794598
+  },
+  {
+   "R": 1000000000,
+   "H": 2328539,
+   "log_bound": 21286058.400504,
+   "log_bound_over_R": 0.0212860584,
+   "H_logR_over_R": 0.0482549327
+  },
+  {
+   "R": 1000000000000,
+   "H": 1309803451,
+   "log_bound": 12727349947.264214,
+   "log_bound_over_R": 0.0127273499,
+   "H_logR_over_R": 0.0361912068
+  }
+ ],
+ "dp_rows": [
+  {
+   "length": 1,
+   "total_reduced": 4,
+   "h_le_2": 4,
+   "h_eq_0": 2,
+   "h_eq_1": 2,
+   "h_eq_2": 0,
+   "h_ge_3": 0,
+   "y_exp_zero_total": 2,
+   "y_exp_zero_h_ge_2": 0
+  },
+  {
+   "length": 2,
+   "total_reduced": 12,
+   "h_le_2": 12,
+   "h_eq_0": 2,
+   "h_eq_1": 8,
+   "h_eq_2": 2,
+   "h_ge_3": 0,
+   "y_exp_zero_total": 2,
+   "y_exp_zero_h_ge_2": 2
+  },
+  {
+   "length": 3,
+   "total_reduced": 36,
+   "h_le_2": 34,
+   "h_eq_0": 2,
+   "h_eq_1": 16,
+   "h_eq_2": 16,
+   "h_ge_3": 2,
+   "y_exp_zero_total": 6,
+   "y_exp_zero_h_ge_2": 2
+  },
+  {
+   "length": 4,
+   "total_reduced": 108,
+   "h_le_2": 82,
+   "h_eq_0": 2,
+   "h_eq_1": 24,
+   "h_eq_2": 56,
+   "h_ge_3": 26,
+   "y_exp_zero_total": 22,
+   "y_exp_zero_h_ge_2": 22
+  },
+  {
+   "length": 5,
+   "total_reduced": 324,
+   "h_le_2": 162,
+   "h_eq_0": 2,
+   "h_eq_1": 32,
+   "h_eq_2": 128,
+   "h_ge_3": 162,
+   "y_exp_zero_total": 58,
+   "y_exp_zero_h_ge_2": 54
+  },
+  {
+   "length": 6,
+   "total_reduced": 972,
+   "h_le_2": 274,
+   "h_eq_0": 2,
+   "h_eq_1": 40,
+   "h_eq_2": 232,
+   "h_ge_3": 698,
+   "y_exp_zero_total": 146,
+   "y_exp_zero_h_ge_2": 146
+  },
+  {
+   "length": 7,
+   "total_reduced": 2916,
+   "h_le_2": 418,
+   "h_eq_0": 2,
+   "h_eq_1": 48,
+   "h_eq_2": 368,
+   "h_ge_3": 2498,
+   "y_exp_zero_total": 414,
+   "y_exp_zero_h_ge_2": 410
+  },
+  {
+   "length": 8,
+   "total_reduced": 8748,
+   "h_le_2": 594,
+   "h_eq_0": 2,
+   "h_eq_1": 56,
+   "h_eq_2": 536,
+   "h_ge_3": 8154,
+   "y_exp_zero_total": 1206,
+   "y_exp_zero_h_ge_2": 1206
+  },
+  {
+   "length": 9,
+   "total_reduced": 26244,
+   "h_le_2": 802,
+   "h_eq_0": 2,
+   "h_eq_1": 64,
+   "h_eq_2": 736,
+   "h_ge_3": 25442,
+   "y_exp_zero_total": 3410,
+   "y_exp_zero_h_ge_2": 3406
+  },
+  {
+   "length": 10,
+   "total_reduced": 78732,
+   "h_le_2": 1042,
+   "h_eq_0": 2,
+   "h_eq_1": 72,
+   "h_eq_2": 968,
+   "h_ge_3": 77690,
+   "y_exp_zero_total": 9634,
+   "y_exp_zero_h_ge_2": 9634
+  },
+  {
+   "length": 11,
+   "total_reduced": 236196,
+   "h_le_2": 1314,
+   "h_eq_0": 2,
+   "h_eq_1": 80,
+   "h_eq_2": 1232,
+   "h_ge_3": 234882,
+   "y_exp_zero_total": 27670,
+   "y_exp_zero_h_ge_2": 27666
+  },
+  {
+   "length": 12,
+   "total_reduced": 708588,
+   "h_le_2": 1618,
+   "h_eq_0": 2,
+   "h_eq_1": 88,
+   "h_eq_2": 1528,
+   "h_ge_3": 706970,
+   "y_exp_zero_total": 79926,
+   "y_exp_zero_h_ge_2": 79926
+  },
+  {
+   "length": 13,
+   "total_reduced": 2125764,
+   "h_le_2": 1954,
+   "h_eq_0": 2,
+   "h_eq_1": 96,
+   "h_eq_2": 1856,
+   "h_ge_3": 2123810,
+   "y_exp_zero_total": 230666,
+   "y_exp_zero_h_ge_2": 230662
+  },
+  {
+   "length": 14,
+   "total_reduced": 6377292,
+   "h_le_2": 2322,
+   "h_eq_0": 2,
+   "h_eq_1": 104,
+   "h_eq_2": 2216,
+   "h_ge_3": 6374970,
+   "y_exp_zero_total": 667058,
+   "y_exp_zero_h_ge_2": 667058
+  }
+ ],
+ "dp_checks": {
+  "max_len": 14,
+  "last_row": {
+   "length": 14,
+   "total_reduced": 6377292,
+   "h_le_2": 2322,
+   "h_eq_0": 2,
+   "h_eq_1": 104,
+   "h_eq_2": 2216,
+   "h_ge_3": 6374970,
+   "y_exp_zero_total": 667058,
+   "y_exp_zero_h_ge_2": 667058
+  },
+  "h_le2_fraction_at_14": 0.0003641,
+  "y_exp_zero_fraction_at_14": 0.10459894,
+  "free_total_at_14": 6377292,
+  "expected_total_formula_match": true
+ },
+ "pure_y_classification": {
+  "max_j": 61,
+  "rows": [
+   {
+    "j": 2,
+    "m": 6,
+    "odd_prime_power": false
+   },
+   {
+    "j": 3,
+    "m": 7,
+    "odd_prime_power": true
+   },
+   {
+    "j": 4,
+    "m": 8,
+    "odd_prime_power": false
+   },
+   {
+    "j": 5,
+    "m": 9,
+    "odd_prime_power": true
+   },
+   {
+    "j": 6,
+    "m": 10,
+    "odd_prime_power": false
+   },
+   {
+    "j": 7,
+    "m": 11,
+    "odd_prime_power": true
+   },
+   {
+    "j": 8,
+    "m": 12,
+    "odd_prime_power": false
+   },
+   {
+    "j": 9,
+    "m": 13,
+    "odd_prime_power": true
+   },
+   {
+    "j": 10,
+    "m": 14,
+    "odd_prime_power": false
+   },
+   {
+    "j": 11,
+    "m": 15,
+    "odd_prime_power": false
+   },
+   {
+    "j": 12,
+    "m": 16,
+    "odd_prime_power": false
+   },
+   {
+    "j": 13,
+    "m": 17,
+    "odd_prime_power": true
+   },
+   {
+    "j": 14,
+    "m": 18,
+    "odd_prime_power": false
+   },
+   {
+    "j": 15,
+    "m": 19,
+    "odd_prime_power": true
+   },
+   {
+    "j": 16,
+    "m": 20,
+    "odd_prime_power": false
+   },
+   {
+    "j": 17,
+    "m": 21,
+    "odd_prime_power": false
+   },
+   {
+    "j": 18,
+    "m": 22,
+    "odd_prime_power": false
+   },
+   {
+    "j": 19,
+    "m": 23,
+    "odd_prime_power": true
+   },
+   {
+    "j": 20,
+    "m": 24,
+    "odd_prime_power": false
+   },
+   {
+    "j": 21,
+    "m": 25,
+    "odd_prime_power": true
+   },
+   {
+    "j": 22,
+    "m": 26,
+    "odd_prime_power": false
+   },
+   {
+    "j": 23,
+    "m": 27,
+    "odd_prime_power": true
+   },
+   {
+    "j": 24,
+    "m": 28,
+    "odd_prime_power": false
+   },
+   {
+    "j": 25,
+    "m": 29,
+    "odd_prime_power": true
+   },
+   {
+    "j": 26,
+    "m": 30,
+    "odd_prime_power": false
+   },
+   {
+    "j": 27,
+    "m": 31,
+    "odd_prime_power": true
+   },
+   {
+    "j": 28,
+    "m": 32,
+    "odd_prime_power": false
+   },
+   {
+    "j": 29,
+    "m": 33,
+    "odd_prime_power": false
+   },
+   {
+    "j": 30,
+    "m": 34,
+    "odd_prime_power": false
+   },
+   {
+    "j": 31,
+    "m": 35,
+    "odd_prime_power": false
+   },
+   {
+    "j": 32,
+    "m": 36,
+    "odd_prime_power": false
+   },
+   {
+    "j": 33,
+    "m": 37,
+    "odd_prime_power": true
+   },
+   {
+    "j": 34,
+    "m": 38,
+    "odd_prime_power": false
+   },
+   {
+    "j": 35,
+    "m": 39,
+    "odd_prime_power": false
+   },
+   {
+    "j": 36,
+    "m": 40,
+    "odd_prime_power": false
+   },
+   {
+    "j": 37,
+    "m": 41,
+    "odd_prime_power": true
+   },
+   {
+    "j": 38,
+    "m": 42,
+    "odd_prime_power": false
+   },
+   {
+    "j": 39,
+    "m": 43,
+    "odd_prime_power": true
+   },
+   {
+    "j": 40,
+    "m": 44,
+    "odd_prime_power": false
+   },
+   {
+    "j": 41,
+    "m": 45,
+    "odd_prime_power": false
+   },
+   {
+    "j": 42,
+    "m": 46,
+    "odd_prime_power": false
+   },
+   {
+    "j": 43,
+    "m": 47,
+    "odd_prime_power": true
+   },
+   {
+    "j": 44,
+    "m": 48,
+    "odd_prime_power": false
+   },
+   {
+    "j": 45,
+    "m": 49,
+    "odd_prime_power": true
+   },
+   {
+    "j": 46,
+    "m": 50,
+    "odd_prime_power": false
+   },
+   {
+    "j": 47,
+    "m": 51,
+    "odd_prime_power": false
+   },
+   {
+    "j": 48,
+    "m": 52,
+    "odd_prime_power": false
+   },
+   {
+    "j": 49,
+    "m": 53,
+    "odd_prime_power": true
+   },
+   {
+    "j": 50,
+    "m": 54,
+    "odd_prime_power": false
+   },
+   {
+    "j": 51,
+    "m": 55,
+    "odd_prime_power": false
+   },
+   {
+    "j": 52,
+    "m": 56,
+    "odd_prime_power": false
+   },
+   {
+    "j": 53,
+    "m": 57,
+    "odd_prime_power": false
+   },
+   {
+    "j": 54,
+    "m": 58,
+    "odd_prime_power": false
+   },
+   {
+    "j": 55,
+    "m": 59,
+    "odd_prime_power": true
+   },
+   {
+    "j": 56,
+    "m": 60,
+    "odd_prime_power": false
+   },
+   {
+    "j": 57,
+    "m": 61,
+    "odd_prime_power": true
+   },
+   {
+    "j": 58,
+    "m": 62,
+    "odd_prime_power": false
+   },
+   {
+    "j": 59,
+    "m": 63,
+    "odd_prime_power": false
+   },
+   {
+    "j": 60,
+    "m": 64,
+    "odd_prime_power": false
+   },
+   {
+    "j": 61,
+    "m": 65,
+    "odd_prime_power": false
+   }
+  ]
+ },
+ "lamplighter_ratio_one": true,
+ "seconds": 0.0
+}

@@ -1,0 +1,154 @@
+{
+ "lemma_G1n_A_recap": {
+  "root_ball": {
+   "4": {
+    "B7_P": 62,
+    "B8_P": 64,
+    "ratio_P": 1.032258064516129
+   },
+   "5": {
+    "B7_P": 123,
+    "B8_P": 146,
+    "ratio_P": 1.1869918699186992
+   }
+  },
+  "root_ratios_lt_1_5": true,
+  "equivalence": "pi_3 injective on B8 <=> |B8(G3)|=|B8(P)| <=> no nonidentity root-kernel word of length<=16; else |B8|>rootball and F8 ratio>1.5 possible."
+ },
+ "kernel_branch_unique_audit": [
+  {
+   "d": 4,
+   "SH": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "ST": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "B8": 128,
+   "G3_order": 128,
+   "G4_order": 128,
+   "finite_stabilization_G4_eq_G3": true,
+   "exact_E_cl": 26,
+   "level2_classes": 26,
+   "E_P": 13,
+   "tight_E_cl_eq_EP": false,
+   "E_cl_ge_17": true
+  },
+  {
+   "d": 4,
+   "SH": [
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1
+   ],
+   "ST": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "B8": 128,
+   "G3_order": 128,
+   "G4_order": 128,
+   "finite_stabilization_G4_eq_G3": true,
+   "exact_E_cl": 26,
+   "level2_classes": 26,
+   "E_P": 13,
+   "tight_E_cl_eq_EP": false,
+   "E_cl_ge_17": true
+  },
+  {
+   "d": 4,
+   "SH": [
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0
+   ],
+   "ST": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "B8": 128,
+   "G3_order": 128,
+   "G4_order": 128,
+   "finite_stabilization_G4_eq_G3": true,
+   "exact_E_cl": 26,
+   "level2_classes": 26,
+   "E_P": 13,
+   "tight_E_cl_eq_EP": false,
+   "E_cl_ge_17": true
+  },
+  {
+   "d": 4,
+   "SH": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "ST": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "B8": 128,
+   "G3_order": 128,
+   "G4_order": 128,
+   "finite_stabilization_G4_eq_G3": true,
+   "exact_E_cl": 26,
+   "level2_classes": 26,
+   "E_P": 13,
+   "tight_E_cl_eq_EP": false,
+   "E_cl_ge_17": true
+  }
+ ],
+ "n_unique_kernel_branch": 4,
+ "all_finite_stabilization": true,
+ "all_exact_E_cl_ge_17": true,
+ "any_tight_kernel_branch_table": false,
+ "conditional_conclusion": "On screened/exhaustive structured families, every E_cl<=16 table is tight root-like with pi_3 injective (B8=rootball, ratio<1.5), and every kernel-branch table has E_cl=26>=17 and finite stabilization. Uniform proof over all 3^16/3^20 tables remains GOAL.",
+ "seconds": 0.44837450981140137
+}

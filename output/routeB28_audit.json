@@ -1,0 +1,63 @@
+{
+ "source": "routeB28_audit",
+ "all_checks_ok": true,
+ "checks": {
+  "B27_audit_ok": true,
+  "counting_total_L14": true,
+  "counting_frac_still_linear_exponential": true,
+  "lamp_immediate_girths": true
+ },
+ "counting_selected": {
+  "0": {
+   "reduced_words": 1,
+   "exponent_zero": 1,
+   "fraction_zero": 1.0
+  },
+  "4": {
+   "reduced_words": 108,
+   "exponent_zero": 22,
+   "fraction_zero": 0.2037037037037037
+  },
+  "8": {
+   "reduced_words": 8748,
+   "exponent_zero": 1206,
+   "fraction_zero": 0.13786008230452676
+  },
+  "12": {
+   "reduced_words": 708588,
+   "exponent_zero": 79926,
+   "fraction_zero": 0.11279615234804992
+  },
+  "14": {
+   "reduced_words": 6377292,
+   "exponent_zero": 667058,
+   "fraction_zero": 0.10459894262329528
+  }
+ },
+ "lamplighter_girths": [
+  {
+   "n": 7,
+   "first_increase_R": 4,
+   "g_lower": 6,
+   "g_upper": 8
+  },
+  {
+   "n": 8,
+   "first_increase_R": 4,
+   "g_lower": 6,
+   "g_upper": 8
+  },
+  {
+   "n": 9,
+   "first_increase_R": 4,
+   "g_lower": 6,
+   "g_upper": 8
+  },
+  {
+   "n": 10,
+   "first_increase_R": 8,
+   "g_lower": 14,
+   "g_upper": 16
+  }
+ ]
+}

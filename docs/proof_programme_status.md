@@ -1204,3 +1204,580 @@ RA32 p-group order sharpening; RA33 metabelian bound; RA34 fixed-d
 Schreier bound; RA35 p-group linear-Cover bypass (ell=O(log n), with
 D'-NF excludes non-solvable non-VF). Restricted Burnside remains open
 for all-actions/multi-prime; census low-o high-ell examples computational.
+
+## Route C4 report (2026-12-17)
+See `docs/agent_routeC4_report.md`, `output/routeC4_*.json`.
+Proved C4-1 exact fusion identities; C4-2 metabelian finite-group
+counterexample with exponential F_N (only <=2 outer classes); C4-3
+polynomial fusion for torus lamplighters; C4-4/C4-5 conditional NF-n
+lamplighter fusion and shared-path metric access sharpening rate to
+c<ln2/4; C4-6 naive disjoint-addressing exp(O√R) model obstruction.
+Atlas/chief/small-level data computational. C-MH1'/MH2a/MH2b remain open.
+
+## G1g report (2026-12-17)
+See `docs/agent_g1g_report.md`, `output/g1g_*.json`.
+Proved G1g-A lifted section-sum homomorphism dihedral order d^2, closing
+all odd dihedral supports with d>=5 (all odd primes m>=5 and composite
+d>=5); residual exactly d=3 m=3c, |T|=c,2c (general GOAL). Proved/piece
+certified monomial d>=6 root-class >=17 (d>=17 analytic, 12..16 finite
+symbolic, 6..11 exact certificates), d=4,5 exhaustive LB19 standard
+pair supports; d3 outside beta. G3e-O3 sparse large-orbit mostly closed;
+residual dihedral d3 and wider decorated variants.
+
+## G3g report (2026-12-17)
+See `docs/agent_g3g_report.md`, `output/g3g_*.json`.
+Proved G3g-1 mealy section-descent/girth monotonicity/bounded-depth new
+short kernels + O6 wording correction (persistent old lifts possible);
+G3g-2 tight inflation depth bound; G3g-6 section-state dichotomy for
+tight non-finite g=1,2; G3g-7 root-multiplicity M bound and injective
+antipodal-free M=1 regime; G3g-9 inert fixed-letter non-splitting
+observation. O8 class-2 census 33 groups, 10 order64 conditional
+elimination, 23 residual; q11/odometer/A4 computations. G3 remains open.
+
+## G2f report (2026-12-17)
+See `docs/agent_g2f_report.md`, `output/g2f_*.json`.
+PFEC q9 binary all 117 short relators zero H-functional; Lemma G2f-1
+H^d/H^{d-9} splitting criterion 13+k; sample masks cleared incl
+near-tight via explicit pair. PFEC q9 full-section rotation constraints
+(e_H free,e_M rank16 kernel2); V-rank sampled. PFEC q11 72 vanishing
+roots reduce J2 to elementary abelian 2-kernel; 38 roots comp module
+tests. q5 order10 finite edge excluded by window; unsaturated residual
+open.
+
+## Route A8 report (2026-12-17)
+See `docs/agent_routeA8_report.md`, `output/routeA8_derived_depth.json`.
+Proved A8-RA29 level derived-length increment bound; A8-RA30 order-bit
+constraints on delta(k) and Bellaterra VF failure; A8-RA31 regular-branch
+section inclusions (no rate); A8-RA32 commutator-depth recurrence => linear
+delta under hypotheses. Named/tiny tables computational; D'-NF refined
+to O3a-O3d gaps (branch recurrence, tame tower classification, slow-order
+exclusion, subsequence/rate).
+
+## Route A7 report (2026-12-17)
+See `docs/agent_routeA7_report.md`, `output/routeA7_*.json`.
+Proved A7-RA29 depth-marker obstruction k(R)=o(R); A7-RA30 no A=1
+branching localization (A≥2); A7-RA31 p-group partition cap
+τ≤B_p(p^r)≤p^{r(r+1)/2}, window r=Ω(√log R); A7-RA32 exact LTS/
+LTS-mult/WS conjectures for O1/O2; scaling computations show no
+positive-density localized supply yet.
+
+## Route B6 report (2026-12-17)
+See `docs/agent_routeB6_report.md`, `output/routeB6_*.json`.
+Proved RB34 free/free-product direct shell theorem (Theta(λ^R/R)
+classes, uniform shell ratio>1; conditional quotient FC; unconditional
+F2/Bellaterra); RB35 actual W3/W4 FC failure at R1 and 53.5%/36.4%
+ball merge at R8, composite N_glob data; RB36 class-fiber bound
+M≤N_glob F_Q^max and exponential max fibers in free groups/Free
+products showing typical FC insufficient for worst-case M. B-G1/B-G2/
+B-G4 remain open.
+
+## Route C5 report (2026-12-17)
+See `docs/agent_routeC5_report.md`, `output/routeC5_*.json`.
+Proved C5-1 wreath-exponent critical-depth outer fusion bound
+F_N≤L_d^{nr} polynomial at d^n≤CR; C5-2 critical-depth SD reduction
+under level-ball growth + abelian G' or subexp M; C5-3 double-defect
+factorization |L|=M F c; C5-4 general shared-path access; C5-6 cyclotomic
+finite-group exponential ball with linear classes. C5-5 Basilica delay
+computational/conditional. Deep C-MH gates remain open.
+
+## Route D3 report (2026-12-17)
+See `docs/agent_routeD3_report.md`, `output/routeD3_*.json`.
+Proved D3-1 nonabelian wreath obstruction; D3-2 diagonal subdirect
+normal form of finite rigid stabilizers; D3-3 tame D-A' cases (Bellaterra
+fake rigid caveat); D3-5 regular-branch depth1 localization linear;
+D3-6 multiset wall no support/multiset proof of D-C from type-poorness;
+D3-7 root-action and D3-8 section closure partial intransitive facts;
+D3-9 computational non-level-transitive examples. D-A', D-C, D-intrans
+remain open.
+
+## Route C6 report (2026-12-17)
+See `docs/agent_routeC6_report.md`, `output/routeC6_*.json`.
+Proved C6-1 Zsigmondy/prime-smoothness obstruction to transitive
+cyclotomic layers in fixed-alphabet finite-state automata; C6-2 exact
+max-fibre/collision criterion c_N≥|L|/M_Q≥|L|²/Σl_C². Critical/branch
+ball growth and growing inner M_N data computational; supercritical
+fusion, asymptotic M_N, general collision/chief term open.
+
+## G1h report (2026-12-17)
+See `docs/agent_g1h_report.md`, `output/g1h_*.json`.
+Proved G1h-A E_cl^{G3}(B5)≥18 for all odd m≥3 all proper T, closing all
+odd-m dihedral residual incl d=3/m=3; G1h-B even m d≥3 closed; G1h-C
+even d=2 abelian order N criterion N≥9 closes, N=8 residual; monomial
+d4,5 wider screens computational (low cases all ratio<1.5); G3e-O3
+clarified standard vs general generating/decorated residual.
+
+## G2g report (2026-12-17)
+See `docs/agent_g2g_report.md`, `output/g2g_*.json`.
+Proved G2g-1 pair-sum obstruction; exhaustive size-9 q9 scan + 800-mask
+pair certificate => E_cl≥17 for all 262,140 binary H-section masks with
+H^9≠1 (H^9=1 four masks finite/LB26): q9 binary family CLOSED. q11
+2-kernel visibility conditional, multi-extra probes computational; q5
+acyclic finite-tower theorem; cyclic q5 edge remains GOAL.
+
+## Route B7 report (2026-12-17)
+See `docs/agent_routeB7_report.md`, `output/routeB7_*.json`.
+Proved RB37 shell mechanism split M1/M2/M3 (m4 M1=0 quotient-class
+enlargement dominates); RB38 ball-size sandwich for composite N_glob;
+RB39 centralizer-orbit lower bound showing typical FC cannot give
+uniform subexp max fiber; RB40 moving-M lower anchor. B-G1/B-G2/B-G4
+remain open.
+
+## Route A9 report (2026-12-17)
+See `docs/agent_routeA9_report.md`, `output/routeA9_ra32_and_tame.json`.
+Proved RA33 regular-branch congruence self-similarity conditional
+St(r)≤K' giving linear delta; named branch conditional statuses;
+full classification a2t_0a03 (solvable length3 infinite); a2t_a15
+computational log pattern; RA36 subsequence/all-k. D'-NF refined into
+branch/LT/general pending O3a-O3d.
+
+## G2h report (2026-12-17)
+See `docs/agent_g2h_report.md`, `output/g2h_*.json`.
+Computational q11 shared dim21 B_HM on 12 roots; four cyclic q5
+perturbations none order2/10 E≤16; q9 discrete I/M V-rank0 on 9 masks
+and g2c M-section sanity; exact-class implications restated. No new
+universal theorem; F8-G2 residual unchanged.
+
+## G1i report (2026-12-17)
+See `docs/agent_g1i_report.md`, `output/g1i_*.json`.
+Proved G1i-A 8|N alternating-sum for even d=2; G1i-B N=8 commutator
+17th class / N≥16 abelian count, closing all even m≥4 dihedral cases;
+standard dihedral template closed all m≥4 all proper T. Monomial d4,5
+exact finite low tables obstruction and screens computational; G3e-O3
+general generating/decorated residual clarified.
+
+## Route D4 report (2026-12-17)
+See `docs/agent_routeD4_report.md`, `output/routeD4_*.json`.
+Proved D4-1/D4-2 section/cycle-product word budget KR; D4-3 cycle
+products do not escape multiset wall under type-poorness (caveat);
+D4-4 binary Goursat graph rigidity; D4-5 finite-quotient fake-kernel
+tests; D4-6 pro-2 section quotient obstruction for ternary intransitive
+candidates. D-C, D-A', D-intrans remain open.
+
+## Route C7 report (2026-12-17)
+See `docs/agent_routeC7_report.md`, `output/routeC7_*.json`.
+Proved C7-1 diameter+entropy reduction for critical-depth ball growth;
+C7-2 unipotent rank bound o_N≤(pm)^{r0}, polynomial supercritical
+outer fusion at n=Θ(R),m=O(n). Diameter/inner M_N/M_Q asymptotics
+computational/open; C-MH gates remain open.
+
+
+## Route A10 report (2026-12-17)
+See `docs/agent_routeA10_report.md`, `scripts/routeA10_tame_and_branch.py`, `output/routeA10_tame_and_branch.json`.
+Proved A10-RA37 conditional infinity mechanism for a2t_a15 (`w_k` root permutations; verified k≤6); A10-RA34 infinite-abelianization obstruction to RA32-H1/RA33 CSP `St(r)≤K'` (Basilica obstructed; Grig/GS3/FG uninhibited but CSP open). Computational slow-order surveys and tiny derived tables (binary a3 candidates, a3t/a2t records). Solvability/VF/CSP remain open.
+
+
+## Route B8 report (2026-12-17)
+See `docs/agent_routeB8_report.md`, `scripts/routeB8_*.py`, `output/routeB8_*.json`.
+Proved RB41 two-level M2 counting bound `(r_D-u_D)/F_shell≤b_D≤r_D` (M2≥(r_old-U)/F_shell); W3/W4 R8→10 mechanisms; RB42 exact short centralizer balls and actual-tower Fmax lower bounds; RB43 rate-gap exclusion of fixed W1 bottom in window; RB44 centralizer-explosion necessary condition for uniform subexp Fmax. All B gates remain open; no T/F8 closure.
+
+
+## Route D5 report (2026-12-17)
+See `docs/agent_routeD5_report.md`, `scripts/routeD5_audit.py`, `output/routeD5_audit.json`.
+Growth correction: Grigorchuk and FG have intermediate word growth (not exponential); exponential branch cases are GS3, Basilica, Hanoi3. Proved D5-1 (type-poor ⇔ subexponential new sphere types, H5 equivalent to type-richness), D5-4/D5-5 tame just-infinite and diagonal subdirect normal form, D5-7 a2t_0a03 section-closure loop equals G; D5-2/3/6/8 computational/conditional. D-C, D-A', D-intrans remain open.
+
+
+## Route D6 report (2026-12-17)
+See `docs/agent_routeD6_report.md`, `scripts/routeD6_audit.py`, `output/routeD6_audit.json`.
+Computational GS3/Hanoi new-sphere windows; negative audit of free assignment multiplicity; Basilica infinite-index localization obstruction; just-infinite infinite-abelianization ⇒ Z and finite-abelianization/non-solvable diagonal reduction for D-A′; local transitivity criterion D6-6 and ternary spine-orbit lemma D6-7; D6-D proposed dichotomy GOAL. D-C, D-A′, D-intrans remain open.
+
+
+## Route B9 report (2026-12-17)
+See `docs/agent_routeB9_report.md`, `scripts/routeB9_*.py`, `output/routeB9_*.json`.
+Proved RB45 rate form of centralizer-fiber obstruction; computed length-10 commuter W of X in W1..W6 and truncated centralizer balls; RB46 injective first-step collapse `N_{D,D-2}=N_{D-1,D-2}` (general `≤min` bound withdrawn; corrected to product sandwich); RB47 exact W4 M2 absorption U=37,674 and surviving profiles. B-G1/B-G2/B-G4 remain open.
+
+
+## G1j report (2026-12-17)
+See `docs/agent_g1j_report.md`, `scripts/g1j_*.py`, `output/g1j_*.json`.
+Proved exact metabelian/semidirect conjugacy criterion for dihedral templates (validated regular D3 E_cl59); exact computational closures of regular D_m m5..13, alternative D5 pair, non-twin decorated two-orbit cases (all exact E_cl≥20 in window); monomial d4,5 bit-constant/random/mutation screens and exact low obstructions; uniform all-table/general generating/O4 remain GOAL.
+
+
+## Route A11 report (2026-12-17)
+See `docs/agent_routeA11_report.md`, `scripts/routeA11_tame_proofs.py`, `output/routeA11_tame_proofs.json`.
+SLP root period for a2t_a15 to k=16/24 (unproved); PROVED a3t_22a finite order48 and a3t_d50e infinite solvable length3; a3_cafed quotient of VF open; binary a3_b643/a3_cc linear-ell-compatible; small-r CSP lower bounds r≥4/3/3; Basilica RA34 and WB-R candidate. D'-NF open.
+
+
+## Route B10 report (2026-12-17)
+See `docs/agent_routeB10_report.md`, `scripts/routeB10_*.py`, `output/routeB10_*.json`.
+Corrected composite sandwich RB48.1 (`N_{D-1,D-2}≤N_{D,D-2}≤N_{D,D-1}N_{D-1,D-2}`), refuting B9 min bound; section recursion reduces `[X,W]=1` to five-token TI (verified D≤30, conditional all D); exact shell recurrence RB50 `Δf_D=Δf_{D-1}+E_lift+M1+M2` and resolved W2-W4 terms; immediate two-level fibers RB49 small in tested models. B gates remain open.
+
+
+## Route A12 report (2026-12-17)
+See `docs/agent_routeA12_report.md`, `scripts/routeA12_followup.py`, `output/routeA12_followup.json`.
+Depth-2 portrait collision blocks naive a2t_a15 invariant; a3_cafed no short relator ≤8 at level8 (injectivity open); GS3/FG level4 orders allow r=3 containment (tests timed out, no verdict); Basilica derived series/abelianization finite data; WB-R open.
+
+## Route C8 report (2026-12-17)
+See `docs/agent_routeC8_report.md`, `scripts/routeC8_*.py`, `output/routeC8_*.json`.
+Proved ball domination and subexp/diameter obstruction (Grigorchuk literature-conditional); H1⇒H2⇒H3/H4 hierarchy; abelian p-layer unipotent fusion bounds (proof patched away from false f=pB step); bounded-class extension; nonabelian M_N/M_Q bounds and wreath counterexample to outer-fusion control; chief-layer c_N bound and critical-depth criterion conditional on log|G_n''|=o(R); corrected reversed C6/C7 collision chain. C-MH gates remain open.
+
+
+## Route B11 report (2026-12-17)
+See `docs/agent_routeB11_report.md`, `scripts/routeB11_*.py`, `output/routeB11_*.json`.
+Proved RB51 `[X_D,W_D]=1` all D by parity section induction (TI upgraded PROVED); RB52 successive centralizer commuters at lengths10,11,12, `<X,W,V>` covers25/27 W2 R12; RB53 fixed-radius cumulative shell identity and diagonal two-parameter requirement. B gates remain open.
+
+
+## Route B12 report (2026-12-17)
+See `docs/agent_routeB12_report.md`, `scripts/routeB12_*.py`, `output/routeB12_*.json`.
+Proved RB54 all-depth commutation of V,Z with X and `<X,W,V,Z>` covers all 27 W2 R12 commuters; RB55 free-deficit bound `N_{m,m-1}≤δ_{m-1}-δ_m+1` and conditional subexp criterion; RB56 restatement. B gates remain open.
+
+
+## Route A13 report (2026-12-17)
+See `docs/agent_routeA13_report.md`, `scripts/routeA13_followup.py`, `output/routeA13_followup.json`.
+Proved parity conservation law for a2t_a15 reducing all-k to Q_fixed=0 (checked k≤6); a3_cafed length≤10 search 0 hits; GS3 r=3 level4 containment finite test true, FG/Grig open; Basilica WB-R open.
+
+
+## Route C9 report (2026-12-17)
+See `docs/agent_routeC9_report.md`, `scripts/routeC9_*.py`, `output/routeC9_*.json`.
+Proved C9-1 subexp H2/H3/H4 obstructions; conditional C9-2 lamplighter critical-depth H3/H4 failure under NF-n; C9-3 just-infinite branch obstruction to log|G_n''|=o(R); C9-4 ball-local chief/collision refinement; C9-5 supercritical exponent correction. Hybrid Hcrit-or-Hsuper criterion GOAL; C-MH gates open.
+
+
+## Route D7 report (2026-12-17)
+See `docs/agent_routeD7_report.md`, `scripts/routeD7_audit.py`, `output/routeD7_audit.json`.
+D7-1 realizability obstruction; D7-2 Basilica B_n' generator data; D7-3 finite-abelianization D-A′ reduction; D7-4/D7-5 spine/parity finite data and obstructions. D-C, D-A′, D-intrans remain open.
+
+
+## Route A14 report (2026-12-17)
+See `docs/agent_routeA14_report.md`, `scripts/routeA14_followup.py`, `output/routeA14_followup.json`.
+PROVED a3_cafed non-injective via (ABC)^4=1 exact identities (proper quotient of infinite P); a2t_a15 Q_fixed 3-state formula through k≤7; CSP/Basilica finite data only; D'-NF open.
+
+
+## G1k report (2026-12-17)
+See `docs/agent_g1k_report.md`, `scripts/g1k_*.py`, `output/g1k_*.json`.
+Proved G1k-A/B/C closure of all odd-m nonempty-T two-orbit decorated D_m (E_cl≥17/18), G1k-D classification of odd D_m transitive actions, G1k-E regular D_m T=<r>/reflected coset E_cl≥17 all odd m≥5; monomial d4,5 and regular rows computational screens; even-m/arbitrary T/O4/uniform monomial remain GOAL.
+
+
+## Route A15 report (2026-12-17)
+See `docs/agent_routeA15_report.md`, `scripts/routeA15_followup.py`, `output/routeA15_followup.json`.
+Proved P≅D8 *_C2 (C2×C2) virtually free and G strict quotient of P via exact length-20 relator (ABCAB)^4=1; ell=3 through level8 (candidate solvable length3); a2t_a15 Q_fixed/CSP/Basilica unchanged. D'-NF open.
+
+
+## Route D8 report (2026-12-17)
+See `docs/agent_routeD8_report.md`, `scripts/routeD8_*.py`, `output/routeD8_*.json`.
+Faithful GS3/Hanoi level6 sphere windows; Basilica B_n' small-level distortion data; 29-fingerprint D-A' scan; aggregate period-2 parity profile for a2t_a15 w_k through k≤6; all computations finite, D gates open.
+
+
+## Route A16 report (2026-12-17)
+See `docs/agent_routeA16_report.md`, `scripts/routeA16_followup.py`, `output/routeA16_followup.json`.
+Reduced-P search to syllable10 no new relators; P2 unclassified; a2t_a15 transducer hierarchy obstruction; CSP/Basilica unchanged.
+
+
+## Route C10 report (2026-12-17)
+See `docs/agent_routeC10_report.md`, `scripts/routeC10_*.py`, `output/routeC10_*.json`.
+Proved C10-1 entropy-dilution barriers, C10-2 separating-depth/entropy matching criterion for H2-o/H3, C10-3 ball-local inner-defect bounds; Basilica level5 |G''|=2^12 ratio .375 computed. H2/H2-o, wreath finite-state realization, C-MH gates remain open.
+
+
+## Route B13 report (2026-12-17)
+See `docs/agent_routeB13_report.md`, `scripts/routeB13_*.py`, `output/routeB13_*.json`.
+Exact W2 centralizer structure (order3.5M, four-word index108); free-deficit monotonicity/stabilization D_δ(R) and drop bounds; class-count monotonicity/fixed-R stabilization. B gates remain open.
+
+
+## Route D9 report (2026-12-17)
+See `docs/agent_routeD9_report.md`, `scripts/routeD9_audit.py`, `output/routeD9_audit.json`.
+D9-1 witnesses; D9-2 Basilica conjugates fail; D9-3 PROVED abstract coset-tree counterexample to D-A′ without finite-state (SL(3,Z)); D9-4/D9-5 Q_fixed balanced/parity k≤7. D gates remain open.
+
+
+## Route C11 report (2026-12-17)
+See `docs/agent_routeC11_report.md`, `scripts/routeC11_*.py`, `output/routeC11_*.json`.
+Proved C11-1 approximate-kernel H2-o criterion; C11-2 solvable derived-layer constraint o_{Q'}>1; C11-3 Basilica G'' recurrence Ω(2^n) under standard weak branch. H2/H2-o, nonabelian inner mechanisms, C-MH gates remain open.
+
+
+## Route D10 report (2026-12-17)
+See `docs/agent_routeD10_report.md`, `scripts/routeD10_audit.py`, `output/routeD10_audit.json`.
+a3_cafed finite-state D-A' candidate data; witness obstruction unchanged; aggregate parity profile not closed under F (6/14 conflicts); D gates open.
+
+
+## Route B14 report (2026-12-17)
+See `docs/agent_routeB14_report.md`, `scripts/routeB14_*.py`, `output/routeB14_*.json`.
+Length13 commuters reduce W2 centralizer index to 3; kernel-girth equivalence RB61 and exact g_D bounds; conditional diagonal class-stabilization criterion RB62; B gates open.
+
+
+## G1l report (2026-12-17)
+See `docs/agent_g1l_report.md`, `scripts/g1l_*.py`, `output/g1l_*.json`.
+Closed all even-m two-orbit decorated D_m; proved multi-orbit projection/O4 closure for standard dihedral templates; regular Phi_2 closure and d=1 Rsub; monomial adversarial search. Exceptional regular splits/general generating pairs/non-orbit columns/uniform monomial remain open.
+
+
+## Route A17 report (2026-12-17)
+See `docs/agent_routeA17_report.md`, `scripts/routeA17_followup.py`, `output/routeA17_followup.json`.
+Reduced-P search syllable12 no new relators; level9 |G9|=2^14 ell3; a2t_a15 parity profile k≤10; CSP/Basilica unchanged.
+
+
+## Route A18 report (2026-12-17)
+See `docs/agent_routeA18_report.md`, `scripts/routeA18_followup.py`, `output/routeA18_followup.json`.
+Level10/11 orders 2^15/2^16 ell3; reduced-P search syllable13 no new relators; richer descriptor conflict; CSP/Basilica unchanged.
+
+
+## Route C12 report (2026-12-17)
+See `docs/agent_routeC12_report.md`, `scripts/routeC12_*.py`, `output/routeC12_*.json`.
+Proved C12-1 lower-central stratified inner bound; C12-2 second-moment H2-o criterion; C12-3 abstract solvable o_{Q'}=2 large-inner family; C12-4 Basilica weak-branch from Mealy recursion (C11-3 unconditional). C gates remain open.
+
+## Route B15 report (2026-12-17)
+See `docs/agent_routeB15_report.md`, `scripts/routeB15_*.py`, `output/routeB15_*.json`.
+R14 exonerations leave W2 centralizer index3 open with missing length≥15; RB64 relator/kernel girth sandwich; RB65 restatement; B gates open.
+
+
+## Route B16 report (2026-12-17)
+See `docs/agent_routeB16_report.md`, `scripts/routeB16_*.py`, `output/routeB16_*.json`.
+Proved RB66 all-D commutation of four R13 words via periodic rules; light R15 probe no index3 fill; RB67 girth sandwich; RB68 restatement. B gates open.
+
+## Route D11 report (2026-12-17)
+See `docs/agent_routeD11_report.md`, `scripts/routeD11_audit.py`, `output/routeD11_audit.json`.
+D11-1 structural recursions A=(C,SC),C=(A,A),S=(1,1)σ for a3_cafed; D11-2 non-monotone finite kernels; depth-2 descriptor conflict; D gates open.
+
+
+## Route C13 report (2026-12-17)
+See `docs/agent_routeC13_report.md`, `scripts/routeC13_*.py`, `output/routeC13_*.json`.
+Proved C13-1 fixed-stratum scaling obstruction for just-infinite towers; exact small strata masses, Basilica n2 kernel/collision test, small p-group o_N search. C gates remain open.
+
+
+## G1m report (2026-12-17)
+See `docs/agent_g1m_report.md`, `scripts/g1m_*.py`, `output/g1m_*.json`.
+Regular exceptions mod-M certificates; exhaustive D5 two-reflection; PROVED automatic orbit preservation and O4 reduction; PROVED monomial root-ball ratio reduction to kernel word length≤16; remaining GOAL.
+
+
+## Route A19 report (2026-12-17)
+See `docs/agent_routeA19_report.md`, `scripts/routeA19_a3cafed_structure.py`, `output/routeA19_a3cafed_structure.json`.
+a3_cafed St(1)=<A,A',C>, K' generated by U=[C,A],V=[C,A'] with [U,V]≠1 (K not metabelian, but ell(G)=3 not refuted); level data/status open.
+
+
+## Route B17 report (2026-12-17)
+See `docs/agent_routeB17_report.md`, `scripts/routeB17_*.py`, `output/routeB17_*.json`.
+Proved RB69 universal commuter product lower bound (6448 by R50 every W_D) and sharpened centralizer rate criterion γ<β/2 ⇒ exponential Fmax; 45/119 R14 W2 commuters fail to lift to W3-6. B gates open.
+
+
+## Route C14 report (2026-12-17)
+See `docs/agent_routeC14_report.md`, `scripts/routeC14_*.py`, `output/routeC14_*.json`.
+Proved C14-1 o_{Q'}≥p² for finite p-groups with nonabelian derived subgroup; C14-2 reduces stratified exponential d_N to one stratum ratio; H2/realization open.
+
+
+## Route A20 report (2026-12-17)
+See `docs/agent_routeA20_report.md`, `scripts/routeA20_a3cafed_derived.py`, `output/routeA20_a3cafed_derived.json`.
+W=[U,V]∈G'' nontrivial; finite G_n'' elementary abelian rank n-3 through n9, ell3 through n11; G''≤St(2); abelianity/infinity D-A′ open.
+
+
+## Route B18 report (2026-12-17)
+See `docs/agent_routeB18_report.md`, `scripts/routeB18_*.py`, `output/routeB18_*.json`.
+Proved RB71 centralizer short-ball upper bounds and bounded D_δ⇒γ=0; exact W2/W3 full centralizer orders/index growth; B gates open.
+
+
+## Route C15 report (2026-12-17)
+See `docs/agent_routeC15_report.md`, `scripts/routeC15_*.py`, `output/routeC15_*.json`.
+C15-1 p=2 o=4 modular reduction; C15-2 shallow lower-central stratum obstruction; partial order-256 scan; H2/realization open.
+
+
+## G1n report (2026-12-17)
+See `docs/agent_g1n_report.md`, `scripts/g1n_*.py`, `output/g1n_*.json`.
+G1n-A kernel-branch equivalence; stored low kernel tables finite E_cl26; G1n-B level-truncation class lifting; striking D5 decorated table closed by level-2 quotient 61 classes; random exceptional mod-M certificates; remaining GOAL.
+
+
+## Route A21 report (2026-12-17)
+See `docs/agent_routeA21_report.md`, `scripts/routeA21_a3cafed_diag.py`, `output/routeA21_a3cafed_diag.json`.
+Proved G''≤St(3); finite-level diagonal depth-3 sections D_{n-3} elementary abelian; DIAG3 conditional proves ell(G)=3; all-n proof/infinity/D-A' open.
+
+
+## Route B19 report (2026-12-17)
+See `docs/agent_routeB19_report.md`, `scripts/routeB19_*.py`, `output/routeB19_*.json`.
+Exact kernel girths g2=3,g3=5; RB75 exact centralizer lift obstruction and R14 lift-cost gap; B gates open.
+
+
+## Route B20 report (2026-12-17)
+See `docs/agent_routeB20_report.md`, `scripts/routeB20_*.py`, `output/routeB20_*.json`.
+Proved RB77 exact commutator image/fixed kernel sizes, cycle recurrence, centralizer extension and short-ball kernel-product bound; surjectivity verified D2,3; B gates open.
+
+
+## Route C16 report (2026-12-17)
+See `docs/agent_routeC16_report.md`, `scripts/routeC16_*.py`, `output/routeC16_*.json`.
+C16-1 p=2 o=4 module dim2-4 and full order-256 scan zero; C16-2 requires exponential lower-central factor at superlog depth; H2/realization open.
+
+
+## G1o report (2026-12-17)
+See `docs/agent_g1o_report.md`, `scripts/g1o_*.py`, `output/g1o_*.json`.
+Kernel branch audit/hypothesis K; m4 regular exhaustive d2 mod8 and m5 d5 sample; decorated D5 low pair-LB closed by level2 quotients; remaining GOAL.
+
+
+## Route C17 report (2026-12-17)
+See `docs/agent_routeC17_report.md`, `scripts/routeC17_*.py`, `output/routeC17_*.json`.
+C17-1 unique dim2 module for p=2 o=4; C17-2 separating-depth criterion and correction downgrading C13-3 depth10 numbers to quotient approximations; H2/deep/realization open.
+
+
+## Route C18 report (2026-12-17)
+See `docs/agent_routeC18_report.md`, `scripts/routeC18_ball_depth11.py`, `output/routeC18_ball_depth11.json`.
+C18-1 residual dim2 square constraints; depth11 quotient ball 7545 not separation; H2/deep/realization open.
+
+
+## Route D12 report (2026-12-17)
+See `docs/agent_routeD12_report.md`, `scripts/routeD12_audit.py`, `output/routeD12_audit.json`.
+D12-1 conditional H_N ⇒ a3_cafed virtually solvable (D-A′ holds); finite evidence; D12-3 alternating GS3 family nonexponential; D12-4 cycle-type period-2 fails level6. D gates open.
+
+
+## Route B21 report (2026-12-17)
+See `docs/agent_routeB21_report.md`, `scripts/routeB21_*.py`, `output/routeB21_*.json`.
+Corrected B20 commutator image formula RB79.1; proved D4 centralizer extension surjectivity; exact sparse K2^α ball counts. B gates open.
+
+
+## Route A22 report (2026-12-17)
+See `docs/agent_routeA22_report.md`, `scripts/routeA22_a3cafed_sections.py`, `output/routeA22_a3cafed_sections.json`.
+Exact partial diagonal depth-3 sections/commutators; finite n≤13 formulas and dihedral quotients D_m; ord_n(AB) formula n≤16. G'' abelianity/infinity/all-n structural conjecture open.
+
+
+## Route D13 report (2026-12-17)
+See `docs/agent_routeD13_report.md`, `scripts/routeD13_audit.py`, `output/routeD13_audit.json`.
+PROVED D13-1/2: a3_cafed normalizes abelian XOR translation subgroup T, G/T quotient of D∞, hence G'''=1, solvable length≤3, finite or virtually solvable, satisfies D-A′. Main finite-state D-A′ candidate resolved affirmatively.
+
+
+## Route B22 report (2026-12-17)
+See `docs/agent_routeB22_report.md`, `scripts/routeB22_*.py`, `output/routeB22_*.json`.
+RB82 K3^α ball and sparse K2/K3/K4 hierarchy, centralizer finite bound45 at R5; RB83 D5 kernel-power lifts pass; B gates open.
+
+
+## Route B23 report (2026-12-17)
+See `docs/agent_routeB23_report.md`, `scripts/routeB23_*.py`, `output/routeB23_*.json`.
+Proved D5 centralizer surjectivity via all349 generator lifts; RB86 K4-6 trivial through R20 and sparse hierarchy. B gates open.
+
+
+## Route B24 report (2026-12-17)
+See `docs/agent_routeB24_report.md`, `scripts/routeB24_*.py`, `output/routeB24_*.json`.
+RB88 D6 kernel-power lifts; RB89 centralizing-kernel length intervals h_j; B gates open.
+
+
+## Route A23 report (2026-12-17)
+See `docs/agent_routeA23_report.md`, `scripts/routeA23_a3cafed_proof.py`, `output/routeA23_a3cafed_proof.json`.
+MAJOR: PROVED for all m D_m=<<S>>=H_m elementary abelian order2^m, whence a3_cafed is infinite, N=<<S>>^G abelian, G/N dihedral, G'' abelian, G'''=1, ell(G)=3, DIAG3 all n. a3_cafed fully resolved (infinite solvable length3); exact |G_n| formula/AB auxiliary open.
+
+
+## Route B25 report (2026-12-17)
+See `docs/agent_routeB25_report.md`, `scripts/routeB25_*.py`, `output/routeB25_*.json`.
+MAJOR: PROVED all-D centralizer extension surjectivity via unique maximal X-cycle and two-support coboundary; exact all-D centralizer order recursion. Remaining B gates short-ball/girth/shell open.
+
+
+## Route B26 report (2026-12-17)
+See `docs/agent_routeB26_report.md`, `scripts/routeB26_*.py`, `output/routeB26_*.json`.
+RB94 section localization and local <b>∩C(a)={1}; RB95 lamplighter girth/fiber probe; B gates open.
+
+
+## Route B27 report (2026-12-17)
+See `docs/agent_routeB27_report.md`, `scripts/routeB27_*.py`, `output/routeB27_*.json`.
+RB97 maximal-cycle segment dichotomy; RB98 exact X_D cycle spectra through D6; short K_j^α count/gamma open.
+
+
+## Route A24 report (2026-12-17)
+See `docs/agent_routeA24_report.md`, `scripts/routeA24_a2t_proof.py`, `output/routeA24_a2t_proof.json`.
+MAJOR: PROVED all-k Q_fixed(w_k)=0 via T_a²=id and 48-state portrait lemma; RA37 unconditional ⇒ ord_n(y)≥2^n ⇒ a2t_a15 infinite. Solvability/VF/type open; CSP/Basilica unchanged.
+
+
+## Route B28 report (2026-12-17)
+See `docs/agent_routeB28_report.md`, `scripts/routeB28_*.py`, `output/routeB28_*.json`.
+RB100 counting obstruction (length+exponent leaves ~3^L/√L words); RB101 lamplighter girths; B gates open.
+
+
+## Route D14 report (2026-12-17)
+See `docs/agent_routeD14_report.md`, `scripts/routeD14_audit.py`, `output/routeD14_audit.json`.
+PROVED small-sweep D-A′ candidates have infinite rigid stabilizers (removed); GS3 explicit rigid element; a2t_a15 transient order2 rigid kernels levels4-7. D-C/D-A′ general/D6-D open.
+
+
+## G1p report (2026-12-17) — F8 REFUTED
+See `docs/agent_g1p_report.md`, `scripts/g1p_*.py`, `output/g1p_*.json`.
+F8 as stated is FALSE: 8 3-state D3 two-reflection non-finite tables satisfy full window with exact E_cl^{G3}(B8)=16<17. Monomial hypotheses K/K' refuted by finite d5 double-cell E_cl14/16 tables. Regular m4/m5 orbit exhaustion and D3 all-table exhaustive screens; repaired F8 needed.
+
+
+## Route A25 report (2026-12-17)
+See `docs/agent_routeA25_report.md`, `scripts/routeA25_a2t_structure.py`, `output/routeA25_structure.json`.
+PROVED a2t_a15 ell(G)≥5 (G8^{(4)} order4); finite structure n≤8; solvable/VF/type open; D'-NF-general threat conditional. CSP/Basilica open.
+
+
+## Route B29 report (2026-12-17)
+See `docs/agent_routeB29_report.md`, `scripts/routeB29_*.py`, `output/routeB29_*.json`.
+Proved RB103 support localization and base threshold; RB105 rate clarification (bounded Dδ⇒γ=0, sublinear alone insufficient); RB104/106 exact data. B gates open.
+
+
+## G1q report (2026-12-17)
+See `docs/agent_g1q_report.md`, `scripts/g1q_*.py`, `output/g1q_*.json`.
+Diagnosed D3 counterexamples as non-tight/short-kernel (B4 non-injective); proposed F8-H8 repair excluding |P|≤11 and all 8 counterexamples, retaining delayed/tight scopes; no F8-H8 counterexample in small searches; proof under repair GOAL.
+
+
+## Route A26 report (2026-12-17)
+See `docs/agent_routeA26_report.md`, `scripts/routeA26_csp_candidates.py`, `output/routeA26_results.json`.
+GS3 CSP quotient constancy n3-4 (|G_n/G_n''|=729) and proved reduction (|G/G''|≤729 ⇒ St(3)≤G''); all-n bound OPEN. Basilica WB-R weak branch only monotone ell; rate GOAL. Binary a3_b/a3_cc level7 exact ell_n=1+floor(n/2), D'-NF-compatible if persists; classification OPEN. CSP/Basilica open.
+
+
+## Route B30 report (2026-12-17)
+See `docs/agent_routeB30_report.md`, `scripts/routeB30_*.py`, `output/routeB30_*.json`.
+PROVED RB107 D_δ(R)≥1+floor(log_3(2R)) (bounded D_δ impossible); RB108 relator-split short nonbase K_5^α words length72<81, h_5≤72,g_5≤72. No subexp nonbase count/product-rate/shell; B gates open.
+
+
+## Route C19 report (2026-12-17)
+See `docs/agent_routeC19_report.md`, `scripts/routeC19_centralizer_cover.py`, `output/routeC19_centralizer_cover.json`.
+PROVED C19-1 centralizer-of-subgroup bound d_N≥|L∩C_N(A)|/[N:A], c_N≥/([N:A]o_N) bypassing |N'|/lower-central; best new small-level grig012 L4 R16 d_N≥24.75; all-n bounded-index/ball-mass GOAL. o=4, H2/H2-o, deep strata, C12-3 remain open.
+
+
+## Route D15 report (2026-12-17)
+See `docs/agent_routeD15_report.md`, `scripts/routeD15_audit.py`, `output/routeD15_audit.json`.
+PROVED D15-1 GS3 h∈G′ gives deep rigid copies; D15-4 a2t_a15 branch-pointwise fixing at level n ⇒ trivial level n-2. COMPT D15-2 level6 decoration 729→10 types; D15-3 new candidate a3_094aa47880 exact rigid word w=acb²ca^{-1}b^{-2}c^{-2}; D15-5 kernels/transient order2 rigid stabilizers levels4-8. D-C/D-A′ general/D6-D open.
+
+
+## Route B31 report (2026-12-17)
+See `docs/agent_routeB31_report.md`, `scripts/routeB31_*.py`, `output/routeB31_*.json`.
+PROVED RB109 prime-power girth caps g_j≤L_j~e^j (g5≤35,g7≤315); RB110 exact support/orbit counts including j7 252 commuting K7^α length632<729; RB111 RB108 templates contribute only o(R); RB112 D_δ≥(1-o(1))ln(2R), D_f≥(1-o(1))lnR and coefficient C≥1 obstruction. No O(logR)/o(R) upper D_δ, no D_f=o(R), no shell counterexample; B gates open.
+
+
+## Route D16 report (2026-12-17)
+See `docs/agent_routeD16_report.md`, `scripts/routeD16_*.py`, `output/routeD16_*.json`.
+MAJOR: PROVED a2t_a15 all-n trivial rigid stabilizers rist_G(v)=1 via D15-4; exact z=(z,z,z)τ involution; exact kernel recurrence n3-5. a3_094aa47880: all-n pro-2, exact TgT=g^{-1}, x=(T,1), derived length4 at n5, growing supported commutator orders through n16; classification open. Corrected D15 reversed-word order bug (true w orders 4,4,8,8,16,...). GS3/Basilica infinite rigid stabilizers (GS3 under regular-branch input; Basilica via C12-4). D-C rate/Basilica localization open.
+
+
+## Route C20 report (2026-12-17)
+See `docs/agent_routeC20_report.md`, `scripts/routeC20_*.py`, `output/routeC20_*.json`.
+PROVED C20-1 maximal abelian index lifting: Basilica I_n≥2^{R/8} all-n unconditional (C12-4), Grig/GS3 conditional; kills slow-index abelian branch of C19-1. PROVED C20-2 centralizer-rate criterion. PROVED MAJOR C20-3: o_{Q'}≠4 for finite 2-groups with nonabelian Q' ⇒ o_{Q'}≥8 (closes p=2 o=4). Metric access/rate, H2/H2-o, deep strata, C12-3 realization open.
+
+
+## Route B32 report (2026-12-17)
+See `docs/agent_routeB32_report.md`, `scripts/routeB32_*.py`, `output/routeB32_*.json`.
+PROVED MAJOR RB113 universal length-18 relator r0=[X^3,YXYXY^{-2}] in every W_j, R_def≤18 all j; RB114 first-failure disjointness/packing 2·3^L−2 and fast test; RB115 support-size class increment Θ(√R); RB116 negative short commutator search. Kernel girth/D_δ/H2/shell open.
+
+
+## Route A27 report (2026-12-17)
+See `docs/agent_routeA27_report.md`, `scripts/routeA27_*.py`, `output/routeA27_*.json`.
+MAJOR: PROVED GS3 CSP St(3)≤G″ and FG r=3 CSP St(3)≤G″=K′ via finite Fox/metabelian SNF order81 certificates plus exact level3 quotients order729. Grigorchuk 128≤|G/G″|≤256 (invalid mod2 order16 caught); St4≤G″/K′ CSP open. Binary a3 level8/order/branching data; classification open.
+
+
+## Route D17 report (2026-12-17)
+See `docs/agent_routeD17_report.md`, `scripts/routeD17_*.py`, `output/routeD17_*.json`.
+PROVED a2t_a15 [z,y] exact order3 and G quotient of virtually free HNN H=<S3,y|yzy^{-1}=s>; injectivity open. REFUTED D16 infinite-order suspicion for a3_094aa47880: exact ord(g)=16, ord(u)=128 via section truncation; q_n∈rist(0) all n, finite orders up512 for n≤5, distinct support depths n≤6; infinite rist/classification open. D-C GOAL.
+
+
+## Route C21 report (2026-12-17)
+See `docs/agent_routeC21_report.md`, `scripts/routeC21_*.py`, `output/routeC21_*.json`.
+Conditional S1-S3 Basilica structure gives sharp rates log|N_n|~2R/3, product lift margin1/12R, M5=8192 correction (margin7/48R), upper gain5/12R; ball-fraction threshold; nonabelian A reduced to center |Z(A)| (small centers); free lift excess nonconstant; conditional depth10 separates B8. S1-S3 all-n, ball access, bounded center, H2/open.
+
+
+## Route B33 report (2026-12-17)
+See `docs/agent_routeB33_report.md`, `scripts/routeB33_*.py`, `output/routeB33_*.json`.
+PROVED MAJOR RB117 first-failure bound J(w)≤4|w|+4, law decidability at 4L+4, linear kernel girth g_j≥ceil((j-4)/4), D_δ≤8R+5=O(R), short relator stabilization; singleton-mask obstruction. RB118 conjugate fixed-point families huge finite-level lower bounds (j7 60480 supports cost≤750, ln≥6464 at R1e6); RB119 lamplighter shell ratio1 n5-10. G_j exponential lower/D_δ=o(R)/arbitrary K_j^α bound/shell open.
+
+
+## Route A28 report (2026-12-17)
+See `docs/agent_routeA28_report.md`, `scripts/routeA28_*.py`, `output/routeA28_*.json`.
+MAJOR: PROVED Grigorchuk |G/G″|=128 and St(4)≤G″ via exact Lyndon module SNF order16; PROVED original K′ CSP St(5)≤K′ via RS SNF order64 optimal r5 (St4 not≤K′). Binary a3_b PROVED AB/AC full 2^n-cycles all n (infinite order); a3_cc no all-n full-cycle element; classification/all-n ell open. All explicit Route A CSP instances now settled.
+
+
+## Route C22 report (2026-12-17)
+See `docs/agent_routeC22_report.md`, `scripts/routeC22_*.py`, `output/routeC22_*.json`.
+MAJOR: PROVED all-n Basilica S1-S3 (§Λ_n recurrence, c_n) and all-n bounded center |Z(N_n)|=4; all C21 rates unconditional. Exact G5 BFS all 4096 A5 elements in radius32 (ball fraction1), lift excess max8 mean2.58; conditional uniform lift-excess E_k≤9 gives positive C20-2 rate via Chernoff; strict ball-threshold/all-n E_k/H2/λ/deep/C12-3 open.
+
+
+## Route B34 report (2026-12-17)
+See `docs/agent_routeB34_report.md`, `scripts/routeB34_*.py`, `output/routeB34_*.json`.
+PROVED RB120 RB118 product-sum expression is o(R) (no linear/superlinear contribution); RB121 sharper stability m>l+5 and h=2 kernel local-identity lemma (search len≤48), no superlinear girth; RB122 small-X sector global exp(o(R)) partial, large-X sector untouched; shell/arbitrary product bound open.
+
+
+## Route D18 report (2026-12-17)
+See `docs/agent_routeD18_report.md`, `scripts/routeD18_*.py`, `output/routeD18_*.json`.
+MAJOR: PROVED a2t_a15 u²=1, HNN not injective; corrected virtually free amalgam quotient A=S3 *_<z> V4 (injectivity open, scan len≤28 none). PROVED all-n a3_094aa47880 support depth sd(q_n)=2n+9 ⇒ rist_G(0) infinite torsion and G infinite (q_n distinct; orders n≤6 up to1024). D-C open.
+
+
+## Route A29 report (2026-12-17)
+See `docs/agent_routeA29_report.md`, `scripts/routeA29_*.py`, `output/routeA29_*.json`.
+MAJOR: PROVED both binary candidates a3_cc and a3_b have infinite-order elements, Z² subgroups, are NOT virtually free, and level-transitive all n (self-replicating); exact order recurrences for cc h,p,w and b hb,wb. COMPT ell_n=1+floor(n/2) n≤9 both; solvability/all-n ell OPEN. Basilica ell8=6 (ceil2n/3 data n≤8) and projection reduction to ell(P_n)≥ceil((2n-3)/3) OPEN.
+
+
+## Route C23 report (2026-12-17)
+See `docs/agent_routeC23_report.md`, `scripts/routeC23_*.py`, `output/routeC23_*.json`.
+COMPT CERT: exact E4*=4,E5*=8; level6 A* certificate d6((0,w5,1))=48 ⇒ E6*≥16 refutes C22 uniform E_k≤9 at k6. Weighted S≥0.5 not yet refuted. New A5-leaf criterion Σ_{k≥6}E_k/2^k≤0.5 and average-excess Markov criterion <0.2793 ⇒ positive/constant ball fraction (conditional). Strict ball threshold/all E_k/H2/λ/deep/C12-3 open.

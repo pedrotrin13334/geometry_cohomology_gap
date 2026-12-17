@@ -1,0 +1,921 @@
+{
+ "generated": "2026-12-17T16:43:44Z",
+ "source": "routeC5_kernel_access",
+ "basilica_kernels": [
+  {
+   "name": "basilica",
+   "level": 4,
+   "alphabet": 2,
+   "degree": 16,
+   "shortest_nonzero_kernel_word": 2,
+   "shortest_word": "bb",
+   "ball_size_at_Rmax": 2060,
+   "cap_hit": false,
+   "rows": [
+    {
+     "R": 1,
+     "ball_size": 5,
+     "layer_mass": 1,
+     "c_N": 1,
+     "F_N": 1.0,
+     "max_orbit_intersection_L": 1
+    },
+    {
+     "R": 2,
+     "ball_size": 15,
+     "layer_mass": 2,
+     "c_N": 2,
+     "F_N": 1.0,
+     "max_orbit_intersection_L": 1
+    },
+    {
+     "R": 3,
+     "ball_size": 39,
+     "layer_mass": 2,
+     "c_N": 2,
+     "F_N": 1.0,
+     "max_orbit_intersection_L": 1
+    },
+    {
+     "R": 4,
+     "ball_size": 89,
+     "layer_mass": 4,
+     "c_N": 2,
+     "F_N": 2.0,
+     "max_orbit_intersection_L": 3
+    },
+    {
+     "R": 5,
+     "ball_size": 181,
+     "layer_mass": 4,
+     "c_N": 2,
+     "F_N": 2.0,
+     "max_orbit_intersection_L": 3
+    },
+    {
+     "R": 6,
+     "ball_size": 343,
+     "layer_mass": 7,
+     "c_N": 3,
+     "F_N": 2.3333333333333335,
+     "max_orbit_intersection_L": 4
+    },
+    {
+     "R": 7,
+     "ball_size": 607,
+     "layer_mass": 7,
+     "c_N": 3,
+     "F_N": 2.3333333333333335,
+     "max_orbit_intersection_L": 4
+    },
+    {
+     "R": 8,
+     "ball_size": 988,
+     "layer_mass": 13,
+     "c_N": 4,
+     "F_N": 3.25,
+     "max_orbit_intersection_L": 5
+    },
+    {
+     "R": 9,
+     "ball_size": 1480,
+     "layer_mass": 13,
+     "c_N": 4,
+     "F_N": 3.25,
+     "max_orbit_intersection_L": 5
+    },
+    {
+     "R": 10,
+     "ball_size": 2060,
+     "layer_mass": 24,
+     "c_N": 5,
+     "F_N": 4.8,
+     "max_orbit_intersection_L": 7
+    }
+   ],
+   "conjugation_paths": {
+    "c_length": 2,
+    "c_shortest_word": "bb",
+    "per_generator": [
+     {
+      "generator_index": 0,
+      "conj_lengths": [
+       2,
+       4,
+       6,
+       4,
+       2,
+       4
+      ],
+      "subgroup_sizes_prefix": [
+       2,
+       4,
+       8,
+       16,
+       16,
+       16
+      ]
+     },
+     {
+      "generator_index": 1,
+      "conj_lengths": [
+       2,
+       2,
+       2,
+       2,
+       2,
+       2
+      ],
+      "subgroup_sizes_prefix": [
+       2,
+       2,
+       2,
+       2,
+       2,
+       2
+      ]
+     }
+    ]
+   },
+   "seconds": 0.01
+  },
+  {
+   "name": "basilica",
+   "level": 5,
+   "alphabet": 2,
+   "degree": 32,
+   "shortest_nonzero_kernel_word": 4,
+   "shortest_word": "aaaa",
+   "ball_size_at_Rmax": 13519,
+   "cap_hit": false,
+   "rows": [
+    {
+     "R": 1,
+     "ball_size": 5,
+     "layer_mass": 1,
+     "c_N": 1,
+     "F_N": 1.0,
+     "max_orbit_intersection_L": 1
+    },
+    {
+     "R": 2,
+     "ball_size": 16,
+     "layer_mass": 1,
+     "c_N": 1,
+     "F_N": 1.0,
+     "max_orbit_intersection_L": 1
+    },
+    {
+     "R": 3,
+     "ball_size": 46,
+     "layer_mass": 1,
+     "c_N": 1,
+     "F_N": 1.0,
+     "max_orbit_intersection_L": 1
+    },
+    {
+     "R": 4,
+     "ball_size": 119,
+     "layer_mass": 2,
+     "c_N": 2,
+     "F_N": 1.0,
+     "max_orbit_intersection_L": 1
+    },
+    {
+     "R": 5,
+     "ball_size": 289,
+     "layer_mass": 2,
+     "c_N": 2,
+     "F_N": 1.0,
+     "max_orbit_intersection_L": 1
+    },
+    {
+     "R": 6,
+     "ball_size": 679,
+     "layer_mass": 4,
+     "c_N": 2,
+     "F_N": 2.0,
+     "max_orbit_intersection_L": 3
+    },
+    {
+     "R": 7,
+     "ball_size": 1535,
+     "layer_mass": 4,
+     "c_N": 2,
+     "F_N": 2.0,
+     "max_orbit_intersection_L": 3
+    },
+    {
+     "R": 8,
+     "ball_size": 3315,
+     "layer_mass": 7,
+     "c_N": 2,
+     "F_N": 3.5,
+     "max_orbit_intersection_L": 6
+    },
+    {
+     "R": 9,
+     "ball_size": 6837,
+     "layer_mass": 7,
+     "c_N": 2,
+     "F_N": 3.5,
+     "max_orbit_intersection_L": 6
+    },
+    {
+     "R": 10,
+     "ball_size": 13519,
+     "layer_mass": 17,
+     "c_N": 3,
+     "F_N": 5.666666666666667,
+     "max_orbit_intersection_L": 12
+    }
+   ],
+   "conjugation_paths": {
+    "c_length": 4,
+    "c_shortest_word": "aaaa",
+    "per_generator": [
+     {
+      "generator_index": 0,
+      "conj_lengths": [
+       4,
+       4,
+       4,
+       4,
+       4,
+       4
+      ],
+      "subgroup_sizes_prefix": [
+       2,
+       2,
+       2,
+       2,
+       2,
+       2
+      ]
+     },
+     {
+      "generator_index": 1,
+      "conj_lengths": [
+       4,
+       6,
+       8,
+       6,
+       4,
+       6
+      ],
+      "subgroup_sizes_prefix": [
+       2,
+       4,
+       8,
+       16,
+       16,
+       16
+      ]
+     }
+    ]
+   },
+   "seconds": 0.07
+  },
+  {
+   "name": "basilica",
+   "level": 6,
+   "alphabet": 2,
+   "degree": 64,
+   "shortest_nonzero_kernel_word": 4,
+   "shortest_word": "bbbb",
+   "ball_size_at_Rmax": 37439,
+   "cap_hit": false,
+   "rows": [
+    {
+     "R": 1,
+     "ball_size": 5,
+     "layer_mass": 1,
+     "c_N": 1,
+     "F_N": 1.0,
+     "max_orbit_intersection_L": 1
+    },
+    {
+     "R": 2,
+     "ball_size": 17,
+     "layer_mass": 1,
+     "c_N": 1,
+     "F_N": 1.0,
+     "max_orbit_intersection_L": 1
+    },
+    {
+     "R": 3,
+     "ball_size": 53,
+     "layer_mass": 1,
+     "c_N": 1,
+     "F_N": 1.0,
+     "max_orbit_intersection_L": 1
+    },
+    {
+     "R": 4,
+     "ball_size": 151,
+     "layer_mass": 2,
+     "c_N": 2,
+     "F_N": 1.0,
+     "max_orbit_intersection_L": 1
+    },
+    {
+     "R": 5,
+     "ball_size": 407,
+     "layer_mass": 2,
+     "c_N": 2,
+     "F_N": 1.0,
+     "max_orbit_intersection_L": 1
+    },
+    {
+     "R": 6,
+     "ball_size": 1059,
+     "layer_mass": 4,
+     "c_N": 2,
+     "F_N": 2.0,
+     "max_orbit_intersection_L": 3
+    },
+    {
+     "R": 7,
+     "ball_size": 2683,
+     "layer_mass": 4,
+     "c_N": 2,
+     "F_N": 2.0,
+     "max_orbit_intersection_L": 3
+    },
+    {
+     "R": 8,
+     "ball_size": 6623,
+     "layer_mass": 6,
+     "c_N": 2,
+     "F_N": 3.0,
+     "max_orbit_intersection_L": 5
+    },
+    {
+     "R": 9,
+     "ball_size": 15939,
+     "layer_mass": 6,
+     "c_N": 2,
+     "F_N": 3.0,
+     "max_orbit_intersection_L": 5
+    },
+    {
+     "R": 10,
+     "ball_size": 37439,
+     "layer_mass": 12,
+     "c_N": 3,
+     "F_N": 4.0,
+     "max_orbit_intersection_L": 9
+    }
+   ],
+   "conjugation_paths": {
+    "c_length": 4,
+    "c_shortest_word": "bbbb",
+    "per_generator": [
+     {
+      "generator_index": 0,
+      "conj_lengths": [
+       4,
+       6,
+       8,
+       10,
+       null,
+       10
+      ],
+      "subgroup_sizes_prefix": [
+       2,
+       4,
+       8,
+       16,
+       32,
+       64
+      ]
+     },
+     {
+      "generator_index": 1,
+      "conj_lengths": [
+       4,
+       4,
+       4,
+       4,
+       4,
+       4
+      ],
+      "subgroup_sizes_prefix": [
+       2,
+       2,
+       2,
+       2,
+       2,
+       2
+      ]
+     }
+    ]
+   },
+   "seconds": 0.29
+  },
+  {
+   "name": "basilica",
+   "level": 7,
+   "alphabet": 2,
+   "degree": 128,
+   "shortest_nonzero_kernel_word": 8,
+   "shortest_word": "aaaaaaaa",
+   "ball_size_at_Rmax": 42663,
+   "cap_hit": false,
+   "rows": [
+    {
+     "R": 1,
+     "ball_size": 5,
+     "layer_mass": 1,
+     "c_N": 1,
+     "F_N": 1.0,
+     "max_orbit_intersection_L": 1
+    },
+    {
+     "R": 2,
+     "ball_size": 17,
+     "layer_mass": 1,
+     "c_N": 1,
+     "F_N": 1.0,
+     "max_orbit_intersection_L": 1
+    },
+    {
+     "R": 3,
+     "ball_size": 53,
+     "layer_mass": 1,
+     "c_N": 1,
+     "F_N": 1.0,
+     "max_orbit_intersection_L": 1
+    },
+    {
+     "R": 4,
+     "ball_size": 152,
+     "layer_mass": 1,
+     "c_N": 1,
+     "F_N": 1.0,
+     "max_orbit_intersection_L": 1
+    },
+    {
+     "R": 5,
+     "ball_size": 414,
+     "layer_mass": 1,
+     "c_N": 1,
+     "F_N": 1.0,
+     "max_orbit_intersection_L": 1
+    },
+    {
+     "R": 6,
+     "ball_size": 1092,
+     "layer_mass": 1,
+     "c_N": 1,
+     "F_N": 1.0,
+     "max_orbit_intersection_L": 1
+    },
+    {
+     "R": 7,
+     "ball_size": 2818,
+     "layer_mass": 1,
+     "c_N": 1,
+     "F_N": 1.0,
+     "max_orbit_intersection_L": 1
+    },
+    {
+     "R": 8,
+     "ball_size": 7111,
+     "layer_mass": 2,
+     "c_N": 2,
+     "F_N": 1.0,
+     "max_orbit_intersection_L": 1
+    },
+    {
+     "R": 9,
+     "ball_size": 17577,
+     "layer_mass": 2,
+     "c_N": 2,
+     "F_N": 1.0,
+     "max_orbit_intersection_L": 1
+    },
+    {
+     "R": 10,
+     "ball_size": 42663,
+     "layer_mass": 4,
+     "c_N": 2,
+     "F_N": 2.0,
+     "max_orbit_intersection_L": 3
+    }
+   ],
+   "conjugation_paths": {
+    "c_length": 8,
+    "c_shortest_word": "aaaaaaaa",
+    "per_generator": [
+     {
+      "generator_index": 0,
+      "conj_lengths": [
+       8,
+       8,
+       8,
+       8,
+       8,
+       8
+      ],
+      "subgroup_sizes_prefix": [
+       2,
+       2,
+       2,
+       2,
+       2,
+       2
+      ]
+     },
+     {
+      "generator_index": 1,
+      "conj_lengths": [
+       8,
+       10,
+       null,
+       null,
+       null,
+       null
+      ],
+      "subgroup_sizes_prefix": [
+       2,
+       4,
+       8,
+       16,
+       32,
+       64
+      ]
+     }
+    ]
+   },
+   "seconds": 2.22
+  },
+  {
+   "name": "basilica",
+   "level": 8,
+   "alphabet": 2,
+   "degree": 256,
+   "shortest_nonzero_kernel_word": 8,
+   "shortest_word": "bbbbbbbb",
+   "ball_size_at_Rmax": 7543,
+   "cap_hit": false,
+   "rows": [
+    {
+     "R": 1,
+     "ball_size": 5,
+     "layer_mass": 1,
+     "c_N": 1,
+     "F_N": 1.0,
+     "max_orbit_intersection_L": 1
+    },
+    {
+     "R": 2,
+     "ball_size": 17,
+     "layer_mass": 1,
+     "c_N": 1,
+     "F_N": 1.0,
+     "max_orbit_intersection_L": 1
+    },
+    {
+     "R": 3,
+     "ball_size": 53,
+     "layer_mass": 1,
+     "c_N": 1,
+     "F_N": 1.0,
+     "max_orbit_intersection_L": 1
+    },
+    {
+     "R": 4,
+     "ball_size": 153,
+     "layer_mass": 1,
+     "c_N": 1,
+     "F_N": 1.0,
+     "max_orbit_intersection_L": 1
+    },
+    {
+     "R": 5,
+     "ball_size": 421,
+     "layer_mass": 1,
+     "c_N": 1,
+     "F_N": 1.0,
+     "max_orbit_intersection_L": 1
+    },
+    {
+     "R": 6,
+     "ball_size": 1125,
+     "layer_mass": 1,
+     "c_N": 1,
+     "F_N": 1.0,
+     "max_orbit_intersection_L": 1
+    },
+    {
+     "R": 7,
+     "ball_size": 2945,
+     "layer_mass": 1,
+     "c_N": 1,
+     "F_N": 1.0,
+     "max_orbit_intersection_L": 1
+    },
+    {
+     "R": 8,
+     "ball_size": 7543,
+     "layer_mass": 2,
+     "c_N": 2,
+     "F_N": 1.0,
+     "max_orbit_intersection_L": 1
+    }
+   ],
+   "conjugation_paths": {
+    "c_length": 8,
+    "c_shortest_word": "bbbbbbbb",
+    "per_generator": [
+     {
+      "generator_index": 0,
+      "conj_lengths": [
+       8,
+       null,
+       null,
+       null,
+       null,
+       null
+      ],
+      "subgroup_sizes_prefix": [
+       2,
+       4,
+       8,
+       16,
+       32,
+       64
+      ]
+     },
+     {
+      "generator_index": 1,
+      "conj_lengths": [
+       8,
+       8,
+       8,
+       8,
+       8,
+       8
+      ],
+      "subgroup_sizes_prefix": [
+       2,
+       2,
+       2,
+       2,
+       2,
+       2
+      ]
+     }
+    ]
+   },
+   "seconds": 2.33
+  }
+ ],
+ "gs3_kernels": [
+  {
+   "name": "gs3",
+   "level": 3,
+   "alphabet": 3,
+   "degree": 27,
+   "shortest_nonzero_kernel_word": 6,
+   "shortest_word": "cacaca",
+   "ball_size_at_Rmax": 1991,
+   "cap_hit": false,
+   "rows": [
+    {
+     "R": 1,
+     "ball_size": 5,
+     "layer_mass": 1,
+     "c_N": 1,
+     "F_N": 1.0,
+     "max_orbit_intersection_L": 1
+    },
+    {
+     "R": 2,
+     "ball_size": 13,
+     "layer_mass": 1,
+     "c_N": 1,
+     "F_N": 1.0,
+     "max_orbit_intersection_L": 1
+    },
+    {
+     "R": 3,
+     "ball_size": 29,
+     "layer_mass": 1,
+     "c_N": 1,
+     "F_N": 1.0,
+     "max_orbit_intersection_L": 1
+    },
+    {
+     "R": 4,
+     "ball_size": 61,
+     "layer_mass": 1,
+     "c_N": 1,
+     "F_N": 1.0,
+     "max_orbit_intersection_L": 1
+    },
+    {
+     "R": 5,
+     "ball_size": 125,
+     "layer_mass": 1,
+     "c_N": 1,
+     "F_N": 1.0,
+     "max_orbit_intersection_L": 1
+    },
+    {
+     "R": 6,
+     "ball_size": 245,
+     "layer_mass": 9,
+     "c_N": 5,
+     "F_N": 1.8,
+     "max_orbit_intersection_L": 2
+    },
+    {
+     "R": 7,
+     "ball_size": 445,
+     "layer_mass": 17,
+     "c_N": 5,
+     "F_N": 3.4,
+     "max_orbit_intersection_L": 4
+    },
+    {
+     "R": 8,
+     "ball_size": 793,
+     "layer_mass": 33,
+     "c_N": 9,
+     "F_N": 3.6666666666666665,
+     "max_orbit_intersection_L": 6
+    },
+    {
+     "R": 9,
+     "ball_size": 1387,
+     "layer_mass": 57,
+     "c_N": 9,
+     "F_N": 6.333333333333333,
+     "max_orbit_intersection_L": 9
+    },
+    {
+     "R": 10,
+     "ball_size": 1991,
+     "layer_mass": 61,
+     "c_N": 9,
+     "F_N": 6.777777777777778,
+     "max_orbit_intersection_L": 9
+    }
+   ],
+   "conjugation_paths": {
+    "c_length": 6,
+    "c_shortest_word": "cacaca",
+    "per_generator": [
+     {
+      "generator_index": 0,
+      "conj_lengths": [
+       6,
+       6,
+       7,
+       6,
+       6,
+       7
+      ],
+      "subgroup_sizes_prefix": [
+       3,
+       9,
+       27,
+       27,
+       27,
+       27
+      ]
+     },
+     {
+      "generator_index": 1,
+      "conj_lengths": [
+       6,
+       7,
+       6,
+       6,
+       7,
+       6
+      ],
+      "subgroup_sizes_prefix": [
+       3,
+       9,
+       27,
+       27,
+       27,
+       27
+      ]
+     }
+    ]
+   },
+   "seconds": 0.03
+  },
+  {
+   "name": "gs3",
+   "level": 4,
+   "alphabet": 3,
+   "degree": 81,
+   "shortest_nonzero_kernel_word": null,
+   "shortest_word": null,
+   "ball_size_at_Rmax": 4061,
+   "cap_hit": false,
+   "rows": [
+    {
+     "R": 1,
+     "ball_size": 5,
+     "layer_mass": 1,
+     "c_N": 1,
+     "F_N": 1.0,
+     "max_orbit_intersection_L": 1
+    },
+    {
+     "R": 2,
+     "ball_size": 13,
+     "layer_mass": 1,
+     "c_N": 1,
+     "F_N": 1.0,
+     "max_orbit_intersection_L": 1
+    },
+    {
+     "R": 3,
+     "ball_size": 29,
+     "layer_mass": 1,
+     "c_N": 1,
+     "F_N": 1.0,
+     "max_orbit_intersection_L": 1
+    },
+    {
+     "R": 4,
+     "ball_size": 61,
+     "layer_mass": 1,
+     "c_N": 1,
+     "F_N": 1.0,
+     "max_orbit_intersection_L": 1
+    },
+    {
+     "R": 5,
+     "ball_size": 125,
+     "layer_mass": 1,
+     "c_N": 1,
+     "F_N": 1.0,
+     "max_orbit_intersection_L": 1
+    },
+    {
+     "R": 6,
+     "ball_size": 253,
+     "layer_mass": 1,
+     "c_N": 1,
+     "F_N": 1.0,
+     "max_orbit_intersection_L": 1
+    },
+    {
+     "R": 7,
+     "ball_size": 509,
+     "layer_mass": 1,
+     "c_N": 1,
+     "F_N": 1.0,
+     "max_orbit_intersection_L": 1
+    },
+    {
+     "R": 8,
+     "ball_size": 1021,
+     "layer_mass": 1,
+     "c_N": 1,
+     "F_N": 1.0,
+     "max_orbit_intersection_L": 1
+    },
+    {
+     "R": 9,
+     "ball_size": 2041,
+     "layer_mass": 1,
+     "c_N": 1,
+     "F_N": 1.0,
+     "max_orbit_intersection_L": 1
+    },
+    {
+     "R": 10,
+     "ball_size": 4061,
+     "layer_mass": 1,
+     "c_N": 1,
+     "F_N": 1.0,
+     "max_orbit_intersection_L": 1
+    }
+   ],
+   "conjugation_paths": null,
+   "seconds": 0.07
+  }
+ ],
+ "shortest_kernel_lengths": {
+  "basilica": {
+   "4": 2,
+   "5": 4,
+   "6": 4,
+   "7": 8,
+   "8": 8
+  },
+  "gs3": {
+   "3": 6,
+   "4": null
+  }
+ }
+}

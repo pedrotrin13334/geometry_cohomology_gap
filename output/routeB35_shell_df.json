@@ -1,0 +1,45 @@
+{
+ "source": "routeB35_shell_df",
+ "diagnostics": {
+  "class_counts_R8": {
+   "f_W3": 913,
+   "f_W4": 1107,
+   "splitting_W3_to_W4": true
+  },
+  "class_counts_R10": {
+   "f_W3": 4557,
+   "f_W4": 6665,
+   "splitting_W3_to_W4": true
+  },
+  "girth_data": {
+   "g2": 3,
+   "g3": 5,
+   "g4_lower": "> 20",
+   "g4_upper": 27
+  },
+  "D_delta_R8": 3,
+  "naive_girth_bound_false": {
+   "radius_R": 8,
+   "g4_exceeds_2R": true,
+   "class_count_increases_at_depth_4": true,
+   "conclusion": "f_{W4}(8)=1107 > 913=f_{W3}(8) even though no nonidentity K_4 element has length <=16. Class splitting at depth D does not require a kernel word of length <=2R; conjugators in W_{D-1} can be longer than R."
+  }
+ },
+ "conditional_short_conjugator": {
+  "hypothesis": "SCP(C,R,D): any two reduced words of length <=R that are conjugate in W_D admit a conjugator in W_D of word length <= C*R.",
+  "implication": "If SCP(C) holds for the relevant (D,R), then f_{W_D}(R) = f_{W_{D-1}}(R) whenever g_D > (2+2C)R: a split pair gives a nontrivial kernel word t u t^{-1} v^{-1} of length <= 2CR+2R. Hence D_f(R) <= max{j: g_j <= (2+2C)R} =: D_delta((1+C)R) <= 8(1+C)R+5 by RB117.",
+  "label": "PROVED UNDER HYPOTHESIS",
+  "not_from_girth_alone": "The R=8 data above show the conclusion cannot be obtained from the girth bound g_D>2R alone; SCP or an equivalent conjugator-length bound is an independent missing input."
+ },
+ "shell_diagnostics": {
+  "lamplighter_all_diagonal_ratios_one": true,
+  "b33_shell_source": "output/routeB33_shell.json",
+  "status": "No new finite-state exponential shell counterexample; D_f(R)=o(R), RB53.2, and B-G1 remain GOAL."
+ },
+ "statements": {
+  "unconditional_D_f_upper": "GOAL: no all-n linear, o(R), or explicit unconditional upper bound on D_f(R) follows from RB117/kernel girth alone; the R=8 class-splitting data refutes the natural 2R-girth bound. The only automatic statements are qualitative finiteness (monotone bounded integer chain f_{W_D}(R)<=c_R(F_2)) and the RB112 lower bound D_f(R)>=(1-o(1))ln R.",
+  "conditional_upper": "If SCP(C) holds for the relevant (D,R), then f_{W_D}(R) = f_{W_{D-1}}(R) whenever g_D > (2+2C)R: a split pair gives a nontrivial kernel word t u t^{-1} v^{-1} of length <= 2CR+2R. Hence D_f(R) <= max{j: g_j <= (2+2C)R} =: D_delta((1+C)R) <= 8(1+C)R+5 by RB117.",
+  "shell": "No new finite-state exponential shell counterexample; D_f(R)=o(R), RB53.2, and B-G1 remain GOAL."
+ },
+ "seconds": 0.0
+}

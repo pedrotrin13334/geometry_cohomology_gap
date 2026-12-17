@@ -1,0 +1,219 @@
+{
+ "meta": {
+  "script": "scripts/g2g_q9_binary_universal.py",
+  "date": "2026-12-17",
+  "scope": "universal q=9 binary H-section lower bound (all 2^18 masks)",
+  "no_shared_docs_modified": true,
+  "elapsed_seconds": 0.69
+ },
+ "pair_sum_theorem": {
+  "relator_matrices_checked": 12,
+  "pair_sum_equality_violations": [],
+  "statement": "All base relator vectors H^9, [M,M^{H^k}], modprod_r have pair-sums independent of pair index; P_9 action preserves this, so every j in J_2 has equal pair-sums. The functional ell0(j)=j(0)+j(1) annihilates (1-r^d)J_2 for all units d, while ell0(c)=|S| mod9. Hence |S| not divisible by 9 and H^9!=1 implies k=6 and E_cl(B8)>=13+6=19 by Lemma G2f-1."
+ },
+ "size9_exhaustive_scan": {
+  "total_size9_masks": 48620,
+  "H9_trivial_masks": 2,
+  "H9_nontrivial_masks": 48618,
+  "H9_trivial_identities": [
+   [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16
+   ],
+   [
+    1,
+    3,
+    5,
+    7,
+    9,
+    11,
+    13,
+    15,
+    17
+   ]
+  ],
+  "H9_nontrivial_subsetLB_ge_17": 47818,
+  "H9_nontrivial_subsetLB_lt_17": 800,
+  "subsetLB_distribution_H9_nontrivial": {
+   "16": 800,
+   "17": 35686,
+   "18": 2142,
+   "21": 9990
+  },
+  "low_subsetLB_distribution": {
+   "16": 800
+  },
+  "words_used": [
+   "",
+   "H",
+   "h",
+   "M",
+   "HH",
+   "hh",
+   "HHH",
+   "hhh",
+   "HHHH",
+   "HMhM",
+   "hhhh",
+   "HHHMHM",
+   "HHMhhM",
+   "hhhMhM",
+   "HHMhMhM",
+   "HHHMhhhM",
+   "HM",
+   "HHM",
+   "hhM",
+   "HHHHHM",
+   "HHHHM"
+  ],
+  "note": "Each key is a distinct (root P_9-class, cycle type) among explicit words of length<=6 in B8; subsetLB is a valid lower bound on cycle_type_LB."
+ },
+ "LB16_800_family_classification": {
+  "count": 800,
+  "classified_set_equal": true,
+  "description": "(6,3): even pair set E contains {0,1,2} and odd pair set O is any 3-subset of {3,...,8}; (3,6): parity swap.",
+  "first_ten_masks": [
+   [
+    0,
+    2,
+    4,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   [
+    0,
+    2,
+    4,
+    6,
+    7,
+    8,
+    9,
+    10,
+    13
+   ],
+   [
+    0,
+    2,
+    4,
+    6,
+    7,
+    8,
+    9,
+    10,
+    15
+   ],
+   [
+    0,
+    2,
+    4,
+    6,
+    7,
+    8,
+    9,
+    10,
+    17
+   ],
+   [
+    0,
+    2,
+    4,
+    6,
+    7,
+    8,
+    9,
+    11,
+    12
+   ],
+   [
+    0,
+    2,
+    4,
+    6,
+    7,
+    8,
+    9,
+    11,
+    14
+   ],
+   [
+    0,
+    2,
+    4,
+    6,
+    7,
+    8,
+    9,
+    11,
+    16
+   ],
+   [
+    0,
+    2,
+    4,
+    6,
+    7,
+    8,
+    9,
+    12,
+    13
+   ],
+   [
+    0,
+    2,
+    4,
+    6,
+    7,
+    8,
+    9,
+    12,
+    15
+   ],
+   [
+    0,
+    2,
+    4,
+    6,
+    7,
+    8,
+    9,
+    12,
+    17
+   ]
+  ]
+ },
+ "LB16_pair_certificates": {
+  "HH_vs_MHH_root_classes": [
+   "('d', 2)",
+   "('d', 2)"
+  ],
+  "same_root_class": true,
+  "same_cycle_signature_all_800": true,
+  "relator_vectors_constant_within_parity_type": true,
+  "J_structure": "(Z/3)^9 for both parity types; image under (1-r^2) dim8 over F3",
+  "conjugator_roots_in_P9_checked": 9,
+  "masks_where_HH_conjugate_to_MHH": 0,
+  "conclusion": "For all 800 LB16 masks, HH and MHH are in B8, have the same P9 root class and same cycle type, and are not G2-conjugate. They contribute two G2-classes in one (root,cycle-type) key, so E_cl(B8) >= 16+1 = 17."
+ },
+ "universal_summary": {
+  "all_masks": 262144,
+  "masks_with_size_not_divisible_by_9": 213522,
+  "these_cleared_analytically_by_pair_sum_theorem": true,
+  "size9_H9_nontriv": 48618,
+  "size9_cleared_by_cycle_LB_subset": 47818,
+  "size9_cleared_by_HH_MHH_pair_certificate": 800,
+  "H9_trivial_masks": 2,
+  "H9_trivial_note": "empty/full: G2=P9 finite, E_cl=13; all-even/all-odd: LB=26 from G2e-5.",
+  "universal_statement": "Every binary H-section mask with H^9!=1 (262,140 masks) satisfies E_cl^{G2}(B8)>=17."
+ }
+}

@@ -1,0 +1,585 @@
+{
+ "repair_hypothesis_H8": "pi_m injective on B_4(G_m) <=> no nonidentity root-kernel word of length <=8.  Tight -> H8 -> B8<=|B4(P)|^2.  Under H8 + beta>0.6, |B4(P)|>=12 and |P|>=12.",
+ "implications_proved": {
+  "tight_implies_H8": "G3e-3(1): tight => pi injective B4",
+  "H8_implies_inflation_bound": "factorization injection B8 into B4(P)^2, G3e-3(2) proof",
+  "H8_plus_beta_implies_B4P_ge12": "|B8|>=122 => |B4(P)|^2>=122 => |B4(P)|>=12",
+  "H8_plus_beta_implies_P_ge12": "|B4(P)|<=|P| => |P|>=12",
+  "P_le_11_impossible": "log(121)/8=0.59887<0.6, so H8+beta forces |P|>=12"
+ },
+ "tests": [
+  {
+   "label": "D3_counterexample",
+   "SH": [
+    0,
+    0,
+    1
+   ],
+   "ST": [
+    2,
+    0,
+    1
+   ],
+   "B4_P": 6,
+   "B8_P": 6,
+   "B4_G3": 30,
+   "B8_G3": 229,
+   "H8_B4_injective": false,
+   "inflation_bound_B8_le_B4P2": false,
+   "B4P_ge_12": false,
+   "E_cl": 16,
+   "is_counterexample": true
+  },
+  {
+   "label": "D3_counterexample",
+   "SH": [
+    0,
+    0,
+    1
+   ],
+   "ST": [
+    2,
+    1,
+    0
+   ],
+   "B4_P": 6,
+   "B8_P": 6,
+   "B4_G3": 30,
+   "B8_G3": 229,
+   "H8_B4_injective": false,
+   "inflation_bound_B8_le_B4P2": false,
+   "B4P_ge_12": false,
+   "E_cl": 16,
+   "is_counterexample": true
+  },
+  {
+   "label": "D3_counterexample",
+   "SH": [
+    0,
+    2,
+    1
+   ],
+   "ST": [
+    2,
+    0,
+    0
+   ],
+   "B4_P": 6,
+   "B8_P": 6,
+   "B4_G3": 30,
+   "B8_G3": 229,
+   "H8_B4_injective": false,
+   "inflation_bound_B8_le_B4P2": false,
+   "B4P_ge_12": false,
+   "E_cl": 16,
+   "is_counterexample": true
+  },
+  {
+   "label": "D3_counterexample",
+   "SH": [
+    0,
+    2,
+    1
+   ],
+   "ST": [
+    2,
+    2,
+    2
+   ],
+   "B4_P": 6,
+   "B8_P": 6,
+   "B4_G3": 30,
+   "B8_G3": 229,
+   "H8_B4_injective": false,
+   "inflation_bound_B8_le_B4P2": false,
+   "B4P_ge_12": false,
+   "E_cl": 16,
+   "is_counterexample": true
+  },
+  {
+   "label": "D3_counterexample",
+   "SH": [
+    1,
+    1,
+    1
+   ],
+   "ST": [
+    2,
+    0,
+    1
+   ],
+   "B4_P": 6,
+   "B8_P": 6,
+   "B4_G3": 30,
+   "B8_G3": 229,
+   "H8_B4_injective": false,
+   "inflation_bound_B8_le_B4P2": false,
+   "B4P_ge_12": false,
+   "E_cl": 16,
+   "is_counterexample": true
+  },
+  {
+   "label": "D3_counterexample",
+   "SH": [
+    1,
+    1,
+    1
+   ],
+   "ST": [
+    2,
+    1,
+    0
+   ],
+   "B4_P": 6,
+   "B8_P": 6,
+   "B4_G3": 30,
+   "B8_G3": 229,
+   "H8_B4_injective": false,
+   "inflation_bound_B8_le_B4P2": false,
+   "B4P_ge_12": false,
+   "E_cl": 16,
+   "is_counterexample": true
+  },
+  {
+   "label": "D3_counterexample",
+   "SH": [
+    2,
+    0,
+    1
+   ],
+   "ST": [
+    2,
+    0,
+    0
+   ],
+   "B4_P": 6,
+   "B8_P": 6,
+   "B4_G3": 30,
+   "B8_G3": 229,
+   "H8_B4_injective": false,
+   "inflation_bound_B8_le_B4P2": false,
+   "B4P_ge_12": false,
+   "E_cl": 16,
+   "is_counterexample": true
+  },
+  {
+   "label": "D3_counterexample",
+   "SH": [
+    2,
+    0,
+    1
+   ],
+   "ST": [
+    2,
+    2,
+    2
+   ],
+   "B4_P": 6,
+   "B8_P": 6,
+   "B4_G3": 30,
+   "B8_G3": 229,
+   "H8_B4_injective": false,
+   "inflation_bound_B8_le_B4P2": false,
+   "B4P_ge_12": false,
+   "E_cl": 16,
+   "is_counterexample": true
+  },
+  {
+   "label": "D3_B8_201_Ecl17",
+   "SH": [
+    0,
+    0,
+    0
+   ],
+   "ST": [
+    2,
+    0,
+    1
+   ],
+   "B4_P": 6,
+   "B8_P": 6,
+   "B4_G3": 30,
+   "B8_G3": 201,
+   "H8_B4_injective": false,
+   "inflation_bound_B8_le_B4P2": false,
+   "B4P_ge_12": false,
+   "E_cl": 17,
+   "is_counterexample": false
+  },
+  {
+   "label": "mono_d5_219_Ecl14",
+   "SH": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "ST": [
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    2,
+    0,
+    0,
+    0
+   ],
+   "B4_P": 36,
+   "B8_P": 146,
+   "B4_G3": 36,
+   "B8_G3": 219,
+   "H8_B4_injective": true,
+   "inflation_bound_B8_le_B4P2": true,
+   "B4P_ge_12": true,
+   "E_cl": 14,
+   "finite_stabilization": true,
+   "note": "G3=G2=2560"
+  },
+  {
+   "label": "mono_d5_330_Ecl16",
+   "SH": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "ST": [
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0
+   ],
+   "B4_P": 36,
+   "B8_P": 146,
+   "B4_G3": 38,
+   "B8_G3": 330,
+   "H8_B4_injective": false,
+   "inflation_bound_B8_le_B4P2": true,
+   "B4P_ge_12": true,
+   "E_cl": 16,
+   "finite_stabilization": true,
+   "note": "G3=G2=2560"
+  },
+  {
+   "label": "mono_d4_single_Ecl15",
+   "SH": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "ST": [
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0
+   ],
+   "B4_P": 28,
+   "B8_P": 64,
+   "B4_G3": 28,
+   "B8_G3": 97,
+   "H8_B4_injective": true,
+   "inflation_bound_B8_le_B4P2": true,
+   "B4P_ge_12": true,
+   "E_cl": 15,
+   "finite_stabilization": true,
+   "note": "ratio 1.276<1.5 beta .572<0.6 stage fail"
+  },
+  {
+   "label": "decorated_D5_candidate",
+   "SH": [
+    2,
+    1,
+    2,
+    1,
+    1
+   ],
+   "ST": [
+    2,
+    1,
+    1,
+    1,
+    1
+   ],
+   "B4_P": 10,
+   "B8_P": 10,
+   "B4_G3": 97,
+   "B8_G3": 3361,
+   "H8_B4_injective": false,
+   "inflation_bound_B8_le_B4P2": false,
+   "B4P_ge_12": false,
+   "E_cl_lower_or_exact": null,
+   "note": "closed by level2 quotient >=42"
+  },
+  {
+   "label": "decorated_D5_low42",
+   "SH": [
+    0,
+    0,
+    1,
+    1,
+    1
+   ],
+   "ST": [
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "B4_P": 10,
+   "B8_P": 10,
+   "B4_G3": 46,
+   "B8_G3": 766,
+   "H8_B4_injective": false,
+   "inflation_bound_B8_le_B4P2": false,
+   "B4P_ge_12": false,
+   "E_cl_lower_or_exact": null,
+   "note": "closed by level2 quotient >=42"
+  },
+  {
+   "label": "decorated_D5_low142",
+   "SH": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "ST": [
+    0,
+    1,
+    1,
+    0,
+    1
+   ],
+   "B4_P": 10,
+   "B8_P": 10,
+   "B4_G3": 149,
+   "B8_G3": 3142,
+   "H8_B4_injective": false,
+   "inflation_bound_B8_le_B4P2": false,
+   "B4P_ge_12": false,
+   "E_cl_lower_or_exact": null,
+   "note": "closed by level2 quotient >=42"
+  },
+  {
+   "label": "decorated_D5_low63",
+   "SH": [
+    1,
+    2,
+    2,
+    0,
+    1
+   ],
+   "ST": [
+    0,
+    0,
+    2,
+    2,
+    0
+   ],
+   "B4_P": 10,
+   "B8_P": 10,
+   "B4_G3": 46,
+   "B8_G3": 613,
+   "H8_B4_injective": false,
+   "inflation_bound_B8_le_B4P2": false,
+   "B4P_ge_12": false,
+   "E_cl_lower_or_exact": null,
+   "note": "closed by level2 quotient >=42"
+  },
+  {
+   "label": "regular_m4_T0123",
+   "SH": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "ST": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "B4_P": 8,
+   "B8_P": 8,
+   "B4_G3": 28,
+   "B8_G3": 59,
+   "H8_B4_injective": false,
+   "inflation_bound_B8_le_B4P2": true,
+   "B4P_ge_12": false,
+   "note": "regular split; directly closed E_cl>=17",
+   "m": 4,
+   "T": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "label": "regular_m4_T02",
+   "SH": [
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "ST": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "B4_P": 8,
+   "B8_P": 8,
+   "B4_G3": 46,
+   "B8_G3": 624,
+   "H8_B4_injective": false,
+   "inflation_bound_B8_le_B4P2": false,
+   "B4P_ge_12": false,
+   "note": "regular split; directly closed E_cl>=17",
+   "m": 4,
+   "T": [
+    0,
+    2
+   ]
+  },
+  {
+   "label": "regular_m5_T01357",
+   "SH": [
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0
+   ],
+   "ST": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "B4_P": 10,
+   "B8_P": 10,
+   "B4_G3": 42,
+   "B8_G3": 202,
+   "H8_B4_injective": false,
+   "inflation_bound_B8_le_B4P2": false,
+   "B4P_ge_12": false,
+   "note": "regular split; directly closed E_cl>=17",
+   "m": 5,
+   "T": [
+    0,
+    1,
+    3,
+    5,
+    7
+   ]
+  }
+ ],
+ "n_counterexample_rows": 8,
+ "all_counterexamples_fail_H8": true,
+ "all_counterexamples_fail_inflation_bound": true,
+ "H8_passing_examples": [
+  {
+   "label": "mono_d5_219_Ecl14",
+   "B4_G3": 36,
+   "B8_G3": 219,
+   "finite": true,
+   "E_cl": 14
+  },
+  {
+   "label": "mono_d4_single_Ecl15",
+   "B4_G3": 28,
+   "B8_G3": 97,
+   "finite": true,
+   "E_cl": 15
+  }
+ ],
+ "regular_checks": [
+  {
+   "label": "regular_m4_T0123",
+   "B4_P": 8,
+   "B4_G3": 28,
+   "B8_G3": 59,
+   "H8": false,
+   "inflation_bound": true
+  },
+  {
+   "label": "regular_m4_T02",
+   "B4_P": 8,
+   "B4_G3": 46,
+   "B8_G3": 624,
+   "H8": false,
+   "inflation_bound": false
+  },
+  {
+   "label": "regular_m5_T01357",
+   "B4_P": 10,
+   "B4_G3": 42,
+   "B8_G3": 202,
+   "H8": false,
+   "inflation_bound": false
+  }
+ ],
+ "conclusion": "H8 excludes all 8 D3 counterexamples (which have B4(G3)=30 vs B4(P)=6 and short kernel b^2/a^2).  The monomial d5 219 tight delayed-kernel E_cl=14 table satisfies H8, the B8 inflation bound and the numerical window, but is finite (G3=G2), so it is excluded by the non-finite hypothesis; this shows F8* retains the delayed-kernel 9..16 branch.  Decorated D5 candidate/lows fail H8 (B4(P)=10, B4(G3)>46). Representative regular m=4,5 split examples also fail H8 (B4(G3)=B4(P)+1); one satisfies the B8 bound (m4 T=0123: 59<=64) and others violate it (m4 T=02: 624>64).  Those regular cases are already directly closed by mod-M quotient arguments, so F8* narrows rather than reopens them.",
+ "seconds": 0.43782949447631836
+}

@@ -1,0 +1,1458 @@
+{
+ "source": "routeB6_global_bounds",
+ "a5_class_sizes": [
+  1,
+  15,
+  20,
+  12,
+  12
+ ],
+ "bound_rows": [
+  {
+   "model": "alternating",
+   "D": 2,
+   "R": 4,
+   "quotient_level": 1,
+   "N_glob": 5,
+   "quotient_max_class_fiber": 20,
+   "quotient_fiber_source": "A5 full class max (W1 ball saturates; 20)",
+   "N_times_quotient_fiber": 100,
+   "exact_max_class_ball_mass": 44,
+   "M_global": 5,
+   "average_top_per_quotient_class": 3.2,
+   "checks": {
+    "M_le_class_mass": true,
+    "class_mass_le_bound": true
+   }
+  },
+  {
+   "model": "alternating",
+   "D": 2,
+   "R": 6,
+   "quotient_level": 1,
+   "N_glob": 27,
+   "quotient_max_class_fiber": 20,
+   "quotient_fiber_source": "A5 full class max (W1 ball saturates; 20)",
+   "N_times_quotient_fiber": 540,
+   "exact_max_class_ball_mass": 434,
+   "M_global": 23,
+   "average_top_per_quotient_class": 11.0,
+   "checks": {
+    "M_le_class_mass": true,
+    "class_mass_le_bound": true
+   }
+  },
+  {
+   "model": "alternating",
+   "D": 2,
+   "R": 8,
+   "quotient_level": 1,
+   "N_glob": 216,
+   "quotient_max_class_fiber": 20,
+   "quotient_fiber_source": "A5 full class max (W1 ball saturates; 20)",
+   "N_times_quotient_fiber": 4320,
+   "exact_max_class_ball_mass": 3262,
+   "M_global": 66,
+   "average_top_per_quotient_class": 31.0,
+   "checks": {
+    "M_le_class_mass": true,
+    "class_mass_le_bound": true
+   }
+  },
+  {
+   "model": "alternating",
+   "D": 2,
+   "R": 10,
+   "quotient_level": 1,
+   "N_glob": 1452,
+   "quotient_max_class_fiber": 20,
+   "quotient_fiber_source": "A5 full class max (W1 ball saturates; 20)",
+   "N_times_quotient_fiber": 29040,
+   "exact_max_class_ball_mass": 27400,
+   "M_global": 132,
+   "average_top_per_quotient_class": 62.4,
+   "checks": {
+    "M_le_class_mass": true,
+    "class_mass_le_bound": true
+   }
+  },
+  {
+   "model": "alternating",
+   "D": 3,
+   "R": 4,
+   "quotient_level": 1,
+   "N_glob": 6,
+   "quotient_max_class_fiber": 20,
+   "quotient_fiber_source": "A5 full class max (W1 ball saturates; 20)",
+   "N_times_quotient_fiber": 120,
+   "exact_max_class_ball_mass": 48,
+   "M_global": 10,
+   "average_top_per_quotient_class": 7.4,
+   "checks": {
+    "M_le_class_mass": true,
+    "class_mass_le_bound": true
+   }
+  },
+  {
+   "model": "alternating",
+   "D": 3,
+   "R": 4,
+   "quotient_level": 2,
+   "N_glob": 2,
+   "quotient_max_class_fiber": 36,
+   "quotient_fiber_source": "B4 depth 2 max_ball_fiber at R=4",
+   "N_times_quotient_fiber": 72,
+   "exact_max_class_ball_mass": 40,
+   "M_global": 8,
+   "average_top_per_quotient_class": 2.3125,
+   "checks": {
+    "M_le_class_mass": true,
+    "class_mass_le_bound": true
+   }
+  },
+  {
+   "model": "alternating",
+   "D": 3,
+   "R": 6,
+   "quotient_level": 1,
+   "N_glob": 37,
+   "quotient_max_class_fiber": 20,
+   "quotient_fiber_source": "A5 full class max (W1 ball saturates; 20)",
+   "N_times_quotient_fiber": 740,
+   "exact_max_class_ball_mass": 518,
+   "M_global": 62,
+   "average_top_per_quotient_class": 34.8,
+   "checks": {
+    "M_le_class_mass": true,
+    "class_mass_le_bound": true
+   }
+  },
+  {
+   "model": "alternating",
+   "D": 3,
+   "R": 6,
+   "quotient_level": 2,
+   "N_glob": 5,
+   "quotient_max_class_fiber": 144,
+   "quotient_fiber_source": "B4 depth 2 max_ball_fiber at R=6",
+   "N_times_quotient_fiber": 720,
+   "exact_max_class_ball_mass": 208,
+   "M_global": 16,
+   "average_top_per_quotient_class": 3.1636363636363636,
+   "checks": {
+    "M_le_class_mass": true,
+    "class_mass_le_bound": true
+   }
+  },
+  {
+   "model": "alternating",
+   "D": 3,
+   "R": 8,
+   "quotient_level": 1,
+   "N_glob": 255,
+   "quotient_max_class_fiber": 20,
+   "quotient_fiber_source": "A5 full class max (W1 ball saturates; 20)",
+   "N_times_quotient_fiber": 5100,
+   "exact_max_class_ball_mass": 4290,
+   "M_global": 344,
+   "average_top_per_quotient_class": 182.6,
+   "checks": {
+    "M_le_class_mass": true,
+    "class_mass_le_bound": true
+   }
+  },
+  {
+   "model": "alternating",
+   "D": 3,
+   "R": 8,
+   "quotient_level": 2,
+   "N_glob": 11,
+   "quotient_max_class_fiber": 606,
+   "quotient_fiber_source": "B4 depth 2 max_ball_fiber at R=8",
+   "N_times_quotient_fiber": 6666,
+   "exact_max_class_ball_mass": 950,
+   "M_global": 35,
+   "average_top_per_quotient_class": 5.890322580645162,
+   "checks": {
+    "M_le_class_mass": true,
+    "class_mass_le_bound": true
+   }
+  },
+  {
+   "model": "alternating",
+   "D": 3,
+   "R": 10,
+   "quotient_level": 1,
+   "N_glob": 2053,
+   "quotient_max_class_fiber": 20,
+   "quotient_fiber_source": "A5 full class max (W1 ball saturates; 20)",
+   "N_times_quotient_fiber": 41060,
+   "exact_max_class_ball_mass": 39416,
+   "M_global": 2033,
+   "average_top_per_quotient_class": 911.4,
+   "checks": {
+    "M_le_class_mass": true,
+    "class_mass_le_bound": true
+   }
+  },
+  {
+   "model": "alternating",
+   "D": 3,
+   "R": 10,
+   "quotient_level": 2,
+   "N_glob": 32,
+   "quotient_max_class_fiber": 4172,
+   "quotient_fiber_source": "B4 depth 2 max_ball_fiber at R=10",
+   "N_times_quotient_fiber": 133504,
+   "exact_max_class_ball_mass": 6000,
+   "M_global": 119,
+   "average_top_per_quotient_class": 14.60576923076923,
+   "checks": {
+    "M_le_class_mass": true,
+    "class_mass_le_bound": true
+   }
+  },
+  {
+   "model": "alternating",
+   "D": 4,
+   "R": 4,
+   "quotient_level": 1,
+   "N_glob": 6,
+   "quotient_max_class_fiber": 20,
+   "quotient_fiber_source": "A5 full class max (W1 ball saturates; 20)",
+   "N_times_quotient_fiber": 120,
+   "exact_max_class_ball_mass": 48,
+   "M_global": 10,
+   "average_top_per_quotient_class": 7.4,
+   "checks": {
+    "M_le_class_mass": true,
+    "class_mass_le_bound": true
+   }
+  },
+  {
+   "model": "alternating",
+   "D": 4,
+   "R": 4,
+   "quotient_level": 2,
+   "N_glob": 2,
+   "quotient_max_class_fiber": 36,
+   "quotient_fiber_source": "B4 depth 2 max_ball_fiber at R=4",
+   "N_times_quotient_fiber": 72,
+   "exact_max_class_ball_mass": 40,
+   "M_global": 8,
+   "average_top_per_quotient_class": 2.3125,
+   "checks": {
+    "M_le_class_mass": true,
+    "class_mass_le_bound": true
+   }
+  },
+  {
+   "model": "alternating",
+   "D": 4,
+   "R": 4,
+   "quotient_level": 3,
+   "N_glob": 1,
+   "quotient_max_class_fiber": 14,
+   "quotient_fiber_source": "B4 depth 3 max_ball_fiber at R=4",
+   "N_times_quotient_fiber": 14,
+   "exact_max_class_ball_mass": 14,
+   "M_global": 1,
+   "average_top_per_quotient_class": 1.0,
+   "checks": {
+    "M_le_class_mass": true,
+    "class_mass_le_bound": true
+   }
+  },
+  {
+   "model": "alternating",
+   "D": 4,
+   "R": 6,
+   "quotient_level": 1,
+   "N_glob": 37,
+   "quotient_max_class_fiber": 20,
+   "quotient_fiber_source": "A5 full class max (W1 ball saturates; 20)",
+   "N_times_quotient_fiber": 740,
+   "exact_max_class_ball_mass": 518,
+   "M_global": 62,
+   "average_top_per_quotient_class": 37.4,
+   "checks": {
+    "M_le_class_mass": true,
+    "class_mass_le_bound": true
+   }
+  },
+  {
+   "model": "alternating",
+   "D": 4,
+   "R": 6,
+   "quotient_level": 2,
+   "N_glob": 5,
+   "quotient_max_class_fiber": 144,
+   "quotient_fiber_source": "B4 depth 2 max_ball_fiber at R=6",
+   "N_times_quotient_fiber": 720,
+   "exact_max_class_ball_mass": 208,
+   "M_global": 20,
+   "average_top_per_quotient_class": 3.4,
+   "checks": {
+    "M_le_class_mass": true,
+    "class_mass_le_bound": true
+   }
+  },
+  {
+   "model": "alternating",
+   "D": 4,
+   "R": 6,
+   "quotient_level": 3,
+   "N_glob": 1,
+   "quotient_max_class_fiber": 44,
+   "quotient_fiber_source": "B4 depth 3 max_ball_fiber at R=6",
+   "N_times_quotient_fiber": 44,
+   "exact_max_class_ball_mass": 44,
+   "M_global": 2,
+   "average_top_per_quotient_class": 1.0747126436781609,
+   "checks": {
+    "M_le_class_mass": true,
+    "class_mass_le_bound": true
+   }
+  },
+  {
+   "model": "alternating",
+   "D": 4,
+   "R": 8,
+   "quotient_level": 1,
+   "N_glob": 255,
+   "quotient_max_class_fiber": 20,
+   "quotient_fiber_source": "A5 full class max (W1 ball saturates; 20)",
+   "N_times_quotient_fiber": 5100,
+   "exact_max_class_ball_mass": 4290,
+   "M_global": 355,
+   "average_top_per_quotient_class": 221.4,
+   "checks": {
+    "M_le_class_mass": true,
+    "class_mass_le_bound": true
+   }
+  },
+  {
+   "model": "alternating",
+   "D": 4,
+   "R": 8,
+   "quotient_level": 2,
+   "N_glob": 11,
+   "quotient_max_class_fiber": 606,
+   "quotient_fiber_source": "B4 depth 2 max_ball_fiber at R=8",
+   "N_times_quotient_fiber": 6666,
+   "exact_max_class_ball_mass": 950,
+   "M_global": 57,
+   "average_top_per_quotient_class": 7.141935483870967,
+   "checks": {
+    "M_le_class_mass": true,
+    "class_mass_le_bound": true
+   }
+  },
+  {
+   "model": "alternating",
+   "D": 4,
+   "R": 8,
+   "quotient_level": 3,
+   "N_glob": 1,
+   "quotient_max_class_fiber": 152,
+   "quotient_fiber_source": "B4 depth 3 max_ball_fiber at R=8",
+   "N_times_quotient_fiber": 152,
+   "exact_max_class_ball_mass": 152,
+   "M_global": 7,
+   "average_top_per_quotient_class": 1.212486308871851,
+   "checks": {
+    "M_le_class_mass": true,
+    "class_mass_le_bound": true
+   }
+  },
+  {
+   "model": "alternating",
+   "D": 4,
+   "R": 10,
+   "quotient_level": 1,
+   "N_glob": 2053,
+   "quotient_max_class_fiber": 20,
+   "quotient_fiber_source": "A5 full class max (W1 ball saturates; 20)",
+   "N_times_quotient_fiber": 41060,
+   "exact_max_class_ball_mass": 39416,
+   "M_global": 2270,
+   "average_top_per_quotient_class": 1333.0,
+   "checks": {
+    "M_le_class_mass": true,
+    "class_mass_le_bound": true
+   }
+  },
+  {
+   "model": "alternating",
+   "D": 4,
+   "R": 10,
+   "quotient_level": 2,
+   "N_glob": 32,
+   "quotient_max_class_fiber": 4172,
+   "quotient_fiber_source": "B4 depth 2 max_ball_fiber at R=10",
+   "N_times_quotient_fiber": 133504,
+   "exact_max_class_ball_mass": 6000,
+   "M_global": 298,
+   "average_top_per_quotient_class": 21.362179487179485,
+   "checks": {
+    "M_le_class_mass": true,
+    "class_mass_le_bound": true
+   }
+  },
+  {
+   "model": "alternating",
+   "D": 4,
+   "R": 10,
+   "quotient_level": 3,
+   "N_glob": 1,
+   "quotient_max_class_fiber": 690,
+   "quotient_fiber_source": "B4 depth 3 max_ball_fiber at R=10",
+   "N_times_quotient_fiber": 690,
+   "exact_max_class_ball_mass": 690,
+   "M_global": 35,
+   "average_top_per_quotient_class": 1.4625850340136055,
+   "checks": {
+    "M_le_class_mass": true,
+    "class_mass_le_bound": true
+   }
+  },
+  {
+   "model": "fixed5",
+   "D": 2,
+   "R": 4,
+   "quotient_level": 1,
+   "N_glob": 5,
+   "quotient_max_class_fiber": 20,
+   "quotient_fiber_source": "A5 full class max (W1 ball saturates; 20)",
+   "N_times_quotient_fiber": 100,
+   "exact_max_class_ball_mass": 44,
+   "M_global": 5,
+   "average_top_per_quotient_class": 3.4,
+   "checks": {
+    "M_le_class_mass": true,
+    "class_mass_le_bound": true
+   }
+  },
+  {
+   "model": "fixed5",
+   "D": 2,
+   "R": 6,
+   "quotient_level": 1,
+   "N_glob": 27,
+   "quotient_max_class_fiber": 20,
+   "quotient_fiber_source": "A5 full class max (W1 ball saturates; 20)",
+   "N_times_quotient_fiber": 540,
+   "exact_max_class_ball_mass": 434,
+   "M_global": 18,
+   "average_top_per_quotient_class": 8.8,
+   "checks": {
+    "M_le_class_mass": true,
+    "class_mass_le_bound": true
+   }
+  },
+  {
+   "model": "fixed5",
+   "D": 2,
+   "R": 8,
+   "quotient_level": 1,
+   "N_glob": 216,
+   "quotient_max_class_fiber": 20,
+   "quotient_fiber_source": "A5 full class max (W1 ball saturates; 20)",
+   "N_times_quotient_fiber": 4320,
+   "exact_max_class_ball_mass": 3262,
+   "M_global": 46,
+   "average_top_per_quotient_class": 22.2,
+   "checks": {
+    "M_le_class_mass": true,
+    "class_mass_le_bound": true
+   }
+  },
+  {
+   "model": "fixed5",
+   "D": 2,
+   "R": 10,
+   "quotient_level": 1,
+   "N_glob": 1452,
+   "quotient_max_class_fiber": 20,
+   "quotient_fiber_source": "A5 full class max (W1 ball saturates; 20)",
+   "N_times_quotient_fiber": 29040,
+   "exact_max_class_ball_mass": 27340,
+   "M_global": 67,
+   "average_top_per_quotient_class": 35.2,
+   "checks": {
+    "M_le_class_mass": true,
+    "class_mass_le_bound": true
+   }
+  },
+  {
+   "model": "fixed5",
+   "D": 3,
+   "R": 4,
+   "quotient_level": 1,
+   "N_glob": 5,
+   "quotient_max_class_fiber": 20,
+   "quotient_fiber_source": "A5 full class max (W1 ball saturates; 20)",
+   "N_times_quotient_fiber": 100,
+   "exact_max_class_ball_mass": 44,
+   "M_global": 5,
+   "average_top_per_quotient_class": 3.4,
+   "checks": {
+    "M_le_class_mass": true,
+    "class_mass_le_bound": true
+   }
+  },
+  {
+   "model": "fixed5",
+   "D": 3,
+   "R": 4,
+   "quotient_level": 2,
+   "N_glob": 1,
+   "quotient_max_class_fiber": 22,
+   "quotient_fiber_source": "B4 depth 2 max_ball_fiber at R=4",
+   "N_times_quotient_fiber": 22,
+   "exact_max_class_ball_mass": 22,
+   "M_global": 1,
+   "average_top_per_quotient_class": 1.0,
+   "checks": {
+    "M_le_class_mass": true,
+    "class_mass_le_bound": true
+   }
+  },
+  {
+   "model": "fixed5",
+   "D": 3,
+   "R": 6,
+   "quotient_level": 1,
+   "N_glob": 27,
+   "quotient_max_class_fiber": 20,
+   "quotient_fiber_source": "A5 full class max (W1 ball saturates; 20)",
+   "N_times_quotient_fiber": 540,
+   "exact_max_class_ball_mass": 440,
+   "M_global": 27,
+   "average_top_per_quotient_class": 13.4,
+   "checks": {
+    "M_le_class_mass": true,
+    "class_mass_le_bound": true
+   }
+  },
+  {
+   "model": "fixed5",
+   "D": 3,
+   "R": 6,
+   "quotient_level": 2,
+   "N_glob": 2,
+   "quotient_max_class_fiber": 102,
+   "quotient_fiber_source": "B4 depth 2 max_ball_fiber at R=6",
+   "N_times_quotient_fiber": 204,
+   "exact_max_class_ball_mass": 106,
+   "M_global": 4,
+   "average_top_per_quotient_class": 1.5227272727272727,
+   "checks": {
+    "M_le_class_mass": true,
+    "class_mass_le_bound": true
+   }
+  },
+  {
+   "model": "fixed5",
+   "D": 3,
+   "R": 8,
+   "quotient_level": 1,
+   "N_glob": 216,
+   "quotient_max_class_fiber": 20,
+   "quotient_fiber_source": "A5 full class max (W1 ball saturates; 20)",
+   "N_times_quotient_fiber": 4320,
+   "exact_max_class_ball_mass": 3324,
+   "M_global": 119,
+   "average_top_per_quotient_class": 62.8,
+   "checks": {
+    "M_le_class_mass": true,
+    "class_mass_le_bound": true
+   }
+  },
+  {
+   "model": "fixed5",
+   "D": 3,
+   "R": 8,
+   "quotient_level": 2,
+   "N_glob": 2,
+   "quotient_max_class_fiber": 676,
+   "quotient_fiber_source": "B4 depth 2 max_ball_fiber at R=8",
+   "N_times_quotient_fiber": 1352,
+   "exact_max_class_ball_mass": 728,
+   "M_global": 16,
+   "average_top_per_quotient_class": 2.828828828828829,
+   "checks": {
+    "M_le_class_mass": true,
+    "class_mass_le_bound": true
+   }
+  },
+  {
+   "model": "fixed5",
+   "D": 3,
+   "R": 10,
+   "quotient_level": 1,
+   "N_glob": 1484,
+   "quotient_max_class_fiber": 20,
+   "quotient_fiber_source": "A5 full class max (W1 ball saturates; 20)",
+   "N_times_quotient_fiber": 29680,
+   "exact_max_class_ball_mass": 28276,
+   "M_global": 608,
+   "average_top_per_quotient_class": 275.0,
+   "checks": {
+    "M_le_class_mass": true,
+    "class_mass_le_bound": true
+   }
+  },
+  {
+   "model": "fixed5",
+   "D": 3,
+   "R": 10,
+   "quotient_level": 2,
+   "N_glob": 5,
+   "quotient_max_class_fiber": 4946,
+   "quotient_fiber_source": "B4 depth 2 max_ball_fiber at R=10",
+   "N_times_quotient_fiber": 24730,
+   "exact_max_class_ball_mass": 5088,
+   "M_global": 40,
+   "average_top_per_quotient_class": 7.8125,
+   "checks": {
+    "M_le_class_mass": true,
+    "class_mass_le_bound": true
+   }
+  },
+  {
+   "model": "fixed5",
+   "D": 4,
+   "R": 4,
+   "quotient_level": 1,
+   "N_glob": 5,
+   "quotient_max_class_fiber": 20,
+   "quotient_fiber_source": "A5 full class max (W1 ball saturates; 20)",
+   "N_times_quotient_fiber": 100,
+   "exact_max_class_ball_mass": 44,
+   "M_global": 5,
+   "average_top_per_quotient_class": 3.4,
+   "checks": {
+    "M_le_class_mass": true,
+    "class_mass_le_bound": true
+   }
+  },
+  {
+   "model": "fixed5",
+   "D": 4,
+   "R": 4,
+   "quotient_level": 2,
+   "N_glob": 1,
+   "quotient_max_class_fiber": 22,
+   "quotient_fiber_source": "B4 depth 2 max_ball_fiber at R=4",
+   "N_times_quotient_fiber": 22,
+   "exact_max_class_ball_mass": 22,
+   "M_global": 1,
+   "average_top_per_quotient_class": 1.0,
+   "checks": {
+    "M_le_class_mass": true,
+    "class_mass_le_bound": true
+   }
+  },
+  {
+   "model": "fixed5",
+   "D": 4,
+   "R": 4,
+   "quotient_level": 3,
+   "N_glob": 1,
+   "quotient_max_class_fiber": 22,
+   "quotient_fiber_source": "B4 depth 3 max_ball_fiber at R=4",
+   "N_times_quotient_fiber": 22,
+   "exact_max_class_ball_mass": 22,
+   "M_global": 1,
+   "average_top_per_quotient_class": 1.0,
+   "checks": {
+    "M_le_class_mass": true,
+    "class_mass_le_bound": true
+   }
+  },
+  {
+   "model": "fixed5",
+   "D": 4,
+   "R": 6,
+   "quotient_level": 1,
+   "N_glob": 27,
+   "quotient_max_class_fiber": 20,
+   "quotient_fiber_source": "A5 full class max (W1 ball saturates; 20)",
+   "N_times_quotient_fiber": 540,
+   "exact_max_class_ball_mass": 440,
+   "M_global": 28,
+   "average_top_per_quotient_class": 13.6,
+   "checks": {
+    "M_le_class_mass": true,
+    "class_mass_le_bound": true
+   }
+  },
+  {
+   "model": "fixed5",
+   "D": 4,
+   "R": 6,
+   "quotient_level": 2,
+   "N_glob": 2,
+   "quotient_max_class_fiber": 102,
+   "quotient_fiber_source": "B4 depth 2 max_ball_fiber at R=6",
+   "N_times_quotient_fiber": 204,
+   "exact_max_class_ball_mass": 106,
+   "M_global": 4,
+   "average_top_per_quotient_class": 1.5454545454545454,
+   "checks": {
+    "M_le_class_mass": true,
+    "class_mass_le_bound": true
+   }
+  },
+  {
+   "model": "fixed5",
+   "D": 4,
+   "R": 6,
+   "quotient_level": 3,
+   "N_glob": 1,
+   "quotient_max_class_fiber": 72,
+   "quotient_fiber_source": "B4 depth 3 max_ball_fiber at R=6",
+   "N_times_quotient_fiber": 72,
+   "exact_max_class_ball_mass": 72,
+   "M_global": 2,
+   "average_top_per_quotient_class": 1.0149253731343284,
+   "checks": {
+    "M_le_class_mass": true,
+    "class_mass_le_bound": true
+   }
+  },
+  {
+   "model": "fixed5",
+   "D": 4,
+   "R": 8,
+   "quotient_level": 1,
+   "N_glob": 216,
+   "quotient_max_class_fiber": 20,
+   "quotient_fiber_source": "A5 full class max (W1 ball saturates; 20)",
+   "N_times_quotient_fiber": 4320,
+   "exact_max_class_ball_mass": 3324,
+   "M_global": 125,
+   "average_top_per_quotient_class": 67.4,
+   "checks": {
+    "M_le_class_mass": true,
+    "class_mass_le_bound": true
+   }
+  },
+  {
+   "model": "fixed5",
+   "D": 4,
+   "R": 8,
+   "quotient_level": 2,
+   "N_glob": 2,
+   "quotient_max_class_fiber": 676,
+   "quotient_fiber_source": "B4 depth 2 max_ball_fiber at R=8",
+   "N_times_quotient_fiber": 1352,
+   "exact_max_class_ball_mass": 728,
+   "M_global": 18,
+   "average_top_per_quotient_class": 3.036036036036036,
+   "checks": {
+    "M_le_class_mass": true,
+    "class_mass_le_bound": true
+   }
+  },
+  {
+   "model": "fixed5",
+   "D": 4,
+   "R": 8,
+   "quotient_level": 3,
+   "N_glob": 1,
+   "quotient_max_class_fiber": 502,
+   "quotient_fiber_source": "B4 depth 3 max_ball_fiber at R=8",
+   "N_times_quotient_fiber": 502,
+   "exact_max_class_ball_mass": 502,
+   "M_global": 4,
+   "average_top_per_quotient_class": 1.0732484076433122,
+   "checks": {
+    "M_le_class_mass": true,
+    "class_mass_le_bound": true
+   }
+  },
+  {
+   "model": "fixed5",
+   "D": 4,
+   "R": 10,
+   "quotient_level": 1,
+   "N_glob": 1484,
+   "quotient_max_class_fiber": 20,
+   "quotient_fiber_source": "A5 full class max (W1 ball saturates; 20)",
+   "N_times_quotient_fiber": 29680,
+   "exact_max_class_ball_mass": 28276,
+   "M_global": 701,
+   "average_top_per_quotient_class": 336.8,
+   "checks": {
+    "M_le_class_mass": true,
+    "class_mass_le_bound": true
+   }
+  },
+  {
+   "model": "fixed5",
+   "D": 4,
+   "R": 10,
+   "quotient_level": 2,
+   "N_glob": 5,
+   "quotient_max_class_fiber": 4946,
+   "quotient_fiber_source": "B4 depth 2 max_ball_fiber at R=10",
+   "N_times_quotient_fiber": 24730,
+   "exact_max_class_ball_mass": 5088,
+   "M_global": 64,
+   "average_top_per_quotient_class": 9.568181818181818,
+   "checks": {
+    "M_le_class_mass": true,
+    "class_mass_le_bound": true
+   }
+  },
+  {
+   "model": "fixed5",
+   "D": 4,
+   "R": 10,
+   "quotient_level": 3,
+   "N_glob": 1,
+   "quotient_max_class_fiber": 2906,
+   "quotient_fiber_source": "B4 depth 3 max_ball_fiber at R=10",
+   "N_times_quotient_fiber": 2906,
+   "exact_max_class_ball_mass": 2906,
+   "M_global": 16,
+   "average_top_per_quotient_class": 1.2247272727272727,
+   "checks": {
+    "M_le_class_mass": true,
+    "class_mass_le_bound": true
+   }
+  }
+ ],
+ "all_bound_checks_pass": true,
+ "moving_M_to_W1": [
+  {
+   "model": "alternating",
+   "D": 2,
+   "R": 4,
+   "M_to_W1": 5,
+   "avg_to_W1": 3.2,
+   "N_glob_to_W1": 5,
+   "class_mass_to_W1": 44,
+   "f_top": 16
+  },
+  {
+   "model": "alternating",
+   "D": 2,
+   "R": 6,
+   "M_to_W1": 23,
+   "avg_to_W1": 11.0,
+   "N_glob_to_W1": 27,
+   "class_mass_to_W1": 434,
+   "f_top": 55
+  },
+  {
+   "model": "alternating",
+   "D": 2,
+   "R": 8,
+   "M_to_W1": 66,
+   "avg_to_W1": 31.0,
+   "N_glob_to_W1": 216,
+   "class_mass_to_W1": 3262,
+   "f_top": 155
+  },
+  {
+   "model": "alternating",
+   "D": 2,
+   "R": 10,
+   "M_to_W1": 132,
+   "avg_to_W1": 62.4,
+   "N_glob_to_W1": 1452,
+   "class_mass_to_W1": 27400,
+   "f_top": 312
+  },
+  {
+   "model": "alternating",
+   "D": 3,
+   "R": 4,
+   "M_to_W1": 10,
+   "avg_to_W1": 7.4,
+   "N_glob_to_W1": 6,
+   "class_mass_to_W1": 48,
+   "f_top": 37
+  },
+  {
+   "model": "alternating",
+   "D": 3,
+   "R": 6,
+   "M_to_W1": 62,
+   "avg_to_W1": 34.8,
+   "N_glob_to_W1": 37,
+   "class_mass_to_W1": 518,
+   "f_top": 174
+  },
+  {
+   "model": "alternating",
+   "D": 3,
+   "R": 8,
+   "M_to_W1": 344,
+   "avg_to_W1": 182.6,
+   "N_glob_to_W1": 255,
+   "class_mass_to_W1": 4290,
+   "f_top": 913
+  },
+  {
+   "model": "alternating",
+   "D": 3,
+   "R": 10,
+   "M_to_W1": 2033,
+   "avg_to_W1": 911.4,
+   "N_glob_to_W1": 2053,
+   "class_mass_to_W1": 39416,
+   "f_top": 4557
+  },
+  {
+   "model": "alternating",
+   "D": 4,
+   "R": 4,
+   "M_to_W1": 10,
+   "avg_to_W1": 7.4,
+   "N_glob_to_W1": 6,
+   "class_mass_to_W1": 48,
+   "f_top": 37
+  },
+  {
+   "model": "alternating",
+   "D": 4,
+   "R": 6,
+   "M_to_W1": 62,
+   "avg_to_W1": 37.4,
+   "N_glob_to_W1": 37,
+   "class_mass_to_W1": 518,
+   "f_top": 187
+  },
+  {
+   "model": "alternating",
+   "D": 4,
+   "R": 8,
+   "M_to_W1": 355,
+   "avg_to_W1": 221.4,
+   "N_glob_to_W1": 255,
+   "class_mass_to_W1": 4290,
+   "f_top": 1107
+  },
+  {
+   "model": "alternating",
+   "D": 4,
+   "R": 10,
+   "M_to_W1": 2270,
+   "avg_to_W1": 1333.0,
+   "N_glob_to_W1": 2053,
+   "class_mass_to_W1": 39416,
+   "f_top": 6665
+  },
+  {
+   "model": "fixed5",
+   "D": 2,
+   "R": 4,
+   "M_to_W1": 5,
+   "avg_to_W1": 3.4,
+   "N_glob_to_W1": 5,
+   "class_mass_to_W1": 44,
+   "f_top": 17
+  },
+  {
+   "model": "fixed5",
+   "D": 2,
+   "R": 6,
+   "M_to_W1": 18,
+   "avg_to_W1": 8.8,
+   "N_glob_to_W1": 27,
+   "class_mass_to_W1": 434,
+   "f_top": 44
+  },
+  {
+   "model": "fixed5",
+   "D": 2,
+   "R": 8,
+   "M_to_W1": 46,
+   "avg_to_W1": 22.2,
+   "N_glob_to_W1": 216,
+   "class_mass_to_W1": 3262,
+   "f_top": 111
+  },
+  {
+   "model": "fixed5",
+   "D": 2,
+   "R": 10,
+   "M_to_W1": 67,
+   "avg_to_W1": 35.2,
+   "N_glob_to_W1": 1452,
+   "class_mass_to_W1": 27340,
+   "f_top": 176
+  },
+  {
+   "model": "fixed5",
+   "D": 3,
+   "R": 4,
+   "M_to_W1": 5,
+   "avg_to_W1": 3.4,
+   "N_glob_to_W1": 5,
+   "class_mass_to_W1": 44,
+   "f_top": 17
+  },
+  {
+   "model": "fixed5",
+   "D": 3,
+   "R": 6,
+   "M_to_W1": 27,
+   "avg_to_W1": 13.4,
+   "N_glob_to_W1": 27,
+   "class_mass_to_W1": 440,
+   "f_top": 67
+  },
+  {
+   "model": "fixed5",
+   "D": 3,
+   "R": 8,
+   "M_to_W1": 119,
+   "avg_to_W1": 62.8,
+   "N_glob_to_W1": 216,
+   "class_mass_to_W1": 3324,
+   "f_top": 314
+  },
+  {
+   "model": "fixed5",
+   "D": 3,
+   "R": 10,
+   "M_to_W1": 608,
+   "avg_to_W1": 275.0,
+   "N_glob_to_W1": 1484,
+   "class_mass_to_W1": 28276,
+   "f_top": 1375
+  },
+  {
+   "model": "fixed5",
+   "D": 4,
+   "R": 4,
+   "M_to_W1": 5,
+   "avg_to_W1": 3.4,
+   "N_glob_to_W1": 5,
+   "class_mass_to_W1": 44,
+   "f_top": 17
+  },
+  {
+   "model": "fixed5",
+   "D": 4,
+   "R": 6,
+   "M_to_W1": 28,
+   "avg_to_W1": 13.6,
+   "N_glob_to_W1": 27,
+   "class_mass_to_W1": 440,
+   "f_top": 68
+  },
+  {
+   "model": "fixed5",
+   "D": 4,
+   "R": 8,
+   "M_to_W1": 125,
+   "avg_to_W1": 67.4,
+   "N_glob_to_W1": 216,
+   "class_mass_to_W1": 3324,
+   "f_top": 337
+  },
+  {
+   "model": "fixed5",
+   "D": 4,
+   "R": 10,
+   "M_to_W1": 701,
+   "avg_to_W1": 336.8,
+   "N_glob_to_W1": 1484,
+   "class_mass_to_W1": 28276,
+   "f_top": 1684
+  }
+ ],
+ "polynomial_scale_diagnostics": [
+  {
+   "model": "alternating",
+   "D": 2,
+   "R": 4,
+   "j": 1,
+   "maxQ_fiber": 20,
+   "maxQ_over_R3": 0.3125
+  },
+  {
+   "model": "alternating",
+   "D": 2,
+   "R": 6,
+   "j": 1,
+   "maxQ_fiber": 20,
+   "maxQ_over_R3": 0.09259259259259259
+  },
+  {
+   "model": "alternating",
+   "D": 2,
+   "R": 8,
+   "j": 1,
+   "maxQ_fiber": 20,
+   "maxQ_over_R3": 0.0390625
+  },
+  {
+   "model": "alternating",
+   "D": 2,
+   "R": 10,
+   "j": 1,
+   "maxQ_fiber": 20,
+   "maxQ_over_R3": 0.02
+  },
+  {
+   "model": "alternating",
+   "D": 3,
+   "R": 4,
+   "j": 1,
+   "maxQ_fiber": 20,
+   "maxQ_over_R3": 0.3125
+  },
+  {
+   "model": "alternating",
+   "D": 3,
+   "R": 4,
+   "j": 2,
+   "maxQ_fiber": 36,
+   "maxQ_over_R3": 0.5625
+  },
+  {
+   "model": "alternating",
+   "D": 3,
+   "R": 6,
+   "j": 1,
+   "maxQ_fiber": 20,
+   "maxQ_over_R3": 0.09259259259259259
+  },
+  {
+   "model": "alternating",
+   "D": 3,
+   "R": 6,
+   "j": 2,
+   "maxQ_fiber": 144,
+   "maxQ_over_R3": 0.6666666666666666
+  },
+  {
+   "model": "alternating",
+   "D": 3,
+   "R": 8,
+   "j": 1,
+   "maxQ_fiber": 20,
+   "maxQ_over_R3": 0.0390625
+  },
+  {
+   "model": "alternating",
+   "D": 3,
+   "R": 8,
+   "j": 2,
+   "maxQ_fiber": 606,
+   "maxQ_over_R3": 1.18359375
+  },
+  {
+   "model": "alternating",
+   "D": 3,
+   "R": 10,
+   "j": 1,
+   "maxQ_fiber": 20,
+   "maxQ_over_R3": 0.02
+  },
+  {
+   "model": "alternating",
+   "D": 3,
+   "R": 10,
+   "j": 2,
+   "maxQ_fiber": 4172,
+   "maxQ_over_R3": 4.172
+  },
+  {
+   "model": "alternating",
+   "D": 4,
+   "R": 4,
+   "j": 1,
+   "maxQ_fiber": 20,
+   "maxQ_over_R3": 0.3125
+  },
+  {
+   "model": "alternating",
+   "D": 4,
+   "R": 4,
+   "j": 2,
+   "maxQ_fiber": 36,
+   "maxQ_over_R3": 0.5625
+  },
+  {
+   "model": "alternating",
+   "D": 4,
+   "R": 4,
+   "j": 3,
+   "maxQ_fiber": 14,
+   "maxQ_over_R3": 0.21875
+  },
+  {
+   "model": "alternating",
+   "D": 4,
+   "R": 6,
+   "j": 1,
+   "maxQ_fiber": 20,
+   "maxQ_over_R3": 0.09259259259259259
+  },
+  {
+   "model": "alternating",
+   "D": 4,
+   "R": 6,
+   "j": 2,
+   "maxQ_fiber": 144,
+   "maxQ_over_R3": 0.6666666666666666
+  },
+  {
+   "model": "alternating",
+   "D": 4,
+   "R": 6,
+   "j": 3,
+   "maxQ_fiber": 44,
+   "maxQ_over_R3": 0.2037037037037037
+  },
+  {
+   "model": "alternating",
+   "D": 4,
+   "R": 8,
+   "j": 1,
+   "maxQ_fiber": 20,
+   "maxQ_over_R3": 0.0390625
+  },
+  {
+   "model": "alternating",
+   "D": 4,
+   "R": 8,
+   "j": 2,
+   "maxQ_fiber": 606,
+   "maxQ_over_R3": 1.18359375
+  },
+  {
+   "model": "alternating",
+   "D": 4,
+   "R": 8,
+   "j": 3,
+   "maxQ_fiber": 152,
+   "maxQ_over_R3": 0.296875
+  },
+  {
+   "model": "alternating",
+   "D": 4,
+   "R": 10,
+   "j": 1,
+   "maxQ_fiber": 20,
+   "maxQ_over_R3": 0.02
+  },
+  {
+   "model": "alternating",
+   "D": 4,
+   "R": 10,
+   "j": 2,
+   "maxQ_fiber": 4172,
+   "maxQ_over_R3": 4.172
+  },
+  {
+   "model": "alternating",
+   "D": 4,
+   "R": 10,
+   "j": 3,
+   "maxQ_fiber": 690,
+   "maxQ_over_R3": 0.69
+  },
+  {
+   "model": "fixed5",
+   "D": 2,
+   "R": 4,
+   "j": 1,
+   "maxQ_fiber": 20,
+   "maxQ_over_R3": 0.3125
+  },
+  {
+   "model": "fixed5",
+   "D": 2,
+   "R": 6,
+   "j": 1,
+   "maxQ_fiber": 20,
+   "maxQ_over_R3": 0.09259259259259259
+  },
+  {
+   "model": "fixed5",
+   "D": 2,
+   "R": 8,
+   "j": 1,
+   "maxQ_fiber": 20,
+   "maxQ_over_R3": 0.0390625
+  },
+  {
+   "model": "fixed5",
+   "D": 2,
+   "R": 10,
+   "j": 1,
+   "maxQ_fiber": 20,
+   "maxQ_over_R3": 0.02
+  },
+  {
+   "model": "fixed5",
+   "D": 3,
+   "R": 4,
+   "j": 1,
+   "maxQ_fiber": 20,
+   "maxQ_over_R3": 0.3125
+  },
+  {
+   "model": "fixed5",
+   "D": 3,
+   "R": 4,
+   "j": 2,
+   "maxQ_fiber": 22,
+   "maxQ_over_R3": 0.34375
+  },
+  {
+   "model": "fixed5",
+   "D": 3,
+   "R": 6,
+   "j": 1,
+   "maxQ_fiber": 20,
+   "maxQ_over_R3": 0.09259259259259259
+  },
+  {
+   "model": "fixed5",
+   "D": 3,
+   "R": 6,
+   "j": 2,
+   "maxQ_fiber": 102,
+   "maxQ_over_R3": 0.4722222222222222
+  },
+  {
+   "model": "fixed5",
+   "D": 3,
+   "R": 8,
+   "j": 1,
+   "maxQ_fiber": 20,
+   "maxQ_over_R3": 0.0390625
+  },
+  {
+   "model": "fixed5",
+   "D": 3,
+   "R": 8,
+   "j": 2,
+   "maxQ_fiber": 676,
+   "maxQ_over_R3": 1.3203125
+  },
+  {
+   "model": "fixed5",
+   "D": 3,
+   "R": 10,
+   "j": 1,
+   "maxQ_fiber": 20,
+   "maxQ_over_R3": 0.02
+  },
+  {
+   "model": "fixed5",
+   "D": 3,
+   "R": 10,
+   "j": 2,
+   "maxQ_fiber": 4946,
+   "maxQ_over_R3": 4.946
+  },
+  {
+   "model": "fixed5",
+   "D": 4,
+   "R": 4,
+   "j": 1,
+   "maxQ_fiber": 20,
+   "maxQ_over_R3": 0.3125
+  },
+  {
+   "model": "fixed5",
+   "D": 4,
+   "R": 4,
+   "j": 2,
+   "maxQ_fiber": 22,
+   "maxQ_over_R3": 0.34375
+  },
+  {
+   "model": "fixed5",
+   "D": 4,
+   "R": 4,
+   "j": 3,
+   "maxQ_fiber": 22,
+   "maxQ_over_R3": 0.34375
+  },
+  {
+   "model": "fixed5",
+   "D": 4,
+   "R": 6,
+   "j": 1,
+   "maxQ_fiber": 20,
+   "maxQ_over_R3": 0.09259259259259259
+  },
+  {
+   "model": "fixed5",
+   "D": 4,
+   "R": 6,
+   "j": 2,
+   "maxQ_fiber": 102,
+   "maxQ_over_R3": 0.4722222222222222
+  },
+  {
+   "model": "fixed5",
+   "D": 4,
+   "R": 6,
+   "j": 3,
+   "maxQ_fiber": 72,
+   "maxQ_over_R3": 0.3333333333333333
+  },
+  {
+   "model": "fixed5",
+   "D": 4,
+   "R": 8,
+   "j": 1,
+   "maxQ_fiber": 20,
+   "maxQ_over_R3": 0.0390625
+  },
+  {
+   "model": "fixed5",
+   "D": 4,
+   "R": 8,
+   "j": 2,
+   "maxQ_fiber": 676,
+   "maxQ_over_R3": 1.3203125
+  },
+  {
+   "model": "fixed5",
+   "D": 4,
+   "R": 8,
+   "j": 3,
+   "maxQ_fiber": 502,
+   "maxQ_over_R3": 0.98046875
+  },
+  {
+   "model": "fixed5",
+   "D": 4,
+   "R": 10,
+   "j": 1,
+   "maxQ_fiber": 20,
+   "maxQ_over_R3": 0.02
+  },
+  {
+   "model": "fixed5",
+   "D": 4,
+   "R": 10,
+   "j": 2,
+   "maxQ_fiber": 4946,
+   "maxQ_over_R3": 4.946
+  },
+  {
+   "model": "fixed5",
+   "D": 4,
+   "R": 10,
+   "j": 3,
+   "maxQ_fiber": 2906,
+   "maxQ_over_R3": 2.906
+  }
+ ],
+ "audit_note": "Bound M<=max class ball mass<=N_glob*max quotient ball class fiber is proved in RB29/RB36.  Exact class mass and M are from B5; quotient class fibers are from B4 or A5 class sizes."
+}

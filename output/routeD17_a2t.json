@@ -1,0 +1,63 @@
+{
+ "all_n_commutator_order3": {
+  "c3_word": "zyzYzyzYzyzY",
+  "c_word": "zyzY",
+  "formal_sections_c3": [
+   "zyzYzyzYzyzY",
+   "yzYzyzYzyzYz",
+   "zyzYzyzYzyzY"
+  ],
+  "label": "PROVED",
+  "minimal_level_argument": "If c^3 were nontrivial, let n>=2 be minimal with nontrivial action on level n. Root(c^3)=id and sections at all three branches are conjugates of c^3, hence act trivially on level n-1 by minimality. Therefore c^3 fixes level n, contradiction. Faithfulness of the tree action gives c^3=1 in the infinite group.",
+  "root_perm_c3": [
+   0,
+   1,
+   2
+  ],
+  "section0_equals_c3": true,
+  "section1_equals_z_c3_z": true,
+  "section2_equals_c3": true,
+  "statement": "c=[z,y]=z y z y^{-1} satisfies c^3=1 in G for all n."
+ },
+ "finite_checks": {
+  "c3_finite_level_orders_n3_9": {
+   "3": 1,
+   "4": 1,
+   "5": 1,
+   "6": 1,
+   "7": 1,
+   "8": 1,
+   "9": 1
+  },
+  "c_equals_zyzY": "zyzY",
+  "z_order_n3_9": {
+   "3": 2,
+   "4": 2,
+   "5": 2,
+   "6": 2,
+   "7": 2,
+   "8": 2,
+   "9": 2
+  }
+ },
+ "hnn_quotient_structure": {
+  "consequence_if_injective": "If H -> G is faithful, then G ~= H is virtually free (and non-elementary, hence non-solvable), so a2t_a15 satisfies D-A'.",
+  "facts": [
+   "z^2=1",
+   "s^2=1 (conjugate of involution z)",
+   "c=z s has order 3 (proved above)",
+   "<z,s> ~= S3"
+  ],
+  "injectivity": "OPEN (no extra relation found in small tests; no all-n proof)",
+  "label": "PROVED QUOTIENT / CONDITIONAL VF",
+  "presentation_quotient": "G=<z,y> is a quotient of H=<S3,y | y z y^{-1}=s>, an HNN extension of the finite group S3 along the C2 subgroup <z> identified with <s>.  H is virtually free (HNN extension of finite groups along finite subgroups; Bass-Serre tree has finite stabilizers and finite quotient graph).",
+  "s_definition": "s = y z y^{-1}"
+ },
+ "source": "routeD17_a2t",
+ "status": {
+  "solvable": "OPEN",
+  "type_richness": "OPEN",
+  "virtually_free": "OPEN, conditional on faithfulness of HNN H -> G",
+  "virtually_solvable": "excluded if faithfulness holds; otherwise OPEN; ell(G)>=5 from A25 excludes bounded length<=4 only"
+ }
+}

@@ -1,0 +1,99 @@
+{
+ "generated_by": "scripts/routeA20_a3cafed_derived.py",
+ "exact_identity_checks": {
+  "A^2": {
+   "identity": true,
+   "states": 3
+  },
+  "C^2": {
+   "identity": true,
+   "states": 3
+  },
+  "S^2": {
+   "identity": true,
+   "states": 4
+  },
+  "[C,S]": {
+   "identity": true,
+   "states": 4
+  },
+  "[A,A']": {
+   "identity": true,
+   "states": 13
+  },
+  "[U,V]": {
+   "identity": false,
+   "states": 31
+  }
+ },
+ "logic": {
+  "U_in_Gprime": "PROVED: U=[C,A] is a commutator of elements of G",
+  "V_in_Gprime": "PROVED: V=[C,A'] with A'=SAS in G",
+  "W_in_Gdoubleprime": "PROVED: W=[U,V] in [G',G']=G''; W nontrivial by exact BFS; W maps trivially in levels <=4 and has order2 in levels 5..8.",
+  "Gprime_generators": "[S,A]=A'A=(S,S)=:T; G' is normal closure of T and U (V=SUS); T acts first on level2, U,V first on level3.",
+  "Gdoubleprime_structure": "finite-level G_n'' is elementary abelian C2^{n-3} for n=7,8,9 (GAP AbelianInvariants); G_n'''=1 through n=11.",
+  "open": "whether G'' is abelian in the infinite group (ell(G)=3) or G''' nontrivial; exact commutators [W,AWA], [W,CWC] exceeded small BFS cap 400, while [W,SWS]=1 exact. Status GOAL."
+ },
+ "level_data": {
+  "orders_1_11": [
+   2,
+   8,
+   64,
+   128,
+   512,
+   1024,
+   2048,
+   4096,
+   16384,
+   32768,
+   65536
+  ],
+  "ell_1_11": [
+   1,
+   2,
+   2,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "Gdoubleprime_abelian_types": {
+   "7": "C2^4 (order16)",
+   "8": "C2^5 (order32)",
+   "9": "C2^6 (order64)"
+  },
+  "orders_W_4_8": {
+   "4": 1,
+   "5": 2,
+   "6": 2,
+   "7": 2,
+   "8": 2
+  },
+  "orders_U_4_8": {
+   "4": 2,
+   "5": 4,
+   "6": 4,
+   "7": 4,
+   "8": 4
+  },
+  "orders_V_4_8": {
+   "4": 2,
+   "5": 4,
+   "6": 4,
+   "7": 4,
+   "8": 4
+  }
+ },
+ "status": "G proper quotient of P (exact relators (ABC)^4, (ABCAB)^4); ell=3 through n=11; [U,V] in G'' nontrivial but G''' trivial in finite data. Infinite solvable length3 vs G'''!=1 vs finite remains GOAL; D10 D-A' candidate open.",
+ "a2t_a15_note": "No new all-k proof; period2 profile k<=10 and Q_fixed=0 k<=10; richer descriptor conflict persists.",
+ "CSP_Basilica_status": {
+  "gs3_r3": "level4 containment true; structural lift OPEN",
+  "fg_r3": "OPEN",
+  "grigorchuk_r4": "OPEN",
+  "basilica_WB_R": "GOAL"
+ }
+}

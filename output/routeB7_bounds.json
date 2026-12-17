@@ -1,0 +1,1046 @@
+{
+ "source": "routeB7_bounds",
+ "a5_ball_sizes": {
+  "4": 51,
+  "6": 60,
+  "8": 60,
+  "10": 60
+ },
+ "fiber_bound_rows": [
+  {
+   "model": "alternating",
+   "D": 2,
+   "R": 4,
+   "quotient_level": 1,
+   "ball_top": 149,
+   "ball_quotient": 51,
+   "quotient_ball_source": "A5 exact ball",
+   "lower_ceil_ratio": 3,
+   "upper_ball_difference": 99,
+   "actual_N_glob": 5,
+   "checks": {
+    "lower_le_actual": true,
+    "actual_le_upper": true
+   }
+  },
+  {
+   "model": "alternating",
+   "D": 2,
+   "R": 6,
+   "quotient_level": 1,
+   "ball_top": 1229,
+   "ball_quotient": 60,
+   "quotient_ball_source": "A5 exact ball",
+   "lower_ceil_ratio": 21,
+   "upper_ball_difference": 1170,
+   "actual_N_glob": 27,
+   "checks": {
+    "lower_le_actual": true,
+    "actual_le_upper": true
+   }
+  },
+  {
+   "model": "alternating",
+   "D": 2,
+   "R": 8,
+   "quotient_level": 1,
+   "ball_top": 10061,
+   "ball_quotient": 60,
+   "quotient_ball_source": "A5 exact ball",
+   "lower_ceil_ratio": 168,
+   "upper_ball_difference": 10002,
+   "actual_N_glob": 216,
+   "checks": {
+    "lower_le_actual": true,
+    "actual_le_upper": true
+   }
+  },
+  {
+   "model": "alternating",
+   "D": 2,
+   "R": 10,
+   "quotient_level": 1,
+   "ball_top": 82141,
+   "ball_quotient": 60,
+   "quotient_ball_source": "A5 exact ball",
+   "lower_ceil_ratio": 1370,
+   "upper_ball_difference": 82082,
+   "actual_N_glob": 1452,
+   "checks": {
+    "lower_le_actual": true,
+    "actual_le_upper": true
+   }
+  },
+  {
+   "model": "alternating",
+   "D": 3,
+   "R": 4,
+   "quotient_level": 1,
+   "ball_top": 161,
+   "ball_quotient": 51,
+   "quotient_ball_source": "A5 exact ball",
+   "lower_ceil_ratio": 4,
+   "upper_ball_difference": 111,
+   "actual_N_glob": 6,
+   "checks": {
+    "lower_le_actual": true,
+    "actual_le_upper": true
+   }
+  },
+  {
+   "model": "alternating",
+   "D": 3,
+   "R": 4,
+   "quotient_level": 2,
+   "ball_top": 161,
+   "ball_quotient": 149,
+   "quotient_ball_source": "B5 depth 2 ball",
+   "lower_ceil_ratio": 2,
+   "upper_ball_difference": 13,
+   "actual_N_glob": 2,
+   "checks": {
+    "lower_le_actual": true,
+    "actual_le_upper": true
+   }
+  },
+  {
+   "model": "alternating",
+   "D": 3,
+   "R": 6,
+   "quotient_level": 1,
+   "ball_top": 1457,
+   "ball_quotient": 60,
+   "quotient_ball_source": "A5 exact ball",
+   "lower_ceil_ratio": 25,
+   "upper_ball_difference": 1398,
+   "actual_N_glob": 37,
+   "checks": {
+    "lower_le_actual": true,
+    "actual_le_upper": true
+   }
+  },
+  {
+   "model": "alternating",
+   "D": 3,
+   "R": 6,
+   "quotient_level": 2,
+   "ball_top": 1457,
+   "ball_quotient": 1229,
+   "quotient_ball_source": "B5 depth 2 ball",
+   "lower_ceil_ratio": 2,
+   "upper_ball_difference": 229,
+   "actual_N_glob": 5,
+   "checks": {
+    "lower_le_actual": true,
+    "actual_le_upper": true
+   }
+  },
+  {
+   "model": "alternating",
+   "D": 3,
+   "R": 8,
+   "quotient_level": 1,
+   "ball_top": 13121,
+   "ball_quotient": 60,
+   "quotient_ball_source": "A5 exact ball",
+   "lower_ceil_ratio": 219,
+   "upper_ball_difference": 13062,
+   "actual_N_glob": 255,
+   "checks": {
+    "lower_le_actual": true,
+    "actual_le_upper": true
+   }
+  },
+  {
+   "model": "alternating",
+   "D": 3,
+   "R": 8,
+   "quotient_level": 2,
+   "ball_top": 13121,
+   "ball_quotient": 10061,
+   "quotient_ball_source": "B5 depth 2 ball",
+   "lower_ceil_ratio": 2,
+   "upper_ball_difference": 3061,
+   "actual_N_glob": 11,
+   "checks": {
+    "lower_le_actual": true,
+    "actual_le_upper": true
+   }
+  },
+  {
+   "model": "alternating",
+   "D": 3,
+   "R": 10,
+   "quotient_level": 1,
+   "ball_top": 117961,
+   "ball_quotient": 60,
+   "quotient_ball_source": "A5 exact ball",
+   "lower_ceil_ratio": 1967,
+   "upper_ball_difference": 117902,
+   "actual_N_glob": 2053,
+   "checks": {
+    "lower_le_actual": true,
+    "actual_le_upper": true
+   }
+  },
+  {
+   "model": "alternating",
+   "D": 3,
+   "R": 10,
+   "quotient_level": 2,
+   "ball_top": 117961,
+   "ball_quotient": 82141,
+   "quotient_ball_source": "B5 depth 2 ball",
+   "lower_ceil_ratio": 2,
+   "upper_ball_difference": 35821,
+   "actual_N_glob": 32,
+   "checks": {
+    "lower_le_actual": true,
+    "actual_le_upper": true
+   }
+  },
+  {
+   "model": "alternating",
+   "D": 4,
+   "R": 4,
+   "quotient_level": 1,
+   "ball_top": 161,
+   "ball_quotient": 51,
+   "quotient_ball_source": "A5 exact ball",
+   "lower_ceil_ratio": 4,
+   "upper_ball_difference": 111,
+   "actual_N_glob": 6,
+   "checks": {
+    "lower_le_actual": true,
+    "actual_le_upper": true
+   }
+  },
+  {
+   "model": "alternating",
+   "D": 4,
+   "R": 4,
+   "quotient_level": 2,
+   "ball_top": 161,
+   "ball_quotient": 149,
+   "quotient_ball_source": "B5 depth 2 ball",
+   "lower_ceil_ratio": 2,
+   "upper_ball_difference": 13,
+   "actual_N_glob": 2,
+   "checks": {
+    "lower_le_actual": true,
+    "actual_le_upper": true
+   }
+  },
+  {
+   "model": "alternating",
+   "D": 4,
+   "R": 4,
+   "quotient_level": 3,
+   "ball_top": 161,
+   "ball_quotient": 161,
+   "quotient_ball_source": "B5 depth 3 ball",
+   "lower_ceil_ratio": 1,
+   "upper_ball_difference": 1,
+   "actual_N_glob": 1,
+   "checks": {
+    "lower_le_actual": true,
+    "actual_le_upper": true
+   }
+  },
+  {
+   "model": "alternating",
+   "D": 4,
+   "R": 6,
+   "quotient_level": 1,
+   "ball_top": 1457,
+   "ball_quotient": 60,
+   "quotient_ball_source": "A5 exact ball",
+   "lower_ceil_ratio": 25,
+   "upper_ball_difference": 1398,
+   "actual_N_glob": 37,
+   "checks": {
+    "lower_le_actual": true,
+    "actual_le_upper": true
+   }
+  },
+  {
+   "model": "alternating",
+   "D": 4,
+   "R": 6,
+   "quotient_level": 2,
+   "ball_top": 1457,
+   "ball_quotient": 1229,
+   "quotient_ball_source": "B5 depth 2 ball",
+   "lower_ceil_ratio": 2,
+   "upper_ball_difference": 229,
+   "actual_N_glob": 5,
+   "checks": {
+    "lower_le_actual": true,
+    "actual_le_upper": true
+   }
+  },
+  {
+   "model": "alternating",
+   "D": 4,
+   "R": 6,
+   "quotient_level": 3,
+   "ball_top": 1457,
+   "ball_quotient": 1457,
+   "quotient_ball_source": "B5 depth 3 ball",
+   "lower_ceil_ratio": 1,
+   "upper_ball_difference": 1,
+   "actual_N_glob": 1,
+   "checks": {
+    "lower_le_actual": true,
+    "actual_le_upper": true
+   }
+  },
+  {
+   "model": "alternating",
+   "D": 4,
+   "R": 8,
+   "quotient_level": 1,
+   "ball_top": 13121,
+   "ball_quotient": 60,
+   "quotient_ball_source": "A5 exact ball",
+   "lower_ceil_ratio": 219,
+   "upper_ball_difference": 13062,
+   "actual_N_glob": 255,
+   "checks": {
+    "lower_le_actual": true,
+    "actual_le_upper": true
+   }
+  },
+  {
+   "model": "alternating",
+   "D": 4,
+   "R": 8,
+   "quotient_level": 2,
+   "ball_top": 13121,
+   "ball_quotient": 10061,
+   "quotient_ball_source": "B5 depth 2 ball",
+   "lower_ceil_ratio": 2,
+   "upper_ball_difference": 3061,
+   "actual_N_glob": 11,
+   "checks": {
+    "lower_le_actual": true,
+    "actual_le_upper": true
+   }
+  },
+  {
+   "model": "alternating",
+   "D": 4,
+   "R": 8,
+   "quotient_level": 3,
+   "ball_top": 13121,
+   "ball_quotient": 13121,
+   "quotient_ball_source": "B5 depth 3 ball",
+   "lower_ceil_ratio": 1,
+   "upper_ball_difference": 1,
+   "actual_N_glob": 1,
+   "checks": {
+    "lower_le_actual": true,
+    "actual_le_upper": true
+   }
+  },
+  {
+   "model": "alternating",
+   "D": 4,
+   "R": 10,
+   "quotient_level": 1,
+   "ball_top": 117961,
+   "ball_quotient": 60,
+   "quotient_ball_source": "A5 exact ball",
+   "lower_ceil_ratio": 1967,
+   "upper_ball_difference": 117902,
+   "actual_N_glob": 2053,
+   "checks": {
+    "lower_le_actual": true,
+    "actual_le_upper": true
+   }
+  },
+  {
+   "model": "alternating",
+   "D": 4,
+   "R": 10,
+   "quotient_level": 2,
+   "ball_top": 117961,
+   "ball_quotient": 82141,
+   "quotient_ball_source": "B5 depth 2 ball",
+   "lower_ceil_ratio": 2,
+   "upper_ball_difference": 35821,
+   "actual_N_glob": 32,
+   "checks": {
+    "lower_le_actual": true,
+    "actual_le_upper": true
+   }
+  },
+  {
+   "model": "alternating",
+   "D": 4,
+   "R": 10,
+   "quotient_level": 3,
+   "ball_top": 117961,
+   "ball_quotient": 117961,
+   "quotient_ball_source": "B5 depth 3 ball",
+   "lower_ceil_ratio": 1,
+   "upper_ball_difference": 1,
+   "actual_N_glob": 1,
+   "checks": {
+    "lower_le_actual": true,
+    "actual_le_upper": true
+   }
+  },
+  {
+   "model": "fixed5",
+   "D": 2,
+   "R": 4,
+   "quotient_level": 1,
+   "ball_top": 149,
+   "ball_quotient": 51,
+   "quotient_ball_source": "A5 exact ball",
+   "lower_ceil_ratio": 3,
+   "upper_ball_difference": 99,
+   "actual_N_glob": 5,
+   "checks": {
+    "lower_le_actual": true,
+    "actual_le_upper": true
+   }
+  },
+  {
+   "model": "fixed5",
+   "D": 2,
+   "R": 6,
+   "quotient_level": 1,
+   "ball_top": 1229,
+   "ball_quotient": 60,
+   "quotient_ball_source": "A5 exact ball",
+   "lower_ceil_ratio": 21,
+   "upper_ball_difference": 1170,
+   "actual_N_glob": 27,
+   "checks": {
+    "lower_le_actual": true,
+    "actual_le_upper": true
+   }
+  },
+  {
+   "model": "fixed5",
+   "D": 2,
+   "R": 8,
+   "quotient_level": 1,
+   "ball_top": 10057,
+   "ball_quotient": 60,
+   "quotient_ball_source": "A5 exact ball",
+   "lower_ceil_ratio": 168,
+   "upper_ball_difference": 9998,
+   "actual_N_glob": 216,
+   "checks": {
+    "lower_le_actual": true,
+    "actual_le_upper": true
+   }
+  },
+  {
+   "model": "fixed5",
+   "D": 2,
+   "R": 10,
+   "quotient_level": 1,
+   "ball_top": 82009,
+   "ball_quotient": 60,
+   "quotient_ball_source": "A5 exact ball",
+   "lower_ceil_ratio": 1367,
+   "upper_ball_difference": 81950,
+   "actual_N_glob": 1452,
+   "checks": {
+    "lower_le_actual": true,
+    "actual_le_upper": true
+   }
+  },
+  {
+   "model": "fixed5",
+   "D": 3,
+   "R": 4,
+   "quotient_level": 1,
+   "ball_top": 149,
+   "ball_quotient": 51,
+   "quotient_ball_source": "A5 exact ball",
+   "lower_ceil_ratio": 3,
+   "upper_ball_difference": 99,
+   "actual_N_glob": 5,
+   "checks": {
+    "lower_le_actual": true,
+    "actual_le_upper": true
+   }
+  },
+  {
+   "model": "fixed5",
+   "D": 3,
+   "R": 4,
+   "quotient_level": 2,
+   "ball_top": 149,
+   "ball_quotient": 149,
+   "quotient_ball_source": "B5 depth 2 ball",
+   "lower_ceil_ratio": 1,
+   "upper_ball_difference": 1,
+   "actual_N_glob": 1,
+   "checks": {
+    "lower_le_actual": true,
+    "actual_le_upper": true
+   }
+  },
+  {
+   "model": "fixed5",
+   "D": 3,
+   "R": 6,
+   "quotient_level": 1,
+   "ball_top": 1241,
+   "ball_quotient": 60,
+   "quotient_ball_source": "A5 exact ball",
+   "lower_ceil_ratio": 21,
+   "upper_ball_difference": 1182,
+   "actual_N_glob": 27,
+   "checks": {
+    "lower_le_actual": true,
+    "actual_le_upper": true
+   }
+  },
+  {
+   "model": "fixed5",
+   "D": 3,
+   "R": 6,
+   "quotient_level": 2,
+   "ball_top": 1241,
+   "ball_quotient": 1229,
+   "quotient_ball_source": "B5 depth 2 ball",
+   "lower_ceil_ratio": 2,
+   "upper_ball_difference": 13,
+   "actual_N_glob": 2,
+   "checks": {
+    "lower_le_actual": true,
+    "actual_le_upper": true
+   }
+  },
+  {
+   "model": "fixed5",
+   "D": 3,
+   "R": 8,
+   "quotient_level": 1,
+   "ball_top": 10269,
+   "ball_quotient": 60,
+   "quotient_ball_source": "A5 exact ball",
+   "lower_ceil_ratio": 172,
+   "upper_ball_difference": 10210,
+   "actual_N_glob": 216,
+   "checks": {
+    "lower_le_actual": true,
+    "actual_le_upper": true
+   }
+  },
+  {
+   "model": "fixed5",
+   "D": 3,
+   "R": 8,
+   "quotient_level": 2,
+   "ball_top": 10269,
+   "ball_quotient": 10057,
+   "quotient_ball_source": "B5 depth 2 ball",
+   "lower_ceil_ratio": 2,
+   "upper_ball_difference": 213,
+   "actual_N_glob": 2,
+   "checks": {
+    "lower_le_actual": true,
+    "actual_le_upper": true
+   }
+  },
+  {
+   "model": "fixed5",
+   "D": 3,
+   "R": 10,
+   "quotient_level": 1,
+   "ball_top": 84753,
+   "ball_quotient": 60,
+   "quotient_ball_source": "A5 exact ball",
+   "lower_ceil_ratio": 1413,
+   "upper_ball_difference": 84694,
+   "actual_N_glob": 1484,
+   "checks": {
+    "lower_le_actual": true,
+    "actual_le_upper": true
+   }
+  },
+  {
+   "model": "fixed5",
+   "D": 3,
+   "R": 10,
+   "quotient_level": 2,
+   "ball_top": 84753,
+   "ball_quotient": 82009,
+   "quotient_ball_source": "B5 depth 2 ball",
+   "lower_ceil_ratio": 2,
+   "upper_ball_difference": 2745,
+   "actual_N_glob": 5,
+   "checks": {
+    "lower_le_actual": true,
+    "actual_le_upper": true
+   }
+  },
+  {
+   "model": "fixed5",
+   "D": 4,
+   "R": 4,
+   "quotient_level": 1,
+   "ball_top": 149,
+   "ball_quotient": 51,
+   "quotient_ball_source": "A5 exact ball",
+   "lower_ceil_ratio": 3,
+   "upper_ball_difference": 99,
+   "actual_N_glob": 5,
+   "checks": {
+    "lower_le_actual": true,
+    "actual_le_upper": true
+   }
+  },
+  {
+   "model": "fixed5",
+   "D": 4,
+   "R": 4,
+   "quotient_level": 2,
+   "ball_top": 149,
+   "ball_quotient": 149,
+   "quotient_ball_source": "B5 depth 2 ball",
+   "lower_ceil_ratio": 1,
+   "upper_ball_difference": 1,
+   "actual_N_glob": 1,
+   "checks": {
+    "lower_le_actual": true,
+    "actual_le_upper": true
+   }
+  },
+  {
+   "model": "fixed5",
+   "D": 4,
+   "R": 4,
+   "quotient_level": 3,
+   "ball_top": 149,
+   "ball_quotient": 149,
+   "quotient_ball_source": "B5 depth 3 ball",
+   "lower_ceil_ratio": 1,
+   "upper_ball_difference": 1,
+   "actual_N_glob": 1,
+   "checks": {
+    "lower_le_actual": true,
+    "actual_le_upper": true
+   }
+  },
+  {
+   "model": "fixed5",
+   "D": 4,
+   "R": 6,
+   "quotient_level": 1,
+   "ball_top": 1241,
+   "ball_quotient": 60,
+   "quotient_ball_source": "A5 exact ball",
+   "lower_ceil_ratio": 21,
+   "upper_ball_difference": 1182,
+   "actual_N_glob": 27,
+   "checks": {
+    "lower_le_actual": true,
+    "actual_le_upper": true
+   }
+  },
+  {
+   "model": "fixed5",
+   "D": 4,
+   "R": 6,
+   "quotient_level": 2,
+   "ball_top": 1241,
+   "ball_quotient": 1229,
+   "quotient_ball_source": "B5 depth 2 ball",
+   "lower_ceil_ratio": 2,
+   "upper_ball_difference": 13,
+   "actual_N_glob": 2,
+   "checks": {
+    "lower_le_actual": true,
+    "actual_le_upper": true
+   }
+  },
+  {
+   "model": "fixed5",
+   "D": 4,
+   "R": 6,
+   "quotient_level": 3,
+   "ball_top": 1241,
+   "ball_quotient": 1241,
+   "quotient_ball_source": "B5 depth 3 ball",
+   "lower_ceil_ratio": 1,
+   "upper_ball_difference": 1,
+   "actual_N_glob": 1,
+   "checks": {
+    "lower_le_actual": true,
+    "actual_le_upper": true
+   }
+  },
+  {
+   "model": "fixed5",
+   "D": 4,
+   "R": 8,
+   "quotient_level": 1,
+   "ball_top": 10269,
+   "ball_quotient": 60,
+   "quotient_ball_source": "A5 exact ball",
+   "lower_ceil_ratio": 172,
+   "upper_ball_difference": 10210,
+   "actual_N_glob": 216,
+   "checks": {
+    "lower_le_actual": true,
+    "actual_le_upper": true
+   }
+  },
+  {
+   "model": "fixed5",
+   "D": 4,
+   "R": 8,
+   "quotient_level": 2,
+   "ball_top": 10269,
+   "ball_quotient": 10057,
+   "quotient_ball_source": "B5 depth 2 ball",
+   "lower_ceil_ratio": 2,
+   "upper_ball_difference": 213,
+   "actual_N_glob": 2,
+   "checks": {
+    "lower_le_actual": true,
+    "actual_le_upper": true
+   }
+  },
+  {
+   "model": "fixed5",
+   "D": 4,
+   "R": 8,
+   "quotient_level": 3,
+   "ball_top": 10269,
+   "ball_quotient": 10269,
+   "quotient_ball_source": "B5 depth 3 ball",
+   "lower_ceil_ratio": 1,
+   "upper_ball_difference": 1,
+   "actual_N_glob": 1,
+   "checks": {
+    "lower_le_actual": true,
+    "actual_le_upper": true
+   }
+  },
+  {
+   "model": "fixed5",
+   "D": 4,
+   "R": 10,
+   "quotient_level": 1,
+   "ball_top": 84753,
+   "ball_quotient": 60,
+   "quotient_ball_source": "A5 exact ball",
+   "lower_ceil_ratio": 1413,
+   "upper_ball_difference": 84694,
+   "actual_N_glob": 1484,
+   "checks": {
+    "lower_le_actual": true,
+    "actual_le_upper": true
+   }
+  },
+  {
+   "model": "fixed5",
+   "D": 4,
+   "R": 10,
+   "quotient_level": 2,
+   "ball_top": 84753,
+   "ball_quotient": 82009,
+   "quotient_ball_source": "B5 depth 2 ball",
+   "lower_ceil_ratio": 2,
+   "upper_ball_difference": 2745,
+   "actual_N_glob": 5,
+   "checks": {
+    "lower_le_actual": true,
+    "actual_le_upper": true
+   }
+  },
+  {
+   "model": "fixed5",
+   "D": 4,
+   "R": 10,
+   "quotient_level": 3,
+   "ball_top": 84753,
+   "ball_quotient": 84753,
+   "quotient_ball_source": "B5 depth 3 ball",
+   "lower_ceil_ratio": 1,
+   "upper_ball_difference": 1,
+   "actual_N_glob": 1,
+   "checks": {
+    "lower_le_actual": true,
+    "actual_le_upper": true
+   }
+  }
+ ],
+ "class_avg_bound_rows": [
+  {
+   "model": "alternating",
+   "D": 2,
+   "R": 4,
+   "ball": 149,
+   "classes": 16,
+   "average_fiber": 9.3125,
+   "lower_ceil_avg": 10,
+   "actual_max_ball_fiber": 36,
+   "ok": true
+  },
+  {
+   "model": "alternating",
+   "D": 2,
+   "R": 6,
+   "ball": 1229,
+   "classes": 55,
+   "average_fiber": 22.345454545454544,
+   "lower_ceil_avg": 23,
+   "actual_max_ball_fiber": 144,
+   "ok": true
+  },
+  {
+   "model": "alternating",
+   "D": 2,
+   "R": 8,
+   "ball": 10061,
+   "classes": 155,
+   "average_fiber": 64.90967741935484,
+   "lower_ceil_avg": 65,
+   "actual_max_ball_fiber": 606,
+   "ok": true
+  },
+  {
+   "model": "alternating",
+   "D": 2,
+   "R": 10,
+   "ball": 82141,
+   "classes": 312,
+   "average_fiber": 263.2724358974359,
+   "lower_ceil_avg": 264,
+   "actual_max_ball_fiber": 4172,
+   "ok": true
+  },
+  {
+   "model": "alternating",
+   "D": 3,
+   "R": 4,
+   "ball": 161,
+   "classes": 37,
+   "average_fiber": 4.351351351351352,
+   "lower_ceil_avg": 5,
+   "actual_max_ball_fiber": 14,
+   "ok": true
+  },
+  {
+   "model": "alternating",
+   "D": 3,
+   "R": 6,
+   "ball": 1457,
+   "classes": 174,
+   "average_fiber": 8.373563218390805,
+   "lower_ceil_avg": 9,
+   "actual_max_ball_fiber": 44,
+   "ok": true
+  },
+  {
+   "model": "alternating",
+   "D": 3,
+   "R": 8,
+   "ball": 13121,
+   "classes": 913,
+   "average_fiber": 14.371303395399782,
+   "lower_ceil_avg": 15,
+   "actual_max_ball_fiber": 152,
+   "ok": true
+  },
+  {
+   "model": "alternating",
+   "D": 3,
+   "R": 10,
+   "ball": 117961,
+   "classes": 4557,
+   "average_fiber": 25.885670397191134,
+   "lower_ceil_avg": 26,
+   "actual_max_ball_fiber": 690,
+   "ok": true
+  },
+  {
+   "model": "alternating",
+   "D": 4,
+   "R": 4,
+   "ball": 161,
+   "classes": 37,
+   "average_fiber": 4.351351351351352,
+   "lower_ceil_avg": 5,
+   "actual_max_ball_fiber": 14,
+   "ok": true
+  },
+  {
+   "model": "alternating",
+   "D": 4,
+   "R": 6,
+   "ball": 1457,
+   "classes": 187,
+   "average_fiber": 7.791443850267379,
+   "lower_ceil_avg": 8,
+   "actual_max_ball_fiber": 44,
+   "ok": true
+  },
+  {
+   "model": "alternating",
+   "D": 4,
+   "R": 8,
+   "ball": 13121,
+   "classes": 1107,
+   "average_fiber": 11.85275519421861,
+   "lower_ceil_avg": 12,
+   "actual_max_ball_fiber": 152,
+   "ok": true
+  },
+  {
+   "model": "alternating",
+   "D": 4,
+   "R": 10,
+   "ball": 117961,
+   "classes": 6665,
+   "average_fiber": 17.698574643660915,
+   "lower_ceil_avg": 18,
+   "actual_max_ball_fiber": 610,
+   "ok": true
+  },
+  {
+   "model": "fixed5",
+   "D": 2,
+   "R": 4,
+   "ball": 149,
+   "classes": 17,
+   "average_fiber": 8.764705882352942,
+   "lower_ceil_avg": 9,
+   "actual_max_ball_fiber": 22,
+   "ok": true
+  },
+  {
+   "model": "fixed5",
+   "D": 2,
+   "R": 6,
+   "ball": 1229,
+   "classes": 44,
+   "average_fiber": 27.931818181818183,
+   "lower_ceil_avg": 28,
+   "actual_max_ball_fiber": 102,
+   "ok": true
+  },
+  {
+   "model": "fixed5",
+   "D": 2,
+   "R": 8,
+   "ball": 10057,
+   "classes": 111,
+   "average_fiber": 90.6036036036036,
+   "lower_ceil_avg": 91,
+   "actual_max_ball_fiber": 676,
+   "ok": true
+  },
+  {
+   "model": "fixed5",
+   "D": 2,
+   "R": 10,
+   "ball": 82009,
+   "classes": 176,
+   "average_fiber": 465.96022727272725,
+   "lower_ceil_avg": 466,
+   "actual_max_ball_fiber": 4946,
+   "ok": true
+  },
+  {
+   "model": "fixed5",
+   "D": 3,
+   "R": 4,
+   "ball": 149,
+   "classes": 17,
+   "average_fiber": 8.764705882352942,
+   "lower_ceil_avg": 9,
+   "actual_max_ball_fiber": 22,
+   "ok": true
+  },
+  {
+   "model": "fixed5",
+   "D": 3,
+   "R": 6,
+   "ball": 1241,
+   "classes": 67,
+   "average_fiber": 18.52238805970149,
+   "lower_ceil_avg": 19,
+   "actual_max_ball_fiber": 72,
+   "ok": true
+  },
+  {
+   "model": "fixed5",
+   "D": 3,
+   "R": 8,
+   "ball": 10269,
+   "classes": 314,
+   "average_fiber": 32.703821656050955,
+   "lower_ceil_avg": 33,
+   "actual_max_ball_fiber": 502,
+   "ok": true
+  },
+  {
+   "model": "fixed5",
+   "D": 3,
+   "R": 10,
+   "ball": 84753,
+   "classes": 1375,
+   "average_fiber": 61.63854545454546,
+   "lower_ceil_avg": 62,
+   "actual_max_ball_fiber": 2906,
+   "ok": true
+  },
+  {
+   "model": "fixed5",
+   "D": 4,
+   "R": 4,
+   "ball": 149,
+   "classes": 17,
+   "average_fiber": 8.764705882352942,
+   "lower_ceil_avg": 9,
+   "actual_max_ball_fiber": 22,
+   "ok": true
+  },
+  {
+   "model": "fixed5",
+   "D": 4,
+   "R": 6,
+   "ball": 1241,
+   "classes": 68,
+   "average_fiber": 18.25,
+   "lower_ceil_avg": 19,
+   "actual_max_ball_fiber": 72,
+   "ok": true
+  },
+  {
+   "model": "fixed5",
+   "D": 4,
+   "R": 8,
+   "ball": 10269,
+   "classes": 337,
+   "average_fiber": 30.47181008902077,
+   "lower_ceil_avg": 31,
+   "actual_max_ball_fiber": 502,
+   "ok": true
+  },
+  {
+   "model": "fixed5",
+   "D": 4,
+   "R": 10,
+   "ball": 84753,
+   "classes": 1684,
+   "average_fiber": 50.32838479809976,
+   "lower_ceil_avg": 51,
+   "actual_max_ball_fiber": 2888,
+   "ok": true
+  }
+ ],
+ "all_checks_pass": true
+}

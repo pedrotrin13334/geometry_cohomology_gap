@@ -1,0 +1,200 @@
+{
+ "source": "routeB28_obstructions",
+ "exponent_zero_counting": [
+  {
+   "L": 0,
+   "reduced_words": 1,
+   "exponent_zero": 1,
+   "fraction_zero": 1.0
+  },
+  {
+   "L": 1,
+   "reduced_words": 4,
+   "exponent_zero": 2,
+   "fraction_zero": 0.5
+  },
+  {
+   "L": 2,
+   "reduced_words": 12,
+   "exponent_zero": 2,
+   "fraction_zero": 0.16666666666666666
+  },
+  {
+   "L": 3,
+   "reduced_words": 36,
+   "exponent_zero": 6,
+   "fraction_zero": 0.16666666666666666
+  },
+  {
+   "L": 4,
+   "reduced_words": 108,
+   "exponent_zero": 22,
+   "fraction_zero": 0.2037037037037037
+  },
+  {
+   "L": 5,
+   "reduced_words": 324,
+   "exponent_zero": 58,
+   "fraction_zero": 0.17901234567901234
+  },
+  {
+   "L": 6,
+   "reduced_words": 972,
+   "exponent_zero": 146,
+   "fraction_zero": 0.15020576131687244
+  },
+  {
+   "L": 7,
+   "reduced_words": 2916,
+   "exponent_zero": 414,
+   "fraction_zero": 0.1419753086419753
+  },
+  {
+   "L": 8,
+   "reduced_words": 8748,
+   "exponent_zero": 1206,
+   "fraction_zero": 0.13786008230452676
+  },
+  {
+   "L": 9,
+   "reduced_words": 26244,
+   "exponent_zero": 3410,
+   "fraction_zero": 0.12993446121018137
+  },
+  {
+   "L": 10,
+   "reduced_words": 78732,
+   "exponent_zero": 9634,
+   "fraction_zero": 0.12236447695981303
+  },
+  {
+   "L": 11,
+   "reduced_words": 236196,
+   "exponent_zero": 27670,
+   "fraction_zero": 0.1171484699148165
+  },
+  {
+   "L": 12,
+   "reduced_words": 708588,
+   "exponent_zero": 79926,
+   "fraction_zero": 0.11279615234804992
+  },
+  {
+   "L": 13,
+   "reduced_words": 2125764,
+   "exponent_zero": 230666,
+   "fraction_zero": 0.1085096934560939
+  },
+  {
+   "L": 14,
+   "reduced_words": 6377292,
+   "exponent_zero": 667058,
+   "fraction_zero": 0.10459894262329528
+  }
+ ],
+ "lamplighter_ball_layers": {
+  "6": {
+   "0": 1,
+   "1": 5,
+   "2": 15,
+   "3": 39,
+   "4": 88,
+   "5": 180,
+   "6": 328,
+   "7": 464,
+   "8": 512,
+   "9": 512
+  },
+  "7": {
+   "0": 1,
+   "1": 5,
+   "2": 15,
+   "3": 39,
+   "4": 90,
+   "5": 194,
+   "6": 390,
+   "7": 738,
+   "8": 990,
+   "9": 1022,
+   "10": 1024,
+   "11": 1024
+  },
+  "8": {
+   "0": 1,
+   "1": 5,
+   "2": 15,
+   "3": 39,
+   "4": 91,
+   "5": 201,
+   "6": 421,
+   "7": 851,
+   "8": 1440,
+   "9": 1870,
+   "10": 2021,
+   "11": 2047,
+   "12": 2048,
+   "13": 2048
+  },
+  "9": {
+   "0": 1,
+   "1": 5,
+   "2": 15,
+   "3": 39,
+   "4": 92,
+   "5": 208,
+   "6": 452,
+   "7": 964,
+   "8": 1888,
+   "9": 3280,
+   "10": 4679,
+   "11": 5795,
+   "12": 6714,
+   "13": 7426,
+   "14": 7883
+  },
+  "10": {
+   "0": 1,
+   "1": 5,
+   "2": 15,
+   "3": 39,
+   "4": 92,
+   "5": 208,
+   "6": 452,
+   "7": 964,
+   "8": 1952,
+   "9": 3728,
+   "10": 6576,
+   "11": 9436,
+   "12": 11519,
+   "13": 13323,
+   "14": 14784
+  }
+ },
+ "lamplighter_immediate_girths": [
+  {
+   "n": 7,
+   "first_increase_R": 4,
+   "g_lower": 6,
+   "g_upper": 8
+  },
+  {
+   "n": 8,
+   "first_increase_R": 4,
+   "g_lower": 6,
+   "g_upper": 8
+  },
+  {
+   "n": 9,
+   "first_increase_R": 4,
+   "g_lower": 6,
+   "g_upper": 8
+  },
+  {
+   "n": 10,
+   "first_increase_R": 8,
+   "g_lower": 14,
+   "g_upper": 16
+  }
+ ],
+ "note": "exponent_zero count remains ~3^L/sqrt(L); length+exponent constraints cannot give subexponential null bounds."
+}

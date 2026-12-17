@@ -1,0 +1,54 @@
+{
+ "source": "routeB15_girth_bounds",
+ "note": "If first free deficit occurs at radius Rdef, then shortest nontrivial relator length r_g satisfies Rdef <= r_g <= 2*Rdef; and kernel girth g_D >= r_g(W_{D-1}).",
+ "rows": [
+  {
+   "D": 1,
+   "first_deficit_radius": 2,
+   "girth_lower_ge": 2,
+   "girth_upper_le": 4,
+   "ball_Rdef": 15,
+   "free_Rdef": 17
+  },
+  {
+   "D": 2,
+   "first_deficit_radius": 3,
+   "girth_lower_ge": 3,
+   "girth_upper_le": 6,
+   "ball_Rdef": 51,
+   "free_Rdef": 53
+  },
+  {
+   "D": 3,
+   "first_deficit_radius": 9,
+   "girth_lower_ge": 9,
+   "girth_upper_le": 18,
+   "ball_Rdef": 39347,
+   "free_Rdef": 39365
+  },
+  {
+   "D": 4,
+   "first_deficit_radius": 9,
+   "girth_lower_ge": 9,
+   "girth_upper_le": 18,
+   "ball_Rdef": 39347,
+   "free_Rdef": 39365
+  },
+  {
+   "D": 5,
+   "first_deficit_radius": 9,
+   "girth_lower_ge": 9,
+   "girth_upper_le": 18,
+   "ball_Rdef": 39347,
+   "free_Rdef": 39365
+  },
+  {
+   "D": 6,
+   "first_deficit_radius": 9,
+   "girth_lower_ge": 9,
+   "girth_upper_le": 18,
+   "ball_Rdef": 39347,
+   "free_Rdef": 39365
+  }
+ ]
+}

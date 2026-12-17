@@ -1,0 +1,141 @@
+{
+ "source": "routeB32_first_failure",
+ "validations": {
+  "X^3": {
+   "first_failure": 2,
+   "expected": 2,
+   "ok": true
+  },
+  "Y^5": {
+   "first_failure": 3,
+   "expected": 3,
+   "ok": true
+  },
+  "X^9": {
+   "first_failure": 3,
+   "expected": 3,
+   "ok": true
+  },
+  "Y^35": {
+   "first_failure": 5,
+   "expected": 5,
+   "ok": true
+  },
+  "r0_law": {
+   "first_failure": null,
+   "expected": null,
+   "ok": true
+  }
+ },
+ "family_X3_v_len_le7": {
+  "v_count": 4372,
+  "empty_reductions": 14,
+  "distribution": {
+   "2": 4320,
+   "3": 28,
+   "None": 10
+  },
+  "survivor_count": 6,
+  "survivors": [
+   {
+    "length": 20,
+    "word": "XXXXYXYXyyxxxYYxyxyx",
+    "in_law_consequence_class": true
+   },
+   {
+    "length": 20,
+    "word": "XXXXYYxyxyxxxYXYXyyx",
+    "in_law_consequence_class": true
+   },
+   {
+    "length": 18,
+    "word": "XXXYXYXyyxxxYYxyxy",
+    "in_law_consequence_class": true
+   },
+   {
+    "length": 18,
+    "word": "XXXYYxyxyxxxYXYXyy",
+    "in_law_consequence_class": true
+   },
+   {
+    "length": 18,
+    "word": "XXYXYXyyxxxYYxyxyX",
+    "in_law_consequence_class": true
+   },
+   {
+    "length": 18,
+    "word": "XXYYxyxyxxxYXYXyyX",
+    "in_law_consequence_class": true
+   }
+  ],
+  "all_survivors_law_consequences": true
+ },
+ "power_commutator_families": {
+  "Y^5": {
+   "v_count": 1456,
+   "empty_reductions": 12,
+   "distribution": {
+    "3": 1444
+   },
+   "survivors": [],
+   "all_survivors_law_consequences": true
+  },
+  "X^9": {
+   "v_count": 1456,
+   "empty_reductions": 12,
+   "distribution": {
+    "3": 1442,
+    "None": 2
+   },
+   "survivors": [
+    {
+     "length": 30,
+     "first_failure_through_maxj": null,
+     "word": "XXXXXXXXXYXYXyyxxxxxxxxxYYxyxy",
+     "law_consequence_of_r0": true
+    },
+    {
+     "length": 30,
+     "first_failure_through_maxj": null,
+     "word": "XXXXXXXXXYYxyxyxxxxxxxxxYXYXyy",
+     "law_consequence_of_r0": true
+    }
+   ],
+   "all_survivors_law_consequences": true
+  },
+  "Y^35": {
+   "v_count": 1456,
+   "empty_reductions": 12,
+   "distribution": {
+    "5": 1444
+   },
+   "survivors": [],
+   "all_survivors_law_consequences": true
+  },
+  "X^27": {
+   "v_count": 1456,
+   "empty_reductions": 12,
+   "distribution": {
+    "4": 1442,
+    "None": 2
+   },
+   "survivors": [
+    {
+     "length": 66,
+     "first_failure_through_maxj": null,
+     "word": "XXXXXXXXXXXXXXXXXXXXXXXXXXXYXYXyyxxxxxxxxxxxxxxxxxxxxxxxxxxxYYxyxy",
+     "law_consequence_of_r0": true
+    },
+    {
+     "length": 66,
+     "first_failure_through_maxj": null,
+     "word": "XXXXXXXXXXXXXXXXXXXXXXXXXXXYYxyxyxxxxxxxxxxxxxxxxxxxxxxxxxxxYXYXyy",
+     "law_consequence_of_r0": true
+    }
+   ],
+   "all_survivors_law_consequences": true
+  }
+ },
+ "maxj_notes": "X^3 family scanned to j=30; power families to j=12; r0 is proved a law at all levels in RB113 and scanned to j=60 in routeB32_law18.",
+ "seconds": 6.17
+}

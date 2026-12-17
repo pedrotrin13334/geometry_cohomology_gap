@@ -1,0 +1,318 @@
+{
+ "generated": "2026-12-17T16:48:53Z",
+ "source": "routeC6_cyclotomic_obstruction",
+ "smooth_ranks_2r_minus_1": [
+  {
+   "alphabet_a": 2,
+   "smooth_ranks": [],
+   "max_smooth_rank": 1
+  },
+  {
+   "alphabet_a": 3,
+   "smooth_ranks": [
+    {
+     "r": 2,
+     "2^r-1": 3,
+     "primes": [
+      3
+     ]
+    }
+   ],
+   "max_smooth_rank": 2
+  },
+  {
+   "alphabet_a": 4,
+   "smooth_ranks": [
+    {
+     "r": 2,
+     "2^r-1": 3,
+     "primes": [
+      3
+     ]
+    }
+   ],
+   "max_smooth_rank": 2
+  },
+  {
+   "alphabet_a": 5,
+   "smooth_ranks": [
+    {
+     "r": 2,
+     "2^r-1": 3,
+     "primes": [
+      3
+     ]
+    },
+    {
+     "r": 4,
+     "2^r-1": 15,
+     "primes": [
+      3,
+      5
+     ]
+    }
+   ],
+   "max_smooth_rank": 4
+  },
+  {
+   "alphabet_a": 6,
+   "smooth_ranks": [
+    {
+     "r": 2,
+     "2^r-1": 3,
+     "primes": [
+      3
+     ]
+    },
+    {
+     "r": 4,
+     "2^r-1": 15,
+     "primes": [
+      3,
+      5
+     ]
+    }
+   ],
+   "max_smooth_rank": 4
+  },
+  {
+   "alphabet_a": 7,
+   "smooth_ranks": [
+    {
+     "r": 2,
+     "2^r-1": 3,
+     "primes": [
+      3
+     ]
+    },
+    {
+     "r": 3,
+     "2^r-1": 7,
+     "primes": [
+      7
+     ]
+    },
+    {
+     "r": 4,
+     "2^r-1": 15,
+     "primes": [
+      3,
+      5
+     ]
+    },
+    {
+     "r": 6,
+     "2^r-1": 63,
+     "primes": [
+      3,
+      7
+     ]
+    }
+   ],
+   "max_smooth_rank": 6
+  },
+  {
+   "alphabet_a": 8,
+   "smooth_ranks": [
+    {
+     "r": 2,
+     "2^r-1": 3,
+     "primes": [
+      3
+     ]
+    },
+    {
+     "r": 3,
+     "2^r-1": 7,
+     "primes": [
+      7
+     ]
+    },
+    {
+     "r": 4,
+     "2^r-1": 15,
+     "primes": [
+      3,
+      5
+     ]
+    },
+    {
+     "r": 6,
+     "2^r-1": 63,
+     "primes": [
+      3,
+      7
+     ]
+    }
+   ],
+   "max_smooth_rank": 6
+  },
+  {
+   "alphabet_a": 9,
+   "smooth_ranks": [
+    {
+     "r": 2,
+     "2^r-1": 3,
+     "primes": [
+      3
+     ]
+    },
+    {
+     "r": 3,
+     "2^r-1": 7,
+     "primes": [
+      7
+     ]
+    },
+    {
+     "r": 4,
+     "2^r-1": 15,
+     "primes": [
+      3,
+      5
+     ]
+    },
+    {
+     "r": 6,
+     "2^r-1": 63,
+     "primes": [
+      3,
+      7
+     ]
+    }
+   ],
+   "max_smooth_rank": 6
+  },
+  {
+   "alphabet_a": 10,
+   "smooth_ranks": [
+    {
+     "r": 2,
+     "2^r-1": 3,
+     "primes": [
+      3
+     ]
+    },
+    {
+     "r": 3,
+     "2^r-1": 7,
+     "primes": [
+      7
+     ]
+    },
+    {
+     "r": 4,
+     "2^r-1": 15,
+     "primes": [
+      3,
+      5
+     ]
+    },
+    {
+     "r": 6,
+     "2^r-1": 63,
+     "primes": [
+      3,
+      7
+     ]
+    }
+   ],
+   "max_smooth_rank": 6
+  }
+ ],
+ "cyclotomic_required_alphabet": [
+  {
+   "d": 3,
+   "m=2^d-1": 7,
+   "prime_factors": [
+    7
+   ],
+   "min_alphabet_for_smoothness": 7
+  },
+  {
+   "d": 4,
+   "m=2^d-1": 15,
+   "prime_factors": [
+    3,
+    5
+   ],
+   "min_alphabet_for_smoothness": 5
+  },
+  {
+   "d": 5,
+   "m=2^d-1": 31,
+   "prime_factors": [
+    31
+   ],
+   "min_alphabet_for_smoothness": 31
+  },
+  {
+   "d": 6,
+   "m=2^d-1": 63,
+   "prime_factors": [
+    3,
+    7
+   ],
+   "min_alphabet_for_smoothness": 7
+  },
+  {
+   "d": 7,
+   "m=2^d-1": 127,
+   "prime_factors": [
+    127
+   ],
+   "min_alphabet_for_smoothness": 127
+  },
+  {
+   "d": 8,
+   "m=2^d-1": 255,
+   "prime_factors": [
+    3,
+    5,
+    17
+   ],
+   "min_alphabet_for_smoothness": 17
+  },
+  {
+   "d": 9,
+   "m=2^d-1": 511,
+   "prime_factors": [
+    7,
+    73
+   ],
+   "min_alphabet_for_smoothness": 73
+  },
+  {
+   "d": 10,
+   "m=2^d-1": 1023,
+   "prime_factors": [
+    3,
+    11,
+    31
+   ],
+   "min_alphabet_for_smoothness": 31
+  },
+  {
+   "d": 11,
+   "m=2^d-1": 2047,
+   "prime_factors": [
+    23,
+    89
+   ],
+   "min_alphabet_for_smoothness": 89
+  },
+  {
+   "d": 12,
+   "m=2^d-1": 4095,
+   "prime_factors": [
+    3,
+    5,
+    7,
+    13
+   ],
+   "min_alphabet_for_smoothness": 13
+  }
+ ],
+ "zsigmondy_note": "For d>=2, d!=6, 2^d-1 has a primitive prime divisor p with p = 1 mod d (hence p > d for d>1). In a fixed-alphabet finite-state automaton all prime divisors of |G_n| are <= a, so a 2-group layer orbit of odd size 2^d-1 can only occur for bounded d (or d=6 with the 7-smooth exception when a>=7).",
+ "seconds": 0.0
+}

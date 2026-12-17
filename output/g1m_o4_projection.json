@@ -1,0 +1,68 @@
+{
+ "lemma_G1m_A_statement": "Every state action of a self-similar automaton with roots in P preserves O^k for every P-orbit O; hence every decorated column is orbit-preserving and the restriction projection pi_j:G_3(A)->G_3(O_j) is surjective with pi_j(B8(A))=B8(O_j), giving E_cl(A)>=E_cl(O_j).",
+ "random_multi_orbit_checks": [
+  {
+   "m": 4,
+   "trial": 0,
+   "all_state_level3_perms_preserve_orbit_blocks": true,
+   "restricted_level3_state_count": 3
+  },
+  {
+   "m": 4,
+   "trial": 1,
+   "all_state_level3_perms_preserve_orbit_blocks": true,
+   "restricted_level3_state_count": 3
+  },
+  {
+   "m": 4,
+   "trial": 2,
+   "all_state_level3_perms_preserve_orbit_blocks": true,
+   "restricted_level3_state_count": 3
+  },
+  {
+   "m": 4,
+   "trial": 3,
+   "all_state_level3_perms_preserve_orbit_blocks": true,
+   "restricted_level3_state_count": 3
+  },
+  {
+   "m": 4,
+   "trial": 4,
+   "all_state_level3_perms_preserve_orbit_blocks": true,
+   "restricted_level3_state_count": 3
+  },
+  {
+   "m": 5,
+   "trial": 0,
+   "all_state_level3_perms_preserve_orbit_blocks": true,
+   "restricted_level3_state_count": 3
+  },
+  {
+   "m": 5,
+   "trial": 1,
+   "all_state_level3_perms_preserve_orbit_blocks": true,
+   "restricted_level3_state_count": 3
+  },
+  {
+   "m": 5,
+   "trial": 2,
+   "all_state_level3_perms_preserve_orbit_blocks": true,
+   "restricted_level3_state_count": 3
+  },
+  {
+   "m": 5,
+   "trial": 3,
+   "all_state_level3_perms_preserve_orbit_blocks": true,
+   "restricted_level3_state_count": 3
+  },
+  {
+   "m": 5,
+   "trial": 4,
+   "all_state_level3_perms_preserve_orbit_blocks": true,
+   "restricted_level3_state_count": 3
+  }
+ ],
+ "all_block_preservation_checks_ok": true,
+ "o4_consequence": "General O4 reduces to transitive-orbit restrictions. For dihedral P (G1k-D) these are natural/regular quotient actions; standard self-section natural/regular Rsub cases are proved closed, leaving arbitrary transitive decorated tables with arbitrary sections/generating pairs.",
+ "seconds": 0.010152101516723633
+}

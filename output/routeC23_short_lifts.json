@@ -1,0 +1,69 @@
+{
+ "generated": "2026-12-17T19:32:19Z",
+ "source": "routeC23_short_lifts",
+ "G5_order_visited": 8388608,
+ "maxA4_count": 9,
+ "targets": {
+  "maxA4_1": {
+   "d5": 24,
+   "d4_u": 16,
+   "d4_v": 0,
+   "excess": 8,
+   "word": "abaabbaabaabaabaabaabaaa",
+   "length": 24,
+   "letter_counts": {
+    "a": 16,
+    "b": 8
+   },
+   "beta_free": 8,
+   "alpha_free": 16,
+   "free_reduced_length": 24
+  },
+  "1_maxA4": {
+   "d5": 24,
+   "d4_u": 0,
+   "d4_v": 16,
+   "excess": 8,
+   "word": "baabbaabaaaabaabaabaabaa",
+   "length": 24,
+   "letter_counts": {
+    "b": 8,
+    "a": 16
+   },
+   "beta_free": 8,
+   "alpha_free": 16,
+   "free_reduced_length": 24
+  },
+  "maxA4_maxA4": {
+   "d5": 32,
+   "d4_u": 16,
+   "d4_v": 16,
+   "excess": 0,
+   "word": "bababbabbababaababababababababaa",
+   "length": 32,
+   "letter_counts": {
+    "b": 16,
+    "a": 16
+   },
+   "beta_free": 16,
+   "alpha_free": 16,
+   "free_reduced_length": 32
+  },
+  "maxA4_other": {
+   "d5": 32,
+   "d4_u": 16,
+   "d4_v": 16,
+   "excess": 0,
+   "word": "bababbabbababababababababababaaa",
+   "length": 32,
+   "letter_counts": {
+    "b": 16,
+    "a": 16
+   },
+   "beta_free": 16,
+   "alpha_free": 16,
+   "free_reduced_length": 32
+  }
+ },
+ "seconds": 8.0
+}

@@ -1,0 +1,466 @@
+{
+ "source": "routeB6_shell_conjugacy",
+ "free_F2_rows_to8": [
+  {
+   "R": 0,
+   "ball": 1,
+   "classes": 1,
+   "max_fiber": 1,
+   "mass_le_4R": 1.0
+  },
+  {
+   "R": 1,
+   "ball": 5,
+   "classes": 5,
+   "max_fiber": 1,
+   "mass_le_4R": 1.0
+  },
+  {
+   "R": 2,
+   "ball": 17,
+   "classes": 13,
+   "max_fiber": 2,
+   "mass_le_4R": 1.0
+  },
+  {
+   "R": 3,
+   "ball": 53,
+   "classes": 25,
+   "max_fiber": 3,
+   "mass_le_4R": 1.0
+  },
+  {
+   "R": 4,
+   "ball": 161,
+   "classes": 51,
+   "max_fiber": 6,
+   "mass_le_4R": 1.0
+  },
+  {
+   "R": 5,
+   "ball": 485,
+   "classes": 103,
+   "max_fiber": 9,
+   "mass_le_4R": 1.0
+  },
+  {
+   "R": 6,
+   "ball": 1457,
+   "classes": 235,
+   "max_fiber": 18,
+   "mass_le_4R": 1.0
+  },
+  {
+   "R": 7,
+   "ball": 4373,
+   "classes": 551,
+   "max_fiber": 27,
+   "mass_le_4R": 1.0
+  },
+  {
+   "R": 8,
+   "ball": 13121,
+   "classes": 1387,
+   "max_fiber": 54,
+   "mass_le_4R": 0.9341513604146026
+  }
+ ],
+ "free_F2_shells_to8": {
+  "0": {
+   "R0": 0,
+   "R1": 2,
+   "Delta_f": 12,
+   "old_f": 1,
+   "new_f": 13,
+   "ratio": 13.0
+  },
+  "1": {
+   "R0": 1,
+   "R1": 3,
+   "Delta_f": 20,
+   "old_f": 5,
+   "new_f": 25,
+   "ratio": 5.0
+  },
+  "2": {
+   "R0": 2,
+   "R1": 4,
+   "Delta_f": 38,
+   "old_f": 13,
+   "new_f": 51,
+   "ratio": 3.923076923076923
+  },
+  "3": {
+   "R0": 3,
+   "R1": 5,
+   "Delta_f": 78,
+   "old_f": 25,
+   "new_f": 103,
+   "ratio": 4.12
+  },
+  "4": {
+   "R0": 4,
+   "R1": 6,
+   "Delta_f": 184,
+   "old_f": 51,
+   "new_f": 235,
+   "ratio": 4.607843137254902
+  },
+  "5": {
+   "R0": 5,
+   "R1": 7,
+   "Delta_f": 448,
+   "old_f": 103,
+   "new_f": 551,
+   "ratio": 5.349514563106796
+  },
+  "6": {
+   "R0": 6,
+   "R1": 8,
+   "Delta_f": 1152,
+   "old_f": 235,
+   "new_f": 1387,
+   "ratio": 5.902127659574468
+  }
+ },
+ "C2_C2_C2_shells_to12": {
+  "0": {
+   "R0": 0,
+   "R1": 2,
+   "old_f": 1,
+   "new_f": 7,
+   "Delta_f": 6,
+   "ratio": 7.0
+  },
+  "1": {
+   "R0": 1,
+   "R1": 3,
+   "old_f": 4,
+   "new_f": 9,
+   "Delta_f": 5,
+   "ratio": 2.25
+  },
+  "2": {
+   "R0": 2,
+   "R1": 4,
+   "old_f": 7,
+   "new_f": 15,
+   "Delta_f": 8,
+   "ratio": 2.142857142857143
+  },
+  "3": {
+   "R0": 3,
+   "R1": 5,
+   "old_f": 9,
+   "new_f": 21,
+   "Delta_f": 12,
+   "ratio": 2.3333333333333335
+  },
+  "4": {
+   "R0": 4,
+   "R1": 6,
+   "old_f": 15,
+   "new_f": 35,
+   "Delta_f": 20,
+   "ratio": 2.3333333333333335
+  },
+  "5": {
+   "R0": 5,
+   "R1": 7,
+   "old_f": 21,
+   "new_f": 53,
+   "Delta_f": 32,
+   "ratio": 2.5238095238095237
+  },
+  "6": {
+   "R0": 6,
+   "R1": 8,
+   "old_f": 35,
+   "new_f": 89,
+   "Delta_f": 54,
+   "ratio": 2.5428571428571427
+  },
+  "7": {
+   "R0": 7,
+   "R1": 9,
+   "old_f": 53,
+   "new_f": 147,
+   "Delta_f": 94,
+   "ratio": 2.7735849056603774
+  },
+  "8": {
+   "R0": 8,
+   "R1": 10,
+   "old_f": 89,
+   "new_f": 255,
+   "Delta_f": 166,
+   "ratio": 2.865168539325843
+  },
+  "9": {
+   "R0": 9,
+   "R1": 11,
+   "old_f": 147,
+   "new_f": 441,
+   "Delta_f": 294,
+   "ratio": 3.0
+  },
+  "10": {
+   "R0": 10,
+   "R1": 12,
+   "old_f": 255,
+   "new_f": 793,
+   "Delta_f": 538,
+   "ratio": 3.1098039215686275
+  }
+ },
+ "towers": {
+  "3": {
+   "D": 3,
+   "Rmax": 8,
+   "ball_at_Rmax": 13121,
+   "exact_recursive_invariant_used": true,
+   "radius_rows": {
+    "0": {
+     "ball": 1,
+     "invariant_classes": 1,
+     "free_classes": 1,
+     "missing_invariant_vs_free": 0
+    },
+    "1": {
+     "ball": 5,
+     "invariant_classes": 4,
+     "free_classes": 5,
+     "missing_invariant_vs_free": 1
+    },
+    "2": {
+     "ball": 17,
+     "invariant_classes": 10,
+     "free_classes": 13,
+     "missing_invariant_vs_free": 3
+    },
+    "3": {
+     "ball": 53,
+     "invariant_classes": 17,
+     "free_classes": 25,
+     "missing_invariant_vs_free": 8
+    },
+    "4": {
+     "ball": 161,
+     "invariant_classes": 37,
+     "free_classes": 51,
+     "missing_invariant_vs_free": 14
+    },
+    "5": {
+     "ball": 485,
+     "invariant_classes": 75,
+     "free_classes": 103,
+     "missing_invariant_vs_free": 28
+    },
+    "6": {
+     "ball": 1457,
+     "invariant_classes": 174,
+     "free_classes": 235,
+     "missing_invariant_vs_free": 61
+    },
+    "7": {
+     "ball": 4373,
+     "invariant_classes": 407,
+     "free_classes": 551,
+     "missing_invariant_vs_free": 144
+    },
+    "8": {
+     "ball": 13121,
+     "invariant_classes": 913,
+     "free_classes": 1387,
+     "missing_invariant_vs_free": 474
+    }
+   },
+   "first_radius_invariant_count_differs_from_free": 1,
+   "merged_invariant_classes_at_Rmax": 228,
+   "merged_ball_mass_at_Rmax": 7020,
+   "merged_ball_fraction_at_Rmax": 0.5350201966313544,
+   "merged_free_classes_in_those_invariants": 702,
+   "merged_invariant_fiber_size_histogram": {
+    "2": 1,
+    "8": 1,
+    "12": 1,
+    "14": 13,
+    "15": 16,
+    "16": 68,
+    "22": 2,
+    "23": 8,
+    "24": 5,
+    "25": 6,
+    "26": 18,
+    "27": 2,
+    "28": 1,
+    "30": 5,
+    "31": 4,
+    "32": 12,
+    "33": 4,
+    "35": 2,
+    "36": 4,
+    "37": 2,
+    "38": 2,
+    "39": 6,
+    "41": 2,
+    "42": 4,
+    "46": 3,
+    "49": 2,
+    "50": 2,
+    "51": 2,
+    "52": 2,
+    "53": 2,
+    "56": 2,
+    "64": 1,
+    "68": 2,
+    "70": 2,
+    "71": 2,
+    "72": 3,
+    "73": 2,
+    "75": 2,
+    "80": 2,
+    "85": 2,
+    "86": 1,
+    "112": 1,
+    "122": 2,
+    "124": 1,
+    "152": 1
+   },
+   "radius1_generator_class_groups": [
+    [
+     "X",
+     "Xi"
+    ],
+    [
+     "Y"
+    ],
+    [
+     "Yi"
+    ]
+   ],
+   "radius1_num_generator_classes": 3,
+   "seconds": 1.19
+  },
+  "4": {
+   "D": 4,
+   "Rmax": 8,
+   "ball_at_Rmax": 13121,
+   "exact_recursive_invariant_used": true,
+   "radius_rows": {
+    "0": {
+     "ball": 1,
+     "invariant_classes": 1,
+     "free_classes": 1,
+     "missing_invariant_vs_free": 0
+    },
+    "1": {
+     "ball": 5,
+     "invariant_classes": 4,
+     "free_classes": 5,
+     "missing_invariant_vs_free": 1
+    },
+    "2": {
+     "ball": 17,
+     "invariant_classes": 10,
+     "free_classes": 13,
+     "missing_invariant_vs_free": 3
+    },
+    "3": {
+     "ball": 53,
+     "invariant_classes": 17,
+     "free_classes": 25,
+     "missing_invariant_vs_free": 8
+    },
+    "4": {
+     "ball": 161,
+     "invariant_classes": 37,
+     "free_classes": 51,
+     "missing_invariant_vs_free": 14
+    },
+    "5": {
+     "ball": 485,
+     "invariant_classes": 79,
+     "free_classes": 103,
+     "missing_invariant_vs_free": 24
+    },
+    "6": {
+     "ball": 1457,
+     "invariant_classes": 187,
+     "free_classes": 235,
+     "missing_invariant_vs_free": 48
+    },
+    "7": {
+     "ball": 4373,
+     "invariant_classes": 443,
+     "free_classes": 551,
+     "missing_invariant_vs_free": 108
+    },
+    "8": {
+     "ball": 13121,
+     "invariant_classes": 1107,
+     "free_classes": 1387,
+     "missing_invariant_vs_free": 280
+    }
+   },
+   "first_radius_invariant_count_differs_from_free": 1,
+   "merged_invariant_classes_at_Rmax": 170,
+   "merged_ball_mass_at_Rmax": 4770,
+   "merged_ball_fraction_at_Rmax": 0.3635393643777151,
+   "merged_free_classes_in_those_invariants": 450,
+   "merged_invariant_fiber_size_histogram": {
+    "2": 1,
+    "8": 1,
+    "12": 1,
+    "14": 13,
+    "15": 10,
+    "16": 57,
+    "22": 4,
+    "23": 4,
+    "24": 5,
+    "25": 6,
+    "26": 14,
+    "28": 1,
+    "30": 5,
+    "31": 2,
+    "32": 7,
+    "33": 2,
+    "35": 2,
+    "36": 5,
+    "37": 2,
+    "39": 2,
+    "42": 2,
+    "43": 2,
+    "46": 2,
+    "48": 1,
+    "49": 2,
+    "50": 1,
+    "51": 2,
+    "53": 2,
+    "57": 2,
+    "72": 1,
+    "80": 1,
+    "85": 2,
+    "86": 1,
+    "99": 2,
+    "108": 1,
+    "112": 1,
+    "152": 1
+   },
+   "radius1_generator_class_groups": [
+    [
+     "X",
+     "Xi"
+    ],
+    [
+     "Y"
+    ],
+    [
+     "Yi"
+    ]
+   ],
+   "radius1_num_generator_classes": 3,
+   "seconds": 9.01
+  }
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "D_C_statement": "Infinite rigid stabilizers and not virtually solvable => exponential/type-rich sphere-type variety.",
+ "known_proved_obstructions": {
+  "basilica_Bprime_localization": {
+   "label": "PROVED OBSTRUCTION",
+   "statement": "Basilica B/B' ~= Z^2 is infinite while level stabilizers have finite index, so no level stabilizer lies in B'.  The D3-5 finite-index depth-1 localization hypothesis for K=B' fails.",
+   "weak_branch_positive": "C12-4 gives G' x G' <= psi(G' cap St(1)), hence infinite rigid stabilizers (D16-10; C12-4 identities rechecked D17-6)."
+  },
+  "multiset_wall": {
+   "label": "PROVED OBSTRUCTION to the independent-decoration route",
+   "reference": "D3-6 / D6-2 / D15-2 / D17-6",
+   "statement": "Independent rigid decorations on disjoint branches commute and produce only the disjoint-union multiset of local cycle types.  Under type-poorness the number of such multisets with total cost <= R is exp(o(R)); free ordered assignments are not realizable.",
+   "toy_counts": {
+    "16": {
+     "multiset_types_binom_R_plus_q_minus_1_R": 969,
+     "ordered_free_assignments_q_pow_R": 4294967296
+    },
+    "32": {
+     "multiset_types_binom_R_plus_q_minus_1_R": 6545,
+     "ordered_free_assignments_q_pow_R": 18446744073709551616
+    },
+    "8": {
+     "multiset_types_binom_R_plus_q_minus_1_R": 165,
+     "ordered_free_assignments_q_pow_R": 65536
+    }
+   }
+  }
+ },
+ "new_D_C_candidate_from_D18": {
+  "consequence": "If a3_094aa47880 is not virtually solvable, D-C predicts it is type-rich; conversely a type-poor non-VS quotient would refute D-C.  Its solvability/virtual freeness is OPEN.",
+  "facts": [
+   "all-n pro-2 (D16-1)",
+   "infinite torsion rigid stabilizer rist_G(0), with exact support depths 2n+9 for q_n lifts (PROVED D18; see output/routeD18_a3.json)"
+  ],
+  "group": "a3_094aa47880",
+  "label": "NEW CANDIDATE / OPEN"
+ },
+ "source": "routeD18_dc",
+ "status": {
+  "D_C": "GOAL / OPEN",
+  "locality_obstruction_beyond_known": "None found; multiset wall and B/B' infinite index remain the only proved obstructions.",
+  "realizable_exponential_sphere_type_family": "GOAL / OPEN"
+ }
+}

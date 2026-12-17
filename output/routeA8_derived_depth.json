@@ -1,0 +1,1296 @@
+{
+ "generated_by": "scripts/routeA8_derived_depth.py",
+ "recorded_exact_tables": {
+  "grigorchuk": {
+   "family": "Grigorchuk standard 4-state",
+   "levels": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "ell": [
+    1,
+    2,
+    3,
+    3,
+    4,
+    4,
+    5,
+    5
+   ],
+   "log_order": [
+    1,
+    3,
+    7,
+    12,
+    22,
+    42,
+    82,
+    162
+   ],
+   "p_group": 2,
+   "order_bits_floor_log2": [
+    1,
+    3,
+    7,
+    12,
+    22,
+    42,
+    82,
+    162
+   ],
+   "source": "levels 1-5: output/routeA4_pgroup_checks.json (GAP); levels 6-8: exact GAP SelfSimilarLevelQuotient run 2026-12-17 (bits 42,82,162; ell 4,5,5)",
+   "status": "COMPUTATIONAL",
+   "delta": {
+    "1": 2,
+    "2": 3,
+    "3": 5,
+    "4": 7
+   },
+   "RA21_RA30_checks": {
+    "p": 2,
+    "RA21_rows": [
+     {
+      "n": 1,
+      "ell": 1,
+      "log_p_order": 1,
+      "RA21_upper_bound": 1,
+      "violates_RA21": false
+     },
+     {
+      "n": 2,
+      "ell": 2,
+      "log_p_order": 3,
+      "RA21_upper_bound": 2,
+      "violates_RA21": false
+     },
+     {
+      "n": 3,
+      "ell": 3,
+      "log_p_order": 7,
+      "RA21_upper_bound": 3,
+      "violates_RA21": false
+     },
+     {
+      "n": 4,
+      "ell": 3,
+      "log_p_order": 12,
+      "RA21_upper_bound": 4,
+      "violates_RA21": false
+     },
+     {
+      "n": 5,
+      "ell": 4,
+      "log_p_order": 22,
+      "RA21_upper_bound": 5,
+      "violates_RA21": false
+     },
+     {
+      "n": 6,
+      "ell": 4,
+      "log_p_order": 42,
+      "RA21_upper_bound": 6,
+      "violates_RA21": false
+     },
+     {
+      "n": 7,
+      "ell": 5,
+      "log_p_order": 82,
+      "RA21_upper_bound": 7,
+      "violates_RA21": false
+     },
+     {
+      "n": 8,
+      "ell": 5,
+      "log_p_order": 162,
+      "RA21_upper_bound": 8,
+      "violates_RA21": false
+     }
+    ],
+    "all_RA21_satisfied": true,
+    "delta_lower_bound_order_bits": {
+     "1": 2,
+     "2": 3,
+     "3": 4,
+     "4": 5,
+     "5": 6,
+     "6": 7,
+     "7": 8,
+     "8": null,
+     "9": null,
+     "10": null,
+     "11": null
+    }
+   }
+  },
+  "basilica": {
+   "family": "Basilica 2-state",
+   "levels": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "ell": [
+    1,
+    2,
+    2,
+    3,
+    4,
+    4,
+    5,
+    6
+   ],
+   "log_order": [
+    1,
+    3,
+    6,
+    12,
+    23,
+    45,
+    88,
+    174
+   ],
+   "p_group": 2,
+   "order_bits_floor_log2": [
+    1,
+    3,
+    6,
+    12,
+    23,
+    45,
+    88,
+    174
+   ],
+   "source": "exact GAP SelfSimilarLevelQuotient run 2026-12-17; levels 1-6 atlas order bits agree",
+   "status": "COMPUTATIONAL",
+   "delta": {
+    "1": 2,
+    "2": 4,
+    "3": 5,
+    "4": 7,
+    "5": 8
+   },
+   "RA21_RA30_checks": {
+    "p": 2,
+    "RA21_rows": [
+     {
+      "n": 1,
+      "ell": 1,
+      "log_p_order": 1,
+      "RA21_upper_bound": 1,
+      "violates_RA21": false
+     },
+     {
+      "n": 2,
+      "ell": 2,
+      "log_p_order": 3,
+      "RA21_upper_bound": 2,
+      "violates_RA21": false
+     },
+     {
+      "n": 3,
+      "ell": 2,
+      "log_p_order": 6,
+      "RA21_upper_bound": 3,
+      "violates_RA21": false
+     },
+     {
+      "n": 4,
+      "ell": 3,
+      "log_p_order": 12,
+      "RA21_upper_bound": 4,
+      "violates_RA21": false
+     },
+     {
+      "n": 5,
+      "ell": 4,
+      "log_p_order": 23,
+      "RA21_upper_bound": 5,
+      "violates_RA21": false
+     },
+     {
+      "n": 6,
+      "ell": 4,
+      "log_p_order": 45,
+      "RA21_upper_bound": 6,
+      "violates_RA21": false
+     },
+     {
+      "n": 7,
+      "ell": 5,
+      "log_p_order": 88,
+      "RA21_upper_bound": 7,
+      "violates_RA21": false
+     },
+     {
+      "n": 8,
+      "ell": 6,
+      "log_p_order": 174,
+      "RA21_upper_bound": 8,
+      "violates_RA21": false
+     }
+    ],
+    "all_RA21_satisfied": true,
+    "delta_lower_bound_order_bits": {
+     "1": 2,
+     "2": 3,
+     "3": 4,
+     "4": 5,
+     "5": 6,
+     "6": 7,
+     "7": 8,
+     "8": null,
+     "9": null,
+     "10": null,
+     "11": null
+    }
+   }
+  },
+  "gs3": {
+   "family": "Gupta-Sidki G(3), recursion t=(a,a^-1,t)",
+   "levels": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "ell": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "log_order": [
+    1,
+    3,
+    7,
+    19
+   ],
+   "p_group": 3,
+   "order_bits_floor_log2": [
+    1,
+    4,
+    11,
+    30
+   ],
+   "source": "levels 1-4: output/routeA4_pgroup_checks.json (GAP); atlas order exponents 1,3,7,19 agree",
+   "status": "COMPUTATIONAL",
+   "delta": {
+    "1": 2,
+    "2": 3,
+    "3": 4
+   },
+   "RA21_RA30_checks": {
+    "p": 3,
+    "RA21_rows": [
+     {
+      "n": 1,
+      "ell": 1,
+      "log_p_order": 1,
+      "RA21_upper_bound": 1,
+      "violates_RA21": false
+     },
+     {
+      "n": 2,
+      "ell": 2,
+      "log_p_order": 3,
+      "RA21_upper_bound": 2,
+      "violates_RA21": false
+     },
+     {
+      "n": 3,
+      "ell": 3,
+      "log_p_order": 7,
+      "RA21_upper_bound": 3,
+      "violates_RA21": false
+     },
+     {
+      "n": 4,
+      "ell": 4,
+      "log_p_order": 19,
+      "RA21_upper_bound": 5,
+      "violates_RA21": false
+     }
+    ],
+    "all_RA21_satisfied": true,
+    "delta_lower_bound_order_bits": {
+     "1": 2,
+     "2": 3,
+     "3": 4,
+     "4": 4,
+     "5": null,
+     "6": null,
+     "7": null,
+     "8": null,
+     "9": null,
+     "10": null,
+     "11": null
+    }
+   }
+  },
+  "fg": {
+   "family": "Fabrykowski-Gupta G(3)",
+   "levels": [
+    1,
+    2,
+    3
+   ],
+   "ell": [
+    1,
+    2,
+    3
+   ],
+   "log_order": [
+    1,
+    4,
+    10
+   ],
+   "p_group": 3,
+   "order_bits_floor_log2": [
+    1,
+    6,
+    15
+   ],
+   "source": "exact small GAP SelfSimilarLevelQuotient run 2026-12-17; orders 3,81,59049; atlas agrees",
+   "status": "COMPUTATIONAL",
+   "delta": {
+    "1": 2,
+    "2": 3
+   },
+   "RA21_RA30_checks": {
+    "p": 3,
+    "RA21_rows": [
+     {
+      "n": 1,
+      "ell": 1,
+      "log_p_order": 1,
+      "RA21_upper_bound": 1,
+      "violates_RA21": false
+     },
+     {
+      "n": 2,
+      "ell": 2,
+      "log_p_order": 4,
+      "RA21_upper_bound": 3,
+      "violates_RA21": false
+     },
+     {
+      "n": 3,
+      "ell": 3,
+      "log_p_order": 10,
+      "RA21_upper_bound": 4,
+      "violates_RA21": false
+     }
+    ],
+    "all_RA21_satisfied": true,
+    "delta_lower_bound_order_bits": {
+     "1": 2,
+     "2": 2,
+     "3": 3,
+     "4": null,
+     "5": null,
+     "6": null,
+     "7": null,
+     "8": null,
+     "9": null,
+     "10": null,
+     "11": null
+    }
+   }
+  },
+  "hanoi3": {
+   "family": "Hanoi towers H_3",
+   "levels": [
+    1,
+    2
+   ],
+   "ell": [
+    2,
+    4
+   ],
+   "log_order": null,
+   "orders": [
+    6,
+    648
+   ],
+   "p_group": null,
+   "source": "exact small GAP SelfSimilarLevelQuotient run 2026-12-17; orders 6,648; atlas agrees",
+   "status": "COMPUTATIONAL",
+   "delta": {
+    "1": 1,
+    "2": 2,
+    "3": 2
+   }
+  },
+  "bellaterra": {
+   "family": "Bellaterra C2*C2*C2 (virtually free, binary)",
+   "levels": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "ell": [
+    1,
+    2,
+    2,
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "log_order": [
+    1,
+    3,
+    5,
+    7,
+    10,
+    13,
+    16,
+    19,
+    22,
+    25,
+    28,
+    31,
+    34,
+    37,
+    40
+   ],
+   "p_group": 2,
+   "order_bits_floor_log2": [
+    1,
+    3,
+    5,
+    7,
+    10,
+    13,
+    16,
+    19,
+    22,
+    25,
+    28,
+    31,
+    34,
+    37,
+    40
+   ],
+   "source": "levels 1-12: output/routeA3_finite_group_audit.json (GAP); levels 13-15: Route A3 report exact run (bits 34,37,40 ell 4)",
+   "status": "COMPUTATIONAL",
+   "delta": {
+    "1": 2,
+    "2": 5,
+    "3": 10
+   },
+   "RA21_RA30_checks": {
+    "p": 2,
+    "RA21_rows": [
+     {
+      "n": 1,
+      "ell": 1,
+      "log_p_order": 1,
+      "RA21_upper_bound": 1,
+      "violates_RA21": false
+     },
+     {
+      "n": 2,
+      "ell": 2,
+      "log_p_order": 3,
+      "RA21_upper_bound": 2,
+      "violates_RA21": false
+     },
+     {
+      "n": 3,
+      "ell": 2,
+      "log_p_order": 5,
+      "RA21_upper_bound": 3,
+      "violates_RA21": false
+     },
+     {
+      "n": 4,
+      "ell": 2,
+      "log_p_order": 7,
+      "RA21_upper_bound": 3,
+      "violates_RA21": false
+     },
+     {
+      "n": 5,
+      "ell": 3,
+      "log_p_order": 10,
+      "RA21_upper_bound": 4,
+      "violates_RA21": false
+     },
+     {
+      "n": 6,
+      "ell": 3,
+      "log_p_order": 13,
+      "RA21_upper_bound": 4,
+      "violates_RA21": false
+     },
+     {
+      "n": 7,
+      "ell": 3,
+      "log_p_order": 16,
+      "RA21_upper_bound": 5,
+      "violates_RA21": false
+     },
+     {
+      "n": 8,
+      "ell": 3,
+      "log_p_order": 19,
+      "RA21_upper_bound": 5,
+      "violates_RA21": false
+     },
+     {
+      "n": 9,
+      "ell": 3,
+      "log_p_order": 22,
+      "RA21_upper_bound": 5,
+      "violates_RA21": false
+     },
+     {
+      "n": 10,
+      "ell": 4,
+      "log_p_order": 25,
+      "RA21_upper_bound": 5,
+      "violates_RA21": false
+     },
+     {
+      "n": 11,
+      "ell": 4,
+      "log_p_order": 28,
+      "RA21_upper_bound": 5,
+      "violates_RA21": false
+     },
+     {
+      "n": 12,
+      "ell": 4,
+      "log_p_order": 31,
+      "RA21_upper_bound": 5,
+      "violates_RA21": false
+     },
+     {
+      "n": 13,
+      "ell": 4,
+      "log_p_order": 34,
+      "RA21_upper_bound": 6,
+      "violates_RA21": false
+     },
+     {
+      "n": 14,
+      "ell": 4,
+      "log_p_order": 37,
+      "RA21_upper_bound": 6,
+      "violates_RA21": false
+     },
+     {
+      "n": 15,
+      "ell": 4,
+      "log_p_order": 40,
+      "RA21_upper_bound": 6,
+      "violates_RA21": false
+     }
+    ],
+    "all_RA21_satisfied": true,
+    "delta_lower_bound_order_bits": {
+     "1": 2,
+     "2": 3,
+     "3": 5,
+     "4": 7,
+     "5": 13,
+     "6": null,
+     "7": null,
+     "8": null,
+     "9": null,
+     "10": null,
+     "11": null
+    }
+   }
+  }
+ },
+ "tiny_a2t_a3t_exact": {
+  "gap_status": "ok",
+  "records": {
+   "a2t_0a03c6c6c6": {
+    "orders": [
+     6,
+     24,
+     96,
+     384,
+     1536
+    ],
+    "ell": [
+     2,
+     3,
+     3,
+     3,
+     3
+    ],
+    "derived_sizes": [
+     [
+      6,
+      3,
+      1
+     ],
+     [
+      24,
+      12,
+      4,
+      1
+     ],
+     [
+      96,
+      48,
+      16,
+      1
+     ],
+     [
+      384,
+      192,
+      64,
+      1
+     ],
+     [
+      1536,
+      768,
+      256,
+      1
+     ]
+    ],
+    "verified_by_gap_now": true,
+    "delta": {
+     "1": 1,
+     "2": 2
+    }
+   },
+   "a2t_a15d2e5ada": {
+    "orders": [
+     6,
+     48,
+     192,
+     1536,
+     12288
+    ],
+    "ell": [
+     2,
+     3,
+     3,
+     4,
+     4
+    ],
+    "derived_sizes": [
+     [
+      6,
+      3,
+      1
+     ],
+     [
+      48,
+      12,
+      4,
+      1
+     ],
+     [
+      192,
+      48,
+      16,
+      1
+     ],
+     [
+      1536,
+      384,
+      128,
+      2,
+      1
+     ],
+     [
+      12288,
+      3072,
+      1024,
+      16,
+      1
+     ]
+    ],
+    "verified_by_gap_now": true,
+    "delta": {
+     "1": 1,
+     "2": 2,
+     "3": 4
+    }
+   },
+   "a2t_f06881dafb": {
+    "orders": [
+     6,
+     162
+    ],
+    "ell": [
+     2,
+     3
+    ],
+    "derived_sizes": [
+     [
+      6,
+      3,
+      1
+     ],
+     [
+      162,
+      27,
+      3,
+      1
+     ]
+    ],
+    "verified_by_gap_now": true,
+    "delta": {
+     "1": 1,
+     "2": 2
+    }
+   },
+   "a2t_099bd0649e": {
+    "orders": [
+     6,
+     108
+    ],
+    "ell": [
+     2,
+     3
+    ],
+    "derived_sizes": [
+     [
+      6,
+      3,
+      1
+     ],
+     [
+      108,
+      27,
+      3,
+      1
+     ]
+    ],
+    "verified_by_gap_now": true,
+    "delta": {
+     "1": 1,
+     "2": 2
+    }
+   },
+   "a2t_3d40336329": {
+    "orders": [
+     6,
+     324
+    ],
+    "ell": [
+     2,
+     3
+    ],
+    "derived_sizes": [
+     [
+      6,
+      3,
+      1
+     ],
+     [
+      324,
+      81,
+      9,
+      1
+     ]
+    ],
+    "verified_by_gap_now": true,
+    "delta": {
+     "1": 1,
+     "2": 2
+    }
+   },
+   "a3t_1b8f9a9b6a": {
+    "orders": [
+     6,
+     48,
+     768
+    ],
+    "ell": [
+     2,
+     3,
+     3
+    ],
+    "derived_sizes": [
+     [
+      6,
+      3,
+      1
+     ],
+     [
+      48,
+      12,
+      4,
+      1
+     ],
+     [
+      768,
+      48,
+      16,
+      1
+     ]
+    ],
+    "verified_by_gap_now": true,
+    "delta": {
+     "1": 1,
+     "2": 2
+    }
+   },
+   "a3t_0dd18b985d": {
+    "orders": [
+     3,
+     27,
+     6561
+    ],
+    "ell": [
+     1,
+     2,
+     3
+    ],
+    "derived_sizes": [
+     [
+      3,
+      1
+     ],
+     [
+      27,
+      3,
+      1
+     ],
+     [
+      6561,
+      243,
+      3,
+      1
+     ]
+    ],
+    "verified_by_gap_now": true,
+    "delta": {
+     "1": 2,
+     "2": 3
+    }
+   },
+   "a3t_b7bfdb3d78": {
+    "orders": [
+     6,
+     1296
+    ],
+    "ell": [
+     2,
+     4
+    ],
+    "derived_sizes": [
+     [
+      6,
+      3,
+      1
+     ],
+     [
+      1296,
+      324,
+      108,
+      27,
+      1
+     ]
+    ],
+    "verified_by_gap_now": true,
+    "delta": {
+     "1": 1,
+     "2": 2,
+     "3": 2
+    }
+   },
+   "a3t_9cab89e682": {
+    "orders": [
+     6,
+     162
+    ],
+    "ell": [
+     2,
+     3
+    ],
+    "derived_sizes": [
+     [
+      6,
+      3,
+      1
+     ],
+     [
+      162,
+      81,
+      9,
+      1
+     ]
+    ],
+    "verified_by_gap_now": true,
+    "delta": {
+     "1": 1,
+     "2": 2
+    }
+   }
+  }
+ },
+ "bellaterra_RA21_forced_delta_lower_bound": {
+  "1": {
+   "required_log_p_order_bits_2^k": 2,
+   "forced_min_level_if_bits_3n_minus_5": 4
+  },
+  "2": {
+   "required_log_p_order_bits_2^k": 4,
+   "forced_min_level_if_bits_3n_minus_5": 4
+  },
+  "3": {
+   "required_log_p_order_bits_2^k": 8,
+   "forced_min_level_if_bits_3n_minus_5": 5
+  },
+  "4": {
+   "required_log_p_order_bits_2^k": 16,
+   "forced_min_level_if_bits_3n_minus_5": 7
+  },
+  "5": {
+   "required_log_p_order_bits_2^k": 32,
+   "forced_min_level_if_bits_3n_minus_5": 13
+  },
+  "6": {
+   "required_log_p_order_bits_2^k": 64,
+   "forced_min_level_if_bits_3n_minus_5": 23
+  },
+  "7": {
+   "required_log_p_order_bits_2^k": 128,
+   "forced_min_level_if_bits_3n_minus_5": 45
+  },
+  "8": {
+   "required_log_p_order_bits_2^k": 256,
+   "forced_min_level_if_bits_3n_minus_5": 87
+  },
+  "9": {
+   "required_log_p_order_bits_2^k": 512,
+   "forced_min_level_if_bits_3n_minus_5": 173
+  }
+ },
+ "level_stabilizer_containment_checks": {
+  "status": "COMPUTATIONAL (finite quotient G_n, n<=5; not a proof in G)",
+  "rows": [
+   {
+    "family": "grigorchuk",
+    "n": 4,
+    "m": 1,
+    "c": 2,
+    "derived_subgroup_order": 128,
+    "target_St_order": 32,
+    "contained": true
+   },
+   {
+    "family": "grigorchuk",
+    "n": 4,
+    "m": 1,
+    "c": 1,
+    "derived_subgroup_order": 128,
+    "target_St_order": 512,
+    "contained": false
+   },
+   {
+    "family": "basilica",
+    "n": 4,
+    "m": 1,
+    "c": 1,
+    "derived_subgroup_order": 64,
+    "target_St_order": 512,
+    "contained": false
+   },
+   {
+    "family": "basilica",
+    "n": 4,
+    "m": 1,
+    "c": 2,
+    "derived_subgroup_order": 64,
+    "target_St_order": 64,
+    "contained": false
+   },
+   {
+    "family": "bellaterra",
+    "n": 5,
+    "m": 2,
+    "c": 1,
+    "derived_subgroup_order": 1,
+    "target_St_order": 32,
+    "contained": false
+   },
+   {
+    "family": "bellaterra",
+    "n": 5,
+    "m": 1,
+    "c": 2,
+    "derived_subgroup_order": 32,
+    "target_St_order": 32,
+    "contained": false
+   }
+  ]
+ },
+ "atlas_survey": {
+  "derived2_gt1_level_rows": 1036,
+  "derived2_gt1_presentations": 446,
+  "derived2_gt1_rows_by_family": {
+   "generalized_grigorchuk": 910,
+   "wreath_tower": 44,
+   "automata3t": 36,
+   "automata2t": 23,
+   "automata3": 14,
+   "automata4b": 5,
+   "hanoi": 1,
+   "gupta_sidki": 1,
+   "fabrykowski_gupta": 1,
+   "basilica": 1
+  },
+  "named_family_levels": {
+   "grig012": [
+    {
+     "n": 1,
+     "order_text": "2",
+     "order_bits": 1,
+     "derived2": 1,
+     "abelian_order": "2",
+     "status": "OK"
+    },
+    {
+     "n": 2,
+     "order_text": "8",
+     "order_bits": 3,
+     "derived2": 1,
+     "abelian_order": "4",
+     "status": "OK"
+    },
+    {
+     "n": 3,
+     "order_text": "128",
+     "order_bits": 7,
+     "derived2": 2,
+     "abelian_order": "8",
+     "status": "OK"
+    },
+    {
+     "n": 4,
+     "order_text": "4096",
+     "order_bits": 12,
+     "derived2": 32,
+     "abelian_order": "8",
+     "status": "OK"
+    },
+    {
+     "n": 5,
+     "order_text": "4194304",
+     "order_bits": 22,
+     "derived2": 32768,
+     "abelian_order": "8",
+     "status": "OK"
+    },
+    {
+     "n": 6,
+     "order_text": "4398046511104",
+     "order_bits": 42,
+     "derived2": null,
+     "abelian_order": "1",
+     "status": "ORDERCAP"
+    }
+   ],
+   "basilica": [
+    {
+     "n": 1,
+     "order_text": "2",
+     "order_bits": 1,
+     "derived2": 1,
+     "abelian_order": "2",
+     "status": "OK"
+    },
+    {
+     "n": 2,
+     "order_text": "8",
+     "order_bits": 3,
+     "derived2": 1,
+     "abelian_order": "4",
+     "status": "OK"
+    },
+    {
+     "n": 3,
+     "order_text": "64",
+     "order_bits": 6,
+     "derived2": 1,
+     "abelian_order": "8",
+     "status": "OK"
+    },
+    {
+     "n": 4,
+     "order_text": "4096",
+     "order_bits": 12,
+     "derived2": 16,
+     "abelian_order": "16",
+     "status": "OK"
+    },
+    {
+     "n": 5,
+     "order_text": "8388608",
+     "order_bits": 23,
+     "derived2": null,
+     "abelian_order": "1",
+     "status": "ORDERCAP"
+    },
+    {
+     "n": 6,
+     "order_text": "35184372088832",
+     "order_bits": 45,
+     "derived2": null,
+     "abelian_order": "1",
+     "status": "ORDERCAP"
+    }
+   ],
+   "hanoi3": [
+    {
+     "n": 1,
+     "order_text": "6",
+     "order_bits": 2,
+     "derived2": 1,
+     "abelian_order": "2",
+     "status": "OK"
+    },
+    {
+     "n": 2,
+     "order_text": "648",
+     "order_bits": 9,
+     "derived2": 108,
+     "abelian_order": "2",
+     "status": "OK"
+    },
+    {
+     "n": 3,
+     "order_text": "816293376",
+     "order_bits": 29,
+     "derived2": null,
+     "abelian_order": "1",
+     "status": "ORDERCAP"
+    },
+    {
+     "n": 4,
+     "order_text": "1631774235698698006327984128",
+     "order_bits": 90,
+     "derived2": null,
+     "abelian_order": "1",
+     "status": "ORDERCAP"
+    }
+   ],
+   "gs3": [
+    {
+     "n": 1,
+     "order_text": "3",
+     "order_bits": 1,
+     "derived2": 1,
+     "abelian_order": "3",
+     "status": "OK"
+    },
+    {
+     "n": 2,
+     "order_text": "27",
+     "order_bits": 4,
+     "derived2": 1,
+     "abelian_order": "9",
+     "status": "OK"
+    },
+    {
+     "n": 3,
+     "order_text": "2187",
+     "order_bits": 11,
+     "derived2": 3,
+     "abelian_order": "9",
+     "status": "OK"
+    },
+    {
+     "n": 4,
+     "order_text": "1162261467",
+     "order_bits": 30,
+     "derived2": null,
+     "abelian_order": "1",
+     "status": "ORDERCAP"
+    },
+    {
+     "n": 5,
+     "order_text": "174449211009120179071170507",
+     "order_bits": 87,
+     "derived2": null,
+     "abelian_order": "1",
+     "status": "ORDERCAP"
+    },
+    {
+     "n": 6,
+     "order_text": "589881151426658740854227725580736348849310352832644300781946246613899173590427",
+     "order_bits": 258,
+     "derived2": null,
+     "abelian_order": "1",
+     "status": "ORDERCAP"
+    }
+   ],
+   "fg": [
+    {
+     "n": 1,
+     "order_text": "3",
+     "order_bits": 1,
+     "derived2": 1,
+     "abelian_order": "3",
+     "status": "OK"
+    },
+    {
+     "n": 2,
+     "order_text": "81",
+     "order_bits": 6,
+     "derived2": 1,
+     "abelian_order": "9",
+     "status": "OK"
+    },
+    {
+     "n": 3,
+     "order_text": "59049",
+     "order_bits": 15,
+     "derived2": 81,
+     "abelian_order": "9",
+     "status": "OK"
+    },
+    {
+     "n": 4,
+     "order_text": "22876792454961",
+     "order_bits": 44,
+     "derived2": null,
+     "abelian_order": "1",
+     "status": "ORDERCAP"
+    }
+   ]
+  }
+ }
+}

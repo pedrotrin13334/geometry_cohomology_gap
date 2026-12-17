@@ -1,0 +1,261 @@
+{
+ "meta": {
+  "script": "scripts/g2f_q5_edge_boundary.py",
+  "date": "2026-12-17",
+  "scope": "q=5 small-order edge vs F8 stage-1 unsaturated non-finite window",
+  "no_shared_docs_modified": true,
+  "elapsed_seconds": 7.42
+ },
+ "known_g2e_examples_f8_window": {
+  "H_sections_M_all_order10_edges": {
+   "B7": 158,
+   "B8": 160,
+   "ratio_B8_over_B7": 1.0127,
+   "group_order_level2": 160,
+   "saturation_B8_over_G2": 1.0,
+   "exact_E_cl_B8": 16,
+   "level3_audit": "ROWEXACT 160 16 16 160 [ 2, 5 ] 10 10",
+   "passes_ratio_gt_1.5": false,
+   "passes_saturation_lt_0.5": false,
+   "passes_E_cl_le_16": true,
+   "non_finite_level_growth": false,
+   "verdict": "excluded by saturation, ratio, and finiteness independently"
+  },
+  "H_sections_M_even_variant": {
+   "B7": 262,
+   "B8": 440,
+   "ratio_B8_over_B7": 1.6794,
+   "group_order_level2": 2560,
+   "saturation_B8_over_G2": 0.1719,
+   "cycle_type_LB": 17,
+   "exact_E_cl_B8": 18,
+   "passes_ratio_gt_1.5": true,
+   "passes_saturation_lt_0.5": true,
+   "passes_E_cl_le_16": false,
+   "verdict": "budget fails (E_cl=18; already LB=17)"
+  },
+  "root_identity_extra_state": {
+   "gap_exact": "ROWEXACT 160 16 16 160 [ 2, 5 ] 5 5",
+   "E_cl_le_16": true,
+   "saturation": 1.0,
+   "verdict": "saturated finite example (levels finite)"
+  }
+ },
+ "small_three_state_H_to_M_batch": {
+  "all": {
+   "S": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "B7": 158,
+   "B8": 160,
+   "ratio_B8_over_B7": 1.0127,
+   "cycle_type_LB": 16,
+   "cycle_LB_clears_17": false,
+   "gap_info": {
+    "group_order": 160,
+    "abelian_invariants": [
+     2,
+     5
+    ],
+    "ord_H": 10,
+    "ord_chi_H_image": 10
+   },
+   "saturation_B8_over_G2": 1.0,
+   "saturated": true,
+   "is_order10_edge_for_H": true
+  },
+  "even": {
+   "S": [
+    0,
+    2,
+    4,
+    6,
+    8
+   ],
+   "B7": 262,
+   "B8": 440,
+   "ratio_B8_over_B7": 1.6794,
+   "cycle_type_LB": 17,
+   "cycle_LB_clears_17": true,
+   "gap_info": {
+    "group_order": 2560,
+    "abelian_invariants": [
+     2,
+     5
+    ],
+    "ord_H": 10,
+    "ord_chi_H_image": 10
+   },
+   "saturation_B8_over_G2": 0.1719,
+   "saturated": false,
+   "is_order10_edge_for_H": true
+  },
+  "odd": {
+   "S": [
+    1,
+    3,
+    5,
+    7,
+    9
+   ],
+   "B7": 262,
+   "B8": 440,
+   "ratio_B8_over_B7": 1.6794,
+   "cycle_type_LB": 17,
+   "cycle_LB_clears_17": true,
+   "gap_info": {
+    "group_order": 2560,
+    "abelian_invariants": [
+     2,
+     5
+    ],
+    "ord_H": 10,
+    "ord_chi_H_image": 10
+   },
+   "saturation_B8_over_G2": 0.1719,
+   "saturated": false,
+   "is_order10_edge_for_H": true
+  },
+  "first2pairs": {
+   "S": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "B7": 80,
+   "B8": 80,
+   "ratio_B8_over_B7": 1.0,
+   "cycle_type_LB": 8,
+   "cycle_LB_clears_17": false,
+   "gap_info": {
+    "group_order": 80,
+    "abelian_invariants": [
+     5
+    ],
+    "ord_H": 5,
+    "ord_chi_H_image": 5
+   },
+   "saturation_B8_over_G2": 1.0,
+   "saturated": true,
+   "is_order10_edge_for_H": false
+  },
+  "pair0": {
+   "S": [
+    0,
+    1
+   ],
+   "B7": 158,
+   "B8": 160,
+   "ratio_B8_over_B7": 1.0127,
+   "cycle_type_LB": 16,
+   "cycle_LB_clears_17": false,
+   "gap_info": {
+    "group_order": 160,
+    "abelian_invariants": [
+     2,
+     5
+    ],
+    "ord_H": 10,
+    "ord_chi_H_image": 10
+   },
+   "saturation_B8_over_G2": 1.0,
+   "saturated": true,
+   "is_order10_edge_for_H": true
+  },
+  "singleton0": {
+   "S": [
+    0
+   ],
+   "B7": 262,
+   "B8": 440,
+   "ratio_B8_over_B7": 1.6794,
+   "cycle_type_LB": 17,
+   "cycle_LB_clears_17": true,
+   "gap_info": {
+    "group_order": 2560,
+    "abelian_invariants": [
+     2,
+     5
+    ],
+    "ord_H": 10,
+    "ord_chi_H_image": 10
+   },
+   "saturation_B8_over_G2": 0.1719,
+   "saturated": false,
+   "is_order10_edge_for_H": true
+  },
+  "two_alt": {
+   "S": [
+    0,
+    2
+   ],
+   "B7": 123,
+   "B8": 146,
+   "ratio_B8_over_B7": 1.187,
+   "cycle_type_LB": 14,
+   "cycle_LB_clears_17": false,
+   "gap_info": {
+    "group_order": 160,
+    "abelian_invariants": [
+     2,
+     5
+    ],
+    "ord_H": 5,
+    "ord_chi_H_image": 5
+   },
+   "saturation_B8_over_G2": 0.9125,
+   "saturated": false,
+   "is_order10_edge_for_H": false
+  },
+  "all_but0": {
+   "S": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "B7": 262,
+   "B8": 440,
+   "ratio_B8_over_B7": 1.6794,
+   "cycle_type_LB": 17,
+   "cycle_LB_clears_17": true,
+   "gap_info": {
+    "group_order": 2560,
+    "abelian_invariants": [
+     2,
+     5
+    ],
+    "ord_H": 10,
+    "ord_chi_H_image": 10
+   },
+   "saturation_B8_over_G2": 0.1719,
+   "saturated": false,
+   "is_order10_edge_for_H": true
+  }
+ },
+ "verdict": {
+  "known_order10_finite_examples_excluded_by_F8_window": true,
+  "reasons": [
+   "saturation=1 >= 1/2",
+   "B8/B7=1.013 < 1.5",
+   "levels stabilize at level 2 (finite)"
+  ],
+  "unsaturated_batch_order10_E_le_16_found": false,
+  "remaining_goal": "No non-finite unsaturated q=5 presentation with abelian image order 2 or 10 and E_cl(B8)<=16 was constructed or proved impossible in general; this remains OPEN/GOAL."
+ }
+}

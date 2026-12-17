@@ -1,0 +1,397 @@
+{
+ "generated_by": "scripts/routeA24_a2t_proof.py",
+ "a2t_a15": {
+  "lemma1_T_a_squared_identity": {
+   "label": "PROVED",
+   "statement": "For every word w over {x,y} and every a in {0,1,2}, Sec_a(Sec_a(w))=w.",
+   "six_case_table": [
+    {
+     "s": 0,
+     "q": 0,
+     "v": 0,
+     "output_ok": true,
+     "state_ok": true
+    },
+    {
+     "s": 0,
+     "q": 1,
+     "v": 0,
+     "output_ok": true,
+     "state_ok": true
+    },
+    {
+     "s": 0,
+     "q": 2,
+     "v": 1,
+     "output_ok": true,
+     "state_ok": true
+    },
+    {
+     "s": 1,
+     "q": 0,
+     "v": 1,
+     "output_ok": true,
+     "state_ok": true
+    },
+    {
+     "s": 1,
+     "q": 1,
+     "v": 1,
+     "output_ok": true,
+     "state_ok": true
+    },
+    {
+     "s": 1,
+     "q": 2,
+     "v": 0,
+     "output_ok": true,
+     "state_ok": true
+    }
+   ],
+   "six_case_ok": true,
+   "small_word_check_bad": 0
+  },
+  "lemma2_transposition_identity_section": {
+   "label": "PROVED (finite-state certificate)",
+   "statement": "For every word w, if root(w) is a transposition fixing f and some first-level section Sec_a(w) has trivial root permutation, then a=f.",
+   "portrait_automaton_states": 48,
+   "transition_verification_bad_len_leq_6": 0,
+   "violations_on_all_reachable_states": 0,
+   "certificate": "depth-1 root portrait (rho; R0,R1,R2) updates deterministically under letter append; all 48 reachable states checked."
+  },
+  "all_k_Q_fixed_theorem": {
+   "label": "PROVED",
+   "statement": "For all k>=1, w_k has transposition root, fixed letter f_k, Q_{f_k}(w_k)=0, and #y(w_k) odd; fixed letter alternates (odd k: f=1, even k: f=0).",
+   "proof_steps": [
+    "w_{k+1}=T_s(w_k^2), s a moved letter of root(w_k); T_a^2=id gives T_s(w_{k+1})=w_k^2 whose root is id.",
+    "Parity law: sum_a Q_a(w_k)=#x(w_k)=#y(w_k)=1 mod2 for k>=1 (length even).",
+    "Induction assumes Q_f(w_k)=0 and root(w_k) transposition. Then Q_r+Q_s=1 for the two moved letters, so sign root(w_{k+1})=Q_r+Q_s=1; hence root(w_{k+1}) is a transposition.",
+    "By Lemma 2 and Sec_s(w_{k+1})=w_k^2 (root id), the fixed letter f_{k+1} equals s.",
+    "Q_{f_{k+1}}(w_{k+1})=sign root(T_s(w_{k+1}))=sign root(w_k^2)=0.",
+    "Base k=1: w_1=xy, root fixes1, Q_1(w_1)=0, ypar=1."
+   ],
+   "base_w1_check": {
+    "k": 1,
+    "length": 2,
+    "root": [
+     2,
+     1,
+     0
+    ],
+    "y_parity": 1,
+    "C_mod2": [
+     0,
+     1,
+     1
+    ],
+    "fixed_letter": 1,
+    "Q_fixed": 0
+   }
+  },
+  "extended_profile_k0_16": {
+   "label": "Q_fixed=0 all k PROVED; root/ypar period-2 PROVED; full C_mod2 period-2 COMPUTATIONAL through k=16",
+   "rows": [
+    {
+     "k": 0,
+     "length": 1,
+     "root": [
+      0,
+      2,
+      1
+     ],
+     "y_parity": 1,
+     "C_mod2": [
+      0,
+      0,
+      1
+     ],
+     "fixed_letter": 0,
+     "Q_fixed": 1
+    },
+    {
+     "k": 1,
+     "length": 2,
+     "root": [
+      2,
+      1,
+      0
+     ],
+     "y_parity": 1,
+     "C_mod2": [
+      0,
+      1,
+      1
+     ],
+     "fixed_letter": 1,
+     "Q_fixed": 0
+    },
+    {
+     "k": 2,
+     "length": 4,
+     "root": [
+      0,
+      2,
+      1
+     ],
+     "y_parity": 1,
+     "C_mod2": [
+      1,
+      1,
+      0
+     ],
+     "fixed_letter": 0,
+     "Q_fixed": 0
+    },
+    {
+     "k": 3,
+     "length": 8,
+     "root": [
+      2,
+      1,
+      0
+     ],
+     "y_parity": 1,
+     "C_mod2": [
+      0,
+      1,
+      1
+     ],
+     "fixed_letter": 1,
+     "Q_fixed": 0
+    },
+    {
+     "k": 4,
+     "length": 16,
+     "root": [
+      0,
+      2,
+      1
+     ],
+     "y_parity": 1,
+     "C_mod2": [
+      1,
+      1,
+      0
+     ],
+     "fixed_letter": 0,
+     "Q_fixed": 0
+    },
+    {
+     "k": 5,
+     "length": 32,
+     "root": [
+      2,
+      1,
+      0
+     ],
+     "y_parity": 1,
+     "C_mod2": [
+      0,
+      1,
+      1
+     ],
+     "fixed_letter": 1,
+     "Q_fixed": 0
+    },
+    {
+     "k": 6,
+     "length": 64,
+     "root": [
+      0,
+      2,
+      1
+     ],
+     "y_parity": 1,
+     "C_mod2": [
+      1,
+      1,
+      0
+     ],
+     "fixed_letter": 0,
+     "Q_fixed": 0
+    },
+    {
+     "k": 7,
+     "length": 128,
+     "root": [
+      2,
+      1,
+      0
+     ],
+     "y_parity": 1,
+     "C_mod2": [
+      0,
+      1,
+      1
+     ],
+     "fixed_letter": 1,
+     "Q_fixed": 0
+    },
+    {
+     "k": 8,
+     "length": 256,
+     "root": [
+      0,
+      2,
+      1
+     ],
+     "y_parity": 1,
+     "C_mod2": [
+      1,
+      1,
+      0
+     ],
+     "fixed_letter": 0,
+     "Q_fixed": 0
+    },
+    {
+     "k": 9,
+     "length": 512,
+     "root": [
+      2,
+      1,
+      0
+     ],
+     "y_parity": 1,
+     "C_mod2": [
+      0,
+      1,
+      1
+     ],
+     "fixed_letter": 1,
+     "Q_fixed": 0
+    },
+    {
+     "k": 10,
+     "length": 1024,
+     "root": [
+      0,
+      2,
+      1
+     ],
+     "y_parity": 1,
+     "C_mod2": [
+      1,
+      1,
+      0
+     ],
+     "fixed_letter": 0,
+     "Q_fixed": 0
+    },
+    {
+     "k": 11,
+     "length": 2048,
+     "root": [
+      2,
+      1,
+      0
+     ],
+     "y_parity": 1,
+     "C_mod2": [
+      0,
+      1,
+      1
+     ],
+     "fixed_letter": 1,
+     "Q_fixed": 0
+    },
+    {
+     "k": 12,
+     "length": 4096,
+     "root": [
+      0,
+      2,
+      1
+     ],
+     "y_parity": 1,
+     "C_mod2": [
+      1,
+      1,
+      0
+     ],
+     "fixed_letter": 0,
+     "Q_fixed": 0
+    },
+    {
+     "k": 13,
+     "length": 8192,
+     "root": [
+      2,
+      1,
+      0
+     ],
+     "y_parity": 1,
+     "C_mod2": [
+      0,
+      1,
+      1
+     ],
+     "fixed_letter": 1,
+     "Q_fixed": 0
+    },
+    {
+     "k": 14,
+     "length": 16384,
+     "root": [
+      0,
+      2,
+      1
+     ],
+     "y_parity": 1,
+     "C_mod2": [
+      1,
+      1,
+      0
+     ],
+     "fixed_letter": 0,
+     "Q_fixed": 0
+    },
+    {
+     "k": 15,
+     "length": 32768,
+     "root": [
+      2,
+      1,
+      0
+     ],
+     "y_parity": 1,
+     "C_mod2": [
+      0,
+      1,
+      1
+     ],
+     "fixed_letter": 1,
+     "Q_fixed": 0
+    },
+    {
+     "k": 16,
+     "length": 65536,
+     "root": [
+      0,
+      2,
+      1
+     ],
+     "y_parity": 1,
+     "C_mod2": [
+      1,
+      1,
+      0
+     ],
+     "fixed_letter": 0,
+     "Q_fixed": 0
+    }
+   ],
+   "period2_full_profile_after_k2": true
+  },
+  "status": "Q_fixed(w_k)=0 for all k PROVED via Lemma 1+2 and parity law; root odd/transposition all k PROVED; computational confirmation k<=16."
+ },
+ "csp_basilica_notes": {
+  "GS3_r3": "St(3)_4<=G_4'' finite check only; no structural proof",
+  "FG_r3": "OPEN",
+  "Grigorchuk_r4": "OPEN",
+  "Basilica_WB_R": "GOAL; no new proof from abelianization"
+ },
+ "a3_cafed_optional": {
+  "status": "A23 structural theorem already settles infinity, G'' abelian, ell=3; exact |G_n| formula/AB all-k left open auxiliary."
+ }
+}

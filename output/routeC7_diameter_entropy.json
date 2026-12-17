@@ -1,0 +1,309 @@
+{
+ "generated": "2026-12-17T16:58:45Z",
+ "source": "routeC7_diameter_entropy",
+ "small_exact_critical": [
+  {
+   "name": "basilica",
+   "level": 3,
+   "alphabet": 2,
+   "group_order": 64,
+   "diameter": 8,
+   "critical_radius": 8,
+   "ball_at_critical_or_full": 64,
+   "entropy_ln_over_an": 0.5198603854199589,
+   "critical_log_ball_over_R": 0.5198603854199589,
+   "diameter_over_an": 1.0,
+   "diameter_bound_C": 1.0
+  },
+  {
+   "name": "basilica",
+   "level": 4,
+   "alphabet": 2,
+   "group_order": 4096,
+   "diameter": 16,
+   "critical_radius": 16,
+   "ball_at_critical_or_full": 4096,
+   "entropy_ln_over_an": 0.5198603854199589,
+   "critical_log_ball_over_R": 0.5198603854199589,
+   "diameter_over_an": 1.0,
+   "diameter_bound_C": 1.0
+  },
+  {
+   "name": "grig012",
+   "level": 3,
+   "alphabet": 2,
+   "group_order": 128,
+   "diameter": 8,
+   "critical_radius": 8,
+   "ball_at_critical_or_full": 128,
+   "entropy_ln_over_an": 0.6065037829899521,
+   "critical_log_ball_over_R": 0.6065037829899521,
+   "diameter_over_an": 1.0,
+   "diameter_bound_C": 1.0
+  },
+  {
+   "name": "grig012",
+   "level": 4,
+   "alphabet": 2,
+   "group_order": 4096,
+   "diameter": 24,
+   "critical_radius": 16,
+   "ball_at_critical_or_full": 2936,
+   "entropy_ln_over_an": 0.5198603854199589,
+   "critical_log_ball_over_R": 0.49905021185840037,
+   "diameter_over_an": 1.5,
+   "diameter_bound_C": 1.5
+  },
+  {
+   "name": "gs3",
+   "level": 2,
+   "alphabet": 3,
+   "group_order": 27,
+   "diameter": 4,
+   "critical_radius": 9,
+   "ball_at_critical_or_full": 27,
+   "entropy_ln_over_an": 0.3662040962227032,
+   "critical_log_ball_over_R": 0.3662040962227032,
+   "diameter_over_an": 0.4444444444444444,
+   "diameter_bound_C": 1.0
+  },
+  {
+   "name": "gs3",
+   "level": 3,
+   "alphabet": 3,
+   "group_order": 2187,
+   "diameter": 12,
+   "critical_radius": 27,
+   "ball_at_critical_or_full": 2187,
+   "entropy_ln_over_an": 0.2848254081732136,
+   "critical_log_ball_over_R": 0.2848254081732136,
+   "diameter_over_an": 0.4444444444444444,
+   "diameter_bound_C": 1.0
+  }
+ ],
+ "a2t_e18bc378b8": [
+  {
+   "level": 2,
+   "alphabet": 3,
+   "degree": 9,
+   "group_order_known_from_ball": 324,
+   "ball_complete": true,
+   "diameter": 10,
+   "critical_radius": 9,
+   "ball_at_critical": 323,
+   "entropy_ln_over_an": 0.6423048350880366,
+   "critical_log_ball_over_R": 0.6419613692469618
+  },
+  {
+   "level": 3,
+   "alphabet": 3,
+   "degree": 27,
+   "group_order_known_from_ball": 708588,
+   "ball_visited_to_diameter": {
+    "0": 1,
+    "1": 5,
+    "2": 15,
+    "3": 38,
+    "4": 90,
+    "5": 208,
+    "6": 474,
+    "7": 1070,
+    "8": 2406,
+    "9": 5333,
+    "10": 11645,
+    "11": 24995,
+    "12": 52075,
+    "13": 103327,
+    "14": 192515,
+    "15": 326561,
+    "16": 486405,
+    "17": 621197,
+    "18": 690285,
+    "19": 707461,
+    "20": 708578,
+    "21": 708588,
+    "22": 708588
+   },
+   "ball_complete_to_order": true,
+   "diameter": 21,
+   "critical_radius": 27,
+   "ball_at_critical": 708588,
+   "entropy_ln_over_an": 0.4989270198692258,
+   "critical_log_ball_over_R": 0.4989270198692258
+  },
+  {
+   "level": 4,
+   "alphabet": 3,
+   "group_order_known_from_atlas": 7412080755407364,
+   "entropy_ln_over_an": 0.4511344147962889,
+   "diameter": null,
+   "critical_radius": 81,
+   "note": "diameter not computed (order 7.4e15); entropy positive"
+  }
+ ],
+ "atlas_family_entropy": {
+  "basilica": [
+   {
+    "n": 1,
+    "alphabet": 2,
+    "group_order_log2": 1.0,
+    "entropy_log2_over_an": 0.5,
+    "entropy_ln_over_an": 0.34657359027997264
+   },
+   {
+    "n": 2,
+    "alphabet": 2,
+    "group_order_log2": 3.0,
+    "entropy_log2_over_an": 0.75,
+    "entropy_ln_over_an": 0.5198603854199589
+   },
+   {
+    "n": 3,
+    "alphabet": 2,
+    "group_order_log2": 6.0,
+    "entropy_log2_over_an": 0.75,
+    "entropy_ln_over_an": 0.5198603854199589
+   },
+   {
+    "n": 4,
+    "alphabet": 2,
+    "group_order_log2": 12.0,
+    "entropy_log2_over_an": 0.75,
+    "entropy_ln_over_an": 0.5198603854199589
+   },
+   {
+    "n": 5,
+    "alphabet": 2,
+    "group_order_log2": 23.0,
+    "entropy_log2_over_an": 0.71875,
+    "entropy_ln_over_an": 0.4981995360274607
+   },
+   {
+    "n": 6,
+    "alphabet": 2,
+    "group_order_log2": 45.0,
+    "entropy_log2_over_an": 0.703125,
+    "entropy_ln_over_an": 0.4873691113312115
+   }
+  ],
+  "grig012": [
+   {
+    "n": 1,
+    "alphabet": 2,
+    "group_order_log2": 1.0,
+    "entropy_log2_over_an": 0.5,
+    "entropy_ln_over_an": 0.34657359027997264
+   },
+   {
+    "n": 2,
+    "alphabet": 2,
+    "group_order_log2": 3.0,
+    "entropy_log2_over_an": 0.75,
+    "entropy_ln_over_an": 0.5198603854199589
+   },
+   {
+    "n": 3,
+    "alphabet": 2,
+    "group_order_log2": 7.0,
+    "entropy_log2_over_an": 0.875,
+    "entropy_ln_over_an": 0.6065037829899521
+   },
+   {
+    "n": 4,
+    "alphabet": 2,
+    "group_order_log2": 12.0,
+    "entropy_log2_over_an": 0.75,
+    "entropy_ln_over_an": 0.5198603854199589
+   },
+   {
+    "n": 5,
+    "alphabet": 2,
+    "group_order_log2": 22.0,
+    "entropy_log2_over_an": 0.6875,
+    "entropy_ln_over_an": 0.4765386866349624
+   },
+   {
+    "n": 6,
+    "alphabet": 2,
+    "group_order_log2": 42.0,
+    "entropy_log2_over_an": 0.65625,
+    "entropy_ln_over_an": 0.4548778372424641
+   }
+  ],
+  "gs3": [
+   {
+    "n": 1,
+    "alphabet": 3,
+    "group_order_log2": 1.584962500721156,
+    "entropy_log2_over_an": 0.5283208335737187,
+    "entropy_ln_over_an": 0.3662040962227033
+   },
+   {
+    "n": 2,
+    "alphabet": 3,
+    "group_order_log2": 4.754887502163468,
+    "entropy_log2_over_an": 0.5283208335737187,
+    "entropy_ln_over_an": 0.3662040962227032
+   },
+   {
+    "n": 3,
+    "alphabet": 3,
+    "group_order_log2": 11.094737505048093,
+    "entropy_log2_over_an": 0.4109162038906701,
+    "entropy_ln_over_an": 0.2848254081732136
+   },
+   {
+    "n": 4,
+    "alphabet": 3,
+    "group_order_log2": 30.114287513701967,
+    "entropy_log2_over_an": 0.3717813273296539,
+    "entropy_ln_over_an": 0.2576991788233838
+   },
+   {
+    "n": 5,
+    "alphabet": 3,
+    "group_order_log2": 87.1729375396636,
+    "entropy_log2_over_an": 0.35873636847598184,
+    "entropy_ln_over_an": 0.24865710237344046
+   },
+   {
+    "n": 6,
+    "alphabet": 3,
+    "group_order_log2": 258.3488876175485,
+    "entropy_log2_over_an": 0.3543880488580912,
+    "entropy_ln_over_an": 0.24564307689012602
+   }
+  ],
+  "hanoi3": [
+   {
+    "n": 1,
+    "alphabet": 3,
+    "group_order_log2": 2.584962500721156,
+    "entropy_log2_over_an": 0.861654166907052,
+    "entropy_ln_over_an": 0.5972531564093516
+   },
+   {
+    "n": 2,
+    "alphabet": 3,
+    "group_order_log2": 9.339850002884624,
+    "entropy_log2_over_an": 1.037761111431625,
+    "entropy_ln_over_an": 0.7193211884835861
+   },
+   {
+    "n": 3,
+    "alphabet": 3,
+    "group_order_log2": 29.60451250937503,
+    "entropy_log2_over_an": 1.0964634262731492,
+    "entropy_ln_over_an": 0.760010532508331
+   },
+   {
+    "n": 4,
+    "alphabet": 3,
+    "group_order_log2": 90.39850002884624,
+    "entropy_log2_over_an": 1.1160308645536574,
+    "entropy_ln_over_an": 0.7735736471832458
+   }
+  ]
+ },
+ "theorem_C7_1": "diam(G_n)<=C a^n and log|G_n|>=gamma a^n imply |B_{a^n}(G_n)|=|G_n|>=exp((gamma/C) a^n), giving C5-2 critical ball growth with c=gamma/C. Positive entropy is also necessary."
+}

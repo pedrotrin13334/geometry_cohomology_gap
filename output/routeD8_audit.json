@@ -1,0 +1,903 @@
+{
+ "source": "routeD8_audit",
+ "level6_sphere_types": {
+  "gs3_L6": {
+   "level": 6,
+   "degree": 729,
+   "ball_elements": 1021,
+   "rows": [
+    {
+     "R": 1,
+     "sphere_elements": 4,
+     "sphere_types": 2,
+     "new_types": 2,
+     "cumulative_types": 2,
+     "log_new_over_R": 0.6931
+    },
+    {
+     "R": 2,
+     "sphere_elements": 8,
+     "sphere_types": 1,
+     "new_types": 1,
+     "cumulative_types": 3,
+     "log_new_over_R": 0.0
+    },
+    {
+     "R": 3,
+     "sphere_elements": 16,
+     "sphere_types": 3,
+     "new_types": 0,
+     "cumulative_types": 3,
+     "log_new_over_R": 0.0
+    },
+    {
+     "R": 4,
+     "sphere_elements": 32,
+     "sphere_types": 4,
+     "new_types": 3,
+     "cumulative_types": 6,
+     "log_new_over_R": 0.2747
+    },
+    {
+     "R": 5,
+     "sphere_elements": 64,
+     "sphere_types": 6,
+     "new_types": 0,
+     "cumulative_types": 6,
+     "log_new_over_R": 0.0
+    },
+    {
+     "R": 6,
+     "sphere_elements": 128,
+     "sphere_types": 5,
+     "new_types": 4,
+     "cumulative_types": 10,
+     "log_new_over_R": 0.231
+    },
+    {
+     "R": 7,
+     "sphere_elements": 256,
+     "sphere_types": 10,
+     "new_types": 0,
+     "cumulative_types": 10,
+     "log_new_over_R": 0.0
+    },
+    {
+     "R": 8,
+     "sphere_elements": 512,
+     "sphere_types": 14,
+     "new_types": 8,
+     "cumulative_types": 18,
+     "log_new_over_R": 0.2599
+    }
+   ]
+  },
+  "hanoi3_L6": {
+   "level": 6,
+   "degree": 729,
+   "ball_elements": 766,
+   "rows": [
+    {
+     "R": 1,
+     "sphere_elements": 3,
+     "sphere_types": 1,
+     "new_types": 1,
+     "cumulative_types": 1,
+     "log_new_over_R": 0.0
+    },
+    {
+     "R": 2,
+     "sphere_elements": 6,
+     "sphere_types": 1,
+     "new_types": 1,
+     "cumulative_types": 2,
+     "log_new_over_R": 0.0
+    },
+    {
+     "R": 3,
+     "sphere_elements": 12,
+     "sphere_types": 2,
+     "new_types": 1,
+     "cumulative_types": 3,
+     "log_new_over_R": 0.0
+    },
+    {
+     "R": 4,
+     "sphere_elements": 24,
+     "sphere_types": 2,
+     "new_types": 1,
+     "cumulative_types": 4,
+     "log_new_over_R": 0.0
+    },
+    {
+     "R": 5,
+     "sphere_elements": 48,
+     "sphere_types": 3,
+     "new_types": 1,
+     "cumulative_types": 5,
+     "log_new_over_R": 0.0
+    },
+    {
+     "R": 6,
+     "sphere_elements": 96,
+     "sphere_types": 5,
+     "new_types": 3,
+     "cumulative_types": 8,
+     "log_new_over_R": 0.1831
+    },
+    {
+     "R": 7,
+     "sphere_elements": 192,
+     "sphere_types": 5,
+     "new_types": 2,
+     "cumulative_types": 10,
+     "log_new_over_R": 0.099
+    },
+    {
+     "R": 8,
+     "sphere_elements": 384,
+     "sphere_types": 7,
+     "new_types": 2,
+     "cumulative_types": 12,
+     "log_new_over_R": 0.0866
+    }
+   ]
+  }
+ },
+ "basilica_distortion_small": {
+  "3": {
+   "B_order": 64,
+   "D_order": 8,
+   "D_generators_found": 3,
+   "max_D_over_B_length": 0.5,
+   "median_ratio": 0.333,
+   "max_D_length": 3,
+   "max_B_length_on_D": 8
+  },
+  "4": {
+   "B_order": 4096,
+   "D_order": 256,
+   "D_generators_found": 3,
+   "max_D_over_B_length": 1.25,
+   "median_ratio": 0.4,
+   "max_D_length": 6,
+   "max_B_length_on_D": 16
+  }
+ },
+ "finite_ab_transitive_candidates": [
+  {
+   "name": "a3_d6047acb3c",
+   "tag": "a3",
+   "levels": [
+    {
+     "n": 1,
+     "abelian": "2",
+     "order": "2"
+    },
+    {
+     "n": 2,
+     "abelian": "2,2",
+     "order": "8"
+    },
+    {
+     "n": 3,
+     "abelian": "2,4",
+     "order": "64"
+    },
+    {
+     "n": 4,
+     "abelian": "4,4",
+     "order": "4096"
+    }
+   ]
+  },
+  {
+   "name": "a3_6ca04abc9f",
+   "tag": "a3",
+   "levels": [
+    {
+     "n": 1,
+     "abelian": "2",
+     "order": "2"
+    },
+    {
+     "n": 2,
+     "abelian": "2,2",
+     "order": "8"
+    },
+    {
+     "n": 3,
+     "abelian": "2,2,2",
+     "order": "128"
+    },
+    {
+     "n": 4,
+     "abelian": "2,2,2",
+     "order": "8192"
+    }
+   ]
+  },
+  {
+   "name": "a3_8217003050",
+   "tag": "a3",
+   "levels": [
+    {
+     "n": 1,
+     "abelian": "2",
+     "order": "2"
+    },
+    {
+     "n": 2,
+     "abelian": "2,2",
+     "order": "8"
+    },
+    {
+     "n": 3,
+     "abelian": "2,2,2",
+     "order": "128"
+    },
+    {
+     "n": 4,
+     "abelian": "2,2,2",
+     "order": "8192"
+    }
+   ]
+  },
+  {
+   "name": "a3_094aa47880",
+   "tag": "a3",
+   "levels": [
+    {
+     "n": 1,
+     "abelian": "2",
+     "order": "2"
+    },
+    {
+     "n": 2,
+     "abelian": "2,2",
+     "order": "8"
+    },
+    {
+     "n": 3,
+     "abelian": "2,2,2",
+     "order": "128"
+    },
+    {
+     "n": 4,
+     "abelian": "2,2,2",
+     "order": "8192"
+    }
+   ]
+  },
+  {
+   "name": "a3_cc0577ec6c",
+   "tag": "a3",
+   "levels": [
+    {
+     "n": 1,
+     "abelian": "2",
+     "order": "2"
+    },
+    {
+     "n": 2,
+     "abelian": "2,2",
+     "order": "8"
+    },
+    {
+     "n": 3,
+     "abelian": "2,4",
+     "order": "32"
+    },
+    {
+     "n": 4,
+     "abelian": "2,2,4",
+     "order": "512"
+    }
+   ]
+  },
+  {
+   "name": "a3_b6433869c4",
+   "tag": "a3",
+   "levels": [
+    {
+     "n": 1,
+     "abelian": "2",
+     "order": "2"
+    },
+    {
+     "n": 2,
+     "abelian": "2,2",
+     "order": "8"
+    },
+    {
+     "n": 3,
+     "abelian": "2,2,2",
+     "order": "32"
+    },
+    {
+     "n": 4,
+     "abelian": "2,2,2",
+     "order": "256"
+    }
+   ]
+  },
+  {
+   "name": "a3_0e5e855f7b",
+   "tag": "a3",
+   "levels": [
+    {
+     "n": 1,
+     "abelian": "2",
+     "order": "2"
+    },
+    {
+     "n": 2,
+     "abelian": "2,2",
+     "order": "8"
+    },
+    {
+     "n": 3,
+     "abelian": "2,2,2",
+     "order": "64"
+    },
+    {
+     "n": 4,
+     "abelian": "2,2,2",
+     "order": "512"
+    }
+   ]
+  },
+  {
+   "name": "a3_cafed8347d",
+   "tag": "a3",
+   "levels": [
+    {
+     "n": 1,
+     "abelian": "2",
+     "order": "2"
+    },
+    {
+     "n": 2,
+     "abelian": "2,2",
+     "order": "8"
+    },
+    {
+     "n": 3,
+     "abelian": "2,2,2",
+     "order": "64"
+    },
+    {
+     "n": 4,
+     "abelian": "2,2,2",
+     "order": "128"
+    }
+   ]
+  },
+  {
+   "name": "a3_bbcd88b285",
+   "tag": "a3",
+   "levels": [
+    {
+     "n": 1,
+     "abelian": "2",
+     "order": "2"
+    },
+    {
+     "n": 2,
+     "abelian": "2,2",
+     "order": "8"
+    },
+    {
+     "n": 3,
+     "abelian": "2,2,2",
+     "order": "64"
+    },
+    {
+     "n": 4,
+     "abelian": "2,2,2",
+     "order": "512"
+    }
+   ]
+  },
+  {
+   "name": "a3_262437bdc6",
+   "tag": "a3",
+   "levels": [
+    {
+     "n": 1,
+     "abelian": "2",
+     "order": "2"
+    },
+    {
+     "n": 2,
+     "abelian": "2,2",
+     "order": "8"
+    },
+    {
+     "n": 3,
+     "abelian": "2,2,2",
+     "order": "64"
+    },
+    {
+     "n": 4,
+     "abelian": "2,2,2",
+     "order": "512"
+    }
+   ]
+  },
+  {
+   "name": "a3_665aee07b2",
+   "tag": "a3",
+   "levels": [
+    {
+     "n": 1,
+     "abelian": "2",
+     "order": "2"
+    },
+    {
+     "n": 2,
+     "abelian": "2,2",
+     "order": "8"
+    },
+    {
+     "n": 3,
+     "abelian": "2,2,2",
+     "order": "64"
+    },
+    {
+     "n": 4,
+     "abelian": "2,2,2",
+     "order": "512"
+    }
+   ]
+  },
+  {
+   "name": "a2t_3c712d7da0",
+   "tag": "a2t",
+   "levels": [
+    {
+     "n": 1,
+     "abelian": "2",
+     "order": "6"
+    },
+    {
+     "n": 2,
+     "abelian": "2,2",
+     "order": "1296"
+    },
+    {
+     "n": 3,
+     "abelian": "-",
+     "order": "1632586752"
+    }
+   ]
+  },
+  {
+   "name": "a2t_04519ae175",
+   "tag": "a2t",
+   "levels": [
+    {
+     "n": 1,
+     "abelian": "2",
+     "order": "6"
+    },
+    {
+     "n": 2,
+     "abelian": "2",
+     "order": "648"
+    },
+    {
+     "n": 3,
+     "abelian": "-",
+     "order": "816293376"
+    }
+   ]
+  },
+  {
+   "name": "a2t_c4e0162e73",
+   "tag": "a2t",
+   "levels": [
+    {
+     "n": 1,
+     "abelian": "2",
+     "order": "6"
+    },
+    {
+     "n": 2,
+     "abelian": "2",
+     "order": "648"
+    },
+    {
+     "n": 3,
+     "abelian": "-",
+     "order": "816293376"
+    }
+   ]
+  },
+  {
+   "name": "a2t_78170470ab",
+   "tag": "a2t",
+   "levels": [
+    {
+     "n": 1,
+     "abelian": "3",
+     "order": "3"
+    },
+    {
+     "n": 2,
+     "abelian": "3,3",
+     "order": "81"
+    },
+    {
+     "n": 3,
+     "abelian": "3,3",
+     "order": "19683"
+    },
+    {
+     "n": 4,
+     "abelian": "-",
+     "order": "94143178827"
+    }
+   ]
+  },
+  {
+   "name": "a2t_4a55975f84",
+   "tag": "a2t",
+   "levels": [
+    {
+     "n": 1,
+     "abelian": "2",
+     "order": "6"
+    },
+    {
+     "n": 2,
+     "abelian": "2,3",
+     "order": "54"
+    },
+    {
+     "n": 3,
+     "abelian": "2,3",
+     "order": "13122"
+    },
+    {
+     "n": 4,
+     "abelian": "-",
+     "order": "62762119218"
+    }
+   ]
+  },
+  {
+   "name": "a2t_702df05bbe",
+   "tag": "a2t",
+   "levels": [
+    {
+     "n": 1,
+     "abelian": "3",
+     "order": "3"
+    },
+    {
+     "n": 2,
+     "abelian": "3,3",
+     "order": "81"
+    },
+    {
+     "n": 3,
+     "abelian": "3,3",
+     "order": "19683"
+    },
+    {
+     "n": 4,
+     "abelian": "-",
+     "order": "282429536481"
+    }
+   ]
+  },
+  {
+   "name": "a2t_13cc9a649c",
+   "tag": "a2t",
+   "levels": [
+    {
+     "n": 1,
+     "abelian": "2",
+     "order": "6"
+    },
+    {
+     "n": 2,
+     "abelian": "2,3",
+     "order": "54"
+    },
+    {
+     "n": 3,
+     "abelian": "2,3,3",
+     "order": "39366"
+    },
+    {
+     "n": 4,
+     "abelian": "-",
+     "order": "188286357654"
+    }
+   ]
+  },
+  {
+   "name": "a2t_fcc0fc2e96",
+   "tag": "a2t",
+   "levels": [
+    {
+     "n": 1,
+     "abelian": "3",
+     "order": "3"
+    },
+    {
+     "n": 2,
+     "abelian": "3,3",
+     "order": "81"
+    },
+    {
+     "n": 3,
+     "abelian": "3,3",
+     "order": "19683"
+    },
+    {
+     "n": 4,
+     "abelian": "-",
+     "order": "94143178827"
+    }
+   ]
+  },
+  {
+   "name": "a2t_601a16e657",
+   "tag": "a2t",
+   "levels": [
+    {
+     "n": 1,
+     "abelian": "2",
+     "order": "6"
+    },
+    {
+     "n": 2,
+     "abelian": "2,3",
+     "order": "54"
+    },
+    {
+     "n": 3,
+     "abelian": "2,3,3",
+     "order": "39366"
+    },
+    {
+     "n": 4,
+     "abelian": "-",
+     "order": "188286357654"
+    }
+   ]
+  },
+  {
+   "name": "a2t_f06881dafb",
+   "tag": "a2t",
+   "levels": [
+    {
+     "n": 1,
+     "abelian": "2",
+     "order": "6"
+    },
+    {
+     "n": 2,
+     "abelian": "2,3",
+     "order": "162"
+    },
+    {
+     "n": 3,
+     "abelian": "2,3",
+     "order": "39366"
+    },
+    {
+     "n": 4,
+     "abelian": "-",
+     "order": "564859072962"
+    }
+   ]
+  },
+  {
+   "name": "a2t_d9454a4d19",
+   "tag": "a2t",
+   "levels": [
+    {
+     "n": 1,
+     "abelian": "2",
+     "order": "6"
+    },
+    {
+     "n": 2,
+     "abelian": "2,3",
+     "order": "54"
+    },
+    {
+     "n": 3,
+     "abelian": "2,3,3",
+     "order": "486"
+    },
+    {
+     "n": 4,
+     "abelian": "2,3,3",
+     "order": "39366"
+    }
+   ]
+  },
+  {
+   "name": "a2t_099bd0649e",
+   "tag": "a2t",
+   "levels": [
+    {
+     "n": 1,
+     "abelian": "2",
+     "order": "6"
+    },
+    {
+     "n": 2,
+     "abelian": "2,2",
+     "order": "108"
+    },
+    {
+     "n": 3,
+     "abelian": "2,2,3",
+     "order": "78732"
+    },
+    {
+     "n": 4,
+     "abelian": "-",
+     "order": "376572715308"
+    }
+   ]
+  },
+  {
+   "name": "a2t_3d40336329",
+   "tag": "a2t",
+   "levels": [
+    {
+     "n": 1,
+     "abelian": "2",
+     "order": "6"
+    },
+    {
+     "n": 2,
+     "abelian": "2,2",
+     "order": "324"
+    },
+    {
+     "n": 3,
+     "abelian": "-",
+     "order": "2125764"
+    }
+   ]
+  },
+  {
+   "name": "a2t_e18bc378b8",
+   "tag": "a2t",
+   "levels": [
+    {
+     "n": 1,
+     "abelian": "2",
+     "order": "6"
+    },
+    {
+     "n": 2,
+     "abelian": "2,2",
+     "order": "324"
+    },
+    {
+     "n": 3,
+     "abelian": "2,2",
+     "order": "708588"
+    },
+    {
+     "n": 4,
+     "abelian": "-",
+     "order": "7412080755407364"
+    }
+   ]
+  },
+  {
+   "name": "a4b_60262579db",
+   "tag": "a4b",
+   "levels": [
+    {
+     "n": 1,
+     "abelian": "2",
+     "order": "2"
+    },
+    {
+     "n": 2,
+     "abelian": "2,2",
+     "order": "8"
+    },
+    {
+     "n": 3,
+     "abelian": "2,2,2",
+     "order": "128"
+    },
+    {
+     "n": 4,
+     "abelian": "2,2,2,2",
+     "order": "16384"
+    }
+   ]
+  },
+  {
+   "name": "a4b_970c791a4d",
+   "tag": "a4b",
+   "levels": [
+    {
+     "n": 1,
+     "abelian": "2",
+     "order": "2"
+    },
+    {
+     "n": 2,
+     "abelian": "2,2",
+     "order": "8"
+    },
+    {
+     "n": 3,
+     "abelian": "2,4",
+     "order": "64"
+    },
+    {
+     "n": 4,
+     "abelian": "4,4",
+     "order": "4096"
+    }
+   ]
+  },
+  {
+   "name": "a4b_aba05e4dbb",
+   "tag": "a4b",
+   "levels": [
+    {
+     "n": 1,
+     "abelian": "2",
+     "order": "2"
+    },
+    {
+     "n": 2,
+     "abelian": "2,2",
+     "order": "8"
+    },
+    {
+     "n": 3,
+     "abelian": "2,4",
+     "order": "32"
+    },
+    {
+     "n": 4,
+     "abelian": "2,2,4",
+     "order": "512"
+    }
+   ]
+  },
+  {
+   "name": "a4b_9d97aadfcf",
+   "tag": "a4b",
+   "levels": [
+    {
+     "n": 1,
+     "abelian": "2",
+     "order": "2"
+    },
+    {
+     "n": 2,
+     "abelian": "2,2",
+     "order": "8"
+    },
+    {
+     "n": 3,
+     "abelian": "2,2,2",
+     "order": "32"
+    },
+    {
+     "n": 4,
+     "abelian": "2,2,2",
+     "order": "256"
+    }
+   ]
+  }
+ ]
+}

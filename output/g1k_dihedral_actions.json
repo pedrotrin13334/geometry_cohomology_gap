@@ -1,0 +1,657 @@
+{
+ "lemma_G1k_C_transitive_action_classification": [
+  {
+   "m": 5,
+   "subgroups_found": 8,
+   "type_degree_counts": {
+    "full:1": 1,
+    "reflection:5": 5,
+    "rotation:2": 1,
+    "trivial:10": 1
+   },
+   "classification_all_natural_or_regular": true,
+   "details": [
+    {
+     "size": 10,
+     "degree": 1,
+     "type": "full",
+     "isomorphic_to": "trivial"
+    },
+    {
+     "size": 2,
+     "degree": 5,
+     "type": "reflection",
+     "isomorphic_to": "natural_D5"
+    },
+    {
+     "size": 2,
+     "degree": 5,
+     "type": "reflection",
+     "isomorphic_to": "natural_D5"
+    },
+    {
+     "size": 2,
+     "degree": 5,
+     "type": "reflection",
+     "isomorphic_to": "natural_D5"
+    },
+    {
+     "size": 2,
+     "degree": 5,
+     "type": "reflection",
+     "isomorphic_to": "natural_D5"
+    },
+    {
+     "size": 2,
+     "degree": 5,
+     "type": "reflection",
+     "isomorphic_to": "natural_D5"
+    },
+    {
+     "size": 5,
+     "degree": 2,
+     "type": "rotation",
+     "isomorphic_to": "regular_D1"
+    },
+    {
+     "size": 1,
+     "degree": 10,
+     "type": "trivial",
+     "isomorphic_to": "regular_D5"
+    }
+   ]
+  },
+  {
+   "m": 7,
+   "subgroups_found": 10,
+   "type_degree_counts": {
+    "full:1": 1,
+    "reflection:7": 7,
+    "rotation:2": 1,
+    "trivial:14": 1
+   },
+   "classification_all_natural_or_regular": true,
+   "details": [
+    {
+     "size": 14,
+     "degree": 1,
+     "type": "full",
+     "isomorphic_to": "trivial"
+    },
+    {
+     "size": 2,
+     "degree": 7,
+     "type": "reflection",
+     "isomorphic_to": "natural_D7"
+    },
+    {
+     "size": 2,
+     "degree": 7,
+     "type": "reflection",
+     "isomorphic_to": "natural_D7"
+    },
+    {
+     "size": 2,
+     "degree": 7,
+     "type": "reflection",
+     "isomorphic_to": "natural_D7"
+    },
+    {
+     "size": 2,
+     "degree": 7,
+     "type": "reflection",
+     "isomorphic_to": "natural_D7"
+    },
+    {
+     "size": 2,
+     "degree": 7,
+     "type": "reflection",
+     "isomorphic_to": "natural_D7"
+    },
+    {
+     "size": 2,
+     "degree": 7,
+     "type": "reflection",
+     "isomorphic_to": "natural_D7"
+    },
+    {
+     "size": 2,
+     "degree": 7,
+     "type": "reflection",
+     "isomorphic_to": "natural_D7"
+    },
+    {
+     "size": 7,
+     "degree": 2,
+     "type": "rotation",
+     "isomorphic_to": "regular_D1"
+    },
+    {
+     "size": 1,
+     "degree": 14,
+     "type": "trivial",
+     "isomorphic_to": "regular_D7"
+    }
+   ]
+  },
+  {
+   "m": 9,
+   "subgroups_found": 16,
+   "type_degree_counts": {
+    "dihedral:3": 3,
+    "full:1": 1,
+    "reflection:9": 9,
+    "rotation:2": 1,
+    "rotation:6": 1,
+    "trivial:18": 1
+   },
+   "classification_all_natural_or_regular": true,
+   "details": [
+    {
+     "size": 6,
+     "degree": 3,
+     "type": "dihedral",
+     "isomorphic_to": "natural_D3"
+    },
+    {
+     "size": 6,
+     "degree": 3,
+     "type": "dihedral",
+     "isomorphic_to": "natural_D3"
+    },
+    {
+     "size": 6,
+     "degree": 3,
+     "type": "dihedral",
+     "isomorphic_to": "natural_D3"
+    },
+    {
+     "size": 18,
+     "degree": 1,
+     "type": "full",
+     "isomorphic_to": "trivial"
+    },
+    {
+     "size": 2,
+     "degree": 9,
+     "type": "reflection",
+     "isomorphic_to": "natural_D9"
+    },
+    {
+     "size": 2,
+     "degree": 9,
+     "type": "reflection",
+     "isomorphic_to": "natural_D9"
+    },
+    {
+     "size": 2,
+     "degree": 9,
+     "type": "reflection",
+     "isomorphic_to": "natural_D9"
+    },
+    {
+     "size": 2,
+     "degree": 9,
+     "type": "reflection",
+     "isomorphic_to": "natural_D9"
+    },
+    {
+     "size": 2,
+     "degree": 9,
+     "type": "reflection",
+     "isomorphic_to": "natural_D9"
+    },
+    {
+     "size": 2,
+     "degree": 9,
+     "type": "reflection",
+     "isomorphic_to": "natural_D9"
+    },
+    {
+     "size": 2,
+     "degree": 9,
+     "type": "reflection",
+     "isomorphic_to": "natural_D9"
+    },
+    {
+     "size": 2,
+     "degree": 9,
+     "type": "reflection",
+     "isomorphic_to": "natural_D9"
+    },
+    {
+     "size": 2,
+     "degree": 9,
+     "type": "reflection",
+     "isomorphic_to": "natural_D9"
+    },
+    {
+     "size": 9,
+     "degree": 2,
+     "type": "rotation",
+     "isomorphic_to": "regular_D1"
+    },
+    {
+     "size": 3,
+     "degree": 6,
+     "type": "rotation",
+     "isomorphic_to": "regular_D3"
+    },
+    {
+     "size": 1,
+     "degree": 18,
+     "type": "trivial",
+     "isomorphic_to": "regular_D9"
+    }
+   ]
+  },
+  {
+   "m": 15,
+   "subgroups_found": 28,
+   "type_degree_counts": {
+    "dihedral:3": 3,
+    "dihedral:5": 5,
+    "full:1": 1,
+    "reflection:15": 15,
+    "rotation:2": 1,
+    "rotation:6": 1,
+    "rotation:10": 1,
+    "trivial:30": 1
+   },
+   "classification_all_natural_or_regular": true,
+   "details": [
+    {
+     "size": 10,
+     "degree": 3,
+     "type": "dihedral",
+     "isomorphic_to": "natural_D3"
+    },
+    {
+     "size": 10,
+     "degree": 3,
+     "type": "dihedral",
+     "isomorphic_to": "natural_D3"
+    },
+    {
+     "size": 10,
+     "degree": 3,
+     "type": "dihedral",
+     "isomorphic_to": "natural_D3"
+    },
+    {
+     "size": 6,
+     "degree": 5,
+     "type": "dihedral",
+     "isomorphic_to": "natural_D5"
+    },
+    {
+     "size": 6,
+     "degree": 5,
+     "type": "dihedral",
+     "isomorphic_to": "natural_D5"
+    },
+    {
+     "size": 6,
+     "degree": 5,
+     "type": "dihedral",
+     "isomorphic_to": "natural_D5"
+    },
+    {
+     "size": 6,
+     "degree": 5,
+     "type": "dihedral",
+     "isomorphic_to": "natural_D5"
+    },
+    {
+     "size": 6,
+     "degree": 5,
+     "type": "dihedral",
+     "isomorphic_to": "natural_D5"
+    },
+    {
+     "size": 30,
+     "degree": 1,
+     "type": "full",
+     "isomorphic_to": "trivial"
+    },
+    {
+     "size": 2,
+     "degree": 15,
+     "type": "reflection",
+     "isomorphic_to": "natural_D15"
+    },
+    {
+     "size": 2,
+     "degree": 15,
+     "type": "reflection",
+     "isomorphic_to": "natural_D15"
+    },
+    {
+     "size": 2,
+     "degree": 15,
+     "type": "reflection",
+     "isomorphic_to": "natural_D15"
+    },
+    {
+     "size": 2,
+     "degree": 15,
+     "type": "reflection",
+     "isomorphic_to": "natural_D15"
+    },
+    {
+     "size": 2,
+     "degree": 15,
+     "type": "reflection",
+     "isomorphic_to": "natural_D15"
+    },
+    {
+     "size": 2,
+     "degree": 15,
+     "type": "reflection",
+     "isomorphic_to": "natural_D15"
+    },
+    {
+     "size": 2,
+     "degree": 15,
+     "type": "reflection",
+     "isomorphic_to": "natural_D15"
+    },
+    {
+     "size": 2,
+     "degree": 15,
+     "type": "reflection",
+     "isomorphic_to": "natural_D15"
+    },
+    {
+     "size": 2,
+     "degree": 15,
+     "type": "reflection",
+     "isomorphic_to": "natural_D15"
+    },
+    {
+     "size": 2,
+     "degree": 15,
+     "type": "reflection",
+     "isomorphic_to": "natural_D15"
+    },
+    {
+     "size": 2,
+     "degree": 15,
+     "type": "reflection",
+     "isomorphic_to": "natural_D15"
+    },
+    {
+     "size": 2,
+     "degree": 15,
+     "type": "reflection",
+     "isomorphic_to": "natural_D15"
+    },
+    {
+     "size": 2,
+     "degree": 15,
+     "type": "reflection",
+     "isomorphic_to": "natural_D15"
+    },
+    {
+     "size": 2,
+     "degree": 15,
+     "type": "reflection",
+     "isomorphic_to": "natural_D15"
+    },
+    {
+     "size": 2,
+     "degree": 15,
+     "type": "reflection",
+     "isomorphic_to": "natural_D15"
+    },
+    {
+     "size": 15,
+     "degree": 2,
+     "type": "rotation",
+     "isomorphic_to": "regular_D1"
+    },
+    {
+     "size": 5,
+     "degree": 6,
+     "type": "rotation",
+     "isomorphic_to": "regular_D3"
+    },
+    {
+     "size": 3,
+     "degree": 10,
+     "type": "rotation",
+     "isomorphic_to": "regular_D5"
+    },
+    {
+     "size": 1,
+     "degree": 30,
+     "type": "trivial",
+     "isomorphic_to": "regular_D15"
+    }
+   ]
+  }
+ ],
+ "regular_action_exact_rows_m15_m17": [
+  {
+   "m": 15,
+   "T": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16,
+    18,
+    20,
+    22,
+    24,
+    26,
+    28
+   ],
+   "t0": 15,
+   "t1": 0,
+   "O": 15,
+   "B8": 200,
+   "ratio_8_7": 1.3333333333333333,
+   "beta": 0.6622896708185045,
+   "K_columns": 2,
+   "E_cl": 63,
+   "class_counts_by_root_P_class": [
+    15,
+    6,
+    7,
+    7,
+    6,
+    7,
+    6,
+    2,
+    7
+   ],
+   "quotient_keys": 63,
+   "levels": [
+    1,
+    4,
+    10,
+    22,
+    42,
+    70,
+    106,
+    150,
+    200
+   ],
+   "name": "m15_Rsub",
+   "E_cl_ge_17": true
+  },
+  {
+   "m": 15,
+   "T": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "t0": 8,
+   "t1": 7,
+   "O": 225,
+   "B8": 202,
+   "ratio_8_7": 1.3466666666666667,
+   "beta": 0.6635334621751506,
+   "K_columns": 3,
+   "E_cl": 65,
+   "class_counts_by_root_P_class": [
+    15,
+    6,
+    7,
+    7,
+    6,
+    7,
+    6,
+    4,
+    7
+   ],
+   "quotient_keys": 65,
+   "levels": [
+    1,
+    4,
+    10,
+    22,
+    42,
+    70,
+    106,
+    150,
+    202
+   ],
+   "name": "m15_mixed",
+   "E_cl_ge_17": true
+  },
+  {
+   "m": 17,
+   "T": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16,
+    18,
+    20,
+    22,
+    24,
+    26,
+    28,
+    30,
+    32
+   ],
+   "t0": 17,
+   "t1": 0,
+   "O": 17,
+   "B8": 202,
+   "ratio_8_7": 1.3466666666666667,
+   "beta": 0.6635334621751506,
+   "K_columns": 2,
+   "E_cl": 65,
+   "class_counts_by_root_P_class": [
+    7,
+    2,
+    15,
+    6,
+    7,
+    6,
+    6,
+    7,
+    2,
+    7
+   ],
+   "quotient_keys": 65,
+   "levels": [
+    1,
+    4,
+    10,
+    22,
+    42,
+    70,
+    106,
+    150,
+    202
+   ],
+   "name": "m17_Rsub",
+   "E_cl_ge_17": true
+  },
+  {
+   "m": 17,
+   "T": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "t0": 9,
+   "t1": 8,
+   "O": 289,
+   "B8": 202,
+   "ratio_8_7": 1.3466666666666667,
+   "beta": 0.6635334621751506,
+   "K_columns": 3,
+   "E_cl": 65,
+   "class_counts_by_root_P_class": [
+    7,
+    2,
+    15,
+    6,
+    7,
+    6,
+    6,
+    7,
+    2,
+    7
+   ],
+   "quotient_keys": 65,
+   "levels": [
+    1,
+    4,
+    10,
+    22,
+    42,
+    70,
+    106,
+    150,
+    202
+   ],
+   "name": "m17_mixed",
+   "E_cl_ge_17": true
+  }
+ ],
+ "regular_rows_all_E_cl_ge_17": true,
+ "note": "Every odd-dihedral transitive action is natural or regular of D_d for some divisor d. Natural standard templates are proved closed (G1h/G1i); regular standard templates have exact E_cl>=17 in all computed rows m=5..17, general structural proof remains GOAL. Alternative generating pairs beyond tested D5 need further work.",
+ "seconds": 6.156038522720337
+}

@@ -1,0 +1,123 @@
+{
+ "source": "routeD4_section_pro2",
+ "groups": [
+  {
+   "name": "a2t_0a03c6c6c6",
+   "levels": {
+    "2": {
+     "G_order": 24,
+     "H_order": 4,
+     "section_quotients": {
+      "0": {
+       "order": 2,
+       "is_power_of_2": true
+      },
+      "1": {
+       "order": 2,
+       "is_power_of_2": true
+      },
+      "2": {
+       "order": 2,
+       "is_power_of_2": true
+      }
+     }
+    },
+    "3": {
+     "G_order": 96,
+     "H_order": 16,
+     "section_quotients": {
+      "0": {
+       "order": 4,
+       "is_power_of_2": true
+      },
+      "1": {
+       "order": 4,
+       "is_power_of_2": true
+      },
+      "2": {
+       "order": 4,
+       "is_power_of_2": true
+      }
+     }
+    },
+    "4": {
+     "G_order": 384,
+     "H_order": 64,
+     "section_quotients": {
+      "0": {
+       "order": 8,
+       "is_power_of_2": true
+      },
+      "1": {
+       "order": 8,
+       "is_power_of_2": true
+      },
+      "2": {
+       "order": 8,
+       "is_power_of_2": true
+      }
+     }
+    }
+   }
+  },
+  {
+   "name": "a2t_a15d2e5ada",
+   "levels": {
+    "2": {
+     "G_order": 48,
+     "H_order": 8,
+     "section_quotients": {
+      "0": {
+       "order": 2,
+       "is_power_of_2": true
+      },
+      "1": {
+       "order": 2,
+       "is_power_of_2": true
+      },
+      "2": {
+       "order": 2,
+       "is_power_of_2": true
+      }
+     }
+    },
+    "3": {
+     "G_order": 192,
+     "H_order": 32,
+     "section_quotients": {
+      "0": {
+       "order": 8,
+       "is_power_of_2": true
+      },
+      "1": {
+       "order": 8,
+       "is_power_of_2": true
+      },
+      "2": {
+       "order": 8,
+       "is_power_of_2": true
+      }
+     }
+    },
+    "4": {
+     "G_order": 1536,
+     "H_order": 256,
+     "section_quotients": {
+      "0": {
+       "order": 32,
+       "is_power_of_2": true
+      },
+      "1": {
+       "order": 32,
+       "is_power_of_2": true
+      },
+      "2": {
+       "order": 32,
+       "is_power_of_2": true
+      }
+     }
+    }
+   }
+  }
+ ]
+}

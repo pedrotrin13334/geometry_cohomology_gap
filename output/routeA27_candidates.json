@@ -1,0 +1,422 @@
+{
+ "generated_by": "scripts/routeA27_candidates.py",
+ "automata": {
+  "a3_b6433869c4": {
+   "A": "(B,A)",
+   "B": "(C,B)sigma",
+   "C": "(A,A)sigma"
+  },
+  "a3_cc0577ec6c": {
+   "A": "(C,B)",
+   "B": "(B,A)sigma",
+   "C": "(B,A)"
+  }
+ },
+ "candidates": {
+  "a3_b6433869c4": {
+   "orders_by_level_1_8": {
+    "1": {
+     "A": 1,
+     "B": 2,
+     "C": 2,
+     "AB": 2,
+     "AC": 2,
+     "BC": 1,
+     "AB_cycles": 1,
+     "AC_cycles": 1
+    },
+    "2": {
+     "A": 2,
+     "B": 2,
+     "C": 2,
+     "AB": 4,
+     "AC": 4,
+     "BC": 2,
+     "AB_cycles": 1,
+     "AC_cycles": 1
+    },
+    "3": {
+     "A": 2,
+     "B": 4,
+     "C": 2,
+     "AB": 8,
+     "AC": 8,
+     "BC": 4,
+     "AB_cycles": 1,
+     "AC_cycles": 1
+    },
+    "4": {
+     "A": 4,
+     "B": 8,
+     "C": 2,
+     "AB": 16,
+     "AC": 16,
+     "BC": 8,
+     "AB_cycles": 1,
+     "AC_cycles": 1
+    },
+    "5": {
+     "A": 8,
+     "B": 16,
+     "C": 4,
+     "AB": 32,
+     "AC": 32,
+     "BC": 16,
+     "AB_cycles": 1,
+     "AC_cycles": 1
+    },
+    "6": {
+     "A": 16,
+     "B": 32,
+     "C": 8,
+     "AB": 64,
+     "AC": 64,
+     "BC": 32,
+     "AB_cycles": 1,
+     "AC_cycles": 1
+    },
+    "7": {
+     "A": 32,
+     "B": 64,
+     "C": 16,
+     "AB": 128,
+     "AC": 128,
+     "BC": 64,
+     "AB_cycles": 1,
+     "AC_cycles": 1
+    },
+    "8": {
+     "A": 64,
+     "B": 128,
+     "C": 32,
+     "AB": 256,
+     "AC": 256,
+     "BC": 128,
+     "AB_cycles": 1,
+     "AC_cycles": 1
+    }
+   },
+   "orbit_sizes_level_3_5": {
+    "3": 8,
+    "4": 16,
+    "5": 32
+   },
+   "commutator_orders_levels_3_8": {
+    "uAB=[A,B]": [
+     4,
+     8,
+     16,
+     32,
+     64,
+     128
+    ],
+    "uAC=[A,C]": [
+     4,
+     8,
+     16,
+     32,
+     64,
+     128
+    ],
+    "uBC=[B,C]": [
+     1,
+     2,
+     4,
+     8,
+     16,
+     32
+    ],
+    "wpp=[[A,B],[A,C]]": [
+     1,
+     1,
+     2,
+     4,
+     8,
+     16
+    ]
+   },
+   "wpp_sections": [
+    "caCBacACbA",
+    "bbABaaBA"
+   ],
+   "branching_section_data_levels_4_6": {
+    "4": {
+     "derived_log2_G_Gp_Gpp_Gppp": [
+      8,
+      5,
+      1,
+      0
+     ],
+     "Gpp_section_image_log2": 1,
+     "Gpp_section_image_contains_Gpp_prev_x_Gpp_prev": true,
+     "St1_log2": 7,
+     "St1_section_image_contains_Gpp_prev_x_Gpp_prev": true,
+     "Gpp_prev_x_Gpp_prev_log2": 0
+    },
+    "5": {
+     "derived_log2_G_Gp_Gpp_Gppp": [
+      14,
+      11,
+      5,
+      0
+     ],
+     "Gpp_section_image_log2": 5,
+     "Gpp_section_image_contains_Gpp_prev_x_Gpp_prev": true,
+     "St1_log2": 13,
+     "St1_section_image_contains_Gpp_prev_x_Gpp_prev": true,
+     "Gpp_prev_x_Gpp_prev_log2": 2
+    },
+    "6": {
+     "derived_log2_G_Gp_Gpp_Gppp": [
+      25,
+      22,
+      15,
+      4
+     ],
+     "Gpp_section_image_log2": 15,
+     "Gpp_section_image_contains_Gpp_prev_x_Gpp_prev": true,
+     "St1_log2": 24,
+     "St1_section_image_contains_Gpp_prev_x_Gpp_prev": true,
+     "Gpp_prev_x_Gpp_prev_log2": 10
+    }
+   },
+   "classification": "OPEN (solvable / virtually free / non-VF unknown)",
+   "A26_recorded": {
+    "derived_log2_n7": [
+     47,
+     44,
+     35,
+     20,
+     0
+    ],
+    "ell_n1_7": [
+     1,
+     2,
+     2,
+     3,
+     3,
+     4,
+     4
+    ],
+    "levels_1_7_orders_log2": [
+     1,
+     3,
+     5,
+     8,
+     14,
+     25,
+     47
+    ],
+    "abelianization": "C2^3"
+   }
+  },
+  "a3_cc0577ec6c": {
+   "orders_by_level_1_8": {
+    "1": {
+     "A": 1,
+     "B": 2,
+     "C": 1,
+     "AB": 2,
+     "AC": 1,
+     "BC": 2,
+     "AB_cycles": 1,
+     "AC_cycles": 2
+    },
+    "2": {
+     "A": 2,
+     "B": 4,
+     "C": 2,
+     "AB": 2,
+     "AC": 2,
+     "BC": 2,
+     "AB_cycles": 2,
+     "AC_cycles": 2
+    },
+    "3": {
+     "A": 4,
+     "B": 4,
+     "C": 4,
+     "AB": 2,
+     "AC": 2,
+     "BC": 4,
+     "AB_cycles": 4,
+     "AC_cycles": 4
+    },
+    "4": {
+     "A": 4,
+     "B": 4,
+     "C": 4,
+     "AB": 4,
+     "AC": 4,
+     "BC": 4,
+     "AB_cycles": 6,
+     "AC_cycles": 6
+    },
+    "5": {
+     "A": 4,
+     "B": 8,
+     "C": 4,
+     "AB": 4,
+     "AC": 4,
+     "BC": 8,
+     "AB_cycles": 10,
+     "AC_cycles": 10
+    },
+    "6": {
+     "A": 8,
+     "B": 8,
+     "C": 8,
+     "AB": 8,
+     "AC": 8,
+     "BC": 8,
+     "AB_cycles": 14,
+     "AC_cycles": 14
+    },
+    "7": {
+     "A": 8,
+     "B": 16,
+     "C": 8,
+     "AB": 8,
+     "AC": 8,
+     "BC": 16,
+     "AB_cycles": 22,
+     "AC_cycles": 22
+    },
+    "8": {
+     "A": 16,
+     "B": 16,
+     "C": 16,
+     "AB": 16,
+     "AC": 16,
+     "BC": 16,
+     "AB_cycles": 34,
+     "AC_cycles": 34
+    }
+   },
+   "orbit_sizes_level_3_5": {
+    "3": 8,
+    "4": 16,
+    "5": 32
+   },
+   "commutator_orders_levels_3_8": {
+    "uAB=[A,B]": [
+     2,
+     2,
+     2,
+     4,
+     4,
+     8
+    ],
+    "uAC=[A,C]": [
+     2,
+     2,
+     4,
+     4,
+     8,
+     8
+    ],
+    "uBC=[B,C]": [
+     2,
+     4,
+     4,
+     8,
+     8,
+     16
+    ],
+    "wpp=[[A,B],[A,C]]": [
+     1,
+     1,
+     2,
+     2,
+     4,
+     4
+    ]
+   },
+   "wpp_sections": [
+    "bCbcBBcbCB",
+    "acABabCAbaBA"
+   ],
+   "branching_section_data_levels_4_6": {
+    "4": {
+     "derived_log2_G_Gp_Gpp_Gppp": [
+      9,
+      5,
+      1,
+      0
+     ],
+     "Gpp_section_image_log2": 1,
+     "Gpp_section_image_contains_Gpp_prev_x_Gpp_prev": true,
+     "St1_log2": 8,
+     "St1_section_image_contains_Gpp_prev_x_Gpp_prev": true,
+     "Gpp_prev_x_Gpp_prev_log2": 0
+    },
+    "5": {
+     "derived_log2_G_Gp_Gpp_Gppp": [
+      15,
+      11,
+      4,
+      0
+     ],
+     "Gpp_section_image_log2": 4,
+     "Gpp_section_image_contains_Gpp_prev_x_Gpp_prev": true,
+     "St1_log2": 14,
+     "St1_section_image_contains_Gpp_prev_x_Gpp_prev": true,
+     "Gpp_prev_x_Gpp_prev_log2": 2
+    },
+    "6": {
+     "derived_log2_G_Gp_Gpp_Gppp": [
+      26,
+      22,
+      14,
+      3
+     ],
+     "Gpp_section_image_log2": 14,
+     "Gpp_section_image_contains_Gpp_prev_x_Gpp_prev": true,
+     "St1_log2": 25,
+     "St1_section_image_contains_Gpp_prev_x_Gpp_prev": true,
+     "Gpp_prev_x_Gpp_prev_log2": 8
+    }
+   },
+   "classification": "OPEN (solvable / virtually free / non-VF unknown)",
+   "A26_recorded": {
+    "derived_log2_n7": [
+     48,
+     44,
+     34,
+     17,
+     0
+    ],
+    "ell_n1_7": [
+     1,
+     2,
+     2,
+     3,
+     3,
+     4,
+     4
+    ],
+    "levels_1_7_orders_log2": [
+     1,
+     3,
+     5,
+     9,
+     15,
+     26,
+     48
+    ],
+    "abelianization": "C2 x C2 x C4"
+   }
+  }
+ },
+ "Dprime_NF_conditional": {
+  "ell_pattern_through_n7": "ell_n = 1 + floor(n/2)",
+  "observed_delta_k_for_k_le_3": {
+   "1": 2,
+   "2": 4,
+   "3": 6
+  },
+  "if_pattern_persists": "delta(k)=min{n: ell_n>k}=2k exactly, hence delta(k)=O(k), so both groups are D'-NF-compatible with a linear bound. They are not D'-NF failure candidates. Classification (solvability, virtual freeness) remains open; D'-NF-general exclusion applies only if one is non-solvable and not virtually free, which is unproved.",
+  "status": "CONDITIONAL on all-n ell pattern; finite evidence n<=7"
+ },
+ "level8_new_finite_data": "Orders of generators/AB/AC/BC through level8 are exact permutation computations; see candidates.*.orders_by_level_1_8. Derived length/solvability at level8 not computed."
+}

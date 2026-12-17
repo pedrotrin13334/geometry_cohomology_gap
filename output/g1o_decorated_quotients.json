@@ -1,0 +1,481 @@
+{
+ "random_scan_300_D5": {
+  "n": 300,
+  "ok17": 294,
+  "capped": 0,
+  "low_count": 6,
+  "lows": [
+   {
+    "ok17": false,
+    "capped": false,
+    "LB": 12,
+    "B8": 766,
+    "ratio_8_7": 2.005235602094241,
+    "beta": 0.8301477712175739,
+    "passes_numerical": true,
+    "SH": [
+     0,
+     0,
+     1,
+     1,
+     1
+    ],
+    "ST": [
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "level2_classes": 42,
+    "level2_G2_order": 6250,
+    "level2_ge_17": true
+   },
+   {
+    "ok17": false,
+    "capped": false,
+    "LB": 16,
+    "B8": 261,
+    "ratio_8_7": 1.266990291262136,
+    "beta": 0.6955650509153367,
+    "passes_numerical": false,
+    "SH": [
+     0,
+     2,
+     2,
+     0,
+     2
+    ],
+    "ST": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "level2_classes": 18,
+    "level2_G2_order": 320,
+    "level2_ge_17": true
+   },
+   {
+    "ok17": false,
+    "capped": false,
+    "LB": 15,
+    "B8": 3142,
+    "ratio_8_7": 1.8904933814681106,
+    "beta": 1.0065768523519458,
+    "passes_numerical": true,
+    "SH": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ST": [
+     0,
+     1,
+     1,
+     0,
+     1
+    ],
+    "level2_classes": 142,
+    "level2_G2_order": 31250,
+    "level2_ge_17": true
+   },
+   {
+    "ok17": false,
+    "capped": false,
+    "LB": 8,
+    "B8": 146,
+    "ratio_8_7": 1.1869918699186992,
+    "beta": 0.622950827713542,
+    "passes_numerical": false,
+    "SH": [
+     2,
+     2,
+     2,
+     2,
+     0
+    ],
+    "ST": [
+     2,
+     0,
+     2,
+     2,
+     0
+    ],
+    "level2_classes": 9,
+    "level2_G2_order": 160,
+    "level2_ge_17": false
+   },
+   {
+    "ok17": false,
+    "capped": false,
+    "LB": 16,
+    "B8": 613,
+    "ratio_8_7": 1.7768115942028986,
+    "beta": 0.8022956169920265,
+    "passes_numerical": true,
+    "SH": [
+     1,
+     2,
+     2,
+     0,
+     1
+    ],
+    "ST": [
+     0,
+     0,
+     2,
+     2,
+     0
+    ],
+    "level2_classes": 63,
+    "level2_G2_order": 31250,
+    "level2_ge_17": true
+   },
+   {
+    "ok17": false,
+    "capped": false,
+    "LB": 8,
+    "B8": 20,
+    "ratio_8_7": 1.0,
+    "beta": 0.37446653419424886,
+    "passes_numerical": false,
+    "SH": [
+     0,
+     0,
+     0,
+     2,
+     0
+    ],
+    "ST": [
+     2,
+     2,
+     0,
+     0,
+     2
+    ],
+    "level2_classes": 8,
+    "level2_G2_order": 20,
+    "level2_ge_17": false
+   }
+  ],
+  "all_low_level2_ge_17": false,
+  "all_numerical_low_level2_ge_17": true,
+  "low_passing_numerical": [
+   {
+    "ok17": false,
+    "capped": false,
+    "LB": 12,
+    "B8": 766,
+    "ratio_8_7": 2.005235602094241,
+    "beta": 0.8301477712175739,
+    "passes_numerical": true,
+    "SH": [
+     0,
+     0,
+     1,
+     1,
+     1
+    ],
+    "ST": [
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "level2_classes": 42,
+    "level2_G2_order": 6250,
+    "level2_ge_17": true
+   },
+   {
+    "ok17": false,
+    "capped": false,
+    "LB": 15,
+    "B8": 3142,
+    "ratio_8_7": 1.8904933814681106,
+    "beta": 1.0065768523519458,
+    "passes_numerical": true,
+    "SH": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ST": [
+     0,
+     1,
+     1,
+     0,
+     1
+    ],
+    "level2_classes": 142,
+    "level2_G2_order": 31250,
+    "level2_ge_17": true
+   },
+   {
+    "ok17": false,
+    "capped": false,
+    "LB": 16,
+    "B8": 613,
+    "ratio_8_7": 1.7768115942028986,
+    "beta": 0.8022956169920265,
+    "passes_numerical": true,
+    "SH": [
+     1,
+     2,
+     2,
+     0,
+     1
+    ],
+    "ST": [
+     0,
+     0,
+     2,
+     2,
+     0
+    ],
+    "level2_classes": 63,
+    "level2_G2_order": 31250,
+    "level2_ge_17": true
+   }
+  ]
+ },
+ "candidate_and_mutations": {
+  "candidate": {
+   "SH": [
+    2,
+    1,
+    2,
+    1,
+    1
+   ],
+   "ST": [
+    2,
+    1,
+    1,
+    1,
+    1
+   ],
+   "ok17": false,
+   "capped": false,
+   "LB": 16,
+   "B8": 3361,
+   "ratio_8_7": 2.416247304097771,
+   "beta": 1.0149992284656382,
+   "passes_numerical": true,
+   "level2_classes": 61,
+   "level2_ge_17": true
+  },
+  "mutations": [
+   {
+    "SH": [
+     2,
+     1,
+     2,
+     1,
+     1
+    ],
+    "ST": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "ok17": false,
+    "capped": false,
+    "LB": 16,
+    "B8": 3361,
+    "ratio_8_7": 2.416247304097771,
+    "beta": 1.0149992284656382,
+    "passes_numerical": true,
+    "level2_classes": 61,
+    "level2_ge_17": true
+   },
+   {
+    "SH": [
+     2,
+     1,
+     2,
+     1,
+     1
+    ],
+    "ST": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "ok17": false,
+    "capped": false,
+    "LB": 16,
+    "B8": 3361,
+    "ratio_8_7": 2.416247304097771,
+    "beta": 1.0149992284656382,
+    "passes_numerical": true,
+    "level2_classes": 61,
+    "level2_ge_17": true
+   },
+   {
+    "SH": [
+     2,
+     1,
+     2,
+     1,
+     1
+    ],
+    "ST": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "ok17": false,
+    "capped": false,
+    "LB": 16,
+    "B8": 3361,
+    "ratio_8_7": 2.416247304097771,
+    "beta": 1.0149992284656382,
+    "passes_numerical": true,
+    "level2_classes": 61,
+    "level2_ge_17": true
+   },
+   {
+    "SH": [
+     2,
+     1,
+     2,
+     2,
+     1
+    ],
+    "ST": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "ok17": true
+   },
+   {
+    "SH": [
+     2,
+     1,
+     2,
+     1,
+     2
+    ],
+    "ST": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "ok17": true
+   },
+   {
+    "SH": [
+     2,
+     1,
+     2,
+     1,
+     1
+    ],
+    "ST": [
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "ok17": false,
+    "capped": false,
+    "LB": 16,
+    "B8": 3361,
+    "ratio_8_7": 2.416247304097771,
+    "beta": 1.0149992284656382,
+    "passes_numerical": true,
+    "level2_classes": 61,
+    "level2_ge_17": true
+   },
+   {
+    "SH": [
+     2,
+     1,
+     2,
+     1,
+     1
+    ],
+    "ST": [
+     2,
+     2,
+     1,
+     1,
+     1
+    ],
+    "ok17": true
+   },
+   {
+    "SH": [
+     2,
+     1,
+     2,
+     1,
+     1
+    ],
+    "ST": [
+     2,
+     1,
+     2,
+     1,
+     1
+    ],
+    "ok17": true
+   },
+   {
+    "SH": [
+     2,
+     1,
+     2,
+     1,
+     1
+    ],
+    "ST": [
+     2,
+     1,
+     1,
+     0,
+     1
+    ],
+    "ok17": true
+   },
+   {
+    "SH": [
+     2,
+     1,
+     2,
+     1,
+     1
+    ],
+    "ST": [
+     2,
+     1,
+     1,
+     1,
+     2
+    ],
+    "ok17": true
+   }
+  ]
+ },
+ "conclusion": "No general decorated D5 counterexample found. Every low pair-LB case that passes the numerical window has level-2 quotient classes >=17 (42,63,142 for random examples; 61 candidate); low cases with level2<17 fail beta/ratio. General uniform O4 proof remains GOAL.",
+ "seconds": 3.357025146484375
+}

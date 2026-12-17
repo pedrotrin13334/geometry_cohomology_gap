@@ -1,0 +1,791 @@
+{
+ "generated_by": "scripts/routeA11_tame_proofs.py",
+ "a2t_a15_slp_evidence": {
+  "slp_root_rows": [
+   {
+    "k": 0,
+    "root": [
+     0,
+     2,
+     1
+    ],
+    "root_is_transposition": true,
+    "sec1_root": [
+     [
+      0,
+      2,
+      1
+     ],
+     [
+      0,
+      2,
+      1
+     ],
+     [
+      2,
+      0,
+      1
+     ]
+    ],
+    "slp_nodes": 2
+   },
+   {
+    "k": 1,
+    "root": [
+     2,
+     1,
+     0
+    ],
+    "root_is_transposition": true,
+    "sec1_root": [
+     [
+      2,
+      1,
+      0
+     ],
+     [
+      0,
+      1,
+      2
+     ],
+     [
+      1,
+      2,
+      0
+     ]
+    ],
+    "slp_nodes": 5
+   },
+   {
+    "k": 2,
+    "root": [
+     0,
+     2,
+     1
+    ],
+    "root_is_transposition": true,
+    "sec1_root": [
+     [
+      0,
+      1,
+      2
+     ],
+     [
+      1,
+      2,
+      0
+     ],
+     [
+      0,
+      2,
+      1
+     ]
+    ],
+    "slp_nodes": 10
+   },
+   {
+    "k": 3,
+    "root": [
+     2,
+     1,
+     0
+    ],
+    "root_is_transposition": true,
+    "sec1_root": [
+     [
+      2,
+      1,
+      0
+     ],
+     [
+      0,
+      1,
+      2
+     ],
+     [
+      1,
+      2,
+      0
+     ]
+    ],
+    "slp_nodes": 18
+   },
+   {
+    "k": 4,
+    "root": [
+     0,
+     2,
+     1
+    ],
+    "root_is_transposition": true,
+    "sec1_root": [
+     [
+      0,
+      1,
+      2
+     ],
+     [
+      1,
+      2,
+      0
+     ],
+     [
+      0,
+      2,
+      1
+     ]
+    ],
+    "slp_nodes": 31
+   },
+   {
+    "k": 5,
+    "root": [
+     2,
+     1,
+     0
+    ],
+    "root_is_transposition": true,
+    "sec1_root": [
+     [
+      2,
+      1,
+      0
+     ],
+     [
+      0,
+      1,
+      2
+     ],
+     [
+      1,
+      2,
+      0
+     ]
+    ],
+    "slp_nodes": 50
+   },
+   {
+    "k": 6,
+    "root": [
+     0,
+     2,
+     1
+    ],
+    "root_is_transposition": true,
+    "sec1_root": [
+     [
+      0,
+      1,
+      2
+     ],
+     [
+      1,
+      2,
+      0
+     ],
+     [
+      0,
+      2,
+      1
+     ]
+    ],
+    "slp_nodes": 82
+   },
+   {
+    "k": 7,
+    "root": [
+     2,
+     1,
+     0
+    ],
+    "root_is_transposition": true,
+    "sec1_root": [
+     [
+      2,
+      1,
+      0
+     ],
+     [
+      0,
+      1,
+      2
+     ],
+     [
+      1,
+      2,
+      0
+     ]
+    ],
+    "slp_nodes": 145
+   },
+   {
+    "k": 8,
+    "root": [
+     0,
+     2,
+     1
+    ],
+    "root_is_transposition": true,
+    "sec1_root": [
+     [
+      0,
+      1,
+      2
+     ],
+     [
+      1,
+      2,
+      0
+     ],
+     [
+      0,
+      2,
+      1
+     ]
+    ],
+    "slp_nodes": 258
+   },
+   {
+    "k": 9,
+    "root": [
+     2,
+     1,
+     0
+    ],
+    "root_is_transposition": true,
+    "sec1_root": [
+     [
+      2,
+      1,
+      0
+     ],
+     [
+      0,
+      1,
+      2
+     ],
+     [
+      1,
+      2,
+      0
+     ]
+    ],
+    "slp_nodes": 456
+   },
+   {
+    "k": 10,
+    "root": [
+     0,
+     2,
+     1
+    ],
+    "root_is_transposition": true,
+    "sec1_root": [
+     [
+      0,
+      1,
+      2
+     ],
+     [
+      1,
+      2,
+      0
+     ],
+     [
+      0,
+      2,
+      1
+     ]
+    ],
+    "slp_nodes": 762
+   },
+   {
+    "k": 11,
+    "root": [
+     2,
+     1,
+     0
+    ],
+    "root_is_transposition": true,
+    "sec1_root": [
+     [
+      2,
+      1,
+      0
+     ],
+     [
+      0,
+      1,
+      2
+     ],
+     [
+      1,
+      2,
+      0
+     ]
+    ],
+    "slp_nodes": 1292
+   },
+   {
+    "k": 12,
+    "root": [
+     0,
+     2,
+     1
+    ],
+    "root_is_transposition": true,
+    "sec1_root": [
+     [
+      0,
+      1,
+      2
+     ],
+     [
+      1,
+      2,
+      0
+     ],
+     [
+      0,
+      2,
+      1
+     ]
+    ],
+    "slp_nodes": 2309
+   },
+   {
+    "k": 13,
+    "root": [
+     2,
+     1,
+     0
+    ],
+    "root_is_transposition": true,
+    "sec1_root": [
+     [
+      2,
+      1,
+      0
+     ],
+     [
+      0,
+      1,
+      2
+     ],
+     [
+      1,
+      2,
+      0
+     ]
+    ],
+    "slp_nodes": 4331
+   },
+   {
+    "k": 14,
+    "root": [
+     0,
+     2,
+     1
+    ],
+    "root_is_transposition": true,
+    "sec1_root": [
+     [
+      0,
+      1,
+      2
+     ],
+     [
+      1,
+      2,
+      0
+     ],
+     [
+      0,
+      2,
+      1
+     ]
+    ],
+    "slp_nodes": 8323
+   },
+   {
+    "k": 15,
+    "root": [
+     2,
+     1,
+     0
+    ],
+    "root_is_transposition": true,
+    "sec1_root": [
+     [
+      2,
+      1,
+      0
+     ],
+     [
+      0,
+      1,
+      2
+     ],
+     [
+      1,
+      2,
+      0
+     ]
+    ],
+    "slp_nodes": 16119
+   },
+   {
+    "k": 16,
+    "root": [
+     0,
+     2,
+     1
+    ],
+    "root_is_transposition": true,
+    "sec1_root": [
+     [
+      0,
+      1,
+      2
+     ],
+     [
+      1,
+      2,
+      0
+     ],
+     [
+      0,
+      2,
+      1
+     ]
+    ],
+    "slp_nodes": 31010
+   }
+  ],
+  "roots_period_2_through_k16": true,
+  "distinct_roots": [
+   [
+    0,
+    2,
+    1
+   ],
+   [
+    2,
+    1,
+    0
+   ]
+  ],
+  "interpretation": "Root permutations alternate between the two transpositions (0,2,1) and (2,1,0), k=0..16 (word length 2^16); no counterexample found. The all-k root-permutation lemma is not proved: first-level portraits are parity-periodic but updating them needs second-level portraits, so no fixed-depth invariant closes."
+ },
+ "a2t_a15_random_F_counterexample": {
+  "w": "yx",
+  "root_w": [
+   1,
+   0,
+   2
+  ],
+  "root_Fw": [
+   0,
+   2,
+   1
+  ],
+  "root_F2w": [
+   2,
+   1,
+   0
+  ]
+ },
+ "a3t_22a_certificate": {
+  "relators": [
+   "x^2",
+   "y^2",
+   "z^2",
+   "(xy)^2",
+   "(xz)^4",
+   "(yz)^3",
+   "(xyz)^6",
+   "(xyxz)^3"
+  ],
+  "identity_checks": {
+   "x^2": {
+    "identity": true,
+    "states": 2
+   },
+   "y^2": {
+    "identity": true,
+    "states": 2
+   },
+   "z^2": {
+    "identity": true,
+    "states": 3
+   },
+   "(xy)^2": {
+    "identity": true,
+    "states": 4
+   },
+   "(xz)^4": {
+    "identity": true,
+    "states": 9
+   },
+   "(yz)^3": {
+    "identity": true,
+    "states": 3
+   },
+   "(xyz)^6": {
+    "identity": true,
+    "states": 9
+   },
+   "(xyxz)^3": {
+    "identity": true,
+    "states": 9
+   }
+  },
+  "all_relators_proved": true,
+  "presentation_order": 48,
+  "presentation_structure": "C2 x S4",
+  "level4_quotient_order": 48,
+  "conclusion": "PROVED finite of order 48, isomorphic to C2 x S4: all relators hold in G, so G is a quotient of a presented group of order 48, while its level-4 quotient has order 48."
+ },
+ "a3t_d50e_certificate": {
+  "base_checks": {
+   "x^3=1": {
+    "identity": true,
+    "states": 2
+   },
+   "[z,w]=1": {
+    "identity": true,
+    "states": 8
+   }
+  },
+  "normal_orbit_size": 6,
+  "normal_orbit_closed": true,
+  "pairwise_commuting_pairs": 15,
+  "noncommuting_pairs": 0,
+  "infinite_order_proof": "y=(y,y,1)tau; y^2 has root id and sections (y^2,y,y) after simplifying the trivial state as identity, so ord_n(y^2)>=ord_{n-1}(y) and root transposition doubling gives ord_n(y)>=2^n; hence y has infinite order.",
+  "conclusion": "PROVED infinite solvable of derived length 3. The normal closure N of z=y^2 and w=(xy)^2 is abelian (finite orbit of commuting conjugates); N=St(1), G/N~S3; level-2 quotient ell=3."
+ },
+ "a3_cafed_certificate": {
+  "identity_checks": {
+   "A^2": {
+    "identity": true,
+    "states": 3
+   },
+   "B^2": {
+    "identity": true,
+    "states": 3
+   },
+   "C^2": {
+    "identity": true,
+    "states": 3
+   },
+   "(BC)^2": {
+    "identity": true,
+    "states": 4
+   }
+  },
+  "all_proved": true,
+  "conclusion": "PROVED quotient of F=C2*(C2xC2) (virtually free); finite-level orders 2^{n+4} for n=5..8 and ell=3 through n=6 suggest infinite solvable length 3, while injectivity G=F (non-solvable VF) is open; classification GOAL."
+ },
+ "binary_candidate_tables": {
+  "a3_cafed8347d": {
+   "levels": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "orders": [
+    2,
+    8,
+    64,
+    128,
+    512,
+    1024,
+    2048,
+    4096
+   ],
+   "ell": [
+    1,
+    2,
+    2,
+    3,
+    3,
+    3,
+    null,
+    null
+   ],
+   "note": "orders 2^{n+4} for n=5..8; ell through level 6 =3"
+  },
+  "a3_b6433869c4": {
+   "levels": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "orders": [
+    2,
+    8,
+    32,
+    256,
+    16384,
+    33554432
+   ],
+   "ell": [
+    1,
+    2,
+    2,
+    3,
+    3,
+    4
+   ],
+   "note": "ell matches 1+floor(n/2) through n=6; generator orders grow exponentially through n=6"
+  },
+  "a3_cc0577ec6c": {
+   "levels": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "orders": [
+    2,
+    8,
+    32,
+    512,
+    32768,
+    67108864
+   ],
+   "ell": [
+    1,
+    2,
+    2,
+    3,
+    3,
+    4
+   ],
+   "note": "ell matches 1+floor(n/2) through n=6"
+  },
+  "a3t_d50e0cd179": {
+   "levels": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "orders": [
+    6,
+    24,
+    96,
+    768,
+    6144
+   ],
+   "ell": [
+    2,
+    3,
+    3,
+    3,
+    3
+   ],
+   "note": "PROVED infinite solvable length 3"
+  },
+  "a3t_22a0fb4116": {
+   "levels": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "orders": [
+    6,
+    24,
+    48,
+    48,
+    48
+   ],
+   "ell": [
+    2,
+    3,
+    3,
+    null,
+    null
+   ],
+   "note": "PROVED finite C2 x S4 order 48"
+  }
+ },
+ "small_r_CSP_exclusions": {
+  "grigorchuk": {
+   "K": "<(ab)^2>^G index 16",
+   "check": "level 4 quotient G_4 (order 4096)",
+   "K_prime_image_order": 16,
+   "St_n(3)_image_order": 32,
+   "St_n(2)_image_order": 512,
+   "excluded_r": [
+    1,
+    2,
+    3
+   ],
+   "conclusion": "St(3) not<=K' by order (32>16); if K' is congruence-dense, minimal r>=4. CSP/open."
+  },
+  "gs3": {
+   "K": "G' index 9",
+   "check": "level 3 quotient G_3 (order 2187)",
+   "G3_second_derived_order": 3,
+   "St_n(2)_image_order": 81,
+   "excluded_r": [
+    1,
+    2
+   ],
+   "conclusion": "St(2) not<=G'' by order (81>3); minimal r>=3 if exists."
+  },
+  "fabrykowski_gupta": {
+   "K": "[G,G] index 9",
+   "check": "level 3 quotient G_3 (order 59049)",
+   "G3_second_derived_order": 81,
+   "St_n(2)_image_order": 729,
+   "excluded_r": [
+    1,
+    2
+   ],
+   "conclusion": "St(2) not<=G'' by order (729>81); minimal r>=3 if exists."
+  }
+ },
+ "basilica_weak_branch_status": {
+  "RA34_obstruction": "[B:B']~Z^2 infinite; no subgroup of B' can contain any finite-index St_B(r).",
+  "finite_level_ell_observed": {
+   "levels": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "ell": [
+    1,
+    2,
+    2,
+    3,
+    4,
+    4,
+    5,
+    6
+   ],
+   "pattern_ell_n_plus_3_equals_ell_n_plus_2": true
+  },
+  "candidate_weak_branch_recurrence": "WB-R: ell_{n+3} >= ell_n + 2 for all n>=1 (equivalently average slope >=2/3), verified n=1..5; would imply linear delta and D'-NF.",
+  "status": "GOAL: no proof from growing finite-level abelianization"
+ }
+}

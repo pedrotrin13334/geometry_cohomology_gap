@@ -1,0 +1,129 @@
+{
+ "meta": {
+  "script": "scripts/g2h_q5_cyclic.py",
+  "date": "2026-12-17",
+  "scope": "q5 cyclic-state perturbations of order-10 edge",
+  "no_shared_docs_modified": true,
+  "elapsed_seconds": 4.41
+ },
+ "cyclic_probes": {
+  "H_self_at0_M_else": {
+   "transitions_H": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "B7": 367,
+   "B8": 710,
+   "cycle_type_LB": 22,
+   "gap_info": {
+    "group_order": 1374389534720000000,
+    "abelian_invariants": [
+     25
+    ],
+    "ord_H": 50,
+    "ord_chi_H_image": 25
+   },
+   "cleared_by_cycle_LB_ge17": true,
+   "is_order2_or_10_edge": false,
+   "cleared_by_17power_tariff": true
+  },
+  "H_self_at0_I_else": {
+   "transitions_H": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "B7": 367,
+   "B8": 710,
+   "cycle_type_LB": 18,
+   "gap_info": {
+    "group_order": 1250000,
+    "abelian_invariants": [
+     25
+    ],
+    "ord_H": 25,
+    "ord_chi_H_image": 25
+   },
+   "cleared_by_cycle_LB_ge17": true,
+   "is_order2_or_10_edge": false,
+   "cleared_by_17power_tariff": true
+  },
+  "H_all_self": {
+   "transitions_H": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "B7": 80,
+   "B8": 80,
+   "cycle_type_LB": 8,
+   "gap_info": {
+    "group_order": 80,
+    "abelian_invariants": [
+     5
+    ],
+    "ord_H": 5,
+    "ord_chi_H_image": 5
+   },
+   "cleared_by_cycle_LB_ge17": false,
+   "is_order2_or_10_edge": false,
+   "cleared_by_17power_tariff": false
+  },
+  "H_M_except_self_even": {
+   "transitions_H": [
+    1,
+    2,
+    1,
+    2,
+    1,
+    2,
+    1,
+    2,
+    1,
+    2
+   ],
+   "B7": 351,
+   "B8": 666,
+   "cycle_type_LB": 26,
+   "gap_info": {
+    "group_order": 274877906944000000,
+    "abelian_invariants": [
+     5
+    ],
+    "ord_H": 10,
+    "ord_chi_H_image": 5
+   },
+   "cleared_by_cycle_LB_ge17": true,
+   "is_order2_or_10_edge": false,
+   "cleared_by_17power_tariff": false
+  }
+ },
+ "verdict": {
+  "acyclic_family_finite_by_G2g_theorem": true,
+  "cyclic_order2_10_E_le_16_found": false,
+  "notes": "H_self_at0_M_else: LB=22 and Ab=[25] (H image 25>=17); H_self_at0_I_else: LB=18 and Ab=[25]; H_all_self: Ab=[5] not edge; H_M_except_self_even: LB=26 and Ab=[5]. No order-2/10 edge with E_cl<=16 appears.",
+  "remaining_goal": "General cyclic-state non-finite unsaturated q=5 order-2/10 realization with E_cl(B8)<=16 remains GOAL."
+ }
+}

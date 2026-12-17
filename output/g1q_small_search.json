@@ -1,0 +1,515 @@
+{
+ "families": {
+  "D6_two_reflection": {
+   "name": "D6 two-reflection s0=-a, s1=1-a",
+   "B4_P": 9,
+   "total_tables": 409,
+   "H8_pass_count": 30,
+   "H8_pass_ok17": 0,
+   "H8_pass_low_count": 30,
+   "H8_pass_numerical_count": 0,
+   "H8_pass_exact_E_cl": [],
+   "H8_pass_below17_or_unresolved": [],
+   "H8_pass_lows_sample": [
+    {
+     "SH": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "ST": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "LB": 6,
+     "B8": 12,
+     "ratio_8_7": 1.0,
+     "beta": 0.31061333122350004,
+     "capped": false,
+     "passes_numerical": false
+    },
+    {
+     "SH": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "ST": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "LB": 7,
+     "B8": 17,
+     "ratio_8_7": 1.1333333333333333,
+     "beta": 0.354151668007027,
+     "capped": false,
+     "passes_numerical": false
+    },
+    {
+     "SH": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "ST": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "LB": 7,
+     "B8": 17,
+     "ratio_8_7": 1.1333333333333333,
+     "beta": 0.354151668007027,
+     "capped": false,
+     "passes_numerical": false
+    },
+    {
+     "SH": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     "ST": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "LB": 7,
+     "B8": 17,
+     "ratio_8_7": 1.1333333333333333,
+     "beta": 0.354151668007027,
+     "capped": false,
+     "passes_numerical": false
+    },
+    {
+     "SH": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0
+     ],
+     "ST": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "LB": 7,
+     "B8": 17,
+     "ratio_8_7": 1.1333333333333333,
+     "beta": 0.354151668007027,
+     "capped": false,
+     "passes_numerical": false
+    },
+    {
+     "SH": [
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     "ST": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "LB": 6,
+     "B8": 12,
+     "ratio_8_7": 1.0,
+     "beta": 0.31061333122350004,
+     "capped": false,
+     "passes_numerical": false
+    },
+    {
+     "SH": [
+      1,
+      0,
+      0,
+      2,
+      0,
+      0
+     ],
+     "ST": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "LB": 7,
+     "B8": 17,
+     "ratio_8_7": 1.1333333333333333,
+     "beta": 0.354151668007027,
+     "capped": false,
+     "passes_numerical": false
+    },
+    {
+     "SH": [
+      2,
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     "ST": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "LB": 7,
+     "B8": 17,
+     "ratio_8_7": 1.1333333333333333,
+     "beta": 0.354151668007027,
+     "capped": false,
+     "passes_numerical": false
+    },
+    {
+     "SH": [
+      2,
+      0,
+      0,
+      2,
+      0,
+      0
+     ],
+     "ST": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "LB": 6,
+     "B8": 12,
+     "ratio_8_7": 1.0,
+     "beta": 0.31061333122350004,
+     "capped": false,
+     "passes_numerical": false
+    },
+    {
+     "SH": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+     ],
+     "ST": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "LB": 6,
+     "B8": 12,
+     "ratio_8_7": 1.0,
+     "beta": 0.31061333122350004,
+     "capped": false,
+     "passes_numerical": false
+    }
+   ]
+  },
+  "D6_standard": {
+   "name": "D6 standard rotation+reflection",
+   "B4_P": 12,
+   "total_tables": 369,
+   "H8_pass_count": 4,
+   "H8_pass_ok17": 0,
+   "H8_pass_low_count": 4,
+   "H8_pass_numerical_count": 0,
+   "H8_pass_exact_E_cl": [],
+   "H8_pass_below17_or_unresolved": [],
+   "H8_pass_lows_sample": [
+    {
+     "SH": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "ST": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "LB": 6,
+     "B8": 12,
+     "ratio_8_7": 1.0,
+     "beta": 0.31061333122350004,
+     "capped": false,
+     "passes_numerical": false
+    },
+    {
+     "SH": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      2
+     ],
+     "ST": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "LB": 6,
+     "B8": 12,
+     "ratio_8_7": 1.0,
+     "beta": 0.31061333122350004,
+     "capped": false,
+     "passes_numerical": false
+    },
+    {
+     "SH": [
+      0,
+      2,
+      0,
+      0,
+      2,
+      0
+     ],
+     "ST": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "LB": 6,
+     "B8": 12,
+     "ratio_8_7": 1.0,
+     "beta": 0.31061333122350004,
+     "capped": false,
+     "passes_numerical": false
+    },
+    {
+     "SH": [
+      0,
+      0,
+      2,
+      2,
+      0,
+      0
+     ],
+     "ST": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "LB": 6,
+     "B8": 12,
+     "ratio_8_7": 1.0,
+     "beta": 0.31061333122350004,
+     "capped": false,
+     "passes_numerical": false
+    }
+   ]
+  },
+  "S4_natural": {
+   "name": "S4 standard",
+   "B4_P": 20,
+   "total_tables": 169,
+   "H8_pass_count": 6,
+   "H8_pass_ok17": 0,
+   "H8_pass_low_count": 6,
+   "H8_pass_numerical_count": 0,
+   "H8_pass_exact_E_cl": [],
+   "H8_pass_below17_or_unresolved": [],
+   "H8_pass_lows_sample": [
+    {
+     "SH": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "ST": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "LB": 5,
+     "B8": 24,
+     "ratio_8_7": 1.0,
+     "beta": 0.3972567287934932,
+     "capped": false,
+     "passes_numerical": false
+    },
+    {
+     "SH": [
+      0,
+      2,
+      2,
+      0
+     ],
+     "ST": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "LB": 5,
+     "B8": 24,
+     "ratio_8_7": 1.0,
+     "beta": 0.3972567287934932,
+     "capped": false,
+     "passes_numerical": false
+    },
+    {
+     "SH": [
+      0,
+      2,
+      0,
+      2
+     ],
+     "ST": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "LB": 5,
+     "B8": 24,
+     "ratio_8_7": 1.0,
+     "beta": 0.3972567287934932,
+     "capped": false,
+     "passes_numerical": false
+    },
+    {
+     "SH": [
+      0,
+      0,
+      2,
+      2
+     ],
+     "ST": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "LB": 5,
+     "B8": 24,
+     "ratio_8_7": 1.0,
+     "beta": 0.3972567287934932,
+     "capped": false,
+     "passes_numerical": false
+    },
+    {
+     "SH": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "ST": [
+      0,
+      0,
+      2,
+      2
+     ],
+     "LB": 5,
+     "B8": 24,
+     "ratio_8_7": 1.0,
+     "beta": 0.3972567287934932,
+     "capped": false,
+     "passes_numerical": false
+    },
+    {
+     "SH": [
+      0,
+      2,
+      0,
+      2
+     ],
+     "ST": [
+      0,
+      0,
+      2,
+      2
+     ],
+     "LB": 5,
+     "B8": 24,
+     "ratio_8_7": 1.0,
+     "beta": 0.3972567287934932,
+     "capped": false,
+     "passes_numerical": false
+    }
+   ]
+  },
+  "A5_natural_random": {
+   "name": "A5 standard random",
+   "B4_P": 51,
+   "total_tables": 60,
+   "H8_pass_count": 0,
+   "H8_pass_ok17": 0,
+   "H8_pass_low_count": 0,
+   "H8_pass_numerical_count": 0,
+   "H8_pass_exact_E_cl": [],
+   "H8_pass_below17_or_unresolved": [],
+   "H8_pass_lows_sample": []
+  }
+ },
+ "all_H8_pass_numerical_ge17": true,
+ "total_H8_pass_tables": 40,
+ "conclusion": "Under the H8 filter no additional F8* counterexample was found in these small D6/S4/A5 structured/random families; for D6/A4 B4(P)=12 is at the beta bound threshold, and any |P|<=11 is excluded analytically under H8+beta.",
+ "seconds": 0.21554112434387207
+}

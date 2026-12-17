@@ -1,0 +1,38 @@
+{
+ "candidate_table": {
+  "SH": [
+   2,
+   1,
+   2,
+   1,
+   1
+  ],
+  "ST": [
+   2,
+   1,
+   1,
+   1,
+   1
+  ],
+  "state_targets": "0=I,1=R(root r),2=S(root s)"
+ },
+ "ball_and_pair_LB": {
+  "B8": 3361,
+  "B7": 1391,
+  "ratio_8_7": 2.416247304097771,
+  "beta": 1.0149992284656382,
+  "pair_LB": 16
+ },
+ "level2_quotient": {
+  "G2_order": 6250,
+  "B8_image_size": 1848,
+  "E_cl_level2_quotient": 61,
+  "total_G2_classes": 112
+ },
+ "level2_lower_bound_ge_17": true,
+ "gap_G3_stats": "TAG size=7629394531250 ab=[ 2, 5 ] imR=5 imS=10 range=10",
+ "gap_G4_size": "TAG size=4135903062765138374357043460349814267829060554504394531250",
+ "lemma_G1n_B": "Level-truncation class lifting: distinct conjugacy classes of pi_{m,k}(B8) in G_k yield distinct classes in G_m; E_cl^{G_m}(B8) >= E_cl^{G_k}(pi(B8)).",
+ "conclusion": "Candidate passes numerical F8 window (B8=3361, ratio=2.416, beta=1.015), has non-finite tower (G4>>G3), tiny saturation, pair-LB=16<17 and abelian [2,5], but level-2 quotient has 61 classes >=17. NOT a counterexample. General O4 decorated tables can defeat pair-LB/abelian bounds; level-truncation quotients are a strong lower-bound tool. General proof GOAL.",
+ "seconds": 3.3411900997161865
+}

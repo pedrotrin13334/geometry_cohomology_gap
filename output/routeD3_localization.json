@@ -1,0 +1,356 @@
+{
+ "source": "routeD3_localization",
+ "shallow_rigid_depth1": {
+  "grigorchuk": {
+   "level": 4,
+   "degree": 16,
+   "quotient_order_lower_bound": 4096,
+   "quotient_closed": true,
+   "quotient_order": 4096,
+   "diameter": 24,
+   "outside_block_stabilizer_order": 16,
+   "nontrivial_rigid_count": 15,
+   "shortest_nontrivial_rigid_length": 3,
+   "local_type_rows": [
+    {
+     "R": 3,
+     "cumulative_local_types": 1
+    },
+    {
+     "R": 4,
+     "cumulative_local_types": 1
+    },
+    {
+     "R": 5,
+     "cumulative_local_types": 1
+    },
+    {
+     "R": 6,
+     "cumulative_local_types": 1
+    },
+    {
+     "R": 7,
+     "cumulative_local_types": 1
+    },
+    {
+     "R": 8,
+     "cumulative_local_types": 2
+    },
+    {
+     "R": 9,
+     "cumulative_local_types": 2
+    },
+    {
+     "R": 10,
+     "cumulative_local_types": 2
+    },
+    {
+     "R": 11,
+     "cumulative_local_types": 2
+    },
+    {
+     "R": 12,
+     "cumulative_local_types": 2
+    },
+    {
+     "R": 13,
+     "cumulative_local_types": 2
+    },
+    {
+     "R": 14,
+     "cumulative_local_types": 2
+    },
+    {
+     "R": 15,
+     "cumulative_local_types": 2
+    },
+    {
+     "R": 16,
+     "cumulative_local_types": 4
+    },
+    {
+     "R": 17,
+     "cumulative_local_types": 4
+    },
+    {
+     "R": 18,
+     "cumulative_local_types": 4
+    },
+    {
+     "R": 19,
+     "cumulative_local_types": 4
+    },
+    {
+     "R": 20,
+     "cumulative_local_types": 4
+    },
+    {
+     "R": 21,
+     "cumulative_local_types": 4
+    },
+    {
+     "R": 22,
+     "cumulative_local_types": 4
+    },
+    {
+     "R": 23,
+     "cumulative_local_types": 4
+    },
+    {
+     "R": 24,
+     "cumulative_local_types": 4
+    }
+   ]
+  },
+  "basilica": {
+   "level": 4,
+   "degree": 16,
+   "quotient_order_lower_bound": 4096,
+   "quotient_closed": true,
+   "quotient_order": 4096,
+   "diameter": 16,
+   "outside_block_stabilizer_order": 32,
+   "nontrivial_rigid_count": 31,
+   "shortest_nontrivial_rigid_length": 3,
+   "local_type_rows": [
+    {
+     "R": 3,
+     "cumulative_local_types": 1
+    },
+    {
+     "R": 4,
+     "cumulative_local_types": 2
+    },
+    {
+     "R": 5,
+     "cumulative_local_types": 2
+    },
+    {
+     "R": 6,
+     "cumulative_local_types": 4
+    },
+    {
+     "R": 7,
+     "cumulative_local_types": 4
+    },
+    {
+     "R": 8,
+     "cumulative_local_types": 4
+    },
+    {
+     "R": 9,
+     "cumulative_local_types": 4
+    },
+    {
+     "R": 10,
+     "cumulative_local_types": 4
+    },
+    {
+     "R": 11,
+     "cumulative_local_types": 4
+    },
+    {
+     "R": 12,
+     "cumulative_local_types": 4
+    },
+    {
+     "R": 13,
+     "cumulative_local_types": 4
+    },
+    {
+     "R": 14,
+     "cumulative_local_types": 4
+    },
+    {
+     "R": 15,
+     "cumulative_local_types": 4
+    },
+    {
+     "R": 16,
+     "cumulative_local_types": 4
+    }
+   ]
+  },
+  "gs3": {
+   "level": 3,
+   "degree": 27,
+   "quotient_order_lower_bound": 2187,
+   "quotient_closed": true,
+   "quotient_order": 2187,
+   "diameter": 12,
+   "outside_block_stabilizer_order": 3,
+   "nontrivial_rigid_count": 2,
+   "shortest_nontrivial_rigid_length": 12,
+   "local_type_rows": [
+    {
+     "R": 12,
+     "cumulative_local_types": 1
+    }
+   ]
+  },
+  "hanoi3": {
+   "level": 2,
+   "degree": 9,
+   "quotient_order_lower_bound": 648,
+   "quotient_closed": true,
+   "quotient_order": 648,
+   "diameter": 10,
+   "outside_block_stabilizer_order": 3,
+   "nontrivial_rigid_count": 2,
+   "shortest_nontrivial_rigid_length": 8,
+   "local_type_rows": [
+    {
+     "R": 8,
+     "cumulative_local_types": 1
+    },
+    {
+     "R": 9,
+     "cumulative_local_types": 1
+    },
+    {
+     "R": 10,
+     "cumulative_local_types": 1
+    }
+   ]
+  },
+  "bellaterra": {
+   "level": 4,
+   "degree": 16,
+   "quotient_order_lower_bound": 128,
+   "quotient_closed": true,
+   "quotient_order": 128,
+   "diameter": 9,
+   "outside_block_stabilizer_order": 4,
+   "nontrivial_rigid_count": 3,
+   "shortest_nontrivial_rigid_length": 6,
+   "local_type_rows": [
+    {
+     "R": 6,
+     "cumulative_local_types": 1
+    },
+    {
+     "R": 7,
+     "cumulative_local_types": 1
+    },
+    {
+     "R": 8,
+     "cumulative_local_types": 2
+    },
+    {
+     "R": 9,
+     "cumulative_local_types": 2
+    }
+   ]
+  }
+ },
+ "multiset_colored_partitions": {
+  "Rmax": 40,
+  "profiles": {
+   "bounded_2": [
+    {
+     "R": 10,
+     "log_count": 7.1025,
+     "log_count_over_R": 0.7102,
+     "log_count_over_sqrtR": 2.246
+    },
+    {
+     "R": 20,
+     "log_count": 11.2945,
+     "log_count_over_R": 0.5647,
+     "log_count_over_sqrtR": 2.5255
+    },
+    {
+     "R": 30,
+     "log_count": 14.6169,
+     "log_count_over_R": 0.4872,
+     "log_count_over_sqrtR": 2.6687
+    },
+    {
+     "R": 40,
+     "log_count": 17.4626,
+     "log_count_over_R": 0.4366,
+     "log_count_over_sqrtR": 2.7611
+    }
+   ],
+   "subexp_sqrt_l": [
+    {
+     "R": 10,
+     "log_count": 9.8016,
+     "log_count_over_R": 0.9802,
+     "log_count_over_sqrtR": 3.0995
+    },
+    {
+     "R": 20,
+     "log_count": 16.4783,
+     "log_count_over_R": 0.8239,
+     "log_count_over_sqrtR": 3.6847
+    },
+    {
+     "R": 30,
+     "log_count": 22.1666,
+     "log_count_over_R": 0.7389,
+     "log_count_over_sqrtR": 4.0471
+    },
+    {
+     "R": 40,
+     "log_count": 27.2959,
+     "log_count_over_R": 0.6824,
+     "log_count_over_sqrtR": 4.3159
+    }
+   ],
+   "exp_0.25_l": [
+    {
+     "R": 10,
+     "log_count": 7.4152,
+     "log_count_over_R": 0.7415,
+     "log_count_over_sqrtR": 2.3449
+    },
+    {
+     "R": 20,
+     "log_count": 12.4963,
+     "log_count_over_R": 0.6248,
+     "log_count_over_sqrtR": 2.7942
+    },
+    {
+     "R": 30,
+     "log_count": 16.9811,
+     "log_count_over_R": 0.566,
+     "log_count_over_sqrtR": 3.1003
+    },
+    {
+     "R": 40,
+     "log_count": 21.1538,
+     "log_count_over_R": 0.5288,
+     "log_count_over_sqrtR": 3.3447
+    }
+   ],
+   "exp_0.50_l": [
+    {
+     "R": 10,
+     "log_count": 8.9803,
+     "log_count_over_R": 0.898,
+     "log_count_over_sqrtR": 2.8398
+    },
+    {
+     "R": 20,
+     "log_count": 16.2844,
+     "log_count_over_R": 0.8142,
+     "log_count_over_sqrtR": 3.6413
+    },
+    {
+     "R": 30,
+     "log_count": 23.1019,
+     "log_count_over_R": 0.7701,
+     "log_count_over_sqrtR": 4.2178
+    },
+    {
+     "R": 40,
+     "log_count": 29.6554,
+     "log_count_over_R": 0.7414,
+     "log_count_over_sqrtR": 4.6889
+    }
+   ]
+  },
+  "notes": "t_l is the number of colors of a part of weight l; the generating function is prod_l (1-x^l)^(-t_l). Finite-window rows only illustrate the asymptotic separation proved in the report."
+ }
+}

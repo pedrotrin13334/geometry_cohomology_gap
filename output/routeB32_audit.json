@@ -1,0 +1,68 @@
+{
+ "source": "routeB32_audit",
+ "all_checks_ok": true,
+ "checks": {
+  "law_r0_reduced_len18": true,
+  "law_r0_equals_commutator": true,
+  "law_masks_freely_trivial": true,
+  "law_exact_W1_W6_all_identity": true,
+  "law_18_relators_cyclic_class": true,
+  "law_18_relators_exact_W2_W6": true,
+  "law_coordinate_identities_d1_60": true,
+  "law_scan_j2_60_ok": true,
+  "law_all18_scan_ok": true,
+  "ff_validations": true,
+  "ff_X3_no_finite_failure_ge4": true,
+  "ff_X3_survivors_law": true,
+  "ff_power_families_survivors_law": true,
+  "ff_power_families_no_late_finite_ge6": true,
+  "ff_power_empty_counts_reasonable": true,
+  "ci_baseline_matches_active": true,
+  "ci_sharpened_ge_baseline": true,
+  "ci_pp_rows_match_b31": true,
+  "ci_lamplighter_saturated_rows_ratio1": true,
+  "b29_lamplighter_data_present": true
+ },
+ "summary": {
+  "r0_law_length": 18,
+  "w3_relator_count": 18,
+  "r0_scan_levels": 59,
+  "x3_v_count": 4372,
+  "x3_distribution": {
+   "2": 4320,
+   "3": 28,
+   "None": 10
+  },
+  "x3_survivor_count": 6,
+  "class_bound_samples": [
+   {
+    "R": 100,
+    "active_level_count": 2,
+    "rb112_4_baseline_new_classes": 2,
+    "sharpened_new_classes_lower_bound": 3,
+    "ratio_over_baseline": 1.5
+   },
+   {
+    "R": 1000,
+    "active_level_count": 3,
+    "rb112_4_baseline_new_classes": 3,
+    "sharpened_new_classes_lower_bound": 16,
+    "ratio_over_baseline": 5.333333333333333
+   },
+   {
+    "R": 10000,
+    "active_level_count": 4,
+    "rb112_4_baseline_new_classes": 4,
+    "sharpened_new_classes_lower_bound": 32,
+    "ratio_over_baseline": 8.0
+   },
+   {
+    "R": 100000,
+    "active_level_count": 5,
+    "rb112_4_baseline_new_classes": 5,
+    "sharpened_new_classes_lower_bound": 157,
+    "ratio_over_baseline": 31.4
+   }
+  ]
+ }
+}

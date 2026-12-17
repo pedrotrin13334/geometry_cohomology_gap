@@ -1,0 +1,67 @@
+{
+ "source": "routeB25_surjectivity_proof_check",
+ "cycle_rows": [
+  {
+   "D": 1,
+   "bit_degree": 5,
+   "num_cycles": 3,
+   "max_cycle_length": 3,
+   "expected_max": 3,
+   "second_max": 1,
+   "unique_max_cycle": true,
+   "zero_in_max_cycle": true
+  },
+  {
+   "D": 2,
+   "bit_degree": 30,
+   "num_cycles": 16,
+   "max_cycle_length": 9,
+   "expected_max": 9,
+   "second_max": 3,
+   "unique_max_cycle": true,
+   "zero_in_max_cycle": true
+  },
+  {
+   "D": 3,
+   "bit_degree": 210,
+   "num_cycles": 110,
+   "max_cycle_length": 27,
+   "expected_max": 27,
+   "second_max": 9,
+   "unique_max_cycle": true,
+   "zero_in_max_cycle": true
+  },
+  {
+   "D": 4,
+   "bit_degree": 1680,
+   "num_cycles": 878,
+   "max_cycle_length": 81,
+   "expected_max": 81,
+   "second_max": 27,
+   "unique_max_cycle": true,
+   "zero_in_max_cycle": true
+  }
+ ],
+ "all_cycle_checks": true,
+ "lemma_rows": [
+  {
+   "L": 3,
+   "tested": 12,
+   "ok": 12,
+   "bad": 0
+  },
+  {
+   "L": 9,
+   "tested": 144,
+   "ok": 144,
+   "bad": 0
+  },
+  {
+   "L": 27,
+   "tested": 1404,
+   "ok": 1404,
+   "bad": 0
+  }
+ ],
+ "all_lemma_checks": true
+}

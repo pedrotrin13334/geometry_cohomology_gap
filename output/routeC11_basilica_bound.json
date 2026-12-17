@@ -1,0 +1,84 @@
+{
+ "generated": "2026-12-17T17:27:22Z",
+ "source": "routeC11_basilica_bound",
+ "assumption": "Standard weak-branch property of the Basilica group: psi(G' cap St_G(1)) contains G' x G'.",
+ "deduction": "If psi(G') contains G' x G', lifting coordinatewise pairs of commutator factors shows psi(G'' cap St(1)) contains G'' x G''; hence |G_n''| >= |G_{n-1}''|^2 for n>=5. With |G_4''|=16=2^4, log2|G_n''| >= 2^{n-2} for all n>=4 and log2|G_n''|/2^n >= 1/4.",
+ "rows": [
+  {
+   "n": 3,
+   "a_pow_n": 8,
+   "actual_Gpp_order_known": null,
+   "lower_log2_Gpp": 0,
+   "lower_log2_over_2_pow_n": 0.0
+  },
+  {
+   "n": 4,
+   "a_pow_n": 16,
+   "actual_Gpp_order_known": 16,
+   "lower_log2_Gpp": 4,
+   "lower_log2_over_2_pow_n": 0.25,
+   "actual_log2_Gpp": 4.0,
+   "actual_log2_over_2_pow_n": 0.25
+  },
+  {
+   "n": 5,
+   "a_pow_n": 32,
+   "actual_Gpp_order_known": 4096,
+   "lower_log2_Gpp": 8,
+   "lower_log2_over_2_pow_n": 0.25,
+   "actual_log2_Gpp": 12.0,
+   "actual_log2_over_2_pow_n": 0.375
+  },
+  {
+   "n": 6,
+   "a_pow_n": 64,
+   "actual_Gpp_order_known": null,
+   "lower_log2_Gpp": 16,
+   "lower_log2_over_2_pow_n": 0.25
+  },
+  {
+   "n": 7,
+   "a_pow_n": 128,
+   "actual_Gpp_order_known": null,
+   "lower_log2_Gpp": 32,
+   "lower_log2_over_2_pow_n": 0.25
+  },
+  {
+   "n": 8,
+   "a_pow_n": 256,
+   "actual_Gpp_order_known": null,
+   "lower_log2_Gpp": 64,
+   "lower_log2_over_2_pow_n": 0.25
+  },
+  {
+   "n": 9,
+   "a_pow_n": 512,
+   "actual_Gpp_order_known": null,
+   "lower_log2_Gpp": 128,
+   "lower_log2_over_2_pow_n": 0.25
+  },
+  {
+   "n": 10,
+   "a_pow_n": 1024,
+   "actual_Gpp_order_known": null,
+   "lower_log2_Gpp": 256,
+   "lower_log2_over_2_pow_n": 0.25
+  },
+  {
+   "n": 11,
+   "a_pow_n": 2048,
+   "actual_Gpp_order_known": null,
+   "lower_log2_Gpp": 512,
+   "lower_log2_over_2_pow_n": 0.25
+  },
+  {
+   "n": 12,
+   "a_pow_n": 4096,
+   "actual_Gpp_order_known": null,
+   "lower_log2_Gpp": 1024,
+   "lower_log2_over_2_pow_n": 0.25
+  }
+ ],
+ "level6_note": "Basilica level 6 has order 2^45 ~ 3.5e13; not computed (heavier than the light budget). The weak-branch recurrence already gives log2|G_6''|>=16 and log2|G_n''|/2^n>=1/4 for all n>=4.",
+ "seconds": 0.0
+}

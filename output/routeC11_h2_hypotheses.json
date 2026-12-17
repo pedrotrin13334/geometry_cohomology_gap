@@ -1,0 +1,85 @@
+{
+ "generated": "2026-12-17T17:27:22Z",
+ "source": "routeC11_h2_hypotheses",
+ "shortest_kernel_vs_an": [
+  {
+   "family": "basilica",
+   "level": 4,
+   "alphabet": 2,
+   "a_pow_n": 16,
+   "shortest_kernel_word": 2,
+   "word_over_an": 0.125,
+   "max_C_with_injectivity_at_C_an": 0.125,
+   "log2_word_over_n": 0.25
+  },
+  {
+   "family": "basilica",
+   "level": 5,
+   "alphabet": 2,
+   "a_pow_n": 32,
+   "shortest_kernel_word": 4,
+   "word_over_an": 0.125,
+   "max_C_with_injectivity_at_C_an": 0.125,
+   "log2_word_over_n": 0.4
+  },
+  {
+   "family": "basilica",
+   "level": 6,
+   "alphabet": 2,
+   "a_pow_n": 64,
+   "shortest_kernel_word": 4,
+   "word_over_an": 0.0625,
+   "max_C_with_injectivity_at_C_an": 0.0625,
+   "log2_word_over_n": 0.3333333333333333
+  },
+  {
+   "family": "basilica",
+   "level": 7,
+   "alphabet": 2,
+   "a_pow_n": 128,
+   "shortest_kernel_word": 8,
+   "word_over_an": 0.0625,
+   "max_C_with_injectivity_at_C_an": 0.0625,
+   "log2_word_over_n": 0.42857142857142855
+  },
+  {
+   "family": "basilica",
+   "level": 8,
+   "alphabet": 2,
+   "a_pow_n": 256,
+   "shortest_kernel_word": 8,
+   "word_over_an": 0.03125,
+   "max_C_with_injectivity_at_C_an": 0.03125,
+   "log2_word_over_n": 0.375
+  },
+  {
+   "family": "gs3",
+   "level": 3,
+   "alphabet": 3,
+   "a_pow_n": 27,
+   "shortest_kernel_word": 6,
+   "word_over_an": 0.2222222222222222,
+   "max_C_with_injectivity_at_C_an": 0.2222222222222222,
+   "log2_word_over_n": 0.861654166907052
+  }
+ ],
+ "basilica_pattern": {
+  "observed": {
+   "4": 2,
+   "5": 4,
+   "6": 4,
+   "7": 8,
+   "8": 8
+  },
+  "formula_2_floor_n_minus_1_over_2": {
+   "4": 2,
+   "5": 4,
+   "6": 4,
+   "7": 8,
+   "8": 8
+  },
+  "comment": "Under the C5-5 pattern shortest_kernel_word ~ 2^{n/2} = sqrt(a^n), while radius C a^n = C 2^n; ratios 2^{(n-1)//2}/2^n -> 0, so injectivity on B_{C a^n}(G) fails for every fixed C along large n."
+ },
+ "conclusion": "C10-2 injectivity hypothesis fails at C=1 already for Basilica levels 4..8; for every fixed C it fails under the C5-5 shortest-kernel pattern. C10-2 is not satisfied by the Basilica branch tower.",
+ "seconds": 0.001
+}

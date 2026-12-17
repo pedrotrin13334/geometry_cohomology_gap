@@ -6207,3 +6207,1301 @@ outputs `output/routeA6_tables.json`, `routeA6_group_audit.json`.
   arbitrary faithful actions/multi-prime; p-group linear-Cover branch
   bypassed by RA35; branch/multi-prime and effective restricted-Burnside
   rate remain GOAL A6-G1..G4.
+
+## Route C4 report integration (2026-12-17)
+Report `docs/agent_routeC4_report.md`; scripts `scripts/routeC4_*.py`;
+outputs `output/routeC4_fusion_defect.json`, `routeC4_metric_access.json`,
+`routeC4_atlas_chief_audit.json`.
+- **C4-1 (PROVED, audited):** exact fusion identities c_N=d_N/F_N,
+  F_N<=o_N; for abelian N average orbit-intersection identity. RC3-3
+  sharpened: exponential layer classes require log d_N - log F_N >=cR.
+  Valid.
+- **C4-2 (PROVED finite-group family):** Q_d=F_{2^d}⋊C_{2^d-1}
+  (d>=3) 2-generated metabelian with Q_d'=F_{2^d} abelian, two outer
+  orbits {0},F*. R_d=4(d-1): independent basis c_k=s^k c s^{-k},
+  subsets size<=floor((d-1)/2) yield |L_R|≥2^{d-2}, c_N<=2,
+  F_N≥2^{d-3}=2^{R_d/4-2}; exponential F_N with only <=2 boundary
+  classes. Also exponential word growth along R_d. Not a fixed
+  finite-state family; refutes abstract subexp-F_N claims. Valid.
+- **C4-3 (PROVED):** based torus lamplighter Q=F2^A⋊A finite quotient
+  of Z^r: any lamp toggle needs path distance≤R/2, supports lie in
+  I_R=B_{floor(R/2)}(A); orbit intersection ≤|I_R|, so
+  F_N(R)≤(R+1)^r polynomial. Valid.
+- **C4-4 (PROVED UNDER NF-n; exact pattern COMPT n=5..14):** binary
+  lamplighter level quotients Q_n: N_n=Q_n'=C2^{n-1} basis c_k;
+  conjugation operator T unipotent => order≤2^{ceil log2(n-1)}≤2(n-1),
+  F_N≤o_n=O(n) at n~R; exact Jordan block formula verified n=5..14.
+  All-n NF-n induction remains GOAL. Valid conditional.
+- **C4-5 (PROVED UNDER HYPOTHESES):** shared-path addressing: independent
+  c_k basis k=0..p gives |B_R∩N|≥Σ_{j≤s}C(p+1,j) for 2p+4s≤R.
+  p~R/4,s~R/8 gives ≥c2^{R/4}; with n_j=6R_j and NF-n o_n=O(R_j),
+  E_cl≥exp((ln2/4-o(1))R_j), sharpening RC3-6 rate to c<ln2/4~.1733.
+  Conditional on NF-n basis. Valid.
+- **C4-6 (PROVED for model):** naive disjoint-conjugate addressing
+  with distinct depths has length ≥c∑j_i+O(t), number subsets ≤
+  distinct-part partitions exp(O(sqrt R)). Shared addressing or
+  bounded-depth branching essential. Valid model bound.
+- **COMPUTATIONAL:** exact Q_n layer/fusion data n=8,10 (R10 F=6.22,
+  n=8 R8 c_N=20 matches RC3-6); cyclic/torus lamplighters max F small;
+  102 a2t cases max F6.75; regular branch small levels max F5.67,
+  derived2 often inaccessible; atlas 604 growth rows (119 metabelian,
+  88 exponential; 409 nonmetabelian exponential) and 1036 level rows
+  derived2>1: nonabelian chief factors not forced. All short-window.
+- **Gates:** C-MH2a exact quantity sharpened; abstract F_N control
+  impossible (C4-2), structural support/localization needed. C-MH1'
+  general metric access still open (shared-path only lamplighter/branch
+  models). C-MH2b nonabelian chief/collision term not forced in data;
+  general exponential term with subexp fusion remains GOAL.
+
+## G1g report integration (2026-12-17)
+Report `docs/agent_g1g_report.md`; scripts `scripts/g1g_*.py`; outputs
+`output/g1g_dihedral.json`, `g1g_monomial.json`, `g1g_g3e.json`,
+`g1g_gap_small.json`.
+- **G1g-A (PROVED, audited):** dihedral template on Z/m, odd m>=3,
+  T proper nonempty, t=|T|, g=gcd(m,t), d=m/g. O=ord_{G2}(R2)=m d=g d^2.
+  Sections of G3 lie in <R2>; Phi2:G3->Z/O sum of section exponents is
+  a homomorphism, Phi2(R)=t mod O, Phi2(S)=0; image of R has order
+  d^2. For d^2>16 i.e. d>=5, 17 powers R^j (-8<=j<=8) have distinct
+  abelian images => E_cl^{G3}(B8)>=17. No primality used. Valid.
+- **Cor G1g-A1/A2:** all odd supports with d>=5 closed (all odd primes
+  m>=5 incl m=5,7,11,13; composite with d>=5). Residual only d=3:
+  m=3c odd, |T|=c or2c. (m=3 ratio<1.5 excluded; m=9/15 samples LB>=21/27,
+  m=9 GAP ord image R=27 recorded; general c>=3 GOAL.)
+- **G1g-B (PROVED/CERTIFICATES):** monomial pair-support template
+  P=C2^d⋊C_d, roots r,f. P-conjugacy preserves rotation h; d>=17 gives
+  17 classes via H^j j=-8..8 PROVED; d=12..16 finite symbolic necklace
+  verification gives d+5 classes; d=6..11 exact root-word enumeration
+  certificates >=18 classes (explicit 17-word witnesses); d=4,5 standard
+  pair supports exhaustive LB=19 (d4 B8 203/204 ratio<1.5; d5 B8 333
+  ratio1.411); d3 B8 112 beta .590<.6. Thus standard monomial family
+  no F8 counterexample for d>=4. Scope: wider d4,5 variants open.
+- **G3e-O3 connection:** abelian/cyclic large orbit bounded by L7/Cor69.2;
+  affine rank-one standard roots G1f-E; monomial d>=6 standard roots;
+  dihedral d>=5 closed; residual dihedral d=3 and arbitrary decorated/
+  general generating sets.
+- **Open F8-G1res:** dihedral d=3 infinite family m=3c>=9,|T|=c,2c;
+  monomial d4,5 wider variants; general G3e-O3 decorated/generating-set;
+  even-m sparse extensions.
+
+## G3g report integration (2026-12-17)
+Report `docs/agent_g3g_report.md`; scripts `scripts/g3g_*.py`; outputs
+`output/g3g_mealy_descent.json`, `g3g_o8_class2.json`,
+`g3g_o2_o4_structure.json`.
+- **G3g-1 (PROVED, audited):** monotone minimal depth d(w);
+  non-finite <=> J_m=ker(G_m->G_{m-1}) nontrivial for every m>=2;
+  section-descent chain w_0,...,w_{m-2} of root-identity words
+  length≤l in J_{m-i}; kernel girth l_m nondecreasing and l_m->∞;
+  new words length≤L occur only m≤1+N_0(L); tight
+  m≤1+N_{9..16}(g_m). Audit correction: persistent old lifts of root
+  relators (e.g. 11-adic odometer a^11 length11 at every level) are
+  NOT excluded; only new short kernel words at unbounded depth excluded.
+- **G3g-2 (PROVED):** tight level m with J_m word length≤16:
+  |B8(G_j)|≥|B8(G_{j-1})|+1 for j=2..m, hence
+  |B8(G_m)|≥|B8(P)|+m-1 and m≤1+|B4(P)|^2-|B8(P)|. Valid.
+- **G3g-3 (COMPUTATIONAL):** q11 pure-V B8=520,54 fibers,min pair
+  length12, section states {I,M}, M_2^2=1 finite stab; 11-adic odometer
+  persistent a^11 nonfinite but E_cl=17 beta .354 excluded; 3-adic chain
+  a^9->a^3; A4 C2 tight table. Valid data.
+- **O8 G3g-4/G3g-5 (COMPUTATIONAL + conditional):** exact 33 class-2
+  quotient census canonical generators: order64 p2 d3 10 groups
+  E_cl=22>16 conditional elimination if actual image tuple covers Q;
+  remaining 23 Q E_cl≤14 need gamma3-delay/short class argument;
+  generic order64 canonical+40 random minimal triples B8=64 E=22;
+  dependent triple gives order32 subgroup warning. O8 remains GOAL.
+- **G3g-6 (PROVED UNDER HYPOTHESES tight+nonfinite):** global
+  section-state M_2=L_2∩J_2 nontrivial with word length≥9; g=1 cyclic
+  stage fails/collapses; g=2 case split: none collapses, one-section
+  root order o≤8 collapses, o≥9 needs persistent s^o delayed, both
+  sections needs J2 delayed≥9. Structural reduction only, no numeric
+  P-independent threshold. Valid.
+- **G3g-7 (PROVED):** root-multiplicity bound
+  M_2(C)≤1+m(1)+∑_q m(q)m(q^{-1}). If root map injective, avoids 1,
+  R∩R^{-1}=∅ then B2∩K={1}, M=1,u=D=0; with one root-identity state
+  M≤7. Extends central M=1 to injective antipodal-free regime; no
+  uniform cap in duplicate/inverse-pair regimes. Valid.
+- **G3g-9/G3g-10 (observation/computational):** inert fixed-letter
+  extension of q11 pure-V is multi-orbit non-twin tight stage-numerical
+  g=2 with no splitting and finite stabilization (degenerate inert orbit);
+  A=4 C2 tables tight non-twin no splitting. Non-degenerate moving
+  non-twin splitting remains GOAL.
+- **Open G3:** O6 persistent old-lift / delayed branch exclusion; O8 23
+  residual Q + all-triple check for order64; O1/O7 g=2 delayed branch;
+  O2 uniform M in non-injective regimes; O4 nondegenerate moving orbits.
+
+## G2f report integration (2026-12-17)
+Report `docs/agent_g2f_report.md`; scripts `scripts/g2f_*.py`; outputs
+`output/g2f_*.json`.
+- **q9 binary H-section (PFEC + PROVED):** all 117 length≤8 root
+  relators have zero H-column functional, so all short root relators
+  trivial in G2 for all 2^18 binary masks. Lemma G2f-1 (PROVED):
+  affine model G2≤C9^A⋊P9, H^d and H^{d-9} (unit d∈{1,2,4,5,7,8}) in
+  B8 same root r^d; conjugate iff c=κ(H^9)∈(1-r^d)J2; if k units fail
+  membership, E_cl(B8)≥13+k, so k≥4 clears ≥17. 14 sample masks exact
+  certificates: 12 have k=6 (≥19); g2c LB28; near-tight LB16 plus
+  explicit certified non-conjugate pair -> ≥17 (known exact24). No
+  E≤16 candidate; universal all 2^18 masks remains GOAL.
+- **q9 full P9 sections (PFEC rotation + COMPT V):** all 117 relators
+  leave e_H∈(Z/9)^18 free; e_M rank16 with rank-2 free kernel
+  e_M(0)=-e_M(1), e_M(6)=-e_M(7); V-part F2 system rank36 kernel180 on
+  10 sampled rotations (computational only); sampled scope explicit.
+- **q11 extra roots (PFEC 72 + COMPT 38):** over 72 κ(H11)=0 roots,
+  all tested standard long relators vanish identically on E; under
+  standard P11 presentation on triple {H,M,S}, κ(J2)=0 so J2≤kerκ is
+  elementary abelian 2 (delayed 2-kernel exclusion remains GOAL).
+  Over 38 module-failure roots fresh trials: comm1..9 zero; comm10/modprod
+  in H11 rowspace; standard module no larger than H11 on sampled
+  solutions; S-targets leave module on 8/38 in fresh trials
+  (selection-dependent). Linear relaxation only.
+- **q5 edge boundary (exact/COMPT):** known order-10 finite example
+  |G2|160 E=16 excluded by saturation1, ratio1.013, finite; even variant
+  E=18; 8-mask batch no unsaturated order10 E≤16; two_alt LB14 has
+  image order5 not edge. Non-finite unsaturated order2/10 edge remains
+  GOAL.
+- **G2 open after G2f:** universal q9 binary all masks; q9 V-rank
+  symbolic/all + discrete state names; q11 delayed 2-kernel under E≤16;
+  multiple extra states; q5 unsaturated order2/10; q11 exact classes.
+
+## Route A8 report integration (2026-12-17)
+Report `docs/agent_routeA8_report.md`; script/output
+`scripts/routeA8_derived_depth.py`, `output/routeA8_derived_depth.json`.
+- **A8-RA29 (PROVED, audited):** level kernel bound
+  ell_{n-1}≤ell_n≤ell_{n-1}+M_d (M_d=ell(S_d), M2=1,M3=2,M4=3 for
+  d≤4); binary increments 0/1, ternary can jump2 (Hanoi3
+  delta(2)=delta(3)=2). Valid.
+- **A8-RA30 (PROVED):** general solvable level groups
+  δ(k)≥min{n:log2|G_n|≥k+1}; p-group towers
+  log_p|G_n|≥2^k when (G_n)^{(k)}≠1, so
+  δ(k)≥min{n:log_p|G_n|≥2^k}. Binary D'-NF forces
+  log2|G_n|≥2^{c√n} along subsequence; polynomial level order fails
+  D'-NF. Bellaterra linear bits force δ(k)≥(2^k+5)/3 asymptotically
+  (δ(8)≥87), confirming VF fails D'-NF. Valid.
+- **A8-RA31 (PROVED UNDER HYPOTHESES):** regular branch K finite-index
+  normal K≤St1, K^d≤ψ(K): (K_{n-1})^d≤K_n≤(G_{n-1})^d, index
+  ≤[G:K]^d, derived inclusions; bounds increments but no rate alone.
+  Basilica weak branch over B' not directly covered. Valid.
+- **A8-RA32 (PROVED UNDER HYPOTHESES):** commutator-depth recurrence
+  G'≥St(m0), St(m)'≥St(m+c), strict stabilization => G^{(t)}≥
+  St(m0+(t-1)c), δ(t)=O(t), ell_n≥c'n. Finite-level Grigorchuk c=2
+  at G4; Basilica/Bellaterra fail tested truncations diagnostics only.
+  Valid conditional.
+- **COMPUTATIONAL:** Grigorchuk ell n1..8 1,2,3,3,4,4,5,5 δ{2,3,5,7};
+  Basilica 1,2,2,3,4,4,5,6 δ{2,4,5,7,8}; GS3 1,2,3,4; FG 1,2,3;
+  Hanoi3 ell1=2 ell2=4; Bellaterra n1..15 linear bits and ell to4;
+  tiny a2t/a3t tables. Finite data not asymptotic proofs; mixed-prime
+  degree3 evades p-group RA21 bound. Valid scope.
+- **Refined D'-NF gate:** non-solvable non-VF residually solvable
+  tower (if some level non-solvable D' trivial); exclude solvable
+  (RA1), VF (Bellaterra/RA4), finite. Necessary order growth constraints
+  above. Open obligations O3a branch/weak-branch recurrence, O3b classify
+  a2t/a3t tame towers (a2t_a15d2e5ada etc), O3c rule out log/poly order
+  non-solvable non-VF, O3d all-k vs subsequence/rate.
+
+## Route A7 report integration (2026-12-17)
+Report `docs/agent_routeA7_report.md`; scripts `scripts/routeA7_*.py`;
+outputs `output/routeA7_checks.json`, `routeA7_scaling.json`.
+(Label disambiguation: A7's lemmas numbered A7-RA29..32 to avoid
+collision with A6 RA29-35 and A8-RA29..32.)
+- **A7-RA29 (PROVED, audited):** finite-state obstruction to linear
+  depth markers: common target level n, level-n localized nontrivial
+  word length L at depth j with n-j>E(L) gives j+1≤|B_L|; marker sets
+  with total cost R have k(R)=o(R); no Ω(R) markers with O(R) cost.
+  Audit: common target level required; no explicit O(R/log R) rate
+  claimed. Valid.
+- **A7-RA30 (PROVED):** no A=1 branching localization: nontrivial fg
+  K with exact K^d≤ψ(K) has embedding constant A≥2 (A=1 injects L_m
+  into finite Y for all m). Kills A=1 alternative in O1/O2. Valid.
+- **A7-RA31 (PROVED):** prime d=p p-group partition cap
+  τ(G_r)≤B_p(p^r)≤p^{r(r+1)/2}; localized t≤B_p(p^r), so positive
+  density t=Ω(R) requires r=Ω(√log R); constant/loglog windows
+  impossible. Exact B_2/B_3 tables verified. Valid prime scope.
+- **A7-RA32 (GOAL + counterexamples):** O1/O2 collapse to exact
+  finite-state localized-type-supply predicates LTS/LTS-mult/WS at
+  feasible shallow window Ω(√log R)≤r≤O(log_d R), with Θ(R) multiset
+  realization budget. Counterexamples: depth markers impossible,
+  A=1 impossible, too-small windows capped, unqualified non-branch/
+  Bellaterra saturates, target-level stationarity false. Open.
+- **COMPUTATIONAL scaling:** no positive-density localized supply
+  witnessed; Grigorchuk depth1 t=10 R24, Basilica t=14 n6 R12 (finite
+  point), GS3 t=1 R16, Bellaterra saturates t=3. Finite BFS not
+  asymptotic proof.
+
+## Route B6 report integration (2026-12-17)
+Report `docs/agent_routeB6_report.md`; scripts `scripts/routeB6_*.py`;
+outputs `output/routeB6_shell_conjugacy.json`, `routeB6_global_bounds.json`,
+`routeB6_audit.json`.
+- **RB34 (PROVED free/free-product; conditional quotient):** exact
+  cyclic-reduction counts c_R(F2)=Theta(3^R/R),
+  c_R(C2*C2*C2)=Theta(2^R/R); new cyclic classes lengths R+1,R+2 give
+  Δc_R=Omega(λ^R/R), so shell ratio ≥1+c0 uniform. Under exact
+  free-conjugacy ball control FC, A_new+A_split≥c0 f_H(R) solves
+  RB26.2; unconditional for F2 and Bellaterra C2*C2*C2. Exact shell
+  ratios F2 4.61,5.90; C2^3 2.54,2.87,3.11. Valid.
+- **RB35 (PROVED/COMPT):** actual W3,W4 fail FC at radius1: generator
+  classes {X,Xi},{Y},{Yi} (4 incl id vs 5 free). W3 GAP confirms
+  X~X^-1. R8 free ball 13121 but invariant merges 7020/13121=53.5%
+  W3 (228 classes over702 free classes) and 4770/13121=36.4% W4
+  (170 over450). Failure massive not boundary. Composite point fibers
+  R10 alternating 1/32/2053 (W4->W3/W2/W1), fixed1/5/1484; no subexp
+  asymptotic bound.
+- **RB36 (PROVED/COMPT/CONDITIONAL):** M_{D,j}≤max_D b_D≤
+  N_{D,j}^{glob} F_{W_j}^{max}(B_j). R10 checks pass/tight at injective
+  projections (W4->W3 M35≤690=1*690; W4->W1 2270≤39416≤2053*20;
+  fixed 701≤28276≤1484*20). Conditional worst-case M needs UNIFORM
+  subexp F_Q^max AND N_glob; typical FC alone insufficient because
+  free max fibers exponential: F2 max fiber exp((log3/2)R+O(logR)),
+  C2*C2*C2 exp((log2/2)R+O(logR)). Moving M grows 5,62,355 / 5,27,125
+  and 2270/701 at R10. Valid.
+- **Remaining Route B:** B-G1 shell bound for actual W_m despite FC
+  failure; B-G2 asymptotic subexp composite N_glob or moving-bottom
+  density; B-G4 uniform subexp max fiber/worst-case M.
+
+## Route C5 report integration (2026-12-17)
+Report `docs/agent_routeC5_report.md`; scripts `scripts/routeC5_*.py`;
+outputs `output/routeC5_structural_bounds.json`, `routeC5_kernel_access.json`,
+`routeC5_finite_class_obstruction.json`.
+- **C5-1 (PROVED, audited):** wreath exponent E_n=exp(W_n(d))≤L_d^n,
+  L_d=lcm(1..d). For normal N with G_n/N abelian:
+  F_N(R)≤o_N=[G_n:N C_G(N)]≤E_n^r≤L_d^{nr}. At critical depth
+  d^n≤CR, F_N(R)≤(CR)^{r log_d L_d} polynomial in R for all finite-state
+  automata. Valid.
+- **C5-2 (PROVED):** critical-depth SD reduction: geometric R_j,
+  n_j with d^{n_j}≤CR_j, |B_{R_j}(G_{n_j})|≥e^{cR_j}; if N_j=G_n'
+  abelian or inner defect M_N(2R_j) subexponential, then
+  E_cl^{G_n}(B_{2R_j})≥exp((c-o(1))R_j), hence SD/T. Valid conditional;
+  critical-depth exponential level-ball growth unproven (lamplighter
+  illustrates failure at n~logR).
+- **C5-3 (PROVED):** double-defect factorization
+  |L_R|=avgM_N d_N=F_N avgM_N c_N≤M_N F_N c_N. For abelian N M=1;
+  nonabelian N needs both outer F_N and inner class-size defect M_N
+  controlled. Small branch tables M≤8 at R8 modest/computational. Valid.
+- **C5-4 (PROVED UNDER HYPOTHESES):** general conjugation-path access:
+  N elementary abelian normal, c∈N length≤l, a length1, independent
+  c_k=a^k c a^-k for 0≤k≤p => |B_R∩N|≥Σ_{j≤s}C(p+1,j) for ls+2p≤R.
+  Verified on Basilica/GS3 kernels small levels. Valid.
+- **C5-5 (COMPUTATIONAL + conditional obstruction):** Basilica level
+  kernels K_n shortest words 2,4,4,8,8 n=4..8 ~2^{floor((n-1)/2)};
+  if persists, at critical depth shortest kernel word ~sqrt(R),
+  conjugation-path access ≤exp(O√R) despite rank Θ(R). GS3 K4 no
+  kernel word in B10. All-n proof/open arbitrary access upper bound.
+- **C5-6 (PROVED finite-group family):** cyclotomic Q_d=F_{2^d}:C_m
+  has m+1=2^d classes; every nonzero quotient coset one class, ball
+  projection sees ≤2R+1 cosets so E_cl(B_R)≤2R+2 (exact d5..7 R10=22),
+  while |B_{R_d}|≥2^{R_d/4-2} exponential for R_d=4(d-1). Not a fixed
+  finite-state family; refutes abstract exponential-growth=>class-growth
+  without finite-state/self-similarity. Valid.
+- **C-MH gates after C5:** critical-depth outer fusion controlled
+  (C5-1), critical SD conditional (C5-2); deep supercritical fusion open;
+  inner M_N nonabelian open; general access delayed (C5-5); nonabelian
+  chief/collision term with subexp fusion open; finite-group obstruction
+  C5-6 sharp.
+
+## Route D3 report integration (2026-12-17)
+Report `docs/agent_routeD3_report.md`; scripts `scripts/routeD3_*.py`;
+outputs `output/routeD3_localization.json`, `routeD3_intransitive.json`.
+- **D3-1 (PROVED, audited):** general nonabelian wreath obstruction:
+  finite nonabelian H, infinite B => H wr B not residually finite; no
+  faithful rooted-tree action of H wr Z/Z^k/F_n/H wr B. Blocks all
+  nonabelian finite lamp mechanisms. Valid (D2-1 proof).
+- **D3-2 (PROVED):** finite rigid stabilizers + level-transitive
+  self-similar => some level m all rist(v)=1; K=St_G(m) embeds as
+  diagonal subdirect product in ∏ G^{d^m} with trivial coordinate
+  kernels (for K and characteristic subgroups). Clean normal form; no
+  virtual freeness/solvability by itself.
+- **D3-3 (PROVED tame cases):** finite, polynomial growth (Gromov),
+  uniformly bounded level derived lengths, bounded exponent (Burnside
+  collapse), VF satisfy D-A'. Audit: Bellaterra finite level4 fake
+  outside-block stabilizer order4 shows finite-level scans cannot
+  decide D-A'. D-A' remains OPEN.
+- **D3-5 (PROVED UNDER HYPOTHESES):** regular branch over finite-index K
+  with bounded depth1 localization words: every K-ball local type
+  realized rigidly at fixed depth1 vertex with G-length O(K-length);
+  exponential variety in K => H-local at depth1; type-poor G =>
+  type-poor K. Depth1 only; deep routing cost unchanged. Valid.
+- **D3-6 (PROVED multiset wall):** t_l=sup_m sphere type count length l;
+  type-poor => log t_l=o(l); any independent rigid multiset union with
+  total word budget R has exp(o(R)) cycle types (colored partition
+  generating function). Thus no support/multiset counting can prove D-C
+  from type-poorness; needs non-multiset mechanism or direct
+  exponential sphere variety. Valid.
+- **D3-7/D3-8 (PROVED partial):** nontrivial self-similar group acts
+  nontrivially on L1; section closure Q^sat finite-state self-similar
+  but not quotient/finite-index controlled; D-intrans open.
+- **D3-9 (COMPUTATIONAL):** two root-S3-transitive non-level-transitive
+  ternary examples level orders/derived lengths through level6
+  (ell stabilize 3/4 in window), section quotients Q_x proper
+  subgroups (orders8 in96, 32 in192). Not counterexamples.
+
+## Route C6 report integration (2026-12-17)
+Report `docs/agent_routeC6_report.md`; scripts `scripts/routeC6_*.py`;
+outputs `output/routeC6_critical_inner.json`, `routeC6_collision_terms.json`,
+`routeC6_cyclotomic_obstruction.json`.
+- **C6-1 (PROVED, audited):** finite-state/prime-smoothness obstruction to
+  cyclotomic transitive mechanism. If N~F2^r layer of level quotient of
+  fixed alphabet a, transitive on N\{0} implies 2^r-1 | |G_n| hence
+  a-smooth; Zsigmondy forces r≤a-1 (or r=6 with a≥7). If G_n/N abelian
+  and action image generated by ≤r0 states, |H|≤L_a^{n r0}, so transitive
+  needs r≤n r0 log2 L_a+1=O(n). At critical depth exponential layer mass
+  needs r=Ω(a^n)>>n; cyclotomic mechanism impossible in fixed-alphabet
+  finite-state. Valid; scope explicit (transitive only, not unipotent/many
+  orbit).
+- **C6-2 (PROVED):** max-fibre/collision criterion
+  c_N(L_R)≥|L_R|/M_Q(R)≥|L_R|^2/Σ_C l_C^2, with M_Q max Q-class fibre;
+  M_Q≥barM_N F_N. Exponential classes need max Q-fibre subexponential.
+  Valid.
+- **COMPUTATIONAL critical-depth branch data:** C5-2(4) realisable at
+  small levels (basilica3/4 log|B|/R~.520; grig3 .607,grig4 .499;
+  gs3 L2 .366,L3 .285 unsaturated/saturated caveat). Abelian-derived
+  cases M_N=1; nonabelian cases M_N=16 (basilica4),27 (grig4) at Rcrit
+  growing sharply from level3 1,2. Full-diameter M_N growth tables
+  basilica4 1->16, grig4 2->32 while F_N stays ~1.5-3.1. Collision
+  data uneven max Q-fibres 64/98 at Rcrit weaken Cauchy bound.
+  Asymptotic M_N open, evidence may grow exponentially.
+- **Remaining C gates:** supercritical n=Theta(R) outer fusion open
+  (lamplighter critical group polynomial); inner M_N asymptotic upper/
+  lower open; nonabelian/unipotent layer exponential collision with
+  subexp max fibre open; C-MH1'/MH2a/MH2b open.
+
+## G1h report integration (2026-12-17)
+Report `docs/agent_g1h_report.md`; scripts `scripts/g1h_*.py`; outputs
+`output/g1h_dihedral.json`, `g1h_even_d2.json`, `g1h_monomial.json`.
+- **G1h-A (PROVED, audited):** odd m≥3, proper nonempty T; d=m/g≥3 odd,
+  Phi2(R)=t order d²; chi:G3→D_m^ab=C2 with chi(R)=0,chi(S)=1;
+  Psi=(Phi2,chi): G3→(Z/O)×C2. 18 words R^j,S R^j (j=-4..4, length≤5)
+  have distinct images: pure differences |j-j'|≤8<d², cosets separated
+  by chi. Hence E_cl^{G3}(B8)≥E_cl(B5)≥18 for all odd m incl m=3.
+  Closes entire G1g d=3 family and all odd-m dihedral supports. Valid.
+- **G1h-B (PROVED):** even m≥4, d=m/g≥3: d≥5 pure 17 via Phi2;
+  d=4 16 pure powers (j=-8..7) + S via chi_s; d=3 17 pure powers via
+  (Phi2,chi_r) CRT mod18 (j=-8..8 distinct mod18). E_cl≥17. Valid.
+- **G1h-C (PROVED):** even d=2 (m=2c,|T|=c): full abelian image order N
+  exact via relation lattice L; G3^ab=C_N×C_2; ball realizes
+  min(17,N) pure + min(15,N) coset disjoint => N≥9 gives E_cl≥18.
+  N=8 residual. Exhaustive m=4,6,8 all supports closed by N≥9 or
+  cycle LB≥17; m=10 all252 N=40; m=12..18 samples; N=8 persists at
+  m=12. m=2 degenerate outside window. Valid.
+- **Monomial wider d=4,5 (COMPUTATIONAL):** d=4 exhaustive 256 H-letter
+  supports: 252 LB≥17, 4 degenerate invariant masks LB13 B8=64 beta<.6;
+  d=5 69 masks same 4 low LB14 B8=146 ratio1.187; grid/random/alt-pair
+  screens; 138 low occurrences all ratio≤1.187<1.5; no F8 window
+  counterexample found. Uniform all-table proof remains GOAL.
+- **G3e-O3 clarification:** standard odd/even dihedral except even d2 N8
+  closed; abelian/cyclic general; standard monomial d≥6; residual
+  general generating sets/actions, decorated columns (shared O4),
+  even d2 N8, uniform monomial d4,5.
+
+## G2g report integration (2026-12-17)
+Report `docs/agent_g2g_report.md`; scripts `scripts/g2g_*.py`; outputs
+`output/g2g_*.json`.
+- **G2g-1 (PROVED, audited):** pair-sum obstruction: all 12 base relator
+  matrices have constant pair-sums across pairs, preserved by P9; hence
+  ell0(v)=v(0)+v(1) annihilates (1-r^d)J2 for all units d, while
+  ell0(κ(H9))=|S| mod9. If |S| not divisible9 and H9≠1, k=6 in G2f-1
+  => E≥13+6=19. Covers 213,522 masks. Valid.
+- **q9 size-9 exhaustive (PFEC):** all C(18,9)=48,620 size9 masks:
+  2 H9=1 all-even/odd LB26; 48,618 H9≠1: 47,818 21-word subset LB≥17,
+  800 LB=16 exactly parity families (6,3)/(3,6) 400 each. For all800,
+  J2=(Z/3)^9 constant per type; HH and MHH in B8 same P9 root class
+  ('d',2) and same cycle type, nonconjugate for all9 conjugator roots
+  (fixed F3 membership fails) => E≥16+1=17. Universal q9 binary
+  conclusion: E_cl≥17 for all 262,140 H9≠1 masks. Empty/full H9=1
+  finite P9 E13 out of non-finite window; all-even/odd LB26. Valid.
+- **q11 (conditional/COMPT):** 2-kernel visibility reduction: if
+  nonzero 2-kernel element is H11 or S11 for rotation-root state and
+  abelian-visible, ord χ is 22≥17 cleared by G2b-2; derived-invisible
+  2-kernel remains GOAL. Five two-extra-root probes (4 zero-zero+1
+  zero-fail) rank67/dimE21, all tested long relators vanish on E,
+  computational sample only. Tight E=16 class implications via Lemma27
+  fiber conjugacy: extra state conjugate to standard lift; minlen≤7
+  word-redundant; 386 roots minlen distribution 8:94,9:96,10:88,11:56,
+  12:36,13:14,14:2. Exact classes infeasible. Valid conditional scope.
+- **q5 acyclic finite tower (PROVED):** three-state I,H,M acyclic with
+  H sections in {M,I}, M root-only: all sections {I,M}, M²=1, so G_n
+  embeds P5×{I,M}^{10} order≤81,920 for all n≥2; levels stabilize
+  finite; covers all known order-10 edge examples and batch. Non-finite
+  candidate must have cyclic state-transition graph. Known edge E16
+  excluded by saturation/ratio/finiteness; even variant E18. Valid.
+- **F8-G2 status:** q9 binary H-section family CLOSED universally
+  (H9≠1 E≥17; H9=1 4 masks finite/LB26). Remaining G2: q11 derived-
+  invisible delayed 2-kernel, multiple extra-state general, q11 exact
+  classes, q5 cyclic unsaturated edge.
+
+## Route B7 report integration (2026-12-17)
+Report `docs/agent_routeB7_report.md`; scripts `scripts/routeB7_*.py`;
+outputs `output/routeB7_shell_mechanisms.json`, `routeB7_bounds.json`,
+`routeB7_audit.json`.
+- **RB37 (PROVED bookkeeping/COMPT):** new top classes split disjointly
+  M1 lift over old quotient point, M2 new quotient point in old quotient
+  class, M3 new quotient class; M1+M2=A_split, +M3=Δf. Target data:
+  m2 (39,0,0); m3 (129,226,384); m4 (0,1208,4350), projection injective
+  =>M1=0, A_split entirely quotient-class enlargement (52502 new
+  quotient points old class collapse to1208 top classes). Valid.
+- **RB38 (PROVED):** ball-size sandwich
+  ceil(|B_H|/|B_Q|)≤N_glob≤|B_H|-|B_Q|+1. R10 W4->W1 alternating
+  lower1967 actual2053 upper117902; fixed1413/1484/84694; W4->W3=1.
+  Pointwise subexp N forces top/bottom word-growth rate matching
+  (audit note: to infer asymptotic rate equality use liminf top vs
+  limsup bottom or convergent rates; fixed bounded bottom gives
+  exponential N). Valid.
+- **RB39 (PROVED):** centralizer-orbit bound
+  |[x]∩B_{R0+2t}|≥|B_t|/|C_H(x)∩B_{2t}|. F2 gen centralizer <X>
+  gives exp((log3/2)R-O(logR)); C2*C2*C2 involution gives
+  exp((log2/2)R-O(1)); odometer C=H gives bound1. Thus typical FC
+  cannot supply uniform subexp max fiber. Valid.
+- **RB40 (PROVED/COMPT/GOAL):** moving M lower anchor
+  M_{D,j}≥f_D/f_j≥|B_D|/(F_D^max f_j), complementing RB36.1 upper.
+  Moving data 5,62,355 / 5,27,125 and R10 2270/701; avg ratio modest
+  1.35-2.08. Odometer M=1 vs fixed-degree growing shows finite-state
+  alone no force. Uniform max fiber/moving M open.
+
+## Route A9 report integration (2026-12-17)
+Report `docs/agent_routeA9_report.md`; script/output
+`scripts/routeA9_ra32_and_tame.py`, `output/routeA9_ra32_and_tame.json`.
+- **RA33 (PROVED UNDER HYPOTHESES, audited):** regular branch over
+  finite-index normal K≤St(1), K^d≤ψ(K), K≤G'; if St(r)≤K' then
+  St(m+r)≤St(m)' for all m via K^{d^m}≤ψ^m(St(m)) and injectivity ψ^m.
+  Thus RA32 with m0=c=r gives all-level linear delta(t)≤rt+1,
+  ell_n≥n/r-O(1). Reduces to congruence-density St(r)≤K'. Valid.
+- **Named branch status:** Grigorchuk/GS3/FG regular branch K, K'
+  nontrivial finite-level cert, just infinite literature; conditional
+  on CSP St(r)≤K'. Hanoi3 K unknown/not just infinite map D∞; Basilica
+  regular-branch H1 impossible (B/B'~Z² infinite vs finite-index St),
+  needs weak-branch argument. Audit caveats explicit; no CSP assumed.
+- **a2t_0a03c6c6c6 (PROVED classification):** exact finite-state
+  section-word BFS identities x³=1,[z,w]=1,xwx^-1=z^-1,xzx^-1=z^-1w,
+  ywy^-1=zw^-1, yzy^-1=z with z=y²,w=(xy)². N=<z,w>=St(1) abelian,
+  G/N≅S3, ell(G)=3; order recurrence E_n(z)=E_n(w)=n-1 proves z order
+  2^{n-1} on level n, so G infinite; delta(1)=1,delta(2)=2,delta(k)=∞
+  k≥3. Solvable control, not D'-NF counterexample. Valid.
+- **a2t_a15d2e5ada (COMPUTATIONAL through n8):** orders 3*2^{3n-3}
+  n≥3; ell=2,3,3,4,4,4,4,5; pattern ell_n=2+floor log2 n, delta
+  1,2,4,8; root-transitive not level-transitive. Pattern only, no
+  non-solvability/VF proof; exact open tests.
+- **RA36 (PROVED):** subsequence D'-NF suffices for RA5 contradiction;
+  all-k upgrade under bounded subsequence ratio; RA33 gives all-k
+  linear branch. Refined D'-NF into branch/LT/general; obligations
+  O3a-O3d.
+
+## G2h report integration (2026-12-17)
+Report `docs/agent_g2h_report.md`; scripts `scripts/g2h_*.py`; outputs
+`output/g2h_*.json`.
+- **q11 structure (COMPUTATIONAL):** 12 sampled κ(H11)=0 roots all
+  dimE=21 with HM projection dim21, zero projection kernel, same
+  21-dim subspace B_HM; e_S uniquely linear in (e_H,e_M). Fail-root
+  sample dimE24/25 HM rank23. Explains G2g probes dimE21; not a
+  theorem for all72/multi-state. Visibility reduction restated
+  conditional (H11/S11 visible -> order22 clear; derived-invisible
+  open). Tight E=16 class implications via Lemma27 restated.
+- **q5 cyclic probes (COMPUTATIONAL):** four cyclic H-self perturbations
+  none order2/10 E≤16: LB22/18/26 with Ab[25]/[5], or H image5.
+  General cyclic unsaturated edge remains GOAL; acyclic theorem PROVED
+  acknowledged.
+- **q9 discrete state names (COMPUTATIONAL):** 9 sample masks full
+  117-relator V-system in {I,H,M}: e_M=0, binary e_H, I/M choice at
+  zero-rotation slots gives F2 y_a with V=v_m; short V-equation rank0
+  on all samples. g2c mask with M section letter3: M²=1,[M,M^H]=1,
+  B8=494, root classes13, cycle LB28. Sampled/linearized only.
+- **q11 exact classes:** pure-rotation cycle-sum condition for
+  H11=H6 H-5 automatic (6E_b=-5E_b mod11); V uncontrolled; exact
+  class enumeration infeasible.
+- No new universal theorem; G2 gates remain as after G2g.
+
+## G1i report integration (2026-12-17)
+Report `docs/agent_g1i_report.md`; scripts `scripts/g1i_*.py`; outputs
+`output/g1i_even_d2.json`, `g1i_monomial.json`, `g1i_g3e.json`.
+- **G1i-A (PROVED, audited):** even d=2 (m=2c≥4, |T|=c, O=4c):
+  every column of relation matrix A has zero alternating sum (c·1
+  cancels; rho=-a-1 parity-reversing cancels b; D_m orbit preserves).
+  For Au=O w=4c w, weighted sum gives Σ(-1)^a w_a=0 => Σw even;
+  unweighted sum gives S=cu0+Σui=2Σw divisible4, so
+  l(u)=m u0+2Σui=2S divisible8. Thus 8|N (N finite nonzero via
+  R^{8c}=1). Valid.
+- **G1i-B (PROVED):** N=8: B8 realizes 8 pure jX and 8 coset Y+kX
+  disjoint abelian images (16 classes); word w=S R S R^{-1} length4
+  has abelian image0 but root r^{-2}≠1, supplying nonidentity class
+  over image0 -> 17 classes. N≥16: min(17,N)+min(15,N)≥31 images.
+  Combined G1h-B (d≥3), ALL even m≥4 dihedral template supports have
+  E_cl≥17. With G1h-A odd, full standard dihedral template closed for
+  all m≥4 (all proper T); m=2 cyclic order8 beta.26/ratio1 outside.
+  Valid.
+- **Monomial d4,5 (COMPUTATIONAL):** unconditional E_cl≥17 FALSE for
+  all tables: root-only/invariant exact E_cl=13 (d4 order64),
+  14 (d5 rootonly/full-T order160),16 (d5 alt root-only order160);
+  all finite/rootlike fail stage beta<.6 or ratio≤1.187<1.5.
+  Pair-LB<17 not exact: H0_THfull pairLB16 but exact E_cl=26 order128.
+  Screens: d4 exhaustive256, d5 samples, 240 random tables all reach17;
+  138 low occurrences ratio<1.5. Uniform all-table dichotomy GOAL.
+- **G3e-O3 clarification:** standard dihedral all m≥4 closed; abelian/
+  cyclic general; affine standard; monomial d≥6; root-only dihedral
+  finite D_m gives E_cl≤10 odd/≤11 even, showing arbitrary-decoration
+  E_cl≥17 false without nondegenerate/stage hypotheses. Remaining
+  GOAL: arbitrary generating sets/non-regular transitive actions,
+  decorated depth columns (O4), monomial d4,5 all-table dichotomy,
+  delayed O2/O6.
+
+## Route D4 report integration (2026-12-17)
+Report `docs/agent_routeD4_report.md`; scripts `scripts/routeD4_*.py`;
+outputs `output/routeD4_audit.json`, `routeD4_section_pro2.json`.
+- **D4-1/D4-2 (PROVED, audited):** bounded automaton support K gives
+  total section-word length L_h(w)≤K R at every level; cycle return
+  products around top permutation cycles have total budget ≤KR and
+  determine higher-level cycle type via wreath formula. Valid.
+- **D4-3 (PROVED/CONDITIONAL):** under type-poorness top cycle types
+  ≤e^{εR}, local colors subexponential; at fixed top cycle type cycle
+  products yield only exp(o(R)) types unless assignment multiplicity
+  across many distinct top cycle lengths escapes (caveat stated). No
+  pure support/cycle-product counting proof of D-C. Valid conditional.
+- **D4-4 (PROVED):** binary level-transitive self-similar G≤Aut(T2)
+  with rist(0)=rist(1)=1: St_G(1) subdirect with trivial coordinate
+  kernels => Goursat graph of isomorphism H0≅H1. For d≥3 abstract
+  non-graph subdirect K={φ(g)φ(h)φ(k)=1} in H³; first-trivial level
+  m>1 has ≥4 vertices. Does not prove D-A'. Valid.
+- **D4-5 (COMPUTATIONAL):** finite-quotient Goursat tests clean for
+  lamplighter/Z², fake kernels Bellaterra (2 at L3,4 at L4) despite
+  infinite trivial rist. Scans cannot decide D-A'.
+- **D4-6/D4-7 (PROVED/CONDITIONAL):** pro-2 root stabilizer section
+  quotients are 2-groups hence cannot be level-transitive on ternary
+  tree (3∤2^a). PROVED for a2t_0a03 (A9 solvable length3) with Q_x
+  orders 2,4,8; conditional/computational for a2t_a15 (formula order
+  gives St1 pro-2, Q_x 2,8,32; log pattern open). D-intrans open.
+
+## Route C7 report integration (2026-12-17)
+Report `docs/agent_routeC7_report.md`; scripts `scripts/routeC7_*.py`;
+outputs `output/routeC7_asymptotic_bounds.json`,
+`routeC7_diameter_entropy.json`, `routeC7_inner_obstruction.json`.
+- **C7-1 (PROVED, audited):** critical-depth ball growth reduces to
+  diameter bound diam(G_nj)≤C a^{nj} plus positive entropy
+  log|G_nj|≥γ a^{nj}; then R_j=Ca^{nj} full-ball gives
+  |B|≥e^{(γ/C)R_j}. Converse critical ball growth implies positive
+  entropy. Valid.
+- **C7-2 (PROVED):** unipotent rank bound: Q finite p-group generated
+  r0, N elementary abelian Fp-rank m normal with Q/N abelian; action
+  image H abelian p-group unipotent order≤p^{ceil log_p m}≤pm, so
+  o_N≤(pm)^{r0}, F_N≤(pm)^{r0}. At n=Θ(R) and m=O(n), F_N=O(R^{r0})
+  polynomial supercritical outer fusion. Valid; scope non-elementary/
+  nonabelian N open.
+- **COMPUTATIONAL:** exact small-level diameters/entropy branch and
+  a2t_e18bc378b8 (level2 order324 diam10 ball323 rate.642; level3
+  order708588 diam21 full ball rate.499; level4 entropy.451, diameter
+  uncomputed). Atlas fixed-alphabet metabelian max log2|G_n'|/n=1.585
+  support m=O(n) empirically (growing-degree towers excluded). Inner
+  defects: a2t level2 N order81 Mmax9 max Q-fibre36; branch critical
+  M_N jumps 1->16 basilica,2->27 grig level3->4; centers small |Z|4.
+  Diameter asymptotic, M_N/M_Q bounds, max-fibre collision term open.
+
+
+## 2026-12-17 Route A10 integration (audited)
+Files: `docs/agent_routeA10_report.md`, `scripts/routeA10_tame_and_branch.py`, `output/routeA10_tame_and_branch.json`.
+- **A10-RA37 (PROVED, conditional):** for root transposition `w`, `ord_n(w)=2*ord_{n-1}(w')` for its 2-cycle return product `w'` (if `w'` is return product; exact divisibility sufficient). Induction: if all `w_k` (`w_0=y`, `w_{k+1}=return(w_k)`) have nontrivial root permutation, `ord_n(y)>=2^n`, so `y` has infinite order and `G=⟨x,y⟩` infinite. **Conditional:** computationally root permutations alternate transpositions and lengths double for `k=0..6` (to length 128); all-`k` invariant not proved.
+- **A10-RA34 (PROVED):** if `[G:G']=∞`, no `H<=G'` contains any finite-index level stabilizer `St_G(r)`. Structurally blocks RA32-H1 and A9-RA33 CSP `St(r)<=K'` whenever `K<=G'` and `G/G'` infinite (Basilica `B/B'≅Z^2`). Grigorchuk/GS3/FG abelianizations finite (8,9,9), so not obstructed; CSP `St(r)<=K'` still open. Hanoi3 open. (Numbered `A10-RA34` to avoid A6 RA34 collision.)
+- **COMPUTATIONAL:** `a2t_a15`: orders through `n=8`, `|G_n|=3*2^{3n-3}`, `ell=2+floor(log2 n)`, `delta(1..4)=1,2,4,8`, `ord_n(y)=2^n`; solvable/VF status open. Atlas survey 144 records, 34 slow-order with `derived2>1`; tiny tables: binary `a3_cafed8347d`/`a3_b6433869c4`/`a3_cc0577ec6c` `ell=(1,2,2,3)` through level4; `a3t_d50e0cd179`,`a3t_22a0fb4116` `ell=(2,3,3)`; `a2t_d9454a4d19` metabelian to level3; `a3t_23245363e4` finite.
+- **Audit:** RA37 divisibility argument valid (root transposition order2; even powers reduce to return product on depth n-1); RA34 tautological finite-index argument valid; no all-`k`, solvability, VF, or CSP claim overclaimed. `ell_n=2+floor(log2 n)` is finite-level pattern only; if `G_n''` order `2^{3n-5}` persists, RA21 forces `ell_n=O(log n)` and exponential `delta`, violating D'-NF only if non-solvable non-VF.
+
+
+## 2026-12-17 Route B8 integration (audited)
+Files: `docs/agent_routeB8_report.md`, `scripts/routeB8_{centralizer,mechanisms10,audit}.py`, `output/routeB8_*.json`.
+- **RB41 (PROVED counting / COMPT):** two-level shell inequality `(r_D-u_D)/F_shell^max(D)≤b_D≤r_D`, summed `M2≥(r_old-U)/F_shell^max`. W3 R8→10: `(M1,M2,M3)=(768,2090,786)`, 63,976/72,080 new W2 points in old W2 classes; W4: M1=0, M2=1208 from 52,502 new W3 points in old classes, M3=4350. Valid counting; U/absorption and local fiber bound open.
+- **RB42 (PROVED / COMPT):** exact permutation-enumeration centralizer balls `C_{W_D}(X)∩B_{2t}`: W2 5,9,9,9,11 at R2..10; W3,W4 4t+1 at R2..8. RB39 yields rigorous actual-tower Fmax lower bounds W2 B11≥39, W3/W4 B9≥10. Finite radii only; asymptotic centralizer growth unproved.
+- **RB43 (PROVED rate condition / COMPT):** `N_{D,j}^{glob}≥|B_R(W_D)|/|B_R(W_j)|`. At R10 W4→W1 rate gap 0.758 alt/0.725 fixed (N=1967/1413 lower; actual 2053/1484) excludes fixed W1 bottom asymptotically when top growth exponential and W1 bounded; W4→W2 gap .036/.003 (actual N 32/5); W4→W3 gap 0, projection injective N=1, shifts density to moving quotient. Rate matching necessary not sufficient; scope finite window.
+- **RB44 (PROVED obstruction / GOAL):** uniform subexp max fiber implies every fixed short x has `log|C(x)∩B_{2t}|≥log|B_t|-o(t)`; odometer satisfies (polynomial growth), free/free-product fail, W3/W4 small in window. Alternatives centralizer explosion vs small centralizer forcing exponential max fibers open. No closure of B-G1..4.
+- **Audit:** counting bounds valid; RB39 orbit inequality valid (free action of B_t on conjugates modulo C(x)∩B_{2t}); centralizer counts exact. RB43 "must use moving bottom D-1/D-2" holds only at computed W4 window; other moving-bottom rates not asymptotically bounded. No promotion to T/F8.
+
+
+## 2026-12-17 Route D5 integration (audited)
+Files: `docs/agent_routeD5_report.md`, `scripts/routeD5_audit.py`, `output/routeD5_audit.json`.
+- **Growth correction (PROVED literature):** Grigorchuk and Fabrykowski–Gupta have intermediate word growth, not exponential; earlier Route D/D2 exponential-branch listing of Grigorchuk withdrawn. Exponential bounded branch cases are GS3, Basilica, Hanoi3 (+ VF Bellaterra); GGS/FG outside T's exponential-growth hypothesis.
+- **D5-1 (PROVED):** level-type-poor (uniform over levels `tau_n(R)≤e^{εR}`) ⇔ new sphere types per exact length `s_l` satisfy `log s_l=o(l)`; conversely subexp `s_l` ⇒ `tau_n(R)≤Σ_{l≤R}s_l≤e^{2εR}`. So H5 sphere variety is equivalent to type-richness, not weaker.
+- **D5-2/D5-3 (COMPT / PROVED-CONDITIONAL):** branch audit: GS3 K=G' index9, Grigorchuk K index16, FG K=[G,G] finite-index for D3-5; Basilica weak over infinite-index B' (no finite-index depth-1 localization); Hanoi conditional. Named ball h_type GS3 .368 R8, Basilica .458 R12, Hanoi .307 R14, FG .243 R14, Bellaterra .321 R8 (finite-window). Depth-1 localization transfers type-poorness to K and multiset wall prevents independent localized copies from creating exponential types; D-C remains open.
+- **D5-4/D5-5 (PROVED):** just-infinite VF ⇒ virtually cyclic; f.g. abelian just-infinite ⇒ Z. Diagonal subdirect normal form with trivial coordinate kernels (D3-2/D4-4); Goursat graph for binary level1; abstract non-graph subdirect relation `φ(x)φ(y)φ(z)=1` for d≥3/m>1; no classification theorem.
+- **D5-6 (COMPT):** finite-level normal-closure indices inconclusive (Bellaterra 4,4 despite infinite-index normal; lamplighter 2,2; Z² auto98 4,4,8).
+- **D5-7/D5-8 (PROVED/CONDITIONAL):** a2t_0a03 Q0=<y>, Q1=<xy>, Q2=<yx,xyx^{-1}> (2-groups), symbolic sections sec(y)=(y,y,x), sec(xy)=(xy,xy,x²), sec(yx)=(x²,yx,yx); all section closures equal G, so raw quotient and closure reductions both fail. a2t_a15 pro-2 at computed levels; all-level closure open.
+- **Audit:** D5-1 proof valid because type-poor is uniform in level; D5-4 proofs valid via F_r' characteristic normal infinite-index; D5-7 symbolic sections checked (x^3=1, x^{-1}=x^2) and closure algebra valid; no D-C/D-A'/D-intrans closure claimed.
+
+
+## 2026-12-17 Route D6 integration (audited)
+Files: `docs/agent_routeD6_report.md`, `scripts/routeD6_audit.py`, `output/routeD6_audit.json`.
+- **D6-1 (COMPT):** finite-window new sphere types: GS3 L4 R≤10 `2,1,0,3,0,3,0,5,0,3` (cum 17); Hanoi3 L4 R≤10 `1,1,1,1,1,3,2,2,3,9` (cum 24, log s10/10=.220). No all-R rate.
+- **D6-2 (negative audit):** aut(T_h) cycle lengths are d-smooth (binary h+1; ternary 3-smooth count 7,19,37,62,93 at h=2,4,6,8,10, polynomial in h); free decoration `binom(q+R,R)` can be exponentially large at large h but not realizable: total section-word budget ≤KR (D4-1), arbitrary depth-h placement needs Cover/routing which fails (RA18); free count is not a lower bound on realized sphere types.
+- **D6-3 (PROVED obstruction):** Basilica B' infinite index (B/B'≅Z²) so finite-index linear word-metric equivalence D3-5 fails; weak-branch localization missing.
+- **D6-4/D6-5 (PROVED):** f.g. just-infinite with infinite abelianization ⇒ Z (G' nontrivial ⇒ finite index ⇒ abelianization finite; abelian just-infinite ⇒ Z). Just-infinite finite-rigid counterexample to D-A' must have finite abelianization and non-solvable diagonal subdirect K=St(m) with every K^{(i)} finite index; if some K^{(i)}=1 then virtually solvable (D-A' holds).
+- **D6-6/D6-7 (PROVED):** local transitivity criterion; for d=3 intransitive subgroup S3 fixes a letter, first split gives spine orbit of size |O| (equivariant unique/any fixed child). Only proved for d=3; for d≥4/5 intransitive subgroups need not fix a point.
+- **D6-8/D6-D (COMPT/GOAL):** orbit counts a2t_0a03 1,2,4,8; a2t_a15 1,2,4,9; LT a2t_78170470ab 1,1,1,1; first-split local child <id,(23)>, orbits [1,2]; proposed tame-or-type-rich split dichotomy D6-D unproved.
+- **Audit:** D6-6 proof valid; D6-7 equivariant spine construction valid for d=3; discard garbled d≥4 parenthetical; D6-2 cannot be a theorem of unrealizability beyond budget/Cover blockers, treat as negative methodological audit. No D gate closed.
+
+
+## 2026-12-17 Route B9 integration (audited)
+Files: `docs/agent_routeB9_report.md`, `scripts/routeB9_*.py`, `output/routeB9_*.json`.
+- **RB45 (PROVED rate / COMPT):** if `|B_t|≥e^{βt-o(t)}` and `|C_H(x)∩B_{2t}|≤e^{αt+o(t)}` for fixed short x then `F^max(B_{1+2t})≥e^{(β-α)t-o(t)}`; uniform subexp Fmax forces every fixed short centralizer to full rate β. Exact permutation checks: W=(3,3,0,1,0,3,0,1,0,1)=Yi Yi X Y Xi Yi X Y X Y commutes with X in W1..W6, nonidentity/non-power for D2..6; ord(X)=3^D; W2/W3 centralizer balls through R10 equal truncated `<X,W>` (11,23). All-D commutation and full centralizer growth open.
+- **RB46 (PROVED collapse / CORRECTION):** injective `W_D→W_{D-1}` on `B_R` gives pointwise bijection so `N_{D,D-2}=N_{D-1,D-2}`; matches alternating 2,5,11,32 and fixed 1,2,2,5 at R4..10 (top N=1). **Audit correction:** general inequality `N_{D,D-2}≤min{N_{D,D-1},N_{D-1,D-2}}` is false (composite fiber is a sum, not intersection); correct general bound is `N_{D-1,D-2}≤N_{D,D-2}≤N_{D,D-1}·N_{D-1,D-2}` using ball surjectivity. Lamplighter Q_n→Q_{n-2} gives N≤8 tested n4,6,8,10 R≤12; no asymptotic claim.
+- **RB47 (COMPT):** exact W4 R8→10 absorption r_old=52,502, U=37,674 (71.76%), surviving 14,828→M2=1,208 classes avg12.27 max96; M3=4,350 avg12.03; partition identities pass; RB41 element bound ceil(14828/96)=155 vs exact1208 (loose 7.8x). Positive-density surviving fraction/profile bound open. No B-gate closure.
+
+
+## 2026-12-17 Agent G1j integration (audited)
+Files: `docs/agent_g1j_report.md`, `scripts/g1j_{monomial_dichotomy,regular_dihedral,alt_generators,decorated_orbits}.py`, `output/g1j_*.json`.
+- **G1j criterion (PROVED+validation):** exact metabelian/semidirect conjugacy criterion for dihedral templates `G3≤B⋊P`, `B=(Z/O)^A`, K=P-module generated by x^m,yxyx: canonical lift, quotient by `V_σ=(σ-1)K` with SNF key, centralizer `C_P(σ0)` orbits. Validated on regular D3 (order486 B8=202 E_cl59) against brute-force group conjugacy.
+- **G1j regular/alt (COMPT exact):** regular D_m degree2m odd m5..13 Rsub/mixed: all window-passing exact E_cl≥20 (m5 Rsub20, m7 35, m9 47, m11 55, m13 59; mixed 65; m7 N=7 90 despite pair-LB13, B8=731, ratio1.949, beta.824). Alternative D5 two reflections natural action window-passing exact E_cl 31/23/35; T={0} E_cl7 outside beta/ratio. Pair-LB undercounts exact classes.
+- **G1j decorated (COMPT):** non-twin two-orbit D_m exact E_cl≥20: m5 singleton O1 pair-LB16 window passes exact83; m5 full O1 E_cl20 ratio1/beta.489; m7 5+2/4+3 E_cl90. Pair-LB splitting insufficient; general O4 tight nonfinite GOAL.
+- **G1j monomial d4,5 (COMPT/GOAL):** exhaustive 81 bit-constant tables: d4 63 high, 18 low ratio1.032 orders64/128 E_cl13 or26; d5 75 high, 6 low ratio1.187 G3=160 E_cl14. 150 random arbitrary tables/d all pair-LB≥17; mutations only low ratio≤1.187. Uniform all 3^16/3^20 tables open; exact low obstructions fail window/finite.
+- **Audit:** criterion conjugation/SNF/centralizer valid and validated; all class counts finite exact; no general dichotomy claimed; pair-LB vs exact distinction correctly stated.
+
+
+## 2026-12-17 Route A11 integration (audited)
+Files: `docs/agent_routeA11_report.md`, `scripts/routeA11_tame_proofs.py`, `output/routeA11_tame_proofs.json`.
+- **a2t_a15 (COMPT/GOAL):** SLP root permutations alternate transpositions through k=16 (length 65536; exploratory k=24); depth-d update needs depth d+1 so no fixed-depth invariant; explicit counterexample w=yx shows F not universally root-preserving. All-k lemma open.
+- **a3t_22a0fb4116 (PROVED finite):** exact relators x²,y²,z²,(xy)²,(xz)⁴,(yz)³,(xyz)⁶,(xyxz)³ verified by section-word BFS; presentation order48 (C2×S4); level4 quotient order48 sandwiches |G|=48. Valid.
+- **a3t_d50e0cd179 (PROVED infinite solvable length3):** x=(1,1,1)ρ, y=(y,y,1)τ; N=<y²,(xy)²>^G has 6-element commuting conjugation orbit so abelian; N=St(1), G/N≅S3; level2 derived series [24,12,4,1]. Infiniteness: y² sections (z,y,y), ord_n(y²)≥ord_{n-1}(y), ord_n(y)=2ord_n(y²) (root transposition) ⇒ ord_n(y)≥2^n. Valid.
+- **a3_cafed8347d (COMPT/GOAL):** exact A²=B²=C²=(BC)²=1 ⇒ quotient of VF F=C2*(C2×C2); orders 2,8,64,128,512,1024,2048,4096 (2^{n+4} n5..8), ell 1,2,2,3,3,3 n≤6; injectivity/VF vs solvable vs proper open; quotient of VF not necessarily VF.
+- **binary candidates (COMPT):** a3_b6433869c4 and a3_cc0577ec6c ell 1,2,2,3,3,4 n≤6 (1+floor(n/2)), orders 2^25,2^26 at n6; D'-NF-compatible finite window only.
+- **CSP lower bounds (PROVED finite quotient):** Grigorchuk St(3) not≤K' (|K4'|16<32=|π4St3|) ⇒ r≥4; GS3 St(2) not≤G'' (3<81) ⇒ r≥3; FG St(2) not≤G'' (81<729) ⇒ r≥3. No positive r found.
+- **Basilica (COMPT/GOAL):** RA34 blocks St(r)≤H≤B'; finite ell 1,2,2,3,4,4,5,6 n≤8 matches ell_{n+3}=ell_n+2 n≤5; WB-R candidate unproved.
+
+
+## 2026-12-17 Route B10 integration (audited)
+Files: `docs/agent_routeB10_report.md`, `scripts/routeB10_*.py`, `output/routeB10_*.json`.
+- **RB48 (PROVED sandwich / CONDITIONAL):** corrected composite fiber sandwich `N_{D-1,D-2}≤N_{D,D-2}≤N_{D,D-1}N_{D-1,D-2}` valid; explicit refutation of B9 min claim: alt D3 j1 R10 `(N_{2,1},N_{3,1},N_{3,2})=(1452,2053,32)`, 2053>min32 and within product 46464. Section recursion reduces `[X,W]=1` all D to five-point token schedule TI; token words freely reduce and five trajectories match D4..30; exact permutation commutation D≤6, ord(X)=3^D; TI unproved. `<X,W>` gives Ω(R²) centralizer lower direction; finite-rank/subexp vs explosion open.
+- **RB49 (PROVED sandwich / COMPT):** immediate two-level fibers D3 `5,27,216,1452`; D4 alt `2,5,11,32` fixed `1,2,2,5`; lamplighter Qn→Q_{n-2} N≤8, immediate Qn→Q_{n-1} N=2; subexp open.
+- **RB50 (PROVED bookkeeping / COMPT):** exact shell recurrence `Δf_D=Δf_{D-1}+E_lift+M1+M2`, E_lift=M3-Δf_{D-1}≥0; target shells 2D→2D+2: D2 39=0+0+39+0; D3 739=100+284+129+226; D4 5558=3644+706+0+1208; S_D=39,639,1914 ratios 2.44,3.67,1.73; W4 U=37674 survival .2824 M2 refinement .08147. Positive-density cumulative bound open.
+- **Audit:** RB48.1 proof valid via ball surjectivity; RB50 recurrence exact under M1/M2/M3 disjoint definitions; W4 partition caveat invariants as before; no gate closed.
+
+
+## 2026-12-17 Route A12 integration (audited)
+Files: `docs/agent_routeA12_report.md`, `scripts/routeA12_followup.py`, `output/routeA12_followup.json`.
+- **a2t_a15 (COMPT/GOAL):** SLP period to k16 (k24 exploratory); depth-2 collision words xxyyxy/yxyyxx same depth-2 portrait but different F-image portraits, so no fixed-depth portrait invariant; all-k open.
+- **a3_cafed (PROVED quotient/COMPT search):** 228 reduced F normal-form words length≤8 evaluated in level-8 quotient order4096, zero trivial hits (valid short-relator exclusion); injectivity/VF vs solvable quotient open.
+- **CSP (PROVED arithmetic/COMPT):** GS3 L4 |G4''|=3^13 > |π4 St3|=3^12; FG L4 3^22 > 3^18; order allows containment, direct pc tests timed out (15s) no verdict; Grigorchuk r4 not computed. Known exclusions r≥4/3/3.
+- **Basilica (COMPT):** exact derived series n≤6, |B_n^{ab}|=2^n n1..6, ell 1,2,2,3,4,4 and 5,6 at n7,8; WB-R open.
+- **Audit:** no proof claims beyond finite checks; depth-2 collision valid obstruction to naive finite portrait; order comparisons not containments.
+
+## 2026-12-17 Route C8 integration (audited; one proof patch + collision correction)
+Files: `docs/agent_routeC8_report.md`, `scripts/routeC8_*.py`, `output/routeC8_*.json`.
+- **C8-1/C8-1a (PROVED):** `|B_R(G_n)|≤|B_R(G)|`; subexp word growth excludes critical-depth exponential ball growth; subexp growth + positive level entropy forces unbounded diam(G_n)/a^n. Grigorchuk obstruction conditional on standard literature facts (intermediate growth, positive level entropy); not an exp-growth counterexample. Valid.
+- **C8-2 (PROVED):** H1⇒H2⇒H3, H4⇒H3 saturation-avoiding hierarchy; bounded level gap caveat for geometric radii; diameter constant necessary C≥γ/β.
+- **C8-3/C8-4 (PROVED with proof patch):** abelian p-layer rank m exponent p^e, Q/N abelian: H abelian gen r0, h order divides p^{ceil log_p m+e-1}≤m p^e, o_N≤(m p^e)^{r0}, F_N,M_Q≤o_N. **Audit patch:** report's `f=pB` step false for non-elementary abelian N (N=Z/p⊕Z/p² counterexample); theorem valid because f^k(N)⊆p^k N and v_p(binomial)+k≥e. Bounded class c: o_N≤(m p^e)^{B(r0,c)} valid.
+- **C8-5/C8-6 (PROVED + certificate):** nonabelian N bounds M_N≤|N'|, M_Q≤o_N|N'|, M_Q≤H_V|N'|; wreath W_m=C_p wr C_{p^e}, Q_m=W_m×C_p 3-generated has o_N=F_N=1 yet M_N=M_Q=p^{m-1}. Abstract finite-group obstruction, not finite-state tower.
+- **C8-7/C8-8 (PROVED / CONDITIONAL):** c_N(L_R)≥|L_R|/(|N'|H_V), M_Q≤|N'|H_V; critical depth N=Q' gives H_V≤|Q^{ab}|≤L_a^{nr0}≤poly(R); H3/H4 + log|G_n''|=o(R) ⇒ SD/T. Second-derived hypothesis open; small ratios .04-.24 not decaying.
+- **Collision correction (PROVED audit):** C6-2/C7 reversed chain `c_N≥|L|/M_Q≥|L|²/Σ` false (basilica L4 |L|=256,M_Q=64,|L|/M_Q=4<6.288=|L|²/Σ); correct chain c_N≥|L|²/Σ≥|L|/M_Q≥|L|/(|N'|H_V). Logged in corrections ledger. No C gate closed.
+
+
+## 2026-12-17 Route B11 integration (audited)
+Files: `docs/agent_routeB11_report.md`, `scripts/routeB11_*.py`, `output/routeB11_*.json`.
+- **RB51 (PROVED):** parity section induction proves `[X_D,W_D]=1` for all D≥1. Five suffix-preimage families base D3 `(1,1),(3,0),(3,1),(4,1),(4,5)`; append coordinate at local degree m=D+3: if m even append 1 to all; if m odd append `(1,m-1,0,m-1,0)` to families 0..4 respectively. Substitution into alt_gens(m) shows exact suffix preimages, two triggers per family, free token cancellation; verified D3..100; TI upgraded PROVED. Valid induction; no bounded-radius assumption.
+- **RB52 (COMPT/GOAL):** exact W2 centralizer counts R0..12 `1,3,5,7,9,9,9,9,9,9,11,17,27`; `<X,W>` order27 covers19/27 at R12; V length11 commutes X in W3..6 but [W,V]≠1 in W2; `<X,W,V>` order6480 covers25/27; two length12 universal commuters remain. Successive directions lengths10,11,12; growth interpretation partition-count heuristic unless commuting/finite-rank; free/exponential centralizer remains GOAL.
+- **RB53 (PROVED clarification/COMPT/GOAL):** for fixed R≥3, `Δf_D(R)=Σ_{m=2}^D S_m(R)` since W1=A5 class-saturated; B10 target rows at R0=4,6,8 so S=39,639,1914 are not one cumulative sum; diagonal B-G1 needs two-parameter F(D,R) control RB53.2. No finite-state exponential shell counterexample found.
+- **Audit:** RB51 rule coordinates consistent with m=D+3; script verifies; theorem accepted PROVED. RB52 finite exact; growth interpretation labeled GOAL. RB53 identity valid fixed R; no closure.
+
+
+## 2026-12-17 Route B12 integration (audited)
+Files: `docs/agent_routeB12_report.md`, `scripts/routeB12_*.py`, `output/routeB12_*.json`.
+- **RB54 (PROVED/COMPT):** explicit depth families for V length11 and Z length12; section induction proves `[X_D,V_D]=[X_D,Z_D]=1` all D≥1; verified D≤100 and exact W1..6; base D1 V=Z=X² in A5. W2 `<X,W,V,Z>` order32400 covers all 27 R12 X-commuters; Z and Z^{-1} are the two outsiders from `<X,W,V>`; [W,V]≠1 W2. Successive directions lengths10,11,12; growth open.
+- **RB55 (PROVED/COMPT):** free deficit δ_m(R)=|B_R(F2)|-|B_R(W_m)|≥0; RB23.8 fiber bound `N_{m,m-1}^{glob}≤|B_R(W_m)|-|B_R(W_{m-1})|+1=δ_{m-1}-δ_m+1` valid; if deficit diff e^{o(R)} immediate fibers subexp, composite conditional via RB48.1. R10 alt W3→W2 δtop136 δquot35956 upper35821 actual32; W4→W3 1/1; fixed 2745/5 and1/1. No uniform deficit bound.
+- **RB56:** restatement fixed-radius cumulative identity, different-radii warning; no new bound.
+- **Audit:** RB54 rules consistent with local degrees; machine D≤100 audit of symbolic induction; RB55 bound is elementary maximal-fiber inequality (valid); no B gate closed.
+
+
+## 2026-12-17 Route A13 integration (audited)
+Files: `docs/agent_routeA13_report.md`, `scripts/routeA13_followup.py`, `output/routeA13_followup.json`.
+- **A13 parity law (PROVED):** scanning word w, the three first-level section paths see each state's 3 section inputs bijectively, so Σ_a #y(Sec_a(w)) ≡ #x(w) (mod2). For even-length w_k: #y(w_{k+1})≡#y(w_k)+Q_fixed(w_k) mod2; Q_fixed computed 0 for k≥1 (table k≤6); proving it all-k would finish RA37. Depth-2 collision and local position type 23 types/11 conflicts block finite closure. All-k open.
+- **a3_cafed (COMPT search):** length≤10 reduced F-words 605 candidates, 0 hits in level8 quotient (order4096); no short relator, injectivity open.
+- **CSP (COMPT partial):** GS3 r=3 level4 containment `π4(St3)≤G4''` true (orders 3^12 vs3^13), necessary finite-quotient only, not infinite CSP. FG r=3 (orders3^18 vs3^22) pc test timed out at 8s; Grigorchuk r=4 level5 not computed. Exclusions r≥4/3/3 remain.
+- **Basilica:** finite data restated; WB-R open.
+- **Audit:** parity argument valid; GS3 finite quotient sandwiched not infinite; zero short relator hits support not prove injectivity.
+
+
+## 2026-12-17 Route C9 integration (audited)
+Files: `docs/agent_routeC9_report.md`, `scripts/routeC9_*.py`, `output/routeC9_*.json`.
+- **C9-1 (PROVED):** subexp growth gives uniform exp(o(R)) level balls; positive level entropy makes H2 fail; H3/H4 fail universally for subexp growth. Grigorchuk application conditional literature.
+- **C9-2 (CONDITIONAL NF-n / COMPT):** 2-state binary lamplighter (exponential word growth) has |Q_n'|=2^{n-1} under NF-n and |Q_n|≤2^{3n}; for R≥2^n, log|B_R(Q_n)|/R≤3n log2/2^n→0; H3/H4 fail at critical depth. Exact orders n2..8 log2 3,5,6,8,9,10,11; zero critical level entropy, so H2 for exp-growth finite-state groups remains open. Hybrid Hcrit OR Hsuper sufficient criterion stated GOAL.
+- **C9-3 (PROVED abstract / CONDITIONAL):** just infinite G with G''≠1 ⇒ [G:G'']<∞ and |G_n''|≥|G_n|/[G:G'']; with positive level entropy log|G_n''|≥γ a^n-log[G:G''] so log|G_n''|≠o(R) at critical radius. Refutes C8-8 second-derived route for just-infinite branch towers (Grigorchuk/GS3 conditional literature). Exact level5 data: grig |G5|2^22, |G5''|2^15, index2^7; ratios rising .125,.313,.469; a2t ratio .470; basilica level5 missing.
+- **C9-4 (PROVED / COMPT):** ball-local V=N/N' coset occupancy: M_Q≤H_V m_V; c_N≥orb_Q(π(L_R))≥ceil(r_V/H_V)≥|L_R|/(H_V m_V); improves global chief. grig012 L4 chief 1.49→1.77, orbit 8 vs exact17; small rows exact; no asymptotic claim.
+- **C9-5 (PROVED correction):** C8-3/C8-4 supercritical polynomial claim for m,e=O(n) false when e=Θ(n); correct condition r0(log m+e log p)=o(R) (e=o(n) for m=O(n)); critical depth n=O(log R) fine; raw bounds unchanged.
+- **Audit:** C9-1/3/4 deductions valid; lamplighter depends NF-n conditional; C9-5 correction logged. No C gate closed.
+
+
+## 2026-12-17 Route D7 integration (audited)
+Files: `docs/agent_routeD7_report.md`, `scripts/routeD7_audit.py`, `output/routeD7_audit.json`.
+- **D7-1 (PROVED obstruction):** bounded automaton section/cycle-product budgets ≤KR; free decoration multiplicity not realizable under type-poorness; direct D-C needs explicit realizable exponential new-type family. Conditional via D3-5: GS3 (and Hanoi if K finite index) reduces to realizable type variety in branching subgroup balls; open.
+- **D7-2 (COMPT):** Basilica B_n' minimal generator numbers 1,3,3,3; abelian invariants [2],[2,2,2],[2,2,4],[4,4,4] at n2..5; no finite-generation obstruction at these levels; B' infinite index/distortion localization remains obstruction.
+- **D7-3 (PROVED reduction):** remaining D-A' counterexample must have finite G/G', non-solvable K=St(m) with all K^{(i)} nontrivial finite index, diagonal subdirect trivial coordinate kernels; if some K^{(i)}=1 then virtually solvable; no example found.
+- **D7-4 (COMPT):** orbit counts levels1-5 a2t_0a03 1,2,4,8,16; a2t_a15 1,2,4,9,20; LT a2t_78170470ab 1,1,1,1,1; persistent spine size3; level4 new types R≤8 cumulative 10/20/11 finite window.
+- **D7-5 (COMPT/CONDITIONAL):** A12/A13 depth/local-state obstructions; a2t_a15 all-k reduces to Q_fixed=0; D6-D open.
+- **Audit:** finite computations exact; D7-1 methodological/negative; no D gate closed.
+
+
+## 2026-12-17 Route A14 integration (audited)
+Files: `docs/agent_routeA14_report.md`, `scripts/routeA14_followup.py`, `output/routeA14_followup.json`.
+- **a3_cafed (PROVED non-injectivity):** length≤12 reduced F-word search 1592 candidates, 4 level8 hits; exact section-word BFS certifies all four identities in infinite G: (ABC)^4, BABCABCABCAC, CABCABCABCAB, BCABCABCABCA. So F=C2*(C2xC2) does not inject; G proper quotient of P=<A,B,C|A²,B²,C²,(BC)²,(ABC)^4>. P infinite (maps onto D∞ via A→t,B=C→s; (ABC)^4→t^4=1). G infinite/solvable/VF open; longer relators unknown.
+- **a2t_a15 (PROVED reduction/COMPT):** fixed-section parity `Q_fixed(w)≡#y(w)+#{j:r_j(f)=2} mod2`, 3-state suffix automaton; computed Q_fixed=0 k≤7 and match direct sections; no closure under return recursion; all-k open.
+- **CSP (COMPT):** GS3 r=3 level4 containment true only; FG/Grig timed out; no change.
+- **Basilica (COMPT):** e_n=log2|B_n'| 1,3,8,18,39 n2..6; excess e_n-2e_{n-1}=1,2,2,3 matches ceil((n-1)/2); WB-R open.
+- **Audit:** exact section-word BFS certifies relators; P infinite does not imply G infinite; Q_fixed finite k; no overclaim.
+
+
+## 2026-12-17 Agent G1k integration (audited)
+Files: `docs/agent_g1k_report.md`, `scripts/g1k_*.py`, `output/g1k_*.json`.
+- **G1k-A/B/C (PROVED):** odd-m two-orbit decorated D_m diagonal action with supports T: t_i=|T∩O_i|, g=gcd(m,t0,t1), d=m/g, O=g d². Orbit-wise sums Φ_{2,i}:G3→Z/O plus chi: Psi=(Φ_{2,1},Φ_{2,2},chi); (t0,t1) order d². For d≥3, 18 words R^j,SR^j j=-4..4 in B5 have distinct images (d²≥9 and chi), E_cl≥18. For d=1 T union of full orbits, G3≅D_m×C_m and 17 explicit words length≤5 have distinct (D_m root class, exp_R-exp_r mod m) pairs for all odd m≥5 (symbolic collision check + m≤201). All nonempty-T odd two-orbit decorated cases closed E_cl≥17; T=empty twin finite/stage fail. Verified 41,528 parameter pairs.
+- **G1k-D/E (PROVED):** odd D_m transitive actions are natural or regular D_e (subgroups). Regular D_m on D_m with T=<r> or reflected coset: x^m=1,y²=1,c=yxyx central order m; normal forms x^a y^e c^b; invariant n=a+2b; 17-word witness E_cl≥17 all odd m≥5; combinatorial counts match exact E_cl m5..17 `20,35,47,55,59,63,65`.
+- **Screens (COMPT/GOAL):** level4 stabilization low bit-constant tables (d4 18 lows order64/128; d5 6 lows order160); pair-index-constant exhaustive families d4 162 (136 high,26 low ratio1.032), d5 486 (437 high,49 low ratio≤1.187); random both-state; regular m15/17 E_cl63/65; no high-ratio low-pair table. Uniform monomial all-table and arbitrary regular T/generating pairs remain GOAL.
+- **Audit:** orbit-sum additivity valid (root perm preserves each orbit); order (t0,t1)=d² valid; 18-word distinctness valid; G1k-B/G1k-E symbolic witnesses verified computationally; action classification elementary. No overclaim.
+
+
+## 2026-12-17 Route A15 integration (audited)
+Files: `docs/agent_routeA15_report.md`, `scripts/routeA15_followup.py`, `output/routeA15_followup.json`.
+- **a3_cafed P structure (PROVED):** with h=BC, P=<A,B,C|A²,B²,C²,(BC)²,(ABC)^4> ≅ D8 *_C2 (C2×C2), where D8=<A,h|A²=h²=(Ah)^4=1>, C2²=<B,h|B²=h²=[B,h]=1> amalgamated over <h>. Both finite => P virtually free; Euler char 1/8+1/4-1/2=-1/8; non-solvable. Valid presentation equivalence (C=Bh,[B,h]=1).
+- **G strict quotient of P (PROVED):** reduced-P word search syllable≤8 (400 candidates) at level8 found two length20 hits `(ABCAB)^4` and conjugate `(BABCA)^4`, both exact infinite-group identities by section-word BFS (31 states). `(ABCAB)=A h A B` is reduced nonempty alternating cosets in P => nontrivial in P, trivial in G. Hence G not F, not P. Levels7/8 orders 2048/4096 ell=3; ell sequence 1,2,2,3,3,3,3,3 through n=8; infinite solvable length3 candidate, all-n open.
+- **a2t_a15/CSP/Basilica:** unchanged; Q_fixed k≤7; GS3 level4 finite test only; WB-R open.
+- **Audit:** amalgam/Euler char valid; BFS certificates verify relator; search limits noted; no all-n claim.
+
+
+## 2026-12-17 Route D8 integration (audited)
+Files: `docs/agent_routeD8_report.md`, `scripts/routeD8_*.py`, `output/routeD8_*.json`.
+- **D8-1 (COMPT):** faithful level6 sphere windows R≤8: GS3 ball1021 new types `2,1,0,3,0,4,0,8` cum18; Hanoi3 ball766 new `1,1,1,1,1,3,2,2` cum12; finite radius, no realizable family.
+- **D8-2 (COMPT):** Basilica B_n' greedy 3-gen metrics: level3 max D/B .50 median .333; level4 max1.25 median.400; weak finite distortion evidence only; B/B'≅Z² infinite index localization remains open.
+- **D8-3 (COMPT):** 29 transitive non-metabelian sweep fingerprints level abelianization; no decision on infinite abelianization/just-infiniteness; no D-A' counterexample.
+- **D8-4 (COMPT):** aggregate period-2 parity profile a2t_a15 k≤6: root alternates (0,2,1)/(2,1,0); y parity1; C=[1,1,0],Q=[0,0,1] even k≥2; C=[0,1,1],Q=[1,0,0] odd; C_fixed=1 => Q_fixed=0 via A14 formula. Global candidate invariant; all-k period proof GOAL.
+- **D8-5:** conditional D6-D consequences; D6-D open.
+- **Audit:** finite computations only; D8-2 distortion evidence weak; no D gate closed.
+
+
+## 2026-12-17 Route A16 integration (audited)
+Files: `docs/agent_routeA16_report.md`, `scripts/routeA16_followup.py`, `output/routeA16_followup.json`.
+- **a3_cafed (COMPT/GOAL):** reduced-P search syllable≤10 (1210 candidates) in level8 quotient gives only same two length20 hits; zero new relators. P2=<P,(ABCAB)^4> GAP Size timed out (no verdict). Level orders through n8, ell=3; inf/solvability open.
+- **a2t_a15 (COMPT):** Q_fixed exact formula k≤7; explicit transducer hierarchy D(w) 3 states → composite 9 →27→∞, no fixed finite closure under return recursion.
+- **CSP/Basilica:** unchanged.
+- **Audit:** finite search limits; timeout no verdict; no new proof beyond prior; no overclaim.
+
+
+## 2026-12-17 Route C10 integration (audited)
+Files: `docs/agent_routeC10_report.md`, `scripts/routeC10_*.py`, `output/routeC10_*.json`.
+- **C10-1 (PROVED):** coordinate product alphabet a1a2 log|G_n|/a^n=O((max/(a1a2))^n)→0; interleaved density pmax<1 ratio O(a^{-(1-pmax)n})→0; entropy dilution blocks naive H2 obstructions.
+- **C10-2 (PROVED/CONDITIONAL):** β>0, level projection injective on B_{Ca^n}(G), log|G_n|/a^n=βC+o(1) ⇒ |B_{Ca^n}(G_n)|≥e^{(β-o(1))Ca^n}, H2-o fraction e^{-o(a^n)}, hence H3. Matched-entropy condition strong; no example verified.
+- **C10-3 (PROVED/COMPT):** inner defects M_N(R)≤|B_{2R}(Q)∩N'|, M_Q(R)≤o_N|B_{2R}∩N'|, c_N≥|L_R|/(o_N|B_{2R}∩N'|); valid via z↦z x^{-1} injection; small-level checks tight (grig L4 R4 M_N=1=|B8∩N'|), degenerates when 2R saturates N'. Wreath root-fixing lift barrier under standard all-states-generate convention; distinguished-subset model only explanatory, finite-state realization open.
+- **Next-level (COMPT):** Basilica L5 |G|=2^23, |G'|=2^18, |G''|=2^12 ratio .375 (0,.25,.375 n3..5), index 2^11; all-n open. a2t level4 ORDERCAP.
+- **Audit:** all inequalities valid; no H gate closed.
+
+
+## 2026-12-17 Route B13 integration (audited)
+Files: `docs/agent_routeB13_report.md`, `scripts/routeB13_*.py`, `output/routeB13_*.json`.
+- **RB57 (PROVED finite/GAP):** exact W2 (degree30): |W2|=362,797,056,000,000; |C_{W2}(X)|=3,499,200=2^6*3^7*5^2; |C'|=129,600; abelianization [3,9] order27; exponent180; non-solvable/non-nilpotent; min gens2. `<X,W,V,Z>` order32,400 index108; covers all 27 R12 commuters, so extra centralizer elements require length>12. Growth subexp vs exponential open.
+- **RB58 (PROVED/COMPT):** δ_D(R)=|B_R(F2)|-|B_R(W_D)| nonincreasing in D by surjective ball projections; stabilizes at D_δ(R). For D≥D_δ+1, all N_{D,j}=1 for D_δ≤j<D; observed D_δ=3 for R4,6,8,10 (using W5/W6 injectivity flags). If D_δ(R)=o(R) then moving point fibers =1. Consecutive drop bound N_{m,m-1}≤δ_{m-1}-δ_m+1; R10 deficits 118037,35956,136,136,136,136 drops 82081,35820,0,0,0; uniform moving drop open.
+- **RB59 (PROVED/COMPT/GOAL):** f_{W_D}(R) nondecreasing in D bounded by c_R(F2), fixed-R stabilization D_f(R); R8 155<913<1107<1387; R10 312<4557<6665<9519 (not stabilized by D4). Fixed-R stabilization does not imply diagonal shell bound.
+- **Audit:** GAP values exact finite; index108 arithmetic valid; deficit monotonicity and drop bound valid; no B gate closed.
+
+
+## 2026-12-17 Route D9 integration (audited)
+Files: `docs/agent_routeD9_report.md`, `scripts/routeD9_audit.py`, `output/routeD9_audit.json`.
+- **D9-1 (COMPT):** explicit level6 new-type witnesses GS3 (18; R8 words listed), Hanoi3 (12); no exponential family.
+- **D9-2 (COMPT):** fixed Basilica conjugates `[a,b], a[a,b]a^{-1}, b[a,b]b^{-1}` fail to generate B_n' levels3-5 (orders4 vs8, 32 vs256, 1024 vs262144); finite generation/localization open.
+- **D9-3 (PROVED abstract):** infinite f.g. residually finite G acts faithfully level-transitively on coset tree of descending normal finite-index chain with trivial intersection; any x in non-root rigid stabilizer fixes vertex outside subtree at all deeper levels ⇒ h^{-1}xh∈N_m all m ⇒ x=1. SL(3,Z) (residually finite, finite abelianization, non-solvable, not VF) yields abstract D-A' counterexample if finite-state/self-similar/fixed-alphabet dropped; coset tree varying degree; finite-state D-A' open. Logged domain correction.
+- **D9-4/D9-5 (COMPT):** a2t_a15 words length≤7 transposition root odd y-parity: Q_fixed counts (1,0)=63,(1,1)=64; Q_fixed=0 not generic. Aggregate period-2 parity k≤7; all-k/D6-D open.
+- **Audit:** D9-3 proof valid; coset-tree caveat correctly stated; finite computations exact; no finite-state D gate closed.
+
+
+## 2026-12-17 Route C11 integration (audited)
+Files: `docs/agent_routeC11_report.md`, `scripts/routeC11_*.py`, `output/routeC11_*.json`.
+- **C11-1 (PROVED/CONDITIONAL):** fiber-bound criterion: R=C a^n, log|G_n|/a^n≤βC+o(1), log|B_{2R}(G)∩St_G(n)|=o(a^n) ⇒ |B_{C a^n}(G_n)|≥e^{(βC-o(1))a^n}; H2-o and H3 rate β; entropy matching forced. Strictly weaker than C10-2; no tower verified; Basilica short kernel words violate injectivity under C5 pattern; GS3 n3 6/27<1.
+- **C11-2 (PROVED):** finite solvable Q, N=Q' nonabelian ⇒ o_N>1. Proof via N=N'Z(N), solvable perfect quotient trivial. Applies to p-group level quotients and W_n(a) a≤4. C8-6 wreath Q=N×C_p has Q'=N'=B0 abelian (non-derived N), so not a Route C derived-layer obstruction. Small branch o_N: 16,8,8,9,4.
+- **C11-3 (PROVED deduction/CONDITIONAL):** assume Basilica weak branch ψ(G'∩St1)⊇G'×G'; then ψ(G'')⊇G''×G'', |G_n''|≥|G_{n-1}''|²; |G4''|=16 ⇒ log2|G_n''|≥2^{n-2}, ratio≥1/4 for n≥4; log|G_n''|=Ω(2^n), so C8-8 second-derived chief route unavailable all-n for Basilica too. Data n5 |G''|4096>256.
+- **Audit:** C11-1 fiber bound valid; C11-2 proof valid; C11-3 induction valid conditional weak-branch literature; no C gate closed.
+
+
+## 2026-12-17 Route D10 integration (audited)
+Files: `docs/agent_routeD10_report.md`, `scripts/routeD10_audit.py`, `output/routeD10_audit.json`.
+- **D10-1/D10-2 (COMPT/GOAL):** a3_cafed8347d detailed finite-state D-A' candidate: 3-state binary, level-transitive L2-6, orders 2,8,64,128,512,1024,2048,4096, abelianization rank3, ell=3 n≤8, finite-level outside-block rigid kernels 2,4,1,2,1 non-monotone; proper quotient of P; status open. Abstract coset tree restated.
+- **D10-3:** GS3/Hanoi witnesses no exponential family; Basilica obstruction unchanged.
+- **D10-4 (COMPT):** aggregate parity profile P not closed under return map F: length≤5 31 words/21 profiles/6 conflicts; length≤6 63/24/14; explicit conflict maps same profile to two different C vectors. No finite F2 recursion on P.
+- **D10-5:** Q_fixed balanced recap; D6-D open.
+- **Audit:** finite computations exact; profile conflict valid obstruction to P-only recurrence; no D gate closed.
+
+
+## 2026-12-17 Route B14 integration (audited)
+Files: `docs/agent_routeB14_report.md`, `scripts/routeB14_*.py`, `output/routeB14_*.json`.
+- **RB60 (COMPT/CONDITIONAL):** exhaustive length13 reduced word DFS W2 (2,125,764 words): 804 commuter instances, 49 distinct perms, 4 words outside `<X,W,V,Z>` (u1..u4 two inverse pairs); direct commute W1..6, section token schedules stabilize D6..40 conditional all-D. GAP subgroup indices in C: `<X,W,V,Z>` 108, +u1 18, +all four 3; missing index3 requires length≥14. Growth open.
+- **RB61 (PROVED/COMPT):** kernel girth equivalence `|B_R(W_D)|>|B_R(W_{D-1})| ⇔ g_D≤2R`; deficit drop iff g_D≤2R; D_δ(R)=last D with g_D≤2R. Exact g2∈{3,4}, g3∈{5,6}, g4,g5,g6>20. Superlinear g_D would give D_δ(R)=o(R) and moving point fibers 1.
+- **RB62 (CONDITIONAL/GOAL):** fixed-R class stabilization depth D_f(R); if D_f(R)=o(R) along even radii, f_{W_D}(2D)=c_{2D}, f(2D+2)=c_{2D+2}, RB34 free shell ratio >1 proves diagonal RB53.2; data D_f(8),D_f(10)>4.
+- **Audit:** RB61.2 bidirectional counting valid; kernel-girth intervals valid; RB60 exact DFS/GAP; RB62 conditional valid; no B gate closed.
+
+
+## 2026-12-17 Agent G1l integration (audited)
+Files: `docs/agent_g1l_report.md`, `scripts/g1l_*.py`, `output/g1l_*.json`.
+- **Even two-orbit closure (PROVED):** even m≥4 decorated D_m: d≥3 orbit sums Φ_{2,1},Φ_{2,2} + chi_s (R→0,S→1) with (t0,t1) order d²≥9 give E_cl≥18 (verified 39,440 pairs); d=2 has at least one t_i=m/2 and projects to single-orbit even d=2 closed by G1i ≥17; even d=1 m≥6 exp_x mod m hom + pair invariant W17/W18 gives ≥17 (m4 E_cl10, B8=16, beta.347, ratio1 outside window). Exact m4/6/8 d2 E_cl38/45/52; d1 pair counts10/18/28/40 match. All even m≥4 nonempty-T two-orbit closed.
+- **G1l-A/B (PROVED):** orbit restriction π_j:G3(A)→G3(O_j) surjective with π_j(B8)=B8; class injection E_cl(A)≥E_cl(O_j). Multi-orbit standard dihedral decorated: partial natural orbit projects to closed single-orbit; full/empty union uses central pair invariant W17/W18; regular Rsub/coset closed; all-empty twin/stage fail.
+- **Regular scope (PROVED partial/COMPT):** Phi_2+chi gives E_cl≥18 when ord_{Z/O}(t0+t1)=d²/gcd(d²,a+b)≥9; exceptions force d<18 and are d∈{1,2,3,4,5,6,7,8,12}. Regular d=1 Rsub/sRcoset closed odd m≥5/even m≥6 (m4 E_cl14 stage fail). Exact even rows m4/6/8 Rsub14,27,41; mixed38,45,52. Exceptional splits/general generating pairs open.
+- **Monomial adversarial (COMPT/GOAL):** 220 tables/d; no high-ratio low-pair table; uniform all-table GOAL.
+- **Audit:** even orbit sums/chi_s valid; d2/d1 reasoning valid; projection lemma requires orbit-preserving, stated; regular exception bound d<18 valid. No overclaim.
+
+
+## 2026-12-17 Route A17 integration (audited)
+Files: `docs/agent_routeA17_report.md`, `scripts/routeA17_followup.py`, `output/routeA17_followup.json`.
+- **a3_cafed (COMPT/GOAL):** reduced-P search syllable≤12 (3640 candidates) same two length20 hits, zero new. Level9 exact |G9|=16384=2^14, derived series [16384,2048,64,1] ell3; orders log2 1,3,6,7,9,10,11,12,14 (jump+2 at n9 breaks 2^{n+4}); ell=3 through n9 finite evidence. G=P2 not proved; P2 order timeout.
+- **a2t_a15 (COMPT):** aggregate parity profile period-2 for k≤10, Q_fixed=0 k1..10; no all-k proof.
+- **CSP/Basilica:** unchanged.
+- **Audit:** finite search/level9 only; no overclaim.
+
+
+## 2026-12-17 Route A18 integration (audited)
+Files: `docs/agent_routeA18_report.md`, `scripts/routeA18_followup.py`, `output/routeA18_followup.json`.
+- **a3_cafed (COMPT/GOAL):** exact levels10/11 orders 32768=2^15, 65536=2^16; derived [32768,4096,128,1], [65536,8192,256,1], ell3 through n11; log2 orders 1,3,6,7,9,10,11,12,14,15,16. Reduced-P search syllable≤13 (6556 candidates): same two length20 hits, zero new. G=P2/solvable/infinite open.
+- **a2t_a15 (COMPT):** richer descriptor D(w)+sections tested length≤6: 55 types, 1 residual conflict; no finite fixed descriptor closes. Parity k≤10.
+- **CSP/Basilica:** unchanged.
+- **Audit:** finite GAP/search only; no overclaim.
+
+
+## 2026-12-17 Route C12 integration (audited)
+Files: `docs/agent_routeC12_report.md`, `scripts/routeC12_*.py`, `output/routeC12_*.json`.
+- **C12-1 (PROVED/COMPT):** lower-central stratification: N=gamma_2(Q), x∈gamma_j ⇒ [x,N]⊆gamma_{j+2}; N-classes in strata S_j=gamma_j\gamma_{j+1} size ≤B_j=min(|N'|,|gamma_{j+2}|); d_N(L_R)≥Σ|L_R∩S_j|/B_j; c_N≥d_N/o_N; at critical depth o_N polynomial. Small-level improvements grig L4 R16 d_N 20.09 vs global11.94 (exact47), c 2.51 vs1.49; basilica 23 vs16 (exact40); gs3 86 vs81; a2t no improvement (stable). Exponential stratum mass open.
+- **C12-2 (PROVED/CONDITIONAL):** Col=Σ f_y²; if log Col≤log|B_R(G)|+o(a^n) and log|G_n|/a^n≤βC+o(1), Cauchy gives |B_R(G_n)|≥|B_R|²/Col≥e^{(βC-o)a^n}, H2-o/H3. Weaker than C11-1; untested.
+- **C12-3 (PROVED/COMPT):** odd p, m=p^e, W=C_p wr C_m, α(v,k)=(-Rv,-k); Q=W⋊_αC2 finite solvable 3-gen, Q'=W nonabelian, o_W=2, max inner class p^{m-1}. Sharp C11-2 optimal constant; abstract not finite-state (order has factor2). Certificate p3,m3 |Q|162 o2 max9.
+- **C12-4 (PROVED):** Basilica weak branch from Mealy recursion: exact section identities c=(bab^{-1},a^{-1}), [a²,b]=(1,c^{-1}), a^{-1}[a²,b]a=(c^{-1},1), a^{-1}ca=(a^{-1},a), a²=(b,b), b=(1,a); gives G'×G'⊆ψ(G'∩St1); C11-3 unconditional |G_n''|≥|G_{n-1}''|², log2≥2^{n-2}, ratio≥1/4 n≥4.
+- **Audit:** C12-1 stratum argument valid; C12-2 Cauchy valid; C12-3 automorphism/outer/class proof valid; C12-4 free-word section identities verified; unconditional weak branch accepted.
+
+
+## 2026-12-17 Route B15 integration (audited)
+Files: `docs/agent_routeB15_report.md`, `scripts/routeB15_*.py`, `output/routeB15_*.json`.
+- **RB63 (COMPT):** exhaustive R14 DFS W2 (4*3^13=6,377,292 words): 1676 commuter instances,119 distinct perms; adding all to G13 order1,166,400 no increase, index3 persists in C order3,499,200; missing coset length≥15. R13 all-D conditional on stability D≤40.
+- **RB64 (PROVED/COMPT):** relator girth sandwich R_def(G)≤r(G)≤2R_def(G) valid; kernel girth g_D≥r(W_{D-1}) valid; exact R_def W1..W6 =2,3,9,9,9,9 ⇒ r intervals [2,4],[3,6],[9,18] for W1,W2,W3-6; fixed d5 g3∈(8,10], g4>20. Superlinear relator/kernel girth route to D_δ=o(R) open.
+- **RB65 (CONDITIONAL/GOAL):** restates RB62; data D_f(8),D_f(10)>4; no new shell counterexample.
+- **Audit:** RB64 inequalities valid; R14 census exact; no B gate closed.
+
+
+## 2026-12-17 Route B16 integration (audited)
+Files: `docs/agent_routeB16_report.md`, `scripts/routeB16_*.py`, `output/routeB16_*.json`.
+- **RB66 (PROVED/COMPT):** explicit periodic special-point rule families A,B,C,D for the four R13 commuters; substitution in alt_gens(j+4), triggers, free token cancellation; verified D4..100; base W1; induction proves `[X_D,u_i]=1` all D≥1. Light R15 one-letter extension probe: 185 commuters all inside index-3 subgroup; non-exhaustive.
+- **RB67 (PROVED):** girth chain `R_def(W_{D-1})≤r(W_{D-1})≤g_D≤2R_D^inc`; intervals; no asymptotic.
+- **RB68:** restatement.
+- **Audit:** periodic rules valid; R15 probe explicitly subset; no B gate closed.
+
+
+## 2026-12-17 Route D11 integration (audited)
+Files: `docs/agent_routeD11_report.md`, `scripts/routeD11_audit.py`, `output/routeD11_audit.json`.
+- **D11-1 (PROVED structural):** a3_cafed exact recursions A=(C,B), B=(A,A)σ, C=(A,A), A²=B²=C²=(BC)²=1; S=BC pure root swap with trivial sections, B=SC, [C,S]=1; equivalently A=(C,SC), C=(A,A), S=(1,1)σ with involutions and [C,S]=1. Structural normal form, not solvability proof.
+- **D11-2 (COMPT):** finite-level outside-block rigid kernels levels2-9: 2,4,1,2,1,1,1,2 non-monotone; status open (solvable len3 vs non-solvable finite rist vs branch).
+- **D11-3:** D-C unchanged.
+- **D11-4 (COMPT):** depth-2 augmented descriptor a2t_a15: len≤6 63/63/0 conflicts; len≤7 127/122/4 conflicts; no fixed-depth descriptor.
+- **D11-5:** parity/Q_fixed k≤10; D6-D open.
+- **Audit:** D11-1 algebra valid; D11-4 finite conflict valid; no D gate closed.
+
+
+## 2026-12-17 Route C13 integration (audited)
+Files: `docs/agent_routeC13_report.md`, `scripts/routeC13_*.py`, `output/routeC13_*.json`.
+- **C13-1 (PROVED conditional/GOAL):** just-infinite G, γ_j(G) nontrivial finite index C_j, π_n(γ_j)=γ_j(G_n) ⇒ |γ_j(G_n)|≥|G_n|/C_j; B_j≥|G_n|/max(C'',C_{j+2}); fixed stratum contribution ≤max(C'',C_{j+2}) constant in R. Exponential stratified d_N can only come from many deep strata; number uncontrolled. Valid with C9-3 finite C''.
+- **C13-2 (COMPT):** exact small-level strata: deeper j≥3 masses22-33%; stratified d_N improves global by 1.00-1.68 only; tables correct.
+- **C13-3 (COMPT/CONDITIONAL):** Basilica n=2 depth-10 separation under C5-5: B8=7545, |B8∩St2|=1329 log7.19, Col=8,469,281, Col/|B8|=1122.5 log7.02, maxfibre1368; losses >a^2=4; small-window adverse only; no H2 obstruction.
+- **C13-4 (COMPT):** GAP small p-group scan no nonabelian Q' with o_N≤4; order128 14 groups all o_N8; evidence for p-group bound unproved; C12-3 not p-group.
+- **Audit:** C13-1 valid conditional on finite indices/nontrivial terms; finite computations exact; no C gate closed.
+
+
+## 2026-12-17 Agent G1m integration (audited)
+Files: `docs/agent_g1m_report.md`, `scripts/g1m_*.py`, `output/g1m_*.json`.
+- **Regular exceptions (COMPT/GOAL):** exception list d∈{1,2,3,4,5,6,7,8,12}; mod-M quotient certificates M|O for initial supports give E_cl≥18; exact full E_cl rows all≥38; random shapes quotient >4000 not enumerated; all-shape proof open.
+- **D5 generating pairs (COMPT/PROVED partial):** exhaustive 30 supports natural two-reflection: 24 window-passing E_cl∈{23,31,35}; 6 low E_cl{4,7} fail window. All 10 two-reflection pairs conjugate; standard rotation+reflection self-section pairs closed by lifted Phi2.
+- **G1m-A (PROVED):** automatic orbit preservation by state roots in P and sections states; projection E_cl(A)≥E_cl(O_j) for arbitrary roots/sections; non-orbit-preserving columns impossible; O4 reduces to transitive orbits.
+- **G1m-B (PROVED/COMPT):** injective π3 on B8 (no nontrivial root-kernel word length≤16) implies B8/B7 equals root-ball ratio <1.5; any F8-window monomial d4,5 table has kernel word length≤16. 490 fresh tables no counterexample.
+- **Audit:** G1m-A induction valid; G1m-B split argument valid; quotient certificates/rows computational; caveats explicit.
+
+
+## 2026-12-17 Route A19 integration (audited)
+Files: `docs/agent_routeA19_report.md`, `scripts/routeA19_a3cafed_structure.py`, `output/routeA19_a3cafed_structure.json`.
+- **a3_cafed (PROVED structural/GOAL):** S=BC pure root swap with sections A²=1, A=(C,SC), C=(A,A), B=SC; exact BFS identities A²=C²=S²=1,[C,S]=1,A'=SAS,[A,A']=1,AA'=(S,S). St(1)=K=<A,A',C>; K' normal closure of U=[C,A], V=[C,A']; [U,V] nontrivial (exact 31-state BFS) ⇒ K not metabelian. Correct audit: K⊃G' properly, so this does not refute ell(G)=3; G'' may be abelian. Level orders through n11, ell3; D-A' status open.
+- **a2t_a15/CSP/Basilica:** unchanged; Q_fixed k≤10; GS3 level4 only; WB-R open.
+- **Audit:** identities exact word-BFS; caveat on K vs G' valid; no overclaim.
+
+
+## 2026-12-17 Route B17 integration (audited)
+Files: `docs/agent_routeB17_report.md`, `scripts/routeB17_*.py`, `output/routeB17_*.json`.
+- **RB69 (PROVED/COMPT):** five non-X universal commuters W,V,Z,u0,u2 (costs10,11,12,13,13) commute with X_D all D; products too. Weighted Dijkstra W2 counts 1,3,5,7,11,...99,...843,...2908,6448 at R50; distinct W2 images distinct in every W_D, so |C_{W_D}(X)∩B_R|≥N_univ(R), at least6448 at R50 for all D≥2. Rate criterion β=liminf log|B_t|/t, γ=limsup log|C(x)∩B_t|/t gives Fmax≥exp((β-2γ)t-o(t)); γ<β/2 forces exponential Fmax; subexp sufficient not necessary. R14 census: 74/119 W2 commuters commute in W3..6, 45 fail everywhere W3-6.
+- **RB70:** girth/class criteria unchanged.
+- **Audit:** RB69.1 mechanism valid; rate derivation valid; finite Dijkstra/census exact. No B gate closed.
+
+
+## 2026-12-17 Route C14 integration (audited)
+Files: `docs/agent_routeC14_report.md`, `scripts/routeC14_*.py`, `output/routeC14_*.json`.
+- **C14-1 (PROVED):** finite p-group Q, N=Q' nonabelian ⇒ H=Q/(NC_Q(N)) noncyclic ⇒ o_N≥p². Proof: suppose H cyclic t; Q=NC<t>; [C,C],[C,t]⊆Z(N); modulo Phi(N), V=N/Phi=(α-1)V+W, α p-unipotent, W=image Z(N) α-invariant; nilpotent surjective on V/W forces V=W; N=Z(N)Phi(N) ⇒ N/Z(N)=Phi(N/Z(N)) ⇒ trivial ⇒ N abelian contradiction. Sharp p=3 GS3 L3 o=9; p=2 min scan8, o=4 open. Binary/ternary constraint o≥4/9.
+- **C14-2 (PROVED/COMPT):** c(Q)≤log_p|Q|; critical depth c(G_n)=O(R), ≤O(R) strata; exponential stratified d_N requires single stratum ratio ≥e^{cR-o(R)}; small max contributions 12,9.09,~71; no proof.
+- **H2/realization:** unchanged; C12-3 o=2 not p-group.
+- **Audit:** C14-1 cyclic-H argument valid incl. Phi quotient formula; C14-2 elementary valid; no C gate closed.
+
+
+## 2026-12-17 Route A20 integration (audited)
+Files: `docs/agent_routeA20_report.md`, `scripts/routeA20_a3cafed_derived.py`, `output/routeA20_a3cafed_derived.json`.
+- **a3_cafed (PROVED/COMPT/GOAL):** U=[C,A],V=[C,A']∈G'; W=[U,V]∈G'' nontrivial by exact BFS (order1 n≤4, order2 n5-8). G_n'': elementary abelian C2^4,C2^5,C2^6 at n7,8,9; |G_n''|=2^{n-3} n4..11; G_n'''=1 through n11. G' normal closure of T=(S,S),U; T starts level2, U,V level3 ⇒ G''≤St(2). [W,SWS]=1 (175 states); [W,AWA],[W,CWC] hit cap400 inconclusive. G'' abelianity/G''' open; level orders through n11; infinity/D-A' open.
+- **Audit insight:** since π_n(G'')=G_n'' and tree action faithful, proving G_n'' abelian for all n would prove G'''=1/ell(G)=3; finite data n≤11 only. No overclaim.
+- **a2t_a15/CSP/Basilica:** unchanged.
+
+
+## 2026-12-17 Route B18 integration (audited)
+Files: `docs/agent_routeB18_report.md`, `scripts/routeB18_*.py`, `output/routeB18_*.json`.
+- **RB71 (PROVED/COMPT):** point-fiber bound |C_D(R)|≤|C_2(X)∩B_R| N_{D,2}≤3,499,200 N_{D,2}; limited because N_{D,2} rate≥β after W2 saturation. If D_δ(R)<D, injective ball projection gives |C_D(R)|≤|C_{D_δ(R)}(X)∩B_R|; bounded D_δ≤K ⇒ constant centralizer ⇒γ=0 ⇒ exp Fmax. Exact GAP full orders: W3 log|W|=268.4853, log|C|=136.1318, log index132.3535 vs W2 33.5249/15.0680/18.4568.
+- **RB72/RB73:** girth chain/class stabilization unchanged; RB71.2 links B-G2 stabilization to centralizer upper rate.
+- **Audit:** projection/fiber counting valid; GAP finite exact; no B gate closed.
+
+
+## 2026-12-17 Route C15 integration (audited)
+Files: `docs/agent_routeC15_report.md`, `scripts/routeC15_*.py`, `output/routeC15_*.json`.
+- **C15-1 (PROVED reduction/COMPT):** if o_{Q'}=4 in a 2-group Q with N=Q' nonabelian, H=Q/(NC_Q(N))≅V4 embeds Out(N); M=N/(Phi(N)Z(N)) cyclic F2[V4]-module generated by commutator [t1,t2] mod W; u=alpha1-1,v=alpha2-1 satisfy u²=v²=0, dim M≤4 basis in {z,uz,vz,uvz}. No contradiction. Partial order-256 scan first20000 ids (~20s nice) zero o≤4 hits; o=4/open, o≥8 unproved.
+- **C15-2 (PROVED conditional/GOAL):** finite p-group generated r0 exponent E: |γ_j/γ_{j+1}|≤E^{r0^j}, |γ_j/γ_{j+2}|≤E^{r0^j+r0^{j+1}}. Critical depth E≤poly(R), logE=O(logR); if r0^j=o(R/logR) then stratum ratio subexp. Just-infinite |N'|<|γ_{j+2}| case bounded by constant index C'' or global second-derived already exponential. Exponential stratified d_N requires superlogarithmic j≥log_{r0}R-log_{r0}logR+ω(1); open.
+- **H2/realization:** unchanged.
+- **Audit:** C15-1 module reduction valid; C15-2 commutator factor bounds valid; small scan not proof; caveats explicit.
+
+
+## 2026-12-17 Agent G1n integration (audited)
+Files: `docs/agent_g1n_report.md`, `scripts/g1n_*.py`, `output/g1n_*.json`.
+- **G1n-A/B (PROVED/COMPT):** monomial d4,5: π3 injective on B8 ⇔ |B8(G3)|=|B8(P)| (64/146) ⇔ no root-kernel word≤16; otherwise kernel branch B8>|B8(P)|. Stored kernel-branch low tables all finite G4=G3=128 exact E_cl26; no d5 stored low >146. Level-truncation class lifting: π_{m,k}:G_m→G_k, distinct G_k classes of π(B8) lift ⇒ E_cl^{G_m}(B8)≥E_cl^{G_k}(pi B8) for arbitrary roots/sections. Striking arbitrary decorated D5 table roots R:a+1,S:-a, SH=[2,1,2,1,1],ST=[2,1,1,1,1]: B8=3361 ratio2.416 beta1.015 pair-LB16 abel[2,5], G3 order2*5^18, G4 nonfinite; level2 quotient gives 61 classes ⇒ E_cl≥61≥17 not counterexample.
+- **Regular exceptions (COMPT/GOAL):** linear mod-M quotient class algebra; random shapes all quotient E_cl≥17 min28; combined with G1m rows≥38; uniform all-shape open. 800-table O4 scan no counterexample.
+- **Audit:** G1n-B class lifting valid; computed values exact; no overclaim.
+
+
+## 2026-12-17 Route A21 integration (audited)
+Files: `docs/agent_routeA21_report.md`, `scripts/routeA21_a3cafed_diag.py`, `output/routeA21_a3cafed_diag.json`.
+- **G''≤St(3) (PROVED):** G3 order64 derived [64,8,1] ⇒ G3''=1 ⇒ π3(G'')=1 ⇒ G''≤St(3). Valid stronger than St(2).
+- **Diagonal depth-3 (COMPT):** n7-9 generators of G_n'' have all eight depth-3 sections equal; common sections generate elementary abelian D_{n-3} order2^{n-3} (C2^{n-3}), not contained in G_{n-3}''. Finite-level only.
+- **DIAG3 (CONDITIONAL/GOAL):** if diagonal depth-3 sections with abelian D_{n-3} for all n and abelian base D0..D3, then G_n''≅D_{n-3} abelian all n ⇒ G'''⊆∩St(n)=1 by faithfulness ⇒ ell(G)=3 (G4''≠1). No symbolic proof.
+- **Infinity/quotient/D-A':** open; a2t_a15/CSP/Basilica unchanged.
+- **Audit:** G''≤St3 proof valid; finite diagonal observation not all-n; D_m≠G_m'' caveat correct; no overclaim.
+
+
+## 2026-12-17 Route B19 integration (audited)
+Files: `docs/agent_routeB19_report.md`, `scripts/routeB19_*.py`, `output/routeB19_*.json`.
+- **RB74 (PROVED/COMPT):** g2=3: X³=1 in W1, nontrivial W2, ball equality R1 gives g2>2. g3=5: ord(Y_W2)=5, Y^5 nontrivial W3 (ord35), ball equality R2 gives g3>4. Exact small girths (3,5,>20,>20,>20).
+- **RB75 (PROVED/COMPT):** c(hk)={}^h[k,X] c(h); hk centralizes X iff c(h)^{-1}∈{}^h{[k,X]}. R14: 74/119 W2 commuter words lift same-length W3-6,45 fail; all119 elements in universal subgroup order1,166,400; weighted universal cost≤40 covers only23/119 (96 >40). Image-size bound open.
+- **RB76:** girth/class criteria unchanged.
+- **Audit:** RB75 algebra valid; girths finite exact; no B gate closed.
+
+
+## 2026-12-17 Route B20 integration (audited)
+Files: `docs/agent_routeB20_report.md`, `scripts/routeB20_*.py`, `output/routeB20_*.json`.
+- **RB77 (PROVED/COMPT):** Φ_X(s)=sα(s)^{-1}, fibers cosets K^α, |im Φ|=|K|/|K^α|=|A_m|/|C_{A_m}(a)|=m(m-1)(m-2)/3 (40 m6,70 m7). |K^α|=(3(m-3)!/2)*|A_m|^{c(X_{D-1})-1}. Cycle recurrence c(X1)=3, c(X_D)=(D+4)c(X_{D-1})-2: 3,16,110,878,7900,78998; verified D≤4. Centralizer extension 1→K_D^α→C_D→I_D→1; exact orders D2 |K2^α|=1,166,400, C2=3*K2, I2=3; D3 |K3^α|=36*2520^15, I3=3,499,200; surjectivity D2,3 only. Short-ball bound |C_D(R)|≤|C_{D-1}(R)||K_D^α∩B_{2R}|, iterated ≤3∏; bounded D_δ⇒γ=0 via RB69.3. Open: short fixed-kernel balls/surjectivity all D.
+- **RB78:** girth/class criteria unchanged.
+- **Audit:** fiber coset/image formula valid; fixed-kernel cycle count valid; short-ball two-lift argument valid; finite surjectivity D2,3 exact. No B gate closed.
+
+
+## 2026-12-17 Route C16 integration (audited)
+Files: `docs/agent_routeC16_report.md`, `scripts/routeC16_*.py`, `output/routeC16_*.json`.
+- **C16-1 (PROVED reduction/COMPT):** p=2 o=4: M cyclic F2[V4]; dim M≠0,1 (dim0 gives N=ZPhi⇒abelian; dim1 Burnside basis two generators central+one ⇒abelian), so dim M∈{2,3,4}; V4≤Out(N). Complete order-256 scan all56092 groups: zero Q' nonabelian o≤4; orders≤128 min8; o≥8 open.
+- **C16-2 (PROVED conditional/GOAL):** M_lc=max_j|γ_j/γ_{j+1}|; log M_lc=o(R) ⇒ just-infinite stratified d_N≤O(R)max(1,M_lc²)=exp(o(R)); exponential stratified d_N requires factor exp(Θ(R)), superlog depth j≥log_{r0}R+ω(1). Small factors bounded (16,8,9); all-n open.
+- **H2/realization:** unchanged.
+- **Audit:** C16-1 Burnside argument valid; C16-2 sum bound valid conditional; finite scan not proof.
+
+
+## 2026-12-17 Agent G1o integration (audited)
+Files: `docs/agent_g1o_report.md`, `scripts/g1o_*.py`, `output/g1o_*.json`.
+- **Monomial kernel branch (COMPT/CONDITIONAL):** 4 stored unique low kernel-branch tables d4 B8=128,G3=128,G4=128 exact E_cl26 level2 classes26, not tight; tight root-like tables G3=P ratio<1.5. Hypothesis K (all E_cl≤16 monomial tables tight root-like) ⇒ dichotomy; unproved. Cited G3f/G3g scoped.
+- **Regular exceptions (COMPT):** m4 all 254 supports: 2 d1 E_cl14 stage fail; 60 d2 full mod8 classes22..92; 20 d4 sampled≥17. mod4 was insufficient for 6/60 d2 shapes; full O needed. m5 d5 40/250 sample mod5 classes42..61.
+- **Decorated O4 (COMPT):** 300 D5 arbitrary tables: 294 pair-LB≥17; 3 window-passing low pair-LB closed by level2 classes42,142,63; 3 nonwindow lows fail beta/ratio; candidate61; mutations no counterexample.
+- **Audit:** finite computations exact; conditional K explicit; no overclaim.
+
+
+## 2026-12-17 Route C17 integration (audited; C13-3 correction)
+Files: `docs/agent_routeC17_report.md`, `scripts/routeC17_*.py`, `output/routeC17_*.json`.
+- **C17-1 (PROVED reduction/COMPT):** commutator identities give uz∈vM,vz∈uM ⇒ uM=vM, uvM=0; M cyclic ⇒ unique surviving module dim2 M=span{z,w}, uz=vz=w≠0, uw=vw=0; dims3,4 impossible. Residual dim2 extension cocycle open; o=4 open/o≥8 unproved.
+- **C17-2 (PROVED/COMPT):** projection G→G_M injective on B_R iff St_G(M)∩B_{2R}(G)={1} (shortest kernel word >2R). Basilica depth8,9,10 quotient B8 sizes 7543,7544,7545 not stabilized. **Correction:** C13-3 numbers |B8|7545,|St2|1329,Col8,469,281,maxfibre1368 are depth10 quotient values, not certified infinite-ball; separation requires >16 not ~16. Qualitative small-window conclusion remains quotient-only. Logged corrections ledger.
+- **H2/deep/realization:** unchanged open.
+- **Audit:** C17-1 cocycle identities valid; C17-2 criterion valid; correction accepted.
+
+
+## 2026-12-17 Route C18 integration (audited)
+Files: `docs/agent_routeC18_report.md`, `scripts/routeC18_ball_depth11.py`, `output/routeC18_ball_depth11.json`.
+- **C18-1 (PROVED partial):** dim2 module: [t1²,t2]=z^{t1}z reduces mod W to w=v(n1); symmetry w=u(n2), so n1,n2∈z+ker v=z+span{w} mod ZPhi. No contradiction; o=4 open/o≥8 unproved.
+- **C18-2 (COMPT):** depth11 Basilica quotient B8=7545; sequence 8-11 7543,7544,7545,7545; equality not separation (>16 condition); C13-3 remains quotient approximant.
+- **H2/deep/realization:** unchanged.
+- **Audit:** square-commutator reduction valid; caveat valid; no gate closed.
+
+
+## 2026-12-17 Route D12 integration (audited)
+Files: `docs/agent_routeD12_report.md`, `scripts/routeD12_audit.py`, `output/routeD12_audit.json`.
+- **D12-1/D12-2 (PROVED UNDER H_N/COMPT):** d=[A,S]=ASAS, N=<d^G>. If N abelian, in G/N [A,S]=[C,S]=1, S central order2, A,C involutions ⇒ G/N quotient of D∞×C2 virtually abelian ⇒ G virtually solvable (D-A' holds). Exact BFS d_i²=1,[d_i,d_j]=1 i<j≤3; finite quotients n4-7 N_n elementary abelian order2^{n-1}, G_n/N_n orders16,32,32,32; diagonal sections (x_k,x_k). H_N all conjugates open; evidence lamp-like VS.
+- **D12-3 (COMPT):** GS3 alternating a±t± family level6: R4 16/4,R6 64/5,R8 256/14,R10 1024/19 types; not exponential. D-C open.
+- **D12-4 (COMPT):** a2t_a15 cycle types w_k levels4-6: w4≠w2 at level6, so period-2 cycle-type symmetry fails; refutes fixed-conjugacy period-2 proof. D6-D open.
+- **Audit:** D12-1 algebra valid; D12-2 finite; D12-4 counterexample valid at level6.
+
+
+## 2026-12-17 Route B21 integration (audited; correction to B20)
+Files: `docs/agent_routeB21_report.md`, `scripts/routeB21_*.py`, `output/routeB21_*.json`.
+- **Correction to B20 RB77.1b (PROVED):** fibers K^α, |K|=|A_m|^N, |K^α|=C_a |A_m|^{c-1} ⇒ |im Φ|=|A_m|^{N-c+1}/C_a, NOT m(m-1)(m-2)/3 (local 3-cycle count). D2: 360^3/9=5,184,000; D3: 2520^15/36; D4: 20160^101/180; products recover |K|. Logged corrections ledger; ledger RB77 row patched.
+- **RB80 (PROVED/COMPT):** D4 centralizer extension surjectivity: extracted all128 generators of C_W3(X), embedded base-identity lifts, exact coboundary tests via cycle recurrence all pass; hence C_W4(X)→C_W3(X) surjective. Surjectivity D=2,3,4; exact |C_W4|531 digits; all-D open.
+- **RB79 K2 ball (COMPT):** exact |K2^α∩B_R| R0..12 =1,1,1,3,3,3,3,3,3,3,5,5,7; only7 of1,166,400 at R12; sparse.
+- **RB81:** girth/class criteria unchanged.
+- **Audit:** corrected quotient/image arithmetic valid; surjectivity test exact on generating set; finite ball exact.
+
+
+## 2026-12-17 Route A22 integration (audited)
+Files: `docs/agent_routeA22_report.md`, `scripts/routeA22_a3cafed_sections.py`, `output/routeA22_a3cafed_sections.json`.
+- **Exact diagonal sections (PROVED partial):** BFS certifies all eight depth-3 sections equal as infinite-group elements for X=[T,U], W=[U,V] and A,C,S-conjugates. Only listed elements; D_3 normality unproved; not all G''.
+- **Exact commutators:** [T,A]=[T,S]=1, [T,C]≠1, [T,T^C]=1, [W,X]=1,[W,[W,U]]=1,[X,[X,A/C/S]]=1; [sW,sX]=[sW,sW^S]=1; cap400 inconclusive for [sW,sW^A/C]. No triple witness.
+- **Finite structure n≤13 (COMPT):** log2|G_n| 1,3,6,7,9,10,11,12,14,15,16,17,18 = n+2+floorlog2(n-1); |G_n''|=2^{n-3}; |G_n/G_n'|=8; G_n'''=1 n≤13. m4-6 D_m normal elementary abelian order2^m; G_m/D_m dihedral D8,D16; D_m contains S,T; D_m=<<S>> m4,5. Empirical formulas.
+- **AB infiniteness evidence (COMPT):** ord_n(AB)=2^{1+floorlog2 n} n≤16; (AB)^{2^k} last-bit flip verified k=1,2,3; all-k induction open.
+- **Audit:** partial diagonal/normal closure caveats explicit; finite formulas not theorems; no overclaim.
+
+
+## 2026-12-17 Route D13 integration (audited) — MAJOR: a3_cafed solvable length≤3 proved
+Files: `docs/agent_routeD13_report.md`, `scripts/routeD13_audit.py`, `output/routeD13_audit.json`.
+- **D13-1 (PROVED):** T_n={XOR translations (u,u)σ^ε} abelian; by induction G=<A,C,S> normalizes T_n: S centralizes T (equal sections), C conjugates u1 by A (induction), A: ε=0 B u1 B = S C u1 S C = C u1 C; ε=1 B u1 C = C u1 B = S(C u1 C) using CS=SC, S u1=u1 S; all lie T_n. Passing inverse limit G normalizes abelian T.
+- **D13-2 (PROVED):** S∈T; G/T generated by A,C involutions ⇒ quotient of D∞ metabelian ⇒ G''≤T, G'''≤T'=1. Thus a3_cafed solvable derived length≤3; finite or VS; if infinite exactly3 (level ell3); satisfies D-A′. Resolves D12 H_N affirmatively; removes main finite-state D-A′ candidate.
+- **D13-3 (COMPT):** levels3-5 T_n order2^n, T_n^0 order2^{n-1}; A,B,C,S normalize; [A,S]∈T; N_n=T_n^0 orders4,8,16.
+- **Audit:** induction check of A conjugation valid (using B=SC, C,S commute, S central in T_{n-1}); quotient derived argument valid; no error found. a3_cafed no longer D-A′ threat; infinitude/G'' abelian still open but solvability solved.
+- **D-C/D-intrans:** unchanged open.
+
+
+## 2026-12-17 Route B22 integration (audited)
+Files: `docs/agent_routeB22_report.md`, `scripts/routeB22_*.py`, `output/routeB22_*.json`.
+- **RB82 (COMPT/PROVED bound):** K2^α ball R0..12 1,1,1,3,3,3,3,3,3,3,5,5,7; K3^α R0..10 1×8,3,3 (X±9 at R9); K4^α trivial ≤R10 from g4>20. First nontrivial radii 3,9,>10 sparse. |C_{W_D}∩B5|≤3*5*3=45 for D≤6; R4 bound9.
+- **RB83 (COMPT/GOAL):** X4^27,X4^54 lift to centralizer W5 exact A9 cycle test bad_cycles0; full D5 surjectivity needs 128 quotient lifts + ≤219 generators of K4^α; not run.
+- **RB84:** girth/class criteria unchanged.
+- **Audit:** exact balls/lift tests; finite bound valid via RB77.6; no asymptotic claim.
+
+
+## 2026-12-17 Route B23 integration (audited)
+Files: `docs/agent_routeB23_report.md`, `scripts/routeB23_*.py`, `output/routeB23_*.json`.
+- **RB85 (PROVED/COMPT):** constructed 349 generators of C_W4(X): 128 explicit lifts from C_W3 gens (A8 coboundary solved), 221 K4^α gens (3 base C_A8(a8), 2 A8 gens per109 nonbase X3-cycles). All349 base-identity lifts pass exact A9 cycle-coboundary/A_n conjugacy test. Surjectivity D=2..5. |K5^α|=1080*181440^877; |C_W5| exact 5146 digits. D6/all-D open.
+- **RB86 (COMPT/GOAL):** g4-6>20 ⇒ K4-6^α trivial on B_R for R≤20; first nontrivial fixed-kernel radii ≥3,9,>20. Finite bounds R4≤9,R5≤45 D≤6. Asymptotic bound open.
+- **RB87:** girth/class unchanged.
+- **Audit:** generator completeness verified; exact conjugacy test; finite computations; no overclaim.
+
+
+## 2026-12-17 Route B24 integration (audited)
+Files: `docs/agent_routeB24_report.md`, `scripts/routeB24_*.py`, `output/routeB24_*.json`.
+- **RB88 (COMPT):** D6 simplest kernel powers X5^81,X5^162 lift under exact A10 test; full D6 (~2104 generator tests) not run.
+- **RB89 (PROVED/COMPT):** h_j=min word length K_j^α: upper h_j≤3^{j-1} via X_j^{3^{j-1}}; exact h2=3,h3=9; g4-6>20 ⇒ h4-6≥21; intervals h4∈[21,27],h5∈[21,81],h6∈[21,243]. K_j^α∩B_R={1} if R<h_j. Asymptotic h_j open.
+- **RB90:** girth/class unchanged.
+- **Audit:** upper/lower bounds valid; exact tests finite; no overclaim.
+
+
+## 2026-12-17 Route A23 integration (audited) — MAJOR CLOSURE: a3_cafed infinite solvable length3
+Files: `docs/agent_routeA23_report.md`, `scripts/routeA23_a3cafed_proof.py`, `output/routeA23_a3cafed_proof.json`.
+- **Structural theorem (PROVED all m):** D_m=<<S_m>> normal elementary abelian order2^m, D_m=H_m={(d,d)σ^ε:d∈D_{m-1},ε∈{0,1}}, D0=1. Base m1 trivial. Induction: H_m elementary abelian; H_m normal since section ratios s_x=x0^-1x1 are 1 (B,C) or S_{m-1} (A), central in D_{m-1}, so conjugate of (d,d)σ^ε has equal sections in D_{m-1}; D_m≤H_m. Reverse: δ:H_m→D_{m-1}; Q_m=δ(D_m) contains S_{m-1}=δ(S^A) and is normal in G_{m-1} (every lower generator appears as section of a higher generator, s_x central), so Q_m=D_{m-1}; multiply by S to get H_m≤D_m. Audit step-by-step: valid, base m=2 checked separately.
+- **Consequences (PROVED):** |G_m|≥2^m unbounded ⇒ G infinite (no finite group has unbounded finite quotients). N=<<S>>^G abelian because π_m(N)=D_m abelian for all m and ∩kerπ_m=1 by faithfulness. G/N generated by involutions A,B ⇒ dihedral metabelian ⇒ G''≤N abelian, G'''=1. G4''=C2 ⇒ G''≠1 ⇒ ell(G)=3 exactly. DIAG3 all n proved; G_m/D_m dihedral all m. Resolves a3_cafed infinity, G'' abelianity, DIAG3, solvability. Auxiliary exact |G_n| formula/AB all-k remain open.
+- **Finite checks (COMPT):** |D_m| 2,4,8,16,32,64 m≤6; D_m equal depth1 sections; G_m/D_m D8/D16; G4'' order2; G_n'''=1 n≤13.
+- **Audit:** proof checked and sound. This closes the a3_cafed case: infinite, solvable derived length exactly 3, D-A' satisfied, not a D'-NF threat.
+
+
+## 2026-12-17 Route B25 integration (audited) — MAJOR: all-D centralizer surjectivity proved
+Files: `docs/agent_routeB25_report.md`, `scripts/routeB25_*.py`, `output/routeB25_*.json`.
+- **RB91 (PROVED all D):** X_D unique maximal cycle C0 length3^D containing0 (induction: over nonbase cycles split m copies; base cycle holonomy a has 3-cycle+fixeds → lengths3L and L; 3L unique max). q∈C_{W_{D-1}}(X) preserves C0 and q|C0 is power of p=X_{D-1}|C0. Base-identity lift h=(1,q): c(h) support {p(0),p(q0)}⊂C0 with a^{-1},a (or identity if q0=0). Obstruction t=h^{-1}c(h)^{-1}h supported on C0 with a,a^{-1}; equation t_u=s_u f_v s_v^{-1}f_v^{-1} solved in abelian <a> by propagation s_u=t_u s_v; product around cycle a*a^{-1}=1; s∈<a>^Ω⊂K_D but check s values constant? Wait s is function on Ω, allowed arbitrary A_m entries; gives Φ_X(s)=t. Hence every quotient centralizer lifts; surjectivity all D≥2.
+- **Order recursion (PROVED):** |C_W1|=3; |C_WD|=3∏_{j=2}^D [3(m_j-3)!/2 * (m_j!/2)^{c(X_{j-1})-1}], m_j=j+4, c1=3,c_j=m_j c_{j-1}-2. Exact all D; matches D2-5.
+- **Remaining:** short K_j^α ball bounds/gamma<β/2 (B-G4), girth/D_δ (B-G2), shell (B-G1) open.
+- **Audit:** cycle uniqueness valid; support formula and abelian propagation valid; surjectivity proof sound.
+
+
+## 2026-12-17 Route B26 integration (audited)
+Files: `docs/agent_routeB26_report.md`, `scripts/routeB26_*.py`, `output/routeB26_*.json`.
+- **RB94 (PROVED/COMPT):** length-L word in W_j has exceptional block set E(w)≤L where X± contribute a±; outside E(w), sections equal common Y-projection b_m^{e(w)} (e=#Y-#Yi). Thus ≤L cycles can deviate from common b-power. Local <b_m>∩C_{A_m}(a_m)={1} m≥5 (checked m5-12, cycle support argument). No quantitative K_j^α bound.
+- **RB95 (COMPT):** lamplighter Q8/Q9/Q10 R12 balls 2048,6714,11519; immediate girths (6,8],(14,16] linear; fixed-gap D-1/D-2 fibers 2/8; far-deep fibers grow16..208. Not counterexample.
+- **RB96:** girth/class unchanged.
+- **Audit:** RB94 support counting valid; local check exact; lamplighter finite data only.
+
+
+## 2026-12-17 Route B27 integration (audited)
+Files: `docs/agent_routeB27_report.md`, `scripts/routeB27_*.py`, `output/routeB27_*.json`.
+- **RB97 (PROVED):** segment dichotomy on C0 length M=3^{j-1}; outside E(w) common β; if 0,p(0) outside E(w), β=aβa^{-1}, <b>∩C(a)={1} ⇒β=1. If twist edge in E(w), absorbed by ≤L exceptional blocks. For L<M, L<ord b, nonidentity K_j^α word must contain X± letter. Counting open.
+- **RB98 (COMPT):** exact X_D cycle spectrum D6 histogram counts {729:1,243:7,81:60,27:450,9:2880,3:15120,1:60480} (78998 cycles), unique max cycle lengths3^D containing0, verified through D6.
+- **RB99:** girth/h_j/class unchanged.
+- **Audit:** RB97 implication valid; histogram totals check; finite computations exact.
+
+
+## 2026-12-17 Route A24 integration (audited) — MAJOR: a2t_a15 infinite proved
+Files: `docs/agent_routeA24_report.md`, `scripts/routeA24_a2t_proof.py`, `output/routeA24_a2t_proof.json`.
+- **Lemma1 (PROVED):** T_a(w)=Sec_a(w); scanning right-to-left state q, output v=Sec_s(q)=s⊕[q=2], next σ_s(q). Six-case identity σ_v(q)=σ_s(q) checked explicitly all s,q; second pass retraces states and recovers s. Hence T_a²(w)=w for all positive words.
+- **Lemma2 (PROVED finite-state):** root portrait Π(w)=(ρ;R0,R1,R2), exact append transitions; BFS from empty reaches 48 states; exhaustive check (0 violations): if ρ transposition fixing f and R_a=id then a=f. Valid for all words.
+- **Induction (PROVED all k≥1):** base w1=xy root (2,1,0) fixes1, #y1, Q1=0. Step: s moved letter, w_{k+1}=T_s(w_k²); sign ρ_{k+1}=Q_r+Q_s=ΣQ-Q_f=#y=1 mod2 ⇒ transposition; T_s(w_{k+1})=T_s²(w_k²)=w_k² root id ⇒ Lemma2 forces f_{k+1}=s and Q_{f_{k+1}}=sign(root(w_k²))=0. Fixed letters alternate under recursion convention. Note any moved-letter choice still yields transposition and Q_f=0; alternation pattern uses chosen convention.
+- **Consequence (PROVED):** all w_k nontrivial root permutations ⇒ RA37 (A10 PROVED) gives ord_n(y)≥2^n all n ⇒ y infinite order ⇒ a2t_a15 group INFINITE. Removes last RA37 hypothesis.
+- **COMPT:** profile through k=16, Q_fixed=0 k1..16, C_mod2 period-2 computational only. CSP/Basilica unchanged.
+- **Audit:** Lemmas1/2 sound; induction parity law A13 used for even length k≥1; RA37 applies. Major closure.
+
+
+## 2026-12-17 Route B28 integration (audited)
+Files: `docs/agent_routeB28_report.md`, `scripts/routeB28_*.py`, `output/routeB28_*.json`.
+- **RB100 (PROVED counting obstruction/COMPT):** reduced words length L over X,Xi,Y,Yi with e(w)=0 count ~c*3^L/√L (DP L14 total6,377,292 e0 667,058 fraction .1046). So RB97 length+exponent constraints leave exponential candidates; short K_j^α bound must use full kernel identity and local A_m cancellation.
+- **RB101 (COMPT):** lamplighter Q6-10 R14; immediate girths (6,8] n7-9, (14,16] n10; Q6-8 saturate, Q9=7883,Q10=14784 at R14 growing; no fixed-gap counterexample.
+- **RB102:** γ<β/2/girth/shell open.
+- **Audit:** DP counts/asymptotic heuristic valid; finite balls exact.
+
+
+## 2026-12-17 Route D14 integration (audited)
+Files: `docs/agent_routeD14_report.md`, `scripts/routeD14_audit.py`, `output/routeD14_audit.json`.
+- **D14-1 (PROVED):** a3_6ca/a4b (A=(C,A),B=(B,A),C=(A,A)σ): p=AB,q=CB, p=(q,1),q=(p,1)σ; p^{2^{k+1}}=((p^{2^k},p^{2^k}),1) nontrivial level2k+2 ⇒ p infinite order, p∈rist(0). a3_821: T=BC^{-1} pure swap, y=CA^{-1}, a=Tu; y²=(a,a^{-1}),a²=(y,y^{-1}) mutual induction ⇒ y infinite order; x=(y,1)∈rist(0). All three outside finite-rigid D-A' hypothesis.
+- **D14-2 (PROVED/COMPT):** GS3 exact rigid h with sections (aaTAAt,1,1), h∈rist(0); ord h 3,3,9,9,9,9 levels3-8. No exponential family; multiset wall.
+- **D14-3 (COMPT):** a2t_a15 branch0 R_n order2 levels4-7 and projects trivially to G_{n-1}; transient kernels, connecting maps trivial in range; proposed projection-kernel D6-D test.
+- **Audit:** D14-1 recursions valid; D14-2 formal sections exact; D14-3 finite. No error.
+
+
+## 2026-12-17 Agent G1p integration (audited) — F8 REFUTED as stated
+Files: `docs/agent_g1p_report.md`, `scripts/g1p_*.py`, `output/g1p_*.json`.
+- **F8 counterexamples (PROVED non-finite + COMPT exact):** 8 3-state D3 natural two-reflection decorated tables (SH,ST list) with B8=229,B7=140,ratio1.6357>1.5,beta0.6792>0.6,G3=1,632,586,752,saturation1.40e-7<1/2, non-finite tower, exact E_cl^{G3}(B8)=16<17. Non-finiteness: word w=abb or aab root order2; w² root-trivial with fixed-letter section w; induction ord_d(W_d)=2 ord_d(W_d²)≥2 ord_{d-1}(W_{d-1})≥2^d. GAP exact class count cross-checked by independent 16 joint invariants. Thus universal F8 false; unrestricted decorated-transitive O4 false.
+- **Monomial K/K' refuted (COMPT):** exhaustive d5 double-cell 760 tables yields 8 kernel-branch E_cl<17 window-passing: 4 B8=330 ratio1.6098 beta.7249 E_cl16; 4 tight B8=219 ratio1.5103 beta.6736 E_cl14=E_P. G3=G2=2560 ⇒ J3=1 ⇒ finite by G3g-1(2). Strong K and K' false; finite-or-window-or-E_cl≥17 survives structured families.
+- **Regular/sparse:** right-D_m symmetry PROVED; m4 all25 orbits (126 supports) min17, m5 all26 orbits (252) min42, m6 12-orbit sample min24; D3 all generating pairs/all729 tables exhausted, includes counterexamples; A4 439 tables E_cl≥24; AGL(1,5) 525 no passing low.
+- **Audit:** F8 refutation accepted; non-finite induction valid; exact E_cl=16 certificates; K/K' refuted. Logged corrections ledger; ledger/F8 status patched; future F8 limited to repaired hypotheses.
+
+
+## 2026-12-17 Route A25 integration (audited)
+Files: `docs/agent_routeA25_report.md`, `scripts/routeA25_a2t_structure.py`, `output/routeA25_structure.json`.
+- **a2t_a15 (PROVED lower/COMPT/GOAL):** G infinite; |G8^{(4)}|=4 ⇒ π8(G^{(4)})≠1 ⇒ ell(G)≥5 proved. Finite tables n≤8: orders 6,48,192,1536,12288,98304,786432,6291456 (3·2^{3n-3}); derived ell 2,3,3,4,4,4,4,5; |G_n''|=2^{3n-5}; |G_n'''|=2^{3n-11}; shift n5-8. Level kernels elementary C2^2/C2^3≤G_n'; G_n^ab=C2^2; St1 Frattini rank3; G_n''' rank3 abelian n4-7, n8 nonabelian commutator order4. Orbit level2 [3,6] non-LT. Solvable/VF/type open; D'-NF-general threat conditional non-solvable+non-VF+log pattern.
+- **CSP/Basilica/a3 auxiliary:** unchanged.
+- **Audit:** ell≥5 valid; other patterns computational; no overclaim.
+
+
+## 2026-12-17 Route B29 integration (audited)
+Files: `docs/agent_routeB29_report.md`, `scripts/routeB29_*.py`, `output/routeB29_*.json`.
+- **RB103 (PROVED):** L<M=3^{j-1}: base C0 constant in C(a); untouched block gives β=b^{e(w)}∈C(a) ⇒β=1, e≡0 mod ord b (e=0 if L<ord b); base section1; nonbase nontrivial cycles entirely in E(w); supp(w)⊆E(w), |supp|≤L; base component nonzero needs L≥M, attained X_j^M. Valid.
+- **RB104 (COMPT):** exact K2/K3 R12 data; K2 base3 atR3 + fixed{3},{4} elements R10,12; K3 base9 R9 + eight fixed-point R12 elements; supports obey ≤length.
+- **RB105 (PROVED correction):** bounded D_δ≤K ⇒ γ=0; D_δ=o(R) alone gives log|C∩B_R|=O(R D_δ(2R))=o(R²), not γ<β/2; need bounded or product bound ≤cR c<β/2. Logged correction.
+- **RB106 (COMPT):** lamplighter Q5-10 full orders/saturation/class counts; Q10 adds classes R12,14,16; no counterexample.
+- **Audit:** RB103 proof valid; RB105 correction accepted; finite computations exact.
+
+
+## 2026-12-17 Agent G1q integration (audited)
+Files: `docs/agent_g1q_report.md`, `scripts/g1q_*.py`, `output/g1q_*.json`.
+- **Diagnosis (PROVED/COMPT):** 8 D3 counterexamples: P=S3,|P|=6, B4(P)=B8(P)=6,E_P=3,g1=g3=2,u=D=0,diameter3; not tight (E_cl16 vs E_P3); explicit length2 root-kernel word b²/a²; B4(G3)=30>6 (π not injective on B4); B8=229>|B4(P)|²=36. Root-cover false but state-count/G3e-2 equalities hold; tight/G3f-1/G3e-3(2)/G3g-2/6 premises fail; non-finite G3g-1 holds.
+- **Repair F8-H8 (PROVED conditional):** H8 no nonidentity root-kernel word length≤8 ⇔ π_m injective on B4. tight⇒H8⇒B8≤|B4(P)|²; H8+beta>0.6 ⇒|B4(P)|≥12, |P|≥12 excludes |P|≤11. H8 retains B4-injectivity proofs/tight delayed 9..16 branch; all 8 D3 counterexamples and D3 B8=201 row fail H8; monomial d5 219 passes H8 but finite; d4 Ecl15 H8pass stage fail; decorated/regular representatives mostly fail H8 but directly closed. D6/S4/A5 small filtered searches no F8-H8 low numerical candidate; uniform proof/E_cl≥17 under F8-H8 GOAL.
+- **Audit:** H8 equivalence valid; factorization bound valid; beta threshold arithmetic valid; scope clearly conditional. F8-H8 proposed in ledger; F8 universal remains refuted.
+
+
+## 2026-12-17 Route A26 integration (audited)
+Files: `docs/agent_routeA26_report.md`, `scripts/routeA26_csp_candidates.py`, `output/routeA26_results.json`.
+- **GS3 CSP (COMPT/PROVED implication):** exact n3,4: log3|G_n|=7,19; |G_n'/G_n''|=3^4; |G_n/G_n''|=3^6=729. Proved: if St(r)≤G'' for some finite r then |G_n/G_n''|≤|G/G''| all n; hence |G/G''|≤729 (or G/G'' quotient of G3) forces St(3)≤G''. All-n bound unproved; level5 not computed (heavy). CSP OPEN.
+- **Basilica WB-R (GOAL):** C12-4 weak branch G'×G' and C11-3 G''×G'' give only monotone derived length; direct product has same ell as factor, so no +1/+2 increment; WB-R open.
+- **Binary slow candidates (COMPT):** a3_b6433869c4 level orders log2 1,3,5,8,14,25,47; a3_cc0577ec6c 1,3,5,9,15,26,48; derived n7 logs [47,44,35,20,0] and [48,44,34,17,0]; ell_n=1+floor(n/2) n≤7 both; level-transitive n2-5; 3-generated; ab C2^3 / C2×C2×C4 (n3/4-6); a3_b AB full 2^n-cycle n≤5, ord AB=2^n n≤6. Solvable/VF/type OPEN; if linear ell persists δ(k)≤2k+O(1), D'-NF-compatible not threat.
+- **Audit:** finite quotient constancy n≤4 only; implication valid; WB-R non-implication correct; exact finite group data; no overclaim.
+
+
+## 2026-12-17 Route B30 integration (audited)
+Files: `docs/agent_routeB30_report.md`, `scripts/routeB30_structural_checks.py`, `routeB30_audit.py`, `output/routeB30_*.json`.
+- **RB107 (PROVED):** X_j^{3^{j-1}}∈K_j^α length 3^{j-1}; g_j≤3^{j-1}; B14 equivalence gives D_δ(R)≥1+floor(log_3(2R)) (2R≥3). Bounded D_δ branch empty; B13 D_δ(4,6,8,10)=3 consistent lower 2,3,3,3.
+- **RB108 (PROVED construction/COMPT):** relator-split w_{j,a,ε}=Y_j^a X_j^ε Y_j^{-L} X_j^{-ε} Y_j^{L-a}, L=ord(Y_{j-1}), length2L+2, projects to 1 in W_{j-1}. j3 L5 len12 all10 nontrivial, 4/10 K_3^α fixed-point; j4 L35 len72 collapse Y_4^35=1; j5 L35 len72 all70 nontrivial, 28/70 K_5^α support fixed point ⇒ h_5≤72<81, g_5≤72, |K_5^α∩B_72|≥29. Base threshold M_j not universal full K_j^α. Arithmetic j7 candidate len632<729 not evaluated.
+- **Audit:** RB107 projection and equivalence valid; RB108 word projection identity valid; exact finite tables checked. No subexp nonbase count/rate/shell; B gates open. Logged scope clarification in corrections.
+
+
+## 2026-12-17 Route C19 integration (audited)
+Files: `docs/agent_routeC19_report.md`, `scripts/routeC19_centralizer_cover.py`, `output/routeC19_centralizer_cover.json`.
+- **C19-1 (PROVED):** finite Q, N normal, A≤N, x∈C_N(A): A≤C_N(x)⇒|x^N|≤[N:A]; hence d_N(L_R)≥|L_R∩C_N(A)|/[N:A], c_N≥|L_R∩C_N(A)|/([N:A]o_N). Uses neither |N'| nor lower-central terms; conditional SD if single A has bounded/slow index and exp(Ω(R)) mass in centralizer. Summation over multiple A not proved.
+- **COMPT:** exhaustive abelian subgroups basilica L4 (3461), grig012 L4 (3444), gs3 L3 (764), a2t L2 (46); max abelian index4,4,3,3; best new bound grig012 R16 d_N≥24.75 vs global11.94/strat20.09/exact47, c≥3.09; basilica R16 16 ties; gs3 global |N'|71.67 stronger; a2t9 ties. All-n bounded-index/ball-mass GOAL.
+- **Status:** o_{Q'}=4 residual dim2 unchanged; H2/H2-o; Basilica depth11 quotient7545 not certified; deep strata/C12-3 realization GOAL.
+- **Audit:** class-size/index inequality valid; one-subgroup no double-count issue; finite tiny levels only; no overclaim.
+
+
+## 2026-12-17 Route D15 integration (audited)
+Files: `docs/agent_routeD15_report.md`, `scripts/routeD15_audit.py`, `output/routeD15_audit.json`.
+- **D15-1 (PROVED):** GS3 rigid h=tATATATAtAtA (A=a^-1,T=t^-1) exponent sums (0,0) mod3 ⇒ h∈G′=K; regular branch K³≤K gives (h,1,1)∈K and arbitrary deep rigid copies.
+- **D15-2 (COMPT):** level6 ord(h)=9; per branch 9 powers 3 cycle types; top-branch 9³=729 products 10 cycle types (multiset wall); no general obstruction/exponential family.
+- **D15-3 (PROVED formal/COMPT/GOAL):** new candidate a3_094aa47880 A=(C,A),B=(B,A)σ,C=(B,A); T=BC^{-1} pure swap; w=acb²ca^{-1}b^{-2}c^{-2} formal sections (CBABBC^{-1}B^{-1}A^{-1}B^{-2},1) ⇒ w∈rist(0); orders levels5-14 2,2,2,4,8^6; GAP |G_n| 2^13,2^25,2^47; branch-0 rist sizes 2^5,2^11,2^21 n4-6; derived length3 n3-4. 2-group quotients verified n3-6 only (pro-2 all-n not proved; logged). Classification OPEN.
+- **D15-4 (PROVED):** a2t_a15 all-level branch-pointwise fixing at level n ⇒ trivial level n-2 via positive word, T_a²=id (A24 Lemma1). Checked n4,5: 8 stabilizers/branch, 0 violations.
+- **D15-5 (COMPT):** kernels K_n levels4,5 order8 C2^3 disjoint branch blocks (support4/8); R_n branch-0 order2 levels4-8, projects trivially to G_{n-1}, connecting maps trivial ⇒ transient rigid kernels; all-n decomposition/D6-D GOAL.
+- **Audit:** D15-1 exponent sums valid; D15-4 proof valid; D15-3 formal sections exact, finite order through14 not all-n, pro-2 caveat logged; D15-5 finite n≤8. D gates open.
+
+
+## 2026-12-17 Route B31 integration (audited)
+Files: `docs/agent_routeB31_report.md`, `scripts/routeB31_*.py`, `output/routeB31_*.json`.
+- **RB109 (PROVED/COMPT):** L_j=ord(Y_{j-1})=lcm odd integers5..j+3; Y_j^{L_j}∈K_j constant section b_{j+4}^{L_j}; nonidentity iff j+4 odd prime power; then g_j≤L_j (g5≤35,g7≤315), h_j≤2L_j+2; along prime powers L_j^{1/j}→e ⇒ limsup g_j^{1/j},h_j^{1/j}≤e. Checked j≤61 and W3-5.
+- **RB110 (PROVED/COMPT):** exact single-block support formula w=Y^a c_ε Y^{-a}, c_ε=X^ε B^{-1}X^{-ε}B; fixed points X_D iff c1∈{3,4}; Y-orbit length L_j hits 2L_j/5 fixed points, disjoint orbits 4L_j/5. Exact j3 10/4,j5 70/28; j7 W6 orbits disjoint length315 each126 fixed ⇒ 252 commuting K7^α length632<729 ⇒ h7≤632, |K7^α∩B632|≥253,g7≤315.
+- **RB111 (PROVED template scope):** subset products lower binomial; template subgroup upper min(2L log|A_m|, (R/(2L+2))log(4L+1)); sum O(√R(logR)^2)=o(R); not arbitrary K_j^α bound; no exp obstruction from RB108 templates.
+- **RB112 (PROVED):** D_δ≥max(1+floorlog3(2R), max prime-power j with L_j≤2R) ⇒ (1-o(1))ln(2R); nonidentity kernel length≤R ⇒ f_j(R)≥f_{j-1}(R)+1 ⇒ D_f≥(1-o(1))lnR; coefficient obstruction c≤e, C≥1. No O(logR)/o(R) upper D_δ, no D_f=o(R), no shell counterexample.
+- **Audit:** RB109 prime-power equivalence valid (odd non-prime-power factors covered); RB110 support/orbit formulas and finite checks vetted (orbit length uses coordinate orders; disjoint all-j not claimed); RB111 bounds valid template-only; RB112 PNT asymptotic/class-lift valid. No errors.
+
+
+## 2026-12-17 Route D16 integration (audited)
+Files: `docs/agent_routeD16_report.md`, `scripts/routeD16_*.py`, `output/routeD16_*.json`.
+- **Convention correction (major, logged):** D15 formal section function correct standard wreath convention, but finite word evaluator reversed word. D15-3 true standard-convention w orders levels5-16 are 4,4,8,8,16,...,16 (not 2,2,2,4,8,...); group GAP data/formal sections unaffected. D16 verified sections vs extracted tree sections n5,6.
+- **D16-1/D16-2 (PROVED/COMPT):** a3_094aa47880 all-n pro-2 (root image C2, kernel⊆G_{n-1}×G_{n-1}, induction); T pure swap; x=AC^{-1}=CA^{-1}=(T,1) order2; G=<A,x,T>, T normally generates; exact relation TgT=g^{-1}. w=(g,1) exact support; finite orders only.
+- **D16-3/4/5 (COMPT):** exact GAP n3-5 orders 2^7,2^13,2^25; derived lengths3,3,4 (refutes ell≤3 at n5); ab C2^3,C2^3,C2^2×C4; R_n projection images 1,2,4,32 (R5→R4 surjective); supported commutator R=(u,1), ord_n(u)=8,16,32,64,128 n=8,10,12,14,16. Infinite order/rist still OPEN.
+- **D16-6/7 (PROVED):** a2t_a15 z=xy^{-1}=(z,z,z)τ_z, z²=1; y=(y,y,zy)τ. All-n rist_G(v)={1}: g∈rist(v) fixes opposite top branch b pointwise; at level n D15-4 ⇒ g_n trivial level n-2; n=m+2 plus faithfulness ⇒ g=1. Strong: removes D-C infinite-rigid route for a2t_a15; does not decide tame/type-rich/solvable/VS.
+- **D16-8 (COMPT/GOAL):** a2t kernels n3-5 C2^3 blocks recurrence n3-5; all-n open.
+- **D16-9/10 (PROVED UNDER HYP/ PROVED):** GS3 infinite rist via regular branch K=G′ K³≤ψ(K), K infinite; Basilica infinite rist from C12-4 and G′ infinite. D-C rate/multiset obstruction/Basilica localization still GOAL.
+- **Audit:** all-n pro-2 proof valid; minimal-level z² proof valid; trivial-rist proof valid; convention bug confirmed; finite GAP data exact; GS3 depends on standard regular-branch input. Logged D15 order correction.
+
+
+## 2026-12-17 Route C20 integration (audited)
+Files: `docs/agent_routeC20_report.md`, `scripts/routeC20_*.py`, `output/routeC20_*.json`.
+- **C20-1 (PROVED):** H_{n-1}^d≤ψ(H_n) ⇒ maximal abelian index I_n≥I_{n-1}^d (normal K_n≈H_{n-1}^d; |A∩K_n|≤M_{n-1}^d; quotient injects into H_n/K_n). Basilica unconditional via C12-4: I_n≥2^{2^{n-3}}=2^{R/8} at R=2^n; base I4=4 exact (N4 order256, max abelian64, all 7 index2 nonabelian). Grigorchuk conditional over K=< (ab)^2>^G: I^K_n≥2^{R/8}, I^N_n≥I^K_n (I^K4=I^N4=4; N4 order512 max128; N_{n-1}² containment fails n4). GS3 conditional over G': I_n≥3^{R/27} at R=3^n (base I3=3, N3 order243 max81). Kills slow-index abelian branch; nonabelian A not excluded.
+- **C20-2 (PROVED):** centralizer-rate criterion log|L∩C_N(A)|−log[N:A]−log o_N≥cR ⇒ c_N≥e^{cR} ⇒ SD/T; removes subexp-index restriction; missing metric access C20-R3.
+- **C20-3 (PROVED MAJOR):** o_{Q'}≠4 for all finite 2-groups with nonabelian Q', combined C14-1 gives o_{Q'}≥8; closes p=2 o=4 open question with no order512 search. Proof: third lift s=t1t2 acts trivially on M; s² residue n12∈{z,z+w}, u(n12)=w≠0; [s²,t1]=[s,t1]^s[s,t1] maps0 in M contradiction. Module arithmetic/S5 identities checked.
+- **Priority3 unchanged:** H2/H2-o separating depth; deep lower-central superlog factor; C12-3 non-p realization GOAL.
+- **Audit:** C20-1 proof valid (only abelian A; exponential index does not kill C19 numerator); C20-3 algebra valid, conventions/signs mod exponent2; base certificates exact; note adversary prose pairs order 2^8/2^9 for N4 Basilica/Grig (max64/128), K4 both order256 max64; theorem unaffected. Logged slow-index abelian branch dead.
+
+
+## 2026-12-17 Route B32 integration (audited)
+Files: `docs/agent_routeB32_report.md`, `scripts/routeB32_*.py`, `output/routeB32_*.json`.
+- **RB113 (PROVED MAJOR):** universal reduced length-18 relator r0=[X^3,u], u=YXYXY^{-2}: r0=X^3YXYXY^{-2}X^{-3}Y^2X^{-1}Y^{-1}X^{-1}Y^{-1}=1 in all W_j. Coordinate-action proof: ten X hit blocks reduce to five blocks Z,A1,A2,B0,B1; masks 33,66,132,520,272 local words freely trivial; mask0 Y-word bbBBbbBB =1; induction from X1^3=1. All 18 length18 W3 collision relators are cyclic r0±. Hence R_def(W_j)≤18 all j; ∩Rel(W_j) nontrivial; relator girth cannot lower-bound g_j. Checked exact W1-6 and coordinate d≤60.
+- **RB114 (PROVED/COMPT):** each reduced word finite first-failure at exactly one kernel level ⇒ packing sum_{j≥2}(|K_j∩B_L|-1)≤2·3^L−2; exact fast hit-block first-failure test validated X3→2,Y5→3,X9→3,Y35→5,r0 law through60.
+- **RB115 (PROVED):** support-size distinct conjugacy classes: f_{W_j}(R)-f_{W_{j-1}}(R)≥min(2L_j/5,floor(R/(2L_j+2))); total Theta(√R) (157 at1e5); polynomial, no D_f=o(R)/shell.
+- **RB116 (COMPT negative):** [X3,v] 4372 words len≤7 and [P,v] 1456 len≤6; failures only early j2-5 or RB113 law consequences; no new short kernel words j≥6 in cutoffs.
+- **Audit:** RB113 coordinate/mask algebra validated (not just scans; checked local free reductions and coordinate formulas; minor prose tuple typo in one pattern does not affect table/certificate); RB114 disjointness/packing valid; RB115 support invariant/new classes valid; RB116 finite negative. Logged RB67 lower-end vacuity.
+
+
+## 2026-12-17 Route A27 integration (audited)
+Files: `docs/agent_routeA27_report.md`, `scripts/routeA27_*.py`, `output/routeA27_*.json`.
+- **GS3 CSP (PROVED COMPUTATIONAL CERTIFICATE):** 60 true relators in FR GuptaSidkiGroups(3) (bad0) ⇒ H surjects G; H_ab=C3²; Fox/metabelian module over Z[C3²] relation ideal closure matrix 567x9 SNF [1^5,3^4] order81 ⇒ |H'/H''|≤81 ⇒ |G/G''|≤729. Exact level3 G3 log3=(7,5,1) ⇒ G3/G3'' order729 ⇒ equality |G/G''|=729, St_G(3)≤G'', optimal (r≤2 excluded A11). G''/St3≅G3'' order3.
+- **FG r=3 CSP (PROVED CERTIFICATE):** 14 true relators in FabrykowskiGuptaGroup (bad0); H_ab=C3²; Fox matrix 135x9 SNF same order81 ⇒ |G/G''|≤729; exact level3 logs(10,8,4) ⇒ G3/G3'' order729 ⇒ St_G(3)≤G''=K'; optimal r=3.
+- **Grigorchuk (PROVED bounds/COMPT/OPEN):** 12 relators, exact Laurent Fox coordinates verified; mod C2³ closure 264 vectors SNF [1^20,2,2,2,4] order32 ⇒ |G'/G''|≤32, |G/G''|≤256. Exact levels4-6 |G_n/G_n''|=128; K4 logs8/4,K5 18/12. Hence 128≤|G/G''|≤256; St4≤G''/K' CSP OPEN. Early mod2 order16 shortcut invalid caught/withdrawn.
+- **Binary a3 (COMPT/OPEN):** level8 orders a3_b A64,B128,C32,AB=AC=256 full cycles; a3_cc tested orders16 AB34 cycles; wpp orders; finite branching over G'' n4-6; solvable/VF/infinite OPEN, D'-NF conditional.
+- **Audit:** Fox module direction upper bound valid; level3 exact quotient cross-checks; relators true in infinite FR; no circularity; invalid Grig shortcut logged in corrections. Major closures GS3/FG CSP.
+
+
+## 2026-12-17 Route D17 integration (audited)
+Files: `docs/agent_routeD17_report.md`, `scripts/routeD17_*.py`, `output/routeD17_*.json`.
+- **D17-1/D17-2 (PROVED / conditional):** a2t_a15 c=[z,y] exact order3 all-n via c³ sections (c³, zc³z, c³), root id, minimal-level+faithfulness; root3 ⇒c≠1. Thus <z,s>≅S3, s=yzy^{-1}, and G=<z,y> is quotient of virtually free HNN H=<S3,y|yzy^{-1}=s>. If H→G faithful ⇒ G VF non-elementary/non-solvable/D-A′; injectivity OPEN, no unconditional VF claim.
+- **D17-3/D17-4 (PROVED lemma/COMPT CERT):** finite section truncation exact order criterion; g depth9 sections empty level9 order16 ⇒ exact ord(g)=16; u depth15 empty level15 order128 ⇒ exact ord(u)=128. REFUTES D16 infinite-order suspicion (finite plateau); w and R finite rigid elements orders16/128.
+- **D17-5 (PROVED lift/COMPT n≤6):** q_n=g(C^n g C^{-n}); w(A^n w A^{-n})=(q_n,1)∈rist(0) all n. n1-6 exact support depth2n+9, deepest swap CB^{-1} at2n+8; distinct n≤6; orders q1..q5=32,64,128,128,512 (q4=128 not256). Infinite rist/unbounded q_n/G infinite/solvable/VF OPEN.
+- **D17-6:** C12-4 identities rechecked; multiset wall and B/B′≅Z² localization obstruction; D-C GOAL.
+- **Audit:** c³ minimal-level proof valid; HNN quotient logic conditional only; finite truncation lemma valid fixed words; q_n certificate only n≤6; D16 order correction logged in corrections ledger.
+
+
+## 2026-12-17 Route C21 integration (audited)
+Files: `docs/agent_routeC21_report.md`, `scripts/routeC21_*.py`, `output/routeC21_*.json`.
+- **C21-1 (CONDITIONAL S1-S3/COMPT):** Basilica structure S1-S3 verified n≤4, predicts order bits n≤6: Q_n≅Z_{2^{ceil(n/2)}}×Z_{2^{floor(n/2)}}; section image b-coordinate equality; ψ(N_n)/N_{n-1}² diagonal inversion in <a>; c_n=2^{floor(n/2)} ⇒ L_n=2L_{n-1}+floor(n/2), L_n/2^n→2/3, log|N_n|=(2/3+o)R. Product lift A_n rate3/8, index7/24, margin1/12R; A5 NOT maximal: exact level4/5 centralizer M5=8192=2^13 (rate13/32, index25/96, margin7/48R); C20-1 upper rate13/24 max gain5/12R. Route is ball-fraction threshold.
+- **C21-2 (PROVED inequality/COMPT):** for arbitrary A≤N, A∩C_N(A)=Z(A), |C_N(A)|/[N:A]=|AC_N(A)|/|N|·|Z(A)|≤|Z(A)|; reduces nonabelian A gain to center. Centers: Basilica N4 Z4, Grig N4 Z4, GS3 N3 Z27; Basilica |Z1(N4)|=2 and under S3 |Z(N5)|=4; all-n open.
+- **C21-3 (PROVED/computational):** exact free emitter identities; bidirectional BFS min lengths (a,ε)3 excess2,(Bab,baB)12 excess6,(Baba,baBa)14 excess6; restricted excess4k+2 model only; sampled A4 pairs 72/89 lifts≤32 at level5 (not asymptotic). Separating-depth: St_G(M) word first lands in K_n n>M ⇒ |w|≥min λ_n; conditional monotone λ and λ_n=2^{floor((n-1)/2)}, depth10 (λ10=32>16) separates B8; consistent 7543→7544→7545→7545; unconditional λ GOAL.
+- **Audit:** S1-S3 conditional only; M5 correction valid under S3; inequality (15) re-derived valid (A∩C=Z(A)); free-emitter not group lower bound; separating indexing conditional; logged A_n nonmaximal correction.
+
+
+## 2026-12-17 Route B33 integration (audited)
+Files: `docs/agent_routeB33_report.md`, `scripts/routeB33_*.py`, `output/routeB33_*.json`.
+- **RB117 (PROVED MAJOR):** local parity stability in A_m (m>2l+4 same parity; infinite models P_odd/P_even); exact-last-depth m(d)≥(d-1)/2 via nested hit masks; mask refinement strict steps give q len≤2L-2 exact depth J-3/J-2. Theorem every non-law reduced length L has first failure J(w)≤4L+4. Proof detail patched: untouched mask via product growth |Ω_{J-3}|≥151200·5^{J-9}>L under J>4L+4. Consequences: law decidability at level4L+4 and truncation stabilization; g_j≥ceil((j-4)/4) first all-level linear lower; D_δ(R)≤8R+5=O(R); W_j relators length≤18 exactly 18 r0± for j≥3; singleton-mask obstruction. Checked 118586 stability pairs, BFS table, no short laws len≤6, r0 trivial level76.
+- **RB118 (PROVED mechanism/COMPT):** conjugate fixed-point split gives single-block K_j^α at reachable fixed point length≤2r+L0; fixed-point supports commute with X. BFS counts: j3 12/12 dist5 cost22; j5 672/672 dist20 cost112; j7 60480/60480 dist59 cost750. Binomial lower bounds huge fixed-level (j7 R1e6 ln≥6464.7 vs174.7); exact W5 split/conjugate verified; j7 seed cited. Saturates fixed j; no asymptotic counterexample/upper bound.
+- **RB119 (COMPT):** lamplighter Q5-10 shell ratios1 via diameter saturation.
+- **Audit:** RB117 proof valid after growth patch; RB118 conjugation algebra valid, finite BFS exact, j7 W7 not built; RB119 diagnostic only. Logged untouched-mask detail correction.
+
+
+## 2026-12-17 Route A28 integration (audited)
+Files: `docs/agent_routeA28_report.md`, `scripts/routeA28_*.py`, `output/routeA28_*.json`.
+- **Grig St4≤G'' (PROVED CERT MAJOR):** exact Lyndon relation module K=ker(Z[C2³]^3→Z[C2³]) rank17; J full Fox of 10 true relators (base+sigma, IsOne bad0); SNF of 80×24 matrix rank17 invariants [1^14,2,2,4] order16 ⇒ |K/J|=16=|H'/H''| ⇒ |G/G''|≤8·16=128. Level4 |G4/G4''|=2^(12-5)=128 ⇒ equality, |G'/G''|=16, St4≤G''; level3 order64 excludes St3≤G'' ⇒ r=4 optimal. Supersedes A27 order32 bound.
+- **Grig K′ CSP (PROVED CERT MAJOR):** Index[G,K]=16, K=preimage K4. 14 true relators base+sigma+sigma²; RS 48 Schreier gens 15 trivial 33 basis (free rank33); 224×33 SNF [1^30,2,4,8] order64 ⇒ |K/K′|≤64. Exact level5 K5/K5′ order2^(18−12)=64 ⇒ |K/K'|=64, |G/K'|=1024=|G5/K5'| ⇒ St5≤K′; GAP St4 not≤K5′, St3 not≤K4′ ⇒ r5 optimal. Distinguishes St4≤G'' vs not≤K′.
+- **Binary a3 (PROVED all-n/COMPT/OPEN):** full-cycle criterion root-swap g full 2^n-cycle iff s1s0 full 2^{n-1}; mod2 map M. a3_b epsilon=y+z M cols A110,B011,C000; only v=(1,1,0),(1,0,1) with all iterates epsilon1 (and k0), M swaps them ⇒ AB,AC full cycles all n, ord_n=2^n, infinite order. Finite orders n≤12 pattern. a3_cc epsilon=y M same cols A/B/C; no admissible v ⇒ no all-n full-cycle element; finite orders pattern n≤12. Solvability/VF/ell/branching OPEN.
+- **Audit:** Lyndon module direction valid (K saturated rank17, torsion of Z^24/J =K/J); relators true; RS trivial gens removed/free rank match; K preimage check; finite level quotient exact; full-cycle parity proof valid; no circularity. A27 correction logged.
+
+
+## 2026-12-17 Route C22 integration (audited)
+Files: `docs/agent_routeC22_report.md`, `scripts/routeC22_*.py`, `output/routeC22_*.json`.
+- **C22-1/2/3 (PROVED ALL-n MAJOR):** exact infinite section image H=ψ(St_B(1))={(u,v):β(u)=β(v)} from Schreier generators b,x=a^-1ba,a² sections (1,a),(a,1),(b,b); K=kerβ normally generated by a. S1 all n: Λ_n=π(St_B(n))=2^{ceil(n/2)}Z×2^{floor(n/2)}Z, Q_n≅Z_{2^{ceil(n/2)}}×Z_{2^{floor(n/2)}} (recurrence (p_n,q_n)=(2q_{n-1},p_{n-1})). S2/S3 all n via C12-4 N_{n-1}²≤ψ(N_n) and c=[a,b] class ((1,0),(-1,0)): equal-b pairs and diagonal-inverse D; c_n=2^{floor(n/2)}; L_n=2L_{n-1}+floor(n/2), L_n/2^n→2/3. All C21 rates unconditional.
+- **C22-4 (PROVED ALL-n):** Basilica center C_{G_n}(N_n)=Z(N_n), |Z(N_n)|=4, |Z(G_n)|=|H_n|=2, H_n={z∈Z(N_n):[z,a_n]=1}, Z(G_n)=H_n⊆N_n n≥4; ψ(Z(N_{n+1}))=H_n×H_n. Base n4 GAP certificate; induction N_{n+1}=K<c>, sections c=(bab^-1,a^-1), conjugation formulas (15), root-swap inversion on cyclic D order≥4. Kills A=N center route; proper A centers open.
+- **C22-5 (PROVED/COMPT/CONDITIONAL):** downward inequality |g|_G_n≥|g0|+|g1|; iterates |g|≥sum leaf distances; ball fraction ≤Pr(Σ D_i≤R) with A4 leaf mean11.53; tends1 no obstruction. Exact G5 BFS certificate: |G5|=2^23, diameter36, |B32|=8383406 (0.99938), all A5 4096 elements distance≤32 (histogram), A4² lift excess max8 mean2.5806. If uniform E_k≤9 all k (or S≲0.59), Chernoff gives ball fraction exp(-(rate(16-K)+o)N) beating 1/12 margin (K=8 loss0.0423 bits/R; K=9 0.0662), positive C20-2 rate c≈0.0284R/0.0119R nats. All-n E_k and strict ball threshold GOAL.
+- **Audit:** C22-1 normal-closure/sections valid; S1 recurrence reverse inclusion uses H surjectivity; S2/S3 exact; center induction valid incl inversion nontrivial p_n≥4; downward inequality valid; Chernoff table arithmetic checked; level5 BFS 70MB single-thread light. Priority3 unchanged. C21 conditional/emitter notes updated in corrections.
+
+
+## 2026-12-17 Route B34 integration (audited)
+Files: `docs/agent_routeB34_report.md`, `scripts/routeB34_*.py`, `output/routeB34_*.json`.
+- **RB120 (PROVED):** RB118 product-sum expression over levels is o(R) (T=2R). Exact N_j*=(j+3)!/60, L0_j=2L_j+2, elementary L_j≥e^{c0 j}, threshold J_T logJ_T+c0J_T=logT; per-level binomial bound by N_j*,K_j; sums j≤J and j>J both o(T). Numerical U(R)/R falls0.2477→0.000644 R1e3→1e12, S_lb/R0.1123→5.4e-7. Scope only RB118 expression not arbitrary K_j^α. Audit: Stirling equality typo jlogj-j+O(logj) vs report jlogj+O(logj); proof uses valid upper, logged.
+- **RB121 (PROVED/COMPT):** sharper same-parity stability m>l+5 (prefix b-factorization supports width≤l+2<period); cert 691112 pairs; cross-parity first diff len8. Exact-depth BFS radius30 m(d) table unchanged. PROVED h=2 kernel lemma: must share mask all trivial levels ⇒ local identity in A_5..A_{j+3}; exhaustive h=2 len≤48 kernels only levels2(6),3(7),5(37:XY^{-35}X^{-1}); g4∈[21,27],g5∈[21,35],g6∈[21,243].
+- **RB122 (PROVED partial/COMPT):** small-X sector reduced words form Y^{a0}X^{e1}...Y^{ah}, count≤2^{2h+1}C(L,h); total kernel words length≤2R with≤H X ≤exp(O(HlogR)); H=o(R/logR) gives global exp(o(R)), not cR product bound due O(R) active levels and large-X sector untouched. DP L14 ratio0.1046 unchanged; lamplighter ratios1.
+- **Audit:** RB120 upper-bound direction and asymptotics valid despite equality typo; RB121 threshold proof sketch sound and h=2 lemma valid; RB122 count valid partial only. Logged typo correction.
+
+
+## 2026-12-17 Route D18 integration (audited)
+Files: `docs/agent_routeD18_report.md`, `scripts/routeD18_*.py`, `output/routeD18_*.json`.
+- **D18-1/2 (PROVED MAJOR):** a2t_a15 u=c^{-1}y=yzy^{-1}zy root τ_z sections (u,zu,u); literal [z,u]=c³⇒[z,u]=1; (zu)²=u²; u² root id sections all u² in G; minimal-level+faithfulness ⇒u²=1; u exact order2. In H, u infinite (no y^-1/Britton pinch) so u²∈ker(H→G), H→G NOT injective. G quotient of virtually free non-elementary A=H/<<u²>>≅<S3,u|u²=1,[z,u]=1>≅S3 *_<z> V4 via y=cu; <c,u>≅C3*C2. A→G injectivity OPEN.
+- **D18-3 (COMPT):** canonical amalgam normal forms; section preserves syllable length/start; reverse BFS k≤28 229362 states zero kernel candidates; all-n injectivity GOAL.
+- **D18-4/5 (PROVED ALL-n MAJOR):** support depth sd(XhY^{-1})=d+2 for nonidentity h depth d via single-letter last-two-digit automaton rule; Fin_d subgroup. θ_n=C^n g C^{-n}, q_n=gθ_n: group support depth exact 2n+9 all n (upper Fin_{2n+9}; lower group product with θ_n depth; formal sections at depth lower give nonidentity BC^-1/CB^-1). q_n distinct; w_n=(q_n,1)∈rist_G(0) all n distinct ⇒ rist_G(0) infinite torsion and G infinite. (Audit note: invariance uses formal-empty upper + evaluated nonidentity lower/group-product, not just formal sd difference.)
+- **D18-6/7 (COMPT/GOAL):** q_n orders n1-6 32,64,128,128,512,1024; exact depths; 405 tests. Unbounded orders/VF/solvability open; D-C obstructions/multiset/B/B′ unchanged, new a3 infinite-torsion-rigid candidate.
+- **Audit:** u² proof valid independent of finite truncation; Britton noninjectivity valid; amalgam normality valid; support-depth lemma reviewed and valid (group-depth invariance clarified); scan finite; D-C no overclaim. Logged D17 HNN correction.
+
+
+## 2026-12-17 Route A29 integration (audited)
+Files: `docs/agent_routeA29_report.md`, `scripts/routeA29_*.py`, `output/routeA29_*.json`.
+- **a3_cc (PROVED MAJOR):** S=BC^{-1} pure root swap S²=1; h=CA^{-1}=(S,p), p=AB^{-1} root-swap s1s0=h; order recurrence E_n(h)=1+E_{n-2}(h), bases E1=0,E2=1 ⇒ ord_n(h)=2^{floor(n/2)}, ord_n(p)=2^{ceil(n/2)} all n ⇒ infinite order. w=A S C^{-1}S=(h,1), SwS=(1,h); disjoint support => <w,SwS>≅Z² ⇒ NOT virtually free. Self-replicating via branch0 sections C,B,AB from A,C,B² ⇒ level-transitive all n.
+- **a3_b (PROVED MAJOR):** parity full-cycle criterion applies to every word parity (1,1,0)/(1,0,1) ⇒ p=BA^{-1},q=CA^{-1} full 2^n-cycles all n. wb=A B^{-1}A C^{-1}=(hb,1), hb=BC^{-1}=(p,q) ⇒ ord_n(hb)=2^{n-1}, ord_n(wb)=2^{max(n-2,0)} n≥2 ⇒ infinite order. B wb B^{-1} gives disjoint infinite-order copy ⇒ Z² ⇒ NOT virtually free. Self-replicating via sections B,BC^{-1},BA ⇒ level-transitive all n.
+- **COMPT/GOAL:** exact GAP ell_n=1+floor(n/2) n≤9 both (n8/9 derived logs); solvability/all-n ell/branching OPEN. Basilica level8 derived logs [174,166,156,134,96,16,0] ell8=6; ell_n=ceil(2n/3) n≤8; PROVED reduction P_n=π0(B_n') quotient, ell_n≥1+ell(P_n); sufficient ell(P_n)≥ceil((2n-3)/3) all n ⇒ WB-R; P_n ell 2,3,3,4 n4-7 verifies bound; all-n (*) GOAL.
+- **Audit:** S pure swap and h,p,w section identities vetted; recurrence bases/convention valid; Z² injectivity/disjoint support valid; non-VF argument valid; self-replicating transitivity valid; Basilica projection reduction valid; finite GAP data only. No errors.
+
+
+## 2026-12-17 Route C23 integration (audited)
+Files: `docs/agent_routeC23_report.md`, `scripts/routeC23_*.py`, `output/routeC23_*.json`.
+- **C23-1 (COMPT CERT / REFUTES E_k≤9):** E4*=4 hist {0:20,2:39,4:5}; E5*=8 hist {0:725,2:1831,4:1216,6:274,8:50}; excess8 pairs all one-coordinate identity. Level6: w5=(ab)^16∈A5 d5=32; T=(0,w5,1) pair(w5,1); exact A* on G6 section-pair graph admissible downward/root-swap heuristics, cap f≤46 exhausted 1,056,920 popped not capped ⇒ d6≥47; greedy valid word length48; abelianization parity even ⇒ d6=48 exact ⇒ E6*≥16. Uniform E_k≤9 hypothesis FALSE at k6; partial weighted S≥0.5 vs integer grid threshold0.5625 not refuted; E_k=2^{k-2} conjecture k≥4 GOAL.
+- **C23-2 (PROVED UNDER HYPOTHESES):** A5-leaf Chernoff criterion: if Σ_{k≥6}E_k/2^k≤0.5 then leaf avg threshold16 rate1.75838<allowance1.84839 (bits loss0.079275<1/12 margin0.00406) ⇒ positive C20-2 rate. Average-excess Markov criterion Σ_{k≥5}e_k/2^k<0.279297 (or A5 base Σ_{k≥6}e_k/2^k<0.198654) ⇒ E|W|<R constant positive ball fraction. Depth n-5 downward bound mean0.801346R no obstruction; max|A6|>64 open; all-n criteria GOAL.
+- **C23-3 (COMPT/audit):** geodesic beta intervals contain0 all A5 diagnostic; positive monoid all G5; short lifts; C21 helper pair_ops bug omitted root parity, corrected BFS reproduces lengths3,12,14; numerical C21 values survive, helper not reused. Priority3 unchanged.
+- **Audit:** A* heuristic admissibility and exhaustion certificate checked (JSON d6=48 excess16); parity argument exact via abelianization; E6 lower bound only; weighted not refuted correctly caveated; new Chernoff/Markov arithmetic checked. Logged C22 E_k≤9 refutation and C21 helper bug.

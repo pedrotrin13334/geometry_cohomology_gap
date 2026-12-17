@@ -1,0 +1,593 @@
+{
+ "source": "routeD4_audit",
+ "section_kernel_data": {
+  "bellaterra_L3": {
+   "name": "bellaterra",
+   "level": 3,
+   "degree": 8,
+   "group_order_lower_bound": 32,
+   "group_closed": true,
+   "group_order": 32,
+   "root_stabilizer_order": 16,
+   "section_images": {
+    "0": {
+     "order": 8,
+     "is_2_power": true
+    },
+    "1": {
+     "order": 8,
+     "is_2_power": true
+    }
+   },
+   "outside_block_kernels": {
+    "0": 2,
+    "1": 2
+   }
+  },
+  "bellaterra_L4": {
+   "name": "bellaterra",
+   "level": 4,
+   "degree": 16,
+   "group_order_lower_bound": 128,
+   "group_closed": true,
+   "group_order": 128,
+   "root_stabilizer_order": 64,
+   "section_images": {
+    "0": {
+     "order": 16,
+     "is_2_power": true
+    },
+    "1": {
+     "order": 16,
+     "is_2_power": true
+    }
+   },
+   "outside_block_kernels": {
+    "0": 4,
+    "1": 4
+   }
+  },
+  "lamplighter_L4": {
+   "name": "lamplighter",
+   "level": 4,
+   "degree": 16,
+   "group_order_lower_bound": 64,
+   "group_closed": true,
+   "group_order": 64,
+   "root_stabilizer_order": 32,
+   "section_images": {
+    "0": {
+     "order": 32,
+     "is_2_power": true
+    },
+    "1": {
+     "order": 32,
+     "is_2_power": true
+    }
+   },
+   "outside_block_kernels": {
+    "0": 1,
+    "1": 1
+   }
+  },
+  "z2_automaton98_L4": {
+   "name": "z2_automaton98",
+   "level": 4,
+   "degree": 16,
+   "group_order_lower_bound": 16,
+   "group_closed": true,
+   "group_order": 16,
+   "root_stabilizer_order": 8,
+   "section_images": {
+    "0": {
+     "order": 8,
+     "is_2_power": true
+    },
+    "1": {
+     "order": 8,
+     "is_2_power": true
+    }
+   },
+   "outside_block_kernels": {
+    "0": 1,
+    "1": 1
+   }
+  }
+ },
+ "sphere_type_profiles": {
+  "grigorchuk_L4": {
+   "name": "grigorchuk",
+   "level": 4,
+   "degree": 16,
+   "order": 4096,
+   "diameter": 24,
+   "rows": [
+    {
+     "R": 0,
+     "sphere_elements": 1,
+     "sphere_types": 1,
+     "cumulative_types": 1
+    },
+    {
+     "R": 1,
+     "sphere_elements": 4,
+     "sphere_types": 4,
+     "cumulative_types": 5
+    },
+    {
+     "R": 2,
+     "sphere_elements": 6,
+     "sphere_types": 3,
+     "cumulative_types": 8
+    },
+    {
+     "R": 3,
+     "sphere_elements": 12,
+     "sphere_types": 7,
+     "cumulative_types": 8
+    },
+    {
+     "R": 4,
+     "sphere_elements": 17,
+     "sphere_types": 6,
+     "cumulative_types": 12
+    },
+    {
+     "R": 5,
+     "sphere_elements": 28,
+     "sphere_types": 11,
+     "cumulative_types": 12
+    },
+    {
+     "R": 6,
+     "sphere_elements": 40,
+     "sphere_types": 3,
+     "cumulative_types": 12
+    },
+    {
+     "R": 7,
+     "sphere_elements": 68,
+     "sphere_types": 11,
+     "cumulative_types": 12
+    },
+    {
+     "R": 8,
+     "sphere_elements": 92,
+     "sphere_types": 14,
+     "cumulative_types": 21
+    },
+    {
+     "R": 9,
+     "sphere_elements": 132,
+     "sphere_types": 20,
+     "cumulative_types": 21
+    },
+    {
+     "R": 10,
+     "sphere_elements": 168,
+     "sphere_types": 4,
+     "cumulative_types": 21
+    },
+    {
+     "R": 11,
+     "sphere_elements": 236,
+     "sphere_types": 20,
+     "cumulative_types": 21
+    },
+    {
+     "R": 12,
+     "sphere_elements": 291,
+     "sphere_types": 16,
+     "cumulative_types": 24
+    },
+    {
+     "R": 13,
+     "sphere_elements": 356,
+     "sphere_types": 22,
+     "cumulative_types": 24
+    },
+    {
+     "R": 14,
+     "sphere_elements": 436,
+     "sphere_types": 6,
+     "cumulative_types": 24
+    },
+    {
+     "R": 15,
+     "sphere_elements": 556,
+     "sphere_types": 22,
+     "cumulative_types": 24
+    },
+    {
+     "R": 16,
+     "sphere_elements": 493,
+     "sphere_types": 20,
+     "cumulative_types": 28
+    },
+    {
+     "R": 17,
+     "sphere_elements": 308,
+     "sphere_types": 21,
+     "cumulative_types": 28
+    },
+    {
+     "R": 18,
+     "sphere_elements": 282,
+     "sphere_types": 5,
+     "cumulative_types": 28
+    },
+    {
+     "R": 19,
+     "sphere_elements": 268,
+     "sphere_types": 20,
+     "cumulative_types": 28
+    },
+    {
+     "R": 20,
+     "sphere_elements": 182,
+     "sphere_types": 14,
+     "cumulative_types": 28
+    },
+    {
+     "R": 21,
+     "sphere_elements": 60,
+     "sphere_types": 9,
+     "cumulative_types": 28
+    },
+    {
+     "R": 22,
+     "sphere_elements": 35,
+     "sphere_types": 5,
+     "cumulative_types": 28
+    },
+    {
+     "R": 23,
+     "sphere_elements": 20,
+     "sphere_types": 6,
+     "cumulative_types": 28
+    },
+    {
+     "R": 24,
+     "sphere_elements": 5,
+     "sphere_types": 2,
+     "cumulative_types": 28
+    }
+   ]
+  },
+  "basilica_L4": {
+   "name": "basilica",
+   "level": 4,
+   "degree": 16,
+   "order": 4096,
+   "diameter": 16,
+   "rows": [
+    {
+     "R": 0,
+     "sphere_elements": 1,
+     "sphere_types": 1,
+     "cumulative_types": 1
+    },
+    {
+     "R": 1,
+     "sphere_elements": 4,
+     "sphere_types": 2,
+     "cumulative_types": 3
+    },
+    {
+     "R": 2,
+     "sphere_elements": 10,
+     "sphere_types": 3,
+     "cumulative_types": 6
+    },
+    {
+     "R": 3,
+     "sphere_elements": 24,
+     "sphere_types": 4,
+     "cumulative_types": 8
+    },
+    {
+     "R": 4,
+     "sphere_elements": 50,
+     "sphere_types": 6,
+     "cumulative_types": 10
+    },
+    {
+     "R": 5,
+     "sphere_elements": 92,
+     "sphere_types": 6,
+     "cumulative_types": 12
+    },
+    {
+     "R": 6,
+     "sphere_elements": 162,
+     "sphere_types": 8,
+     "cumulative_types": 14
+    },
+    {
+     "R": 7,
+     "sphere_elements": 264,
+     "sphere_types": 9,
+     "cumulative_types": 17
+    },
+    {
+     "R": 8,
+     "sphere_elements": 381,
+     "sphere_types": 10,
+     "cumulative_types": 19
+    },
+    {
+     "R": 9,
+     "sphere_elements": 492,
+     "sphere_types": 9,
+     "cumulative_types": 19
+    },
+    {
+     "R": 10,
+     "sphere_elements": 580,
+     "sphere_types": 9,
+     "cumulative_types": 19
+    },
+    {
+     "R": 11,
+     "sphere_elements": 618,
+     "sphere_types": 10,
+     "cumulative_types": 20
+    },
+    {
+     "R": 12,
+     "sphere_elements": 580,
+     "sphere_types": 10,
+     "cumulative_types": 21
+    },
+    {
+     "R": 13,
+     "sphere_elements": 446,
+     "sphere_types": 9,
+     "cumulative_types": 21
+    },
+    {
+     "R": 14,
+     "sphere_elements": 258,
+     "sphere_types": 8,
+     "cumulative_types": 21
+    },
+    {
+     "R": 15,
+     "sphere_elements": 108,
+     "sphere_types": 6,
+     "cumulative_types": 21
+    },
+    {
+     "R": 16,
+     "sphere_elements": 26,
+     "sphere_types": 4,
+     "cumulative_types": 21
+    }
+   ]
+  },
+  "gs3_L3": {
+   "name": "gs3",
+   "level": 3,
+   "degree": 27,
+   "order": 2187,
+   "diameter": 12,
+   "rows": [
+    {
+     "R": 0,
+     "sphere_elements": 1,
+     "sphere_types": 1,
+     "cumulative_types": 1
+    },
+    {
+     "R": 1,
+     "sphere_elements": 4,
+     "sphere_types": 2,
+     "cumulative_types": 3
+    },
+    {
+     "R": 2,
+     "sphere_elements": 8,
+     "sphere_types": 1,
+     "cumulative_types": 4
+    },
+    {
+     "R": 3,
+     "sphere_elements": 16,
+     "sphere_types": 3,
+     "cumulative_types": 4
+    },
+    {
+     "R": 4,
+     "sphere_elements": 32,
+     "sphere_types": 4,
+     "cumulative_types": 6
+    },
+    {
+     "R": 5,
+     "sphere_elements": 64,
+     "sphere_types": 5,
+     "cumulative_types": 6
+    },
+    {
+     "R": 6,
+     "sphere_elements": 120,
+     "sphere_types": 4,
+     "cumulative_types": 6
+    },
+    {
+     "R": 7,
+     "sphere_elements": 200,
+     "sphere_types": 5,
+     "cumulative_types": 6
+    },
+    {
+     "R": 8,
+     "sphere_elements": 348,
+     "sphere_types": 5,
+     "cumulative_types": 6
+    },
+    {
+     "R": 9,
+     "sphere_elements": 594,
+     "sphere_types": 5,
+     "cumulative_types": 6
+    },
+    {
+     "R": 10,
+     "sphere_elements": 604,
+     "sphere_types": 5,
+     "cumulative_types": 6
+    },
+    {
+     "R": 11,
+     "sphere_elements": 168,
+     "sphere_types": 5,
+     "cumulative_types": 6
+    },
+    {
+     "R": 12,
+     "sphere_elements": 28,
+     "sphere_types": 4,
+     "cumulative_types": 7
+    }
+   ]
+  },
+  "bellaterra_L4": {
+   "name": "bellaterra",
+   "level": 4,
+   "degree": 16,
+   "order": 128,
+   "diameter": 9,
+   "rows": [
+    {
+     "R": 0,
+     "sphere_elements": 1,
+     "sphere_types": 1,
+     "cumulative_types": 1
+    },
+    {
+     "R": 1,
+     "sphere_elements": 3,
+     "sphere_types": 2,
+     "cumulative_types": 3
+    },
+    {
+     "R": 2,
+     "sphere_elements": 6,
+     "sphere_types": 2,
+     "cumulative_types": 5
+    },
+    {
+     "R": 3,
+     "sphere_elements": 12,
+     "sphere_types": 3,
+     "cumulative_types": 5
+    },
+    {
+     "R": 4,
+     "sphere_elements": 24,
+     "sphere_types": 4,
+     "cumulative_types": 7
+    },
+    {
+     "R": 5,
+     "sphere_elements": 27,
+     "sphere_types": 4,
+     "cumulative_types": 7
+    },
+    {
+     "R": 6,
+     "sphere_elements": 21,
+     "sphere_types": 4,
+     "cumulative_types": 8
+    },
+    {
+     "R": 7,
+     "sphere_elements": 20,
+     "sphere_types": 4,
+     "cumulative_types": 8
+    },
+    {
+     "R": 8,
+     "sphere_elements": 12,
+     "sphere_types": 4,
+     "cumulative_types": 9
+    },
+    {
+     "R": 9,
+     "sphere_elements": 2,
+     "sphere_types": 1,
+     "cumulative_types": 9
+    }
+   ]
+  }
+ },
+ "section_budget_random_check": {
+  "grigorchuk": [
+   {
+    "R": 5,
+    "max_total_section_length_over_R": 1.8,
+    "K_expected": 2
+   },
+   {
+    "R": 10,
+    "max_total_section_length_over_R": 1.7,
+    "K_expected": 2
+   },
+   {
+    "R": 15,
+    "max_total_section_length_over_R": 1.667,
+    "K_expected": 2
+   },
+   {
+    "R": 20,
+    "max_total_section_length_over_R": 1.45,
+    "K_expected": 2
+   }
+  ],
+  "basilica": [
+   {
+    "R": 5,
+    "max_total_section_length_over_R": 1.0,
+    "K_expected": 1
+   },
+   {
+    "R": 10,
+    "max_total_section_length_over_R": 1.0,
+    "K_expected": 1
+   },
+   {
+    "R": 15,
+    "max_total_section_length_over_R": 1.0,
+    "K_expected": 1
+   },
+   {
+    "R": 20,
+    "max_total_section_length_over_R": 1.0,
+    "K_expected": 1
+   }
+  ],
+  "gs3": [
+   {
+    "R": 5,
+    "max_total_section_length_over_R": 3.0,
+    "K_expected": 3
+   },
+   {
+    "R": 10,
+    "max_total_section_length_over_R": 2.4,
+    "K_expected": 3
+   },
+   {
+    "R": 15,
+    "max_total_section_length_over_R": 1.8,
+    "K_expected": 3
+   },
+   {
+    "R": 20,
+    "max_total_section_length_over_R": 2.1,
+    "K_expected": 3
+   }
+  ]
+ }
+}

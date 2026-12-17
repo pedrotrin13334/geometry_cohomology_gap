@@ -1,0 +1,200 @@
+{
+ "meta": {
+  "script": "scripts/g2h_q11_structure.py",
+  "date": "2026-12-17",
+  "scope": "q11 2-kernel, shared HM solution space, exact-class implications",
+  "no_shared_docs_modified": true,
+  "elapsed_seconds": 3.36
+ },
+ "zero_root_HM_projection": {
+  "roots_sampled": 12,
+  "rotation_d_values_covered": [
+   2,
+   3,
+   4,
+   7,
+   8,
+   9
+  ],
+  "all_same_21dim_HM_subspace": true,
+  "all_eS_determined_by_HM": true,
+  "dimE_set": [
+   21
+  ],
+  "HM_projection_dim_set": [
+   21
+  ],
+  "records": [
+   {
+    "d": 2,
+    "minlen": 8,
+    "dimE": 21,
+    "HM_projection_dim": 21,
+    "projection_kernel_dim": 0,
+    "eS_determined_by_HM": true,
+    "same_HM_subspace_as_reference": true
+   },
+   {
+    "d": 2,
+    "minlen": 8,
+    "dimE": 21,
+    "HM_projection_dim": 21,
+    "projection_kernel_dim": 0,
+    "eS_determined_by_HM": true,
+    "same_HM_subspace_as_reference": true
+   },
+   {
+    "d": 3,
+    "minlen": 8,
+    "dimE": 21,
+    "HM_projection_dim": 21,
+    "projection_kernel_dim": 0,
+    "eS_determined_by_HM": true,
+    "same_HM_subspace_as_reference": true
+   },
+   {
+    "d": 3,
+    "minlen": 8,
+    "dimE": 21,
+    "HM_projection_dim": 21,
+    "projection_kernel_dim": 0,
+    "eS_determined_by_HM": true,
+    "same_HM_subspace_as_reference": true
+   },
+   {
+    "d": 4,
+    "minlen": 8,
+    "dimE": 21,
+    "HM_projection_dim": 21,
+    "projection_kernel_dim": 0,
+    "eS_determined_by_HM": true,
+    "same_HM_subspace_as_reference": true
+   },
+   {
+    "d": 4,
+    "minlen": 8,
+    "dimE": 21,
+    "HM_projection_dim": 21,
+    "projection_kernel_dim": 0,
+    "eS_determined_by_HM": true,
+    "same_HM_subspace_as_reference": true
+   },
+   {
+    "d": 7,
+    "minlen": 8,
+    "dimE": 21,
+    "HM_projection_dim": 21,
+    "projection_kernel_dim": 0,
+    "eS_determined_by_HM": true,
+    "same_HM_subspace_as_reference": true
+   },
+   {
+    "d": 7,
+    "minlen": 8,
+    "dimE": 21,
+    "HM_projection_dim": 21,
+    "projection_kernel_dim": 0,
+    "eS_determined_by_HM": true,
+    "same_HM_subspace_as_reference": true
+   },
+   {
+    "d": 8,
+    "minlen": 8,
+    "dimE": 21,
+    "HM_projection_dim": 21,
+    "projection_kernel_dim": 0,
+    "eS_determined_by_HM": true,
+    "same_HM_subspace_as_reference": true
+   },
+   {
+    "d": 8,
+    "minlen": 8,
+    "dimE": 21,
+    "HM_projection_dim": 21,
+    "projection_kernel_dim": 0,
+    "eS_determined_by_HM": true,
+    "same_HM_subspace_as_reference": true
+   },
+   {
+    "d": 9,
+    "minlen": 8,
+    "dimE": 21,
+    "HM_projection_dim": 21,
+    "projection_kernel_dim": 0,
+    "eS_determined_by_HM": true,
+    "same_HM_subspace_as_reference": true
+   },
+   {
+    "d": 9,
+    "minlen": 8,
+    "dimE": 21,
+    "HM_projection_dim": 21,
+    "projection_kernel_dim": 0,
+    "eS_determined_by_HM": true,
+    "same_HM_subspace_as_reference": true
+   }
+  ],
+  "interpretation": "All sampled zero roots project isomorphically onto the same 21-dim subspace B_HM of the 44-dim (e_H,e_M) space; e_S is uniquely determined by (e_H,e_M). This explains why a second zero root did not increase dimE in G2g probes. Whether the same B_HM holds for all 72 roots is COMPUTATIONAL here and remains GOAL for a symbolic proof."
+ },
+ "fail_root_structure": {
+  "roots_sampled": 4,
+  "records": [
+   {
+    "d": 6,
+    "minlen": 8,
+    "dimE": 24,
+    "HM_projection_dim": 23,
+    "projection_kernel_dim": 0,
+    "eS_determined_by_HM": false
+   },
+   {
+    "d": 4,
+    "minlen": 8,
+    "dimE": 25,
+    "HM_projection_dim": 23,
+    "projection_kernel_dim": 0,
+    "eS_determined_by_HM": false
+   },
+   {
+    "d": 10,
+    "minlen": 8,
+    "dimE": 24,
+    "HM_projection_dim": 23,
+    "projection_kernel_dim": 0,
+    "eS_determined_by_HM": false
+   },
+   {
+    "d": 7,
+    "minlen": 9,
+    "dimE": 24,
+    "HM_projection_dim": 23,
+    "projection_kernel_dim": 0,
+    "eS_determined_by_HM": false
+   }
+  ],
+  "interpretation": "Fail roots have dimE 24/25 and HM projection rank23, so the extra-state block e_S contributes 1-2 independent rotation directions beyond the 21-dim zero-root HM subspace."
+ },
+ "two_kernel_and_exact_class_status": {
+  "remaining_386_minlen_distribution": {
+   "8": 94,
+   "9": 96,
+   "10": 88,
+   "11": 56,
+   "12": 36,
+   "13": 14,
+   "14": 2
+  },
+  "conditional_2kernel_visibility_reduction": "If a nontrivial 2-kernel element H^11 or S^11 of a rotation-root state is visible in an abelian quotient chi, then ord(chi(H)) or ord(chi(S)) is 22>=17 and the 17-power tariff clears E_cl(B8)>=17. Only derived-invisible 2-kernel elements remain.",
+  "conditional_exact_class_implications": [
+   "Under tight E_cl=16, Lemma 27: any two B8 elements with P11-conjugate roots are G2-conjugate, hence same order and level-2 cycle type.",
+   "Each effective extra state S is G2-conjugate to a standard word lift w of its root p in B8; minlen(p)<=7 forces S=w, minlen(p)>=8 forces only conjugacy (same order/cycle type).",
+   "H^11 split H^6 H^{-5}: in the pure-rotation section model the rotation cycle sums are 6*E_b and -5*E_b = 6*E_b mod11, so the Corollary 27.1 cycle-type test is automatically satisfied there; V-components are not controlled by this calculation."
+  ],
+  "five_two_extra_root_probes_g2g": {
+   "count": 5,
+   "all_dimE": 21,
+   "all_tested_long_relators_zero_on_E": true,
+   "source": "output/g2g_q11_twokernel_extras.json"
+  }
+ }
+}

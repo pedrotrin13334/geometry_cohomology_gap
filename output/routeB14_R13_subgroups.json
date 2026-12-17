@@ -1,0 +1,15 @@
+{
+ "source": "routeB14_R13_subgroups",
+ "gap_returncode": 0,
+ "subgroup_sizes": {
+  "BASE": 32400,
+  "PLUS0": 194400,
+  "PLUSALL": 1166400
+ },
+ "full_centralizer_order": 3499200,
+ "indices": {
+  "base": 108,
+  "plus0": 18,
+  "plusall": 3
+ }
+}

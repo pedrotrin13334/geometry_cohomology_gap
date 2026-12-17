@@ -1,0 +1,500 @@
+{
+ "generated": "2026-12-17T17:12:15Z",
+ "source": "routeC8_metric_growth",
+ "named_exact": [
+  {
+   "name": "basilica",
+   "level": 3,
+   "alphabet": 2,
+   "complete": true,
+   "group_order": 64,
+   "diameter": 8,
+   "critical_radius": 8,
+   "ball_at_critical": 64,
+   "fraction_at_critical": 1.0,
+   "log_ball_critical_over_R": 0.5198603854199589,
+   "diam_over_an": 1.0,
+   "full_saturation_at_an": true,
+   "theta_ball_at_an_ge_half": true,
+   "theta_ball_at_an_ge_quarter": true,
+   "best_log_ball_over_R": 1.3862943611198906,
+   "best_radius": 1,
+   "rows_selected": [
+    [
+     0,
+     1,
+     0.0
+    ],
+    [
+     1,
+     4,
+     1.3863
+    ],
+    [
+     4,
+     28,
+     0.8331
+    ],
+    [
+     8,
+     64,
+     0.5199
+    ]
+   ]
+  },
+  {
+   "name": "basilica",
+   "level": 4,
+   "alphabet": 2,
+   "complete": true,
+   "group_order": 4096,
+   "diameter": 16,
+   "critical_radius": 16,
+   "ball_at_critical": 4096,
+   "fraction_at_critical": 1.0,
+   "log_ball_critical_over_R": 0.5198603854199589,
+   "diam_over_an": 1.0,
+   "full_saturation_at_an": true,
+   "theta_ball_at_an_ge_half": true,
+   "theta_ball_at_an_ge_quarter": true,
+   "best_log_ball_over_R": 1.6094379124341003,
+   "best_radius": 1,
+   "rows_selected": [
+    [
+     0,
+     1,
+     0.0
+    ],
+    [
+     1,
+     5,
+     1.6094
+    ],
+    [
+     4,
+     89,
+     1.1222
+    ],
+    [
+     8,
+     988,
+     0.862
+    ],
+    [
+     12,
+     3258,
+     0.6741
+    ],
+    [
+     16,
+     4096,
+     0.5199
+    ]
+   ]
+  },
+  {
+   "name": "grig012",
+   "level": 3,
+   "alphabet": 2,
+   "complete": true,
+   "group_order": 128,
+   "diameter": 8,
+   "critical_radius": 8,
+   "ball_at_critical": 128,
+   "fraction_at_critical": 1.0,
+   "log_ball_critical_over_R": 0.6065037829899521,
+   "diam_over_an": 1.0,
+   "full_saturation_at_an": true,
+   "theta_ball_at_an_ge_half": true,
+   "theta_ball_at_an_ge_quarter": true,
+   "best_log_ball_over_R": 1.6094379124341003,
+   "best_radius": 1,
+   "rows_selected": [
+    [
+     0,
+     1,
+     0.0
+    ],
+    [
+     1,
+     5,
+     1.6094
+    ],
+    [
+     4,
+     39,
+     0.9159
+    ],
+    [
+     8,
+     128,
+     0.6065
+    ]
+   ]
+  },
+  {
+   "name": "grig012",
+   "level": 4,
+   "alphabet": 2,
+   "complete": true,
+   "group_order": 4096,
+   "diameter": 24,
+   "critical_radius": 16,
+   "ball_at_critical": 2936,
+   "fraction_at_critical": 0.716796875,
+   "log_ball_critical_over_R": 0.49905021185840037,
+   "diam_over_an": 1.5,
+   "full_saturation_at_an": false,
+   "theta_ball_at_an_ge_half": true,
+   "theta_ball_at_an_ge_quarter": true,
+   "best_log_ball_over_R": 1.6094379124341003,
+   "best_radius": 1,
+   "rows_selected": [
+    [
+     0,
+     1,
+     0.0
+    ],
+    [
+     1,
+     5,
+     1.6094
+    ],
+    [
+     4,
+     40,
+     0.9222
+    ],
+    [
+     8,
+     268,
+     0.6989
+    ],
+    [
+     12,
+     1095,
+     0.5832
+    ],
+    [
+     16,
+     2936,
+     0.4991
+    ],
+    [
+     20,
+     3976,
+     0.4144
+    ],
+    [
+     24,
+     4096,
+     0.3466
+    ]
+   ]
+  },
+  {
+   "name": "gs3",
+   "level": 2,
+   "alphabet": 3,
+   "complete": true,
+   "group_order": 27,
+   "diameter": 4,
+   "critical_radius": 9,
+   "ball_at_critical": 27,
+   "fraction_at_critical": 1.0,
+   "log_ball_critical_over_R": 0.3662040962227032,
+   "diam_over_an": 0.4444444444444444,
+   "full_saturation_at_an": true,
+   "theta_ball_at_an_ge_half": true,
+   "theta_ball_at_an_ge_quarter": true,
+   "best_log_ball_over_R": 1.6094379124341003,
+   "best_radius": 1,
+   "rows_selected": [
+    [
+     0,
+     1,
+     0.0
+    ],
+    [
+     1,
+     5,
+     1.6094
+    ],
+    [
+     4,
+     27,
+     0.824
+    ],
+    [
+     8,
+     27,
+     0.412
+    ],
+    [
+     9,
+     27,
+     0.3662
+    ]
+   ]
+  },
+  {
+   "name": "gs3",
+   "level": 3,
+   "alphabet": 3,
+   "complete": true,
+   "group_order": 2187,
+   "diameter": 12,
+   "critical_radius": 27,
+   "ball_at_critical": 2187,
+   "fraction_at_critical": 1.0,
+   "log_ball_critical_over_R": 0.2848254081732136,
+   "diam_over_an": 0.4444444444444444,
+   "full_saturation_at_an": true,
+   "theta_ball_at_an_ge_half": true,
+   "theta_ball_at_an_ge_quarter": true,
+   "best_log_ball_over_R": 1.6094379124341003,
+   "best_radius": 1,
+   "rows_selected": [
+    [
+     0,
+     1,
+     0.0
+    ],
+    [
+     1,
+     5,
+     1.6094
+    ],
+    [
+     4,
+     61,
+     1.0277
+    ],
+    [
+     8,
+     793,
+     0.8345
+    ],
+    [
+     12,
+     2187,
+     0.6409
+    ],
+    [
+     16,
+     2187,
+     0.4806
+    ],
+    [
+     20,
+     2187,
+     0.3845
+    ],
+    [
+     24,
+     2187,
+     0.3204
+    ],
+    [
+     27,
+     2187,
+     0.2848
+    ]
+   ]
+  }
+ ],
+ "a2t_e18bc378b8_level2": {
+  "name": "a2t_e18bc378b8",
+  "level": 2,
+  "alphabet": 3,
+  "complete": true,
+  "group_order": 324,
+  "diameter": 10,
+  "critical_radius": 9,
+  "ball_at_critical": 323,
+  "fraction_at_critical": 0.9969135802469136,
+  "log_ball_critical_over_R": 0.6419613692469618,
+  "diam_over_an": 1.1111111111111112,
+  "full_saturation_at_an": false,
+  "theta_ball_at_an_ge_half": true,
+  "theta_ball_at_an_ge_quarter": true
+ },
+ "atlas_entropy": {
+  "basilica": [
+   {
+    "n": 1,
+    "a_pow_n": 2,
+    "log_order": 0.6931471805599453,
+    "log_order_over_an": 0.34657359027997264
+   },
+   {
+    "n": 2,
+    "a_pow_n": 4,
+    "log_order": 2.0794415416798357,
+    "log_order_over_an": 0.5198603854199589
+   },
+   {
+    "n": 3,
+    "a_pow_n": 8,
+    "log_order": 4.1588830833596715,
+    "log_order_over_an": 0.5198603854199589
+   },
+   {
+    "n": 4,
+    "a_pow_n": 16,
+    "log_order": 8.317766166719343,
+    "log_order_over_an": 0.5198603854199589
+   },
+   {
+    "n": 5,
+    "a_pow_n": 32,
+    "log_order": 15.942385152878742,
+    "log_order_over_an": 0.4981995360274607
+   },
+   {
+    "n": 6,
+    "a_pow_n": 64,
+    "log_order": 31.191623125197538,
+    "log_order_over_an": 0.4873691113312115
+   }
+  ],
+  "grig012": [
+   {
+    "n": 1,
+    "a_pow_n": 2,
+    "log_order": 0.6931471805599453,
+    "log_order_over_an": 0.34657359027997264
+   },
+   {
+    "n": 2,
+    "a_pow_n": 4,
+    "log_order": 2.0794415416798357,
+    "log_order_over_an": 0.5198603854199589
+   },
+   {
+    "n": 3,
+    "a_pow_n": 8,
+    "log_order": 4.852030263919617,
+    "log_order_over_an": 0.6065037829899521
+   },
+   {
+    "n": 4,
+    "a_pow_n": 16,
+    "log_order": 8.317766166719343,
+    "log_order_over_an": 0.5198603854199589
+   },
+   {
+    "n": 5,
+    "a_pow_n": 32,
+    "log_order": 15.249237972318797,
+    "log_order_over_an": 0.4765386866349624
+   },
+   {
+    "n": 6,
+    "a_pow_n": 64,
+    "log_order": 29.112181583517703,
+    "log_order_over_an": 0.4548778372424641
+   }
+  ],
+  "gs3": [
+   {
+    "n": 1,
+    "a_pow_n": 3,
+    "log_order": 1.0986122886681098,
+    "log_order_over_an": 0.3662040962227033
+   },
+   {
+    "n": 2,
+    "a_pow_n": 9,
+    "log_order": 3.295836866004329,
+    "log_order_over_an": 0.3662040962227032
+   },
+   {
+    "n": 3,
+    "a_pow_n": 27,
+    "log_order": 7.690286020676768,
+    "log_order_over_an": 0.2848254081732136
+   },
+   {
+    "n": 4,
+    "a_pow_n": 81,
+    "log_order": 20.873633484694086,
+    "log_order_over_an": 0.2576991788233838
+   },
+   {
+    "n": 5,
+    "a_pow_n": 243,
+    "log_order": 60.42367587674603,
+    "log_order_over_an": 0.24865710237344046
+   },
+   {
+    "n": 6,
+    "a_pow_n": 729,
+    "log_order": 179.07380305290187,
+    "log_order_over_an": 0.24564307689012602
+   }
+  ],
+  "hanoi3": [
+   {
+    "n": 1,
+    "a_pow_n": 3,
+    "log_order": 1.791759469228055,
+    "log_order_over_an": 0.5972531564093516
+   },
+   {
+    "n": 2,
+    "a_pow_n": 9,
+    "log_order": 6.473890696352274,
+    "log_order_over_an": 0.7193211884835861
+   },
+   {
+    "n": 3,
+    "a_pow_n": 27,
+    "log_order": 20.520284377724934,
+    "log_order_over_an": 0.760010532508331
+   },
+   {
+    "n": 4,
+    "a_pow_n": 81,
+    "log_order": 62.65946542184291,
+    "log_order_over_an": 0.7735736471832458
+   }
+  ]
+ },
+ "a2t_scan_small": [
+  {
+   "name": "a2t_3d40336329",
+   "level": 2,
+   "alphabet": 3,
+   "group_order": 324,
+   "diameter": 10,
+   "critical_radius": 9,
+   "ball_at_critical": 323,
+   "fraction_at_critical": 0.9969135802469136,
+   "log_ball_critical_over_R": 0.6419613692469618,
+   "diam_over_an": 1.1111111111111112,
+   "theta_half": true
+  },
+  {
+   "name": "a2t_e18bc378b8",
+   "level": 2,
+   "alphabet": 3,
+   "group_order": 324,
+   "diameter": 10,
+   "critical_radius": 9,
+   "ball_at_critical": 323,
+   "fraction_at_critical": 0.9969135802469136,
+   "log_ball_critical_over_R": 0.6419613692469618,
+   "diam_over_an": 1.1111111111111112,
+   "theta_half": true
+  }
+ ],
+ "criteria": {
+  "H1_diameter_plus_entropy": "diam(G_n)<=C a^n and log|G_n|>=gamma a^n imply |B_{a^n}(G_n)|=|G_n|>=exp((gamma/C)a^n) (C7-1).",
+  "H2_theta_ball_plus_entropy": "|B_{C a^n}(G_n)|>=theta |G_n| for fixed theta>0 and log|G_n|>=gamma a^n imply exp critical ball growth with rate gamma/(2C) eventually; H1 is theta=1.",
+  "H3_critical_ball_growth": "Along geometric R_j with a^{n_j}<=C R_j and bounded level gaps: log|B_{R_j}(G_{n_j})|>=gamma R_j. This is C5-2(4); it does not require saturation.",
+  "H4_layer_mass": "Along geometric R_j with a^{n_j}<=C R_j: log|B_{R_j}(G_{n_j}) cap N_j|>=gamma R_j for some N_j normal in G_{n_j}; implies H3.",
+  "implication": "H1 => H2 => H3 (under bounded level gaps); H4 => H3."
+ },
+ "seconds": 0.31
+}

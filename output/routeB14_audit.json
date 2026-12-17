@@ -1,0 +1,63 @@
+{
+ "source": "routeB14_audit",
+ "all_checks_ok": true,
+ "checks": {
+  "R13_search_found_outside_commuters": true,
+  "R13_all_outside_commute_W1_6": true,
+  "R13_sections_free_D2_40": true,
+  "R13_schedules_stable_D6_40": true,
+  "R13_subgroup_sizes": true,
+  "kernel_girth_bounds": true,
+  "B13_audit_ok": true
+ },
+ "R13_summary": {
+  "total_reduced_words": 2125764,
+  "commuter_words_found": 804,
+  "unique_commuter_perms_found": 49,
+  "outside_words": 4
+ },
+ "centralizer_subgroup_sizes": {
+  "BASE": 32400,
+  "PLUS0": 194400,
+  "PLUSALL": 1166400
+ },
+ "centralizer_indices": {
+  "base": 108,
+  "plus0": 18,
+  "plusall": 3
+ },
+ "kernel_girth_rows": [
+  {
+   "D": 2,
+   "first_radius_ball_increase": 2,
+   "difference_is_nonzero_at_R": true,
+   "g_D_le": 4,
+   "g_D_gt": 2
+  },
+  {
+   "D": 3,
+   "first_radius_ball_increase": 3,
+   "difference_is_nonzero_at_R": true,
+   "g_D_le": 6,
+   "g_D_gt": 4
+  },
+  {
+   "D": 4,
+   "first_radius_ball_increase": null,
+   "difference_is_nonzero_at_R": false,
+   "g_D_gt_observed": 20
+  },
+  {
+   "D": 5,
+   "first_radius_ball_increase": null,
+   "difference_is_nonzero_at_R": false,
+   "g_D_gt_observed": 20
+  },
+  {
+   "D": 6,
+   "first_radius_ball_increase": null,
+   "difference_is_nonzero_at_R": false,
+   "g_D_gt_observed": 20
+  }
+ ]
+}

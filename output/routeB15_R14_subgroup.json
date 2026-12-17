@@ -1,0 +1,9 @@
+{
+ "source": "routeB15_R14_subgroup",
+ "gap_returncode": 0,
+ "base_subgroup_size": 1166400,
+ "final_subgroup_size": 1166400,
+ "fills": [],
+ "full_centralizer_order": 3499200,
+ "r14_perm_count": 119
+}

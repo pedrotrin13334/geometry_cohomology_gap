@@ -1,0 +1,11 @@
+{
+ "source": "routeB16_R15_probe",
+ "r14_extensions_tested": 119,
+ "commuter_words_found": 185,
+ "unique_new_commuter_perms": 185,
+ "base_subgroup_size": 1166400,
+ "fills": [],
+ "final_subgroup_size": 1166400,
+ "full_centralizer_order": 3499200,
+ "note": "Probe only: one-letter left/right extensions of the 119 R14 commuters; not an exhaustive R15 search."
+}

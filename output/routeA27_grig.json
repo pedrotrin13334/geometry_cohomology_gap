@@ -1,0 +1,105 @@
+{
+ "generated_by": "scripts/routeA27_grig.py",
+ "status": "PROVED upper bound |G/G''|<=256 and finite lower bound 128; exact value and St(4)<=G'' OPEN",
+ "rels_checked_in_infinite_FR_group": 12,
+ "rels_check_failures": 0,
+ "extra_check_24_iterates_failures": 0,
+ "source_of_relator_list": "3-generator reduction of the FR L-presentation of GrigorchukGroup: base rels [a^2,b^2,c^2,(bc)^2,(abc)^4,(abcacac)^4] plus their first sigma-images for sigma(a)=a^-1 c a, sigma(b)=b c, sigma(c)=b (using d=bc eliminated). Only 12 of the true relations are used.",
+ "fox_lift_rank_Lmat": 14,
+ "number_of_relation_elements": 35,
+ "number_of_Fox_vectors_after_ideal_closure": 264,
+ "module_upper_bound": {
+  "ring": "Z[C2^3]",
+  "free_module_rank": 24,
+  "basis": "3 basic commutators x 8 elements of C2^3",
+  "quotient_SNF_invariants": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   2,
+   2,
+   4
+  ],
+  "rank": 24,
+  "order": 32,
+  "upper_bound_Gprime_over_Gsecond": 32
+ },
+ "finite_levels": [
+  {
+   "n": 3,
+   "log2_G": 7,
+   "log2_Gp": 4,
+   "log2_Gpp": 1,
+   "log2_G_over_Gpp": 6
+  },
+  {
+   "n": 4,
+   "log2_G": 12,
+   "log2_Gp": 9,
+   "log2_Gpp": 5,
+   "log2_G_over_Gpp": 7
+  },
+  {
+   "n": 5,
+   "log2_G": 22,
+   "log2_Gp": 19,
+   "log2_Gpp": 15,
+   "log2_G_over_Gpp": 7
+  },
+  {
+   "n": 6,
+   "log2_G": 42,
+   "log2_Gp": 39,
+   "log2_Gpp": 35,
+   "log2_G_over_Gpp": 7
+  }
+ ],
+ "finite_lower_bound": {
+  "level4_log2_G_Gp_Gpp": [
+   12,
+   9,
+   5
+  ],
+  "level4_Gprime_over_Gsecond_order": 16,
+  "level4_G_over_Gsecond_order": 128,
+  "levels_4_5_6_G_over_Gsecond": [
+   7,
+   7,
+   7
+  ],
+  "level3_ab": [
+   2,
+   2,
+   2
+  ],
+  "K4_log2_K_Kp": [
+   8,
+   4
+  ],
+  "K5_log2_K_Kp": [
+   18,
+   12
+  ]
+ },
+ "conclusion": "Let H be the 3-generator group presented by the 12 relators; all hold in G, so H surjects G. H_ab=C2^3. Every listed F' relation has exact Laurent Fox coordinates in the basis of the three basic commutators (verified in the script); reducing coefficients mod x_i^2-1 gives valid relations in the free Z[C2^3]-module E. The quotient has order 32, so |G'/G''| <= 32 and |G/G''| <= |H_ab|*32 = 256. Finite quotients G_n/G_n'' for n=4,5,6 all have order 128, giving 128 <= |G/G''| <= 256. The gap leaves St(4)<=G'' OPEN; equality |G/G''|=128 would force it.",
+ "verified_consequence": "128 <= |G/G''| <= 256 for Grigorchuk G(2); St(4)<=G'' not yet concluded",
+ "original_Kprime_CSP_status": "ORIGINAL CSP St(r)<=K' with branching K of index 16 remains OPEN (K' <= G''; St(4)<=G'' does not imply St(4)<=K'). Finite K/K' data included for reference."
+}

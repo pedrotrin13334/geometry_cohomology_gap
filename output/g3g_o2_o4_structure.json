@@ -1,0 +1,292 @@
+{
+ "script": "scripts/g3g_o2_o4_structure.py",
+ "part_A_O2_short_kernel_words": {
+  "example_C3_injective_antipodal_free": {
+   "effective_roots": [
+    "s (order 3)"
+   ],
+   "R_cap_R_inv_empty": true,
+   "reduced_root_identity_words_len_le_2": [
+    {
+     "word": [],
+     "reduced_len": 0
+    }
+   ],
+   "nonempty_reduced_root_identity_words": [],
+   "B2_cap_ker_trivial": true
+  },
+  "example_q11_roots_h_m": {
+   "effective_roots": [
+    "H (order 11)",
+    "M (order 2)"
+   ],
+   "R_cap_R_inv": [
+    "M (involution)"
+   ],
+   "reduced_root_identity_words_len_le_2": [
+    {
+     "word": [],
+     "reduced_len": 0
+    },
+    {
+     "word": [
+      [
+       "M",
+       1
+      ],
+      [
+       "M",
+       1
+      ]
+     ],
+     "reduced_word": [
+      [
+       "M",
+       1
+      ],
+      [
+       "M",
+       1
+      ]
+     ],
+     "reduced_len": 2
+    },
+    {
+     "word": [
+      [
+       "M",
+       -1
+      ],
+      [
+       "M",
+       -1
+      ]
+     ],
+     "reduced_word": [
+      [
+       "M",
+       -1
+      ],
+      [
+       "M",
+       -1
+      ]
+     ],
+     "reduced_len": 2
+    }
+   ],
+   "nonempty_reduced_root_identity_words": [
+    {
+     "word": [
+      [
+       "M",
+       1
+      ],
+      [
+       "M",
+       1
+      ]
+     ],
+     "reduced_word": [
+      [
+       "M",
+       1
+      ],
+      [
+       "M",
+       1
+      ]
+     ],
+     "reduced_len": 2
+    },
+    {
+     "word": [
+      [
+       "M",
+       -1
+      ],
+      [
+       "M",
+       -1
+      ]
+     ],
+     "reduced_word": [
+      [
+       "M",
+       -1
+      ],
+      [
+       "M",
+       -1
+      ]
+     ],
+     "reduced_len": 2
+    }
+   ],
+   "note": "only reduced root-identity words are M^2 and M^{-2} (same element, M order 2); q11 level-2 M_2^2=1, so B_2(G_2) cap ker(pi_2)={1}"
+  }
+ },
+ "part_B_O4_A4_C2_tables": {
+  "A": 4,
+  "out": [
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   [
+    1,
+    0,
+    3,
+    2
+   ]
+  ],
+  "n_tables": 16,
+  "g1_values": [
+   1
+  ],
+  "n_tight": 4,
+  "n_tight_non_twin": 2,
+  "n_tight_splitting_E_gt_EP": 0,
+  "max_T3_order": 2,
+  "all_tight_T3_squared_identity": true,
+  "tight_examples": [
+   {
+    "mask": 0,
+    "trans": [
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    "g1": 1,
+    "T2_squared_identity": true,
+    "T3_squared_identity": true,
+    "non_twin_columns": false,
+    "E_cl_level2": 2,
+    "E_P": 2,
+    "tight": true,
+    "stage1_ball": false,
+    "finite_stabilization_if_tight": true
+   },
+   {
+    "mask": 3,
+    "trans": [
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      1,
+      0,
+      0
+     ]
+    ],
+    "g1": 1,
+    "T2_squared_identity": true,
+    "T3_squared_identity": true,
+    "non_twin_columns": true,
+    "E_cl_level2": 2,
+    "E_P": 2,
+    "tight": true,
+    "stage1_ball": false,
+    "finite_stabilization_if_tight": true
+   },
+   {
+    "mask": 12,
+    "trans": [
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      1
+     ]
+    ],
+    "g1": 1,
+    "T2_squared_identity": true,
+    "T3_squared_identity": true,
+    "non_twin_columns": true,
+    "E_cl_level2": 2,
+    "E_P": 2,
+    "tight": true,
+    "stage1_ball": false,
+    "finite_stabilization_if_tight": true
+   },
+   {
+    "mask": 15,
+    "trans": [
+     [
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      1,
+      1,
+      1
+     ]
+    ],
+    "g1": 1,
+    "T2_squared_identity": true,
+    "T3_squared_identity": true,
+    "non_twin_columns": false,
+    "E_cl_level2": 2,
+    "E_P": 2,
+    "tight": true,
+    "stage1_ball": false,
+    "finite_stabilization_if_tight": true
+   }
+  ]
+ },
+ "part_B_O4_inert_letter_extension": {
+  "base_A4_level2_order": 2,
+  "extended_A5_level2_order": 2,
+  "base_B8": 2,
+  "extended_B8": 2,
+  "isomorphic_level2_orders": true,
+  "extended_orbits": [
+   "4-orbit {0,1,2,3}",
+   "fixed inert letter {4}"
+  ],
+  "non_twin_since_orbit_sizes_differ": true,
+  "conclusion": "adjoining an inert fixed letter preserves the level-2 group (same order/ball) while introducing a second, different-size P-orbit; no class splitting"
+ },
+ "part_C_O1_section_state_summary": {
+  "q11_pure_V": {
+   "g2_effective_states": 2,
+   "section_state_alphabets": [
+    "I",
+    "M"
+   ],
+   "L2_subgroup": "<M_2>, cyclic order 2",
+   "L2_cap_J2_trivial": true,
+   "finite_stabilization": true,
+   "reference": "output/g3g_mealy_descent.json part_A"
+  },
+  "A4_C2_tight_tables": {
+   "g1_effective_states": 1,
+   "stage1_beta_excluded": true,
+   "reference": "part_B_O4_A4_C2_tables"
+  }
+ }
+}

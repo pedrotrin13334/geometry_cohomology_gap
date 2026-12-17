@@ -1,0 +1,27 @@
+{
+ "source": "routeB31_audit",
+ "all_checks_ok": true,
+ "checks": {
+  "prior_B29_audit_ok": true,
+  "prior_B30_audit_ok": true,
+  "small_levels_match_B30": true,
+  "small_distinct_elements": true,
+  "small_alpha_support_one": true,
+  "Y_power_nontrivial_matches_condition": true,
+  "j7_orbit_structure": true,
+  "j7_local_commutator_order3": true,
+  "j5_local_commutator_order_cycle": true,
+  "j3_local_commutator_order5": true,
+  "nontriv_iff_odd_prime_power": true,
+  "L_formula_matches_B30_j2_8": true,
+  "j7_alpha_beats_base_M": true,
+  "Y_power_improves_full_kernel_upper": true,
+  "template_upper_ratios_decreasing": true,
+  "template_upper_below_R_at_samples": true,
+  "template_lower_le_upper": true,
+  "B13_consistency": true,
+  "D_f_known_consistency": true,
+  "prime_power_root_below_3": true,
+  "prime_power_root_trend_to_e": true
+ }
+}

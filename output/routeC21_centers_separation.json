@@ -1,0 +1,107 @@
+{
+ "generated": "2026-12-17T19:04:24Z",
+ "source": "routeC21_centers_separation",
+ "centers": {
+  "basilica_L4": {
+   "family": "basilica",
+   "level": 4,
+   "G_order": 4096,
+   "N_order": 256,
+   "N2_order": 16,
+   "Z_N_order": 4,
+   "CG_N_order": 4,
+   "o_N": 16.0,
+   "Z_subset_N2": true,
+   "Z_distance_counts": {
+    "0": 1,
+    "12": 2,
+    "16": 1
+   }
+  },
+  "grig012_L4": {
+   "family": "grig012",
+   "level": 4,
+   "G_order": 4096,
+   "N_order": 512,
+   "N2_order": 32,
+   "Z_N_order": 4,
+   "CG_N_order": 4,
+   "o_N": 8.0,
+   "Z_subset_N2": true,
+   "Z_distance_counts": {
+    "0": 1,
+    "16": 2,
+    "24": 1
+   }
+  },
+  "gs3_L3": {
+   "family": "gs3",
+   "level": 3,
+   "G_order": 2187,
+   "N_order": 243,
+   "N2_order": 3,
+   "Z_N_order": 27,
+   "CG_N_order": 27,
+   "o_N": 9.0,
+   "Z_subset_N2": false,
+   "Z_distance_counts": {
+    "0": 1,
+    "8": 4,
+    "9": 2,
+    "12": 20
+   }
+  }
+ },
+ "basilica_Z1": {
+  "class_a_elements": 1024,
+  "Z1_order": 2,
+  "CG_equals_Z": true,
+  "Z_N5_order_predicted": 4,
+  "note": "A central z in N_5 commutes with N_4^2, so both sections lie in C_{G4}(N4)=Z(N4); commuting with the outer a-cosets of N_5 forces sections into Z1, and every pair in Z1^2 is central in psi(N_5)."
+ },
+ "separation_indexing": {
+  "observed_K_n_shortest_basilica": {
+   "4": 2,
+   "5": 4,
+   "6": 4,
+   "7": 8,
+   "8": 8
+  },
+  "pattern_lambda_n_2_floor_n_minus_1_over_2": true,
+  "St_M_lower_bound_note": "A nontrivial word in St_G(M) first acts nontrivially at some level n>M, hence maps to a nonzero element of K_n and has length >= lambda_n; if lambda_n is increasing this is >= lambda_{M+1}.",
+  "rows_R8": [
+   {
+    "depth_M": 8,
+    "predicted_shortest_St_M_under_pattern": 16,
+    "required_gt_2R": 16,
+    "separates_B8_under_pattern": false
+   },
+   {
+    "depth_M": 9,
+    "predicted_shortest_St_M_under_pattern": 16,
+    "required_gt_2R": 16,
+    "separates_B8_under_pattern": false
+   },
+   {
+    "depth_M": 10,
+    "predicted_shortest_St_M_under_pattern": 32,
+    "required_gt_2R": 16,
+    "separates_B8_under_pattern": true
+   },
+   {
+    "depth_M": 11,
+    "predicted_shortest_St_M_under_pattern": 32,
+    "required_gt_2R": 16,
+    "separates_B8_under_pattern": true
+   }
+  ],
+  "B8_quotient_sizes_depths_8_to_11": {
+   "8": 7543,
+   "9": 7544,
+   "10": 7545
+  },
+  "pattern_separating_depth_for_B8": 10,
+  "status": "conditional on the unproved C5-5 all-n kernel pattern"
+ },
+ "seconds": 0.39
+}

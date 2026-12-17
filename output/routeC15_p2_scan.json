@@ -1,0 +1,11 @@
+{
+ "generated": "2026-12-17T17:41:53Z",
+ "source": "routeC15_p2_scan",
+ "order": 256,
+ "ids_scanned": 20000,
+ "gap_returncode": 0,
+ "done_line": "DONE hits=0",
+ "hits_o_le_4": [],
+ "seconds": 20.11,
+ "note": "No order-256 group in ids 1..20000 had nonabelian Q' with o_{Q'}<=4 in this scan; does not prove o_{Q'}>=8."
+}

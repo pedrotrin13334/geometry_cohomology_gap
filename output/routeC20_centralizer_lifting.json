@@ -1,0 +1,746 @@
+{
+ "generated": "2026-12-17T18:40:47Z",
+ "source": "routeC20_centralizer_lifting",
+ "containment_checks": [
+  {
+   "family": "basilica",
+   "level": 3,
+   "d": 2,
+   "H_prev_order": 2,
+   "H_order": 8,
+   "psi_size": 8,
+   "all_derived_fix_root": true,
+   "contains_prev_power": true,
+   "prev_power_order": 4,
+   "index_psi_over_prev_power": 2.0
+  },
+  {
+   "family": "basilica",
+   "level": 4,
+   "d": 2,
+   "H_prev_order": 8,
+   "H_order": 256,
+   "psi_size": 256,
+   "all_derived_fix_root": true,
+   "contains_prev_power": true,
+   "prev_power_order": 64,
+   "index_psi_over_prev_power": 4.0
+  },
+  {
+   "family": "grig012",
+   "level": 3,
+   "d": 2,
+   "H_prev_order": 2,
+   "H_order": 8,
+   "psi_size": 8,
+   "all_K_fix_root": true,
+   "contains_K_prev_power": true,
+   "prev_power_order": 4,
+   "index_psi_over_prev_power": 2.0,
+   "N_order": 16,
+   "N_prev_order": 2,
+   "contains_N_prev_power": true,
+   "index_N_over_K": 2.0,
+   "index_Nprev_over_Kprev": 1.0
+  },
+  {
+   "family": "grig012",
+   "level": 4,
+   "d": 2,
+   "H_prev_order": 8,
+   "H_order": 256,
+   "psi_size": 256,
+   "all_K_fix_root": true,
+   "contains_K_prev_power": true,
+   "prev_power_order": 64,
+   "index_psi_over_prev_power": 4.0,
+   "N_order": 512,
+   "N_prev_order": 16,
+   "contains_N_prev_power": false,
+   "index_N_over_K": 2.0,
+   "index_Nprev_over_Kprev": 2.0
+  },
+  {
+   "family": "gs3",
+   "level": 2,
+   "d": 3,
+   "H_prev_order": 1,
+   "H_order": 3,
+   "psi_size": 3,
+   "all_derived_fix_root": true,
+   "contains_prev_power": true,
+   "prev_power_order": 1,
+   "index_psi_over_prev_power": 3.0
+  },
+  {
+   "family": "gs3",
+   "level": 3,
+   "d": 3,
+   "H_prev_order": 3,
+   "H_order": 243,
+   "psi_size": 243,
+   "all_derived_fix_root": true,
+   "contains_prev_power": true,
+   "prev_power_order": 27,
+   "index_psi_over_prev_power": 9.0
+  }
+ ],
+ "base_certificates": [
+  {
+   "family": "basilica",
+   "layer": "N_n=G_n'",
+   "base_level": 4,
+   "N_order": 256,
+   "N_abelian": false,
+   "witness": {
+    "found_size": 64,
+    "target": 64,
+    "generator_count": 6,
+    "closure_order": 64,
+    "pairwise_commuting_generators": true,
+    "ok": true,
+    "witness_generators": [
+     [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      10,
+      11,
+      8,
+      9,
+      14,
+      15,
+      12,
+      13
+     ],
+     [
+      3,
+      2,
+      1,
+      0,
+      7,
+      6,
+      5,
+      4,
+      8,
+      9,
+      10,
+      11,
+      13,
+      12,
+      15,
+      14
+     ],
+     [
+      0,
+      1,
+      2,
+      3,
+      5,
+      4,
+      7,
+      6,
+      11,
+      10,
+      9,
+      8,
+      14,
+      15,
+      12,
+      13
+     ],
+     [
+      0,
+      1,
+      2,
+      3,
+      5,
+      4,
+      7,
+      6,
+      10,
+      11,
+      8,
+      9,
+      14,
+      15,
+      12,
+      13
+     ],
+     [
+      3,
+      2,
+      1,
+      0,
+      7,
+      6,
+      5,
+      4,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ],
+     [
+      1,
+      0,
+      3,
+      2,
+      4,
+      5,
+      6,
+      7,
+      11,
+      10,
+      9,
+      8,
+      14,
+      15,
+      12,
+      13
+     ]
+    ]
+   },
+   "maximal_subgroup_certificate": {
+    "quotient_power": 8,
+    "dim": 3,
+    "index2_tested": 7,
+    "abelian_index2_count": 0
+   },
+   "max_abelian_order": 64,
+   "max_abelian_index": 4,
+   "exact": true,
+   "base_N3_order": 8,
+   "base_N3_abelian": true,
+   "base_index_N3": 1
+  },
+  {
+   "family": "grig012",
+   "layer": "K_n",
+   "base_level": 4,
+   "K_order": 256,
+   "K_abelian": false,
+   "witness": {
+    "found_size": 64,
+    "target": 64,
+    "generator_count": 4,
+    "closure_order": 64,
+    "pairwise_commuting_generators": true,
+    "ok": true,
+    "witness_generators": [
+     [
+      2,
+      3,
+      1,
+      0,
+      6,
+      7,
+      5,
+      4,
+      10,
+      11,
+      9,
+      8,
+      15,
+      14,
+      12,
+      13
+     ],
+     [
+      1,
+      0,
+      3,
+      2,
+      4,
+      5,
+      6,
+      7,
+      9,
+      8,
+      11,
+      10,
+      12,
+      13,
+      14,
+      15
+     ],
+     [
+      2,
+      3,
+      1,
+      0,
+      6,
+      7,
+      5,
+      4,
+      9,
+      8,
+      11,
+      10,
+      12,
+      13,
+      14,
+      15
+     ],
+     [
+      3,
+      2,
+      0,
+      1,
+      7,
+      6,
+      4,
+      5,
+      10,
+      11,
+      9,
+      8,
+      14,
+      15,
+      13,
+      12
+     ]
+    ]
+   },
+   "maximal_subgroup_certificate": {
+    "quotient_power": 8,
+    "dim": 3,
+    "index2_tested": 7,
+    "abelian_index2_count": 0
+   },
+   "max_abelian_order": 64,
+   "max_abelian_index": 4,
+   "exact": true,
+   "base_K3_order": 8,
+   "base_K3_abelian": true,
+   "base_index_K3": 1
+  },
+  {
+   "family": "grig012",
+   "layer": "N_n=G_n'",
+   "base_level": 4,
+   "N_order": 512,
+   "N_abelian": false,
+   "witness": {
+    "found_size": 128,
+    "target": 128,
+    "generator_count": 4,
+    "closure_order": 128,
+    "pairwise_commuting_generators": true,
+    "ok": true,
+    "witness_generators": [
+     [
+      0,
+      1,
+      2,
+      3,
+      7,
+      6,
+      4,
+      5,
+      11,
+      10,
+      8,
+      9,
+      13,
+      12,
+      15,
+      14
+     ],
+     [
+      3,
+      2,
+      0,
+      1,
+      6,
+      7,
+      5,
+      4,
+      11,
+      10,
+      8,
+      9,
+      15,
+      14,
+      12,
+      13
+     ],
+     [
+      0,
+      1,
+      2,
+      3,
+      5,
+      4,
+      7,
+      6,
+      10,
+      11,
+      9,
+      8,
+      15,
+      14,
+      12,
+      13
+     ],
+     [
+      3,
+      2,
+      0,
+      1,
+      7,
+      6,
+      4,
+      5,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    ]
+   },
+   "maximal_subgroup_certificate": {
+    "quotient_power": 8,
+    "dim": 3,
+    "index2_tested": 7,
+    "abelian_index2_count": 0
+   },
+   "max_abelian_order": 128,
+   "max_abelian_index": 4,
+   "exact": true,
+   "index_N_over_K": 2.0
+  },
+  {
+   "family": "gs3",
+   "layer": "N_n=G_n'",
+   "base_level": 3,
+   "N_order": 243,
+   "N_abelian": false,
+   "witness": {
+    "found_size": 81,
+    "target": 81,
+    "generator_count": 4,
+    "closure_order": 81,
+    "pairwise_commuting_generators": true,
+    "ok": true,
+    "witness_generators": [
+     [
+      6,
+      7,
+      8,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      15,
+      16,
+      17,
+      11,
+      9,
+      10,
+      13,
+      14,
+      12,
+      26,
+      24,
+      25,
+      18,
+      19,
+      20,
+      22,
+      23,
+      21
+     ],
+     [
+      6,
+      7,
+      8,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      16,
+      17,
+      15,
+      9,
+      10,
+      11,
+      14,
+      12,
+      13,
+      26,
+      24,
+      25,
+      18,
+      19,
+      20,
+      22,
+      23,
+      21
+     ],
+     [
+      5,
+      3,
+      4,
+      8,
+      6,
+      7,
+      2,
+      0,
+      1,
+      14,
+      12,
+      13,
+      15,
+      16,
+      17,
+      10,
+      11,
+      9,
+      23,
+      21,
+      22,
+      25,
+      26,
+      24,
+      18,
+      19,
+      20
+     ],
+     [
+      7,
+      8,
+      6,
+      1,
+      2,
+      0,
+      4,
+      5,
+      3,
+      15,
+      16,
+      17,
+      11,
+      9,
+      10,
+      13,
+      14,
+      12,
+      25,
+      26,
+      24,
+      20,
+      18,
+      19,
+      21,
+      22,
+      23
+     ]
+    ]
+   },
+   "maximal_subgroup_certificate": null,
+   "max_abelian_order": 81,
+   "max_abelian_index": 3,
+   "exact": true,
+   "exact_reason": "N_3 nonabelian of order 3^5; proper subgroups have order <=3^4=81 and an abelian subgroup of order 81 exists",
+   "base_N2_order": 3,
+   "base_N2_abelian": true,
+   "base_index_N2": 1
+  }
+ ],
+ "index_lower_bounds": {
+  "basilica": {
+   "recurrence": "I_n >= I_{n-1}^2, I_4=4 => I_n >= 2^{2^{n-3}}",
+   "critical_radius": "R=2^n",
+   "rate": "log2 I_n >= 2^{n-3} = R/8, so I_n >= 2^{R/8} = exp((ln2/8)R)",
+   "rows": [
+    {
+     "n": 4,
+     "critical_R": 16,
+     "log2_index_lower_bound": 2,
+     "index_over_R_rate_log2": 0.125
+    },
+    {
+     "n": 5,
+     "critical_R": 32,
+     "log2_index_lower_bound": 4,
+     "index_over_R_rate_log2": 0.125
+    },
+    {
+     "n": 6,
+     "critical_R": 64,
+     "log2_index_lower_bound": 8,
+     "index_over_R_rate_log2": 0.125
+    },
+    {
+     "n": 7,
+     "critical_R": 128,
+     "log2_index_lower_bound": 16,
+     "index_over_R_rate_log2": 0.125
+    },
+    {
+     "n": 8,
+     "critical_R": 256,
+     "log2_index_lower_bound": 32,
+     "index_over_R_rate_log2": 0.125
+    },
+    {
+     "n": 9,
+     "critical_R": 512,
+     "log2_index_lower_bound": 64,
+     "index_over_R_rate_log2": 0.125
+    },
+    {
+     "n": 10,
+     "critical_R": 1024,
+     "log2_index_lower_bound": 128,
+     "index_over_R_rate_log2": 0.125
+    },
+    {
+     "n": 11,
+     "critical_R": 2048,
+     "log2_index_lower_bound": 256,
+     "index_over_R_rate_log2": 0.125
+    },
+    {
+     "n": 12,
+     "critical_R": 4096,
+     "log2_index_lower_bound": 512,
+     "index_over_R_rate_log2": 0.125
+    }
+   ]
+  },
+  "grig012_K": {
+   "recurrence": "I^K_n >= (I^K_{n-1})^2, I^K_4=4 => I^K_n >= 2^{2^{n-3}}; [N_n:K_n]<=2 (standard [G':K]=2 all n, verified level3/4), so I^N_n >= I^K_n",
+   "critical_radius": "R=2^n",
+   "rate": "log2 I_n >= R/8, so I_n >= 2^{R/8} = exp((ln2/8)R)",
+   "rows": [
+    {
+     "n": 4,
+     "critical_R": 16,
+     "log2_index_lower_bound": 2,
+     "index_over_R_rate_log2": 0.125
+    },
+    {
+     "n": 5,
+     "critical_R": 32,
+     "log2_index_lower_bound": 4,
+     "index_over_R_rate_log2": 0.125
+    },
+    {
+     "n": 6,
+     "critical_R": 64,
+     "log2_index_lower_bound": 8,
+     "index_over_R_rate_log2": 0.125
+    },
+    {
+     "n": 7,
+     "critical_R": 128,
+     "log2_index_lower_bound": 16,
+     "index_over_R_rate_log2": 0.125
+    },
+    {
+     "n": 8,
+     "critical_R": 256,
+     "log2_index_lower_bound": 32,
+     "index_over_R_rate_log2": 0.125
+    },
+    {
+     "n": 9,
+     "critical_R": 512,
+     "log2_index_lower_bound": 64,
+     "index_over_R_rate_log2": 0.125
+    },
+    {
+     "n": 10,
+     "critical_R": 1024,
+     "log2_index_lower_bound": 128,
+     "index_over_R_rate_log2": 0.125
+    },
+    {
+     "n": 11,
+     "critical_R": 2048,
+     "log2_index_lower_bound": 256,
+     "index_over_R_rate_log2": 0.125
+    },
+    {
+     "n": 12,
+     "critical_R": 4096,
+     "log2_index_lower_bound": 512,
+     "index_over_R_rate_log2": 0.125
+    }
+   ]
+  },
+  "gs3": {
+   "recurrence": "I_n >= I_{n-1}^3, I_3=3 => I_n >= 3^{3^{n-3}}",
+   "critical_radius": "R=3^n",
+   "rate": "log3 I_n >= 3^{n-3} = R/27, so I_n >= 3^{R/27} = exp((ln3/27)R)",
+   "rows": [
+    {
+     "n": 3,
+     "critical_R": 27,
+     "log3_index_lower_bound": 1,
+     "index_over_R_rate_log3": 0.037037037037037035
+    },
+    {
+     "n": 4,
+     "critical_R": 81,
+     "log3_index_lower_bound": 3,
+     "index_over_R_rate_log3": 0.037037037037037035
+    },
+    {
+     "n": 5,
+     "critical_R": 243,
+     "log3_index_lower_bound": 9,
+     "index_over_R_rate_log3": 0.037037037037037035
+    },
+    {
+     "n": 6,
+     "critical_R": 729,
+     "log3_index_lower_bound": 27,
+     "index_over_R_rate_log3": 0.037037037037037035
+    },
+    {
+     "n": 7,
+     "critical_R": 2187,
+     "log3_index_lower_bound": 81,
+     "index_over_R_rate_log3": 0.037037037037037035
+    },
+    {
+     "n": 8,
+     "critical_R": 6561,
+     "log3_index_lower_bound": 243,
+     "index_over_R_rate_log3": 0.037037037037037035
+    },
+    {
+     "n": 9,
+     "critical_R": 19683,
+     "log3_index_lower_bound": 729,
+     "index_over_R_rate_log3": 0.037037037037037035
+    }
+   ]
+  }
+ },
+ "centralizer_rate_criterion": {
+  "statement": "If for normal N_j <= G_{n_j} and subgroups A_j <= N_j one has log|L_{R_j} cap C_{N_j}(A_j)| - log[N_j:A_j] - log o_{N_j} >= c R_j along geometric R_j, then d_N and c_N are exponential in R_j and SD/T follows via RC2-2. Subexponential index is sufficient but not necessary.",
+  "basilica_obligation": "For the product-lift A_n (iterated preimage of N_3 in N_n), index lower bound is already exponential (>=2^{R/8}); centralizer route needs ball mass in A_n (or C_N(A_n)) larger than index*o_N, e.g. |L_R cap A_n| >= exp((alpha)R) with alpha > ln2/4 + o(1). At level 4 and R=16, A_4=N_3^2 has size 64, index 4, sits inside B_16, and gives d_N>=64/4=16 (C19). All-n ball access of lifted A_n is open."
+ },
+ "seconds": 1.71
+}

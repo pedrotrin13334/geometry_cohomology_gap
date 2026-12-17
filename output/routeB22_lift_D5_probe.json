@@ -1,0 +1,19 @@
+{
+ "source": "routeB22_lift_D5_probe",
+ "tested": [
+  {
+   "exponent": 27,
+   "liftable": true,
+   "message": "bad_cycles=0",
+   "seconds": 0.98
+  },
+  {
+   "exponent": 54,
+   "liftable": true,
+   "message": "bad_cycles=0",
+   "seconds": 1.0
+  }
+ ],
+ "all_tested_lift": true,
+ "seconds": 1.0
+}

@@ -1,0 +1,41 @@
+{
+ "source": "routeB24_kernel_length_bounds",
+ "definition": "h_j = min word length of nonidentity in K_j^alpha",
+ "rows": [
+  {
+   "j": 2,
+   "lower": 3,
+   "upper": 3,
+   "exact": 3,
+   "witness": "X_2^3"
+  },
+  {
+   "j": 3,
+   "lower": 9,
+   "upper": 9,
+   "exact": 9,
+   "witness": "X_3^9"
+  },
+  {
+   "j": 4,
+   "lower": 21,
+   "upper": 27,
+   "exact": null,
+   "witness": "X_4^27"
+  },
+  {
+   "j": 5,
+   "lower": 21,
+   "upper": 81,
+   "exact": null,
+   "witness": "X_5^81"
+  },
+  {
+   "j": 6,
+   "lower": 21,
+   "upper": 243,
+   "exact": null,
+   "witness": "X_6^243"
+  }
+ ]
+}

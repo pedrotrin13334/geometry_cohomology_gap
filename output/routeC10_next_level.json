@@ -1,0 +1,95 @@
+{
+ "generated": "2026-12-17T17:24:38Z",
+ "source": "routeC10_next_level",
+ "basilica_level4_5_gap": {
+  "returncode": 0,
+  "rows": [
+   {
+    "n": 4,
+    "order": 4096,
+    "derived1": 256,
+    "derived2": 16,
+    "log2_order": 12.0,
+    "log2_derived1": 8.0,
+    "log2_derived2": 4.0,
+    "log2_derived2_over_2_pow_n": 0.25,
+    "log2_index_order_over_derived2": 8.0
+   },
+   {
+    "n": 5,
+    "order": 8388608,
+    "derived1": 262144,
+    "derived2": 4096,
+    "log2_order": 23.0,
+    "log2_derived1": 18.0,
+    "log2_derived2": 12.0,
+    "log2_derived2_over_2_pow_n": 0.375,
+    "log2_index_order_over_derived2": 11.0
+   }
+  ],
+  "raw_tail": [
+   "                                                                              \\",
+   "  ^^^^^^^^^^^^^^",
+   "Syntax warning: Unbound global variable in /home/pedro/.gap/pkg/FR/gap/mealy.g\\",
+   "i:1199",
+   "        return ValueGlobal(\"JupyterRenderable\")(rec((\"image/svg+xml\") :=IO_Pip\\",
+   "eThrough(\"dot\",[\"-Tsvg\"],MM2DOT@(M))),rec());",
+   "                                                                        ^^^^^^\\",
+   "^^^^^^^^"
+  ]
+ },
+ "a2t_e18bc378b8_atlas": {
+  "levels": [
+   {
+    "n": 1,
+    "order_text": "6",
+    "order_bits": 2,
+    "derived2": 1,
+    "status": "OK",
+    "degree": 3,
+    "log2_order": 2.584962500721156,
+    "log2_order_over_3_pow_n": 0.861654166907052,
+    "log2_derived2": 0.0,
+    "log2_derived2_over_3_pow_n": 0.0,
+    "log2_index_order_over_derived2": 2.584962500721156
+   },
+   {
+    "n": 2,
+    "order_text": "324",
+    "order_bits": 8,
+    "derived2": 9,
+    "status": "OK",
+    "degree": 3,
+    "log2_order": 8.339850002884624,
+    "log2_order_over_3_pow_n": 0.9266500003205138,
+    "log2_derived2": 3.169925001442312,
+    "log2_derived2_over_3_pow_n": 0.3522138890491458,
+    "log2_index_order_over_derived2": 5.169925001442312
+   },
+   {
+    "n": 3,
+    "order_text": "708588",
+    "order_bits": 19,
+    "derived2": 6561,
+    "status": "OK",
+    "degree": 3,
+    "log2_order": 19.43458750793272,
+    "log2_order_over_3_pow_n": 0.7197995373308415,
+    "log2_derived2": 12.679700005769249,
+    "log2_derived2_over_3_pow_n": 0.4696185187321944,
+    "log2_index_order_over_derived2": 6.75488750216347
+   },
+   {
+    "n": 4,
+    "order_text": "7412080755407364",
+    "order_bits": 52,
+    "derived2": null,
+    "status": "ORDERCAP",
+    "degree": 3,
+    "log2_order": 52.718800023076994,
+    "log2_order_over_3_pow_n": 0.6508493830009505
+   }
+  ]
+ },
+ "seconds": 1.29
+}

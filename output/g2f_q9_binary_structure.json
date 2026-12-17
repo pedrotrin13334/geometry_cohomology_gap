@@ -1,0 +1,1290 @@
+{
+ "meta": {
+  "script": "scripts/g2f_q9_binary_structure.py",
+  "date": "2026-12-17",
+  "scope": "q=9 binary H-section family structural lower bound",
+  "no_shared_docs_modified": true,
+  "elapsed_seconds": 0.9
+ },
+ "short_root_relators_length_le_8": {
+  "reduced_words_len_le_4": 161,
+  "root_classes_of_words": 44,
+  "root_relators": 117,
+  "total_section_rows": 2106,
+  "unique_section_rows": 161,
+  "H_column_rows_all_zero": true,
+  "M_column_nonzero_unique_rows": 160,
+  "M_column_SNF_diagonal_counts": {
+   "1": 16
+  },
+  "M_column_rank_over_Z9": 16,
+  "consequence": "For every binary H-section mask e_M=0, every length<=8 root relator has kappa=0. In the binary family every section lies in <r>=C_9, so kappa is injective on J_2; hence every length<=8 root relator evaluates to 1 in G_2 for all 2^18 binary masks."
+ },
+ "sample_mask_certificates": {
+  "g2c": {
+   "mask": [
+    0,
+    1,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14
+   ],
+   "even_count": 8,
+   "odd_count": 1,
+   "H9_nontrivial": true,
+   "J_order": 387420489,
+   "J_log3": 18.0,
+   "c_H9_support_and_values": [
+    [
+     0,
+     8
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     8
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     6,
+     8
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     8,
+     8
+    ],
+    [
+     9,
+     1
+    ],
+    [
+     10,
+     8
+    ],
+    [
+     11,
+     1
+    ],
+    [
+     12,
+     8
+    ],
+    [
+     13,
+     1
+    ],
+    [
+     14,
+     8
+    ],
+    [
+     15,
+     1
+    ],
+    [
+     16,
+     8
+    ],
+    [
+     17,
+     1
+    ]
+   ],
+   "unit_in_image_c_in_(1-rd)J": {
+    "1": true,
+    "2": true,
+    "4": true,
+    "5": true,
+    "7": true,
+    "8": true
+   },
+   "split_units": 0,
+   "B8": 494,
+   "root_classes": 13,
+   "distinct_cycle_types": 10,
+   "cycle_type_LB": 28,
+   "clearance": "cycle_type_LB>=17"
+  },
+  "near_g2d": {
+   "mask": [
+    1,
+    3,
+    5,
+    6,
+    8,
+    9,
+    10,
+    11,
+    13
+   ],
+   "even_count": 3,
+   "odd_count": 6,
+   "H9_nontrivial": true,
+   "J_order": 19683,
+   "J_log3": 9.0,
+   "c_H9_support_and_values": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     7,
+     6
+    ],
+    [
+     8,
+     3
+    ],
+    [
+     9,
+     6
+    ],
+    [
+     10,
+     3
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     12,
+     3
+    ],
+    [
+     13,
+     6
+    ],
+    [
+     14,
+     3
+    ],
+    [
+     15,
+     6
+    ],
+    [
+     16,
+     3
+    ],
+    [
+     17,
+     6
+    ]
+   ],
+   "unit_in_image_c_in_(1-rd)J": {
+    "1": true,
+    "2": true,
+    "4": true,
+    "5": true,
+    "7": true,
+    "8": true
+   },
+   "split_units": 0,
+   "B8": 494,
+   "root_classes": 13,
+   "distinct_cycle_types": 7,
+   "cycle_type_LB": 16,
+   "clearance": "extra_nonconjugate_pair (E_cl>=LB+1>=17)",
+   "extra_split_certificate": {
+    "certified_nonconjugate_pair": true,
+    "root_P_class": [
+     "d",
+     2
+    ],
+    "cycle_type": [
+     [
+      27,
+      6
+     ]
+    ],
+    "fiber_size": 44,
+    "conjugator_roots_tried": 9,
+    "x_root": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     0,
+     1,
+     2,
+     3
+    ],
+    "x_sections": [
+     0,
+     2,
+     0,
+     2,
+     1,
+     1,
+     2,
+     1,
+     2,
+     2,
+     1,
+     2,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1
+    ],
+    "y_root": [
+     4,
+     5,
+     7,
+     6,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     1,
+     0,
+     2,
+     3
+    ],
+    "y_sections": [
+     0,
+     2,
+     0,
+     2,
+     1,
+     1,
+     2,
+     1,
+     2,
+     2,
+     1,
+     2,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1
+    ],
+    "conclusion": "E_cl(B8) >= cycle_type_LB + 1 = 17"
+   }
+  },
+  "S33": {
+   "mask": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "even_count": 3,
+   "odd_count": 3,
+   "H9_nontrivial": true,
+   "J_order": 3,
+   "J_log3": 1.0,
+   "c_H9_support_and_values": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     8,
+     3
+    ],
+    [
+     9,
+     3
+    ],
+    [
+     10,
+     3
+    ],
+    [
+     11,
+     3
+    ],
+    [
+     12,
+     3
+    ],
+    [
+     13,
+     3
+    ],
+    [
+     14,
+     3
+    ],
+    [
+     15,
+     3
+    ],
+    [
+     16,
+     3
+    ],
+    [
+     17,
+     3
+    ]
+   ],
+   "unit_in_image_c_in_(1-rd)J": {
+    "1": false,
+    "2": false,
+    "4": false,
+    "5": false,
+    "7": false,
+    "8": false
+   },
+   "split_units": 6,
+   "B8": 462,
+   "root_classes": 13,
+   "distinct_cycle_types": 6,
+   "cycle_type_LB": 13,
+   "clearance": "lemma_G2f_1 (split_units>=4 -> E_cl>=19)"
+  },
+  "S11": {
+   "mask": [
+    0,
+    1
+   ],
+   "even_count": 1,
+   "odd_count": 1,
+   "H9_nontrivial": true,
+   "J_order": 9,
+   "J_log3": 2.0,
+   "c_H9_support_and_values": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     9,
+     1
+    ],
+    [
+     10,
+     1
+    ],
+    [
+     11,
+     1
+    ],
+    [
+     12,
+     1
+    ],
+    [
+     13,
+     1
+    ],
+    [
+     14,
+     1
+    ],
+    [
+     15,
+     1
+    ],
+    [
+     16,
+     1
+    ],
+    [
+     17,
+     1
+    ]
+   ],
+   "unit_in_image_c_in_(1-rd)J": {
+    "1": false,
+    "2": false,
+    "4": false,
+    "5": false,
+    "7": false,
+    "8": false
+   },
+   "split_units": 6,
+   "B8": 462,
+   "root_classes": 13,
+   "distinct_cycle_types": 6,
+   "cycle_type_LB": 13,
+   "clearance": "lemma_G2f_1 (split_units>=4 -> E_cl>=19)"
+  },
+  "size1": {
+   "mask": [
+    0
+   ],
+   "even_count": 1,
+   "odd_count": 0,
+   "H9_nontrivial": true,
+   "J_order": 3486784401,
+   "J_log3": 20.0,
+   "c_H9_support_and_values": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     10,
+     1
+    ],
+    [
+     12,
+     1
+    ],
+    [
+     14,
+     1
+    ],
+    [
+     16,
+     1
+    ]
+   ],
+   "unit_in_image_c_in_(1-rd)J": {
+    "1": false,
+    "2": false,
+    "4": false,
+    "5": false,
+    "7": false,
+    "8": false
+   },
+   "split_units": 6,
+   "B8": 494,
+   "root_classes": 13,
+   "distinct_cycle_types": 9,
+   "cycle_type_LB": 20,
+   "clearance": "lemma_G2f_1 (split_units>=4 -> E_cl>=19)"
+  },
+  "full": {
+   "mask": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "H9_nontrivial": false,
+   "J_order": 1,
+   "unit_in_image": {},
+   "split_units": 0
+  },
+  "empty": {
+   "mask": [],
+   "H9_nontrivial": false,
+   "J_order": 1,
+   "unit_in_image": {},
+   "split_units": 0
+  },
+  "even5": {
+   "mask": [
+    0,
+    2,
+    4,
+    6,
+    8
+   ],
+   "even_count": 5,
+   "odd_count": 0,
+   "H9_nontrivial": true,
+   "J_order": 3486784401,
+   "J_log3": 20.0,
+   "c_H9_support_and_values": [
+    [
+     0,
+     5
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     8,
+     5
+    ],
+    [
+     10,
+     5
+    ],
+    [
+     12,
+     5
+    ],
+    [
+     14,
+     5
+    ],
+    [
+     16,
+     5
+    ]
+   ],
+   "unit_in_image_c_in_(1-rd)J": {
+    "1": false,
+    "2": false,
+    "4": false,
+    "5": false,
+    "7": false,
+    "8": false
+   },
+   "split_units": 6,
+   "B8": 494,
+   "root_classes": 13,
+   "distinct_cycle_types": 14,
+   "cycle_type_LB": 34,
+   "clearance": "lemma_G2f_1 (split_units>=4 -> E_cl>=19)"
+  },
+  "odd5": {
+   "mask": [
+    1,
+    3,
+    5,
+    7,
+    9
+   ],
+   "even_count": 0,
+   "odd_count": 5,
+   "H9_nontrivial": true,
+   "J_order": 3486784401,
+   "J_log3": 20.0,
+   "c_H9_support_and_values": [
+    [
+     1,
+     5
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     7,
+     5
+    ],
+    [
+     9,
+     5
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     13,
+     5
+    ],
+    [
+     15,
+     5
+    ],
+    [
+     17,
+     5
+    ]
+   ],
+   "unit_in_image_c_in_(1-rd)J": {
+    "1": false,
+    "2": false,
+    "4": false,
+    "5": false,
+    "7": false,
+    "8": false
+   },
+   "split_units": 6,
+   "B8": 494,
+   "root_classes": 13,
+   "distinct_cycle_types": 14,
+   "cycle_type_LB": 34,
+   "clearance": "lemma_G2f_1 (split_units>=4 -> E_cl>=19)"
+  },
+  "pairs_random": {
+   "mask": [
+    0,
+    3,
+    4,
+    9,
+    12,
+    15
+   ],
+   "even_count": 3,
+   "odd_count": 3,
+   "H9_nontrivial": true,
+   "J_order": 1162261467,
+   "J_log3": 19.0,
+   "c_H9_support_and_values": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     8,
+     3
+    ],
+    [
+     9,
+     3
+    ],
+    [
+     10,
+     3
+    ],
+    [
+     11,
+     3
+    ],
+    [
+     12,
+     3
+    ],
+    [
+     13,
+     3
+    ],
+    [
+     14,
+     3
+    ],
+    [
+     15,
+     3
+    ],
+    [
+     16,
+     3
+    ],
+    [
+     17,
+     3
+    ]
+   ],
+   "unit_in_image_c_in_(1-rd)J": {
+    "1": false,
+    "2": false,
+    "4": false,
+    "5": false,
+    "7": false,
+    "8": false
+   },
+   "split_units": 6,
+   "B8": 494,
+   "root_classes": 13,
+   "distinct_cycle_types": 10,
+   "cycle_type_LB": 26,
+   "clearance": "lemma_G2f_1 (split_units>=4 -> E_cl>=19)"
+  },
+  "rand0": {
+   "mask": [
+    1,
+    4,
+    6,
+    10,
+    12
+   ],
+   "even_count": 4,
+   "odd_count": 1,
+   "H9_nontrivial": true,
+   "J_order": 177147,
+   "J_log3": 11.0,
+   "c_H9_support_and_values": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     8,
+     4
+    ],
+    [
+     9,
+     1
+    ],
+    [
+     10,
+     4
+    ],
+    [
+     11,
+     1
+    ],
+    [
+     12,
+     4
+    ],
+    [
+     13,
+     1
+    ],
+    [
+     14,
+     4
+    ],
+    [
+     15,
+     1
+    ],
+    [
+     16,
+     4
+    ],
+    [
+     17,
+     1
+    ]
+   ],
+   "unit_in_image_c_in_(1-rd)J": {
+    "1": false,
+    "2": false,
+    "4": false,
+    "5": false,
+    "7": false,
+    "8": false
+   },
+   "split_units": 6,
+   "B8": 490,
+   "root_classes": 13,
+   "distinct_cycle_types": 6,
+   "cycle_type_LB": 13,
+   "clearance": "lemma_G2f_1 (split_units>=4 -> E_cl>=19)"
+  },
+  "rand1": {
+   "mask": [
+    1,
+    10,
+    12,
+    13,
+    14,
+    17
+   ],
+   "even_count": 3,
+   "odd_count": 3,
+   "H9_nontrivial": true,
+   "J_order": 1162261467,
+   "J_log3": 19.0,
+   "c_H9_support_and_values": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     8,
+     3
+    ],
+    [
+     9,
+     3
+    ],
+    [
+     10,
+     3
+    ],
+    [
+     11,
+     3
+    ],
+    [
+     12,
+     3
+    ],
+    [
+     13,
+     3
+    ],
+    [
+     14,
+     3
+    ],
+    [
+     15,
+     3
+    ],
+    [
+     16,
+     3
+    ],
+    [
+     17,
+     3
+    ]
+   ],
+   "unit_in_image_c_in_(1-rd)J": {
+    "1": false,
+    "2": false,
+    "4": false,
+    "5": false,
+    "7": false,
+    "8": false
+   },
+   "split_units": 6,
+   "B8": 494,
+   "root_classes": 13,
+   "distinct_cycle_types": 10,
+   "cycle_type_LB": 26,
+   "clearance": "lemma_G2f_1 (split_units>=4 -> E_cl>=19)"
+  },
+  "rand2": {
+   "mask": [
+    8,
+    11,
+    12,
+    14,
+    15
+   ],
+   "even_count": 3,
+   "odd_count": 2,
+   "H9_nontrivial": true,
+   "J_order": 3486784401,
+   "J_log3": 20.0,
+   "c_H9_support_and_values": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     8,
+     3
+    ],
+    [
+     9,
+     2
+    ],
+    [
+     10,
+     3
+    ],
+    [
+     11,
+     2
+    ],
+    [
+     12,
+     3
+    ],
+    [
+     13,
+     2
+    ],
+    [
+     14,
+     3
+    ],
+    [
+     15,
+     2
+    ],
+    [
+     16,
+     3
+    ],
+    [
+     17,
+     2
+    ]
+   ],
+   "unit_in_image_c_in_(1-rd)J": {
+    "1": false,
+    "2": false,
+    "4": false,
+    "5": false,
+    "7": false,
+    "8": false
+   },
+   "split_units": 6,
+   "B8": 490,
+   "root_classes": 13,
+   "distinct_cycle_types": 10,
+   "cycle_type_LB": 23,
+   "clearance": "lemma_G2f_1 (split_units>=4 -> E_cl>=19)"
+  },
+  "rand3": {
+   "mask": [
+    0,
+    3,
+    4,
+    6,
+    7,
+    12,
+    16,
+    17
+   ],
+   "even_count": 5,
+   "odd_count": 3,
+   "H9_nontrivial": true,
+   "J_order": 3486784401,
+   "J_log3": 20.0,
+   "c_H9_support_and_values": [
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     8,
+     5
+    ],
+    [
+     9,
+     3
+    ],
+    [
+     10,
+     5
+    ],
+    [
+     11,
+     3
+    ],
+    [
+     12,
+     5
+    ],
+    [
+     13,
+     3
+    ],
+    [
+     14,
+     5
+    ],
+    [
+     15,
+     3
+    ],
+    [
+     16,
+     5
+    ],
+    [
+     17,
+     3
+    ]
+   ],
+   "unit_in_image_c_in_(1-rd)J": {
+    "1": false,
+    "2": false,
+    "4": false,
+    "5": false,
+    "7": false,
+    "8": false
+   },
+   "split_units": 6,
+   "B8": 494,
+   "root_classes": 13,
+   "distinct_cycle_types": 14,
+   "cycle_type_LB": 34,
+   "clearance": "lemma_G2f_1 (split_units>=4 -> E_cl>=19)"
+  }
+ },
+ "lemma_G2f_1": {
+  "statement": "Let S be a q=9 binary H-section mask with H^9!=1, c=kappa(H^9), J=J_2. For d in {1,2,4,5,7,8}, the elements H^d and H^{d-9} belong to B_8 (word lengths d and 9-d <=8), have the same P_9 root r^d, and are G_2-conjugate iff c in (1-r^d)J. Hence if k=#{unit d : c not in (1-r^d)J}, then E_cl^{G_2}(B_8)>=13+k; in particular k>=4 gives E_cl>=17.",
+  "centralizer_of_r_d_in_P9": "C_{P_9}(r^d)=<r> of order 9 for every d!=0 mod 9",
+  "unit_d_checked": [
+   1,
+   2,
+   4,
+   5,
+   7,
+   8
+  ],
+  "note": "The proof uses only the affine wreath model; the module membership tests in the JSON are exact Z/9 Smith-normal-form certificates for the listed masks. Derived-invisible masks with c in (1-r^d)J for all unit d (e.g. g2c, near_g2d) need cycle-type LB or an extra non-conjugate pair; near_g2d is certified by an explicit non-conjugate pair."
+ }
+}

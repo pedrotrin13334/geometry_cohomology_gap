@@ -1,0 +1,278 @@
+{
+ "non_twin_two_orbit_cases": [
+  {
+   "m": 5,
+   "T": [
+    0
+   ],
+   "t0": 1,
+   "t1": 0,
+   "O": 25,
+   "phi2_R_order": 25,
+   "B8": 613,
+   "ratio_8_7": 1.7768115942028986,
+   "beta": 0.8022956169920265,
+   "E_cl": 83,
+   "class_counts_by_root_P_class": [
+    16,
+    17,
+    37,
+    13
+   ],
+   "levels": [
+    1,
+    4,
+    10,
+    22,
+    46,
+    94,
+    184,
+    345,
+    613
+   ],
+   "name": "m5_non_twin_singletonO1",
+   "pair_cycle_LB_known_from_g1h_probe": null,
+   "E_cl_ge_17": true
+  },
+  {
+   "m": 5,
+   "T": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "t0": 5,
+   "t1": 0,
+   "O": 5,
+   "phi2_R_order": 1,
+   "B8": 50,
+   "ratio_8_7": 1.0,
+   "beta": 0.48900287567851825,
+   "E_cl": 20,
+   "class_counts_by_root_P_class": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "levels": [
+    1,
+    4,
+    10,
+    20,
+    34,
+    46,
+    50,
+    50,
+    50
+   ],
+   "name": "m5_non_twin_fullO1",
+   "pair_cycle_LB_known_from_g1h_probe": null,
+   "E_cl_ge_17": true
+  },
+  {
+   "m": 5,
+   "T": [
+    0,
+    1,
+    2
+   ],
+   "t0": 3,
+   "t1": 0,
+   "O": 25,
+   "phi2_R_order": 25,
+   "B8": 613,
+   "ratio_8_7": 1.7768115942028986,
+   "beta": 0.8022956169920265,
+   "E_cl": 83,
+   "class_counts_by_root_P_class": [
+    16,
+    17,
+    37,
+    13
+   ],
+   "levels": [
+    1,
+    4,
+    10,
+    22,
+    46,
+    94,
+    184,
+    345,
+    613
+   ],
+   "name": "m5_non_twin_size3O1",
+   "pair_cycle_LB_known_from_g1h_probe": null,
+   "E_cl_ge_17": true
+  },
+  {
+   "m": 5,
+   "T": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "t0": 5,
+   "t1": 2,
+   "O": 25,
+   "phi2_R_order": 25,
+   "B8": 613,
+   "ratio_8_7": 1.7768115942028986,
+   "beta": 0.8022956169920265,
+   "E_cl": 83,
+   "class_counts_by_root_P_class": [
+    16,
+    17,
+    37,
+    13
+   ],
+   "levels": [
+    1,
+    4,
+    10,
+    22,
+    46,
+    94,
+    184,
+    345,
+    613
+   ],
+   "name": "m5_non_twin_5+2",
+   "pair_cycle_LB_known_from_g1h_probe": null,
+   "E_cl_ge_17": true
+  },
+  {
+   "m": 7,
+   "T": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    7,
+    8
+   ],
+   "t0": 5,
+   "t1": 2,
+   "O": 49,
+   "phi2_R_order": 7,
+   "B8": 723,
+   "ratio_8_7": 1.928,
+   "beta": 0.8229261527698456,
+   "E_cl": 90,
+   "class_counts_by_root_P_class": [
+    37,
+    13,
+    15,
+    13,
+    12
+   ],
+   "levels": [
+    1,
+    4,
+    10,
+    22,
+    46,
+    94,
+    190,
+    375,
+    723
+   ],
+   "name": "m7_non_twin_5+2",
+   "pair_cycle_LB_known_from_g1h_probe": null,
+   "E_cl_ge_17": true
+  },
+  {
+   "m": 7,
+   "T": [
+    0,
+    1,
+    2,
+    3,
+    7,
+    8,
+    9
+   ],
+   "t0": 4,
+   "t1": 3,
+   "O": 49,
+   "phi2_R_order": 7,
+   "B8": 723,
+   "ratio_8_7": 1.928,
+   "beta": 0.8229261527698456,
+   "E_cl": 90,
+   "class_counts_by_root_P_class": [
+    37,
+    13,
+    15,
+    13,
+    12
+   ],
+   "levels": [
+    1,
+    4,
+    10,
+    22,
+    46,
+    94,
+    190,
+    375,
+    723
+   ],
+   "name": "m7_non_twin_4+3",
+   "pair_cycle_LB_known_from_g1h_probe": null,
+   "E_cl_ge_17": true
+  },
+  {
+   "m": 7,
+   "T": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "t0": 7,
+   "t1": 0,
+   "O": 7,
+   "phi2_R_order": 1,
+   "B8": 98,
+   "ratio_8_7": 1.0425531914893618,
+   "beta": 0.5731209348338215,
+   "E_cl": 35,
+   "class_counts_by_root_P_class": [
+    7,
+    7,
+    7,
+    7,
+    7
+   ],
+   "levels": [
+    1,
+    4,
+    10,
+    22,
+    40,
+    62,
+    82,
+    94,
+    98
+   ],
+   "name": "m7_non_twin_fullO1",
+   "pair_cycle_LB_known_from_g1h_probe": null,
+   "E_cl_ge_17": true
+  }
+ ],
+ "all_exact_E_cl_ge_17": true,
+ "note": "Non-twin two-orbit decorations do not automatically have pair-LB>=17 (e.g. m5 singleton O1 pair-LB=16), but Phi_2 or exact metabelian conjugacy gives E_cl>=17 in all computed cases. Flat T=full O1 has beta<0.6, ratio=1; exact E_cl still computed. No O4 counterexample found; general proof remains GOAL.",
+ "seconds": 1.7124910354614258
+}

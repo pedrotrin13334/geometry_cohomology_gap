@@ -1,0 +1,46 @@
+{
+ "generated": "2026-12-17T17:38:33Z",
+ "source": "routeC14_pgroup_bound",
+ "theorem": "Let Q be a finite p-group and N=Q' nonabelian. Then H=Q/(N C_Q(N)) is not cyclic, hence o_N=|H| >= p^2. Proof summary: if H cyclic pick t with Q=NC<t>. Mod Phi(N), V=N/Phi(N) is F_p-vector space; N'<=Phi(N), [C,C],[C,t] lie in Z(N), so V=(alpha-1)V+W with alpha=conj(t) and W=image(Z(N)). alpha is p-power order unipotent on V; W is alpha-invariant; on V/W, alpha-1 is surjective and nilpotent, forcing V=W; then N=Z(N)Phi(N), so N/Z(N)=Phi(N/Z(N)), impossible for nontrivial finite p-group; hence N abelian contradiction.",
+ "branch_checks": [
+  {
+   "label": "basilica_L4",
+   "p": 2,
+   "o_N": 16.0,
+   "lower_bound_p_sq": 4,
+   "ok": true
+  },
+  {
+   "label": "grig012_L3",
+   "p": 2,
+   "o_N": 8.0,
+   "lower_bound_p_sq": 4,
+   "ok": true
+  },
+  {
+   "label": "grig012_L4",
+   "p": 2,
+   "o_N": 8.0,
+   "lower_bound_p_sq": 4,
+   "ok": true
+  },
+  {
+   "label": "gs3_L3",
+   "p": 3,
+   "o_N": 9.0,
+   "lower_bound_p_sq": 9,
+   "ok": true
+  }
+ ],
+ "small_group_scan_checks": {
+  "count": 14,
+  "all_ok": true,
+  "min_o_N_by_p": {
+   "2": 8,
+   "3": null
+  }
+ },
+ "c12_3_scope": "C12-3 Q=W rtimes_alpha C_2 has order 2 p^m m, not a p-group, so o_N=2 does not contradict the p-group bound p^2; it cannot be a binary/ternary p-group level quotient with N=Q' nonabelian.",
+ "open": "Whether o_N>=p^3 (p=2 suggests min 8 in order<=128 scan) or whether o_N=p^2 is attainable in some p-group remains GOAL.",
+ "seconds": 0.0
+}

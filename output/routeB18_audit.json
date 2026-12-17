@@ -1,0 +1,18 @@
+{
+ "source": "routeB18_audit",
+ "all_checks_ok": true,
+ "checks": {
+  "W3_orders_returned": true,
+  "W3_centralizer_divides_group_orders": true,
+  "B17_audit_ok": true
+ },
+ "W3_summary": {
+  "digits_G3": 117,
+  "digits_C3": 60,
+  "log_G3": 268.48529013463695,
+  "log_C3": 136.1317765749428,
+  "log_index3": 132.35351355969416,
+  "W2_log_C": 15.06804492890464,
+  "W2_log_index": 18.45681979056824
+ }
+}

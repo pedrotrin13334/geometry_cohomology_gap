@@ -1,0 +1,584 @@
+{
+ "script": "scripts/g3g_o8_class2.py",
+ "source_gap_script": "\nLoadPackage(\"SmallGroups\");;\nBallE := function(G, gens, R)\n  local sym, ball, front, nxt, x, g, y, cls, hit, i, k;\n  sym := [];\n  for g in gens do\n    if not g in sym then Add(sym, g); fi;\n    if not g^-1 in sym then Add(sym, g^-1); fi;\n  od;\n  ball := [One(G)]; front := [One(G)];\n  for i in [1..R] do\n    nxt := [];\n    for x in front do\n      for g in sym do\n        y := x*g;\n        if not y in ball then Add(ball, y); Add(nxt, y); fi;\n      od;\n    od;\n    front := nxt;\n  od;\n  cls := ConjugacyClasses(G); hit := [];\n  for x in ball do\n    for k in [1..Length(cls)] do\n      if x in cls[k] then AddSet(hit, k); break; fi;\n    od;\n  od;\n  return [Length(ball), Length(hit)];\nend;;\nfor pair in [[4,[2,2]],[8,[2,2]],[8,[2,4]],[16,[2,4]],[8,[2,2,2]],\n             [16,[2,2,2]],[32,[2,2,2]],[64,[2,2,2]],[9,[3,3]],[27,[3,3]]] do\n  n := pair[1]; ab := pair[2];\n  for i in [1..NrSmallGroups(n)] do\n    G := SmallGroup(n,i);\n    if NilpotencyClassOfGroup(G) <= 2 and AbelianInvariants(G) = ab then\n      gens := MinimalGeneratingSet(G); res := BallE(G, gens, 8);\n      Print(n, \" \", i, \" \", Length(gens), \" \", res[1], \" \", res[2], \"\\n\");\n    fi;\n  od;\nod;\nQUIT;\n",
+ "candidate_table_columns": [
+  "p",
+  "order",
+  "id",
+  "structure",
+  "d",
+  "abelianization",
+  "B8_canonical",
+  "E_cl_canonical"
+ ],
+ "candidates": [
+  {
+   "p": 2,
+   "order": 4,
+   "id": 2,
+   "structure": "C2 x C2",
+   "d": 2,
+   "abelianization": [
+    2,
+    2
+   ],
+   "B8_canonical": 4,
+   "E_cl_canonical": 4
+  },
+  {
+   "p": 2,
+   "order": 8,
+   "id": 3,
+   "structure": "D8",
+   "d": 2,
+   "abelianization": [
+    2,
+    2
+   ],
+   "B8_canonical": 8,
+   "E_cl_canonical": 5
+  },
+  {
+   "p": 2,
+   "order": 8,
+   "id": 4,
+   "structure": "Q8",
+   "d": 2,
+   "abelianization": [
+    2,
+    2
+   ],
+   "B8_canonical": 8,
+   "E_cl_canonical": 5
+  },
+  {
+   "p": 2,
+   "order": 8,
+   "id": 2,
+   "structure": "C4 x C2",
+   "d": 2,
+   "abelianization": [
+    2,
+    4
+   ],
+   "B8_canonical": 8,
+   "E_cl_canonical": 8
+  },
+  {
+   "p": 2,
+   "order": 16,
+   "id": 3,
+   "structure": "(C4 x C2) : C2",
+   "d": 2,
+   "abelianization": [
+    2,
+    4
+   ],
+   "B8_canonical": 16,
+   "E_cl_canonical": 10
+  },
+  {
+   "p": 2,
+   "order": 16,
+   "id": 4,
+   "structure": "C4 : C4",
+   "d": 2,
+   "abelianization": [
+    2,
+    4
+   ],
+   "B8_canonical": 16,
+   "E_cl_canonical": 10
+  },
+  {
+   "p": 2,
+   "order": 16,
+   "id": 6,
+   "structure": "C8 : C2",
+   "d": 2,
+   "abelianization": [
+    2,
+    4
+   ],
+   "B8_canonical": 16,
+   "E_cl_canonical": 10
+  },
+  {
+   "p": 2,
+   "order": 8,
+   "id": 5,
+   "structure": "C2 x C2 x C2",
+   "d": 3,
+   "abelianization": [
+    2,
+    2,
+    2
+   ],
+   "B8_canonical": 8,
+   "E_cl_canonical": 8
+  },
+  {
+   "p": 2,
+   "order": 16,
+   "id": 11,
+   "structure": "C2 x D8",
+   "d": 3,
+   "abelianization": [
+    2,
+    2,
+    2
+   ],
+   "B8_canonical": 16,
+   "E_cl_canonical": 10
+  },
+  {
+   "p": 2,
+   "order": 16,
+   "id": 12,
+   "structure": "C2 x Q8",
+   "d": 3,
+   "abelianization": [
+    2,
+    2,
+    2
+   ],
+   "B8_canonical": 16,
+   "E_cl_canonical": 10
+  },
+  {
+   "p": 2,
+   "order": 16,
+   "id": 13,
+   "structure": "(C4 x C2) : C2",
+   "d": 3,
+   "abelianization": [
+    2,
+    2,
+    2
+   ],
+   "B8_canonical": 16,
+   "E_cl_canonical": 10
+  },
+  {
+   "p": 2,
+   "order": 32,
+   "id": 27,
+   "structure": "(C2 x C2 x C2 x C2) : C2",
+   "d": 3,
+   "abelianization": [
+    2,
+    2,
+    2
+   ],
+   "B8_canonical": 32,
+   "E_cl_canonical": 14
+  },
+  {
+   "p": 2,
+   "order": 32,
+   "id": 28,
+   "structure": "(C4 x C2 x C2) : C2",
+   "d": 3,
+   "abelianization": [
+    2,
+    2,
+    2
+   ],
+   "B8_canonical": 32,
+   "E_cl_canonical": 14
+  },
+  {
+   "p": 2,
+   "order": 32,
+   "id": 29,
+   "structure": "(C2 x Q8) : C2",
+   "d": 3,
+   "abelianization": [
+    2,
+    2,
+    2
+   ],
+   "B8_canonical": 32,
+   "E_cl_canonical": 14
+  },
+  {
+   "p": 2,
+   "order": 32,
+   "id": 30,
+   "structure": "(C4 x C2 x C2) : C2",
+   "d": 3,
+   "abelianization": [
+    2,
+    2,
+    2
+   ],
+   "B8_canonical": 32,
+   "E_cl_canonical": 14
+  },
+  {
+   "p": 2,
+   "order": 32,
+   "id": 31,
+   "structure": "(C4 x C4) : C2",
+   "d": 3,
+   "abelianization": [
+    2,
+    2,
+    2
+   ],
+   "B8_canonical": 32,
+   "E_cl_canonical": 14
+  },
+  {
+   "p": 2,
+   "order": 32,
+   "id": 32,
+   "structure": "(C2 x C2) . (C2 x C2 x C2)",
+   "d": 3,
+   "abelianization": [
+    2,
+    2,
+    2
+   ],
+   "B8_canonical": 32,
+   "E_cl_canonical": 14
+  },
+  {
+   "p": 2,
+   "order": 32,
+   "id": 33,
+   "structure": "(C4 x C4) : C2",
+   "d": 3,
+   "abelianization": [
+    2,
+    2,
+    2
+   ],
+   "B8_canonical": 32,
+   "E_cl_canonical": 14
+  },
+  {
+   "p": 2,
+   "order": 32,
+   "id": 34,
+   "structure": "(C4 x C4) : C2",
+   "d": 3,
+   "abelianization": [
+    2,
+    2,
+    2
+   ],
+   "B8_canonical": 32,
+   "E_cl_canonical": 14
+  },
+  {
+   "p": 2,
+   "order": 32,
+   "id": 35,
+   "structure": "C4 : Q8",
+   "d": 3,
+   "abelianization": [
+    2,
+    2,
+    2
+   ],
+   "B8_canonical": 32,
+   "E_cl_canonical": 14
+  },
+  {
+   "p": 2,
+   "order": 64,
+   "id": 73,
+   "structure": "(C4 x C2) : D8",
+   "d": 3,
+   "abelianization": [
+    2,
+    2,
+    2
+   ],
+   "B8_canonical": 64,
+   "E_cl_canonical": 22
+  },
+  {
+   "p": 2,
+   "order": 64,
+   "id": 74,
+   "structure": "(C2 x C2 x C2) : Q8",
+   "d": 3,
+   "abelianization": [
+    2,
+    2,
+    2
+   ],
+   "B8_canonical": 64,
+   "E_cl_canonical": 22
+  },
+  {
+   "p": 2,
+   "order": 64,
+   "id": 75,
+   "structure": "(C4 x C2) : D8",
+   "d": 3,
+   "abelianization": [
+    2,
+    2,
+    2
+   ],
+   "B8_canonical": 64,
+   "E_cl_canonical": 22
+  },
+  {
+   "p": 2,
+   "order": 64,
+   "id": 76,
+   "structure": "(C4 x C2) : Q8",
+   "d": 3,
+   "abelianization": [
+    2,
+    2,
+    2
+   ],
+   "B8_canonical": 64,
+   "E_cl_canonical": 22
+  },
+  {
+   "p": 2,
+   "order": 64,
+   "id": 77,
+   "structure": "((C4 x C2) : C4) : C2",
+   "d": 3,
+   "abelianization": [
+    2,
+    2,
+    2
+   ],
+   "B8_canonical": 64,
+   "E_cl_canonical": 22
+  },
+  {
+   "p": 2,
+   "order": 64,
+   "id": 78,
+   "structure": "((C4 x C2) : C4) : C2",
+   "d": 3,
+   "abelianization": [
+    2,
+    2,
+    2
+   ],
+   "B8_canonical": 64,
+   "E_cl_canonical": 22
+  },
+  {
+   "p": 2,
+   "order": 64,
+   "id": 79,
+   "structure": "(C2 x C2 x C2) . (C2 x C2 x C2)",
+   "d": 3,
+   "abelianization": [
+    2,
+    2,
+    2
+   ],
+   "B8_canonical": 64,
+   "E_cl_canonical": 22
+  },
+  {
+   "p": 2,
+   "order": 64,
+   "id": 80,
+   "structure": "(C2 x (C4 : C4)) : C2",
+   "d": 3,
+   "abelianization": [
+    2,
+    2,
+    2
+   ],
+   "B8_canonical": 64,
+   "E_cl_canonical": 22
+  },
+  {
+   "p": 2,
+   "order": 64,
+   "id": 81,
+   "structure": "(C2 x C2 x C2) . (C2 x C2 x C2)",
+   "d": 3,
+   "abelianization": [
+    2,
+    2,
+    2
+   ],
+   "B8_canonical": 64,
+   "E_cl_canonical": 22
+  },
+  {
+   "p": 2,
+   "order": 64,
+   "id": 82,
+   "structure": "(C2 x C2 x C2) . (C2 x C2 x C2)",
+   "d": 3,
+   "abelianization": [
+    2,
+    2,
+    2
+   ],
+   "B8_canonical": 64,
+   "E_cl_canonical": 22
+  },
+  {
+   "p": 3,
+   "order": 9,
+   "id": 2,
+   "structure": "C3 x C3",
+   "d": 2,
+   "abelianization": [
+    3,
+    3
+   ],
+   "B8_canonical": 9,
+   "E_cl_canonical": 9
+  },
+  {
+   "p": 3,
+   "order": 27,
+   "id": 3,
+   "structure": "(C3 x C3) : C3",
+   "d": 2,
+   "abelianization": [
+    3,
+    3
+   ],
+   "B8_canonical": 27,
+   "E_cl_canonical": 11
+  },
+  {
+   "p": 3,
+   "order": 27,
+   "id": 4,
+   "structure": "C9 : C3",
+   "d": 2,
+   "abelianization": [
+    3,
+    3
+   ],
+   "B8_canonical": 27,
+   "E_cl_canonical": 11
+  }
+ ],
+ "summary_by_case": {
+  "p=2,d=2,ab=(2, 2),order=4": {
+   "n_groups": 1,
+   "all_within_canonical_E_le_16": true,
+   "E_values": [
+    4
+   ],
+   "n_above_16": 0,
+   "n_full_ball": 1
+  },
+  "p=2,d=2,ab=(2, 2),order=8": {
+   "n_groups": 2,
+   "all_within_canonical_E_le_16": true,
+   "E_values": [
+    5
+   ],
+   "n_above_16": 0,
+   "n_full_ball": 2
+  },
+  "p=2,d=2,ab=(2, 4),order=16": {
+   "n_groups": 3,
+   "all_within_canonical_E_le_16": true,
+   "E_values": [
+    10
+   ],
+   "n_above_16": 0,
+   "n_full_ball": 3
+  },
+  "p=2,d=2,ab=(2, 4),order=8": {
+   "n_groups": 1,
+   "all_within_canonical_E_le_16": true,
+   "E_values": [
+    8
+   ],
+   "n_above_16": 0,
+   "n_full_ball": 1
+  },
+  "p=2,d=3,ab=(2, 2, 2),order=16": {
+   "n_groups": 3,
+   "all_within_canonical_E_le_16": true,
+   "E_values": [
+    10
+   ],
+   "n_above_16": 0,
+   "n_full_ball": 3
+  },
+  "p=2,d=3,ab=(2, 2, 2),order=32": {
+   "n_groups": 9,
+   "all_within_canonical_E_le_16": true,
+   "E_values": [
+    14
+   ],
+   "n_above_16": 0,
+   "n_full_ball": 9
+  },
+  "p=2,d=3,ab=(2, 2, 2),order=64": {
+   "n_groups": 10,
+   "all_within_canonical_E_le_16": false,
+   "E_values": [
+    22
+   ],
+   "n_above_16": 10,
+   "n_full_ball": 10
+  },
+  "p=2,d=3,ab=(2, 2, 2),order=8": {
+   "n_groups": 1,
+   "all_within_canonical_E_le_16": true,
+   "E_values": [
+    8
+   ],
+   "n_above_16": 0,
+   "n_full_ball": 1
+  },
+  "p=3,d=2,ab=(3, 3),order=27": {
+   "n_groups": 2,
+   "all_within_canonical_E_le_16": true,
+   "E_values": [
+    11
+   ],
+   "n_above_16": 0,
+   "n_full_ball": 2
+  },
+  "p=3,d=2,ab=(3, 3),order=9": {
+   "n_groups": 1,
+   "all_within_canonical_E_le_16": true,
+   "E_values": [
+    9
+   ],
+   "n_above_16": 0,
+   "n_full_ball": 1
+  }
+ },
+ "generic_order64_check": {
+  "presentation": "<x,y,z | x^2=y^2=z^2=1, class 2, [x,y],[x,z],[y,z] central independent order 2>",
+  "order": 64,
+  "associativity_spot_check_60": true,
+  "conjugacy_classes_total": 22,
+  "canonical_triple_B8_E": [
+   64,
+   22
+  ],
+  "nonbasis_triple_xy_xz_yz_B8_E": [
+   32,
+   14
+  ],
+  "nonbasis_note": "(xy,xz,yz) has dependent images in Q/Phi (sum=0), so it generates an order-32 subgroup, not Q; B8=32 is not a minimal generating triple of Q.",
+  "random_minimal_triple_histogram_B8_E": {
+   "64_22": 40
+  },
+  "n_random_minimal_triples": 40
+ },
+ "interpretation": {
+  "order_le_32_or_p3": "all 23 candidates have canonical E_cl(B8)<=14; quotient monotonicity gives E_cl^G(B8)>=E_cl^Q(B8), leaving signed slack 16-E_cl^Q >=2 (not an exclusion).",
+  "order_64_p2_d3": "all 10 candidates have canonical B8=Q and E_cl=k(Q)=22>16; eliminates those Q only if the actual image of the state generating set S gives B8(Q)=Q (true for canonical MinimalGeneratingSet; all minimal tuples not exhaustively checked).",
+  "gamma3_delay_note": "For surviving Q, G3f-5 gives a nonidentity z in gamma3(G) of word length 9..16 unless a short gamma3 element meets B8; the order<=32 cases still need the gamma3-delay/short-class argument (open gate G3g-O8a)."
+ }
+}

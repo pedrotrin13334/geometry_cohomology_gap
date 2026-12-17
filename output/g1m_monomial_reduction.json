@@ -1,0 +1,46 @@
+{
+ "lemma_G1m_B_root_ball_reduction": {
+  "root_ball_sizes": [
+   {
+    "d": 4,
+    "B7_P": 62,
+    "B8_P": 64,
+    "ratio_8_7_P": 1.032258064516129
+   },
+   {
+    "d": 5,
+    "B7_P": 123,
+    "B8_P": 146,
+    "ratio_8_7_P": 1.1869918699186992
+   }
+  ],
+  "all_root_ratios_lt_1_5": true,
+  "statement": "If pi_3 is injective on B8 (equivalently no nonidentity kernel word of length <=16), then B8/B7 equals the root-ball ratio (<1.5), so F8 window requires noninjective pi_3 on B8, i.e. a kernel word of length <=16."
+ },
+ "adversarial_search": {
+  "4": {
+   "n_tested": 245,
+   "ok17": 232,
+   "capped": 0,
+   "low_count": 13,
+   "low_ratio_max": 1.032258064516129,
+   "low_beta_max": 0.6065037829899521,
+   "any_low_passes_numerical": false
+  },
+  "5": {
+   "n_tested": 245,
+   "ok17": 239,
+   "capped": 0,
+   "low_count": 6,
+   "low_ratio_max": 1.1869918699186992,
+   "low_beta_max": 0.622950827713542,
+   "any_low_passes_numerical": false
+  }
+ },
+ "any_numerical_counterexample": false,
+ "conclusion": {
+  "structural_reduction_PROVED": true,
+  "uniform_dichotomy_GOAL": "remaining branch: noninjective pi_3 (kernel length <=16) / delayed-kernel tables; all screened tables there either reach E_cl>=17 or fail ratio/beta."
+ },
+ "seconds": 5.582284688949585
+}

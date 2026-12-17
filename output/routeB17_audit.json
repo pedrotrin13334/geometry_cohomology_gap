@@ -1,0 +1,43 @@
+{
+ "source": "routeB17_audit",
+ "all_checks_ok": true,
+ "checks": {
+  "B16_audit_ok": true,
+  "growth_not_capped": true,
+  "growth_total_6448": true,
+  "growth_selected_counts": true,
+  "R14_universal_census": true,
+  "growth_monotone": true
+ },
+ "growth_summary": {
+  "generator_costs": {
+   "W": 10,
+   "V": 11,
+   "Z": 12,
+   "u0": 13,
+   "u2": 13
+  },
+  "Rmax": 50,
+  "total_distinct_within_Rmax": 6448,
+  "capped": false,
+  "cumulative_counts": {
+   "0": 1,
+   "10": 3,
+   "11": 5,
+   "12": 7,
+   "13": 11,
+   "20": 11,
+   "23": 53,
+   "24": 71,
+   "25": 87,
+   "26": 99,
+   "30": 99,
+   "33": 197,
+   "36": 633,
+   "39": 843,
+   "40": 843,
+   "46": 2908,
+   "50": 6448
+  }
+ }
+}

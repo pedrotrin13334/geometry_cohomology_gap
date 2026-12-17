@@ -1,0 +1,163 @@
+{
+ "source": "routeB35_small_h_sector",
+ "local_h2_lemma_check": {
+  "max_m": 13,
+  "all_ok": true,
+  "rows": [
+   {
+    "m": 5,
+    "order_b": 5,
+    "identity_count": 5,
+    "basic_count": 5,
+    "equal": true
+   },
+   {
+    "m": 6,
+    "order_b": 5,
+    "identity_count": 5,
+    "basic_count": 5,
+    "equal": true
+   },
+   {
+    "m": 7,
+    "order_b": 7,
+    "identity_count": 7,
+    "basic_count": 7,
+    "equal": true
+   },
+   {
+    "m": 8,
+    "order_b": 7,
+    "identity_count": 7,
+    "basic_count": 7,
+    "equal": true
+   },
+   {
+    "m": 9,
+    "order_b": 9,
+    "identity_count": 9,
+    "basic_count": 9,
+    "equal": true
+   },
+   {
+    "m": 10,
+    "order_b": 9,
+    "identity_count": 9,
+    "basic_count": 9,
+    "equal": true
+   },
+   {
+    "m": 11,
+    "order_b": 11,
+    "identity_count": 11,
+    "basic_count": 11,
+    "equal": true
+   },
+   {
+    "m": 12,
+    "order_b": 11,
+    "identity_count": 11,
+    "basic_count": 11,
+    "equal": true
+   },
+   {
+    "m": 13,
+    "order_b": 13,
+    "identity_count": 13,
+    "basic_count": 13,
+    "equal": true
+   }
+  ]
+ },
+ "sector_table": {
+  "R_samples": [
+   1000,
+   1000000,
+   1000000000,
+   1000000000000
+  ],
+  "rows": [
+   {
+    "R": 1000,
+    "T": 2000,
+    "active_levels_h0_h2": 6,
+    "largest_active_j": 7,
+    "h2_worst_bound": 146.86010137333227,
+    "h0_bound": 27.991484865786294,
+    "h3_level2_bound": 32.07658552140555,
+    "h5_level2_bound": 46.64627865227332,
+    "total_small_h_bound": 253.57445041279743,
+    "total_over_R": 0.2535744504127974,
+    "total_over_T": 0.1267872252063987,
+    "logT_sq_over_T": 0.02888685909973644
+   },
+   {
+    "R": 1000000,
+    "T": 2000000,
+    "active_levels_h0_h2": 14,
+    "largest_active_j": 15,
+    "h2_worst_bound": 632.7992950462201,
+    "h0_bound": 104.65332733653563,
+    "h3_level2_bound": 59.70860638998845,
+    "h5_level2_bound": 88.09730970254525,
+    "total_small_h_bound": 885.2585384752894,
+    "total_over_R": 0.0008852585384752894,
+    "total_over_T": 0.0004426292692376447,
+    "logT_sq_over_T": 0.00010525057468681934
+   },
+   {
+    "R": 1000000000,
+    "T": 2000000000,
+    "active_levels_h0_h2": 22,
+    "largest_active_j": 23,
+    "h2_worst_bound": 1450.3107803156954,
+    "h0_bound": 230.8991950619684,
+    "h3_level2_bound": 87.3396248684118,
+    "h5_level2_bound": 129.54384658625705,
+    "total_small_h_bound": 1898.0934468323328,
+    "total_over_R": 1.8980934468323327e-06,
+    "total_over_T": 9.490467234161664e-07,
+    "logT_sq_over_T": 2.293313732682079e-07
+   },
+   {
+    "R": 1000000000000,
+    "T": 2000000000000,
+    "active_levels_h0_h2": 26,
+    "largest_active_j": 27,
+    "h2_worst_bound": 2252.7810084727926,
+    "h0_bound": 402.53461099509593,
+    "h3_level2_bound": 114.96921776391962,
+    "h5_level2_bound": 170.9996189861594,
+    "total_small_h_bound": 2941.2844562179675,
+    "total_over_R": 2.9412844562179677e-09,
+    "total_over_T": 1.4706422281089839e-09,
+    "logT_sq_over_T": 4.0112925484390195e-10
+   }
+  ],
+  "L_values_sample": {
+   "2": 5,
+   "3": 5,
+   "4": 35,
+   "5": 35,
+   "6": 315,
+   "7": 315,
+   "8": 3465,
+   "9": 3465,
+   "10": 45045,
+   "11": 45045,
+   "12": 45045,
+   "13": 45045,
+   "14": 765765,
+   "15": 765765,
+   "16": 14549535,
+   "17": 14549535
+  }
+ },
+ "statements": {
+  "local_h2_lemma": "PROVED: for m>=5 and opposite X-signs, Y^a0 X^e Y^a1 X^{-e} Y^a2 = 1 in A_m iff o_m | a1 and o_m | (a0+a2).",
+  "h2_exponential_length": "PROVED: every reduced h=2 kernel word w at level j>=3 has |w| >= ord(Y_{j-1})+2 = L_{j-1}+2.",
+  "small_h_product_sum": "PROVED: sum_j log|K_j^alpha cap B_{2R}| restricted to h in {0,1,2,3,5} is at most O((log R)^2)=o(R), using the h=2 lower bound, the W2 obstruction for h=3,5 (only level 2), RB122 word-count bounds, and RB120 exponential growth of L.",
+  "remaining_open": "h=4 and arbitrary large-X h>=6 sectors are untouched; RB100 counting obstruction remains for them. B-G4 stays open."
+ },
+ "seconds": 0.12
+}

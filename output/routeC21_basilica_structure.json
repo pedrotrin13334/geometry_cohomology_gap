@@ -1,0 +1,199 @@
+{
+ "generated": "2026-12-17T19:05:59Z",
+ "source": "routeC21_basilica_structure",
+ "levels": {
+  "2": {
+   "G_order": 8,
+   "N_order": 2,
+   "abelianization_order": 4,
+   "coset_order_a": 2,
+   "coset_order_b": 2,
+   "abelianization_coset_order_counts": {
+    "1": 1,
+    "2": 3
+   },
+   "abels_match_product": true
+  },
+  "3": {
+   "G_order": 64,
+   "N_order": 8,
+   "abelianization_order": 8,
+   "coset_order_a": 4,
+   "coset_order_b": 2,
+   "abelianization_coset_order_counts": {
+    "1": 1,
+    "2": 3,
+    "4": 4
+   },
+   "abels_match_product": true
+  },
+  "4": {
+   "G_order": 4096,
+   "N_order": 256,
+   "abelianization_order": 16,
+   "coset_order_a": 4,
+   "coset_order_b": 4,
+   "abelianization_coset_order_counts": {
+    "1": 1,
+    "4": 12,
+    "2": 3
+   },
+   "abels_match_product": true
+  }
+ },
+ "section_conditions": [
+  {
+   "level": 3,
+   "psi_St_quotient_order": 8,
+   "expected_St_quotient_order": 8,
+   "psi_St_equals_bclass_equal": true,
+   "Q_square_order": 16,
+   "index_psi_St_in_Q_square": 2,
+   "expected_index_b_order": 2,
+   "index_matches_b_order": true,
+   "psi_N_quotient_order": 2,
+   "expected_N_quotient_order": 2,
+   "psi_N_equals_diagonal_inverse_in_a": true,
+   "c_n_N_over_Nprev2": 2,
+   "c_n_matches_a_order": true
+  },
+  {
+   "level": 4,
+   "psi_St_quotient_order": 32,
+   "expected_St_quotient_order": 32,
+   "psi_St_equals_bclass_equal": true,
+   "Q_square_order": 64,
+   "index_psi_St_in_Q_square": 2,
+   "expected_index_b_order": 2,
+   "index_matches_b_order": true,
+   "psi_N_quotient_order": 4,
+   "expected_N_quotient_order": 4,
+   "psi_N_equals_diagonal_inverse_in_a": true,
+   "c_n_N_over_Nprev2": 4,
+   "c_n_matches_a_order": true
+  }
+ ],
+ "recurrence": {
+  "formula": "L_n = 2 L_{n-1} + ceil((n-1)/2), L_2=1; log2|G_n|=L_n+n",
+  "rows": [
+   {
+    "n": 2,
+    "pred_log2_N": 1,
+    "pred_log2_G": 3,
+    "known_log2_G": 3,
+    "matches_known": true,
+    "ratio_pred_N_over_2n": 0.25
+   },
+   {
+    "n": 3,
+    "pred_log2_N": 3,
+    "pred_log2_G": 6,
+    "known_log2_G": 6,
+    "matches_known": true,
+    "ratio_pred_N_over_2n": 0.375
+   },
+   {
+    "n": 4,
+    "pred_log2_N": 8,
+    "pred_log2_G": 12,
+    "known_log2_G": 12,
+    "matches_known": true,
+    "ratio_pred_N_over_2n": 0.5
+   },
+   {
+    "n": 5,
+    "pred_log2_N": 18,
+    "pred_log2_G": 23,
+    "known_log2_G": 23,
+    "matches_known": true,
+    "ratio_pred_N_over_2n": 0.5625
+   },
+   {
+    "n": 6,
+    "pred_log2_N": 39,
+    "pred_log2_G": 45,
+    "known_log2_G": 45,
+    "matches_known": true,
+    "ratio_pred_N_over_2n": 0.609375
+   }
+  ],
+  "actual_level3_level4_match": true,
+  "limit_log2_Nn_over_2n": "2/3",
+  "product_lift_A_n_log2": "6 * 2^{n-4} = (3/8) 2^n",
+  "product_lift_index_log2_rate": "2/3 - 3/8 = 7/24",
+  "full_ball_gain_log2_rate": "3/8 - 7/24 = 1/12",
+  "o_N_level4": 16
+ },
+ "A4_word_lengths": {
+  "A4_order": 64,
+  "distance_counts": {
+   "0": 1,
+   "6": 4,
+   "8": 9,
+   "10": 13,
+   "12": 12,
+   "14": 16,
+   "16": 9
+  },
+  "sum_distances": 738,
+  "mean_distance_over_64": 11.53125,
+  "mean_distance_over_2n_ratio": 0.720703125,
+  "exponent_sum_b_counts": {
+   "0": 10,
+   "4": 34,
+   "8": 20
+  },
+  "exponent_sum_a_counts": {
+   "-4": 9,
+   "0": 10,
+   "4": 30,
+   "8": 15
+  },
+  "all_exponents_multiples_of_4": true,
+  "reduced_word_length_counts": {
+   "0": 1,
+   "6": 4,
+   "8": 9,
+   "10": 13,
+   "12": 12,
+   "14": 16,
+   "16": 9
+  },
+  "centralizer_A4": {
+   "CG_A4_order": 128,
+   "CG_A4_abelian": true,
+   "CN_A4_order": 64,
+   "CN_A4_equals_A4": true,
+   "CG_A4_class_counts": {
+    "(0, 0)": 64,
+    "(2, 0)": 64
+   },
+   "max_CN_by_a_class": {
+    "(1, 0)": 8,
+    "(2, 0)": 64,
+    "(3, 0)": 8
+   },
+   "maximal_abelian_M5_bound": {
+    "h1_bound_M4_sq": 4096,
+    "h2_bound": 8192,
+    "h4_bound": 256,
+    "upper": 8192,
+    "centralizer_of_A5_in_N5_order": 8192,
+    "M5_exact": 8192,
+    "note": "For abelian A<=N5 with abelianization image H<=C5, |A|<=|H| |B0||B1| with B_i<=N4 centralizing a class in H; h=1 gives 4096, h=2 uses max class-(2,0) centralizer, h=4 uses class-(1,0). The matched-class pairs inside C_G4(A4)^2 give an abelian subgroup of N5 of order matched."
+   }
+  }
+ },
+ "centers": {
+  "basilica_L4": {
+   "Z_N_order": 4,
+   "CG_N_order": 4,
+   "CG_equals_Z": true,
+   "class_in_a_elements": 1024,
+   "Z1_order": 2,
+   "Z_N5_predicted_order": 4,
+   "Z_N5_logic": "central z in N_5 commutes with N_4^2 hence has sections in C_{G4}(N4)=Z(N4); commuting with the outer a-cosets of N_5 forces both sections into Z1, and all pairs in Z1^2 are central, so |Z(N5)|=|Z1|^2."
+  }
+ },
+ "seconds": 1.12
+}

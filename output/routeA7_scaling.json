@@ -1,0 +1,857 @@
+{
+ "label": "COMPUTATIONAL (exact finite-level quotient BFS)",
+ "light_jobs": {
+  "grigorchuk_n6": {
+   "level": 6,
+   "degree": 64,
+   "maxR": 16,
+   "cap": 10000,
+   "capped": false,
+   "ball_image_at_stop": 7213,
+   "rows": [
+    {
+     "R": 1,
+     "ball_image": 5,
+     "max_types_by_depth": {
+      "1": 1
+     },
+     "max_depth1_types": 1,
+     "fpf_min_len_by_depth": {}
+    },
+    {
+     "R": 4,
+     "ball_image": 40,
+     "max_types_by_depth": {
+      "1": 1
+     },
+     "max_depth1_types": 1,
+     "fpf_min_len_by_depth": {}
+    },
+    {
+     "R": 8,
+     "ball_image": 271,
+     "max_types_by_depth": {
+      "1": 2
+     },
+     "max_depth1_types": 2,
+     "fpf_min_len_by_depth": {
+      "1": 8
+     }
+    },
+    {
+     "R": 10,
+     "ball_image": 643,
+     "max_types_by_depth": {
+      "1": 2
+     },
+     "max_depth1_types": 2,
+     "fpf_min_len_by_depth": {
+      "1": 8
+     }
+    },
+    {
+     "R": 12,
+     "ball_image": 1487,
+     "max_types_by_depth": {
+      "1": 2
+     },
+     "max_depth1_types": 2,
+     "fpf_min_len_by_depth": {
+      "1": 8
+     }
+    },
+    {
+     "R": 14,
+     "ball_image": 3313,
+     "max_types_by_depth": {
+      "1": 2
+     },
+     "max_depth1_types": 2,
+     "fpf_min_len_by_depth": {
+      "1": 8
+     }
+    },
+    {
+     "R": 16,
+     "ball_image": 7213,
+     "max_types_by_depth": {
+      "1": 7,
+      "2": 1
+     },
+     "max_depth1_types": 7,
+     "fpf_min_len_by_depth": {
+      "1": 8,
+      "2": 16
+     }
+    }
+   ],
+   "best_depth1_vertex": {
+    "depth": 1,
+    "vertex": "1",
+    "num_types": 7
+   },
+   "best_depth1_types_detail": [
+    {
+     "min_len": 1,
+     "fpf": false,
+     "cycle_type_summary": {
+      "num_cycles": 19,
+      "max_cycle": 2,
+      "num_fixed": 6
+     }
+    },
+    {
+     "min_len": 8,
+     "fpf": true,
+     "cycle_type_summary": {
+      "num_cycles": 6,
+      "max_cycle": 8,
+      "num_fixed": 0
+     }
+    },
+    {
+     "min_len": 16,
+     "fpf": false,
+     "cycle_type_summary": {
+      "num_cycles": 20,
+      "max_cycle": 4,
+      "num_fixed": 16
+     }
+    },
+    {
+     "min_len": 16,
+     "fpf": false,
+     "cycle_type_summary": {
+      "num_cycles": 20,
+      "max_cycle": 2,
+      "num_fixed": 8
+     }
+    },
+    {
+     "min_len": 16,
+     "fpf": false,
+     "cycle_type_summary": {
+      "num_cycles": 16,
+      "max_cycle": 4,
+      "num_fixed": 4
+     }
+    },
+    {
+     "min_len": 16,
+     "fpf": false,
+     "cycle_type_summary": {
+      "num_cycles": 15,
+      "max_cycle": 8,
+      "num_fixed": 4
+     }
+    },
+    {
+     "min_len": 16,
+     "fpf": true,
+     "cycle_type_summary": {
+      "num_cycles": 12,
+      "max_cycle": 4,
+      "num_fixed": 0
+     }
+    }
+   ],
+   "seconds": 0.03
+  },
+  "basilica_n5": {
+   "level": 5,
+   "degree": 32,
+   "maxR": 10,
+   "cap": 16000,
+   "capped": false,
+   "ball_image_at_stop": 13519,
+   "rows": [
+    {
+     "R": 1,
+     "ball_image": 5,
+     "max_types_by_depth": {
+      "1": 1
+     },
+     "max_depth1_types": 1,
+     "fpf_min_len_by_depth": {
+      "1": 1
+     }
+    },
+    {
+     "R": 4,
+     "ball_image": 119,
+     "max_types_by_depth": {
+      "1": 2
+     },
+     "max_depth1_types": 2,
+     "fpf_min_len_by_depth": {
+      "1": 1
+     }
+    },
+    {
+     "R": 8,
+     "ball_image": 3315,
+     "max_types_by_depth": {
+      "1": 3,
+      "2": 1
+     },
+     "max_depth1_types": 3,
+     "fpf_min_len_by_depth": {
+      "1": 1,
+      "2": 8
+     }
+    },
+    {
+     "R": 10,
+     "ball_image": 13519,
+     "max_types_by_depth": {
+      "1": 4,
+      "2": 1
+     },
+     "max_depth1_types": 4,
+     "fpf_min_len_by_depth": {
+      "1": 1,
+      "2": 8
+     }
+    }
+   ],
+   "best_depth1_vertex": {
+    "depth": 1,
+    "vertex": "1",
+    "num_types": 4
+   },
+   "best_depth1_types_detail": [
+    {
+     "min_len": 1,
+     "fpf": true,
+     "cycle_type_summary": {
+      "num_cycles": 6,
+      "max_cycle": 4,
+      "num_fixed": 0
+     }
+    },
+    {
+     "min_len": 2,
+     "fpf": false,
+     "cycle_type_summary": {
+      "num_cycles": 12,
+      "max_cycle": 2,
+      "num_fixed": 8
+     }
+    },
+    {
+     "min_len": 6,
+     "fpf": true,
+     "cycle_type_summary": {
+      "num_cycles": 2,
+      "max_cycle": 8,
+      "num_fixed": 0
+     }
+    },
+    {
+     "min_len": 10,
+     "fpf": false,
+     "cycle_type_summary": {
+      "num_cycles": 8,
+      "max_cycle": 4,
+      "num_fixed": 4
+     }
+    }
+   ],
+   "seconds": 0.03
+  },
+  "gs3_n4": {
+   "level": 4,
+   "degree": 81,
+   "maxR": 12,
+   "cap": 18000,
+   "capped": false,
+   "ball_image_at_stop": 15997,
+   "rows": [
+    {
+     "R": 1,
+     "ball_image": 5,
+     "max_types_by_depth": {},
+     "max_depth1_types": 0,
+     "fpf_min_len_by_depth": {}
+    },
+    {
+     "R": 4,
+     "ball_image": 61,
+     "max_types_by_depth": {},
+     "max_depth1_types": 0,
+     "fpf_min_len_by_depth": {}
+    },
+    {
+     "R": 8,
+     "ball_image": 1021,
+     "max_types_by_depth": {},
+     "max_depth1_types": 0,
+     "fpf_min_len_by_depth": {}
+    },
+    {
+     "R": 10,
+     "ball_image": 4061,
+     "max_types_by_depth": {},
+     "max_depth1_types": 0,
+     "fpf_min_len_by_depth": {}
+    },
+    {
+     "R": 12,
+     "ball_image": 15997,
+     "max_types_by_depth": {
+      "1": 1
+     },
+     "max_depth1_types": 1,
+     "fpf_min_len_by_depth": {
+      "1": 12
+     }
+    }
+   ],
+   "best_depth1_vertex": {
+    "depth": 1,
+    "vertex": "2",
+    "num_types": 1
+   },
+   "best_depth1_types_detail": [
+    {
+     "min_len": 12,
+     "fpf": true,
+     "cycle_type_summary": {
+      "num_cycles": 9,
+      "max_cycle": 3,
+      "num_fixed": 0
+     }
+    }
+   ],
+   "seconds": 0.06
+  },
+  "bellaterra_n6": {
+   "level": 6,
+   "degree": 64,
+   "maxR": 14,
+   "cap": 9000,
+   "capped": false,
+   "ball_image_at_stop": 8051,
+   "rows": [
+    {
+     "R": 1,
+     "ball_image": 4,
+     "max_types_by_depth": {},
+     "max_depth1_types": 0,
+     "fpf_min_len_by_depth": {}
+    },
+    {
+     "R": 4,
+     "ball_image": 46,
+     "max_types_by_depth": {},
+     "max_depth1_types": 0,
+     "fpf_min_len_by_depth": {}
+    },
+    {
+     "R": 8,
+     "ball_image": 731,
+     "max_types_by_depth": {},
+     "max_depth1_types": 0,
+     "fpf_min_len_by_depth": {}
+    },
+    {
+     "R": 10,
+     "ball_image": 2615,
+     "max_types_by_depth": {
+      "1": 1
+     },
+     "max_depth1_types": 1,
+     "fpf_min_len_by_depth": {
+      "1": 10
+     }
+    },
+    {
+     "R": 12,
+     "ball_image": 6232,
+     "max_types_by_depth": {
+      "1": 1
+     },
+     "max_depth1_types": 1,
+     "fpf_min_len_by_depth": {
+      "1": 10
+     }
+    },
+    {
+     "R": 14,
+     "ball_image": 8051,
+     "max_types_by_depth": {
+      "1": 3
+     },
+     "max_depth1_types": 3,
+     "fpf_min_len_by_depth": {
+      "1": 10
+     }
+    }
+   ],
+   "best_depth1_vertex": {
+    "depth": 1,
+    "vertex": "1",
+    "num_types": 3
+   },
+   "best_depth1_types_detail": [
+    {
+     "min_len": 10,
+     "fpf": true,
+     "cycle_type_summary": {
+      "num_cycles": 4,
+      "max_cycle": 8,
+      "num_fixed": 0
+     }
+    },
+    {
+     "min_len": 14,
+     "fpf": true,
+     "cycle_type_summary": {
+      "num_cycles": 16,
+      "max_cycle": 2,
+      "num_fixed": 0
+     }
+    },
+    {
+     "min_len": 14,
+     "fpf": true,
+     "cycle_type_summary": {
+      "num_cycles": 8,
+      "max_cycle": 4,
+      "num_fixed": 0
+     }
+    }
+   ],
+   "seconds": 0.03
+  }
+ },
+ "recorded_extended_exploration": {
+  "grigorchuk_n5": {
+   "level": 5,
+   "rows": [
+    {
+     "R": 1,
+     "ball_image": 5,
+     "max_depth1_types": 1
+    },
+    {
+     "R": 4,
+     "ball_image": 40,
+     "max_depth1_types": 1
+    },
+    {
+     "R": 8,
+     "ball_image": 271,
+     "max_depth1_types": 2
+    },
+    {
+     "R": 12,
+     "ball_image": 1487,
+     "max_depth1_types": 2
+    },
+    {
+     "R": 16,
+     "ball_image": 7191,
+     "max_depth1_types": 6
+    },
+    {
+     "R": 18,
+     "ball_image": 14973,
+     "max_depth1_types": 6
+    },
+    {
+     "R": 20,
+     "ball_image": 30446,
+     "max_depth1_types": 6
+    },
+    {
+     "R": 22,
+     "ball_image": 59700,
+     "max_depth1_types": 6
+    },
+    {
+     "R": 24,
+     "ball_image": 113785,
+     "max_depth1_types": 8
+    }
+   ],
+   "max_types_by_depth_at_R24": {
+    "1": 8,
+    "2": 1
+   },
+   "fpf_min_depth1": 8
+  },
+  "grigorchuk_n6": {
+   "level": 6,
+   "rows": [
+    {
+     "R": 1,
+     "ball_image": 5,
+     "max_depth1_types": 1
+    },
+    {
+     "R": 4,
+     "ball_image": 40,
+     "max_depth1_types": 1
+    },
+    {
+     "R": 8,
+     "ball_image": 271,
+     "max_depth1_types": 2
+    },
+    {
+     "R": 12,
+     "ball_image": 1487,
+     "max_depth1_types": 2
+    },
+    {
+     "R": 16,
+     "ball_image": 7213,
+     "max_depth1_types": 7
+    },
+    {
+     "R": 18,
+     "ball_image": 15303,
+     "max_depth1_types": 7
+    },
+    {
+     "R": 20,
+     "ball_image": 31949,
+     "max_depth1_types": 7
+    },
+    {
+     "R": 22,
+     "ball_image": 65527,
+     "max_depth1_types": 7
+    },
+    {
+     "R": 24,
+     "ball_image": 132748,
+     "max_depth1_types": 10
+    }
+   ],
+   "max_types_by_depth_at_R24": {
+    "1": 10,
+    "2": 1
+   },
+   "fpf_min_depth1": 8,
+   "localized_elements_depth1_vertex0_at_R24": 218,
+   "depth1_type_min_lengths": [
+    1,
+    8,
+    16,
+    16,
+    16,
+    16,
+    16,
+    24,
+    24,
+    24
+   ]
+  },
+  "grigorchuk_n7": {
+   "level": 7,
+   "rows": [
+    {
+     "R": 16,
+     "ball_image": 7213,
+     "max_depth1_types": 7
+    },
+    {
+     "R": 18,
+     "ball_image": 15303,
+     "max_depth1_types": 7
+    },
+    {
+     "R": 20,
+     "ball_image": 31949,
+     "max_depth1_types": 7
+    },
+    {
+     "R": 22,
+     "ball_image": 65527,
+     "max_depth1_types": 7
+    },
+    {
+     "R": 24,
+     "ball_image": 132748,
+     "max_depth1_types": 10
+    }
+   ],
+   "max_types_by_depth_at_R24": {
+    "1": 10,
+    "2": 1
+   },
+   "fpf_min_depth1": 8
+  },
+  "basilica_n5": {
+   "level": 5,
+   "rows": [
+    {
+     "R": 1,
+     "ball_image": 5,
+     "max_depth1_types": 1
+    },
+    {
+     "R": 2,
+     "ball_image": 16,
+     "max_depth1_types": 2
+    },
+    {
+     "R": 4,
+     "ball_image": 119,
+     "max_depth1_types": 2
+    },
+    {
+     "R": 6,
+     "ball_image": 679,
+     "max_depth1_types": 3
+    },
+    {
+     "R": 8,
+     "ball_image": 3315,
+     "max_depth1_types": 3
+    },
+    {
+     "R": 10,
+     "ball_image": 13519,
+     "max_depth1_types": 4
+    },
+    {
+     "R": 12,
+     "ball_image": 47733,
+     "max_depth1_types": 7
+    },
+    {
+     "R": 13,
+     "ball_image": 85415,
+     "max_depth1_types": 7
+    },
+    {
+     "R": 14,
+     "ball_image": 147771,
+     "max_depth1_types": 8
+    }
+   ],
+   "max_types_by_depth_at_R14": {
+    "1": 8,
+    "2": 2,
+    "3": 1
+   },
+   "fpf_min_len_by_depth": {
+    "1": 1,
+    "2": 8,
+    "3": 12
+   },
+   "depth1_type_min_lengths_vertex1": [
+    1,
+    2,
+    6,
+    10,
+    11,
+    12,
+    12,
+    14
+   ],
+   "localized_elements_depth1_vertex0_at_R14": 416
+  },
+  "basilica_n6": {
+   "level": 6,
+   "rows": [
+    {
+     "R": 8,
+     "ball_image": 6623,
+     "max_depth1_types": 8
+    },
+    {
+     "R": 10,
+     "ball_image": 37439,
+     "max_depth1_types": 10
+    },
+    {
+     "R": 12,
+     "ball_image": 194451,
+     "max_depth1_types": 14
+    }
+   ],
+   "max_types_by_depth_at_R12": {
+    "1": 14,
+    "2": 2,
+    "3": 1
+   },
+   "fpf_min_len_by_depth": {
+    "1": 1,
+    "2": 8,
+    "3": 12
+   },
+   "localized_elements_depth1_vertex0_at_R12": 795
+  },
+  "gs3_n4": {
+   "level": 4,
+   "rows": [
+    {
+     "R": 8,
+     "ball_image": 1021,
+     "max_depth1_types": 0
+    },
+    {
+     "R": 10,
+     "ball_image": 4061,
+     "max_depth1_types": 0
+    },
+    {
+     "R": 12,
+     "ball_image": 15997,
+     "max_depth1_types": 1
+    },
+    {
+     "R": 14,
+     "ball_image": 61117,
+     "max_depth1_types": 1
+    },
+    {
+     "R": 16,
+     "ball_image": 226795,
+     "max_depth1_types": 1
+    }
+   ],
+   "fpf_min_len_by_depth": {
+    "1": 12
+   }
+  },
+  "gs3_n5": {
+   "level": 5,
+   "rows": [
+    {
+     "R": 8,
+     "ball_image": 1021,
+     "max_depth1_types": 0
+    },
+    {
+     "R": 10,
+     "ball_image": 4061,
+     "max_depth1_types": 0
+    },
+    {
+     "R": 12,
+     "ball_image": 16013,
+     "max_depth1_types": 1
+    },
+    {
+     "R": 13,
+     "ball_image": 31485,
+     "max_depth1_types": 1
+    },
+    {
+     "R": 14,
+     "ball_image": 61565,
+     "max_depth1_types": 1
+    }
+   ],
+   "fpf_min_len_by_depth": {
+    "1": 12
+   }
+  },
+  "bellaterra_n5": {
+   "level": 5,
+   "rows": [
+    {
+     "R": 8,
+     "ball_image": 458,
+     "max_depth1_types": 0
+    },
+    {
+     "R": 10,
+     "ball_image": 896,
+     "max_depth1_types": 3
+    },
+    {
+     "R": 12,
+     "ball_image": 1023,
+     "max_depth1_types": 3
+    },
+    {
+     "R": 14,
+     "ball_image": 1024,
+     "max_depth1_types": 3
+    }
+   ],
+   "fpf_min_len_by_depth": {
+    "1": 10
+   },
+   "saturated": true
+  },
+  "bellaterra_n6": {
+   "level": 6,
+   "rows": [
+    {
+     "R": 8,
+     "ball_image": 731,
+     "max_depth1_types": 0
+    },
+    {
+     "R": 10,
+     "ball_image": 2615,
+     "max_depth1_types": 1
+    },
+    {
+     "R": 12,
+     "ball_image": 6232,
+     "max_depth1_types": 1
+    },
+    {
+     "R": 14,
+     "ball_image": 8051,
+     "max_depth1_types": 3
+    },
+    {
+     "R": 16,
+     "ball_image": 8192,
+     "max_depth1_types": 3
+    }
+   ],
+   "fpf_min_len_by_depth": {
+    "1": 10
+   },
+   "saturated": true
+  },
+  "bellaterra_n7": {
+   "level": 7,
+   "rows": [
+    {
+     "R": 8,
+     "ball_image": 766,
+     "max_depth1_types": 0
+    },
+    {
+     "R": 10,
+     "ball_image": 3070,
+     "max_depth1_types": 0
+    },
+    {
+     "R": 12,
+     "ball_image": 11163,
+     "max_depth1_types": 0
+    },
+    {
+     "R": 14,
+     "ball_image": 33747,
+     "max_depth1_types": 1
+    },
+    {
+     "R": 15,
+     "ball_image": 48617,
+     "max_depth1_types": 1
+    }
+   ],
+   "fpf_min_len_by_depth": {
+    "1": 14
+   }
+  }
+ },
+ "notes": [
+  "Localized means the level-n permutation fixes all leaves outside L_n(v) for a vertex v at depth j; the local type is the induced cycle type on L_n(v).",
+  "Rows are ball-image qBFS rows in G_n, not word balls in G.",
+  "Target-level refinement is not stable at fixed R; counts depend on n and must not be extrapolated blindly."
+ ]
+}

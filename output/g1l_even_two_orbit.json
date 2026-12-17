@@ -1,0 +1,178 @@
+{
+ "d_ge_3_orbit_sums_even": {
+  "odd_m_max": 60,
+  "parameter_pairs_checked": 39440,
+  "all_order_d2_and_18_images_ok": true,
+  "bad": []
+ },
+ "d_eq_2_projection": {
+  "all_cases_have_t_i_eq_m_over_2": true,
+  "cases_checked": 145,
+  "bad": [],
+  "exact_examples": [
+   {
+    "m": 4,
+    "name": "half0",
+    "B8": 59,
+    "ratio_8_7": 1.1346153846153846,
+    "beta": 0.509692180488215,
+    "E_cl": 38,
+    "E_cl_ge_17": true,
+    "O": 8
+   },
+   {
+    "m": 4,
+    "name": "halfhalf",
+    "B8": 59,
+    "ratio_8_7": 1.1346153846153846,
+    "beta": 0.509692180488215,
+    "E_cl": 38,
+    "E_cl_ge_17": true,
+    "O": 8
+   },
+   {
+    "m": 4,
+    "name": "half_full2",
+    "B8": 59,
+    "ratio_8_7": 1.1346153846153846,
+    "beta": 0.509692180488215,
+    "E_cl": 38,
+    "E_cl_ge_17": true,
+    "O": 8
+   },
+   {
+    "m": 6,
+    "name": "half0",
+    "B8": 88,
+    "ratio_8_7": 1.1578947368421053,
+    "beta": 0.5596671018097759,
+    "E_cl": 45,
+    "E_cl_ge_17": true,
+    "O": 12
+   },
+   {
+    "m": 6,
+    "name": "halfhalf",
+    "B8": 88,
+    "ratio_8_7": 1.1578947368421053,
+    "beta": 0.5596671018097759,
+    "E_cl": 45,
+    "E_cl_ge_17": true,
+    "O": 12
+   },
+   {
+    "m": 6,
+    "name": "half_full2",
+    "B8": 88,
+    "ratio_8_7": 1.1578947368421053,
+    "beta": 0.5596671018097759,
+    "E_cl": 45,
+    "E_cl_ge_17": true,
+    "O": 12
+   },
+   {
+    "m": 8,
+    "name": "half0",
+    "B8": 116,
+    "ratio_8_7": 1.16,
+    "beta": 0.5941987738882956,
+    "E_cl": 52,
+    "E_cl_ge_17": true,
+    "O": 16
+   },
+   {
+    "m": 8,
+    "name": "halfhalf",
+    "B8": 116,
+    "ratio_8_7": 1.16,
+    "beta": 0.5941987738882956,
+    "E_cl": 52,
+    "E_cl_ge_17": true,
+    "O": 16
+   },
+   {
+    "m": 8,
+    "name": "half_full2",
+    "B8": 116,
+    "ratio_8_7": 1.16,
+    "beta": 0.5941987738882956,
+    "E_cl": 52,
+    "E_cl_ge_17": true,
+    "O": 16
+   }
+  ],
+  "all_examples_E_cl_ge_17": true,
+  "proof_reference": "single-orbit even d=2 closed in G1i Lemma G1i-A/B"
+ },
+ "d_eq_1_even_full_orbit": {
+  "W17_distinct_all_even_m_8_to_201": true,
+  "bad_even_m": [],
+  "m6_W18_distinct_pair_count": 17,
+  "pair_counts_all_words_len_le_8": {
+   "4": 10,
+   "6": 18,
+   "8": 28,
+   "10": 40
+  },
+  "exact_E_cl_rows": [
+   {
+    "m": 4,
+    "B8": 16,
+    "ratio_8_7": 1.0,
+    "beta": 0.34657359027997264,
+    "O": 4,
+    "E_cl": 10,
+    "combinatorial_pair_count": 10,
+    "match": true
+   },
+   {
+    "m": 6,
+    "B8": 36,
+    "ratio_8_7": 1.0,
+    "beta": 0.44793986730701374,
+    "O": 6,
+    "E_cl": 18,
+    "combinatorial_pair_count": 18,
+    "match": true
+   },
+   {
+    "m": 8,
+    "B8": 64,
+    "ratio_8_7": 1.0,
+    "beta": 0.5198603854199589,
+    "O": 8,
+    "E_cl": 28,
+    "combinatorial_pair_count": 28,
+    "match": true
+   },
+   {
+    "m": 10,
+    "B8": 100,
+    "ratio_8_7": 1.0,
+    "beta": 0.5756462732485115,
+    "O": 10,
+    "E_cl": 40,
+    "combinatorial_pair_count": 40,
+    "match": true
+   }
+  ],
+  "all_exact_match_pair_count": true,
+  "m4_stage_fail": {
+   "m": 4,
+   "B8": 16,
+   "ratio_8_7": 1.0,
+   "beta": 0.34657359027997264,
+   "O": 4,
+   "E_cl": 10,
+   "combinatorial_pair_count": 10,
+   "match": true
+  }
+ },
+ "conclusion": {
+  "even_two_orbit_d_ge_3_PROVED": true,
+  "even_two_orbit_d_eq_2_PROVED": true,
+  "even_two_orbit_d_eq_1_PROVED_m_ge_6": true,
+  "even_two_orbit_m4_d1_stage_fail": true
+ },
+ "seconds": 1.4428472518920898
+}

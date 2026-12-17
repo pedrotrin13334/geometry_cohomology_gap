@@ -1,0 +1,390 @@
+{
+ "generated_by": "scripts/routeA29_candidates.py",
+ "automata": {
+  "a3_b6433869c4": "A=(B,A), B=(C,B)sigma, C=(A,A)sigma",
+  "a3_cc0577ec6c": "A=(C,B), B=(B,A)sigma, C=(B,A)"
+ },
+ "symbolic_identities": {
+  "a3_cc0577ec6c": {
+   "sections": {
+    "S=Bc": {
+     "word": "Bc",
+     "root_swap": true,
+     "sections": [
+      "1",
+      "1"
+     ]
+    },
+    "h=CA^-1": {
+     "word": "Ca",
+     "root_swap": false,
+     "sections": [
+      "Bc",
+      "Ab"
+     ]
+    },
+    "p=AB^-1": {
+     "word": "Ab",
+     "root_swap": true,
+     "sections": [
+      "Ba",
+      "Cb"
+     ]
+    },
+    "w=A S C^-1 S": {
+     "word": "ABccBc",
+     "root_swap": false,
+     "sections": [
+      "Ca",
+      "1"
+     ]
+    },
+    "S w S": {
+     "word": "BcABccBcBc",
+     "root_swap": false,
+     "sections": [
+      "1",
+      "Ca"
+     ]
+    }
+   },
+   "S_pure_root_swap_S2_trivial": true,
+   "p_root_swap_dep_is_h": true,
+   "section0_self_replicating": {
+    "A": "C",
+    "C": "B",
+    "B^2": "AB"
+   },
+   "sec0_B2_Cinv_is_A": {
+    "word": "BBc",
+    "root_swap": false,
+    "sections": [
+     "A",
+     "B"
+    ]
+   }
+  },
+  "a3_b6433869c4": {
+   "secs_wb": {
+    "word": "AbAc",
+    "root_swap": false,
+    "sections": [
+     "Bc",
+     "1"
+    ]
+   },
+   "secs_hb": {
+    "word": "Bc",
+    "root_swap": false,
+    "sections": [
+     "Ba",
+     "Ca"
+    ]
+   },
+   "secs_pb": {
+    "word": "Ba",
+    "root_swap": true,
+    "sections": [
+     "Cb",
+     "Ba"
+    ]
+   },
+   "secs_qb": {
+    "word": "Ca",
+    "root_swap": true,
+    "sections": [
+     "Ab",
+     "1"
+    ]
+   },
+   "secs_B_wb_Binv": {
+    "word": "BAbAcb",
+    "root_swap": false,
+    "sections": [
+     "1",
+     "CBcc"
+    ]
+   },
+   "admissible_parity_vectors": [
+    [
+     1,
+     0,
+     1
+    ],
+    [
+     1,
+     1,
+     0
+    ]
+   ],
+   "section0_A": "B",
+   "section0_BC": "BA",
+   "section0_wb": "Bc"
+  }
+ },
+ "all_n_proofs": {
+  "a3_cc0577ec6c": {
+   "status": "PROVED",
+   "statements": [
+    "S=BC^{-1} is the pure root swap; S^2=1.",
+    "h=CA^{-1} has sections (S,p) and p=AB^{-1} is root-swap with s1*s0=h.",
+    "Order recurrence E_n(h)=E_{n-1}(p)=1+E_{n-2}(h) for n>=3, E_1(h)=0,E_2(h)=1, giving ord_n(h)=2^{floor(n/2)} and ord_n(p)=2^{ceil(n/2)} for all n>=1. Hence h,p have infinite order.",
+    "w=A B C^{-2} B C^{-1} has sections (h,1) and S w S has sections (1,h); ord_n(w)=2^{floor((n-1)/2)}. Thus w and S w S generate Z^2 inside G; a3_cc is NOT virtually free.",
+    "Self-replicating: section0(St(1)) contains C (from A), B (from C) and A=(AB)B^{-1} (from B^2 C^{-1}), hence equals G. Therefore G acts level-transitively on every level."
+   ],
+   "infinite_order_elements": {
+    "h=CA^-1": "ord_n=2^{floor(n/2)} all n",
+    "p=AB^-1": "ord_n=2^{ceil(n/2)} all n",
+    "w=AB C^{-2} B C^{-1}": "ord_n=2^{floor((n-1)/2)} all n"
+   },
+   "Z2_subgroup": "<w, S w S>",
+   "not_virtually_free": true,
+   "level_transitive_all_n": true
+  },
+  "a3_b6433869c4": {
+   "status": "PROVED",
+   "statements": [
+    "Generalised full-cycle theorem: any word with mod-2 exponent parity in {(1,1,0),(1,0,1)} is a single 2^n-cycle on every level. In particular p=BA^{-1} and q=CA^{-1} are full cycles, ord_n(p)=ord_n(q)=2^n.",
+    "wb=A B^{-1} A C^{-1} has sections (hb,1) and hb=BC^{-1} has sections (p,q), so ord_n(hb)=2^{n-1} (n>=1, order 1 at n=1) and ord_n(wb)=2^{max(n-2,0)}; both have infinite order.",
+    "Conjugating wb by the root-swap generator B gives an infinite-order element supported on subtree 1; it commutes with wb, and <wb, B wb B^{-1}> is isomorphic to Z^2. Hence a3_b is NOT virtually free.",
+    "Self-replicating: section0(St(1)) contains B (from A), BC^{-1} (from wb) and BA (from BC), hence C and A, so it equals G. Therefore G acts level-transitively on every level."
+   ],
+   "infinite_order_elements": {
+    "p=BA^-1": "ord_n=2^n all n (full cycle)",
+    "q=CA^-1": "ord_n=2^n all n (full cycle)",
+    "hb=BC^-1": "ord_n=2^{n-1} all n (n>=2; order 1 at n=1)",
+    "wb=A B^{-1} A C^{-1}": "ord_n=2^{max(n-2,0)} all n"
+   },
+   "Z2_subgroup": "<wb, B wb B^{-1}>",
+   "not_virtually_free": true,
+   "level_transitive_all_n": true
+  }
+ },
+ "finite_order_checks": {
+  "a3_b6433869c4": {
+   "levels_checked": "1..10",
+   "formula_check_all_true": true,
+   "orders": {
+    "1": {
+     "hb=BC^-1": 1,
+     "pb=BA^-1": 2,
+     "qb=CA^-1": 2,
+     "wb": 1,
+     "B wb B^-1": 1
+    },
+    "2": {
+     "hb=BC^-1": 2,
+     "pb=BA^-1": 4,
+     "qb=CA^-1": 4,
+     "wb": 1,
+     "B wb B^-1": 1
+    },
+    "3": {
+     "hb=BC^-1": 4,
+     "pb=BA^-1": 8,
+     "qb=CA^-1": 8,
+     "wb": 2,
+     "B wb B^-1": 2
+    },
+    "4": {
+     "hb=BC^-1": 8,
+     "pb=BA^-1": 16,
+     "qb=CA^-1": 16,
+     "wb": 4,
+     "B wb B^-1": 4
+    },
+    "5": {
+     "hb=BC^-1": 16,
+     "pb=BA^-1": 32,
+     "qb=CA^-1": 32,
+     "wb": 8,
+     "B wb B^-1": 8
+    },
+    "6": {
+     "hb=BC^-1": 32,
+     "pb=BA^-1": 64,
+     "qb=CA^-1": 64,
+     "wb": 16,
+     "B wb B^-1": 16
+    },
+    "7": {
+     "hb=BC^-1": 64,
+     "pb=BA^-1": 128,
+     "qb=CA^-1": 128,
+     "wb": 32,
+     "B wb B^-1": 32
+    },
+    "8": {
+     "hb=BC^-1": 128,
+     "pb=BA^-1": 256,
+     "qb=CA^-1": 256,
+     "wb": 64,
+     "B wb B^-1": 64
+    },
+    "9": {
+     "hb=BC^-1": 256,
+     "pb=BA^-1": 512,
+     "qb=CA^-1": 512,
+     "wb": 128,
+     "B wb B^-1": 128
+    },
+    "10": {
+     "hb=BC^-1": 512,
+     "pb=BA^-1": 1024,
+     "qb=CA^-1": 1024,
+     "wb": 256,
+     "B wb B^-1": 256
+    }
+   }
+  },
+  "a3_cc0577ec6c": {
+   "levels_checked": "1..10",
+   "formula_check_all_true": true,
+   "orders": {
+    "1": {
+     "h=CA^-1": 1,
+     "p=AB^-1": 2,
+     "w": 1,
+     "S w S": 1
+    },
+    "2": {
+     "h=CA^-1": 2,
+     "p=AB^-1": 2,
+     "w": 1,
+     "S w S": 1
+    },
+    "3": {
+     "h=CA^-1": 2,
+     "p=AB^-1": 4,
+     "w": 2,
+     "S w S": 2
+    },
+    "4": {
+     "h=CA^-1": 4,
+     "p=AB^-1": 4,
+     "w": 2,
+     "S w S": 2
+    },
+    "5": {
+     "h=CA^-1": 4,
+     "p=AB^-1": 8,
+     "w": 4,
+     "S w S": 4
+    },
+    "6": {
+     "h=CA^-1": 8,
+     "p=AB^-1": 8,
+     "w": 4,
+     "S w S": 4
+    },
+    "7": {
+     "h=CA^-1": 8,
+     "p=AB^-1": 16,
+     "w": 8,
+     "S w S": 8
+    },
+    "8": {
+     "h=CA^-1": 16,
+     "p=AB^-1": 16,
+     "w": 8,
+     "S w S": 8
+    },
+    "9": {
+     "h=CA^-1": 16,
+     "p=AB^-1": 32,
+     "w": 16,
+     "S w S": 16
+    },
+    "10": {
+     "h=CA^-1": 32,
+     "p=AB^-1": 32,
+     "w": 16,
+     "S w S": 16
+    }
+   }
+  }
+ },
+ "gap_level_8_9": {
+  "a3_b6433869c4": {
+   "8": {
+    "order_and_derived_logs": [
+     90,
+     87,
+     77,
+     56,
+     16,
+     0,
+     0,
+     0,
+     0
+    ],
+    "derived_length_ell": 5
+   },
+   "9": {
+    "order_and_derived_logs": [
+     176,
+     173,
+     161,
+     136,
+     80,
+     0,
+     0,
+     0,
+     0
+    ],
+    "derived_length_ell": 5
+   }
+  },
+  "a3_cc0577ec6c": {
+   "8": {
+    "order_and_derived_logs": [
+     92,
+     87,
+     76,
+     51,
+     16,
+     0,
+     0,
+     0,
+     0
+    ],
+    "derived_length_ell": 5
+   },
+   "9": {
+    "order_and_derived_logs": [
+     178,
+     173,
+     160,
+     127,
+     68,
+     0,
+     0,
+     0,
+     0
+    ],
+    "derived_length_ell": 5
+   }
+  }
+ },
+ "classification": {
+  "a3_b6433869c4": {
+   "infinite_order": "PROVED (AB/AC A28; p,q,hb,wb here)",
+   "not_virtually_free": "PROVED (Z^2 subgroup)",
+   "level_transitive_all_n": "PROVED",
+   "solvability": "OPEN (finite ell_n=1+floor(n/2) n<=9 COMPUTATIONAL)",
+   "all_n_ell": "OPEN",
+   "all_n_branching": "OPEN beyond first-level Z^2/two-section copies"
+  },
+  "a3_cc0577ec6c": {
+   "infinite_order": "PROVED (h=CA^-1,p=AB^-1,w have exact orders)",
+   "not_virtually_free": "PROVED (Z^2 subgroup)",
+   "level_transitive_all_n": "PROVED",
+   "all_n_full_cycle_element": "PROVED NEGATIVE (A28)",
+   "solvability": "OPEN (finite ell_n=1+floor(n/2) n<=9 COMPUTATIONAL)",
+   "all_n_ell": "OPEN",
+   "all_n_branching": "OPEN beyond first-level Z^2/two-section copies"
+  },
+  "finite_ell_pattern": "1+floor(n/2) exact n<=9 (GAP); labelled COMPUTATIONAL, not proved all n.",
+  "D_prime_NF": "Both are now proved non-virtually-free. If linear ell pattern persisted they satisfy delta(k)=2k; all-n ell remains OPEN."
+ }
+}

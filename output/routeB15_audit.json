@@ -1,0 +1,75 @@
+{
+ "source": "routeB15_audit",
+ "all_checks_ok": true,
+ "checks": {
+  "R14_exhaustive_word_count": true,
+  "R14_found_commuters": true,
+  "R14_no_subgroup_fill": true,
+  "index3_still_open_after_R14": true,
+  "B14_audit_ok": true,
+  "R13_sections_ok": true,
+  "girth_bounds_consistent": true
+ },
+ "R14_summary": {
+  "length": 14,
+  "total_reduced_words": 6377292,
+  "commuter_words_found": 1676,
+  "unique_commuter_perms_found": 119
+ },
+ "R14_subgroup": {
+  "base": 1166400,
+  "final": 1166400,
+  "fills": [],
+  "full_centralizer_order": 3499200
+ },
+ "girth_rows": [
+  {
+   "D": 1,
+   "first_deficit_radius": 2,
+   "girth_lower_ge": 2,
+   "girth_upper_le": 4,
+   "ball_Rdef": 15,
+   "free_Rdef": 17
+  },
+  {
+   "D": 2,
+   "first_deficit_radius": 3,
+   "girth_lower_ge": 3,
+   "girth_upper_le": 6,
+   "ball_Rdef": 51,
+   "free_Rdef": 53
+  },
+  {
+   "D": 3,
+   "first_deficit_radius": 9,
+   "girth_lower_ge": 9,
+   "girth_upper_le": 18,
+   "ball_Rdef": 39347,
+   "free_Rdef": 39365
+  },
+  {
+   "D": 4,
+   "first_deficit_radius": 9,
+   "girth_lower_ge": 9,
+   "girth_upper_le": 18,
+   "ball_Rdef": 39347,
+   "free_Rdef": 39365
+  },
+  {
+   "D": 5,
+   "first_deficit_radius": 9,
+   "girth_lower_ge": 9,
+   "girth_upper_le": 18,
+   "ball_Rdef": 39347,
+   "free_Rdef": 39365
+  },
+  {
+   "D": 6,
+   "first_deficit_radius": 9,
+   "girth_lower_ge": 9,
+   "girth_upper_le": 18,
+   "ball_Rdef": 39347,
+   "free_Rdef": 39365
+  }
+ ]
+}

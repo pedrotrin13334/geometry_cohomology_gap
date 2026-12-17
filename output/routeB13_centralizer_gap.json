@@ -1,0 +1,18 @@
+{
+ "source": "routeB13_centralizer_gap",
+ "D": 2,
+ "gap_returncode": 0,
+ "parsed": {
+  "GORDER": 362797056000000,
+  "CORDER": 3499200,
+  "DERC": 129600,
+  "ABINV": "[ 3, 9 ]",
+  "EXPC": 180,
+  "NILP": false,
+  "SOLV": false,
+  "DGEN": 2
+ },
+ "subgroup_X_W_V_Z_size": 32400,
+ "index_full_centralizer_over_XWVZ": 108,
+ "timeout_seconds": 40
+}

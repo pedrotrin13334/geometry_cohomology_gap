@@ -1,0 +1,260 @@
+{
+ "generated_by": "scripts/routeA15_followup.py",
+ "a3_cafed_P_search": {
+  "P_amalgam": "PROVED P = <A,h|A^2=h^2=(Ah)^4=1> *_<h> <B,h|B^2=h^2=[B,h]=1> = D8 *_C2 V4, virtually free non-solvable, Euler characteristic -1/8.",
+  "candidates_syllable_le_8": 400,
+  "hits_letter_length_ge_13": [
+   {
+    "sequence": [
+     [
+      "Q1",
+      [
+       1,
+       1
+      ]
+     ],
+     [
+      "Q2",
+      "B"
+     ],
+     [
+      "Q1",
+      [
+       1,
+       1
+      ]
+     ],
+     [
+      "Q2",
+      "B"
+     ],
+     [
+      "Q1",
+      [
+       1,
+       1
+      ]
+     ],
+     [
+      "Q2",
+      "B"
+     ],
+     [
+      "Q1",
+      [
+       1,
+       1
+      ]
+     ],
+     [
+      "Q2",
+      "B"
+     ]
+    ],
+    "letters": [
+     0,
+     1,
+     2,
+     0,
+     1,
+     0,
+     1,
+     2,
+     0,
+     1,
+     0,
+     1,
+     2,
+     0,
+     1,
+     0,
+     1,
+     2,
+     0,
+     1
+    ],
+    "length": 20,
+    "exact_check": {
+     "identity": true,
+     "states": 31
+    }
+   },
+   {
+    "sequence": [
+     [
+      "Q2",
+      "B"
+     ],
+     [
+      "Q1",
+      [
+       1,
+       1
+      ]
+     ],
+     [
+      "Q2",
+      "B"
+     ],
+     [
+      "Q1",
+      [
+       1,
+       1
+      ]
+     ],
+     [
+      "Q2",
+      "B"
+     ],
+     [
+      "Q1",
+      [
+       1,
+       1
+      ]
+     ],
+     [
+      "Q2",
+      "B"
+     ],
+     [
+      "Q1",
+      [
+       1,
+       1
+      ]
+     ]
+    ],
+    "letters": [
+     1,
+     0,
+     1,
+     2,
+     0,
+     1,
+     0,
+     1,
+     2,
+     0,
+     1,
+     0,
+     1,
+     2,
+     0,
+     1,
+     0,
+     1,
+     2,
+     0
+    ],
+    "length": 20,
+    "exact_check": {
+     "identity": true,
+     "states": 31
+    }
+   }
+  ],
+  "all_hits_exact_identities": true,
+  "conclusion": "Reduced P-words hits include exact infinite-group relators of length 20: (ABCAB)^4=1 and conjugate (BABCA)^4=1. Since the corresponding word is reduced nonempty in the amalgam P, G is a proper quotient of P as well."
+ },
+ "a3_cafed_level_data": {
+  "orders_1_8": [
+   2,
+   8,
+   64,
+   128,
+   512,
+   1024,
+   2048,
+   4096
+  ],
+  "ell_1_8": [
+   1,
+   2,
+   2,
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "derived_sizes_level7": [
+   2048,
+   256,
+   16,
+   1
+  ],
+  "derived_sizes_level8": [
+   4096,
+   512,
+   32,
+   1
+  ],
+  "status": "G is a proper quotient of P (exact relator (ABCAB)^4=1) and ell=3 through level 8; candidate infinite solvable length-3 quotient, but no proof of solvability/VF/infiniteness for all levels."
+ },
+ "a2t_a15_qfixed": {
+  "rows_k0_7": [
+   {
+    "k": 0,
+    "Q_fixed": 1,
+    "formula_pred": 1,
+    "matches": true
+   },
+   {
+    "k": 1,
+    "Q_fixed": 0,
+    "formula_pred": 0,
+    "matches": true
+   },
+   {
+    "k": 2,
+    "Q_fixed": 0,
+    "formula_pred": 0,
+    "matches": true
+   },
+   {
+    "k": 3,
+    "Q_fixed": 0,
+    "formula_pred": 0,
+    "matches": true
+   },
+   {
+    "k": 4,
+    "Q_fixed": 0,
+    "formula_pred": 0,
+    "matches": true
+   },
+   {
+    "k": 5,
+    "Q_fixed": 0,
+    "formula_pred": 0,
+    "matches": true
+   },
+   {
+    "k": 6,
+    "Q_fixed": 0,
+    "formula_pred": 0,
+    "matches": true
+   },
+   {
+    "k": 7,
+    "Q_fixed": 0,
+    "formula_pred": 0,
+    "matches": true
+   }
+  ],
+  "Q_fixed_even_k_ge_1": true,
+  "formula_all_match": true,
+  "status": "3-state suffix formula exact; Q_fixed=0 observed k=1..7; all-k proof still GOAL."
+ },
+ "CSP_status": {
+  "gs3_r3": "level4 containment St(3)_4<=G4'' true; no structural lift to infinite G; OPEN.",
+  "fg_r3": "timed out light pc checks; OPEN.",
+  "grigorchuk_r4": "not computed; OPEN."
+ },
+ "basilica_status": {
+  "WB_R": "ell_{n+3}>=ell_n+2; verified n=1..5; GOAL.",
+  "excess": "e_n-2e_{n-1}=1,2,2,3 for n=3..6; no proof."
+ }
+}

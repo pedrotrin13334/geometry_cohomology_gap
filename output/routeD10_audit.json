@@ -1,0 +1,96 @@
+{
+ "source": "routeD10_audit",
+ "a2t_a15_profile_closure": {
+  "5": {
+   "words_checked": 31,
+   "distinct_profiles": 21,
+   "conflicts": 6,
+   "example_conflict": {
+    "key": "((0, 2, 1), 1, (0, 0, 1))",
+    "outcomes": [
+     "((2, 1, 0), 1, (0, 1, 1))",
+     "((2, 1, 0), 1, (1, 1, 0))"
+    ]
+   }
+  },
+  "6": {
+   "words_checked": 63,
+   "distinct_profiles": 24,
+   "conflicts": 14,
+   "example_conflict": {
+    "key": "((0, 2, 1), 1, (0, 0, 1))",
+    "outcomes": [
+     "((2, 1, 0), 1, (0, 1, 1))",
+     "((2, 1, 0), 1, (1, 1, 0))"
+    ]
+   }
+  }
+ },
+ "a3_cafed_finite_state_data": {
+  "automaton": {
+   "autoid": 28,
+   "trans": [
+    [
+     3,
+     2
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "outs": [
+    "()",
+    "(1,2)",
+    "()"
+   ]
+  },
+  "levels": {
+   "2": {
+    "degree": 4,
+    "group_order": 8,
+    "orbit_size": 4,
+    "level_transitive": true,
+    "outside_block_kernel_0": 2,
+    "outside_block_kernel_1": 2
+   },
+   "3": {
+    "degree": 8,
+    "group_order": 64,
+    "orbit_size": 8,
+    "level_transitive": true,
+    "outside_block_kernel_0": 4,
+    "outside_block_kernel_1": 4
+   },
+   "4": {
+    "degree": 16,
+    "group_order": 128,
+    "orbit_size": 16,
+    "level_transitive": true,
+    "outside_block_kernel_0": 1,
+    "outside_block_kernel_1": 1
+   },
+   "5": {
+    "degree": 32,
+    "group_order": 512,
+    "orbit_size": 32,
+    "level_transitive": true,
+    "outside_block_kernel_0": 2,
+    "outside_block_kernel_1": 2
+   },
+   "6": {
+    "degree": 64,
+    "group_order": 1024,
+    "orbit_size": 64,
+    "level_transitive": true,
+    "outside_block_kernel_0": 1,
+    "outside_block_kernel_1": 1
+   }
+  },
+  "note": "finite-level kernels are non-monotone (2,4,1,2,1); cannot certify infinite rigid stabilizers"
+ }
+}

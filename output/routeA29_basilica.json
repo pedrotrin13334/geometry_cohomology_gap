@@ -1,0 +1,302 @@
+{
+ "generated_by": "scripts/routeA29_basilica.py",
+ "c12_identities_verified": {
+  "c=[a,b]": {
+   "word": "abAB",
+   "root_swap": false,
+   "sections": [
+    "baB",
+    "A"
+   ]
+  },
+  "d=[a^2,b]": {
+   "word": "aabAAB",
+   "root_swap": false,
+   "sections": [
+    "1",
+    "baBA"
+   ]
+  },
+  "a^-1 d a": {
+   "word": "abAABa",
+   "root_swap": false,
+   "sections": [
+    "baBA",
+    "1"
+   ]
+  },
+  "a^-1 c a": {
+   "word": "bABa",
+   "root_swap": false,
+   "sections": [
+    "A",
+    "a"
+   ]
+  },
+  "a^2": {
+   "word": "aa",
+   "root_swap": false,
+   "sections": [
+    "b",
+    "b"
+   ]
+  },
+  "b": {
+   "word": "b",
+   "root_swap": false,
+   "sections": [
+    "1",
+    "a"
+   ]
+  }
+ },
+ "derived_series_level_quotients": {
+  "1": {
+   "order_and_derived_logs": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "derived_length_ell": 1
+  },
+  "2": {
+   "order_and_derived_logs": [
+    3,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "derived_length_ell": 2
+  },
+  "3": {
+   "order_and_derived_logs": [
+    6,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "derived_length_ell": 2
+  },
+  "4": {
+   "order_and_derived_logs": [
+    12,
+    8,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "derived_length_ell": 3
+  },
+  "5": {
+   "order_and_derived_logs": [
+    23,
+    18,
+    12,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "derived_length_ell": 4
+  },
+  "6": {
+   "order_and_derived_logs": [
+    45,
+    39,
+    32,
+    18,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "derived_length_ell": 4
+  },
+  "7": {
+   "order_and_derived_logs": [
+    88,
+    81,
+    72,
+    54,
+    32,
+    0,
+    0,
+    0,
+    0
+   ],
+   "derived_length_ell": 5
+  },
+  "8": {
+   "order_and_derived_logs": [
+    174,
+    166,
+    156,
+    134,
+    96,
+    16,
+    0,
+    0,
+    0
+   ],
+   "derived_length_ell": 6
+  }
+ },
+ "ell_n_n1_8": {
+  "1": 1,
+  "2": 2,
+  "3": 2,
+  "4": 3,
+  "5": 4,
+  "6": 4,
+  "7": 5,
+  "8": 6
+ },
+ "observed_formula_ceil_2n_over_3": {
+  "1": 1,
+  "2": 2,
+  "3": 2,
+  "4": 3,
+  "5": 4,
+  "6": 4,
+  "7": 5,
+  "8": 6
+ },
+ "formula_matches_n1_8_computational": true,
+ "WB_R_checks_n1_5": {
+  "1->4": {
+   "ell_n": 1,
+   "ell_n3": 3,
+   "holds": true
+  },
+  "2->5": {
+   "ell_n": 2,
+   "ell_n3": 4,
+   "holds": true
+  },
+  "3->6": {
+   "ell_n": 2,
+   "ell_n3": 4,
+   "holds": true
+  },
+  "4->7": {
+   "ell_n": 3,
+   "ell_n3": 5,
+   "holds": true
+  },
+  "5->8": {
+   "ell_n": 4,
+   "ell_n3": 6,
+   "holds": true
+  }
+ },
+ "projection_P_n_derived_lengths": {
+  "4": {
+   "projection_derived_logs": [
+    5,
+    2,
+    0
+   ],
+   "derived_length": 2
+  },
+  "5": {
+   "projection_derived_logs": [
+    10,
+    6,
+    1,
+    0
+   ],
+   "derived_length": 3
+  },
+  "6": {
+   "projection_derived_logs": [
+    21,
+    16,
+    9,
+    0
+   ],
+   "derived_length": 3
+  },
+  "7": {
+   "projection_derived_logs": [
+    42,
+    36,
+    27,
+    16,
+    0
+   ],
+   "derived_length": 4
+  }
+ },
+ "projection_observation": {
+  "4": {
+   "derived_length": 2,
+   "ceil_2n_minus_3_over_3": 2,
+   "matches": true
+  },
+  "5": {
+   "derived_length": 3,
+   "ceil_2n_minus_3_over_3": 3,
+   "matches": true
+  },
+  "6": {
+   "derived_length": 3,
+   "ceil_2n_minus_3_over_3": 3,
+   "matches": true
+  },
+  "7": {
+   "derived_length": 4,
+   "ceil_2n_minus_3_over_3": 4,
+   "matches": true
+  }
+ },
+ "reduction": {
+  "labels": "PROVED implication; lower bound on ell(P_n) is GOAL",
+  "statement": "Let P_n = pi_0(B_n') be the first-branch section projection of the commutator subgroup of B_n. Since G' <= St_G(1), the section map is a homomorphism on B_n'; P_n is a quotient of B_n', so ell(B_n') >= ell(P_n). For finite solvable nonabelian B_n (n>=2), ell_n = ell(B_n') + 1. Therefore proving ell(P_n) >= ceil((2n-3)/3) for all n>=4 would give ell_n >= ceil(2n/3) (in fact equality, matching the finite data n<=8) and hence WB-R ell_{n+3} >= ell_n + 2 for all n. The bound on ell(P_n) is not proved here.",
+  "verified_projection_values_n4_7": {
+   "4": {
+    "derived_length": 2,
+    "ceil_2n_minus_3_over_3": 2,
+    "matches": true
+   },
+   "5": {
+    "derived_length": 3,
+    "ceil_2n_minus_3_over_3": 3,
+    "matches": true
+   },
+   "6": {
+    "derived_length": 3,
+    "ceil_2n_minus_3_over_3": 3,
+    "matches": true
+   },
+   "7": {
+    "derived_length": 4,
+    "ceil_2n_minus_3_over_3": 4,
+    "matches": true
+   }
+  },
+  "WB_R_status": "GOAL (open); finite confirmation n<=8 (ell=1,2,2,3,4,4,5,6,8-point gives WB-R n<=5)."
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "source": "routeB21_lift_D4",
+ "D_from": 3,
+ "D_to": 4,
+ "gap_generator_count": 128,
+ "pass_count": 128,
+ "fail_count": 0,
+ "fail_examples": [],
+ "surjective_D4": true,
+ "seconds": 25.77
+}

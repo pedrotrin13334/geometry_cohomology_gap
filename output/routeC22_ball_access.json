@@ -1,0 +1,149 @@
+{
+ "generated": "2026-12-17T19:19:55Z",
+ "source": "routeC22_ball_access",
+ "G4_order": 4096,
+ "G5_order_visited": 8388608,
+ "G5_diameter_exact": 36,
+ "G5_ball_le_32": 8383406,
+ "G5_ball_le_32_fraction": 0.9993798732757568,
+ "G5_distance_histogram": {
+  "0": 1,
+  "1": 4,
+  "2": 11,
+  "3": 30,
+  "4": 73,
+  "5": 170,
+  "6": 390,
+  "7": 856,
+  "8": 1780,
+  "9": 3522,
+  "10": 6682,
+  "11": 12288,
+  "12": 21926,
+  "13": 37682,
+  "14": 62356,
+  "15": 99508,
+  "16": 153195,
+  "17": 226930,
+  "18": 322259,
+  "19": 437924,
+  "20": 567644,
+  "21": 699004,
+  "22": 815937,
+  "23": 896992,
+  "24": 922173,
+  "25": 877014,
+  "26": 760510,
+  "27": 593978,
+  "28": 411080,
+  "29": 249354,
+  "30": 128823,
+  "31": 54636,
+  "32": 18674,
+  "33": 4324,
+  "34": 772,
+  "35": 88,
+  "36": 18
+ },
+ "A4_order": 64,
+ "A4_distance_counts": {
+  "0": 1,
+  "6": 4,
+  "8": 9,
+  "10": 13,
+  "12": 12,
+  "14": 16,
+  "16": 9
+ },
+ "A4_mean_distance": 11.53125,
+ "A5_reachable": 4096,
+ "A5_distance_histogram": {
+  "0": 1,
+  "8": 5,
+  "10": 4,
+  "12": 14,
+  "14": 20,
+  "16": 89,
+  "18": 101,
+  "20": 284,
+  "22": 354,
+  "24": 607,
+  "26": 931,
+  "28": 966,
+  "30": 533,
+  "32": 187
+ },
+ "A5_le_32": 4096,
+ "A5_ball_fraction": 1.0,
+ "A5_lift_excess_counts": {
+  "0": 725,
+  "2": 1831,
+  "4": 1216,
+  "6": 274,
+  "8": 50
+ },
+ "A5_lift_excess_max": 8,
+ "A5_lift_excess_mean": 2.58056640625,
+ "leaf_large_deviation": {
+  "allowed_nats_per_leaf_for_R_over_12_bits": 0.9242,
+  "table": [
+   {
+    "constant_excess_K": 5,
+    "leaf_average_threshold": 11,
+    "chernoff_nats_per_leaf": 0.0128,
+    "bits_loss_per_R": 0.00116,
+    "allowance_bits_per_R": 0.08333,
+    "beats_A_n_margin": true
+   },
+   {
+    "constant_excess_K": 6,
+    "leaf_average_threshold": 10,
+    "chernoff_nats_per_leaf": 0.0994,
+    "bits_loss_per_R": 0.00897,
+    "allowance_bits_per_R": 0.08333,
+    "beats_A_n_margin": true
+   },
+   {
+    "constant_excess_K": 7,
+    "leaf_average_threshold": 9,
+    "chernoff_nats_per_leaf": 0.2552,
+    "bits_loss_per_R": 0.02301,
+    "allowance_bits_per_R": 0.08333,
+    "beats_A_n_margin": true
+   },
+   {
+    "constant_excess_K": 8,
+    "leaf_average_threshold": 8,
+    "chernoff_nats_per_leaf": 0.4691,
+    "bits_loss_per_R": 0.0423,
+    "allowance_bits_per_R": 0.08333,
+    "beats_A_n_margin": true
+   },
+   {
+    "constant_excess_K": 9,
+    "leaf_average_threshold": 7,
+    "chernoff_nats_per_leaf": 0.734,
+    "bits_loss_per_R": 0.06619,
+    "allowance_bits_per_R": 0.08333,
+    "beats_A_n_margin": true
+   },
+   {
+    "constant_excess_K": 10,
+    "leaf_average_threshold": 6,
+    "chernoff_nats_per_leaf": 1.0457,
+    "bits_loss_per_R": 0.09429,
+    "allowance_bits_per_R": 0.08333,
+    "beats_A_n_margin": false
+   },
+   {
+    "constant_excess_K": 11,
+    "leaf_average_threshold": 5,
+    "chernoff_nats_per_leaf": 1.4024,
+    "bits_loss_per_R": 0.12645,
+    "allowance_bits_per_R": 0.08333,
+    "beats_A_n_margin": false
+   }
+  ]
+ },
+ "seconds": 9.72
+}

@@ -1,0 +1,59 @@
+{
+ "source": "routeB10_shell_recurrence",
+ "recurrence": "Delta_f_D = Delta_f_{D-1} + (M3-Delta_f_Q) + M1 + M2",
+ "rows": [
+  {
+   "D": 2,
+   "R0": 4,
+   "R1": 6,
+   "Delta_f_D": 39,
+   "Delta_f_Q": 0,
+   "E_lift": 0,
+   "M1": 39,
+   "M2": 0,
+   "S_D": 39,
+   "check": true,
+   "f_old": 16,
+   "S_over_f_old": 2.4375
+  },
+  {
+   "D": 3,
+   "R0": 6,
+   "R1": 8,
+   "Delta_f_D": 739,
+   "Delta_f_Q": 100,
+   "E_lift": 284,
+   "M1": 129,
+   "M2": 226,
+   "S_D": 639,
+   "check": true,
+   "f_old": 174,
+   "S_over_f_old": 3.6724137931034484
+  },
+  {
+   "D": 4,
+   "R0": 8,
+   "R1": 10,
+   "Delta_f_D": 5558,
+   "Delta_f_Q": 3644,
+   "E_lift": 706,
+   "M1": 0,
+   "M2": 1208,
+   "S_D": 1914,
+   "check": true,
+   "f_old": 1107,
+   "S_over_f_old": 1.7289972899728998,
+   "absorption_W4": {
+    "r_old": 52502,
+    "U": 37674,
+    "surviving": 14828,
+    "absorbed_fraction": 0.7175726638985181,
+    "survival_fraction": 0.28242733610148185,
+    "refinement_factor_M2": 0.08146749393040194,
+    "average_M2_fiber": 12.274834437086092,
+    "average_M3_fiber": 12.031724137931034
+   }
+  }
+ ],
+ "all_checks_pass": true
+}

@@ -1,0 +1,127 @@
+{
+ "generated": "2026-12-17T18:41:29Z",
+ "source": "routeC20_o4_exclusion",
+ "module_enumeration": {
+  "num_ideals": 7,
+  "surviving_modules": [
+   {
+    "module_dim": 2,
+    "u1_equals_v1": true,
+    "uv1_zero": true,
+    "u_equals_v_on_M": true,
+    "u_squared_zero_on_M": true
+   },
+   {
+    "module_dim": 1,
+    "u1_equals_v1": true,
+    "uv1_zero": true,
+    "u_equals_v_on_M": true,
+    "u_squared_zero_on_M": true
+   }
+  ],
+  "surviving_dimensions": [
+   1,
+   2
+  ]
+ },
+ "dim2_obstruction": {
+  "lifts": [
+   {
+    "n1_coset": "z",
+    "n2_coset": "z",
+    "C18_constraints_v_n1_eq_u_n2_eq_w": true,
+    "n12": [
+     1,
+     1
+    ],
+    "u_n12": [
+     0,
+     1
+    ],
+    "identity_forced_image": [
+     0,
+     0
+    ],
+    "contradiction": true
+   },
+   {
+    "n1_coset": "z",
+    "n2_coset": "z+w",
+    "C18_constraints_v_n1_eq_u_n2_eq_w": true,
+    "n12": [
+     1,
+     0
+    ],
+    "u_n12": [
+     0,
+     1
+    ],
+    "identity_forced_image": [
+     0,
+     0
+    ],
+    "contradiction": true
+   },
+   {
+    "n1_coset": "z+w",
+    "n2_coset": "z",
+    "C18_constraints_v_n1_eq_u_n2_eq_w": true,
+    "n12": [
+     1,
+     0
+    ],
+    "u_n12": [
+     0,
+     1
+    ],
+    "identity_forced_image": [
+     0,
+     0
+    ],
+    "contradiction": true
+   },
+   {
+    "n1_coset": "z+w",
+    "n2_coset": "z+w",
+    "C18_constraints_v_n1_eq_u_n2_eq_w": true,
+    "n12": [
+     1,
+     1
+    ],
+    "u_n12": [
+     0,
+     1
+    ],
+    "identity_forced_image": [
+     0,
+     0
+    ],
+    "contradiction": true
+   }
+  ],
+  "all_C18_compatible": true,
+  "all_contradict": true,
+  "action_of_s_on_M_trivial": true,
+  "w_nonzero": true
+ },
+ "commutator_identity_check": {
+  "identity": "[x^2,y] = [x,y]^x [x,y] and [x,y^2]=[x,y][x,y]^y with [x,y]=x^{-1}y^{-1}xy, [x,y]^g=g^{-1}[x,y]g",
+  "tested_random_S5_pairs": 50,
+  "all_ok_square_first": true,
+  "all_ok_square_second": true,
+  "all_ok": true
+ },
+ "theorem": {
+  "statement": "Let Q be a finite 2-group with N=Q' nonabelian. Then o_N=[Q:N C_Q(N)] != 4; combined with C14-1 (H=Q/(NC_Q(N)) noncyclic) one gets o_N >= 8.",
+  "status": "PROVED",
+  "proof_steps": [
+   "C17-1: unique dim-2 module M=N/(Z(N)Phi(N))=span{z,w}, u=v, u(z)=w, u(w)=0.",
+   "C18-1: t1^2=n1 c1, t2^2=n2 c2 with n1,n2 in z+span{w} mod ZPhi.",
+   "Set s=t1 t2. Since (1+u)^2=1, s acts trivially on M.",
+   "s^2 in N C; write s^2=n12 c12. Mod ZPhi, n12=n1+n2+z+w in {z,z+w}, so u(n12)=w != 0.",
+   "Commutator identity [s^2,t1]=[s,t1]^s [s,t1] maps to 0 in M because [s,t1] in N and s acts trivially on M.",
+   "But [s^2,t1]=[n12 c12,t1] maps to u(n12)=w != 0, contradiction."
+  ]
+ },
+ "seconds": 0.027
+}

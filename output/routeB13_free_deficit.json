@@ -1,0 +1,147 @@
+{
+ "source": "routeB13_free_deficit",
+ "rows": [
+  {
+   "R": 4,
+   "free_ball": 161,
+   "balls": {
+    "1": 51,
+    "2": 149,
+    "3": 161,
+    "4": 161,
+    "5": 161,
+    "6": 161
+   },
+   "deficits": {
+    "1": 110,
+    "2": 12,
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 0
+   },
+   "monotone_nonincreasing": true,
+   "observed_stabilization_depth": 3,
+   "consecutive_decreases": {
+    "1": 98,
+    "2": 12,
+    "3": 0,
+    "4": 0,
+    "5": 0
+   }
+  },
+  {
+   "R": 6,
+   "free_ball": 1457,
+   "balls": {
+    "1": 60,
+    "2": 1229,
+    "3": 1457,
+    "4": 1457,
+    "5": 1457,
+    "6": 1457
+   },
+   "deficits": {
+    "1": 1397,
+    "2": 228,
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 0
+   },
+   "monotone_nonincreasing": true,
+   "observed_stabilization_depth": 3,
+   "consecutive_decreases": {
+    "1": 1169,
+    "2": 228,
+    "3": 0,
+    "4": 0,
+    "5": 0
+   }
+  },
+  {
+   "R": 8,
+   "free_ball": 13121,
+   "balls": {
+    "1": 60,
+    "2": 10061,
+    "3": 13121,
+    "4": 13121,
+    "5": 13121,
+    "6": 13121
+   },
+   "deficits": {
+    "1": 13061,
+    "2": 3060,
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 0
+   },
+   "monotone_nonincreasing": true,
+   "observed_stabilization_depth": 3,
+   "consecutive_decreases": {
+    "1": 10001,
+    "2": 3060,
+    "3": 0,
+    "4": 0,
+    "5": 0
+   }
+  },
+  {
+   "R": 10,
+   "free_ball": 118097,
+   "balls": {
+    "1": 60,
+    "2": 82141,
+    "3": 117961,
+    "4": 117961,
+    "5": 117961,
+    "6": 117961
+   },
+   "deficits": {
+    "1": 118037,
+    "2": 35956,
+    "3": 136,
+    "4": 136,
+    "5": 136,
+    "6": 136
+   },
+   "monotone_nonincreasing": true,
+   "observed_stabilization_depth": 3,
+   "consecutive_decreases": {
+    "1": 82081,
+    "2": 35820,
+    "3": 0,
+    "4": 0,
+    "5": 0
+   }
+  }
+ ],
+ "all_deficits_monotone": true,
+ "class_count_rows": [
+  {
+   "R": 8,
+   "f_by_D": {
+    "2": 155,
+    "3": 913,
+    "4": 1107
+   },
+   "monotone_nondecreasing": true
+  },
+  {
+   "R": 10,
+   "f_by_D": {
+    "2": 312,
+    "3": 4557,
+    "4": 6665
+   },
+   "monotone_nondecreasing": true
+  }
+ ],
+ "free_F2_class_benchmark": {
+  "R8": 1387,
+  "R10": 9519
+ },
+ "note": "delta_D(R) is nonincreasing in D for fixed R because ball projections are surjective; stabilization depth 3 observed for R<=10 using W5/W6 equality flags."
+}

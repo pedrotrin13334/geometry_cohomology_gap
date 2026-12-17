@@ -1,0 +1,208 @@
+{
+ "source": "routeD5_audit",
+ "normal_closure_indices": {
+  "bellaterra": [
+   {
+    "level": 3,
+    "G_order": 32,
+    "normal_closure_order": 8,
+    "index": 4
+   },
+   {
+    "level": 4,
+    "G_order": 128,
+    "normal_closure_order": 32,
+    "index": 4
+   }
+  ],
+  "lamplighter": [
+   {
+    "level": 3,
+    "G_order": 32,
+    "normal_closure_order": 16,
+    "index": 2
+   },
+   {
+    "level": 4,
+    "G_order": 64,
+    "normal_closure_order": 32,
+    "index": 2
+   }
+  ],
+  "z2_automaton98": [
+   {
+    "level": 3,
+    "G_order": 8,
+    "normal_closure_order": 2,
+    "index": 4
+   },
+   {
+    "level": 4,
+    "G_order": 16,
+    "normal_closure_order": 4,
+    "index": 4
+   },
+   {
+    "level": 5,
+    "G_order": 32,
+    "normal_closure_order": 4,
+    "index": 8
+   }
+  ]
+ },
+ "named_branch_type_rates": {
+  "gs3": {
+   "source": "named_gs3_l6",
+   "max_R": 8,
+   "ball": 1021,
+   "types": 19,
+   "h_type": 0.3681
+  },
+  "basilica": {
+   "source": "named_basilica_deep",
+   "max_R": 12,
+   "ball": 200000,
+   "types": 245,
+   "h_type": 0.4584
+  },
+  "hanoi3": {
+   "source": "named_hanoi3_deep",
+   "max_R": 14,
+   "ball": 42188,
+   "types": 73,
+   "h_type": 0.3065
+  },
+  "fg": {
+   "source": "named_fg_deep",
+   "max_R": 14,
+   "ball": 50837,
+   "types": 30,
+   "h_type": 0.2429
+  },
+  "bellaterra": {
+   "source": "named_bellaterra_m8",
+   "max_R": 8,
+   "ball": 766,
+   "types": 13,
+   "h_type": 0.3206
+  }
+ },
+ "section_closure_loop_a2t_0a03": {
+  "x": {
+   "word": "x",
+   "root": [
+    2,
+    0,
+    1
+   ],
+   "sections": [
+    "x",
+    "x",
+    "x"
+   ]
+  },
+  "y": {
+   "word": "y",
+   "root": [
+    0,
+    2,
+    1
+   ],
+   "sections": [
+    "y",
+    "y",
+    "x"
+   ]
+  },
+  "z=y^2": {
+   "word": "yy",
+   "root": [
+    0,
+    1,
+    2
+   ],
+   "sections": [
+    "yy",
+    "xy",
+    "yx"
+   ]
+  },
+  "w=(xy)^2": {
+   "word": "xyxy",
+   "root": [
+    0,
+    1,
+    2
+   ],
+   "sections": [
+    "xxxy",
+    "xyxy",
+    "xyxx"
+   ]
+  },
+  "sections_needed": {
+   "y": [
+    "y",
+    "y",
+    "x"
+   ],
+   "xy": [
+    "xy",
+    "xy",
+    "xx"
+   ],
+   "yx": [
+    "xx",
+    "yx",
+    "yx"
+   ]
+  },
+  "conclusion": {
+   "A9_section_formulas": {
+    "z=y^2": [
+     "z",
+     "xy",
+     "yx"
+    ],
+    "w=(xy)^2": [
+     "y",
+     "w",
+     "x y x^-1"
+    ]
+   },
+   "Q_x_generators": {
+    "0": [
+     "z",
+     "y"
+    ],
+    "1": [
+     "xy",
+     "w=(xy)^2"
+    ],
+    "2": [
+     "yx",
+     "xyx^-1"
+    ]
+   },
+   "Q_x_are_2_groups": true,
+   "Q0_Q1_cyclic_note": "Q0=<y>, Q1=<xy> are cyclic; Q2=<yx,xyx^-1> is a computed 2-group (orders 2,4,8 at levels 2,3,4, D4-6).",
+   "Q0_contains_sections": [
+    "y",
+    "y",
+    "x"
+   ],
+   "Q1_contains_sections": [
+    "xy",
+    "xy",
+    "xx"
+   ],
+   "Q2_contains_sections": [
+    "xx",
+    "yx",
+    "yx"
+   ],
+   "notes": "In Q_0, sections of y include x and y -> G. In Q_1, sections of xy include x^2 and xy; since x^3=1, x^2 generates x, then y=x^{-1}(xy) -> G. In Q_2, sections of yx include x^2 and yx; x^2 gives x, then y=(yx)x^{-1} -> G. Thus Q_x^sat=G for every first-level letter x.",
+   "all_three_Q_section_closures_equal_G": true
+  }
+ }
+}

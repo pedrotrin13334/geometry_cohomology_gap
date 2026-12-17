@@ -1,0 +1,48 @@
+{
+ "source": "routeB16_audit",
+ "all_checks_ok": true,
+ "checks": {
+  "R13_explicit_depth_rules_D4_100": true,
+  "B15_audit_ok": true,
+  "R14_index3_persists": true,
+  "R15_probe_all_inside_subgroup": true
+ },
+ "R13_rules": [
+  {
+   "index": 0,
+   "rule": "A",
+   "all_points_match_D4_100": true,
+   "all_sections_free_D4_100": true,
+   "all_schedules_stable_vs_D6": true
+  },
+  {
+   "index": 1,
+   "rule": "D",
+   "all_points_match_D4_100": true,
+   "all_sections_free_D4_100": true,
+   "all_schedules_stable_vs_D6": true
+  },
+  {
+   "index": 2,
+   "rule": "B",
+   "all_points_match_D4_100": true,
+   "all_sections_free_D4_100": true,
+   "all_schedules_stable_vs_D6": true
+  },
+  {
+   "index": 3,
+   "rule": "C",
+   "all_points_match_D4_100": true,
+   "all_sections_free_D4_100": true,
+   "all_schedules_stable_vs_D6": true
+  }
+ ],
+ "R15_probe": {
+  "r14_extensions_tested": 119,
+  "commuter_words_found": 185,
+  "unique_new_commuter_perms": 185,
+  "base_subgroup_size": 1166400,
+  "final_subgroup_size": 1166400,
+  "fills": []
+ }
+}

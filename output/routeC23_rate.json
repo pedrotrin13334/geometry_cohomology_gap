@@ -1,0 +1,390 @@
+{
+ "source": "routeC23_rate",
+ "tables": {
+  "A4": {
+   "scale": 16,
+   "allowance_nats_per_leaf": 0.924196,
+   "allowance_bits_per_R": 0.083333,
+   "rows": [
+    {
+     "leaf_average_threshold": 0,
+     "chernoff_rate_nats_per_leaf": 4.15888,
+     "best_t": 6.03,
+     "bits_loss_per_R": 0.375,
+     "beats_1_over_12": false
+    },
+    {
+     "leaf_average_threshold": 1,
+     "chernoff_rate_nats_per_leaf": 3.36294,
+     "best_t": 0.651,
+     "bits_loss_per_R": 0.303231,
+     "beats_1_over_12": false
+    },
+    {
+     "leaf_average_threshold": 2,
+     "chernoff_rate_nats_per_leaf": 2.7692,
+     "best_t": 0.547,
+     "bits_loss_per_R": 0.249695,
+     "beats_1_over_12": false
+    },
+    {
+     "leaf_average_threshold": 3,
+     "chernoff_rate_nats_per_leaf": 2.25751,
+     "best_t": 0.48,
+     "bits_loss_per_R": 0.203557,
+     "beats_1_over_12": false
+    },
+    {
+     "leaf_average_threshold": 4,
+     "chernoff_rate_nats_per_leaf": 1.80502,
+     "best_t": 0.427,
+     "bits_loss_per_R": 0.162756,
+     "beats_1_over_12": false
+    },
+    {
+     "leaf_average_threshold": 5,
+     "chernoff_rate_nats_per_leaf": 1.40239,
+     "best_t": 0.379,
+     "bits_loss_per_R": 0.126451,
+     "beats_1_over_12": false
+    },
+    {
+     "leaf_average_threshold": 6,
+     "chernoff_rate_nats_per_leaf": 1.04567,
+     "best_t": 0.334,
+     "bits_loss_per_R": 0.094286,
+     "beats_1_over_12": false
+    },
+    {
+     "leaf_average_threshold": 7,
+     "chernoff_rate_nats_per_leaf": 0.73403,
+     "best_t": 0.289,
+     "bits_loss_per_R": 0.066187,
+     "beats_1_over_12": true
+    },
+    {
+     "leaf_average_threshold": 8,
+     "chernoff_rate_nats_per_leaf": 0.46914,
+     "best_t": 0.24,
+     "bits_loss_per_R": 0.042302,
+     "beats_1_over_12": true
+    },
+    {
+     "leaf_average_threshold": 9,
+     "chernoff_rate_nats_per_leaf": 0.2552,
+     "best_t": 0.186,
+     "bits_loss_per_R": 0.023011,
+     "beats_1_over_12": true
+    },
+    {
+     "leaf_average_threshold": 10,
+     "chernoff_rate_nats_per_leaf": 0.09944,
+     "best_t": 0.123,
+     "bits_loss_per_R": 0.008967,
+     "beats_1_over_12": true
+    },
+    {
+     "leaf_average_threshold": 11,
+     "chernoff_rate_nats_per_leaf": 0.01282,
+     "best_t": 0.047,
+     "bits_loss_per_R": 0.001156,
+     "beats_1_over_12": true
+    },
+    {
+     "leaf_average_threshold": 12,
+     "chernoff_rate_nats_per_leaf": 0.0,
+     "best_t": 0.0,
+     "bits_loss_per_R": 0.0,
+     "beats_1_over_12": true
+    },
+    {
+     "leaf_average_threshold": 13,
+     "chernoff_rate_nats_per_leaf": 0.0,
+     "best_t": 0.0,
+     "bits_loss_per_R": 0.0,
+     "beats_1_over_12": true
+    },
+    {
+     "leaf_average_threshold": 14,
+     "chernoff_rate_nats_per_leaf": 0.0,
+     "best_t": 0.0,
+     "bits_loss_per_R": 0.0,
+     "beats_1_over_12": true
+    },
+    {
+     "leaf_average_threshold": 15,
+     "chernoff_rate_nats_per_leaf": 0.0,
+     "best_t": 0.0,
+     "bits_loss_per_R": 0.0,
+     "beats_1_over_12": true
+    },
+    {
+     "leaf_average_threshold": 16,
+     "chernoff_rate_nats_per_leaf": 0.0,
+     "best_t": 0.0,
+     "bits_loss_per_R": 0.0,
+     "beats_1_over_12": true
+    }
+   ]
+  },
+  "A5": {
+   "scale": 32,
+   "allowance_nats_per_leaf": 1.848392,
+   "allowance_bits_per_R": 0.083333,
+   "rows": [
+    {
+     "leaf_average_threshold": 0,
+     "chernoff_rate_nats_per_leaf": 8.31777,
+     "best_t": 4.455,
+     "bits_loss_per_R": 0.375,
+     "beats_1_over_12": false
+    },
+    {
+     "leaf_average_threshold": 1,
+     "chernoff_rate_nats_per_leaf": 7.64677,
+     "best_t": 0.575,
+     "bits_loss_per_R": 0.344749,
+     "beats_1_over_12": false
+    },
+    {
+     "leaf_average_threshold": 2,
+     "chernoff_rate_nats_per_leaf": 7.10572,
+     "best_t": 0.515,
+     "bits_loss_per_R": 0.320356,
+     "beats_1_over_12": false
+    },
+    {
+     "leaf_average_threshold": 3,
+     "chernoff_rate_nats_per_leaf": 6.60977,
+     "best_t": 0.48,
+     "bits_loss_per_R": 0.297996,
+     "beats_1_over_12": false
+    },
+    {
+     "leaf_average_threshold": 4,
+     "chernoff_rate_nats_per_leaf": 6.14316,
+     "best_t": 0.455,
+     "bits_loss_per_R": 0.27696,
+     "beats_1_over_12": false
+    },
+    {
+     "leaf_average_threshold": 5,
+     "chernoff_rate_nats_per_leaf": 5.69888,
+     "best_t": 0.435,
+     "bits_loss_per_R": 0.25693,
+     "beats_1_over_12": false
+    },
+    {
+     "leaf_average_threshold": 6,
+     "chernoff_rate_nats_per_leaf": 5.27304,
+     "best_t": 0.418,
+     "bits_loss_per_R": 0.237731,
+     "beats_1_over_12": false
+    },
+    {
+     "leaf_average_threshold": 7,
+     "chernoff_rate_nats_per_leaf": 4.86324,
+     "best_t": 0.402,
+     "bits_loss_per_R": 0.219255,
+     "beats_1_over_12": false
+    },
+    {
+     "leaf_average_threshold": 8,
+     "chernoff_rate_nats_per_leaf": 4.46787,
+     "best_t": 0.389,
+     "bits_loss_per_R": 0.20143,
+     "beats_1_over_12": false
+    },
+    {
+     "leaf_average_threshold": 9,
+     "chernoff_rate_nats_per_leaf": 4.0859,
+     "best_t": 0.376,
+     "bits_loss_per_R": 0.18421,
+     "beats_1_over_12": false
+    },
+    {
+     "leaf_average_threshold": 10,
+     "chernoff_rate_nats_per_leaf": 3.71663,
+     "best_t": 0.363,
+     "bits_loss_per_R": 0.167561,
+     "beats_1_over_12": false
+    },
+    {
+     "leaf_average_threshold": 11,
+     "chernoff_rate_nats_per_leaf": 3.35963,
+     "best_t": 0.351,
+     "bits_loss_per_R": 0.151466,
+     "beats_1_over_12": false
+    },
+    {
+     "leaf_average_threshold": 12,
+     "chernoff_rate_nats_per_leaf": 3.0147,
+     "best_t": 0.339,
+     "bits_loss_per_R": 0.135915,
+     "beats_1_over_12": false
+    },
+    {
+     "leaf_average_threshold": 13,
+     "chernoff_rate_nats_per_leaf": 2.68183,
+     "best_t": 0.327,
+     "bits_loss_per_R": 0.120908,
+     "beats_1_over_12": false
+    },
+    {
+     "leaf_average_threshold": 14,
+     "chernoff_rate_nats_per_leaf": 2.36119,
+     "best_t": 0.314,
+     "bits_loss_per_R": 0.106452,
+     "beats_1_over_12": false
+    },
+    {
+     "leaf_average_threshold": 15,
+     "chernoff_rate_nats_per_leaf": 2.05318,
+     "best_t": 0.302,
+     "bits_loss_per_R": 0.092566,
+     "beats_1_over_12": false
+    },
+    {
+     "leaf_average_threshold": 16,
+     "chernoff_rate_nats_per_leaf": 1.75838,
+     "best_t": 0.288,
+     "bits_loss_per_R": 0.079275,
+     "beats_1_over_12": true
+    },
+    {
+     "leaf_average_threshold": 17,
+     "chernoff_rate_nats_per_leaf": 1.47764,
+     "best_t": 0.273,
+     "bits_loss_per_R": 0.066618,
+     "beats_1_over_12": true
+    },
+    {
+     "leaf_average_threshold": 18,
+     "chernoff_rate_nats_per_leaf": 1.21215,
+     "best_t": 0.257,
+     "bits_loss_per_R": 0.054649,
+     "beats_1_over_12": true
+    },
+    {
+     "leaf_average_threshold": 19,
+     "chernoff_rate_nats_per_leaf": 0.9635,
+     "best_t": 0.24,
+     "bits_loss_per_R": 0.043439,
+     "beats_1_over_12": true
+    },
+    {
+     "leaf_average_threshold": 20,
+     "chernoff_rate_nats_per_leaf": 0.73386,
+     "best_t": 0.219,
+     "bits_loss_per_R": 0.033086,
+     "beats_1_over_12": true
+    },
+    {
+     "leaf_average_threshold": 21,
+     "chernoff_rate_nats_per_leaf": 0.52611,
+     "best_t": 0.196,
+     "bits_loss_per_R": 0.023719,
+     "beats_1_over_12": true
+    },
+    {
+     "leaf_average_threshold": 22,
+     "chernoff_rate_nats_per_leaf": 0.34415,
+     "best_t": 0.167,
+     "bits_loss_per_R": 0.015516,
+     "beats_1_over_12": true
+    },
+    {
+     "leaf_average_threshold": 23,
+     "chernoff_rate_nats_per_leaf": 0.19316,
+     "best_t": 0.133,
+     "bits_loss_per_R": 0.008708,
+     "beats_1_over_12": true
+    },
+    {
+     "leaf_average_threshold": 24,
+     "chernoff_rate_nats_per_leaf": 0.0799,
+     "best_t": 0.092,
+     "bits_loss_per_R": 0.003602,
+     "beats_1_over_12": true
+    },
+    {
+     "leaf_average_threshold": 25,
+     "chernoff_rate_nats_per_leaf": 0.01316,
+     "best_t": 0.04,
+     "bits_loss_per_R": 0.000593,
+     "beats_1_over_12": true
+    },
+    {
+     "leaf_average_threshold": 26,
+     "chernoff_rate_nats_per_leaf": 0.0,
+     "best_t": 0.0,
+     "bits_loss_per_R": 0.0,
+     "beats_1_over_12": true
+    },
+    {
+     "leaf_average_threshold": 27,
+     "chernoff_rate_nats_per_leaf": 0.0,
+     "best_t": 0.0,
+     "bits_loss_per_R": 0.0,
+     "beats_1_over_12": true
+    },
+    {
+     "leaf_average_threshold": 28,
+     "chernoff_rate_nats_per_leaf": 0.0,
+     "best_t": 0.0,
+     "bits_loss_per_R": 0.0,
+     "beats_1_over_12": true
+    },
+    {
+     "leaf_average_threshold": 29,
+     "chernoff_rate_nats_per_leaf": 0.0,
+     "best_t": 0.0,
+     "bits_loss_per_R": 0.0,
+     "beats_1_over_12": true
+    },
+    {
+     "leaf_average_threshold": 30,
+     "chernoff_rate_nats_per_leaf": 0.0,
+     "best_t": 0.0,
+     "bits_loss_per_R": 0.0,
+     "beats_1_over_12": true
+    },
+    {
+     "leaf_average_threshold": 31,
+     "chernoff_rate_nats_per_leaf": 0.0,
+     "best_t": 0.0,
+     "bits_loss_per_R": 0.0,
+     "beats_1_over_12": true
+    },
+    {
+     "leaf_average_threshold": 32,
+     "chernoff_rate_nats_per_leaf": 0.0,
+     "best_t": 0.0,
+     "bits_loss_per_R": 0.0,
+     "beats_1_over_12": true
+    }
+   ]
+  }
+ },
+ "safe_S_thresholds": {
+  "A4": {
+   "minimum_safe_leaf_threshold_on_integer_grid": 7,
+   "max_weighted_S": 0.5625,
+   "note": "S = sum_{k>b} E_k / 2^k for uniform excess bound, or sum e_k/2^k for average excess in Markov criterion"
+  },
+  "A5": {
+   "minimum_safe_leaf_threshold_on_integer_grid": 16,
+   "max_weighted_S": 0.5,
+   "note": "S = sum_{k>b} E_k / 2^k for uniform excess bound, or sum e_k/2^k for average excess in Markov criterion"
+  }
+ },
+ "markov_average_criterion": {
+  "A4_mean_distance": 11.53125,
+  "A4_mean_ratio_to_R": 0.720703125,
+  "A4_markov_allowed_S_avg": 0.279296875,
+  "A5_mean_distance": 25.64306640625,
+  "A5_mean_ratio_to_R": 0.8013458251953125,
+  "A5_markov_allowed_S_avg": 0.1986541748046875,
+  "explanation": "If a lifting map has average excess e_k over uniform A_{k-1}^2 and Z = sum e_k/2^k is below the allowed value, the constructed uniform-A_n length has mean<R; Markov gives a constant fraction in B_R."
+ }
+}

@@ -737,3 +737,740 @@ hypotheses).
   RA21; D'-NF contradiction valid; scope excludes branch groups/VF.
 - **COMPUTATIONAL:** census order≤200 exhaustive, selected larger orders
   non-exhaustive; no asymptotic overclaim.
+
+## Audit addendum 2026-12-17: Route C4
+- **C4-1 (PROVED):** c_N=d_N/F_N, F_N<=o_N exact; abelian average orbit
+  identity valid.
+- **C4-2 (PROVED, finite-group scope):** Q_d semidirect construction
+  valid; basis c_k; word length telescoping ≤4(d-1); subset count
+  ≥2^{d-2}; c_N≤2 so F_N≥2^{d-3}; not a fixed finite-state family,
+  not a counterexample to T. Valid.
+- **C4-3 (PROVED):** support-localisation orbit bound and (2k+1)^r
+  ball bound valid.
+- **C4-4/4-5 (PROVED UNDER NF-n, COMPT):** unipotent operator order
+  bound and shared-path subset words length 4t+2k_t valid; ln2/4 rate
+  conditional on NF-n all-n; exact pattern only n=5..14 computational.
+- **C4-6 (PROVED model):** partition bound for naive disjoint addressing
+  only; no universal obstruction claimed.
+- **COMPUTATIONAL:** atlas chief/derived2/small-level data diagnostic
+  only; no asymptotic forced nonabelian chief term claimed.
+
+## Audit addendum 2026-12-17: G1g
+- **G1g-A (PROVED):** ord(R2)=m*d=g d^2 derived from root order m and
+  R2^m translation t of order d; sections in <R2>; Phi2 homomorphism;
+  image order d^2; 17 powers distinct iff d^2>16. Valid; no prime m
+  needed. Cor A1/A2 valid for odd d, residual d=3.
+- **G1g-B:** d>=17 rotation classes via preserved h PROVED. d=12..16
+  finite symbolic necklace verification (treat as finite symbolic
+  certificate); d=6..11 exact computational certificates; d4,5
+  exhaustive standard pair-support certificates LB19 only for standard
+  template. Scope caveats correct.
+- **G3e-O3:** abelian root bound via L7/Cor69.2 valid; standard
+  affine/cyclic/monomial/dihedral closures correct; decorated/general
+  sets open.
+- No claim closing dihedral d=3 infinite family; samples computational.
+
+## Audit addendum 2026-12-17: G3g
+- **G3g-1/2 (PROVED):** monotone depth, J_m recurrence, section descent
+  chain, girth monotone/unbounded, depth bounds, tight inflation bound
+  valid. O6 phrasing correction sound: old lifts persist (11-adic
+  odometer); new words bounded depth only. No overclaim.
+- **G3g-6 (PROVED UNDER HYPOTHESES):** section-state dichotomy proof
+  valid under tightness+non-finite; no numeric g3 threshold claimed.
+- **G3g-7 (PROVED):** symbolic length≤2 root-identity word count valid;
+  injective+antipodal-free B2∩K=1 valid; M≤7 one root-identity state
+  valid; scope caveats correct.
+- **G3g-4/5/3/9/10 (COMPT/observation):** canonical-minimal-generating
+  census caveat respected; order64 elimination conditional on ball
+  coverage; generic triple and dependent triple warning explicit;
+  inert extension no splitting only degenerate; finite data not
+  asymptotic.
+- No G3 gate closed; open obligations listed accurately.
+
+## Audit addendum 2026-12-17: G2f
+- **q9 binary PFEC (exact finite):** all 117 short relators zero
+  H-column; valid all 2^18 masks conclusion. G2f-1 centralizer/
+  conjugacy condition checked algebraically; 13+k count across distinct
+  rotation P-classes valid; samples computational.
+- **q9 full sections:** rotation layer exact; V-rank 36 sampled 10
+  cases, not proof; discrete state names/long relators omitted, stated.
+- **q11 72 roots PFEC:** tested standard relator family zero on E;
+  conclusion κ(J2)=0 conditional on standard presentation/single extra
+  triple, stated; delayed 2-kernel not excluded (GOAL). 38 roots
+  module tests sampling only; selection bias explained.
+- **q5 edge boundary exact/compt:** finite examples excluded by
+  saturation/ratio/finiteness; no unsat edge claim.
+
+## Audit addendum 2026-12-17: Route A8
+- **RA29 (PROVED):** kernel embeds in S_d^{d^{n-1}}, ell(K_n)≤M_d for
+  d≤4; extension inequality; valid.
+- **RA30 (PROVED):** |G_n|≥2^{ell_n}; p-group RA21 gives b_n≥2^k;
+  Bellaterra bound conditional on linear bits; valid.
+- **RA31 (PROVED UNDER HYPOTHESES):** section inclusions/index bound
+  valid; no rate claimed; Basilica weak branch caveat correct.
+- **RA32 (PROVED UNDER HYPOTHESES):** induction G^{(t)}≥St(...) and
+  strict stabilization gives δ(t)≤m0+(t-1)c+1 valid; finite-quotient
+  diagnostics not proofs.
+- **COMPUTATIONAL:** named/tiny exact tables finite scope; mixed-prime
+  caveat correct; no asymptotic formulas claimed from n≤8 patterns.
+
+## Audit addendum 2026-12-17: Route A7
+(IDs prefixed A7- to avoid RA29-32 collision with A6/A8.)
+- **A7-RA29 (PROVED):** chain sections u_i distinct by periodic unique-
+  child argument forcing trivial finite-level action/faithfulness;
+  j+1≤|B_L|; Markov marker count k=o(R). Common target level caveat
+  and no explicit rate claimed; valid.
+- **A7-RA30 (PROVED):** A=1 coordinate embeddings inject L_m into finite
+  Y for large m; valid for exact RA28 embeddings and symmetric word
+  metric; no finite-state needed.
+- **A7-RA31 (PROVED):** p-group cycle p-power partition count bounds
+  valid for prime d; scope caveats composite excluded; cap is upper only.
+- **A7-RA32/COMPT:** conjectures/counterexamples accurate; finite BFS
+  data computational only.
+
+## Audit addendum 2026-12-17: Route B6
+- **RB34 (PROVED free/free-product):** cyclic-reduction upper/lower
+  counts and primitive-root divisor tail; uniform ratio lower bound
+  using Δc_R/c_R; FC transfer valid conditional; Bellaterra unconditional
+  as C2*C2*C2 infinite group. Valid.
+- **RB35 (PROVED/COMPT):** radius1 FC failure; W3 GAP exact conjugacy;
+  W4/mass invariant diagnostics carry completeness caveat; composite
+  point fibers exact permutations; no asymptotic bound claimed.
+- **RB36 (PROVED):** inequality M≤max b_D≤N_glob Fmax valid; tightness
+  refers to injective projection N=1; free max fiber exponential through
+  conjugates uXu^-1 with centralizer O(R) gives distinct ≥cλ^{R/2}/R;
+  typical O(R^3) does not bound max. Valid.
+
+## Audit addendum 2026-12-17: Route C5
+- **C5-1/2 (PROVED):** wreath exponent induction valid; abelian quotient
+  order ≤E_n^r valid; critical polynomial F_N and C5-2 SD reduction
+  valid conditional; caveats supercritical and level-ball growth stated.
+- **C5-3 (PROVED):** partition identity |L|=avgM d_N=F avgM c_N valid;
+  inner/outer defects distinct; small tables computational.
+- **C5-4 (PROVED UNDER HYPOTHESES):** telescoping word length lt+2k_t
+  valid; independence/commutativity assumed; branch checks small only.
+- **C5-5 (COMPT/conditional):** shortest-word pattern n=4..8 not all-n;
+  access upper bound conditional model; no closure claimed.
+- **C5-6 (PROVED finite groups):** coset transitivity via 1-α^j
+  invertible; ball coset count ≤2R+1; classes ≤2R+2; finite-varying
+  family caveat explicit.
+
+## Audit addendum 2026-12-17: Route D3
+- **D3-1/2/3 (PROVED):** general nonabelian wreath proof valid; diagonal
+  subdirect coordinate-kernel normal form valid; tame D-A' cases
+  finite/Gromov/bounded-dl/Burnside valid; Bellaterra fake finite-level
+  rigid caveat computational.
+- **D3-5 (PROVED UNDER HYPOTHESES):** depth1 localization linear word
+  construction valid; scope depth1 only; type-poor inherit valid.
+- **D3-6 (PROVED):** t_l=e^{o(l)} colored partition generating function
+  bound exp(o(R)) valid; finite-window illustrative only.
+- **D3-7/8/9:** root-action lemma valid; section closure finite-state
+  but uncontrolled; computational examples finite scope.
+
+## Audit addendum 2026-12-17: Route C6
+- **C6-1 (PROVED):** prime divisors of W_n(a)≤a; orbit-stabilizer gives
+  2^r-1 a-smooth; Zsigmondy bound r≤a-1 or r=6,a≥7; abelian quotient
+  order≤L_a^{n r0} gives r=O(n); valid scope caveats for transitive only.
+- **C6-2 (PROVED):** sum and Cauchy inequalities valid; M_Q≥avg valid;
+  no claim exponential collision term from uneven data.
+- **COMPUTATIONAL branch/collision tables:** small levels/orders,
+  saturation/diameter caveats explicit; M_N growth not asymptotic proof.
+
+## Audit addendum 2026-12-17: G1h
+- **G1h-A (PROVED):** chi via D_m^ab=C2 valid; 18 words length≤5;
+  pure/coset distinctness valid (|j-j'|≤8<d²≥9; chi separates).
+  No primality/shape; m=3 included. Valid.
+- **G1h-B (PROVED):** d≥5 order d²>16; d=4 16 residues + S chi_s;
+  d=3 CRT with chi_r mod2 and Phi2 mod9 distinct mod18 for -8..8. Valid.
+- **G1h-C (PROVED):** presentation relation lattice derivation and
+  N formula; Y independent in D_m^ab; G3^ab=C_N×C_2; ball count
+  min(17,N)+min(15,N) valid; N≥9 total≥18; N=8 open. Computations
+  exact finite.
+- **Monomial/G3e-O3:** computational screens only; scope caveats
+  explicit; no uniform theorem claimed.
+
+## Audit addendum 2026-12-17: G2g
+- **G2g-1 (PROVED):** pair-sum invariance and ell0 annihilator valid;
+  count213522; k=6 via G2f-1 valid.
+- **Size-9/PFEC:** exhaustive finite 48620 masks; 21-word subset valid
+  length≤6 words; 800 pair certificate all9 roots exact module check.
+  Universal q9 conclusion under H9≠1; H9=1 scope finite/LB26 stated.
+- **q11 probes/visibility:** visibility conditional on power-of-rotation
+  root and abelian detection; 5-pair sample not proof; Lemma27 fiber
+  conjugacy scope tight E=16 stated.
+- **q5 finite tower:** embedding order≤80*2^10 valid; acyclic only;
+  cyclic residual open.
+
+## Audit addendum 2026-12-17: Route B7
+- **RB37 (PROVED):** M1/M2/M3 disjoint exhaustive partition valid;
+  injective =>M1=0 valid; data computational.
+- **RB38 (PROVED):** average/upper sandwich valid; pointwise rate
+  inequality valid; asymptotic matching needs liminf-top/limsup-bottom
+  care noted.
+- **RB39 (PROVED):** centralizer fiber bound valid; free and free-product
+  centralizer bounds valid; odometer trivial bound valid.
+- **RB40 (PROVED):** lower M bound via f_D≤Mf_j and |B|≤Fmax f_D valid;
+  moving data computational; no finite-state forced behavior claimed.
+
+## Audit addendum 2026-12-17: Route A9
+- **RA33 (PROVED UNDER HYPOTHESES):** K^{d^m}≤ψ^m(St(m)) branching
+  induction valid; sections of St(m+r) in St(r)≤K'; injectivity ψ^m
+  valid; gives RA32 H1/H2 and linear delta. CSP still assumed.
+- **Named status:** Basilica H1 impossible argument valid; others
+  conditional on CSP not proved; scope stated.
+- **a2t_0a03 (PROVED):** terminating section BFS identity certificates;
+  N=St1 abelian quotient S3; order recurrence gives infinite; valid
+  infinite-group proof not finite quotients.
+- **a2t_a15 (COMPT):** finite levels1..8; pattern not proof; non-level-
+  transitive established. **RA36:** subsequence/all-k logic valid.
+
+## Audit addendum 2026-12-17: G2h
+- All q11 structure/shared B_HM, q5 cyclic perturbations, q9 discrete
+  V-rank data are COMPUTATIONAL samples only (12 roots, 4 patterns,
+  9 masks); scope caveats explicit. Conditional visibility/class
+  statements restate G2g. No overclaim.
+
+## Audit addendum 2026-12-17: G1i
+- **G1i-A (PROVED):** alternating-sum column identity and relation
+  divisibility 8|N checked; finite nonzero N; valid.
+- **G1i-B (PROVED):** N=8 commutator class root r^-2 nontrivial image0;
+  N≥16 abelian count; Y independence from G1h-C; closes even m≥4. Valid.
+- **Monomial d4,5 (COMPT):** exact finite obstructions root-only
+  E_cl13/14/16; H0_THfull exact26 vs pairLB16; screens not proof;
+  uniform statement GOAL.
+- **G3e-O3:** root-only dihedral finite E_cl≤10/11 valid scope
+  obstruction; no closure overclaimed.
+
+## Audit addendum 2026-12-17: Route D4
+- **D4-1/2/3 (PROVED / conditional):** section length additivity and
+  cycle-product budget valid; D4-3 assignment-multiplicity caveat
+  explicit, no unconditional closure.
+- **D4-4 (PROVED):** injective θ, trivial coordinate kernels, Goursat
+  lemma valid; d≥3 abstract counterexample and m>1 caveat correct.
+- **D4-5 (COMPT):** finite-level fake kernels computed; no D-A' proof.
+- **D4-6/7:** pro-2 quotient argument valid; a2t_0a03 proved using A9;
+  a2t_a15 conditional/computational; D-intrans open.
+
+## Audit addendum 2026-12-17: Route C7
+- **C7-1 (PROVED):** full ball at radius≥diam and converse entropy
+  necessity valid.
+- **C7-2 (PROVED):** unipotent (h-I)^m=0 in char p, order bound and
+  abelian p-group order bound valid; scope p-group/elementary/
+  abelian quotient stated; m=O(n) empirical only.
+- **COMPUTATIONAL:** diameter/entropy/inner data finite levels only;
+  no asymptotic M_N/M_Q or diameter proof claimed.
+
+
+## Audit addendum 2026-12-17: Route A10
+- **A10-RA37 (PROVED conditional):** recursion `ord_n(w)≥2 ord_{n-1}(w')` for root transposition valid; gives `ord_n(y)≥2^n` only if all return words `w_k` have nontrivial root permutation. Only k=0..6 verified, so infinity of a2t_a15 is conditional; no all-k claim accepted.
+- **A10-RA34 (PROVED):** if `[G:G']=∞`, a finite-index `St_G(r)` cannot lie in `G'` or any subgroup; blocks RA33 CSP with `K≤G'` for infinite-abelianization groups (Basilica). Correctly notes Grig/GS3/FG finite abelianizations and no obstruction there; CSP still unproved.
+- **COMPUTATIONAL:** exact tables through stated levels only; `ell_n=2+floor(log2 n)` is observed to n=8, not proved; binary a3 candidates unclassified; RA21 log bound applies only if order-bit pattern persists and levels are 2-groups.
+- **Numbering:** `A10-RA34`/`A10-RA37` disambiguated from A6 `RA29..RA34`.
+
+
+## Audit addendum 2026-12-17: Route B8
+- **RB41 (PROVED counting):** `r_D=u_D+Σ_{C∈M2(D)}|C∩B'|` and `(r_D-u_D)/F_shell^max≤b_D≤r_D` valid; sum with global `F_shell^max` valid. Mechanism data COMPUTATIONAL; `U` and local fiber bounds open.
+- **RB42 (PROVED/COMPT):** RB39 orbit inequality valid; centralizer intersections exact in finite balls at stated radii only. No asymptotic centralizer claim accepted.
+- **RB43 (PROVED rate condition/COMPT):** ratio bound follows RB38; W1 exclusion is asymptotic only if top word-growth exponential and W1 bounded; `D-1/D-2` bottom preference is finite-window evidence, not asymptotic exclusion of other levels. Rate matching necessary not sufficient.
+- **RB44 (PROVED necessary condition):** contrapositive of RB39; correctly necessary not sufficient; odometer/free cases consistent. No centralizer-explosion/small-centralizer dichotomy proved from finite-state.
+
+
+## Audit addendum 2026-12-17: Route D5
+- **Growth correction:** verified Grigorchuk infinite group is intermediate growth in `results/atlas/grigorchuk_infinite_growth.md`; withdraw earlier exponential label for Grigorchuk (and FG). No impact on T (implication for exponential word growth), and GS3/Basilica/Hanoi exponential labels retained.
+- **D5-1 (PROVED):** uses uniform-in-level type-poor definition (D report). First-appearance `s_l≤tau_n(l)≤e^{εl}`; converse `tau_n(R)≤Σ_{l≤R}s_l≤R e^{εR}≤e^{2εR}`. Valid.
+- **D5-3 scope:** proves depth-1 localization+multiset wall cannot yield exponential types from type-poorness; not a proof that no other D-C argument exists. D-C open.
+- **D5-4/D5-5 (PROVED):** arguments valid; binary Goursat restatement, d≥3 abstract subdirect example checked.
+- **D5-6 (COMPT):** finite levels only; correctly labeled inconclusive.
+- **D5-7 (PROVED):** Q0,Q1,Q2 derived from A9 sections; symbolic sec(y),sec(xy),sec(yx) verified; section-closure claims `Q_i^sat=G` valid using x^3=1. D5-8 conditional/computational.
+
+
+## Audit addendum 2026-12-17: Route D6
+- **D6-1 (COMPT):** finite-level BFS only; no rate proof accepted.
+- **D6-2 (negative audit):** smooth cycle-length counts and non-realizability by section budget/Cover obstruction are correct as an explanation; "cannot yield contradiction" is methodological, not a proved impossibility of other assignment arguments.
+- **D6-3 (PROVED obstruction):** B' infinite index in B confirmed by B/B'≅Z²; finite-index D3-5 hypothesis unavailable. Distortion wording is heuristic, only failure of assumed finite-index equivalence is proved.
+- **D6-4/D6-5 (PROVED):** just-infinite + infinite abelianization ⇒ Z valid; characteristic derived terms normal, trivial or finite index valid; reduction correct.
+- **D6-6/D6-7 (PROVED):** local transitivity proof valid; spine construction for d=3 valid. Parenthetical about odd prime d is not valid: d=5 has intransitive <(12),(345)> with no fixed letter; d=4 has (12)(34). Restrict claim to d=3.
+- **D6-8/D6-D:** orbit data computational; D6-D explicitly GOAL.
+
+
+## Audit addendum 2026-12-17: Route B9
+- **RB45 (PROVED/COMPT):** rate inequality from RB39 valid; W commutation/non-power only finite D≤6 checks, not all-D proof; "rank-2 subgroup" needs W non-power/disjoint, verified only D≤6. Centralizer truncated equality finite window.
+- **RB46 (PROVED with correction):** collapse identity RB46.1 valid: injective top projection gives fiber bijection. **Error:** RB46.2 `N_{D,D-2}≤min{N_{D,D-1},N_{D-1,D-2}}` is false; composite fiber for r sums top fibers over all lower-fiber q, and every q has at least one lift (ball surjectivity), giving `N_{D-1,D-2}≤N_{D,D-2}≤N_{D,D-1}·N_{D-1,D-2}`. Data unaffected because top N=1. Lamplighter tests computational only.
+- **RB47 (COMPT):** partition counts at invariant-class level under recursive completeness caveat; exact element partition `r_old=U+Σ M2 fibers` valid on computed classes.
+
+
+## Audit addendum 2026-12-17: Agent G1j
+- **Exact semidirect criterion (PROVED):** template `G3≤B⋊P`, K P-module; conjugation formula, quotient by `V_σ=(σ-1)K`, SNF invariant key, centralizer orbits; validation against brute force regular D3 (E_cl=59) strongly supports correctness. Scope remains dihedral-template/metabelian level-3 quotients.
+- **Regular/alt/decorated (COMPT exact):** finite exact class counts computed; all window-passing cases E_cl≥20. No asymptotic claim.
+- **Monomial d4,5:** exhaustive only over 81 bit-constant tables, not all `3^16`/`3^20`; random/mutation samples labeled COMPT; exact root-only low obstructions correctly fail window/finite. Uniform dichotomy remains GOAL.
+- No overclaim; pair-LB vs exact E_cl distinction explicit.
+
+
+## Audit addendum 2026-12-17: Route A11
+- **a2t_a15 (COMPT/GOAL):** SLP checks finite k≤16/24 only; no all-k proof; counterexample w=yx correctly limits universal claims.
+- **a3t_22a (PROVED):** exact relators + presentation order 48 + level4 quotient order48 valid sandwich; finiteness proved.
+- **a3t_d50e (PROVED):** orbit closure/pairwise commutator exact identities support abelian St(1); quotient S3 and G/St1=S3 force N=St1; section recurrence verifies `ord_n(y²)≥ord_{n-1}(y)` and root-transposition doubling `ord_n(y)=2ord_n(y²)`; infinite and ell=3 valid.
+- **a3_cafed:** verified relators only give quotient of VF; report correctly says quotients need not be VF; classification open.
+- **CSP exclusions:** finite-quotient index comparisons valid (`π_n(K')=(π_n K)'`); lower bounds only, CSP open.
+- **Basilica:** RA34 valid; WB-R explicitly unproved.
+
+
+## Audit addendum 2026-12-17: Route B10
+- **RB48.1 (PROVED):** lower bound uses surjectivity of ball projection and disjoint lifts; upper bound product of max fibers; refutation of B9 min bound matches data; correct.
+- **RB48 `[X,W]` (CONDITIONAL):** exact D≤6 permutation checks; D4..30 token schedule sample is finite verification; TI unproved, so all-D commutation conditional. Section token reduction argument valid modulo TI.
+- **RB49 (PROVED/COMPT):** sandwich and finite data only; no subexponential claim.
+- **RB50 (PROVED bookkeeping):** M1/M2/M3 disjoint partition, M3≥Δf_{D-1} by ball surjectivity; recurrence and data valid at invariant-class level caveat.
+
+
+## Audit addendum 2026-12-17: Route A12
+- **a2t_a15 depth-2 collision:** valid obstruction to fixed-depth portrait state; SLP period finite only; all-k open.
+- **a3_cafed short relator search:** valid exclusion of F-relators length≤8 (trivial in infinite group ⇒ trivial at level8), not injectivity.
+- **CSP order checks:** |G4''|>|π4St3| only means order doesn't exclude; timed-out computation gives no verdict; lower bounds r≥4/3/3 remain only proved exclusions.
+- **Basilica:** finite-level derived/abelianization data only; WB-R unproved.
+
+## Audit addendum 2026-12-17: Route C8
+- **C8-1/C8-1a:** ball domination valid; diameter obstruction for subexp growth+positive entropy valid; Grigorchuk application correctly conditional on literature facts.
+- **C8-2:** hierarchy implications valid; bounded level-gap caveat correct; H3 exact C5-2(4).
+- **C8-3:** **proof error patched:** `f(N)⊆pN ⇒ f=pB` false for uneven-exponent abelian p-groups (N=Z/p⊕Z/p², f(x1)=p g2). The order bound proof is repaired using `f^k(N)⊆p^k N` and `v_p(binomial(p^{e-1},k))+k≥e`; conclusions (6)-(7) valid. M_Q≤o_N valid.
+- **C8-4:** lower central factor count/generation bound valid for fixed class c; bound coarse.
+- **C8-5:** inclusion bounds valid.
+- **C8-6:** W_m'=B_0 and class size p^{m-1} verified; o_N=1,F_N=1 with M_N=M_Q=p^{m-1} valid; abstract finite groups only, not finite-state.
+- **C8-7/C8-8:** chief-layer lower bound valid (orbit counting); critical-depth H_V bound valid; conditional on log|G_n''|=o(R) and H3/H4; second-derived hypothesis explicitly open.
+- **Collision correction:** confirmed reversed chain in C6/C7; correct chain and basilica L4 witness valid.
+
+
+## Audit addendum 2026-12-17: Route B11
+- **RB51 (PROVED):** explicit five-family parity rule and induction valid; machine check D≤100 independent; local token free reduction consistent; all-D commutation unconditional.
+- **RB52 (COMPT):** exact W2/W3..6 permutation checks; subgroup orders and outsider counts exact; partition-counting growth remark assumes commuting/finite rank—report acknowledges free/exponential alternative; no asymptotic claim.
+- **RB53 (PROVED/COMPT):** fixed-radius cumulative identity valid given W1=A5 class-saturated R≥3; different-radii diagnostic warning correct; no diagonal bound claimed.
+
+
+## Audit addendum 2026-12-17: Route B12
+- **RB54 (PROVED):** explicit V,Z depth families and parity/section induction verified D≤100; exact W1..6; four-generator size/coverage exact. No asymptotic centralizer growth claim.
+- **RB55 (PROVED):** maximal-fiber inequality `N≤|B_top|-|B_bottom|+1` valid for surjection on finite sets; deficit substitution valid; conditional criterion correctly labeled; R10 arithmetic exact; upper bounds loose as noted.
+- **RB56:** no new content; fixed-radius identity and warning correct.
+
+
+## Audit addendum 2026-12-17: Route A13
+- **Parity law (PROVED):** three-section total y-count mod2 equals #x(w); bijection of inputs across the three paths valid. Reduction of #y(w_{k+1}) to fixed-section parity valid for even-length w_k. Q_fixed=0 only computed k≤6, not proved.
+- **a3_cafed search:** valid finite exclusion length≤10 in level8 quotient; not injectivity.
+- **GS3 r=3 containment:** `IsSubgroup` at level4 valid finite necessary test; cannot upgrade to infinite CSP without compatibility; correctly caveated. FG/Grig timeouts not negative.
+- **Basilica:** no proof.
+
+
+## Audit addendum 2026-12-17: Route C9
+- **C9-1 (PROVED):** deductions from C8-1 valid; Grigorchuk application conditional.
+- **C9-2 (CONDITIONAL):** lamplighter quotient bound uses NF-n; exact orders n≤8 match linear log order; zero critical entropy correctly noted; H2 for exp-growth not refuted.
+- **C9-3 (PROVED abstract):** just-infinite G'' finite index, π(G'')=G_n'', size lower bound valid; applications conditional on literature. Correctly notes Basilica excluded (not just infinite).
+- **C9-4 (PROVED):** orbit counting and coset occupancy bounds valid; inequality chain correct.
+- **C9-5 (PROVED correction):** supercritical exponent misstatement in C8 repaired; raw bound unaffected; logged.
+
+
+## Audit addendum 2026-12-17: Route D7
+- **D7-1:** negative realizability audit valid as obstruction to free counting; conditional D3-5 reduction correctly scoped.
+- **D7-2 (COMPT):** exact level n≤5 generator numbers/abelian invariants; no asymptotic claim.
+- **D7-3 (PROVED reduction):** restates D6-4/5 conditions; valid.
+- **D7-4/D7-5 (COMPT):** orbit counts/new-type windows finite only; parity/all-k open; local-state obstruction correctly limited to those proof methods.
+
+
+## Audit addendum 2026-12-17: Route A14
+- **a3_cafed non-injectivity (PROVED):** exact section-word BFS verifies relators in infinite group; valid refutation of injectivity. P infinite via D∞ quotient valid, G infinity not implied.
+- **Q_fixed formula (PROVED):** state flips iff input 2; 3-state tracking valid; k≤7 computation only.
+- **CSP/Basilica:** finite checks only; excess pattern not WB-R proof.
+
+
+## Audit addendum 2026-12-17: Agent G1k
+- **G1k-A (PROVED):** orbit-wise sums additivity valid; order calculation d² valid; 18 words pairwise distinct via d²≥9 and chi; B5⊂B8. Verified parameter scan.
+- **G1k-B (PROVED):** d=1 full-orbit G3≅D_m×C_m valid for odd m (2 invertible); conjugacy pair counting and 17-word symbolic/computational witness accepted; m=5 direct and m≤201 checks.
+- **G1k-C:** odd two-orbit closure valid; T=empty finite/stage fail.
+- **G1k-D/E (PROVED):** subgroup classification valid; regular Rsub presentation/normal form/invariant verified by exact counts m5..17.
+- **Monomial/regular screens:** computational finite only; no uniform all-table claim.
+
+
+## Audit addendum 2026-12-17: Route A15
+- **P amalgam (PROVED):** h=BC; B,C commute; presentation equivalent to D8 *_<h> (C2×C2); finite vertex groups -> virtually free; Euler char -1/8 non-solvable. Valid.
+- **Strict quotient (PROVED):** `(ABCAB)^4` reduced nonempty in amalgam; exact section-word BFS certifies trivial in G; valid. Level7/8 finite GAP data; no all-n solvability claim.
+- **a2t_a15/Q_fixed:** finite check only; CSP/Basilica unchanged.
+
+
+## Audit addendum 2026-12-17: Route D8
+- **D8-1/D8-2/D8-3 (COMPT):** finite level/radius BFS only; distortion ratio weak evidence correctly labeled; no asymptotic claims.
+- **D8-4 (COMPT):** C_a/Q_a definitions match A14 formula Q_a=#y+C_a; table values consistent; k≤6 only, period-2 all-k unproved.
+- **D8-5:** explicitly conditional; no D gate closed.
+
+
+## Audit addendum 2026-12-17: Route A16
+- Reduced-P search finite only, no new exact relator; P2 timeout no verdict; ell=3 finite levels only; transducer hierarchy heuristic/structural obstruction; no unsupported claim.
+
+
+## Audit addendum 2026-12-17: Route C10
+- **C10-1 (PROVED):** order bounds valid; only barriers to naive products, not no-go.
+- **C10-2 (PROVED/CONDITIONAL):** injection + entropy matching derivation valid; strong hypothesis caveat explicit.
+- **C10-3 (PROVED):** z x^{-1} injection and N-class count ≤o_N valid; small tables exact; degeneracy caveat explicit.
+- **Next-level:** Basilica L5 GAP orders consistent with derived series; finite only; wreath realization barrier correctly scoped as standard convention, not no-go.
+
+
+## Audit addendum 2026-12-17: Route B13
+- **RB57 (GAP finite):** exact finite group orders/invariants; index108 arithmetic valid; coverage of R12 commuters exact; growth unproven.
+- **RB58 (PROVED):** monotonicity from ball surjectivity valid; equal cardinality injections; drop bound RB23.8 valid; observed Dδ=3 finite window only.
+- **RB59 (PROVED):** class monotonicity/bound valid; fixed-R stabilization does not give diagonal; no shell counterexample.
+
+
+## Audit addendum 2026-12-17: Route D9
+- **D9-1/D9-2 (COMPT):** finite witnesses and finite-level generator failures only.
+- **D9-3 (PROVED):** coset-tree rigidity proof valid; SL(3,Z) residually finite, finite abelianization, non-solvable/not VF; varying degree so does not refute finite-state D-A′; domain caveat recorded.
+- **D9-4/D9-5 (COMPT):** balanced Q_fixed counts finite range; k≤7 parity only.
+
+
+## Audit addendum 2026-12-17: Route C11
+- **C11-1 (PROVED):** fiber decomposition with St_G(n) valid; entropy forcing valid; no tower satisfies conditions, correctly caveated.
+- **C11-2 (PROVED):** solvable perfect trivial argument valid; scope Q solvable and N=Q'; wreath non-derived caveat correct.
+- **C11-3 (CONDITIONAL):** weak-branch inclusion implies G'' weak branch; induction valid; constant depends on depth-1 inclusion; literature caveat explicit.
+
+
+## Audit addendum 2026-12-17: Route D10
+- **D10-1 (COMPT):** finite-level kernels non-monotone; no conclusion on infinite rigid stabilizers; status open.
+- **D10-4 (COMPT):** profile conflicts computed on short words; valid obstruction to finite P-state proof; no asymptotic claim.
+
+
+## Audit addendum 2026-12-17: Route B14
+- **RB60 (COMPT):** exhaustive length13 count 4*3^12 valid; subgroup indices exact; all-D commutation conditional on transducer stability D≤40.
+- **RB61 (PROVED):** split kernel word argument and converse valid; girth intervals follow from exact ball comparisons.
+- **RB62 (CONDITIONAL):** class-stabilization implication valid using RB34; data finite only.
+
+
+## Audit addendum 2026-12-17: Agent G1l
+- **Even two-orbit (PROVED):** chi_s hom for even m; order d²; d2 projection and even d1 invariants valid; m4 d1 correctly excluded by stage window.
+- **Projection lemma (PROVED):** requires orbit-preserving roots/sections, clearly stated; class injection valid.
+- **Regular scope (PROVED/COMPT):** order exception bound d<18 valid; d=1 pair invariant verified; exceptional residual open.
+- **Monomial:** finite samples only, labeled COMPT/GOAL.
+
+
+## Audit addendum 2026-12-17: Route A17
+- Reduced-P search finite only; level9 GAP finite exact; order pattern break noted; parity k≤10 finite only; no unsupported claim.
+
+
+## Audit addendum 2026-12-17: Route A18
+- Level10/11 finite GAP data; syllable13 search finite; descriptor conflict finite; no unsupported claim.
+
+
+## Audit addendum 2026-12-17: Route C12
+- **C12-1 (PROVED):** commutator weight inclusion, strata union property N'⊆gamma_4⊆gamma_{j+1}, size bound valid; c_N≥d_N/o_N valid; small-table checks exact.
+- **C12-2 (PROVED):** Cauchy on fibers valid; untested caveat explicit.
+- **C12-3 (PROVED):** α homomorphism/order2, induced -1 on W/W', Q'=W, outer, o_W=2, inner class size proof valid; abstract scope caveat explicit.
+- **C12-4 (PROVED):** exact section identities free-reduced; conjugators root-fixing; normal closure of c=G'; weak branch unconditional. Valid.
+- **C11-3 status upgraded to unconditional** via C12-4.
+
+## Audit addendum 2026-12-17: Route B15
+- **RB63 (COMPT):** exhaustive counts and GAP subgroup membership exact; no asymptotic claim.
+- **RB64 (PROVED):** relator sandwich and kernel-relator inequality valid; R_def and fixed-degree intervals finite-window.
+- **RB65:** restatement only.
+
+
+## Audit addendum 2026-12-17: Route B16
+- **RB66 (PROVED):** periodic rule families and induction valid; D4..100 audit; R15 probe non-exhaustive.
+- **RB67 (PROVED):** chain of RB64/RB61 inequalities valid.
+- **RB68:** restatement only.
+
+## Audit addendum 2026-12-17: Route D11
+- **D11-1 (PROVED structural):** equivalences checked (A²=B²=C²=(BC)²=1, S=BC pure swap, B=SC, [C,S]=1); not solvability.
+- **D11-2/D11-4 (COMPT):** finite kernels non-monotone; descriptor conflicts at length7; no fixed-depth claim.
+
+
+## Audit addendum 2026-12-17: Route C13
+- **C13-1 (PROVED conditional):** finite-index lower-central image bound valid; constant stratum contribution valid; many-deep-strata caveat explicit.
+- **C13-2 (COMPT):** small levels only; tables consistent.
+- **C13-3 (COMPT):** depth-10 separation relies on C5-5 pattern, clearly conditional; n=2 window only; no asymptotic claim.
+- **C13-4 (COMPT):** GAP scan finite orders only; no lower-bound proof claimed.
+
+
+## Audit addendum 2026-12-17: Agent G1m
+- **Regular exceptions:** mod-M quotient class injection valid for M|O; only initial supports certified; all-shape open.
+- **D5 pairs:** exhaustive finite exact; rotation+reflection Phi2 extension plausible/checked; general pairs open.
+- **G1m-A (PROVED):** orbit preservation induction valid; projection class injection valid.
+- **G1m-B (PROVED):** injectivity vs kernel word length≤16 equivalence valid via splitting; root-ball ratios exact; reduction correctly to kernel branch not closure.
+
+
+## Audit addendum 2026-12-17: Route A19
+- **Structural claims:** exact section/algebra identities accepted via BFS certificates; [U,V]≠1 proves K not metabelian; report correctly warns K≠G' and ell(G)=3 not refuted.
+- **Level data/CSP/Basilica:** finite checks only.
+
+
+## Audit addendum 2026-12-17: Route B17
+- **RB69.1 (PROVED):** product commutation, ambient cost, projection injectivity on distinct W2 images valid; Dijkstra counts exact; finite R50 lower bound only.
+- **RB69.2/69.3 (PROVED):** liminf/limsup rate bound valid; γ<β/2 criterion valid.
+- **R14 census (COMPT):** direct exact tests; no asymptotic claim.
+
+
+## Audit addendum 2026-12-17: Route C14
+- **C14-1 (PROVED):** normality C, commutator inclusions in Z(N), generation of N modulo Phi, alpha p-unipotent, nilpotent surjective⇒V=W, Frattini quotient formula valid; conclusion o≥p² valid. Sharpness p=3 and open p=2 o=4 correctly stated.
+- **C14-2 (PROVED):** lower central class bound and O(R) stratum count valid; reduction (5) valid; small data only.
+
+
+## Audit addendum 2026-12-17: Route A20
+- **Logic:** U,V∈G', W=[U,V]∈G'', W≠1 by BFS valid; does not imply G'' nonabelian. Finite G_n'' types n7-9 and derived orders n≤11 computational. Cap-limited checks correctly labeled inconclusive.
+- **Note:** π_n(G'')=G_n'' and faithfulness imply all-n abelian G_n'' would force G'''=1; not claimed from finite levels.
+
+
+## Audit addendum 2026-12-17: Route B18
+- **RB71.1/71.2 (PROVED):** projection to centralizer and injectivity on ball valid; bounded Dδ implication valid; fixed-W2 limitation correctly stated.
+- **GAP orders (COMPT):** exact finite group orders; no unbounded search; no asymptotic claim.
+
+
+## Audit addendum 2026-12-17: Route C15
+- **C15-1 (PROVED reduction):** kernel of Q→Out(N) is NC, H=V4 embeds, M cyclic F2[V4] with dim≤4; no contradiction; scan finite only.
+- **C15-2 (PROVED conditional):** lower-central factor generator count/order bound valid; shallow threshold and case split valid; deep strata open.
+
+
+## Audit addendum 2026-12-17: Agent G1n
+- **G1n-A/B (PROVED):** injection/size equivalence valid; level-truncation class lifting valid for arbitrary automaton templates.
+- **D5 decorated table:** exact finite computations; level2 quotient E_cl=61 certifies full E_cl≥61 via G1n-B; correctly not a counterexample.
+- **Random mod-M certificates:** computational samples only; all-shape uniform GOAL.
+
+
+## Audit addendum 2026-12-17: Route A21
+- **G''≤St(3) (PROVED):** π3(G'')=G3''=1 valid.
+- **Diagonal depth-3 (COMPT):** n7-9 finite permutation observation; D_m≠G_m'' caveat explicit.
+- **DIAG3 (CONDITIONAL):** implication to G'''=1 uses faithfulness and G4''≠1; hypothesis unproved.
+
+
+## Audit addendum 2026-12-17: Route B19
+- **RB74 (PROVED/COMPT):** X³/Y⁵ witnesses and ball equalities valid; final girths exact.
+- **RB75.1 (PROVED):** commutator product identity valid; lift criterion exact; finite cost census exact only to cost40.
+
+
+## Audit addendum 2026-12-17: Route B20
+- **RB77.0-1b (PROVED):** commutator fiber coset argument, centralizer order in A_m and image formula valid.
+- **RB77.2-4:** cycle lifting recurrence valid; exact orders verify surjectivity D=2,3; all-D surjectivity not claimed.
+- **RB77.5-6 (PROVED):** two-lift kernel difference bound valid; iterated bound and bounded-Dδ consequence valid.
+
+
+## Audit addendum 2026-12-17: Route C16
+- **C16-1 (PROVED reduction):** dim0/1 exclusion valid via Burnside basis; scan finite only.
+- **C16-2 (PROVED conditional):** factor-size bound and O(R) sum valid; just-infinite/branch caveat explicit.
+
+
+## Audit addendum 2026-12-17: Agent G1o
+- **Kernel branch:** stored tables finite E_cl26; hypothesis K unproved and clearly labelled; no overclaim.
+- **Regular m4/d2 mod8:** audit caught mod4 insufficiency; full O used; valid finite certificates; m5 sample not exhaustive.
+- **Decorated D5:** level2 exact class lower bounds valid via G1n-B; random finite.
+
+
+## Audit addendum 2026-12-17: Route C17
+- **C17-1 (PROVED reduction):** uz∈vM,vz∈uM derivation valid; uM=vM, unique dim2 module valid; extension cocycle open.
+- **C17-2 (PROVED):** injection on B_R iff kernel intersects B_{2R} trivially valid. Basilica quotient sizes non-stabilization accepted. **Correction:** C13-3 exact-infinite-ball claim withdrawn; quotient approximations only; qualitative conclusion unchanged as quotient data.
+
+
+## Audit addendum 2026-12-17: Route C18
+- **C18-1 (PROVED partial):** commutator reduction to w=v(n1), coset constraints valid; no exclusion claimed.
+- **C18-2 (COMPT):** depth11 quotient ball exact; separation caveat correct.
+
+
+## Audit addendum 2026-12-17: Route D12
+- **D12-1 (CONDITIONAL):** quotient G/N argument valid under H_N; H_N unproved.
+- **D12-2/D12-3/D12-4 (COMPT):** exact partial identities/finite quotients; alternating family finite; w4≠w2 at level6 valid refutation of period-2 cycle-type symmetry.
+
+
+## Audit addendum 2026-12-17: Route B21
+- **Correction to B20 RB77.1b (PROVED):** image formula `|A_m|^{N-c+1}/C_a` valid; old local 3-cycle count withdrawn. Fixed kernel formula unaffected.
+- **RB80 (PROVED):** 128 generating lifts pass exact coboundary test; surjectivity D4 valid; exact order product digits valid; all-D not claimed.
+- **K2^α ball (COMPT):** exact BFS through R12; sparse profile; no asymptotic claim.
+
+
+## Audit addendum 2026-12-17: Route A22
+- **Diagonal sections (PROVED partial):** exact BFS identities only for listed conjugates; D_3 normality not proved; correctly not claiming G''≤D_3.
+- **Finite formulas n≤13/D_m m≤6/AB n≤16:** computational patterns only; cap-limited checks inconclusive; no overclaim.
+
+
+## Audit addendum 2026-12-17: Route D13
+- **D13-1 (PROVED):** XOR T_n recursion abelian; induction for S,C,A conjugation checked step-by-step; equal-section outcomes valid; inverse-limit normalization valid.
+- **D13-2 (PROVED):** S∈T, G/T=<A,C> quotient of C2*C2=D∞ metabelian ⇒ G''≤T ⇒ G'''=1. Valid. Therefore a3_cafed is finite or virtually solvable, D-A′ holds; H_N resolved. Nice closure.
+- **D13-3 (COMPT):** finite T_n/N_n checks consistent.
+
+
+## Audit addendum 2026-12-17: Route B22
+- **RB82 (PROVED bound/COMPT):** exact BFS counts; K4 trivial via g4>20 valid; centralizer bound via RB77.6 valid.
+- **RB83 (COMPT):** exact lift tests for two kernel powers; full D5 not claimed.
+
+
+## Audit addendum 2026-12-17: Route B23
+- **RB85 (PROVED/COMPT):** 349 generators completeness valid; exact A9 conjugacy test passes all; surjectivity D5 valid; exact order digits computed.
+- **RB86 (COMPT):** triviality of K4-6 through R20 from g4-6>20 valid; finite bounds valid.
+
+
+## Audit addendum 2026-12-17: Route B24
+- **RB88 (COMPT):** exact two-power lift tests only.
+- **RB89 (PROVED/COMPT):** X_j^{3^{j-1}} gives valid upper; g_j lower valid; intervals exact from finite data; no asymptotic claim.
+
+
+## Audit addendum 2026-12-17: Route A23 (major)
+- **Structural theorem (PROVED):** checked induction for H_m elementary abelian, normality via section ratios s_x∈{1,S_{m-1}} central in D_{m-1}, equal-section conjugation formulas, Q_m normal containing S_{m-1}, reverse H_m≤D_m; base m=1,2 compatible. Sound.
+- **Consequences:** unbounded |G_m| ⇒ G infinite; π_m(N)=D_m abelian + faithful intersection ⇒ N abelian; G/N two-involution dihedral metabelian ⇒ G''≤N, G'''=1; G4''=C2 ⇒ ell=3; D_m recursive diagonal ⇒ DIAG3. All valid.
+- **Finite checks:** consistent.
+
+
+## Audit addendum 2026-12-17: Route B25 (major)
+- **RB91 (PROVED):** unique maximal cycle induction valid; centralizer preserves unique max cycle and restricts to power; support-two commutator formula valid; abelian <a> propagation closes since product of t entries a*a^{-1}=1; s gives Φ(s)=t; surjectivity all D valid.
+- **RB91.2 order recursion:** exact from kernel size and surjectivity; valid.
+
+
+## Audit addendum 2026-12-17: Route B26
+- **RB94 (PROVED):** E(w)≤L counting and common b-power outside valid; local centralizer intersection check exact.
+- **RB95 (COMPT):** finite lamplighter BFS only; not a counterexample.
+
+
+## Audit addendum 2026-12-17: Route B27
+- **RB97 (PROVED):** segment argument valid; nonidentity needs X letter under length/order hypotheses.
+- **RB98 (COMPT):** exact cycle histograms match recurrence c(X6)=78998.
+
+
+## Audit addendum 2026-12-17: Route A24 (major)
+- **Lemma1 (PROVED):** six-case identity σ_v(q)=σ_s(q) checked all 6 cases; second pass recovers word; T_a²=id valid.
+- **Lemma2 (PROVED):** append portrait transitions exact; all 48 reachable states verified 0 violations; valid all words.
+- **Induction (PROVED):** parity law for even-length words, root transposition odd, T_s(w_{k+1})=w_k² trivial root, Lemma2 f_{k+1}=s, Q=0; base verified. Fixed-letter alternation depends on chosen s convention but not needed for infinity.
+- **RA37 consequence:** valid; a2t_a15 proved infinite. No overclaim on solvability/VF.
+
+
+## Audit addendum 2026-12-17: Route B28
+- **RB100 (PROVED/COMPT):** recurrent-walk scaling and DP counts valid; obstruction to RB97-only proof, not a group theorem.
+- **RB101 (COMPT):** finite lamplighter BFS; no counterexample.
+
+
+## Audit addendum 2026-12-17: Route D14
+- **D14-1 (PROVED):** p^{2^{k+1}} formula and level induction L+2 valid; p∈rist(0) infinite order. a3_821 mutual recurrences and x=(y,1) valid. All outside finite-rigid hypothesis.
+- **D14-2 (PROVED/COMPT):** formal sections exact; finite orders only; no exponential family.
+- **D14-3 (COMPT):** levels4-7 only; projection kernel check corrected; transient pattern; all-n open.
+
+
+## Audit addendum 2026-12-17: Agent G1p (F8 refutation)
+- **F8 counterexamples (PROVED+COMPT):** window quantities exact (B8=229,B7=140,G3 order); nonfinite proof via w² fixed section equals w and root order2, induction ord_d≥2^d valid. GAP E_cl=16 plus independent invariant count; refutation accepted. F8 universal statement withdrawn.
+- **Monomial K/K':** 8 d5 double-cell tables G3=G2=2560 finite, E_cl14/16, window-passing; refutes K/K'; finite-or-fail-or≥17 weaker survives tested families only.
+- **Regular/sparse:** orbit symmetry proof valid; m4/m5 exhaustive, m6 sample; D3 1458 tables exhaustive; finite computations.
+
+
+## Audit addendum 2026-12-17: Route A25
+- **ell(G)≥5 (PROVED):** π8(G^{(4)})=G8^{(4)}=order4 valid.
+- **Finite tables n≤8:** computational patterns only; solvability/VF/type correctly open; D'-NF threat conditional.
+
+
+## Audit addendum 2026-12-17: Route B29
+- **RB103 (PROVED):** fixedness around C0 gives constant C(a), untouched block forces β=1, support on covered cycles, |supp|≤L; base threshold M attained. Valid.
+- **RB105 (PROVED):** product bound and rate distinctions valid; B28 looser wording corrected.
+- **RB104/RB106 (COMPT):** exact finite balls/classes only.
+
+
+## Audit addendum 2026-12-17: Agent G1q
+- **Diagnosis:** exact structural values across 8 rows; failures of tight/H8/inflation valid.
+- **F8-H8 implications (PROVED):** equivalence of B4 injectivity and no kernel≤8; tight⇒H8⇒B8≤B4(P)²; beta threshold |P|≥12 valid. Repair is conditional, not proof core: E_cl≥17 under F8-H8 remains GOAL.
+- **Small searches:** computational samples; only |P|≤11 universal exclusion analytic.
+
+
+## Audit addendum 2026-12-17: Route D15
+- **D15-1 (PROVED):** exponent sums of h=tATATATAtAtA: t count3, A count6 (-6≡0), T count3 (-3≡0) mod3 ⇒ h∈G′; regular branch K³≤K gives nested rigid copies. Valid.
+- **D15-4 (PROVED):** positive-word representation in finite quotient and T_a²=id give two-level drop; valid.
+- **D15-2/D15-3/D15-5 (COMPT/formal):** level6 decoration counts and GAP data finite; w formal sections exact; pro-2 all-n claim not proved (logged caveat); finite-level orders through14 do not prove infinite order 8. No errors in labeled claims.
+
+
+## Audit addendum 2026-12-17: Route C19
+- **C19-1 (PROVED):** A≤C_N(x) ⇒ [N:C_N(x)]≤[N:A] valid; summing classes gives d_N≥|L∩C_N(A)|/[N:A], c_N divisibility by o_N; no double-count claimed (single A). Conditional rate requires unproved bounded/slow index and exp mass.
+- **COMPT:** abelian-subgroup enumeration tiny levels only; max over mechanisms correctly noted; no overclaim. No errors.
+
+
+## Audit addendum 2026-12-17: Route B30
+- **RB107 (PROVED):** X_j^{3^{j-1}} base element length 3^{j-1} valid from RB103; g_j≤3^{j-1}; B14 equivalence gives D_δ≥1+floor(log_3(2R)); arithmetic checked.
+- **RB108 (PROVED/COMPT):** relator-split projection to W_{j-1} equals Y^L=1 valid; j=3,4,5 split tables/girth improvements exact; claim base threshold only for base component correctly scoped. j7 arithmetic candidate unverified; no rate/count bound. No errors.
+
+
+## Audit addendum 2026-12-17: Route A26
+- **GS3 quotient reduction:** n3,4 numbers exact finite computations; implication St(r)≤G'' ⇒ |G/G''|<∞ ⇒ |G_n/G_n''|≤|G/G''| valid; |G/G''|≤729 forcing St(3)≤G'' valid. All-n bound unproved; level5 not run.
+- **Basilica WB-R:** weak-branch inclusions PROVED in C11/C12; direct product same derived length argument correct; no rate proof.
+- **Binary candidates:** exact degree-128 GAP computations n7; ell pattern through n7 only; D'-NF verdict correctly conditional. No errors.
+
+
+## Audit addendum 2026-12-17: Route B31
+- **RB109 (PROVED/COMPT):** odd-integer lcm equivalence and odd prime-power criterion valid; g_j≤L_j and limsup g_j^{1/j}≤e along prime powers valid; W3-5 checks.
+- **RB110/RB111 (PROVED/COMPT/template):** single-block support and fixed-point orbit counts valid; j7 exact orbit certificate at W6; template count upper correctly restricted to RB108-generated subgroup and summed o(R); no arbitrary K_j^α bound. Disjoint orbit count all-j not claimed.
+- **RB112 (PROVED):** D_δ/D_f lower bounds and coefficient obstruction valid; class-lift argument valid. No errors.
+
+
+## Audit addendum 2026-12-17: Route D16
+- **Convention correction (verified):** D15 finite evaluator reversed word; true w orders standard convention 4,4,8,8,16,...; formal sections/GAP data unaffected. Logged in corrections ledger.
+- **D16-1/D16-2 (PROVED):** all-n pro-2 induction valid; x=(T,1) and TgT=g^{-1} formal exact; reduced section words checked. Finite orders computational only.
+- **D16-3/4/5 (COMPT):** exact finite GAP data; finite evidence only for infinite u/rist.
+- **D16-6/D16-7 (PROVED):** z involution minimal-level proof valid; trivial rist all-n proof valid via D15-4 + faithfulness (faithfulness trivial by subgroup of Aut(T)). No error.
+- **D16-9/10:** GS3 conclusion conditional on standard regular-branch input; Basilica conclusion valid from C12-4; no type-rich claim.
+
+
+## Audit addendum 2026-12-17: Route C20
+- **C20-1 (PROVED):** K_n preimage normal; abelian A∩K_n size≤M_{n-1}^d by projection embedding into factor projections; A/(A∩K_n)≤c_n; yields I_n≥I_{n-1}^d; iterations valid. Base exact certificates checked from JSON (Basilica N4 256 max64; Grig K4 256 max64, N4 512 max128; GS3 N3 243 max81). Index lower bound applies only to abelian A; nonabelian A and numerator ball mass not excluded. Basilica containment unconditional from C12-4 at level quotients; Grig/GS3 conditional on standard branch input.
+- **C20-2:** direct consequence of C19-1; rate criterion valid.
+- **C20-3 (PROVED):** verified module identities mod exponent2, square/third-lift computation, and commutator identity [s²,t1]=[s,t1]^s[s,t1]; conclusion o=4 impossible valid, with C14-1 o≥8. No error; minor prose pair in audit item4 refers to N-level orders for Basilica/Grig, not theorem.
+- **Other:** H2/deep/C12-3 status correctly GOAL. Slow-index abelian branch logged dead for Basilica/Grig/GS3.
+
+
+## Audit addendum 2026-12-17: Route B32
+- **RB113 (PROVED MAJOR):** word length18 reduced; coordinate action rules cross-checked; hit block table identities checked symbolically (B0,B1 boundary values b_m(m-1)=0,b_m(m-2)=m-1; Z/A patterns); local mask words 33,66,132,520,272 and mask0 freely reduce to1; base W1 X1^3=1; induction all W_j valid. Exact W1-6 and d≤60 certificates corroborate. log correction: minor prose typo showed 0 instead of 1 in one intermediate tuple; final hit blocks/masks unaffected. Universal law accepted; RB67 lower end vacuous logged.
+- **RB114 (PROVED/COMPT):** first-failure uniqueness and packing count 2·3^L−2 valid; first-failure algorithm correct conditional on previous level identity; finite validation.
+- **RB115 (PROVED):** support-size conjugacy invariant in kernel; distinct k classes new over W_{j-1}; Theta(√R) only; no shell overclaim.
+- **RB116 (COMPT negative):** finite search scope only. No errors.
+
+
+## Audit addendum 2026-12-17: Route A27
+- **GS3/FG CSP (PROVED COMPUTATIONAL CERTIFICATE):** verified direction: H presented by true relators surjects G; H_ab=C3²; Z[C3²]/J surjects H'/H'' so SNF order81 is upper bound; level3 exact quotients G3/G3''=729 give matching lower bound; surjectivity G/G''→G3/G3'' then trivial kernel ⇒ St(3)≤G''. JSON confirms SNF [1^5,3^4], level logs GS3(7,5,1), FG(10,8,4). No circularity.
+- **Grigorchuk:** exact Laurent Fox coordinates/SNF order32 direction valid; finite levels4-6 G/G''=128; bounds 128–256. Invalid early mod2 lift (16) caught and withdrawn/logged; St4/K′ open correctly.
+- **Binary candidates:** finite level8 and branching n4-6 computations exact; all-n classification correctly OPEN; D′-NF conditional. No errors.
+
+
+## Audit addendum 2026-12-17: Route D17
+- **D17-1/D17-2 (PROVED/conditional):** formal c³ sections checked; minimal-level + faithfulness proof valid; root 3-cycle gives c exactly3; HNN quotient constructed with S3=<z,s>; virtual freeness only under injectivity correctly stated. No overclaim.
+- **D17-3/D17-4 (PROVED/COMPT):** section truncation lemma valid; depth9/15 empty section certificates prove exact finite orders16/128 for fixed words; corrects D16 suspicion logged. Finite truncation does not bound other elements.
+- **D17-5:** q_n lift all n valid; exact support depths/orders certified n≤6 (orders n≤5); no all-n unbounded claim.
+- **D17-6:** C12 identities rechecked, obstructions valid. No errors.
+
+
+## Audit addendum 2026-12-17: Route C21
+- **C21-1:** S1-S3 verified only n≤4/order bits≤6; all rates and M5=8192 correctly labeled conditional on S3. Product lift A_n nonmaximal correction valid; centralizer threshold arithmetic checked (2/3−3/8=7/24, 3/8−7/24=1/12; 2/3−13/32=25/96; 13/32−25/96=7/48).
+- **C21-2:** inequality |C_N(A)|/[N:A]=|AC_N(A)|/|N|·|Z(A)|≤|Z(A)| valid since A∩C=Z(A); center finite computations exact, Z(N5)=4 conditional on S3.
+- **C21-3:** emitter BFS exact values labeled free-model; sampled access computational only; separating depth refinement valid conditional on monotone λ, unconditional GOAL. No overclaim.
+
+
+## Audit addendum 2026-12-17: Route B33
+- **RB117 (PROVED MAJOR):** stability lemma valid; exact-last-depth induction valid (nested mask sets; prefix exact depth j-2); mask refinement word q length≤2L-2 valid; first-failure proof valid after patching untouched-mask nonemptiness: |Ω_{J-3}|≥151200 alone not >L for large L; product growth 151200·5^{J-9} > L under J>4L+4. Consequences valid: law decidability, g_j≥ceil((j-4)/4), D_δ≤8R+5, length≤18 relators j≥3, singleton mask. Checked finite certs.
+- **RB118:** conjugation/support/commutation proof valid; BFS exact; j7 seed dependence correctly noted; saturating lower bounds not asymptotic counterexample. RB119 diagnostic only. Logged RB117 detail patch.
+
+
+## Audit addendum 2026-12-17: Route A28
+- **Grig St4≤G'' (PROVED CERT):** Lyndon exact sequence verified: K kernel rank17 saturated, J⊆K generated by Fox derivs of true relators+shifts, torsion of Z^24/J=K/J order16; H surjects G; finite level4 G/G''=128 matches lower; conclusion valid. Supersedes A27 bound32; logged.
+- **Grig K′ CSP (PROVED CERT):** K=preimage K4 verified indices; RS 33 nontrivial free basis rank matches; 224 relations valid in U_ab so coker order64 upper; level5 lower64 gives equality and G/K'→G5/K5' iso ⇒ St5≤K′; GAP optimal checks valid. Distinction St4≤G'' vs not≤K′ correct.
+- **Binary a3:** full-cycle criterion and mod2 parity maps verified; a3_b admissible vectors only AB/AC and infinite order proof valid; a3_cc exhaustive negative valid; finite data n≤12 computational only. No errors.
+
+
+## Audit addendum 2026-12-17: Route C22
+- **C22-1/2/3 (PROVED ALL-n):** Schreier sections and H={(u,v):β(u)=β(v)} proof valid (K normally generated by a; projections surjective); S1 recurrence equality valid; S2/S3 quotient modulo N² and normal closure c=[a,b] valid; c_n exponent parity checked. No circularity.
+- **C22-4 (PROVED ALL-n):** center induction uses N_{n+1}=K<c>, conjugation formulas; root-fix exclusion via inversion on cyclic order p_n≥4 valid; base n4 certificate exact. Scope only Z(N_n), not proper A.
+- **C22-5:** downward section inequality valid; product-lift ball upper bound valid; Chernoff table arithmetic checked; exact level5 BFS certificate (8.4M states, 9.7s, diameter36, all A5≤32, excess max8) accepted; conditional E_k≤9 correctly labeled. Priority3 unchanged. No errors.
+
+
+## Audit addendum 2026-12-17: Route B34
+- **RB120 (PROVED):** product-sum upper bound valid; N_j* factorial exact; Stirling equality typo (`jlogj-j+O(logj)`) does not affect upper bounds or o(R) conclusion (logged).
+- **RB121:** stability threshold m>l+5 proof valid; cross-parity data finite; h=2 mask lemma valid; h=2 search finite only; girth unchanged.
+- **RB122:** small-X decomposition/count valid; global exp(o(R)) does not imply cR product bound (correctly caveated); DP finite. No errors.
+
+
+## Audit addendum 2026-12-17: Route D18
+- **D18-1/2 (PROVED):** literal [z,u]=c³ and u² minimal-level proof valid; Britton noninjectivity valid; corrected amalgam A=S3 *_<z> V4 valid; conditional injectivity stated.
+- **D18-3 (COMPT):** scan k≤28 finite; no all-n claim.
+- **D18-4/5 (PROVED ALL-n):** last-two-digit section automaton and sd conjugation lemma valid; lower bound section BC^-1/CB^-1 nonidentity in G; q_n group support depth exact 2n+9; distinctness and rist(0) infinite torsion valid (audit clarified invariance uses evaluated depth not formal sd alone). Infinite G proved.
+- **D18-6/7:** finite orders/depths computational; D-C unchanged. Logged D17 HNN correction.
+
+
+## Audit addendum 2026-12-17: Route A29
+- **a3_cc:** S=BC^{-1} pure swap/h=(S,p)/p sections/s1s0=h validated; order recurrence/base cases valid; w=(h,1),SwS=(1,h) and Z²/disjoint support valid; non-VF via Z² valid; self-replicating branch0 sections C,B,AB generate G, transitivity induction valid.
+- **a3_b:** generalized full-cycle parity proof valid for all words; p,q full cycles; wb,hb sections/orders valid; Z²/non-VF valid; self-replicating sections B,BC^{-1},BA generate G. No errors.
+- **Basilica:** level8 GAP data exact computational; projection P_n quotient reduction valid; sufficient bound (*) arithmetic checked; only finite n4-7 verified. D′-NF unchanged GOAL.
+
+
+## Audit addendum 2026-12-17: Route C23
+- **C23-1 (COMPT CERT):** checked JSON: d5(w5)=32, certified lower47, exact48, excess16; A* heuristics admissible (downward inequality relative/root-swap w² bound); exhaustion not capped; parity via abelianization exact. Refutation E_k≤9 valid. E6 only lower bound; weighted threshold not refuted correctly.
+- **C23-2 (CONDITIONAL):** A5-leaf threshold S5≤0.5 and rate arithmetic checked; Markov average criterion valid; all-n hypotheses open.
+- **C23-3:** beta diagnostics labeled non-proof; C21 pair_ops parity bug genuine, corrected BFS reproduces3,12,14; values survive. No errors.

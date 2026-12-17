@@ -14,6 +14,10 @@ Update it whenever a lemma closes or a branch goal changes. Status labels:
   counterexample to Guba-Sapir-type exponential class growth).
 - **F8 (finite-window).** Every level quotient in the stage-1
   unsaturated, non-finite window satisfies `E_cl(B_8)>=17`.
+  **Status: universal F8 REFUTED (G1p, 2026-12-17); repaired F8-H8
+  (add: π injective on B_4 / no root-kernel word length ≤8) proposed
+  by G1q, excludes all 8 D3 counterexamples and |P|≤11; proof under
+  F8-H8 remains GOAL.**
 - **Important:** F8 does NOT imply T without a scaled promotion (RC1).
 
 ## Master proof tree for T
@@ -30,6 +34,7 @@ T (general no automata survive)
 |   |-- [CLOSED] RA13-13.2 wreath cycle formula, multiset collapse/injectivity; ordered support encoding FALSE
 |   |-- [CLOSED] RA14/15 conditional depth-marking and multiset multiplication; RA16a-c counterexamples + bounded-activity lemma
 |   |-- [CLOSED] RA23-RA28 level-localized moved-point encoding; multiset threshold correction (only t=Ω(R)); section-mass p-group spectrum; LS/pure-swap obstruction; branching localization/local-Cover trade-off
+|   |-- [CLOSED] A7-RA29..32 depth-marker obstruction; no A=1 localization (A≥2); p-group partition cap/window Ω(√log R); LTS/LTS-mult/WS exact conjectures
 |   |-- [CLOSED] RA17/19 Cover basics/section stability; RA18 branch-cover obstruction (linear Cover fails branch groups)
 |   |-- [CLOSED] RA20 delta(k) reformulation; RA21 p-group ell bound; RA21.1 Bellaterra audit (unqualified D' invalid; need D'-NF); RA22 solvable Aut(T_n) bound
 |   |-- [CLOSED] RA4: S' + literature (free products, Breuillard-de Cornulier) => T
@@ -46,6 +51,8 @@ T (general no automata survive)
 |   |-- [CLOSED] RB16 additive shell increment; RB17 improved Λ_i sandwich; RB18 fiber residual-loss tower; RB19 inverse-expectation/density separation; RB20 product obstructions; RB21 shell radius-growth criterion; RB22 finite-window girth obstruction
 |   |-- [CLOSED] RB23 point-fiber/density transfer (N_B/prod N_i); RB24 global lift M/P2_global; RB25 finite-state moving-rate obstruction; RB26 shell split A_new+A_split; RB27 free poly-fiber density; RB28 residual-loss counterexample/P3'
 |   |-- [CLOSED] RB29 composite N_glob/P3'' and class-mass bounds; RB30 shell formulas + odometer A_split=0; RB31 free-product poly-fiber + Bellaterra; RB32 W3/W4 long conjugator + point fibers; RB33 moving M bounds
+|   |-- [CLOSED] RB34 free/free-product shell theorem under FC; RB35 actual W3/W4 FC failure at R1 + massive merge; RB36 M≤N_glob F_max and exponential max fibers obstruction
+|   |-- [CLOSED] RB37 M1/M2/M3 shell mechanisms; RB38 ball-size sandwich for N_glob; RB39 centralizer-orbit max-fiber obstruction; RB40 moving-M lower anchor
 |   +-- [OPEN GOAL] B-G2 inverse-expectation/density bound; B-G3 centralizer/addressing uniform control; B-G4 uniform tower L_i product
 |
 +-- Route D: corrected structure trichotomy (level-transitive)
@@ -55,6 +62,8 @@ T (general no automata survive)
 |   |-- [DEAD] D-A finite rigid stabilizers => VF (refuted)
 |   |-- [CLOSED] D-B virtually solvable + exp => exponential classes (Breuillard-de Cornulier)
 |   |-- [CLOSED] D2-1..D2-12: H wr Z impossible (not residually finite); finite rist eventually trivial; H1 subadditivity and failures; H-local criterion; partial intransitive reduction
+|   |-- [CLOSED] D3-1..D3-9: general nonabelian wreath obstruction; diagonal subdirect normal form; tame D-A'; depth1 regular-branch localization; multiset wall type-poor exp(o(R)); section-closure partial
+|   |-- [CLOSED] D4-1..D4-7: section/cycle-product budget KR; multiset wall for cycle products; binary Goursat rigidity; fake finite kernels; pro-2 section quotient obstruction
 |   |-- [OPEN GOAL] D-A' finite rigid stabilizers => VF or VS (H wr Z test dead)
 |   `-- [OPEN GOAL] D-C infinite rigid stabilizers + not VS => type-rich (needs H-local/H5)
 |
@@ -89,7 +98,7 @@ F8: E_cl(B_8) >= 17 in stage-1 unsaturated non-finite window
 +-- [CLOSED] G1 sparse-orbit partial results:
 |            G1.1-3, G1d-A/B/C/D, G1e-A/B/C/D/E, G1d/singleton & low-case GAP certificates
 +-- [CLOSED] G2 partial results:
-|            G2-P1/P2, G2b-1/2/3, G2c-1/2, G2d-1/2/3, G2e-1..6: root-class tariff, exp(J2)|2q sharpened small-order lists, q11 extra-root 386 candidates, q9 Z/9 module/mod-3 witness and H-section split, q5 order-10 finite edge
+|            G2-P1/P2, G2b-1/2/3, G2c-1/2, G2d-1/2/3, G2e-1..6, G2f, G2g: root-class tariff, exp(J2)|2q, q11 386 roots /72 2-kernel, q9 binary family CLOSED universally (pair-sum + size-9 scan + 800 pair cert), q5 acyclic finite-tower theorem
 +-- [CLOSED] G3 partial results:
 |            G3-A/B/C, G3b-D/E/F/G, G3c-1/2/3 (incl D29 obstruction), G3d-1/2/3/4/5,
 |            Cor69/70/71/71.1/71.2
@@ -100,6 +109,7 @@ F8: E_cl(B_8) >= 17 in stage-1 unsaturated non-finite window
 |                conjugate-generator bound excluding self-conjugator cases (G3d-5 avoiding form; S3 caveat); decorated-orbit splitting
 |            G3e-1..5: tight g3=g1; |B1(P)|<=|P|/2; ball factorization |B8|<=|B4(P)|^2; slack injection modulo M; level-m twin compression + P-independent orbit bound
 |            G3f-1/A1/A2/3/4/5/7/8: delayed-kernel equivalence, non-finite & p-group corrections, rank elimination, class-2 reduction, M cap, truncated presentation; q11 pure-V finite-stabilizing tight example
+|            G3g-1..10: section-descent/girth monotone/new-short-depth bounds, tight inflation depth, O6 old-lift correction, section-state g=1,2 dichotomy, root-multiplicity M bound, inert no-splitting; class-2 33-group census
 +-- [CLOSURE RULE] G1-D' [CLOSED] + G2 class-budget + G3 stage-1 threshold => F8
 +-- [CLOSURE RULE] F8 alone => T only after Route C scaled SD (or Route A/B) is proved
 ```
@@ -115,14 +125,106 @@ F8: E_cl(B_8) >= 17 in stage-1 unsaturated non-finite window
 - [CLOSED] Route A5 (RA23-RA28 + RA15 correction): audited and integrated 2026-12-17.
 - [CLOSED] Route A6 (RA29-RA35): audited and integrated 2026-12-17.
 - [CLOSED] Route B4 (RB23-RB28): audited and integrated 2026-12-17.
-- [RUNNING] Route C4: fusion defect F_N(R), metric access, nonabelian exponential terms.
+- [CLOSED] Route C4 (C4-1..C4-6): audited and integrated 2026-12-17.
+- [CLOSED] Route C5 (C5-1..C5-6): audited and integrated 2026-12-17.
+- [CLOSED] Route A9 (A9-RA33/36 + tame classification): audited and integrated 2026-12-17.
 - [CLOSED] Route B3 (RB16-RB22): audited and integrated 2026-12-17.
 - [CLOSED] Route C3 (RC3-1..6): audited and integrated 2026-12-17.
 - [CLOSED] Route D (D1-D14 + corrected trichotomy S''): audited and integrated 2026-12-17.
 - [CLOSED] Route D2 (D2-1..D2-12): audited and integrated 2026-12-17.
 - [CLOSED] Route A2 (RA9-RA12) and Route C2 (RC2-1..6): audited and integrated 2026-12-17.
 (Update statuses to CLOSED/OPEN when each reports and is audited.)
-- **Concurrency cap (desktop responsiveness):** active forks limited to 4 heavy agents and instructed to keep CPU light. Suspended 2026-12-17: A7, A8 (resumable). A6, B5, D2 completed; G3g, G2f, G1g resumed when load allowed; active now: C4, G3g, G2f, G1g.
+- [CLOSED] G1g (G1g-A/B + certificates): audited and integrated 2026-12-17.
+- [CLOSED] G1h (G1h-A/B/C + monomial screens): audited and integrated 2026-12-17.
+- [CLOSED] G1i (even dihedral d2 closed, standard dihedral all m>=4 closed; monomial d4,5 obstructions): audited and integrated 2026-12-17.
+- [CLOSED] G2g (universal q9 binary closed, q11 2-kernel/multi probes, q5 acyclic finiteness): audited and integrated 2026-12-17.
+- [CLOSED] G2h (q11 structure/q5 cyclic probes/q9 discrete samples): audited and integrated 2026-12-17.
+- [CLOSED] Route A10 (A10-RA37 conditional infinity mechanism, A10-RA34 infinite-abelianization CSP obstruction, slow-order survey): audited and integrated 2026-12-17.
+- [CLOSED] Route B8 (RB41 two-level M2 bound, RB42 centralizer balls/Fmax lower bounds, RB43 moving-bottom rate gaps, RB44 centralizer-explosion condition): audited and integrated 2026-12-17.
+- [CLOSED] Route D5 (D5-1 sphere-type equivalence, D5-4/5 just-infinite & diagonal subdirect, D5-7 a2t_0a03 closure loop; Grigorchuk/FG growth correction): audited and integrated 2026-12-17.
+- [CLOSED] Route D6 (D6-2 assignment negative audit, D6-4/5 just-infinite reduction, D6-6 local transitivity, D6-7 ternary spine lemma): audited and integrated 2026-12-17.
+- [CLOSED] Route A11 (a2t_a15 SLP to k24, a3t_22a finite, a3t_d50e solvable len3, a3_cafed quotient VF, CSP lower bounds): audited and integrated 2026-12-17.
+- [CLOSED] Route A12 (a2t_a15 portrait collision, a3_cafed relator search, CSP order checks, Basilica data): audited and integrated 2026-12-17.
+- [CLOSED] Route A13 (a2t_a15 parity law, a3_cafed length≤10 search, GS3 r=3 level4 test): audited and integrated 2026-12-17.
+- [CLOSED] Route A14 (a3_cafed non-injectivity via (ABC)^4, Q_fixed 3-state formula, CSP/Basilica data): audited and integrated 2026-12-17.
+- [CLOSED] Route A15 (P amalgam D8 *_C2 (C2×C2) virtually free, G strict quotient via length-20 relator): audited and integrated 2026-12-17.
+- [CLOSED] Route A16 (reduced-P search to syllable10, transducer hierarchy obstruction): audited and integrated 2026-12-17.
+- [CLOSED] Route D9 (D9-1 witnesses, D9-2 Basilica, D9-3 abstract D-A' counterexample, D9-4/5 parity audit): audited and integrated 2026-12-17.
+- [CLOSED] Route D10 (a3_cafed D-A' candidate data, aggregate profile non-closure): audited and integrated 2026-12-17.
+- [CLOSED] Route A17 (syllable12 search, level9 data, parity k≤10): audited and integrated 2026-12-17.
+- [CLOSED] Route A18 (level11 ell3, syllable13 search, descriptor conflict): audited and integrated 2026-12-17.
+- [CLOSED] Route D11 (D11-1 a3_cafed recursions, D11-2 kernels, D11-4 descriptor conflict): audited and integrated 2026-12-17.
+- [CLOSED] Route B9 (RB45 centralizer rate form, RB46 injective collapse with RB46.2 correction, RB47 exact W4 absorption U): audited and integrated 2026-12-17.
+- [CLOSED] Route B10 (corrected composite sandwich, five-token TI reduction, exact shell recurrence RB50): audited and integrated 2026-12-17.
+- [CLOSED] Route B11 (RB51 all-D [X,W]=1 proved, RB52 successive commuters, RB53 cumulative clarification): audited and integrated 2026-12-17.
+- [CLOSED] Route B12 (RB54 V,Z all-D commutation, RB55 free-deficit fiber bound, RB56 restatement): audited and integrated 2026-12-17.
+- [CLOSED] Route B13 (RB57 exact W2 centralizer, RB58 free-deficit stabilization, RB59 class monotonicity): audited and integrated 2026-12-17.
+- [CLOSED] Route B14 (RB60 length13 commuters/index3, RB61 kernel-girth equivalence, RB62 diagonal class criterion): audited and integrated 2026-12-17.
+- [CLOSED] Route B15 (RB63 R14 census/index3, RB64 relator/kernel girth bounds, RB65): audited and integrated 2026-12-17.
+- [CLOSED] Route B16 (RB66 all-D R13 commutation, RB67 girth sandwich, RB68 restatement): audited and integrated 2026-12-17.
+- [CLOSED] Route B17 (RB69 universal product growth + rate criterion γ<β/2, R14 lifting census): audited and integrated 2026-12-17.
+- [CLOSED] Route B18 (RB71 centralizer upper bounds + D_δ bounded ⇒γ=0, W2/W3 full orders): audited and integrated 2026-12-17.
+- [CLOSED] Route B19 (RB74 exact girtths, RB75 lift obstruction/cost census): audited and integrated 2026-12-17.
+- [CLOSED] Route B20 (RB77 commutator image/fixed kernel/cycle recurrence, short-ball kernel bound): audited and integrated 2026-12-17.
+- [CLOSED] Route B21 (corrected commutator image formula, D4 surjectivity, K2^α ball sparse): audited and integrated 2026-12-17.
+- [CLOSED] Route B22 (RB82 sparse K balls/bound45, RB83 D5 kernel-power lifts): audited and integrated 2026-12-17.
+- [CLOSED] Route B23 (RB85 D5 surjectivity, RB86 K4-6 trivial≤R20): audited and integrated 2026-12-17.
+- [CLOSED] Route B24 (RB88 D6 power lifts, RB89 h_j intervals): audited and integrated 2026-12-17.
+- [CLOSED] Route B25 (PROVED all-D centralizer surjectivity RB91 and exact order recursion): audited and integrated 2026-12-17.
+- [CLOSED] Route B26 (RB94 section localization, RB95 lamplighter probe): audited and integrated 2026-12-17.
+- [CLOSED] Route B27 (RB97 segment dichotomy, RB98 cycle spectra): audited and integrated 2026-12-17.
+- [CLOSED] Route B28 (RB100 counting obstruction, RB101 lamplighter girths): audited and integrated 2026-12-17.
+- [CLOSED] Route B29 (RB103 support localization, RB105 rate correction, RB104/106): audited and integrated 2026-12-17.
+- [CLOSED] Route B30 (RB107 D_δ≥1+floor(log_3(2R)) proves bounded D_δ impossible; RB108 relator-split nonbase K_5^α length72<81, h_5≤72): audited and integrated 2026-12-17.
+- [CLOSED] G1j (metabelian conjugacy criterion, regular/alt/decorated exact E_cl, monomial d4,5 screens): audited and integrated 2026-12-17.
+- [CLOSED] G1k (odd-m two-orbit decorated closure, odd D_m action classification, regular Rsub proof, monomial screens): audited and integrated 2026-12-17.
+- [CLOSED] G1l (even-m two-orbit closure, multi-orbit projection/O4, regular Phi_2 scope, monomial screens): audited and integrated 2026-12-17.
+- [CLOSED] G1m (regular exception certificates, D5 two-reflection exhaustive, G1m-A orbit preservation/O4, G1m-B monomial kernel reduction): audited and integrated 2026-12-17.
+- [CLOSED] G1n (G1n-A/B kernel-branch and level-truncation lifting, D5 decorated table closed, random regular certificates): audited and integrated 2026-12-17.
+- [CLOSED] G1o (kernel-branch audit/hypothesis K, m4 regular d2 mod8 exhaustive, decorated D5 level2 closures): audited and integrated 2026-12-17.
+- [CLOSED] Route C8 (ball domination/diameter obstruction, H1-H4 hierarchy, abelian/nonabelian layer bounds, wreath obstruction, chief-layer criterion, collision correction): audited and integrated 2026-12-17.
+- [CLOSED] Route C9 (C9-1 H2/H3/H4 obstructions, C9-2 lamplighter H3/H4, C9-3 just-infinite G'' obstruction, C9-4 refined chief bound, C9-5 supercritical correction): audited and integrated 2026-12-17.
+- [CLOSED] Route C10 (C10-1 entropy dilution, C10-2 H2-o criterion, C10-3 ball-local inner bound, Basilica L5 data): audited and integrated 2026-12-17.
+- [CLOSED] Route C11 (C11-1 approximate-kernel H2-o, C11-2 solvable o_N>1, C11-3 Basilica G'' recurrence): audited and integrated 2026-12-17.
+- [CLOSED] Route C12 (C12-1 lower-central stratification, C12-2 second-moment H2-o, C12-3 o_N=2 family, C12-4 unconditional Basilica weak branch): audited and integrated 2026-12-17.
+- [CLOSED] Route C13 (C13-1 fixed-stratum obstruction, C13-2 masses, C13-3 Basilica test, C13-4 p-group scan): audited and integrated 2026-12-17.
+- [CLOSED] Route C14 (C14-1 o_{Q'}≥p², C14-2 single-stratum reduction): audited and integrated 2026-12-17.
+- [CLOSED] Route C15 (C15-1 p=2 o=4 reduction, C15-2 shallow-stratum obstruction): audited and integrated 2026-12-17.
+- [CLOSED] Route C16 (C16-1 p=2 o=4 module/scan, C16-2 exponential factor requirement): audited and integrated 2026-12-17.
+- [CLOSED] Route D12 (D12-1 conditional H_N VS, D12-3 alternating GS3, D12-4 cycle-type period failure): audited and integrated 2026-12-17.
+- [CLOSED] Route D13 (PROVED a3_cafed normalization of XOR T and G'''=1; D-A′ candidate resolved): audited and integrated 2026-12-17.
+- [CLOSED] Route D14 (D14-1 infinite rigid candidates removed, D14-2 GS3 rigid element, D14-3 a2t transient kernels): audited and integrated 2026-12-17.
+- [CLOSED] Route C19 (C19-1 centralizer-of-subgroup class bound; small abelian-subgroup enumeration; all-n mass/index open): audited and integrated 2026-12-17.
+- [CLOSED] Route D15 (D15-1 GS3 h∈G′ deep rigid copies; D15-4 a2t two-level drop via T_a²=id; D15-3 new candidate a3_094aa47880; D15-5 transient kernels levels4-8): audited and integrated 2026-12-17.
+- [CLOSED] G1p (**REFUTED F8 as stated** via 8 D3 two-reflection counterexamples; monomial K/K' refuted; regular orbit exhaustion): audited and integrated 2026-12-17.
+- [CLOSED] G1q (diagnosed D3 counterexamples, proposed F8-H8 repair excluding |P|≤11): audited and integrated 2026-12-17.
+- [CLOSED] Route A20 (a3_cafed derived structure, G_n'' elementary abelian through n9, ell3 n≤11): audited and integrated 2026-12-17.
+- [CLOSED] Route A21 (G''≤St3, finite diagonal depth-3 sections, conditional DIAG3): audited and integrated 2026-12-17.
+- [CLOSED] Route A22 (exact partial diagonal sections/commutators, finite structural pattern, AB order evidence): audited and integrated 2026-12-17.
+- [CLOSED] Route A23 (PROVED D_m=H_m theorem: a3_cafed infinite solvable length3, G'' abelian, DIAG3 all n): audited and integrated 2026-12-17.
+- [CLOSED] Route A24 (PROVED all-k Q_fixed=0 and a2t_a15 infinite): audited and integrated 2026-12-17.
+- [CLOSED] Route A25 (a2t_a15 proved ell(G)≥5 and finite structure n≤8): audited and integrated 2026-12-17.
+- [CLOSED] Route A26 (GS3 quotient reduction |G/G''|≤729⇒St(3)≤G''; Basilica WB-R weak branch monotone only; binary a3 candidates level7 linear-ell pattern): audited and integrated 2026-12-17.
+- [CLOSED] Route A27 (PROVED GS3 CSP St(3)≤G″ and FG r=3 CSP St(3)≤G″=K′ via Fox SNF order81 certificates; Grig 128≤|G/G″|≤256; binary level8 data): audited and integrated 2026-12-17.
+- [CLOSED] Route A28 (PROVED Grigorchuk |G/G″|=128 & St(4)≤G″ via Lyndon SNF16; PROVED St(5)≤K′ via RS SNF64 optimal r5; binary a3_b AB/AC infinite order all-n; a3_cc no all-n full cycle): audited and integrated 2026-12-17.
+- [CLOSED] Route A29 (PROVED both binary candidates infinite order, Z² subgroup, NOT virtually free, level-transitive all n; exact order recurrences; Basilica ell8=6 and projection reduction): audited and integrated 2026-12-17.
+- [RUNNING] Route A30: binary solvability/all-n ell/branching via derived support copies, Basilica ell(P_n) bound/WB-R, D′-NF.
+- [CLOSED] Route B31 (RB109 prime-power girth caps g_j≤L_j~e^j; RB110 exact support/orbit counts incl j7 K7^α length632<729; RB111 RB108 templates o(R); RB112 D_δ,D_f lower bounds and coefficient obstruction): audited and integrated 2026-12-17.
+- [CLOSED] Route B32 (PROVED RB113 universal length-18 relator in every W_j, R_def≤18; RB114 first-failure packing/test; RB115 Θ(√R) class increment; RB116 negative search): audited and integrated 2026-12-17.
+- [CLOSED] Route B33 (PROVED RB117 first-failure bound J(w)≤4|w|+4, law decidability, g_j≥ceil((j-4)/4), D_δ≤8R+5=O(R); RB118 conjugate fixed-point families; RB119 lamplighter shell ratio1): audited and integrated 2026-12-17.
+- [CLOSED] Route B34 (PROVED RB120 RB118 product-sum expression o(R); RB121 sharper stability m>l+5 & h=2 local-identity lemma; RB122 small-X sector global exp(o(R)) partial): audited and integrated 2026-12-17.
+- [RUNNING] Route B35: arbitrary large-X K_j^α upper/product count, D_f(R) upper/shell, superlinear girth/exact g4-6.
+- [CLOSED] Route C20 (PROVED C20-1 maximal abelian index ≥exp(cR) in Basilica unconditional / Grig+GS3 conditional; C20-2 centralizer-rate criterion; C20-3 o_{Q'}≠4 ⇒ o_{Q'}≥8 for finite 2-groups): audited and integrated 2026-12-17.
+- [CLOSED] Route C21 (conditional Basilica S1-S3 sharp rates and ball-fraction threshold; M5=8192 correction; nonabelian A→center reduction; free lift excess; conditional depth10 separation): audited and integrated 2026-12-17.
+- [CLOSED] Route C22 (PROVED all-n Basilica S1-S3 and bounded center |Z(N_n)|=4; all C21 rates unconditional; exact G5 BFS all A5≤32 excess max8; conditional E_k≤9 positive rate): audited and integrated 2026-12-17.
+- [RUNNING] Route C23: all-n lift-excess E_k / strict ball-access threshold, H2/H2-o and λ_n, proper-subgroup centers/deep strata/C12-3.
+- [CLOSED] Route D16 (PROVED a2t_a15 trivial rigid stabilizers all-n + z involution; a3_094aa47880 all-n pro-2 + TgT=g^{-1}; GS3/Basilica infinite rigid stabilizers; corrected D15 reversed-word orders): audited and integrated 2026-12-17.
+- [CLOSED] Route D17 (PROVED a2t_a15 [z,y] order3 + virtually free HNN quotient, injectivity open; corrected a3 g order16/u order128; q_n rigid elements all n, finite certs n≤6; D-C obstructions): audited and integrated 2026-12-17.
+- [CLOSED] Route D18 (PROVED a2t_a15 u²=1, HNN not injective, amalgam A=S3 *_<z> V4 injectivity open; PROVED all-n a3 support depth q_n=2n+9 ⇒ infinite torsion rist(0) and G infinite): audited and integrated 2026-12-17.
+- [RUNNING] Route D19: a2t_a15 A→G injectivity/classification, a3_094aa47880 unbounded order/solvability/VF, D-C exponential family/localization.
+- **Concurrency cap (desktop responsiveness):** active forks limited to 4 heavy agents and instructed to keep CPU light. Completed: A6–A29, B5–B34, C4–C22, D2–D18, G1g–G1q, G2f–G2h, G3g. Active now: A30, B35, C23, D19.
+- [CLOSED] Route D7 (D7-1 realizability obstruction, D7-2 Basilica B_n' data, D7-3 D-A' reduction, D7-4/5 spine audit): audited and integrated 2026-12-17.
+- [CLOSED] Route D8 (D8-1 faithful windows, D8-2 Basilica distortion data, D8-3 scan, D8-4 aggregate parity profile): audited and integrated 2026-12-17.
 
 ## Latest closed milestones
 - Lemmas 1-71 + Theorems A-D, 58, 62, 64, 66, 67, 72; Cor 69/69.2/70/71.1/71.2.
@@ -138,7 +240,13 @@ F8: E_cl(B_8) >= 17 in stage-1 unsaturated non-finite window
   tight-budget collapse/delay tariffs, D29 obstruction characterization;
   G3e tight state count/symmetric-ball/ball factorization/slack injection/
   twin compression; D_m boundary sharpness; G3 still open O1..O8.
-- Routes: RA1-RA28 (A2/A3/A5 add RA9-28), RB1-RB28 (B2/B3/B4 add RB10-28), RC1-RC3 + RC2-1..6 + RC3-1..6 + RC3-2', Route D D1-D14, Thm72.
+- Route A: RA1-RA37 (A2/A3/A5/A6/A9/A10 add RA9-37); a3_cafed settled infinite solvable length 3 (A23); a2t_a15 infinite (A24), ell≥5 (A25); GS3 quotient reduction n3-4 |G/G″|=729 (A26); binary a3 candidates level7 linear-ell data (A26).
+- Route B: RB1-RB108; RB91 all-D centralizer surjectivity; RB103 support localization; RB105 rate correction; RB107 D_δ≥1+floor(log_3(2R)) (bounded D_δ impossible); RB108 relator-split nonbase K_5^α length72<81.
+- Route C: RC1-RC3 + RC2-1..6 + RC3-1..6 + RC3-2'; C19-1 subgroup-centralizer class bound; C18 quotient data; H2/H2-o and o_{Q'}=4 open.
+- Route D: D1-D15; D13/D14 resolvents; D15-1 GS3 deep rigid copies; D15-4 a2t_a15 two-level drop; D15-3 new candidate a3_094aa47880; transient rigid kernels levels 4-8.
+- F8 side: G1-D′ closed; G1p refuted universal F8 and monomial K/K′; G1q proposed F8-H8 repair; q9 binary H-section closed; remaining G2/G3 scope conditional on repair.
+- Latest closures (2026-12-17 afternoon): A27/A28 settled all explicit CSPs (GS3/FG Fox SNF81; Grig St4≤G″ Lyndon SNF16, St5≤K′ RS SNF64); A29 proved both binary a3 candidates infinite, Z², not VF, level-transitive all n; C20 proved abelian-index bounds and o_{Q′}≥8; C22 proved all-n Basilica S1-S3 and bounded center; D16-D18 proved a2t_a15 trivial rigid stabilizers, u²=1, corrected amalgam quotient S3 *_<z> V4, a3_094aa47880 exact g16/u128 and infinite torsion rist(0); B31-B34 proved RB107-RB122 including universal relator r0, RB117 first-failure bound/linear girth, RB118 conjugate families, RB120 product-sum o(R).
+- Thm72 and assembly recipes in proof_ledger §9 remain the closure rules.
 
 ## How to use this board
 1. Pick an OPEN GOAL branch (or a RUNNING result when it lands).

@@ -1,0 +1,162 @@
+{
+ "source": "routeB12_commuter_parity",
+ "Dmax": 100,
+ "words": {
+  "V": {
+   "word": [
+    1,
+    1,
+    0,
+    3,
+    3,
+    2,
+    3,
+    3,
+    2,
+    1,
+    1
+   ],
+   "length": 11,
+   "all_points_match": true,
+   "all_sections_free_trivial": true,
+   "all_schedules_stable_vs_D5": true,
+   "selected": [
+    {
+     "D": 2,
+     "count": 4,
+     "match": true,
+     "free": true,
+     "stable": true
+    },
+    {
+     "D": 3,
+     "count": 4,
+     "match": true,
+     "free": true,
+     "stable": true
+    },
+    {
+     "D": 4,
+     "count": 4,
+     "match": true,
+     "free": true,
+     "stable": true
+    },
+    {
+     "D": 5,
+     "count": 4,
+     "match": true,
+     "free": true,
+     "stable": true
+    },
+    {
+     "D": 10,
+     "count": 4,
+     "match": true,
+     "free": true,
+     "stable": true
+    },
+    {
+     "D": 30,
+     "count": 4,
+     "match": true,
+     "free": true,
+     "stable": true
+    },
+    {
+     "D": 60,
+     "count": 4,
+     "match": true,
+     "free": true,
+     "stable": true
+    },
+    {
+     "D": 100,
+     "count": 4,
+     "match": true,
+     "free": true,
+     "stable": true
+    }
+   ]
+  },
+  "Z": {
+   "word": [
+    1,
+    1,
+    0,
+    0,
+    3,
+    3,
+    2,
+    3,
+    3,
+    0,
+    1,
+    1
+   ],
+   "length": 12,
+   "all_points_match": true,
+   "all_sections_free_trivial": true,
+   "all_schedules_stable_vs_D5": true,
+   "selected": [
+    {
+     "D": 2,
+     "count": 4,
+     "match": true,
+     "free": true,
+     "stable": true
+    },
+    {
+     "D": 3,
+     "count": 5,
+     "match": true,
+     "free": true,
+     "stable": true
+    },
+    {
+     "D": 4,
+     "count": 5,
+     "match": true,
+     "free": true,
+     "stable": true
+    },
+    {
+     "D": 5,
+     "count": 5,
+     "match": true,
+     "free": true,
+     "stable": true
+    },
+    {
+     "D": 10,
+     "count": 5,
+     "match": true,
+     "free": true,
+     "stable": true
+    },
+    {
+     "D": 30,
+     "count": 5,
+     "match": true,
+     "free": true,
+     "stable": true
+    },
+    {
+     "D": 60,
+     "count": 5,
+     "match": true,
+     "free": true,
+     "stable": true
+    },
+    {
+     "D": 100,
+     "count": 5,
+     "match": true,
+     "free": true,
+     "stable": true
+    }
+   ]
+  }
+ },
+ "wall_s": 0.049
+}

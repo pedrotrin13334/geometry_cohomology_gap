@@ -1,0 +1,80 @@
+{
+ "generated_by": "scripts/routeA30_basilica.py",
+ "status_labels": "PROVED all-n via C22 S1-S3 + finite bases; GAP logs/checks COMPUTATIONAL confirmation only",
+ "symbolic_identities": {
+  "a^2": {
+   "word": "aa",
+   "root_swap": false,
+   "sections": [
+    "b",
+    "b"
+   ]
+  },
+  "b": {
+   "word": "b",
+   "root_swap": false,
+   "sections": [
+    "1",
+    "a"
+   ]
+  },
+  "c=[a,b]": {
+   "word": "abAB",
+   "root_swap": false,
+   "sections": [
+    "baB",
+    "A"
+   ]
+  },
+  "y=bab^-1": {
+   "word": "baB",
+   "root_swap": true,
+   "sections": [
+    "a",
+    "bA"
+   ]
+  }
+ },
+ "R_m_derived_logs": {},
+ "S_m_derived_logs": {},
+ "P_n_derived_lengths_n4_9": {},
+ "containment_checks": {
+  "pi0_Rm_prime_contains_S_(m-1)": {},
+  "pi0_S_l_surjects_G_(l-1)": {}
+ },
+ "base_ell_1_3": {
+  "1": 1,
+  "2": 2,
+  "3": 2
+ },
+ "proved_lower_bound_ell_n": {
+  "recurrence": "ell_n >= ell_{n-3} + 2 for all n>=4",
+  "closed_form": "ell_n >= ceil(2n/3) for all n>=1",
+  "values_1_15": {
+   "1": 1,
+   "2": 2,
+   "3": 2,
+   "4": 3,
+   "5": 4,
+   "6": 4,
+   "7": 5,
+   "8": 6,
+   "9": 6,
+   "10": 7,
+   "11": 8,
+   "12": 8,
+   "13": 9,
+   "14": 10,
+   "15": 10
+  },
+  "WB_R_follows": "ell_{n+3} >= ell_n + 2 for all n>=1"
+ },
+ "proof_chain": {
+  "label": "PROVED (uses C22 S1-S3 as proved black box; finite bases exact)",
+  "lemma_1": "P_n=pi_0(N_n)=R_{n-1}=<N_{n-1},a_{n-1}> for n>=2.",
+  "lemma_2": "For m>=3, pi_0(R_m') contains S_{m-1}=<N_{m-1},a_{m-1}^2>; hence ell(R_m) >= 1 + ell(S_{m-1}).",
+  "lemma_3": "For l>=2, pi_0(S_l)=G_{l-1}; hence ell(S_l)>=ell_{l-1}.",
+  "conclusion": "ell_n >= 2 + ell_{n-3} for n>=4; with ell_1=1, ell_2=ell_3=2, ell_n>=ceil(2n/3), ell(P_n)>=ceil((2n-3)/3), and WB-R holds for every n>=1.",
+  "P_8_P_9_note": "New computations: P_8 (=R_7) and P_9 (=R_8) both have derived length 5, meeting target 5; P_9 is predicted by R_8 logs obtained via the proved equality P_n=R_{n-1}."
+ }
+}

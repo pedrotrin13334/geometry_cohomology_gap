@@ -1,0 +1,120 @@
+{
+ "rootonly_dihedral_odd": [
+  {
+   "m": 9,
+   "rot_reached": 9,
+   "refl_reached": 9,
+   "rotation_classes": 5,
+   "reflection_classes": 1,
+   "E_cl_B8": 6,
+   "D_m_order": 18,
+   "finite_stabilization": true,
+   "below_17": true
+  },
+  {
+   "m": 15,
+   "rot_reached": 15,
+   "refl_reached": 15,
+   "rotation_classes": 8,
+   "reflection_classes": 1,
+   "E_cl_B8": 9,
+   "D_m_order": 30,
+   "finite_stabilization": true,
+   "below_17": true
+  },
+  {
+   "m": 21,
+   "rot_reached": 17,
+   "refl_reached": 15,
+   "rotation_classes": 9,
+   "reflection_classes": 1,
+   "E_cl_B8": 10,
+   "D_m_order": 42,
+   "finite_stabilization": true,
+   "below_17": true
+  },
+  {
+   "m": 31,
+   "rot_reached": 17,
+   "refl_reached": 15,
+   "rotation_classes": 9,
+   "reflection_classes": 1,
+   "E_cl_B8": 10,
+   "D_m_order": 62,
+   "finite_stabilization": true,
+   "below_17": true
+  },
+  {
+   "m": 41,
+   "rot_reached": 17,
+   "refl_reached": 15,
+   "rotation_classes": 9,
+   "reflection_classes": 1,
+   "E_cl_B8": 10,
+   "D_m_order": 82,
+   "finite_stabilization": true,
+   "below_17": true
+  },
+  {
+   "m": 101,
+   "rot_reached": 17,
+   "refl_reached": 15,
+   "rotation_classes": 9,
+   "reflection_classes": 1,
+   "E_cl_B8": 10,
+   "D_m_order": 202,
+   "finite_stabilization": true,
+   "below_17": true
+  }
+ ],
+ "rootonly_dihedral_even": [
+  {
+   "m": 10,
+   "rot_reached": 10,
+   "refl_reached": 10,
+   "rotation_classes": 6,
+   "reflection_classes": 2,
+   "E_cl_B8": 8,
+   "D_m_order": 20,
+   "finite_stabilization": true,
+   "below_17": true
+  },
+  {
+   "m": 20,
+   "rot_reached": 17,
+   "refl_reached": 15,
+   "rotation_classes": 9,
+   "reflection_classes": 2,
+   "E_cl_B8": 11,
+   "D_m_order": 40,
+   "finite_stabilization": true,
+   "below_17": true
+  },
+  {
+   "m": 40,
+   "rot_reached": 17,
+   "refl_reached": 15,
+   "rotation_classes": 9,
+   "reflection_classes": 2,
+   "E_cl_B8": 11,
+   "D_m_order": 80,
+   "finite_stabilization": true,
+   "below_17": true
+  }
+ ],
+ "max_rootonly_E_cl_odd": 10,
+ "max_rootonly_E_cl_even": 11,
+ "obstruction_statement": "Trivial/root-only sections give large-orbit dihedral automata with E_cl<=10 (odd) or <=12 (even) but finite level stabilization G_m=D_m; unconditional E_cl>=17 for arbitrary decorations is false. Standard nondegenerate self-sections are proved closed (odd all m, even m>=4).",
+ "scope_ledger": {
+  "PROVED_standard_dihedral_odd": true,
+  "PROVED_standard_dihedral_even_m_ge_4": true,
+  "COMPUTATIONAL_standard_dihedral_m2_outside_window": true,
+  "PROVED_abelian_cyclic_general_generators": true,
+  "PROVED_monomial_d_ge_6_root_classes_arbitrary_sections": true,
+  "COMPUTATIONAL_monomial_d4_d5_screens": true,
+  "GOAL_arbitrary_generating_sets_nonregular_actions": true,
+  "GOAL_decorated_orbit_columns_O4": true,
+  "GOAL_monomial_d4_d5_uniform_all_tables": true
+ },
+ "seconds": 9.965896606445312e-05
+}

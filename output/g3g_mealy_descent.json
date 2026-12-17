@@ -1,0 +1,264 @@
+{
+ "script": "scripts/g3g_mealy_descent.py",
+ "part_A_q11_pure_V_section_descent": {
+  "A": 22,
+  "g1_effective_nontrivial_roots": 2,
+  "B8_sizes": [
+   1,
+   4,
+   10,
+   22,
+   44,
+   84,
+   156,
+   286,
+   520
+  ],
+  "B8_G2": 520,
+  "B7_G2": 286,
+  "ratio_B8_B7": 1.8181818181818181,
+  "beta": 0.7817286014469341,
+  "nonidentity_kernel_elements_in_B8": 0,
+  "number_multi_fibers": 54,
+  "min_same_root_pair_length": 12,
+  "sample_collision": {
+   "fiber_root_first_letter_image_perm": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    21,
+    20,
+    1,
+    0
+   ],
+   "len_w1": 4,
+   "len_w2": 8,
+   "kernel_word_length": 12,
+   "kernel_word": [
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     2,
+     -1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     -1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     2,
+     -1
+    ]
+   ]
+  },
+  "split_rigidity": {
+   "split": [
+    6,
+    6
+   ],
+   "u_and_vinv_same_root": true,
+   "u_and_vinv_distinct_in_G2": true,
+   "kernel_word_eval_identity": false,
+   "kernel_word_eval_nonidentity": true,
+   "root_u": [
+    1,
+    0,
+    3
+   ],
+   "root_v": [
+    1,
+    0,
+    3
+   ]
+  },
+  "M2_squared_identity": true,
+  "root_M_order2_nontrivial": true,
+  "sections_in_{I,M}": true,
+  "section_state_indices": [
+   0,
+   2
+  ],
+  "L2_cap_J2_trivial": true,
+  "finite_stabilization_by_Cor25_1": true,
+  "stage1_numerical": {
+   "beta_gt_0.6": true,
+   "ratio_gt_1.5": true,
+   "ball_ge_122": true,
+   "saturation_lt_0.5_using_GAP_order_11534336": true
+  }
+ },
+ "part_B_11adic_odometer_persistent_length11": {
+  "A": 11,
+  "level_checks_a11_root_identity_and_persistent": {
+   "level_1": {
+    "a11_is_identity": true,
+    "a11_nontrivial": false
+   },
+   "level_2": {
+    "a11_is_identity": false,
+    "a11_nontrivial": true
+   },
+   "level_3": {
+    "a11_is_identity": false,
+    "a11_nontrivial": true
+   }
+  },
+  "group_order_level2": 121,
+  "ball_B8_G2": 17,
+  "E_cl_G2": 17,
+  "E_P": 11,
+  "beta": 0.354151668007027,
+  "note": "a^11 has length 11, root identity, and is nontrivial at every level m>=2; so a non-finite automaton can carry the same delayed kernel word 9..16 forever (old-lift sense). It fails tightness/class budget: E_cl=17>16, beta<0.6."
+ },
+ "part_C_3adic_odometer_section_chain": {
+  "A": 3,
+  "word": "a^9 (length 9)",
+  "checks": {
+   "root_trivial": true,
+   "level2_trivial": true,
+   "level3_nontrivial": true
+  },
+  "sections": {
+   "letter_0": {
+    "raw_section_track_length": 9,
+    "reduced_section_word": [
+     1,
+     1,
+     1
+    ],
+    "reduced_section_length": 3,
+    "active_a_count": 3,
+    "all_entries_in_{I,a}": true,
+    "reduced_word_is_a_power": true,
+    "section_depth2_nontrivial": true,
+    "section_root_trivial": true
+   },
+   "letter_1": {
+    "raw_section_track_length": 9,
+    "reduced_section_word": [
+     1,
+     1,
+     1
+    ],
+    "reduced_section_length": 3,
+    "active_a_count": 3,
+    "all_entries_in_{I,a}": true,
+    "reduced_word_is_a_power": true,
+    "section_depth2_nontrivial": true,
+    "section_root_trivial": true
+   },
+   "letter_2": {
+    "raw_section_track_length": 9,
+    "reduced_section_word": [
+     1,
+     1,
+     1
+    ],
+    "reduced_section_length": 3,
+    "active_a_count": 3,
+    "all_entries_in_{I,a}": true,
+    "reduced_word_is_a_power": true,
+    "section_depth2_nontrivial": true,
+    "section_root_trivial": true
+   }
+  },
+  "descent_chain_verified": true
+ },
+ "part_D_tight_non_twin_A4_C2": {
+  "A": 4,
+  "out": [
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   [
+    1,
+    0,
+    3,
+    2
+   ]
+  ],
+  "trans": [
+   [
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    1,
+    1,
+    0,
+    0
+   ]
+  ],
+  "root_order": 2,
+  "g1_effective_nontrivial_roots": 1,
+  "section_states": [
+   0,
+   1
+  ],
+  "T2_squared_identity": true,
+  "T3_squared_identity": true,
+  "group_order_level2": 2,
+  "group_order_equals_P": true,
+  "B8_level2": 2,
+  "E_cl_level2": 2,
+  "E_P_root_C2": 2,
+  "tight": true,
+  "non_twin_decorated_orbits": true,
+  "finite_stabilization_by_Cor25_1": true,
+  "conclusion": "g=1 tight non-twin example: no class splitting, T^2=1, L_2={1,T_2} cyclic order 2 with nontrivial root, levels stabilize at G_2=G_1=P; fails stage-1 beta."
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "generated": "2026-12-17T17:35:36Z",
+ "source": "routeC13_kernel_test",
+ "automaton": "basilica",
+ "depth_used": 10,
+ "separation_note": "C5-5 pattern shortest level-10 kernel word ~16 > 8=maxR, so depth-10 quotient separates B_8 (small-level test only).",
+ "max_radius": 8,
+ "ball_sizes": {
+  "0": 1,
+  "1": 5,
+  "2": 17,
+  "3": 53,
+  "4": 153,
+  "5": 421,
+  "6": 1125,
+  "7": 2945,
+  "8": 7545
+ },
+ "complete": true,
+ "capped": false,
+ "ball_size_Rmax": 7545,
+ "Q_2_order": 8,
+ "number_of_depth2_images": 8,
+ "kernel_ball_B_maxR_cap_St2": 1329,
+ "log_kernel_ball": 7.192182058713246,
+ "collision_second_moment": 8469281,
+ "collision_over_ball": 1122.502451954937,
+ "collision_over_ball_sq": 0.14877434750893798,
+ "max_fibre": 1368,
+ "log_col_minus_log_ball": 7.023315803983678,
+ "a_pow_n": 4,
+ "seconds": 0.66
+}

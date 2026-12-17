@@ -1,0 +1,176 @@
+{
+ "source": "routeD8_parity",
+ "rows_k0_6": [
+  {
+   "length": 1,
+   "root": [
+    0,
+    2,
+    1
+   ],
+   "fixed_letter": 0,
+   "y_parity": 1,
+   "C_mod2": [
+    0,
+    0,
+    1
+   ],
+   "Q_mod2": [
+    1,
+    1,
+    0
+   ],
+   "C_fixed": 0,
+   "Q_fixed": 1,
+   "Q_fixed_formula": 1,
+   "k": 0
+  },
+  {
+   "length": 2,
+   "root": [
+    2,
+    1,
+    0
+   ],
+   "fixed_letter": 1,
+   "y_parity": 1,
+   "C_mod2": [
+    0,
+    1,
+    1
+   ],
+   "Q_mod2": [
+    1,
+    0,
+    0
+   ],
+   "C_fixed": 1,
+   "Q_fixed": 0,
+   "Q_fixed_formula": 0,
+   "k": 1
+  },
+  {
+   "length": 4,
+   "root": [
+    0,
+    2,
+    1
+   ],
+   "fixed_letter": 0,
+   "y_parity": 1,
+   "C_mod2": [
+    1,
+    1,
+    0
+   ],
+   "Q_mod2": [
+    0,
+    0,
+    1
+   ],
+   "C_fixed": 1,
+   "Q_fixed": 0,
+   "Q_fixed_formula": 0,
+   "k": 2
+  },
+  {
+   "length": 8,
+   "root": [
+    2,
+    1,
+    0
+   ],
+   "fixed_letter": 1,
+   "y_parity": 1,
+   "C_mod2": [
+    0,
+    1,
+    1
+   ],
+   "Q_mod2": [
+    1,
+    0,
+    0
+   ],
+   "C_fixed": 1,
+   "Q_fixed": 0,
+   "Q_fixed_formula": 0,
+   "k": 3
+  },
+  {
+   "length": 16,
+   "root": [
+    0,
+    2,
+    1
+   ],
+   "fixed_letter": 0,
+   "y_parity": 1,
+   "C_mod2": [
+    1,
+    1,
+    0
+   ],
+   "Q_mod2": [
+    0,
+    0,
+    1
+   ],
+   "C_fixed": 1,
+   "Q_fixed": 0,
+   "Q_fixed_formula": 0,
+   "k": 4
+  },
+  {
+   "length": 32,
+   "root": [
+    2,
+    1,
+    0
+   ],
+   "fixed_letter": 1,
+   "y_parity": 1,
+   "C_mod2": [
+    0,
+    1,
+    1
+   ],
+   "Q_mod2": [
+    1,
+    0,
+    0
+   ],
+   "C_fixed": 1,
+   "Q_fixed": 0,
+   "Q_fixed_formula": 0,
+   "k": 5
+  },
+  {
+   "length": 64,
+   "root": [
+    0,
+    2,
+    1
+   ],
+   "fixed_letter": 0,
+   "y_parity": 1,
+   "C_mod2": [
+    1,
+    1,
+    0
+   ],
+   "Q_mod2": [
+    0,
+    0,
+    1
+   ],
+   "C_fixed": 1,
+   "Q_fixed": 0,
+   "Q_fixed_formula": 0,
+   "k": 6
+  }
+ ],
+ "period2_profile_observed": true,
+ "Q_fixed_zero_k1_6": true,
+ "status": "computational; all-k proof of period-2 aggregate profile remains GOAL"
+}

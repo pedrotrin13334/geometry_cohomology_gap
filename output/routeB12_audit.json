@@ -1,0 +1,69 @@
+{
+ "source": "routeB12_audit",
+ "all_checks_ok": true,
+ "checks": {
+  "V_Z_sections_free_through_D60": true,
+  "V_Z_schedules_stable_through_D60": true,
+  "V_Z_direct_commutation_W1_6": true,
+  "V_Z_explicit_depth_rules_match_D100": true,
+  "subgroup_X_W_V_Z_size_32400": true,
+  "XWVZ_covers_all_27_R12_commuters": true,
+  "free_deficit_upper_bounds": true
+ },
+ "centralizer_summary": {
+  "universal_generators": [
+   "X",
+   "W(len10)",
+   "V(len11)",
+   "Z(len12)"
+  ],
+  "subgroup_size_W2_XWVZ": 32400,
+  "W2_commuters_R12": 27
+ },
+ "free_deficit_bound_rows": [
+  {
+   "model": "alternating",
+   "D": 3,
+   "ball_top": 117961,
+   "ball_quotient": 82141,
+   "free_deficit_top": 136,
+   "free_deficit_quotient": 35956,
+   "upper_N": 35821,
+   "actual_N": 32,
+   "ok": true
+  },
+  {
+   "model": "alternating",
+   "D": 4,
+   "ball_top": 117961,
+   "ball_quotient": 117961,
+   "free_deficit_top": 136,
+   "free_deficit_quotient": 136,
+   "upper_N": 1,
+   "actual_N": 1,
+   "ok": true
+  },
+  {
+   "model": "fixed5",
+   "D": 3,
+   "ball_top": 84753,
+   "ball_quotient": 82009,
+   "free_deficit_top": 33344,
+   "free_deficit_quotient": 36088,
+   "upper_N": 2745,
+   "actual_N": 5,
+   "ok": true
+  },
+  {
+   "model": "fixed5",
+   "D": 4,
+   "ball_top": 84753,
+   "ball_quotient": 84753,
+   "free_deficit_top": 33344,
+   "free_deficit_quotient": 33344,
+   "upper_N": 1,
+   "actual_N": 1,
+   "ok": true
+  }
+ ]
+}

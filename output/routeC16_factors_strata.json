@@ -1,0 +1,95 @@
+{
+ "generated": "2026-12-17T17:45:33Z",
+ "source": "routeC16_factors_strata",
+ "theorem": "Let Q=G_n be a p-group level quotient with exponent E<=poly(R) at critical depth. Let M=sup_j |gamma_j(Q)/gamma_{j+1}(Q)|. If log M=o(R), then in a just-infinite branch tower (|Q|/|N'|=O(1)) the C12-1 stratified d_N lower bound is at most O(R)*max(O(1),M^2) = exp(o(R)), so it cannot yield exponential d_N. Hence exponential d_N via lower-central stratification requires some lower central factor of exponential size exp(Theta(R)).",
+ "small_level_factor_sizes": [
+  {
+   "label": "basilica_L4",
+   "orders": {
+    "1": 4096,
+    "2": 256,
+    "3": 64,
+    "4": 32,
+    "5": 16,
+    "6": 8,
+    "7": 4,
+    "8": 2,
+    "9": 1
+   },
+   "factor_sizes_gamma_j_over_j_plus_1": {
+    "1": 16,
+    "2": 4,
+    "3": 2,
+    "4": 2,
+    "5": 2,
+    "6": 2,
+    "7": 2,
+    "8": 2
+   },
+   "max_factor": 16,
+   "num_nontrivial_strata": 8
+  },
+  {
+   "label": "grig012_L4",
+   "orders": {
+    "1": 4096,
+    "2": 512,
+    "3": 128,
+    "4": 32,
+    "5": 16,
+    "6": 8,
+    "7": 4,
+    "8": 2,
+    "9": 1
+   },
+   "factor_sizes_gamma_j_over_j_plus_1": {
+    "1": 8,
+    "2": 4,
+    "3": 4,
+    "4": 2,
+    "5": 2,
+    "6": 2,
+    "7": 2,
+    "8": 2
+   },
+   "max_factor": 8,
+   "num_nontrivial_strata": 8
+  },
+  {
+   "label": "gs3_L3",
+   "orders": {
+    "1": 2187,
+    "2": 243,
+    "3": 81,
+    "4": 9,
+    "5": 3,
+    "6": 1
+   },
+   "factor_sizes_gamma_j_over_j_plus_1": {
+    "1": 9,
+    "2": 3,
+    "3": 9,
+    "4": 3,
+    "5": 3
+   },
+   "max_factor": 9,
+   "num_nontrivial_strata": 5
+  },
+  {
+   "label": "a2t_e18bc378b8_L2",
+   "orders": {
+    "1": 324,
+    "2": 81,
+    "3": 81
+   },
+   "factor_sizes_gamma_j_over_j_plus_1": {
+    "1": 4,
+    "2": 1
+   },
+   "max_factor": 4,
+   "num_nontrivial_strata": 3
+  }
+ ],
+ "small_level_note": "For basilica/grig L4 the factor sizes after gamma_2 are all 2 (max factor 16 including gamma_1/gamma_2), bounded; deep strata carry O(1) contributions and sum to O(class)=O(R) subexponential. No all-n upper bound on factor sizes is proved.",
+ "seconds": 0.0
+}

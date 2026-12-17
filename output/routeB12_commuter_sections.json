@@ -1,0 +1,334 @@
+{
+ "source": "routeB12_commuter_sections",
+ "Dmax": 60,
+ "words": {
+  "W": {
+   "word": [
+    3,
+    3,
+    0,
+    1,
+    0,
+    3,
+    0,
+    1,
+    0,
+    1
+   ],
+   "length": 10,
+   "commutator_word": [
+    0,
+    3,
+    3,
+    0,
+    1,
+    0,
+    3,
+    0,
+    1,
+    0,
+    1,
+    2,
+    3,
+    2,
+    3,
+    2,
+    1,
+    2,
+    3,
+    2,
+    1,
+    1
+   ],
+   "direct_commutes_X_by_D": {
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": true,
+    "6": true
+   },
+   "special_counts_D2_10": [
+    3,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   "special_count_final": 5,
+   "all_sections_free_trivial": true,
+   "all_schedules_stable_vs_D5": true,
+   "special_counts_stable_D4_on": true,
+   "selected_rows": [
+    {
+     "D": 2,
+     "special_count": 3,
+     "free_ok": true,
+     "stable_vs_D5": true
+    },
+    {
+     "D": 3,
+     "special_count": 5,
+     "free_ok": true,
+     "stable_vs_D5": true
+    },
+    {
+     "D": 4,
+     "special_count": 5,
+     "free_ok": true,
+     "stable_vs_D5": true
+    },
+    {
+     "D": 5,
+     "special_count": 5,
+     "free_ok": true,
+     "stable_vs_D5": true
+    },
+    {
+     "D": 10,
+     "special_count": 5,
+     "free_ok": true,
+     "stable_vs_D5": true
+    },
+    {
+     "D": 30,
+     "special_count": 5,
+     "free_ok": true,
+     "stable_vs_D5": true
+    },
+    {
+     "D": 60,
+     "special_count": 5,
+     "free_ok": true,
+     "stable_vs_D5": true
+    }
+   ]
+  },
+  "V": {
+   "word": [
+    1,
+    1,
+    0,
+    3,
+    3,
+    2,
+    3,
+    3,
+    2,
+    1,
+    1
+   ],
+   "length": 11,
+   "commutator_word": [
+    0,
+    1,
+    1,
+    0,
+    3,
+    3,
+    2,
+    3,
+    3,
+    2,
+    1,
+    1,
+    2,
+    3,
+    3,
+    0,
+    1,
+    1,
+    0,
+    1,
+    1,
+    2,
+    3,
+    3
+   ],
+   "direct_commutes_X_by_D": {
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": true,
+    "6": true
+   },
+   "special_counts_D2_10": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "special_count_final": 4,
+   "all_sections_free_trivial": true,
+   "all_schedules_stable_vs_D5": true,
+   "special_counts_stable_D4_on": true,
+   "selected_rows": [
+    {
+     "D": 2,
+     "special_count": 4,
+     "free_ok": true,
+     "stable_vs_D5": true
+    },
+    {
+     "D": 3,
+     "special_count": 4,
+     "free_ok": true,
+     "stable_vs_D5": true
+    },
+    {
+     "D": 4,
+     "special_count": 4,
+     "free_ok": true,
+     "stable_vs_D5": true
+    },
+    {
+     "D": 5,
+     "special_count": 4,
+     "free_ok": true,
+     "stable_vs_D5": true
+    },
+    {
+     "D": 10,
+     "special_count": 4,
+     "free_ok": true,
+     "stable_vs_D5": true
+    },
+    {
+     "D": 30,
+     "special_count": 4,
+     "free_ok": true,
+     "stable_vs_D5": true
+    },
+    {
+     "D": 60,
+     "special_count": 4,
+     "free_ok": true,
+     "stable_vs_D5": true
+    }
+   ]
+  },
+  "Z": {
+   "word": [
+    1,
+    1,
+    0,
+    0,
+    3,
+    3,
+    2,
+    3,
+    3,
+    0,
+    1,
+    1
+   ],
+   "length": 12,
+   "commutator_word": [
+    0,
+    1,
+    1,
+    0,
+    0,
+    3,
+    3,
+    2,
+    3,
+    3,
+    0,
+    1,
+    1,
+    2,
+    3,
+    3,
+    2,
+    1,
+    1,
+    0,
+    1,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "direct_commutes_X_by_D": {
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": true,
+    "6": true
+   },
+   "special_counts_D2_10": [
+    4,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   "special_count_final": 5,
+   "all_sections_free_trivial": true,
+   "all_schedules_stable_vs_D5": true,
+   "special_counts_stable_D4_on": true,
+   "selected_rows": [
+    {
+     "D": 2,
+     "special_count": 4,
+     "free_ok": true,
+     "stable_vs_D5": true
+    },
+    {
+     "D": 3,
+     "special_count": 5,
+     "free_ok": true,
+     "stable_vs_D5": true
+    },
+    {
+     "D": 4,
+     "special_count": 5,
+     "free_ok": true,
+     "stable_vs_D5": true
+    },
+    {
+     "D": 5,
+     "special_count": 5,
+     "free_ok": true,
+     "stable_vs_D5": true
+    },
+    {
+     "D": 10,
+     "special_count": 5,
+     "free_ok": true,
+     "stable_vs_D5": true
+    },
+    {
+     "D": 30,
+     "special_count": 5,
+     "free_ok": true,
+     "stable_vs_D5": true
+    },
+    {
+     "D": 60,
+     "special_count": 5,
+     "free_ok": true,
+     "stable_vs_D5": true
+    }
+   ]
+  }
+ },
+ "wall_s": 0.269
+}

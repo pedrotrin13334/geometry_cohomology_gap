@@ -1,0 +1,88 @@
+{
+ "meta": {
+  "script": "scripts/g2h_q9_discrete.py",
+  "date": "2026-12-17",
+  "scope": "q9 discrete state-name sections {I,H,M} and full-level sanity",
+  "no_shared_docs_modified": true,
+  "elapsed_seconds": 0.31
+ },
+ "discrete_IM_choice_V_system": {
+  "relators": 117,
+  "section_rows": null,
+  "sample_masks": {
+   "g2c": {
+    "zero_rotation_letters": 9,
+    "V_equation_rank_F2": 0,
+    "V_kernel_dim": 9,
+    "all_IM_choices_satisfy_short_V_eqs": true
+   },
+   "near_g2d": {
+    "zero_rotation_letters": 9,
+    "V_equation_rank_F2": 0,
+    "V_kernel_dim": 9,
+    "all_IM_choices_satisfy_short_V_eqs": true
+   },
+   "size1": {
+    "zero_rotation_letters": 17,
+    "V_equation_rank_F2": 0,
+    "V_kernel_dim": 17,
+    "all_IM_choices_satisfy_short_V_eqs": true
+   },
+   "size2": {
+    "zero_rotation_letters": 16,
+    "V_equation_rank_F2": 0,
+    "V_kernel_dim": 16,
+    "all_IM_choices_satisfy_short_V_eqs": true
+   },
+   "size6_S33": {
+    "zero_rotation_letters": 12,
+    "V_equation_rank_F2": 0,
+    "V_kernel_dim": 12,
+    "all_IM_choices_satisfy_short_V_eqs": true
+   },
+   "rand0": {
+    "zero_rotation_letters": 9,
+    "V_equation_rank_F2": 0,
+    "V_kernel_dim": 9,
+    "all_IM_choices_satisfy_short_V_eqs": true
+   },
+   "rand1": {
+    "zero_rotation_letters": 9,
+    "V_equation_rank_F2": 0,
+    "V_kernel_dim": 9,
+    "all_IM_choices_satisfy_short_V_eqs": true
+   },
+   "rand2": {
+    "zero_rotation_letters": 9,
+    "V_equation_rank_F2": 0,
+    "V_kernel_dim": 9,
+    "all_IM_choices_satisfy_short_V_eqs": true
+   },
+   "rand3": {
+    "zero_rotation_letters": 9,
+    "V_equation_rank_F2": 0,
+    "V_kernel_dim": 9,
+    "all_IM_choices_satisfy_short_V_eqs": true
+   }
+  },
+  "all_ranks_zero": true,
+  "interpretation": "At e_H=0 letters, choosing H-section state I (V=0) vs M (V=v_m) yields rank-0 F2 V-equations on every sampled mask: all short root relator V-parts cancel for arbitrary I/M choices at the linearized P9 level. Discrete state names do not eliminate this sector; class-budget/tower remains."
+ },
+ "full_level2_sanity_g2c_M_at3": {
+  "binary_ball": {
+   "B8": 494,
+   "root_classes": 13,
+   "distinct_cycle_types": 10,
+   "cycle_type_LB": 28
+  },
+  "M_at3_ball": {
+   "B8": 494,
+   "root_classes": 13,
+   "distinct_cycle_types": 11,
+   "cycle_type_LB": 28
+  },
+  "M2_identity": true,
+  "comm1_identity": true,
+  "cleared_by_cycle_LB": true
+ }
+}

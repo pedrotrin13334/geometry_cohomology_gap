@@ -1,0 +1,175 @@
+{
+ "source": "routeB14_R13_sections",
+ "Dmax": 40,
+ "words": [
+  {
+   "index": 0,
+   "word": [
+    1,
+    0,
+    1,
+    2,
+    2,
+    3,
+    2,
+    2,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "direct_commutes_X_by_D": {
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": true,
+    "6": true
+   },
+   "special_counts_D2_12": [
+    5,
+    7,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+   ],
+   "special_count_final": 8,
+   "all_sections_free_trivial": true,
+   "all_schedules_stable_vs_D6": true
+  },
+  {
+   "index": 1,
+   "word": [
+    1,
+    1,
+    0,
+    0,
+    3,
+    0,
+    0,
+    1,
+    0,
+    0,
+    3,
+    2,
+    3
+   ],
+   "direct_commutes_X_by_D": {
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": true,
+    "6": true
+   },
+   "special_counts_D2_12": [
+    5,
+    7,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+   ],
+   "special_count_final": 8,
+   "all_sections_free_trivial": true,
+   "all_schedules_stable_vs_D6": true
+  },
+  {
+   "index": 2,
+   "word": [
+    1,
+    1,
+    0,
+    0,
+    3,
+    2,
+    1,
+    0,
+    0,
+    3,
+    0,
+    0,
+    3
+   ],
+   "direct_commutes_X_by_D": {
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": true,
+    "6": true
+   },
+   "special_counts_D2_12": [
+    4,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+   ],
+   "special_count_final": 8,
+   "all_sections_free_trivial": true,
+   "all_schedules_stable_vs_D6": true
+  },
+  {
+   "index": 3,
+   "word": [
+    1,
+    2,
+    2,
+    1,
+    2,
+    2,
+    3,
+    0,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "direct_commutes_X_by_D": {
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": true,
+    "6": true
+   },
+   "special_counts_D2_12": [
+    4,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+   ],
+   "special_count_final": 8,
+   "all_sections_free_trivial": true,
+   "all_schedules_stable_vs_D6": true
+  }
+ ],
+ "wall_s": 0.333
+}

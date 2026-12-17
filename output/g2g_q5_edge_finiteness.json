@@ -1,0 +1,63 @@
+{
+ "meta": {
+  "script": "scripts/g2g_q5_edge_finiteness.py",
+  "date": "2026-12-17",
+  "scope": "q=5 order-2/10 edge vs F8 non-finite/unsaturated window",
+  "no_shared_docs_modified": true,
+  "elapsed_seconds": 0.0
+ },
+ "known_examples": {
+  "H_sections_M_all_order10": {
+   "group_order_level2": 160,
+   "B7": 158,
+   "B8": 160,
+   "ratio_B8_over_B7": 1.0127,
+   "saturation_B8_over_G2": 1.0,
+   "exact_E_cl": 16,
+   "level3_audit": "ROWEXACT 160 16 16 160 [ 2, 5 ] 10 10",
+   "finite_tower_by_acyclic_lemma": true,
+   "excluded_by_F8_window": [
+    "saturation=1>=1/2",
+    "ratio=1.013<1.5",
+    "levels stabilize (finite)"
+   ]
+  },
+  "g2f_batch_summary": {
+   "all/pair0_order10": {
+    "group_order": 160,
+    "B8": 160,
+    "ratio": 1.0127,
+    "LB": 16,
+    "saturated": true
+   },
+   "even/odd/singleton0/all_but0": {
+    "group_order": 2560,
+    "B8": 440,
+    "ratio": 1.6794,
+    "saturation": 0.1719,
+    "LB": 17,
+    "exact_E_cl_even": 18,
+    "verdict": "cycle LB>=17 clears; even exact E=18>16"
+   },
+   "two_alt": {
+    "group_order": 160,
+    "B8": 146,
+    "ratio": 1.187,
+    "LB": 14,
+    "ord_chi_H_image": 5,
+    "verdict": "unsaturated but not order-2/10 edge for H"
+   }
+  }
+ },
+ "finite_tower_theorem": {
+  "statement": "For states I,H,M with root outputs 1,r,m, transitions I->I, M->I, H->M or I (no H self-section), every first-level section of every word in {H,M} lies in {I,M}; M^2=1 and M has trivial sections, so for all n>=2 the level-n group is a quotient of the fixed finite group C_2^A semidirect P_5 of order at most 80*2^10=81920. Hence levels stabilize and no such presentation is non-finite.",
+  "uniform_order_bound": 81920,
+  "scope": "all masks H-sections in {M,I}, M root-only; includes the known order-10 edge examples",
+  "non_finite_escape_condition": "A non-finite q=5 realization must have a cycle in the state-transition graph (a state with itself or another state in its cyclic section closure); outside this family."
+ },
+ "verdict": {
+  "known_finite_edge_examples_excluded_by_F8_window": true,
+  "no_non_finite_unsaturated_order2_10_E_le_16_constructed": true,
+  "residual_status": "GOAL: construct or obstruct a non-finite unsaturated q=5 order-2/10 presentation with E_cl(B8)<=16; the acyclic family is proved finite, so any candidate must be cyclic in state transitions."
+ }
+}

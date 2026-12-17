@@ -1,0 +1,250 @@
+{
+ "generated_by": "scripts/routeA16_followup.py",
+ "a3_cafed_p_search_syllable10": {
+  "candidates_syllable_le_10": 1210,
+  "hits_letter_length_ge_13": [
+   {
+    "sequence": [
+     [
+      "Q1",
+      [
+       1,
+       1
+      ]
+     ],
+     [
+      "Q2",
+      "B"
+     ],
+     [
+      "Q1",
+      [
+       1,
+       1
+      ]
+     ],
+     [
+      "Q2",
+      "B"
+     ],
+     [
+      "Q1",
+      [
+       1,
+       1
+      ]
+     ],
+     [
+      "Q2",
+      "B"
+     ],
+     [
+      "Q1",
+      [
+       1,
+       1
+      ]
+     ],
+     [
+      "Q2",
+      "B"
+     ]
+    ],
+    "letters": [
+     0,
+     1,
+     2,
+     0,
+     1,
+     0,
+     1,
+     2,
+     0,
+     1,
+     0,
+     1,
+     2,
+     0,
+     1,
+     0,
+     1,
+     2,
+     0,
+     1
+    ],
+    "length": 20
+   },
+   {
+    "sequence": [
+     [
+      "Q2",
+      "B"
+     ],
+     [
+      "Q1",
+      [
+       1,
+       1
+      ]
+     ],
+     [
+      "Q2",
+      "B"
+     ],
+     [
+      "Q1",
+      [
+       1,
+       1
+      ]
+     ],
+     [
+      "Q2",
+      "B"
+     ],
+     [
+      "Q1",
+      [
+       1,
+       1
+      ]
+     ],
+     [
+      "Q2",
+      "B"
+     ],
+     [
+      "Q1",
+      [
+       1,
+       1
+      ]
+     ]
+    ],
+    "letters": [
+     1,
+     0,
+     1,
+     2,
+     0,
+     1,
+     0,
+     1,
+     2,
+     0,
+     1,
+     0,
+     1,
+     2,
+     0,
+     1,
+     0,
+     1,
+     2,
+     0
+    ],
+    "length": 20
+   }
+  ],
+  "hit_lengths": {
+   "20": 2
+  },
+  "new_hits_beyond_length20": [],
+  "conclusion": "no new reduced-P hits in syllable<=10 beyond the two exact length-20 relators (ABCAB)^4 and (BABCA)^4 already certified in A15."
+ },
+ "a3_cafed_status": {
+  "known_exact_relators": [
+   "(ABC)^4=1 (A14)",
+   "(ABCAB)^4=1 and conjugate (BABCA)^4=1 (A15)"
+  ],
+  "P_amalgam": "D8 *_C2 (C2xC2), virtually free non-solvable",
+  "G_proper_quotient_of_P": true,
+  "level_orders_1_8": [
+   2,
+   8,
+   64,
+   128,
+   512,
+   1024,
+   2048,
+   4096
+  ],
+  "ell_1_8": [
+   1,
+   2,
+   2,
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "P2_presentation": "<A,B,C | A^2,B^2,C^2,(BC)^2,(ABC)^4,(ABCAB)^4> timed out on GAP Size (no finiteness/infiniteness verdict)",
+  "status": "G proper quotient of P; ell=3 through level 8; candidate infinite solvable length-3 quotient or further virtually-free quotient. No proof of ell_n=3 all n, no all-n infinite proof; GOAL."
+ },
+ "a2t_a15_qfixed": {
+  "table_from_A15": {
+   "rows_k0_7": [
+    {
+     "k": 0,
+     "Q_fixed": 1,
+     "formula_pred": 1,
+     "matches": true
+    },
+    {
+     "k": 1,
+     "Q_fixed": 0,
+     "formula_pred": 0,
+     "matches": true
+    },
+    {
+     "k": 2,
+     "Q_fixed": 0,
+     "formula_pred": 0,
+     "matches": true
+    },
+    {
+     "k": 3,
+     "Q_fixed": 0,
+     "formula_pred": 0,
+     "matches": true
+    },
+    {
+     "k": 4,
+     "Q_fixed": 0,
+     "formula_pred": 0,
+     "matches": true
+    },
+    {
+     "k": 5,
+     "Q_fixed": 0,
+     "formula_pred": 0,
+     "matches": true
+    },
+    {
+     "k": 6,
+     "Q_fixed": 0,
+     "formula_pred": 0,
+     "matches": true
+    },
+    {
+     "k": 7,
+     "Q_fixed": 0,
+     "formula_pred": 0,
+     "matches": true
+    }
+   ],
+   "Q_fixed_even_k_ge_1": true,
+   "formula_all_match": true,
+   "status": "3-state suffix formula exact; Q_fixed=0 observed k=1..7; all-k proof still GOAL."
+  },
+  "transducer_hierarchy": "the 3-state suffix automaton D(w) is exact; to evaluate D(Sec_q(w)) one needs a 9-state composite transducer E(w); iterating needs 27-state, etc. No fixed finite-state closure under the return recursion is known.",
+  "status": "Q_fixed=0 verified k=1..7; no proof all k or counterexample; GOAL."
+ },
+ "CSP_Basilica_status": {
+  "gs3_r3": "level4 containment true; structural lift OPEN",
+  "fg_r3": "light pc containment timed out; OPEN",
+  "grigorchuk_r4": "not computed; OPEN",
+  "basilica_WB_R": "ell_{n+3}>=ell_n+2 verified n=1..5; GOAL"
+ }
+}

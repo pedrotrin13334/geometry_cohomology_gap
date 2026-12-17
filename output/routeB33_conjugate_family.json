@@ -1,0 +1,491 @@
+{
+ "source": "routeB33_conjugate_family",
+ "statement": "Conjugating one RB108/RB110 single-block split by short words moves its support to all fixed points of X_{j-1} reachable in the Schreier graph; products of distinct supports give distinct commuting elements of K_j^alpha with binomial ball growth.",
+ "levels": {
+  "3": {
+   "j": 3,
+   "block_depth": 2,
+   "Omega_block": 30,
+   "total_fixed": 12,
+   "reached_fixed": 12,
+   "max_distance": 5,
+   "seed_point": 22,
+   "L_j": 5,
+   "split_length": 12,
+   "base_cycle_M": 9,
+   "old_commuting_splits": 4,
+   "fixed_counts_by_radius": [
+    {
+     "r": 0,
+     "fixed_within_r": 1,
+     "cost": 12
+    },
+    {
+     "r": 3,
+     "fixed_within_r": 3,
+     "cost": 18
+    },
+    {
+     "r": 5,
+     "fixed_within_r": 12,
+     "cost": 22
+    }
+   ],
+   "R_lower_bounds": [
+    {
+     "r": 5,
+     "cost": 22,
+     "N_fixed": 12,
+     "k_products": 4,
+     "log_lower_bound": 6.204558,
+     "log2_lower_bound": 8.9513,
+     "R": 100,
+     "old_template_commuting": 4,
+     "old_template_k": 4,
+     "old_template_log_lower_bound": 2.772589,
+     "improvement_log_factor": 2.2378
+    },
+    {
+     "r": 5,
+     "cost": 22,
+     "N_fixed": 12,
+     "k_products": 12,
+     "log_lower_bound": 8.317766,
+     "log2_lower_bound": 12.0,
+     "R": 500,
+     "old_template_commuting": 4,
+     "old_template_k": 4,
+     "old_template_log_lower_bound": 2.772589,
+     "improvement_log_factor": 3.0
+    },
+    {
+     "r": 5,
+     "cost": 22,
+     "N_fixed": 12,
+     "k_products": 12,
+     "log_lower_bound": 8.317766,
+     "log2_lower_bound": 12.0,
+     "R": 1000,
+     "old_template_commuting": 4,
+     "old_template_k": 4,
+     "old_template_log_lower_bound": 2.772589,
+     "improvement_log_factor": 3.0
+    },
+    {
+     "r": 5,
+     "cost": 22,
+     "N_fixed": 12,
+     "k_products": 12,
+     "log_lower_bound": 8.317766,
+     "log2_lower_bound": 12.0,
+     "R": 5000,
+     "old_template_commuting": 4,
+     "old_template_k": 4,
+     "old_template_log_lower_bound": 2.772589,
+     "improvement_log_factor": 3.0
+    },
+    {
+     "r": 5,
+     "cost": 22,
+     "N_fixed": 12,
+     "k_products": 12,
+     "log_lower_bound": 8.317766,
+     "log2_lower_bound": 12.0,
+     "R": 10000,
+     "old_template_commuting": 4,
+     "old_template_k": 4,
+     "old_template_log_lower_bound": 2.772589,
+     "improvement_log_factor": 3.0
+    },
+    {
+     "r": 5,
+     "cost": 22,
+     "N_fixed": 12,
+     "k_products": 12,
+     "log_lower_bound": 8.317766,
+     "log2_lower_bound": 12.0,
+     "R": 50000,
+     "old_template_commuting": 4,
+     "old_template_k": 4,
+     "old_template_log_lower_bound": 2.772589,
+     "improvement_log_factor": 3.0
+    },
+    {
+     "r": 5,
+     "cost": 22,
+     "N_fixed": 12,
+     "k_products": 12,
+     "log_lower_bound": 8.317766,
+     "log2_lower_bound": 12.0,
+     "R": 100000,
+     "old_template_commuting": 4,
+     "old_template_k": 4,
+     "old_template_log_lower_bound": 2.772589,
+     "improvement_log_factor": 3.0
+    },
+    {
+     "r": 5,
+     "cost": 22,
+     "N_fixed": 12,
+     "k_products": 12,
+     "log_lower_bound": 8.317766,
+     "log2_lower_bound": 12.0,
+     "R": 1000000,
+     "old_template_commuting": 4,
+     "old_template_k": 4,
+     "old_template_log_lower_bound": 2.772589,
+     "improvement_log_factor": 3.0
+    }
+   ],
+   "note": "N_fixed(r) is the exact number of fixed points of X_{j-1} reachable by a word of length <=r from u0; each gives a single-block element of K_j^alpha of word length <=L0+2r; products of k distinct supports are distinct and commute."
+  },
+  "5": {
+   "j": 5,
+   "block_depth": 4,
+   "Omega_block": 1680,
+   "total_fixed": 672,
+   "reached_fixed": 672,
+   "max_distance": 20,
+   "seed_point": 1260,
+   "L_j": 35,
+   "split_length": 72,
+   "base_cycle_M": 81,
+   "old_commuting_splits": 28,
+   "fixed_counts_by_radius": [
+    {
+     "r": 0,
+     "fixed_within_r": 1,
+     "cost": 72
+    },
+    {
+     "r": 3,
+     "fixed_within_r": 3,
+     "cost": 78
+    },
+    {
+     "r": 5,
+     "fixed_within_r": 25,
+     "cost": 82
+    },
+    {
+     "r": 10,
+     "fixed_within_r": 195,
+     "cost": 92
+    },
+    {
+     "r": 15,
+     "fixed_within_r": 537,
+     "cost": 102
+    },
+    {
+     "r": 20,
+     "fixed_within_r": 672,
+     "cost": 112
+    }
+   ],
+   "R_lower_bounds": [
+    {
+     "r": 14,
+     "cost": 100,
+     "N_fixed": 473,
+     "k_products": 1,
+     "log_lower_bound": 6.159095,
+     "log2_lower_bound": 8.8857,
+     "R": 100,
+     "old_template_commuting": 28,
+     "old_template_k": 1,
+     "old_template_log_lower_bound": 3.332205,
+     "improvement_log_factor": 1.8484
+    },
+    {
+     "r": 14,
+     "cost": 100,
+     "N_fixed": 473,
+     "k_products": 5,
+     "log_lower_bound": 25.986776,
+     "log2_lower_bound": 37.491,
+     "R": 500,
+     "old_template_commuting": 28,
+     "old_template_k": 6,
+     "old_template_log_lower_bound": 12.839311,
+     "improvement_log_factor": 2.024
+    },
+    {
+     "r": 14,
+     "cost": 100,
+     "N_fixed": 473,
+     "k_products": 10,
+     "log_lower_bound": 46.390761,
+     "log2_lower_bound": 66.9277,
+     "R": 1000,
+     "old_template_commuting": 28,
+     "old_template_k": 13,
+     "old_template_log_lower_bound": 17.438308,
+     "improvement_log_factor": 2.6603
+    },
+    {
+     "r": 18,
+     "cost": 108,
+     "N_fixed": 661,
+     "k_products": 46,
+     "log_lower_bound": 164.157075,
+     "log2_lower_bound": 236.8286,
+     "R": 5000,
+     "old_template_commuting": 28,
+     "old_template_k": 28,
+     "old_template_log_lower_bound": 19.408121,
+     "improvement_log_factor": 8.4582
+    },
+    {
+     "r": 18,
+     "cost": 108,
+     "N_fixed": 661,
+     "k_products": 92,
+     "log_lower_bound": 263.59295,
+     "log2_lower_bound": 380.2842,
+     "R": 10000,
+     "old_template_commuting": 28,
+     "old_template_k": 28,
+     "old_template_log_lower_bound": 19.408121,
+     "improvement_log_factor": 13.5816
+    },
+    {
+     "r": 20,
+     "cost": 112,
+     "N_fixed": 672,
+     "k_products": 446,
+     "log_lower_bound": 465.101758,
+     "log2_lower_bound": 671.0,
+     "R": 50000,
+     "old_template_commuting": 28,
+     "old_template_k": 28,
+     "old_template_log_lower_bound": 19.408121,
+     "improvement_log_factor": 23.9643
+    },
+    {
+     "r": 20,
+     "cost": 112,
+     "N_fixed": 672,
+     "k_products": 672,
+     "log_lower_bound": 465.794905,
+     "log2_lower_bound": 672.0,
+     "R": 100000,
+     "old_template_commuting": 28,
+     "old_template_k": 28,
+     "old_template_log_lower_bound": 19.408121,
+     "improvement_log_factor": 24.0
+    },
+    {
+     "r": 20,
+     "cost": 112,
+     "N_fixed": 672,
+     "k_products": 672,
+     "log_lower_bound": 465.794905,
+     "log2_lower_bound": 672.0,
+     "R": 1000000,
+     "old_template_commuting": 28,
+     "old_template_k": 28,
+     "old_template_log_lower_bound": 19.408121,
+     "improvement_log_factor": 24.0
+    }
+   ],
+   "note": "N_fixed(r) is the exact number of fixed points of X_{j-1} reachable by a word of length <=r from u0; each gives a single-block element of K_j^alpha of word length <=L0+2r; products of k distinct supports are distinct and commute."
+  },
+  "7": {
+   "j": 7,
+   "block_depth": 6,
+   "Omega_block": 151200,
+   "total_fixed": 60480,
+   "reached_fixed": 60480,
+   "max_distance": 59,
+   "seed_point": 113434,
+   "L_j": 315,
+   "split_length": 632,
+   "base_cycle_M": 729,
+   "old_commuting_splits": 252,
+   "fixed_counts_by_radius": [
+    {
+     "r": 0,
+     "fixed_within_r": 1,
+     "cost": 632
+    },
+    {
+     "r": 3,
+     "fixed_within_r": 3,
+     "cost": 638
+    },
+    {
+     "r": 5,
+     "fixed_within_r": 26,
+     "cost": 642
+    },
+    {
+     "r": 10,
+     "fixed_within_r": 344,
+     "cost": 652
+    },
+    {
+     "r": 15,
+     "fixed_within_r": 2068,
+     "cost": 662
+    },
+    {
+     "r": 20,
+     "fixed_within_r": 6178,
+     "cost": 672
+    },
+    {
+     "r": 25,
+     "fixed_within_r": 12903,
+     "cost": 682
+    },
+    {
+     "r": 30,
+     "fixed_within_r": 20494,
+     "cost": 692
+    },
+    {
+     "r": 39,
+     "fixed_within_r": 38406,
+     "cost": 710
+    },
+    {
+     "r": 50,
+     "fixed_within_r": 57661,
+     "cost": 732
+    },
+    {
+     "r": 59,
+     "fixed_within_r": 60480,
+     "cost": 750
+    }
+   ],
+   "R_lower_bounds": [
+    {
+     "r": null,
+     "cost": null,
+     "N_fixed": null,
+     "k_products": 0,
+     "log_lower_bound": 0.0,
+     "log2_lower_bound": 0.0,
+     "R": 100,
+     "old_template_commuting": 252,
+     "old_template_k": 0,
+     "old_template_log_lower_bound": 0.0,
+     "improvement_log_factor": null
+    },
+    {
+     "r": null,
+     "cost": null,
+     "N_fixed": null,
+     "k_products": 0,
+     "log_lower_bound": 0.0,
+     "log2_lower_bound": 0.0,
+     "R": 500,
+     "old_template_commuting": 252,
+     "old_template_k": 0,
+     "old_template_log_lower_bound": 0.0,
+     "improvement_log_factor": null
+    },
+    {
+     "r": 59,
+     "cost": 750,
+     "N_fixed": 60480,
+     "k_products": 1,
+     "log_lower_bound": 11.010068,
+     "log2_lower_bound": 15.8842,
+     "R": 1000,
+     "old_template_commuting": 252,
+     "old_template_k": 1,
+     "old_template_log_lower_bound": 5.529429,
+     "improvement_log_factor": 1.9912
+    },
+    {
+     "r": 41,
+     "cost": 714,
+     "N_fixed": 42214,
+     "k_products": 7,
+     "log_lower_bound": 66.027892,
+     "log2_lower_bound": 95.2581,
+     "R": 5000,
+     "old_template_commuting": 252,
+     "old_template_k": 7,
+     "old_template_log_lower_bound": 30.096783,
+     "improvement_log_factor": 2.1939
+    },
+    {
+     "r": 41,
+     "cost": 714,
+     "N_fixed": 42214,
+     "k_products": 14,
+     "log_lower_bound": 123.913724,
+     "log2_lower_bound": 178.7697,
+     "R": 10000,
+     "old_template_commuting": 252,
+     "old_template_k": 15,
+     "old_template_log_lower_bound": 54.617269,
+     "improvement_log_factor": 2.2688
+    },
+    {
+     "r": 51,
+     "cost": 734,
+     "N_fixed": 58537,
+     "k_products": 68,
+     "log_lower_bound": 524.468801,
+     "log2_lower_bound": 756.6485,
+     "R": 50000,
+     "old_template_commuting": 252,
+     "old_template_k": 79,
+     "old_template_log_lower_bound": 153.793504,
+     "improvement_log_factor": 3.4102
+    },
+    {
+     "r": 51,
+     "cost": 734,
+     "N_fixed": 58537,
+     "k_products": 136,
+     "log_lower_bound": 957.274458,
+     "log2_lower_bound": 1381.0551,
+     "R": 100000,
+     "old_template_commuting": 252,
+     "old_template_k": 158,
+     "old_template_log_lower_bound": 173.979942,
+     "improvement_log_factor": 5.5022
+    },
+    {
+     "r": 53,
+     "cost": 738,
+     "N_fixed": 59713,
+     "k_products": 1355,
+     "log_lower_bound": 6464.684272,
+     "log2_lower_bound": 9326.5679,
+     "R": 1000000,
+     "old_template_commuting": 252,
+     "old_template_k": 252,
+     "old_template_log_lower_bound": 174.67309,
+     "improvement_log_factor": 37.0102
+    }
+   ],
+   "note": "N_fixed(r) is the exact number of fixed points of X_{j-1} reachable by a word of length <=r from u0; each gives a single-block element of K_j^alpha of word length <=L0+2r; products of k distinct supports are distinct and commute."
+  }
+ },
+ "exact_j5_verification": {
+  "word_length": 72,
+  "seed_support_block": 1260,
+  "seed_support_fixed": true,
+  "seed_projection_identity": true,
+  "seed_commutes_with_X5": true,
+  "seed_ok": true,
+  "far_target_block": 1051,
+  "far_target_distance": 20,
+  "path_length": 20,
+  "path_ok": true,
+  "conjugate_word_length": 112,
+  "conjugate_support_block": 1045,
+  "conjugate_support_fixed": true,
+  "conjugate_commutes_with_X5": true,
+  "conjugate_ok": true,
+  "note": "Exact permutation check in W_5 on 15120 points; the conjugate has word length <= L0+2r and support at a different fixed point."
+ },
+ "seconds": 0.06
+}

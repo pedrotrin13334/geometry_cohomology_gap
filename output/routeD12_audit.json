@@ -1,0 +1,150 @@
+{
+ "source": "routeD12_audit",
+ "gs3_alternating_family": {
+  "4": {
+   "words": 16,
+   "distinct_types": 4,
+   "log_types_over_R": 0.347
+  },
+  "6": {
+   "words": 64,
+   "distinct_types": 5,
+   "log_types_over_R": 0.268
+  },
+  "8": {
+   "words": 256,
+   "distinct_types": 14,
+   "log_types_over_R": 0.33
+  },
+  "10": {
+   "words": 1024,
+   "distinct_types": 19,
+   "log_types_over_R": 0.294
+  }
+ },
+ "a3_cafed_N_evidence": {
+  "exact_d0_d1_d2_d3_checks": {
+   "d0^2": true,
+   "[d0,d1]": true,
+   "[d0,d2]": true,
+   "[d0,d3]": true,
+   "d1^2": true,
+   "[d1,d2]": true,
+   "[d1,d3]": true,
+   "d2^2": true,
+   "[d2,d3]": true,
+   "d3^2": true
+  },
+  "finite_level_N": {
+   "4": {
+    "G_order": 128,
+    "N_order": 8,
+    "N_abelian": true,
+    "N_is_power_of_2": true,
+    "quotient_order": 16
+   },
+   "5": {
+    "G_order": 512,
+    "N_order": 16,
+    "N_abelian": true,
+    "N_is_power_of_2": true,
+    "quotient_order": 32
+   },
+   "6": {
+    "G_order": 1024,
+    "N_order": 32,
+    "N_abelian": true,
+    "N_is_power_of_2": true,
+    "quotient_order": 32
+   },
+   "7": {
+    "G_order": 2048,
+    "N_order": 64,
+    "N_abelian": true,
+    "N_is_power_of_2": true,
+    "quotient_order": 32
+   }
+  },
+  "note": "d_k = alternating conjugates of d=[A,S] by C,A; N is the normal closure of d in G"
+ },
+ "a2t_a15_cycle_type_period": {
+  "4": {
+   "w4_eq_w2": true,
+   "w5_eq_w3": true,
+   "equal_pairs": [
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     5
+    ]
+   ]
+  },
+  "5": {
+   "w4_eq_w2": true,
+   "w5_eq_w3": true,
+   "equal_pairs": [
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     5
+    ]
+   ]
+  },
+  "6": {
+   "w4_eq_w2": false,
+   "w5_eq_w3": true,
+   "equal_pairs": [
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     5
+    ]
+   ]
+  }
+ }
+}

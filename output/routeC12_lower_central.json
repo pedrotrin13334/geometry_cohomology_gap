@@ -1,0 +1,455 @@
+{
+ "generated": "2026-12-17T17:32:02Z",
+ "source": "routeC12_lower_central",
+ "groups": [
+  {
+   "label": "basilica_L4",
+   "group_order": 4096,
+   "lower_central_orders": {
+    "1": 4096,
+    "2": 256,
+    "3": 64,
+    "4": 32,
+    "5": 16,
+    "6": 8,
+    "7": 4,
+    "8": 2,
+    "9": 1
+   },
+   "N_order": 256,
+   "N2_order": 16,
+   "o_N": 16.0,
+   "diameter": 16,
+   "rows": [
+    {
+     "R": 8,
+     "L_size": 94,
+     "exact_d_N": 26,
+     "exact_c_N": 9,
+     "N2_order": 16,
+     "o_N": 16.0,
+     "stratum_counts": {
+      "2": 70,
+      "3": 16,
+      "4": 4,
+      "5": 3,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0
+     },
+     "class_bounds_by_stratum": {
+      "2": 16,
+      "3": 16,
+      "4": 8,
+      "5": 4,
+      "6": 2,
+      "7": 1,
+      "8": 1,
+      "9": 1
+     },
+     "d_N_strat_lower_float": 6.625,
+     "d_N_strat_lower_int": 8,
+     "c_N_strat_lower_float": 0.4140625,
+     "ok_d_N_le": true,
+     "ok_c_N_le": true
+    },
+    {
+     "R": 12,
+     "L_size": 209,
+     "exact_d_N": 35,
+     "exact_c_N": 12,
+     "N2_order": 16,
+     "o_N": 16.0,
+     "stratum_counts": {
+      "2": 160,
+      "3": 28,
+      "4": 12,
+      "5": 4,
+      "6": 2,
+      "7": 2,
+      "8": 0,
+      "9": 0
+     },
+     "class_bounds_by_stratum": {
+      "2": 16,
+      "3": 16,
+      "4": 8,
+      "5": 4,
+      "6": 2,
+      "7": 1,
+      "8": 1,
+      "9": 1
+     },
+     "d_N_strat_lower_float": 17.25,
+     "d_N_strat_lower_int": 18,
+     "c_N_strat_lower_float": 1.078125,
+     "ok_d_N_le": true,
+     "ok_c_N_le": true
+    },
+    {
+     "R": 16,
+     "L_size": 256,
+     "exact_d_N": 40,
+     "exact_c_N": 15,
+     "N2_order": 16,
+     "o_N": 16.0,
+     "stratum_counts": {
+      "2": 192,
+      "3": 32,
+      "4": 16,
+      "5": 8,
+      "6": 4,
+      "7": 2,
+      "8": 1,
+      "9": 0
+     },
+     "class_bounds_by_stratum": {
+      "2": 16,
+      "3": 16,
+      "4": 8,
+      "5": 4,
+      "6": 2,
+      "7": 1,
+      "8": 1,
+      "9": 1
+     },
+     "d_N_strat_lower_float": 23.0,
+     "d_N_strat_lower_int": 23,
+     "c_N_strat_lower_float": 1.4375,
+     "ok_d_N_le": true,
+     "ok_c_N_le": true
+    }
+   ],
+   "seconds": 0.11
+  },
+  {
+   "label": "grig012_L4",
+   "group_order": 4096,
+   "lower_central_orders": {
+    "1": 4096,
+    "2": 512,
+    "3": 128,
+    "4": 32,
+    "5": 16,
+    "6": 8,
+    "7": 4,
+    "8": 2,
+    "9": 1
+   },
+   "N_order": 512,
+   "N2_order": 32,
+   "o_N": 8.0,
+   "diameter": 24,
+   "rows": [
+    {
+     "R": 8,
+     "L_size": 36,
+     "exact_d_N": 20,
+     "exact_c_N": 9,
+     "N2_order": 32,
+     "o_N": 8.0,
+     "stratum_counts": {
+      "2": 27,
+      "3": 8,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0
+     },
+     "class_bounds_by_stratum": {
+      "2": 32,
+      "3": 16,
+      "4": 8,
+      "5": 4,
+      "6": 2,
+      "7": 1,
+      "8": 1,
+      "9": 1
+     },
+     "d_N_strat_lower_float": 1.34375,
+     "d_N_strat_lower_int": 2,
+     "c_N_strat_lower_float": 0.16796875,
+     "ok_d_N_le": true,
+     "ok_c_N_le": true
+    },
+    {
+     "R": 12,
+     "L_size": 153,
+     "exact_d_N": 28,
+     "exact_c_N": 11,
+     "N2_order": 32,
+     "o_N": 8.0,
+     "stratum_counts": {
+      "2": 118,
+      "3": 24,
+      "4": 10,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0
+     },
+     "class_bounds_by_stratum": {
+      "2": 32,
+      "3": 16,
+      "4": 8,
+      "5": 4,
+      "6": 2,
+      "7": 1,
+      "8": 1,
+      "9": 1
+     },
+     "d_N_strat_lower_float": 6.4375,
+     "d_N_strat_lower_int": 8,
+     "c_N_strat_lower_float": 0.8046875,
+     "ok_d_N_le": true,
+     "ok_c_N_le": true
+    },
+    {
+     "R": 16,
+     "L_size": 382,
+     "exact_d_N": 47,
+     "exact_c_N": 17,
+     "N2_order": 32,
+     "o_N": 8.0,
+     "stratum_counts": {
+      "2": 291,
+      "3": 64,
+      "4": 16,
+      "5": 4,
+      "6": 4,
+      "7": 2,
+      "8": 0,
+      "9": 0
+     },
+     "class_bounds_by_stratum": {
+      "2": 32,
+      "3": 16,
+      "4": 8,
+      "5": 4,
+      "6": 2,
+      "7": 1,
+      "8": 1,
+      "9": 1
+     },
+     "d_N_strat_lower_float": 20.09375,
+     "d_N_strat_lower_int": 21,
+     "c_N_strat_lower_float": 2.51171875,
+     "ok_d_N_le": true,
+     "ok_c_N_le": true
+    }
+   ],
+   "seconds": 0.24
+  },
+  {
+   "label": "gs3_L3",
+   "group_order": 2187,
+   "lower_central_orders": {
+    "1": 2187,
+    "2": 243,
+    "3": 81,
+    "4": 9,
+    "5": 3,
+    "6": 1
+   },
+   "N_order": 243,
+   "N2_order": 3,
+   "o_N": 9.0,
+   "diameter": 12,
+   "rows": [
+    {
+     "R": 8,
+     "L_size": 91,
+     "exact_d_N": 67,
+     "exact_c_N": 15,
+     "N2_order": 3,
+     "o_N": 9.0,
+     "stratum_counts": {
+      "2": 58,
+      "3": 32,
+      "4": 0,
+      "5": 0,
+      "6": 0
+     },
+     "class_bounds_by_stratum": {
+      "2": 3,
+      "3": 3,
+      "4": 1,
+      "5": 1,
+      "6": 1
+     },
+     "d_N_strat_lower_float": 30.0,
+     "d_N_strat_lower_int": 31,
+     "c_N_strat_lower_float": 3.3333333333333335,
+     "ok_d_N_le": true,
+     "ok_c_N_le": true
+    },
+    {
+     "R": 10,
+     "L_size": 215,
+     "exact_d_N": 79,
+     "exact_c_N": 15,
+     "N2_order": 3,
+     "o_N": 9.0,
+     "stratum_counts": {
+      "2": 154,
+      "3": 60,
+      "4": 0,
+      "5": 0,
+      "6": 0
+     },
+     "class_bounds_by_stratum": {
+      "2": 3,
+      "3": 3,
+      "4": 1,
+      "5": 1,
+      "6": 1
+     },
+     "d_N_strat_lower_float": 71.33333333333334,
+     "d_N_strat_lower_int": 72,
+     "c_N_strat_lower_float": 7.925925925925927,
+     "ok_d_N_le": true,
+     "ok_c_N_le": true
+    },
+    {
+     "R": 12,
+     "L_size": 243,
+     "exact_d_N": 99,
+     "exact_c_N": 23,
+     "N2_order": 3,
+     "o_N": 9.0,
+     "stratum_counts": {
+      "2": 162,
+      "3": 72,
+      "4": 6,
+      "5": 2,
+      "6": 0
+     },
+     "class_bounds_by_stratum": {
+      "2": 3,
+      "3": 3,
+      "4": 1,
+      "5": 1,
+      "6": 1
+     },
+     "d_N_strat_lower_float": 86.0,
+     "d_N_strat_lower_int": 86,
+     "c_N_strat_lower_float": 9.555555555555555,
+     "ok_d_N_le": true,
+     "ok_c_N_le": true
+    },
+    {
+     "R": 27,
+     "L_size": 243,
+     "exact_d_N": 99,
+     "exact_c_N": 23,
+     "N2_order": 3,
+     "o_N": 9.0,
+     "stratum_counts": {
+      "2": 162,
+      "3": 72,
+      "4": 6,
+      "5": 2,
+      "6": 0
+     },
+     "class_bounds_by_stratum": {
+      "2": 3,
+      "3": 3,
+      "4": 1,
+      "5": 1,
+      "6": 1
+     },
+     "d_N_strat_lower_float": 86.0,
+     "d_N_strat_lower_int": 86,
+     "c_N_strat_lower_float": 9.555555555555555,
+     "ok_d_N_le": true,
+     "ok_c_N_le": true
+    }
+   ],
+   "seconds": 0.09
+  },
+  {
+   "label": "a2t_e18bc378b8_L2",
+   "group_order": 324,
+   "lower_central_orders": {
+    "1": 324,
+    "2": 81,
+    "3": 81
+   },
+   "N_order": 81,
+   "N2_order": 9,
+   "o_N": 4.0,
+   "diameter": 10,
+   "rows": [
+    {
+     "R": 5,
+     "L_size": 31,
+     "exact_d_N": 11,
+     "exact_c_N": 5,
+     "N2_order": 9,
+     "o_N": 4.0,
+     "stratum_counts": {
+      "2": 0,
+      "3": 31
+     },
+     "class_bounds_by_stratum": {
+      "2": 9,
+      "3": 9
+     },
+     "d_N_strat_lower_float": 3.4444444444444446,
+     "d_N_strat_lower_int": 4,
+     "c_N_strat_lower_float": 0.8611111111111112,
+     "ok_d_N_le": true,
+     "ok_c_N_le": true
+    },
+    {
+     "R": 7,
+     "L_size": 69,
+     "exact_d_N": 15,
+     "exact_c_N": 7,
+     "N2_order": 9,
+     "o_N": 4.0,
+     "stratum_counts": {
+      "2": 0,
+      "3": 69
+     },
+     "class_bounds_by_stratum": {
+      "2": 9,
+      "3": 9
+     },
+     "d_N_strat_lower_float": 7.666666666666667,
+     "d_N_strat_lower_int": 8,
+     "c_N_strat_lower_float": 1.9166666666666667,
+     "ok_d_N_le": true,
+     "ok_c_N_le": true
+    },
+    {
+     "R": 9,
+     "L_size": 81,
+     "exact_d_N": 17,
+     "exact_c_N": 8,
+     "N2_order": 9,
+     "o_N": 4.0,
+     "stratum_counts": {
+      "2": 0,
+      "3": 81
+     },
+     "class_bounds_by_stratum": {
+      "2": 9,
+      "3": 9
+     },
+     "d_N_strat_lower_float": 9.0,
+     "d_N_strat_lower_int": 9,
+     "c_N_strat_lower_float": 2.25,
+     "ok_d_N_le": true,
+     "ok_c_N_le": true
+    }
+   ],
+   "seconds": 0.01
+  }
+ ],
+ "seconds": 0.45
+}

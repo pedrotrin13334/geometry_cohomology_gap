@@ -1,0 +1,25 @@
+{
+ "generated": "2026-12-17T19:33:49Z",
+ "source": "routeC23_positive_monoid",
+ "visited_states": 8388608,
+ "reachable_fraction_of_G5": 1.0,
+ "w_ab16_code": 16764924,
+ "w_ab16_positive_distance": 32,
+ "w_ab16_positive_beta_range": [
+  16,
+  16
+ ],
+ "A5_positive_distance_hist": {
+  "0": 1,
+  "12": 15,
+  "16": 60,
+  "20": 78,
+  "24": 746,
+  "28": 1905,
+  "32": 1291
+ },
+ "A5_positive_distance_min": 0,
+ "A5_positive_distance_max": 32,
+ "A5_positive_distance_mean": 28.138671875,
+ "seconds": 8.27
+}

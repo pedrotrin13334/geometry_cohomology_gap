@@ -1,0 +1,255 @@
+{
+ "all_n_conclusions": {
+  "G_infinite": "PROVED (infinite rist(0) <= G; also A24).",
+  "distinct_q_n": "PROVED all n (distinct exact support depths 2n+9).",
+  "lifts_in_rist0": "w=(g,1) in rist_G(0); w_n=w(A^n w A^{-n})=(q_n,1) in rist_G(0) for all n (D17 lift identity), pairwise distinct.",
+  "orders_computed_n1_6": [
+   32,
+   64,
+   128,
+   128,
+   512,
+   1024
+  ],
+  "orders_unbounded_all_n": "OPEN; if ord(q_n) is unbounded then G is not virtually free (virtually free groups have bounded finite subgroup order).",
+  "q_n_finite_order": "PROVED all n: finite support depth sd(q_n)=2n+9 implies q_n is determined by its level-(2n+9) permutation (D17-3), hence has finite order.",
+  "rist0_infinite": "PROVED all n.",
+  "sd_q_n": "2n+9 for all n>=1 (PROVED: g in Fin_9 subset Fin_{2n+8}; q_n=g theta_n in Fin_{2n+9}; if q_n in Fin_{2n+8} then theta_n=g^{-1}q_n in Fin_{2n+8}, contradiction).",
+  "sd_theta_n": "2n+9 for all n>=1 (PROVED by lemma: sd(C h C^{-1})=sd(h)+2 from sd(g)=9)"
+ },
+ "automaton_state_checks": {
+  "last_two_map": {
+   "*1": "A",
+   "00": "B",
+   "10": "C"
+  },
+  "paths_checked_lengths_2_to_5": 60,
+  "section_tables": {
+   "A": {
+    "0": "C",
+    "1": "A"
+   },
+   "B": {
+    "0": "B",
+    "1": "A"
+   },
+   "C": {
+    "0": "B",
+    "1": "A"
+   }
+  },
+  "state_depends_only_on_last_two_digits": true,
+  "state_independent_of_starting_generator": true
+ },
+ "g_depth_certificate": {
+  "P_section0": "BAABA-C-B-A-",
+  "Q_section1_equals_P_inverse": true,
+  "certificate": {
+   "all_sections_empty_at_depth": 9,
+   "deepest_root_swap_depth": 8,
+   "deepest_root_swap_witnesses": [
+    "BC-",
+    "CB-"
+   ],
+   "set_size_by_depth": [
+    2,
+    4,
+    7,
+    13,
+    21,
+    13,
+    7,
+    3,
+    1
+   ]
+  },
+  "label": "PROVED finite section-truncation certificate (depth 9)",
+  "sd_g": 9,
+  "word": "CBABBC-B-A-B-B-"
+ },
+ "lemma_corroboration": {
+  "counterexamples": 0,
+  "extra_larger_words_tested": [
+   [
+    "g",
+    9
+   ],
+   [
+    "q_1",
+    11
+   ],
+   [
+    "q_2",
+    13
+   ]
+  ],
+  "finite_section_words_from_P_Q": 42,
+  "first_counterexamples": [],
+  "formula": "sd(X h Y^{-1}) = sd(h)+2 for h!=1, X,Y in {A,B,C}",
+  "label": "PROVED (general lemma in report); COMPUTATIONAL corroboration",
+  "tests_checked": 405
+ },
+ "q_n_support_depth_and_orders": {
+  "1": {
+   "computed_exact_support_depth": 11,
+   "deepest_root_swap_depth": 10,
+   "deepest_root_swap_witnesses": [
+    "BC-",
+    "CB-"
+   ],
+   "exact_order": 32,
+   "predicted_2n_9": 11,
+   "section_set_size_by_depth_tail": [
+    38,
+    33,
+    17,
+    7,
+    3,
+    1
+   ],
+   "word_length": 22
+  },
+  "2": {
+   "computed_exact_support_depth": 13,
+   "deepest_root_swap_depth": 12,
+   "deepest_root_swap_witnesses": [
+    "BC-",
+    "CB-"
+   ],
+   "exact_order": 64,
+   "predicted_2n_9": 13,
+   "section_set_size_by_depth_tail": [
+    46,
+    31,
+    15,
+    7,
+    3,
+    1
+   ],
+   "word_length": 24
+  },
+  "3": {
+   "computed_exact_support_depth": 15,
+   "deepest_root_swap_depth": 14,
+   "deepest_root_swap_witnesses": [
+    "BC-",
+    "CB-"
+   ],
+   "exact_order": 128,
+   "predicted_2n_9": 15,
+   "section_set_size_by_depth_tail": [
+    57,
+    37,
+    15,
+    7,
+    3,
+    1
+   ],
+   "word_length": 26
+  },
+  "4": {
+   "computed_exact_support_depth": 17,
+   "deepest_root_swap_depth": 16,
+   "deepest_root_swap_witnesses": [
+    "BC-",
+    "CB-"
+   ],
+   "exact_order": 128,
+   "predicted_2n_9": 17,
+   "section_set_size_by_depth_tail": [
+    71,
+    39,
+    15,
+    7,
+    3,
+    1
+   ],
+   "word_length": 28
+  },
+  "5": {
+   "computed_exact_support_depth": 19,
+   "deepest_root_swap_depth": 18,
+   "deepest_root_swap_witnesses": [
+    "BC-",
+    "CB-"
+   ],
+   "exact_order": 512,
+   "predicted_2n_9": 19,
+   "section_set_size_by_depth_tail": [
+    79,
+    39,
+    15,
+    7,
+    3,
+    1
+   ],
+   "word_length": 30
+  },
+  "6": {
+   "computed_exact_support_depth": 21,
+   "deepest_root_swap_depth": 20,
+   "deepest_root_swap_witnesses": [
+    "BC-",
+    "CB-"
+   ],
+   "exact_order": 1024,
+   "predicted_2n_9": 21,
+   "section_set_size_by_depth_tail": [
+    79,
+    39,
+    15,
+    7,
+    3,
+    1
+   ],
+   "word_length": 32
+  }
+ },
+ "section_product_formula_check": {
+  "all_ok": true,
+  "formula": "(X h Y^{-1})|_v = X|_{h(Y^{-1}(v))} h|_{Y^{-1}(v)} (Y^{-1})|_v",
+  "tests": 252
+ },
+ "single_letter_conjugation_lemma": {
+  "Fin_d_is_subgroup": "If all depth-d formal sections of g and h are empty, (gh)|_v=g|_{h(v)}h|_v is empty at every |v|=d; inverses likewise.  Hence Fin_d={sd<=d} is a subgroup.",
+  "finite_support_depth_definition": "minimal d such that every depth-d formal section of the word freely reduces to 1; by D17-3, h then acts as a permutation of level-d prefixes preserving all tails.",
+  "label": "PROVED",
+  "proof_outline": [
+   "For positive single letters, sections on positive paths are single positive letters; for paths of length >=2 the resulting state is independent of the starting letter and depends only on the last two digits: *1->A, 10->C, 00->B.",
+   "For k=X h Y^{-1}, (gh)|_v = g|_{h(v)} h|_v gives k|_v = X|_{h(w)} h|_w (Y^{-1})|_v with w=Y^{-1}(v).",
+   "If sd(h)=d, at |v|=d+2 the middle term is empty and h preserves the last two digits of w, so the two single-letter end terms are identical and cancel; all depth-(d+2) sections are empty.",
+   "At |v|=d+1, h preserves only the last digit. If h moves some level-d vertex and has some nontrivial level-(d-1) section (minimality), some word p of length d changes its last digit; then some depth-(d+1) section of k is BC^{-1} or CB^{-1}, a nontrivial root swap.",
+   "Hence sd(k)=d+2."
+  ],
+  "statement": "For every nonidentity finite-support h with sd(h)=d and X,Y in {A,B,C}, sd(X h Y^{-1}) = d+2."
+ },
+ "source": "routeD18_a3",
+ "status": {
+  "D_C_relevance": "This is a new candidate with PROVED infinite rigid stabilizers and all-n pro-2 structure; if it is not virtually solvable, D-C predicts it is type-rich.  No exponential sphere-type family proved here.",
+  "a3_094aa47880_infinite_rigid": "PROVED: rist_G(0) infinite (indeed infinite torsion) all n; G infinite.",
+  "solvable_vs_non_solvable": "OPEN (all-n pro-2 D16-1; finite derived length growth computed only n<=5).",
+  "virtually_free": "OPEN; unbounded finite orders of q_n would exclude VF; computed orders n=1..6 are 32,64,128,128,512,1024."
+ },
+ "theta_n_support_depths": {
+  "1": {
+   "certificate_empty_at": 11,
+   "computed_support_depth": 11,
+   "predicted_support_depth_2n_9": 11
+  },
+  "2": {
+   "certificate_empty_at": 13,
+   "computed_support_depth": 13,
+   "predicted_support_depth_2n_9": 13
+  },
+  "3": {
+   "certificate_empty_at": 15,
+   "computed_support_depth": 15,
+   "predicted_support_depth_2n_9": 15
+  },
+  "4": {
+   "certificate_empty_at": 17,
+   "computed_support_depth": 17,
+   "predicted_support_depth_2n_9": 17
+  }
+ }
+}

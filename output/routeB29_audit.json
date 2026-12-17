@@ -1,0 +1,50 @@
+{
+ "source": "routeB29_audit",
+ "all_checks_ok": true,
+ "checks": {
+  "B28_audit_ok": true,
+  "K2_counts_match_B21": true,
+  "K3_counts_match_B22_through_R10": true,
+  "support_size_le_length": true,
+  "K2_base_support_exact": true,
+  "K2_nonbase_count": true,
+  "K3_base_support_exact": true,
+  "K3_fixed_support_at_R12": true,
+  "lamplighter_orders": true,
+  "lamplighter_class_monotone_R": true,
+  "lamplighter_class_monotone_n": true,
+  "lamplighter_depth_pattern": true
+ },
+ "K2_base_details": [
+  {
+   "radius": 3,
+   "support_size": 3,
+   "cycles": [
+    3
+   ]
+  },
+  {
+   "radius": 3,
+   "support_size": 3,
+   "cycles": [
+    3
+   ]
+  }
+ ],
+ "K3_base_details": [
+  {
+   "radius": 9,
+   "support_size": 9,
+   "cycles": [
+    9
+   ]
+  },
+  {
+   "radius": 9,
+   "support_size": 9,
+   "cycles": [
+    9
+   ]
+  }
+ ]
+}

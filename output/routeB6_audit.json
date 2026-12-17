@@ -1,0 +1,68 @@
+{
+ "source": "routeB6_audit",
+ "all_checks_ok": true,
+ "checks": {
+  "free_F2_shells_increase": true,
+  "C2_C2_C2_shells_increase": true,
+  "tower_free_conjugacy_fails_R1_and_merges_mass": true,
+  "global_bound_checks": true,
+  "odometer_A_split_zero": true,
+  "b5_shell_identities": true
+ },
+ "tower_merge_summary": {
+  "3": {
+   "first_diverge_R": 1,
+   "merged_fraction_R8": 0.5350201966313544,
+   "radius1_groups": [
+    [
+     "X",
+     "Xi"
+    ],
+    [
+     "Y"
+    ],
+    [
+     "Yi"
+    ]
+   ]
+  },
+  "4": {
+   "first_diverge_R": 1,
+   "merged_fraction_R8": 0.3635393643777151,
+   "radius1_groups": [
+    [
+     "X",
+     "Xi"
+    ],
+    [
+     "Y"
+    ],
+    [
+     "Yi"
+    ]
+   ]
+  }
+ },
+ "free_shell_ratios": {
+  "0": 13.0,
+  "1": 5.0,
+  "2": 3.923076923076923,
+  "3": 4.12,
+  "4": 4.607843137254902,
+  "5": 5.349514563106796,
+  "6": 5.902127659574468
+ },
+ "c2_shell_ratios": {
+  "0": 7.0,
+  "1": 2.25,
+  "2": 2.142857142857143,
+  "3": 2.3333333333333335,
+  "4": 2.3333333333333335,
+  "5": 2.5238095238095237,
+  "6": 2.5428571428571427,
+  "7": 2.7735849056603774,
+  "8": 2.865168539325843,
+  "9": 3.0,
+  "10": 3.1098039215686275
+ }
+}

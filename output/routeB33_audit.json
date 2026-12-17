@@ -1,0 +1,22 @@
+{
+ "source": "routeB33_audit",
+ "checks": {
+  "stability_all_ok": true,
+  "stability_pairs_positive": true,
+  "exact_depth_bound_ok": true,
+  "exact_depth_recompute_bound": true,
+  "exact_depth_has_expected_small_values": true,
+  "singleton_ok": true,
+  "short_word_laws_zero_len_le_6": true,
+  "r0_trivial_through_76": true,
+  "b32_flags_all": true,
+  "conjugate_levels_present": true,
+  "conjugate_all_fixed_reached": true,
+  "conjugate_counts_monotone": true,
+  "j7_fixed_counts_large": true,
+  "j5_exact_conjugate_ok": true,
+  "j5_exact_support_distinct": true,
+  "lamplighter_all_saturated_ratio_one": true
+ },
+ "all_checks_ok": true
+}

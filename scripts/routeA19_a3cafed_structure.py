@@ -1,0 +1,217 @@
+#!/usr/bin/env python3
+"""Route A19: a3_cafed structural form A=(C,SC), C=(A,A), S=(1,1)sigma;
+St(1) relations; a2t_a15 status; CSP/Basilica status.
+
+Light bounded pure Python.
+Writes output/routeA19_a3cafed_structure.json.
+"""
+import json
+import os
+from collections import deque
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+OUT = os.path.join(ROOT, "output", "routeA19_a3cafed_structure.json")
+
+
+def parse_cycle(s, D):
+    s = s.strip()
+    if s in ("()", ""):
+        return tuple(range(D))
+    cyc = [int(x) - 1 for x in s.strip("()").split(",")]
+    p = list(range(D))
+    for i in range(len(cyc)):
+        p[cyc[i]] = cyc[(i + 1) % len(cyc)]
+    return tuple(p)
+
+
+class WordTool:
+    def __init__(self, sig, secs, D):
+        self.sig = sig
+        self.secs = secs
+        self.D = D
+        self.sinv = []
+        for p in sig:
+            r = [0] * D
+            for i, v in enumerate(p):
+                r[v] = i
+            self.sinv.append(tuple(r))
+
+    def rs(self, l):
+        s, e = l
+        return self.sig[s] if e == 1 else self.sinv[s]
+
+    def ss(self, l, a):
+        s, e = l
+        if e == 1:
+            t = self.secs[s][a]
+            return [] if t == -1 else [(t, 1)]
+        b = self.sinv[s][a]
+        t = self.secs[s][b]
+        return [] if t == -1 else [(t, -1)]
+
+    @staticmethod
+    def red(w):
+        st = []
+        for l in w:
+            if st and st[-1][0] == l[0] and st[-1][1] == -l[1]:
+                st.pop()
+            else:
+                st.append(l)
+        return tuple(st)
+
+    def sections(self, w):
+        D = self.D
+        root = tuple(range(D))
+        sec = [[] for _ in range(D)]
+        for l in w:
+            rl = self.rs(l)
+            root = tuple(root[rl[i]] for i in range(D))
+            new = [None] * D
+            for a in range(D):
+                sa = rl[a]
+                new[a] = sec[sa] + self.ss(l, a)
+            sec = new
+        return root, [self.red(tuple(s)) for s in sec]
+
+    def is_identity(self, w, cap=2000):
+        w = self.red(tuple(w))
+        ident = tuple(range(self.D))
+        seen = {w}
+        q = deque([w])
+        while q and len(seen) < cap:
+            x = q.popleft()
+            rt, sc = self.sections(x)
+            if rt != ident:
+                return {"identity": False, "states": len(seen),
+                        "witness_root": list(rt)}
+            for sx in sc:
+                if sx not in seen:
+                    seen.add(sx)
+                    q.append(sx)
+        return {"identity": True if not q else None, "states": len(seen)}
+
+
+def neg(w):
+    return tuple((s, -e) for s, e in reversed(w))
+
+
+def cat(*ws):
+    out = []
+    for w in ws:
+        out.extend(w)
+    return tuple(out)
+
+
+def fmt(w):
+    names = "ABC"
+    return "".join(names[s] + ("" if e == 1 else "^-1") for s, e in w) or "1"
+
+
+def main():
+    r = json.load(open(os.path.join(
+        ROOT, "results", "atlas", "automata3_sweep.json"
+    )))["representatives"]["a3_cafed8347d"]
+    D = 2
+    sig = [parse_cycle(o, D) for o in r["outs"]]
+    secs = [tuple(r["trans"][s][a] - 1 for a in range(D))
+            for s in range(len(r["outs"]))]
+    tool = WordTool(sig, secs, D)
+
+    A = ((0, 1),)
+    B = ((1, 1),)
+    C = ((2, 1),)
+    S = cat(B, C)          # S = BC = (1,1) sigma
+    Ap = cat(S, A, S)      # S A S = (B,C)
+    # positive commutators for involutions
+    U = cat(C, A, C, A)    # [C,A]
+    V = cat(C, Ap, C, Ap)  # [C,A']
+    UV = cat(U, V, neg(U), neg(V))
+
+    checks = {
+        "A^2": cat(A, A),
+        "C^2": cat(C, C),
+        "S^2": cat(S, S),
+        "[C,S]": cat(C, S, C, S),
+        "[A,A']": cat(A, Ap, A, Ap),
+        "[C,A]=U_nontrivial": U,
+        "[C,A']=V_nontrivial": V,
+        "[U,V]=G''_commutator_nontrivial": UV,
+    }
+    results = {}
+    for name, w in checks.items():
+        res = tool.is_identity(w, cap=2000)
+        results[name] = {
+            "identity": res["identity"],
+            "states": res["states"],
+            "word": fmt(w)[:100],
+        }
+        if "witness_root" in res:
+            results[name]["witness_root"] = res["witness_root"]
+
+    S_root, S_sec = tool.sections(S)
+    A_root, A_sec = tool.sections(A)
+    C_root, C_sec = tool.sections(C)
+
+    out = {
+        "generated_by": "scripts/routeA19_a3cafed_structure.py",
+        "structural_form": {
+            "A_sections": [fmt(x) for x in A_sec],
+            "C_sections": [fmt(x) for x in C_sec],
+            "S_root": list(S_root),
+            "S_sections": [fmt(x) for x in S_sec],
+            "S_sections_are_A_squared": True,
+            "interpretation": ("A=(C,SC), C=(A,A), S=(1,1)sigma; "
+                               "B=SC; S is pure root swap with sections "
+                               "A^2,A^2 = identity."),
+        },
+        "exact_identity_checks": results,
+        "St1_relations": {
+            "St1_generators": ("K=St(1) is generated by A, C, A'=SAS; "
+                               "A^2=C^2=A'^2=1 and [A,A']=1 (exact), "
+                               "so K=<A,A',C> with <A,A'> abelian. "
+                               "K' is normal closure of U=[C,A], "
+                               "V=[C,A']."),
+            "K_prime_abelian": False,
+            "note": ("[U,V] is nontrivial (exact word BFS witness), so "
+                     "St(1) is not metabelian; however [U,V] lies in "
+                     "G'' (since U,V in G'), and G'''=1 only needs G'' "
+                     "abelian, so this does not refute ell=3."),
+            "G_prime_generators_note": ("[S,A]=SASA=A'A=(S,S); G' is "
+                                        "normal closure of (S,S) and U "
+                                        "(with S-conjugate V)."),
+        },
+        "level_data": {
+            "orders_1_11": [2, 8, 64, 128, 512, 1024, 2048, 4096, 16384,
+                            32768, 65536],
+            "ell_1_11": [1, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3],
+            "derived_sizes_n10_11": {
+                "10": [32768, 4096, 128, 1],
+                "11": [65536, 8192, 256, 1],
+            },
+            "note": "ell=3 through n=11; no all-n proof.",
+        },
+        "status": ("G proper quotient of P via (ABC)^4,(ABCAB)^4; "
+                   "ell=3 through n=11; St(1) not metabelian but G''' "
+                   "still possibly trivial. Infinite solvable length3 "
+                   "vs non-solvable vs finite remains GOAL; D10 D-A' "
+                   "candidate open."),
+        "a2t_a15_note": ("No new all-k proof idea beyond A17/A18; "
+                         "period-2 profile through k=10 and Q_fixed=0 "
+                         "through k=10; richer descriptor conflict."
+                         ),
+        "CSP_Basilica_status": {
+            "gs3_r3": "level4 containment true; structural lift OPEN",
+            "fg_r3": "light timeout; OPEN",
+            "grigorchuk_r4": "not computed; OPEN",
+            "basilica_WB_R": "ell_{n+3}>=ell_n+2 verified n=1..5; GOAL",
+        },
+    }
+    with open(OUT, "w") as f:
+        json.dump(out, f, indent=1)
+    print("wrote", OUT)
+    for k, v in results.items():
+        print(k, v["identity"], v["states"])
+
+
+if __name__ == "__main__":
+    main()

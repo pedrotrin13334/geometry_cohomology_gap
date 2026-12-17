@@ -1,0 +1,255 @@
+{
+ "GS3_D_C_decoration_collision": {
+  "combinations_of_top_branch_powers": 729,
+  "distinct_combination_cycle_types": 10,
+  "distinct_power_cycle_types_per_branch": 3,
+  "h_abelianization_exponents_mod3": [
+   0,
+   0
+  ],
+  "h_order_at_level6": 9,
+  "h_word": "tATATATAtAtA",
+  "labels": "PROVED (h in G'), COMPUTATIONAL (level-6 collision)",
+  "level": 6
+ },
+ "a2t_a15_finite_checks": {
+  "finite_level_branch_fixity": {
+   "4": {
+    "0": {
+     "fixpointwise_order": 8,
+     "violations_trivial_on_level_n_minus_2": 0
+    },
+    "1": {
+     "fixpointwise_order": 8,
+     "violations_trivial_on_level_n_minus_2": 0
+    },
+    "2": {
+     "fixpointwise_order": 8,
+     "violations_trivial_on_level_n_minus_2": 0
+    }
+   },
+   "5": {
+    "0": {
+     "fixpointwise_order": 8,
+     "violations_trivial_on_level_n_minus_2": 0
+    },
+    "1": {
+     "fixpointwise_order": 8,
+     "violations_trivial_on_level_n_minus_2": 0
+    },
+    "2": {
+     "fixpointwise_order": 8,
+     "violations_trivial_on_level_n_minus_2": 0
+    }
+   }
+  },
+  "kernel_block_decomposition": {
+   "4": {
+    "kernel_order": 8,
+    "nonzero_support_sizes_by_branch": {
+     "0": [
+      4
+     ],
+     "1": [
+      4
+     ],
+     "2": [
+      4
+     ]
+    }
+   },
+   "5": {
+    "kernel_order": 8,
+    "nonzero_support_sizes_by_branch": {
+     "0": [
+      8
+     ],
+     "1": [
+      8
+     ],
+     "2": [
+      8
+     ]
+    }
+   }
+  },
+  "transducer_T_a_squared_id": {
+   "failures": 0,
+   "words_tested_length_le_5": 63
+  }
+ },
+ "a2t_a15_gap": {
+  "gap_available": true,
+  "returncode": 0,
+  "rows": [
+   {
+    "generator_order": 2,
+    "group_order": 1536,
+    "level": 4,
+    "nontrivial_projection_below": false,
+    "rist_branch0_order": 2
+   },
+   {
+    "generator_order": 2,
+    "group_order": 12288,
+    "level": 5,
+    "nontrivial_projection_below": false,
+    "rist_branch0_order": 2
+   },
+   {
+    "generator_order": 2,
+    "group_order": 98304,
+    "level": 6,
+    "nontrivial_projection_below": false,
+    "rist_branch0_order": 2
+   },
+   {
+    "generator_order": 2,
+    "group_order": 786432,
+    "level": 7,
+    "nontrivial_projection_below": false,
+    "rist_branch0_order": 2
+   },
+   {
+    "generator_order": 2,
+    "group_order": 6291456,
+    "level": 8,
+    "nontrivial_projection_below": false,
+    "rist_branch0_order": 2
+   }
+  ]
+ },
+ "a3_094aa47880_candidate": {
+  "finite_levels_python": {
+   "3": {
+    "derived_layer_orders": [
+     128,
+     16,
+     2,
+     1
+    ],
+    "order": 128
+   },
+   "4": {
+    "derived_layer_orders": [
+     8192,
+     1024,
+     32,
+     1
+    ],
+    "order": 8192
+   }
+  },
+  "recursions": "A=(C,A), B=(B,A)sigma, C=(B,A); T=BC^-1 is pure root swap; G level quotients are 2-groups",
+  "representative": {
+   "autoid": 706,
+   "outs": [
+    "()",
+    "(1,2)",
+    "()"
+   ],
+   "trans": [
+    [
+     3,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     1
+    ]
+   ]
+  },
+  "rigid_word_w": {
+   "finite_support_and_order": {
+    "10": {
+     "fixes_branch1_pointwise": true,
+     "nontrivial": true,
+     "order": 8
+    },
+    "11": {
+     "fixes_branch1_pointwise": true,
+     "nontrivial": true,
+     "order": 8
+    },
+    "12": {
+     "fixes_branch1_pointwise": true,
+     "nontrivial": true,
+     "order": 8
+    },
+    "13": {
+     "fixes_branch1_pointwise": true,
+     "nontrivial": true,
+     "order": 8
+    },
+    "14": {
+     "fixes_branch1_pointwise": true,
+     "nontrivial": true,
+     "order": 8
+    },
+    "5": {
+     "fixes_branch1_pointwise": true,
+     "nontrivial": true,
+     "order": 2
+    },
+    "6": {
+     "fixes_branch1_pointwise": true,
+     "nontrivial": true,
+     "order": 2
+    },
+    "7": {
+     "fixes_branch1_pointwise": true,
+     "nontrivial": true,
+     "order": 2
+    },
+    "8": {
+     "fixes_branch1_pointwise": true,
+     "nontrivial": true,
+     "order": 4
+    },
+    "9": {
+     "fixes_branch1_pointwise": true,
+     "nontrivial": true,
+     "order": 8
+    }
+   },
+   "formal_root_perm": 0,
+   "formal_sections": [
+    "CBABBC-B-A-B-B-",
+    "1"
+   ],
+   "section0_root_perm": [
+    0,
+    1
+   ],
+   "section0_word": "CBABBC-B-A-B-B-",
+   "section1_is_trivial": true,
+   "word": "a c b^2 c a^-1 b^-2 c^-2"
+  }
+ },
+ "a3_094aa47880_gap": {
+  "gap_available": true,
+  "returncode": 0,
+  "rows": [
+   {
+    "group_order": 8192,
+    "level": 4,
+    "rist_branch0_order": 32
+   },
+   {
+    "group_order": 33554432,
+    "level": 5,
+    "rist_branch0_order": 2048
+   },
+   {
+    "group_order": 140737488355328,
+    "level": 6,
+    "rist_branch0_order": 2097152
+   }
+  ]
+ },
+ "source": "routeD15_audit"
+}

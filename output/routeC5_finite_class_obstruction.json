@@ -1,0 +1,591 @@
+{
+ "generated": "2026-12-17T16:44:57Z",
+ "source": "routeC5_finite_class_obstruction",
+ "cyclotomic_ball_classes": [
+  {
+   "d": 4,
+   "m": 15,
+   "group_order": 240,
+   "rows": [
+    {
+     "R": 0,
+     "ball_size": 1,
+     "layer_mass": 1,
+     "quotient_cosets_met": 1,
+     "exact_classes_met": 1,
+     "bound_2R_plus_3": 3,
+     "log_ball_over_R": null,
+     "log_classes_over_R": null
+    },
+    {
+     "R": 1,
+     "ball_size": 4,
+     "layer_mass": 2,
+     "quotient_cosets_met": 3,
+     "exact_classes_met": 4,
+     "bound_2R_plus_3": 5,
+     "log_ball_over_R": 1.3862943611198906,
+     "log_classes_over_R": 1.3862943611198906
+    },
+    {
+     "R": 2,
+     "ball_size": 10,
+     "layer_mass": 2,
+     "quotient_cosets_met": 5,
+     "exact_classes_met": 6,
+     "bound_2R_plus_3": 7,
+     "log_ball_over_R": 1.151292546497023,
+     "log_classes_over_R": 0.8958797346140275
+    },
+    {
+     "R": 3,
+     "ball_size": 22,
+     "layer_mass": 4,
+     "quotient_cosets_met": 7,
+     "exact_classes_met": 8,
+     "bound_2R_plus_3": 9,
+     "log_ball_over_R": 1.030347484452772,
+     "log_classes_over_R": 0.6931471805599453
+    },
+    {
+     "R": 4,
+     "ball_size": 44,
+     "layer_mass": 6,
+     "quotient_cosets_met": 9,
+     "exact_classes_met": 10,
+     "bound_2R_plus_3": 11,
+     "log_ball_over_R": 0.9460474084795653,
+     "log_classes_over_R": 0.5756462732485115
+    },
+    {
+     "R": 5,
+     "ball_size": 84,
+     "layer_mass": 8,
+     "quotient_cosets_met": 11,
+     "exact_classes_met": 12,
+     "bound_2R_plus_3": 13,
+     "log_ball_over_R": 0.8861633597686627,
+     "log_classes_over_R": 0.4969813299576001
+    },
+    {
+     "R": 6,
+     "ball_size": 138,
+     "layer_mass": 12,
+     "quotient_cosets_met": 13,
+     "exact_classes_met": 14,
+     "bound_2R_plus_3": 15,
+     "log_ball_over_R": 0.8212089475262009,
+     "log_classes_over_R": 0.43984288826920975
+    },
+    {
+     "R": 7,
+     "ball_size": 187,
+     "layer_mass": 15,
+     "quotient_cosets_met": 15,
+     "exact_classes_met": 16,
+     "bound_2R_plus_3": 17,
+     "log_ball_over_R": 0.7473012309792267,
+     "log_classes_over_R": 0.39608410317711157
+    },
+    {
+     "R": 8,
+     "ball_size": 226,
+     "layer_mass": 16,
+     "quotient_cosets_met": 15,
+     "exact_classes_met": 16,
+     "bound_2R_plus_3": 19,
+     "log_ball_over_R": 0.6775668749090358,
+     "log_classes_over_R": 0.34657359027997264
+    },
+    {
+     "R": 9,
+     "ball_size": 240,
+     "layer_mass": 16,
+     "quotient_cosets_met": 15,
+     "exact_classes_met": 16,
+     "bound_2R_plus_3": 21,
+     "log_ball_over_R": 0.6089598803713323,
+     "log_classes_over_R": 0.3080654135821979
+    }
+   ],
+   "asymptotic_statement": {
+    "R_d": 12,
+    "ball_lower_bound": 4,
+    "class_upper_bound_for_m_gt_2R": "2R+3",
+    "note": "proved class bound applies when m=2^d-1 > 2R+1"
+   }
+  },
+  {
+   "d": 5,
+   "m": 31,
+   "group_order": 992,
+   "rows": [
+    {
+     "R": 0,
+     "ball_size": 1,
+     "layer_mass": 1,
+     "quotient_cosets_met": 1,
+     "exact_classes_met": 1,
+     "bound_2R_plus_3": 3,
+     "log_ball_over_R": null,
+     "log_classes_over_R": null
+    },
+    {
+     "R": 1,
+     "ball_size": 4,
+     "layer_mass": 2,
+     "quotient_cosets_met": 3,
+     "exact_classes_met": 4,
+     "bound_2R_plus_3": 5,
+     "log_ball_over_R": 1.3862943611198906,
+     "log_classes_over_R": 1.3862943611198906
+    },
+    {
+     "R": 2,
+     "ball_size": 10,
+     "layer_mass": 2,
+     "quotient_cosets_met": 5,
+     "exact_classes_met": 6,
+     "bound_2R_plus_3": 7,
+     "log_ball_over_R": 1.151292546497023,
+     "log_classes_over_R": 0.8958797346140275
+    },
+    {
+     "R": 3,
+     "ball_size": 22,
+     "layer_mass": 4,
+     "quotient_cosets_met": 7,
+     "exact_classes_met": 8,
+     "bound_2R_plus_3": 9,
+     "log_ball_over_R": 1.030347484452772,
+     "log_classes_over_R": 0.6931471805599453
+    },
+    {
+     "R": 4,
+     "ball_size": 44,
+     "layer_mass": 6,
+     "quotient_cosets_met": 9,
+     "exact_classes_met": 10,
+     "bound_2R_plus_3": 11,
+     "log_ball_over_R": 0.9460474084795653,
+     "log_classes_over_R": 0.5756462732485115
+    },
+    {
+     "R": 5,
+     "ball_size": 84,
+     "layer_mass": 8,
+     "quotient_cosets_met": 11,
+     "exact_classes_met": 12,
+     "bound_2R_plus_3": 13,
+     "log_ball_over_R": 0.8861633597686627,
+     "log_classes_over_R": 0.4969813299576001
+    },
+    {
+     "R": 6,
+     "ball_size": 155,
+     "layer_mass": 13,
+     "quotient_cosets_met": 13,
+     "exact_classes_met": 14,
+     "bound_2R_plus_3": 15,
+     "log_ball_over_R": 0.8405708528198744,
+     "log_classes_over_R": 0.43984288826920975
+    },
+    {
+     "R": 7,
+     "ball_size": 255,
+     "layer_mass": 17,
+     "quotient_cosets_met": 15,
+     "exact_classes_met": 16,
+     "bound_2R_plus_3": 17,
+     "log_ball_over_R": 0.7916090778797751,
+     "log_classes_over_R": 0.39608410317711157
+    },
+    {
+     "R": 8,
+     "ball_size": 372,
+     "layer_mass": 22,
+     "quotient_cosets_met": 17,
+     "exact_classes_met": 18,
+     "bound_2R_plus_3": 19,
+     "log_ball_over_R": 0.7398617317841433,
+     "log_classes_over_R": 0.36129646973702056
+    },
+    {
+     "R": 9,
+     "ball_size": 477,
+     "layer_mass": 27,
+     "quotient_cosets_met": 19,
+     "exact_classes_met": 20,
+     "bound_2R_plus_3": 21,
+     "log_ball_over_R": 0.6852796100987046,
+     "log_classes_over_R": 0.332859141505999
+    },
+    {
+     "R": 10,
+     "ball_size": 559,
+     "layer_mass": 31,
+     "quotient_cosets_met": 21,
+     "exact_classes_met": 22,
+     "bound_2R_plus_3": 23,
+     "log_ball_over_R": 0.6326149473155099,
+     "log_classes_over_R": 0.3091042453358316
+    }
+   ],
+   "asymptotic_statement": {
+    "R_d": 16,
+    "ball_lower_bound": 8,
+    "class_upper_bound_for_m_gt_2R": "2R+3",
+    "note": "proved class bound applies when m=2^d-1 > 2R+1"
+   }
+  },
+  {
+   "d": 6,
+   "m": 63,
+   "group_order": 4032,
+   "rows": [
+    {
+     "R": 0,
+     "ball_size": 1,
+     "layer_mass": 1,
+     "quotient_cosets_met": 1,
+     "exact_classes_met": 1,
+     "bound_2R_plus_3": 3,
+     "log_ball_over_R": null,
+     "log_classes_over_R": null
+    },
+    {
+     "R": 1,
+     "ball_size": 4,
+     "layer_mass": 2,
+     "quotient_cosets_met": 3,
+     "exact_classes_met": 4,
+     "bound_2R_plus_3": 5,
+     "log_ball_over_R": 1.3862943611198906,
+     "log_classes_over_R": 1.3862943611198906
+    },
+    {
+     "R": 2,
+     "ball_size": 10,
+     "layer_mass": 2,
+     "quotient_cosets_met": 5,
+     "exact_classes_met": 6,
+     "bound_2R_plus_3": 7,
+     "log_ball_over_R": 1.151292546497023,
+     "log_classes_over_R": 0.8958797346140275
+    },
+    {
+     "R": 3,
+     "ball_size": 22,
+     "layer_mass": 4,
+     "quotient_cosets_met": 7,
+     "exact_classes_met": 8,
+     "bound_2R_plus_3": 9,
+     "log_ball_over_R": 1.030347484452772,
+     "log_classes_over_R": 0.6931471805599453
+    },
+    {
+     "R": 4,
+     "ball_size": 44,
+     "layer_mass": 6,
+     "quotient_cosets_met": 9,
+     "exact_classes_met": 10,
+     "bound_2R_plus_3": 11,
+     "log_ball_over_R": 0.9460474084795653,
+     "log_classes_over_R": 0.5756462732485115
+    },
+    {
+     "R": 5,
+     "ball_size": 84,
+     "layer_mass": 8,
+     "quotient_cosets_met": 11,
+     "exact_classes_met": 12,
+     "bound_2R_plus_3": 13,
+     "log_ball_over_R": 0.8861633597686627,
+     "log_classes_over_R": 0.4969813299576001
+    },
+    {
+     "R": 6,
+     "ball_size": 155,
+     "layer_mass": 13,
+     "quotient_cosets_met": 13,
+     "exact_classes_met": 14,
+     "bound_2R_plus_3": 15,
+     "log_ball_over_R": 0.8405708528198744,
+     "log_classes_over_R": 0.43984288826920975
+    },
+    {
+     "R": 7,
+     "ball_size": 278,
+     "layer_mass": 18,
+     "quotient_cosets_met": 15,
+     "exact_classes_met": 16,
+     "bound_2R_plus_3": 17,
+     "log_ball_over_R": 0.8039458733843767,
+     "log_classes_over_R": 0.39608410317711157
+    },
+    {
+     "R": 8,
+     "ball_size": 469,
+     "layer_mass": 25,
+     "quotient_cosets_met": 17,
+     "exact_classes_met": 18,
+     "bound_2R_plus_3": 19,
+     "log_ball_over_R": 0.7688253460557849,
+     "log_classes_over_R": 0.36129646973702056
+    },
+    {
+     "R": 9,
+     "ball_size": 707,
+     "layer_mass": 35,
+     "quotient_cosets_met": 19,
+     "exact_classes_met": 20,
+     "bound_2R_plus_3": 21,
+     "log_ball_over_R": 0.7290034073218414,
+     "log_classes_over_R": 0.332859141505999
+    },
+    {
+     "R": 10,
+     "ball_size": 944,
+     "layer_mass": 44,
+     "quotient_cosets_met": 21,
+     "exact_classes_met": 22,
+     "bound_2R_plus_3": 23,
+     "log_ball_over_R": 0.68501261661455,
+     "log_classes_over_R": 0.3091042453358316
+    }
+   ],
+   "asymptotic_statement": {
+    "R_d": 20,
+    "ball_lower_bound": 16,
+    "class_upper_bound_for_m_gt_2R": "2R+3",
+    "note": "proved class bound applies when m=2^d-1 > 2R+1"
+   }
+  },
+  {
+   "d": 7,
+   "m": 127,
+   "group_order": 16256,
+   "rows": [
+    {
+     "R": 0,
+     "ball_size": 1,
+     "layer_mass": 1,
+     "quotient_cosets_met": 1,
+     "exact_classes_met": 1,
+     "bound_2R_plus_3": 3,
+     "log_ball_over_R": null,
+     "log_classes_over_R": null
+    },
+    {
+     "R": 1,
+     "ball_size": 4,
+     "layer_mass": 2,
+     "quotient_cosets_met": 3,
+     "exact_classes_met": 4,
+     "bound_2R_plus_3": 5,
+     "log_ball_over_R": 1.3862943611198906,
+     "log_classes_over_R": 1.3862943611198906
+    },
+    {
+     "R": 2,
+     "ball_size": 10,
+     "layer_mass": 2,
+     "quotient_cosets_met": 5,
+     "exact_classes_met": 6,
+     "bound_2R_plus_3": 7,
+     "log_ball_over_R": 1.151292546497023,
+     "log_classes_over_R": 0.8958797346140275
+    },
+    {
+     "R": 3,
+     "ball_size": 22,
+     "layer_mass": 4,
+     "quotient_cosets_met": 7,
+     "exact_classes_met": 8,
+     "bound_2R_plus_3": 9,
+     "log_ball_over_R": 1.030347484452772,
+     "log_classes_over_R": 0.6931471805599453
+    },
+    {
+     "R": 4,
+     "ball_size": 44,
+     "layer_mass": 6,
+     "quotient_cosets_met": 9,
+     "exact_classes_met": 10,
+     "bound_2R_plus_3": 11,
+     "log_ball_over_R": 0.9460474084795653,
+     "log_classes_over_R": 0.5756462732485115
+    },
+    {
+     "R": 5,
+     "ball_size": 84,
+     "layer_mass": 8,
+     "quotient_cosets_met": 11,
+     "exact_classes_met": 12,
+     "bound_2R_plus_3": 13,
+     "log_ball_over_R": 0.8861633597686627,
+     "log_classes_over_R": 0.4969813299576001
+    },
+    {
+     "R": 6,
+     "ball_size": 155,
+     "layer_mass": 13,
+     "quotient_cosets_met": 13,
+     "exact_classes_met": 14,
+     "bound_2R_plus_3": 15,
+     "log_ball_over_R": 0.8405708528198744,
+     "log_classes_over_R": 0.43984288826920975
+    },
+    {
+     "R": 7,
+     "ball_size": 278,
+     "layer_mass": 18,
+     "quotient_cosets_met": 15,
+     "exact_classes_met": 16,
+     "bound_2R_plus_3": 17,
+     "log_ball_over_R": 0.8039458733843767,
+     "log_classes_over_R": 0.39608410317711157
+    },
+    {
+     "R": 8,
+     "ball_size": 490,
+     "layer_mass": 26,
+     "quotient_cosets_met": 17,
+     "exact_classes_met": 18,
+     "bound_2R_plus_3": 19,
+     "log_ball_over_R": 0.774300673888084,
+     "log_classes_over_R": 0.36129646973702056
+    },
+    {
+     "R": 9,
+     "ball_size": 827,
+     "layer_mass": 37,
+     "quotient_cosets_met": 19,
+     "exact_classes_met": 20,
+     "bound_2R_plus_3": 21,
+     "log_ball_over_R": 0.7464227438915212,
+     "log_classes_over_R": 0.332859141505999
+    },
+    {
+     "R": 10,
+     "ball_size": 1285,
+     "layer_mass": 49,
+     "quotient_cosets_met": 21,
+     "exact_classes_met": 22,
+     "bound_2R_plus_3": 23,
+     "log_ball_over_R": 0.7158513997329321,
+     "log_classes_over_R": 0.3091042453358316
+    }
+   ],
+   "asymptotic_statement": {
+    "R_d": 24,
+    "ball_lower_bound": 32,
+    "class_upper_bound_for_m_gt_2R": "2R+3",
+    "note": "proved class bound applies when m=2^d-1 > 2R+1"
+   }
+  },
+  {
+   "d": 8,
+   "m": 255,
+   "group_order": 65280,
+   "rows": [
+    {
+     "R": 0,
+     "ball_size": 1,
+     "layer_mass": 1,
+     "quotient_cosets_met": 1,
+     "exact_classes_met": 1,
+     "bound_2R_plus_3": 3,
+     "log_ball_over_R": null,
+     "log_classes_over_R": null
+    },
+    {
+     "R": 1,
+     "ball_size": 4,
+     "layer_mass": 2,
+     "quotient_cosets_met": 3,
+     "exact_classes_met": 4,
+     "bound_2R_plus_3": 5,
+     "log_ball_over_R": 1.3862943611198906,
+     "log_classes_over_R": 1.3862943611198906
+    },
+    {
+     "R": 2,
+     "ball_size": 10,
+     "layer_mass": 2,
+     "quotient_cosets_met": 5,
+     "exact_classes_met": 6,
+     "bound_2R_plus_3": 7,
+     "log_ball_over_R": 1.151292546497023,
+     "log_classes_over_R": 0.8958797346140275
+    },
+    {
+     "R": 3,
+     "ball_size": 22,
+     "layer_mass": 4,
+     "quotient_cosets_met": 7,
+     "exact_classes_met": 8,
+     "bound_2R_plus_3": 9,
+     "log_ball_over_R": 1.030347484452772,
+     "log_classes_over_R": 0.6931471805599453
+    },
+    {
+     "R": 4,
+     "ball_size": 44,
+     "layer_mass": 6,
+     "quotient_cosets_met": 9,
+     "exact_classes_met": 10,
+     "bound_2R_plus_3": 11,
+     "log_ball_over_R": 0.9460474084795653,
+     "log_classes_over_R": 0.5756462732485115
+    },
+    {
+     "R": 5,
+     "ball_size": 84,
+     "layer_mass": 8,
+     "quotient_cosets_met": 11,
+     "exact_classes_met": 12,
+     "bound_2R_plus_3": 13,
+     "log_ball_over_R": 0.8861633597686627,
+     "log_classes_over_R": 0.4969813299576001
+    },
+    {
+     "R": 6,
+     "ball_size": 155,
+     "layer_mass": 13,
+     "quotient_cosets_met": 13,
+     "exact_classes_met": 14,
+     "bound_2R_plus_3": 15,
+     "log_ball_over_R": 0.8405708528198744,
+     "log_classes_over_R": 0.43984288826920975
+    },
+    {
+     "R": 7,
+     "ball_size": 278,
+     "layer_mass": 18,
+     "quotient_cosets_met": 15,
+     "exact_classes_met": 16,
+     "bound_2R_plus_3": 17,
+     "log_ball_over_R": 0.8039458733843767,
+     "log_classes_over_R": 0.39608410317711157
+    },
+    {
+     "R": 8,
+     "ball_size": 490,
+     "layer_mass": 26,
+     "quotient_cosets_met": 17,
+     "exact_classes_met": 18,
+     "bound_2R_plus_3": 19,
+     "log_ball_over_R": 0.774300673888084,
+     "log_classes_over_R": 0.36129646973702056
+    }
+   ],
+   "asymptotic_statement": {
+    "R_d": 28,
+    "ball_lower_bound": 64,
+    "class_upper_bound_for_m_gt_2R": "2R+3",
+    "note": "proved class bound applies when m=2^d-1 > 2R+1"
+   }
+  }
+ ]
+}

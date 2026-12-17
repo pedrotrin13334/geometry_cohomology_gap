@@ -1,0 +1,1856 @@
+{
+ "generated": "2026-12-17T16:48:53Z",
+ "source": "routeC6_critical_inner",
+ "groups": [
+  {
+   "name": "basilica",
+   "level": 3,
+   "alphabet": 2,
+   "group_order": 64,
+   "diameter_or_ball_radius": 8,
+   "ball_complete": true,
+   "derived_order": 8,
+   "derived_abelian": true,
+   "derived_classes": 8,
+   "derived_quotient_orbits": 4,
+   "max_derived_class_full": 1,
+   "log2_max_derived_class": 0.0,
+   "critical_radius": 8,
+   "critical_ball_size": 64,
+   "critical_log_ball_over_R": 0.5198603854199589,
+   "critical_row": {
+    "R": 8,
+    "ball_size": 64,
+    "layer_mass": 8,
+    "d_N": 8,
+    "c_N": 4,
+    "F_N": 2.0,
+    "avg_M": 1.0,
+    "max_M": 1
+   },
+   "critical_Mmax_over_R": 0.125,
+   "critical_log_Mmax_over_R": 0.0,
+   "rows": [
+    {
+     "R": 0,
+     "ball_size": 1,
+     "layer_mass": 1,
+     "d_N": 1,
+     "c_N": 1,
+     "F_N": 1.0,
+     "avg_M": 1.0,
+     "max_M": 1
+    },
+    {
+     "R": 1,
+     "ball_size": 4,
+     "layer_mass": 1,
+     "d_N": 1,
+     "c_N": 1,
+     "F_N": 1.0,
+     "avg_M": 1.0,
+     "max_M": 1
+    },
+    {
+     "R": 2,
+     "ball_size": 9,
+     "layer_mass": 1,
+     "d_N": 1,
+     "c_N": 1,
+     "F_N": 1.0,
+     "avg_M": 1.0,
+     "max_M": 1
+    },
+    {
+     "R": 3,
+     "ball_size": 17,
+     "layer_mass": 1,
+     "d_N": 1,
+     "c_N": 1,
+     "F_N": 1.0,
+     "avg_M": 1.0,
+     "max_M": 1
+    },
+    {
+     "R": 4,
+     "ball_size": 28,
+     "layer_mass": 3,
+     "d_N": 3,
+     "c_N": 2,
+     "F_N": 1.5,
+     "avg_M": 1.0,
+     "max_M": 1
+    },
+    {
+     "R": 5,
+     "ball_size": 41,
+     "layer_mass": 3,
+     "d_N": 3,
+     "c_N": 2,
+     "F_N": 1.5,
+     "avg_M": 1.0,
+     "max_M": 1
+    },
+    {
+     "R": 6,
+     "ball_size": 54,
+     "layer_mass": 7,
+     "d_N": 7,
+     "c_N": 3,
+     "F_N": 2.3333333333333335,
+     "avg_M": 1.0,
+     "max_M": 1
+    },
+    {
+     "R": 7,
+     "ball_size": 62,
+     "layer_mass": 7,
+     "d_N": 7,
+     "c_N": 3,
+     "F_N": 2.3333333333333335,
+     "avg_M": 1.0,
+     "max_M": 1
+    },
+    {
+     "R": 8,
+     "ball_size": 64,
+     "layer_mass": 8,
+     "d_N": 8,
+     "c_N": 4,
+     "F_N": 2.0,
+     "avg_M": 1.0,
+     "max_M": 1
+    }
+   ],
+   "rows_compact": [
+    [
+     0,
+     1,
+     1,
+     1,
+     1,
+     1.0,
+     1.0,
+     1
+    ],
+    [
+     1,
+     4,
+     1,
+     1,
+     1,
+     1.0,
+     1.0,
+     1
+    ],
+    [
+     2,
+     9,
+     1,
+     1,
+     1,
+     1.0,
+     1.0,
+     1
+    ],
+    [
+     3,
+     17,
+     1,
+     1,
+     1,
+     1.0,
+     1.0,
+     1
+    ],
+    [
+     4,
+     28,
+     3,
+     3,
+     2,
+     1.5,
+     1.0,
+     1
+    ],
+    [
+     5,
+     41,
+     3,
+     3,
+     2,
+     1.5,
+     1.0,
+     1
+    ],
+    [
+     6,
+     54,
+     7,
+     7,
+     3,
+     2.33,
+     1.0,
+     1
+    ],
+    [
+     7,
+     62,
+     7,
+     7,
+     3,
+     2.33,
+     1.0,
+     1
+    ],
+    [
+     8,
+     64,
+     8,
+     8,
+     4,
+     2.0,
+     1.0,
+     1
+    ]
+   ],
+   "seconds": 0.0
+  },
+  {
+   "name": "basilica",
+   "level": 4,
+   "alphabet": 2,
+   "group_order": 4096,
+   "diameter_or_ball_radius": 16,
+   "ball_complete": true,
+   "derived_order": 256,
+   "derived_abelian": false,
+   "derived_classes": 40,
+   "derived_quotient_orbits": 15,
+   "max_derived_class_full": 16,
+   "log2_max_derived_class": 4.0,
+   "critical_radius": 16,
+   "critical_ball_size": 4096,
+   "critical_log_ball_over_R": 0.5198603854199589,
+   "critical_row": {
+    "R": 16,
+    "ball_size": 4096,
+    "layer_mass": 256,
+    "d_N": 40,
+    "c_N": 15,
+    "F_N": 2.6666666666666665,
+    "avg_M": 6.4,
+    "max_M": 16
+   },
+   "critical_Mmax_over_R": 1.0,
+   "critical_log_Mmax_over_R": 0.17328679513998632,
+   "rows": [
+    {
+     "R": 0,
+     "ball_size": 1,
+     "layer_mass": 1,
+     "d_N": 1,
+     "c_N": 1,
+     "F_N": 1.0,
+     "avg_M": 1.0,
+     "max_M": 1
+    },
+    {
+     "R": 1,
+     "ball_size": 5,
+     "layer_mass": 1,
+     "d_N": 1,
+     "c_N": 1,
+     "F_N": 1.0,
+     "avg_M": 1.0,
+     "max_M": 1
+    },
+    {
+     "R": 2,
+     "ball_size": 15,
+     "layer_mass": 1,
+     "d_N": 1,
+     "c_N": 1,
+     "F_N": 1.0,
+     "avg_M": 1.0,
+     "max_M": 1
+    },
+    {
+     "R": 3,
+     "ball_size": 39,
+     "layer_mass": 1,
+     "d_N": 1,
+     "c_N": 1,
+     "F_N": 1.0,
+     "avg_M": 1.0,
+     "max_M": 1
+    },
+    {
+     "R": 4,
+     "ball_size": 89,
+     "layer_mass": 5,
+     "d_N": 5,
+     "c_N": 3,
+     "F_N": 1.6666666666666667,
+     "avg_M": 1.0,
+     "max_M": 1
+    },
+    {
+     "R": 5,
+     "ball_size": 181,
+     "layer_mass": 5,
+     "d_N": 5,
+     "c_N": 3,
+     "F_N": 1.6666666666666667,
+     "avg_M": 1.0,
+     "max_M": 1
+    },
+    {
+     "R": 6,
+     "ball_size": 343,
+     "layer_mass": 15,
+     "d_N": 13,
+     "c_N": 5,
+     "F_N": 2.6,
+     "avg_M": 1.1538461538461537,
+     "max_M": 2
+    },
+    {
+     "R": 7,
+     "ball_size": 607,
+     "layer_mass": 15,
+     "d_N": 13,
+     "c_N": 5,
+     "F_N": 2.6,
+     "avg_M": 1.1538461538461537,
+     "max_M": 2
+    },
+    {
+     "R": 8,
+     "ball_size": 988,
+     "layer_mass": 94,
+     "d_N": 26,
+     "c_N": 9,
+     "F_N": 2.888888888888889,
+     "avg_M": 3.6153846153846154,
+     "max_M": 8
+    },
+    {
+     "R": 9,
+     "ball_size": 1480,
+     "layer_mass": 94,
+     "d_N": 26,
+     "c_N": 9,
+     "F_N": 2.888888888888889,
+     "avg_M": 3.6153846153846154,
+     "max_M": 8
+    },
+    {
+     "R": 10,
+     "ball_size": 2060,
+     "layer_mass": 161,
+     "d_N": 31,
+     "c_N": 10,
+     "F_N": 3.1,
+     "avg_M": 5.193548387096774,
+     "max_M": 13
+    },
+    {
+     "R": 11,
+     "ball_size": 2678,
+     "layer_mass": 161,
+     "d_N": 31,
+     "c_N": 10,
+     "F_N": 3.1,
+     "avg_M": 5.193548387096774,
+     "max_M": 13
+    },
+    {
+     "R": 12,
+     "ball_size": 3258,
+     "layer_mass": 209,
+     "d_N": 35,
+     "c_N": 12,
+     "F_N": 2.9166666666666665,
+     "avg_M": 5.9714285714285715,
+     "max_M": 16
+    },
+    {
+     "R": 13,
+     "ball_size": 3704,
+     "layer_mass": 209,
+     "d_N": 35,
+     "c_N": 12,
+     "F_N": 2.9166666666666665,
+     "avg_M": 5.9714285714285715,
+     "max_M": 16
+    },
+    {
+     "R": 14,
+     "ball_size": 3962,
+     "layer_mass": 245,
+     "d_N": 37,
+     "c_N": 13,
+     "F_N": 2.8461538461538463,
+     "avg_M": 6.621621621621622,
+     "max_M": 16
+    },
+    {
+     "R": 15,
+     "ball_size": 4070,
+     "layer_mass": 245,
+     "d_N": 37,
+     "c_N": 13,
+     "F_N": 2.8461538461538463,
+     "avg_M": 6.621621621621622,
+     "max_M": 16
+    },
+    {
+     "R": 16,
+     "ball_size": 4096,
+     "layer_mass": 256,
+     "d_N": 40,
+     "c_N": 15,
+     "F_N": 2.6666666666666665,
+     "avg_M": 6.4,
+     "max_M": 16
+    }
+   ],
+   "rows_compact": [
+    [
+     0,
+     1,
+     1,
+     1,
+     1,
+     1.0,
+     1.0,
+     1
+    ],
+    [
+     1,
+     5,
+     1,
+     1,
+     1,
+     1.0,
+     1.0,
+     1
+    ],
+    [
+     2,
+     15,
+     1,
+     1,
+     1,
+     1.0,
+     1.0,
+     1
+    ],
+    [
+     3,
+     39,
+     1,
+     1,
+     1,
+     1.0,
+     1.0,
+     1
+    ],
+    [
+     4,
+     89,
+     5,
+     5,
+     3,
+     1.67,
+     1.0,
+     1
+    ],
+    [
+     5,
+     181,
+     5,
+     5,
+     3,
+     1.67,
+     1.0,
+     1
+    ],
+    [
+     6,
+     343,
+     15,
+     13,
+     5,
+     2.6,
+     1.15,
+     2
+    ],
+    [
+     7,
+     607,
+     15,
+     13,
+     5,
+     2.6,
+     1.15,
+     2
+    ],
+    [
+     8,
+     988,
+     94,
+     26,
+     9,
+     2.89,
+     3.62,
+     8
+    ],
+    [
+     9,
+     1480,
+     94,
+     26,
+     9,
+     2.89,
+     3.62,
+     8
+    ],
+    [
+     10,
+     2060,
+     161,
+     31,
+     10,
+     3.1,
+     5.19,
+     13
+    ],
+    [
+     11,
+     2678,
+     161,
+     31,
+     10,
+     3.1,
+     5.19,
+     13
+    ],
+    [
+     12,
+     3258,
+     209,
+     35,
+     12,
+     2.92,
+     5.97,
+     16
+    ],
+    [
+     13,
+     3704,
+     209,
+     35,
+     12,
+     2.92,
+     5.97,
+     16
+    ],
+    [
+     14,
+     3962,
+     245,
+     37,
+     13,
+     2.85,
+     6.62,
+     16
+    ],
+    [
+     15,
+     4070,
+     245,
+     37,
+     13,
+     2.85,
+     6.62,
+     16
+    ],
+    [
+     16,
+     4096,
+     256,
+     40,
+     15,
+     2.67,
+     6.4,
+     16
+    ]
+   ],
+   "seconds": 0.11
+  },
+  {
+   "name": "grig012",
+   "level": 3,
+   "alphabet": 2,
+   "group_order": 128,
+   "diameter_or_ball_radius": 8,
+   "ball_complete": true,
+   "derived_order": 16,
+   "derived_abelian": false,
+   "derived_classes": 10,
+   "derived_quotient_orbits": 6,
+   "max_derived_class_full": 2,
+   "log2_max_derived_class": 1.0,
+   "critical_radius": 8,
+   "critical_ball_size": 128,
+   "critical_log_ball_over_R": 0.6065037829899521,
+   "critical_row": {
+    "R": 8,
+    "ball_size": 128,
+    "layer_mass": 16,
+    "d_N": 10,
+    "c_N": 6,
+    "F_N": 1.6666666666666667,
+    "avg_M": 1.6,
+    "max_M": 2
+   },
+   "critical_Mmax_over_R": 0.25,
+   "critical_log_Mmax_over_R": 0.08664339756999316,
+   "rows": [
+    {
+     "R": 0,
+     "ball_size": 1,
+     "layer_mass": 1,
+     "d_N": 1,
+     "c_N": 1,
+     "F_N": 1.0,
+     "avg_M": 1.0,
+     "max_M": 1
+    },
+    {
+     "R": 1,
+     "ball_size": 5,
+     "layer_mass": 1,
+     "d_N": 1,
+     "c_N": 1,
+     "F_N": 1.0,
+     "avg_M": 1.0,
+     "max_M": 1
+    },
+    {
+     "R": 2,
+     "ball_size": 11,
+     "layer_mass": 1,
+     "d_N": 1,
+     "c_N": 1,
+     "F_N": 1.0,
+     "avg_M": 1.0,
+     "max_M": 1
+    },
+    {
+     "R": 3,
+     "ball_size": 23,
+     "layer_mass": 1,
+     "d_N": 1,
+     "c_N": 1,
+     "F_N": 1.0,
+     "avg_M": 1.0,
+     "max_M": 1
+    },
+    {
+     "R": 4,
+     "ball_size": 39,
+     "layer_mass": 5,
+     "d_N": 4,
+     "c_N": 4,
+     "F_N": 1.0,
+     "avg_M": 1.25,
+     "max_M": 2
+    },
+    {
+     "R": 5,
+     "ball_size": 59,
+     "layer_mass": 9,
+     "d_N": 7,
+     "c_N": 4,
+     "F_N": 1.75,
+     "avg_M": 1.2857142857142858,
+     "max_M": 2
+    },
+    {
+     "R": 6,
+     "ball_size": 83,
+     "layer_mass": 9,
+     "d_N": 7,
+     "c_N": 4,
+     "F_N": 1.75,
+     "avg_M": 1.2857142857142858,
+     "max_M": 2
+    },
+    {
+     "R": 7,
+     "ball_size": 111,
+     "layer_mass": 11,
+     "d_N": 7,
+     "c_N": 4,
+     "F_N": 1.75,
+     "avg_M": 1.5714285714285714,
+     "max_M": 2
+    },
+    {
+     "R": 8,
+     "ball_size": 128,
+     "layer_mass": 16,
+     "d_N": 10,
+     "c_N": 6,
+     "F_N": 1.6666666666666667,
+     "avg_M": 1.6,
+     "max_M": 2
+    }
+   ],
+   "rows_compact": [
+    [
+     0,
+     1,
+     1,
+     1,
+     1,
+     1.0,
+     1.0,
+     1
+    ],
+    [
+     1,
+     5,
+     1,
+     1,
+     1,
+     1.0,
+     1.0,
+     1
+    ],
+    [
+     2,
+     11,
+     1,
+     1,
+     1,
+     1.0,
+     1.0,
+     1
+    ],
+    [
+     3,
+     23,
+     1,
+     1,
+     1,
+     1.0,
+     1.0,
+     1
+    ],
+    [
+     4,
+     39,
+     5,
+     4,
+     4,
+     1.0,
+     1.25,
+     2
+    ],
+    [
+     5,
+     59,
+     9,
+     7,
+     4,
+     1.75,
+     1.29,
+     2
+    ],
+    [
+     6,
+     83,
+     9,
+     7,
+     4,
+     1.75,
+     1.29,
+     2
+    ],
+    [
+     7,
+     111,
+     11,
+     7,
+     4,
+     1.75,
+     1.57,
+     2
+    ],
+    [
+     8,
+     128,
+     16,
+     10,
+     6,
+     1.67,
+     1.6,
+     2
+    ]
+   ],
+   "seconds": 0.0
+  },
+  {
+   "name": "grig012",
+   "level": 4,
+   "alphabet": 2,
+   "group_order": 4096,
+   "diameter_or_ball_radius": 24,
+   "ball_complete": true,
+   "derived_order": 512,
+   "derived_abelian": false,
+   "derived_classes": 56,
+   "derived_quotient_orbits": 21,
+   "max_derived_class_full": 32,
+   "log2_max_derived_class": 5.0,
+   "critical_radius": 16,
+   "critical_ball_size": 2936,
+   "critical_log_ball_over_R": 0.49905021185840037,
+   "critical_row": {
+    "R": 16,
+    "ball_size": 2936,
+    "layer_mass": 382,
+    "d_N": 47,
+    "c_N": 17,
+    "F_N": 2.764705882352941,
+    "avg_M": 8.127659574468085,
+    "max_M": 27
+   },
+   "critical_Mmax_over_R": 1.6875,
+   "critical_log_Mmax_over_R": 0.20598980412527057,
+   "rows": [
+    {
+     "R": 0,
+     "ball_size": 1,
+     "layer_mass": 1,
+     "d_N": 1,
+     "c_N": 1,
+     "F_N": 1.0,
+     "avg_M": 1.0,
+     "max_M": 1
+    },
+    {
+     "R": 1,
+     "ball_size": 5,
+     "layer_mass": 1,
+     "d_N": 1,
+     "c_N": 1,
+     "F_N": 1.0,
+     "avg_M": 1.0,
+     "max_M": 1
+    },
+    {
+     "R": 2,
+     "ball_size": 11,
+     "layer_mass": 1,
+     "d_N": 1,
+     "c_N": 1,
+     "F_N": 1.0,
+     "avg_M": 1.0,
+     "max_M": 1
+    },
+    {
+     "R": 3,
+     "ball_size": 23,
+     "layer_mass": 1,
+     "d_N": 1,
+     "c_N": 1,
+     "F_N": 1.0,
+     "avg_M": 1.0,
+     "max_M": 1
+    },
+    {
+     "R": 4,
+     "ball_size": 40,
+     "layer_mass": 6,
+     "d_N": 6,
+     "c_N": 4,
+     "F_N": 1.5,
+     "avg_M": 1.0,
+     "max_M": 1
+    },
+    {
+     "R": 5,
+     "ball_size": 68,
+     "layer_mass": 11,
+     "d_N": 11,
+     "c_N": 4,
+     "F_N": 2.75,
+     "avg_M": 1.0,
+     "max_M": 1
+    },
+    {
+     "R": 6,
+     "ball_size": 108,
+     "layer_mass": 11,
+     "d_N": 11,
+     "c_N": 4,
+     "F_N": 2.75,
+     "avg_M": 1.0,
+     "max_M": 1
+    },
+    {
+     "R": 7,
+     "ball_size": 176,
+     "layer_mass": 16,
+     "d_N": 11,
+     "c_N": 4,
+     "F_N": 2.75,
+     "avg_M": 1.4545454545454546,
+     "max_M": 2
+    },
+    {
+     "R": 8,
+     "ball_size": 268,
+     "layer_mass": 36,
+     "d_N": 20,
+     "c_N": 9,
+     "F_N": 2.2222222222222223,
+     "avg_M": 1.8,
+     "max_M": 4
+    },
+    {
+     "R": 9,
+     "ball_size": 400,
+     "layer_mass": 61,
+     "d_N": 23,
+     "c_N": 9,
+     "F_N": 2.5555555555555554,
+     "avg_M": 2.652173913043478,
+     "max_M": 4
+    },
+    {
+     "R": 10,
+     "ball_size": 568,
+     "layer_mass": 61,
+     "d_N": 23,
+     "c_N": 9,
+     "F_N": 2.5555555555555554,
+     "avg_M": 2.652173913043478,
+     "max_M": 4
+    },
+    {
+     "R": 11,
+     "ball_size": 804,
+     "layer_mass": 78,
+     "d_N": 23,
+     "c_N": 9,
+     "F_N": 2.5555555555555554,
+     "avg_M": 3.391304347826087,
+     "max_M": 5
+    },
+    {
+     "R": 12,
+     "ball_size": 1095,
+     "layer_mass": 153,
+     "d_N": 28,
+     "c_N": 11,
+     "F_N": 2.5454545454545454,
+     "avg_M": 5.464285714285714,
+     "max_M": 12
+    },
+    {
+     "R": 13,
+     "ball_size": 1451,
+     "layer_mass": 209,
+     "d_N": 29,
+     "c_N": 11,
+     "F_N": 2.6363636363636362,
+     "avg_M": 7.206896551724138,
+     "max_M": 15
+    },
+    {
+     "R": 14,
+     "ball_size": 1887,
+     "layer_mass": 209,
+     "d_N": 29,
+     "c_N": 11,
+     "F_N": 2.6363636363636362,
+     "avg_M": 7.206896551724138,
+     "max_M": 15
+    },
+    {
+     "R": 15,
+     "ball_size": 2443,
+     "layer_mass": 259,
+     "d_N": 29,
+     "c_N": 11,
+     "F_N": 2.6363636363636362,
+     "avg_M": 8.931034482758621,
+     "max_M": 20
+    },
+    {
+     "R": 16,
+     "ball_size": 2936,
+     "layer_mass": 382,
+     "d_N": 47,
+     "c_N": 17,
+     "F_N": 2.764705882352941,
+     "avg_M": 8.127659574468085,
+     "max_M": 27
+    },
+    {
+     "R": 17,
+     "ball_size": 3244,
+     "layer_mass": 425,
+     "d_N": 47,
+     "c_N": 17,
+     "F_N": 2.764705882352941,
+     "avg_M": 9.042553191489361,
+     "max_M": 27
+    },
+    {
+     "R": 18,
+     "ball_size": 3526,
+     "layer_mass": 425,
+     "d_N": 47,
+     "c_N": 17,
+     "F_N": 2.764705882352941,
+     "avg_M": 9.042553191489361,
+     "max_M": 27
+    },
+    {
+     "R": 19,
+     "ball_size": 3794,
+     "layer_mass": 454,
+     "d_N": 47,
+     "c_N": 17,
+     "F_N": 2.764705882352941,
+     "avg_M": 9.659574468085106,
+     "max_M": 32
+    },
+    {
+     "R": 20,
+     "ball_size": 3976,
+     "layer_mass": 502,
+     "d_N": 53,
+     "c_N": 19,
+     "F_N": 2.789473684210526,
+     "avg_M": 9.471698113207546,
+     "max_M": 32
+    },
+    {
+     "R": 21,
+     "ball_size": 4036,
+     "layer_mass": 507,
+     "d_N": 53,
+     "c_N": 19,
+     "F_N": 2.789473684210526,
+     "avg_M": 9.566037735849056,
+     "max_M": 32
+    },
+    {
+     "R": 22,
+     "ball_size": 4071,
+     "layer_mass": 507,
+     "d_N": 53,
+     "c_N": 19,
+     "F_N": 2.789473684210526,
+     "avg_M": 9.566037735849056,
+     "max_M": 32
+    },
+    {
+     "R": 23,
+     "ball_size": 4091,
+     "layer_mass": 507,
+     "d_N": 53,
+     "c_N": 19,
+     "F_N": 2.789473684210526,
+     "avg_M": 9.566037735849056,
+     "max_M": 32
+    },
+    {
+     "R": 24,
+     "ball_size": 4096,
+     "layer_mass": 512,
+     "d_N": 56,
+     "c_N": 21,
+     "F_N": 2.6666666666666665,
+     "avg_M": 9.142857142857142,
+     "max_M": 32
+    }
+   ],
+   "rows_compact": [
+    [
+     0,
+     1,
+     1,
+     1,
+     1,
+     1.0,
+     1.0,
+     1
+    ],
+    [
+     1,
+     5,
+     1,
+     1,
+     1,
+     1.0,
+     1.0,
+     1
+    ],
+    [
+     2,
+     11,
+     1,
+     1,
+     1,
+     1.0,
+     1.0,
+     1
+    ],
+    [
+     3,
+     23,
+     1,
+     1,
+     1,
+     1.0,
+     1.0,
+     1
+    ],
+    [
+     4,
+     40,
+     6,
+     6,
+     4,
+     1.5,
+     1.0,
+     1
+    ],
+    [
+     5,
+     68,
+     11,
+     11,
+     4,
+     2.75,
+     1.0,
+     1
+    ],
+    [
+     6,
+     108,
+     11,
+     11,
+     4,
+     2.75,
+     1.0,
+     1
+    ],
+    [
+     7,
+     176,
+     16,
+     11,
+     4,
+     2.75,
+     1.45,
+     2
+    ],
+    [
+     8,
+     268,
+     36,
+     20,
+     9,
+     2.22,
+     1.8,
+     4
+    ],
+    [
+     9,
+     400,
+     61,
+     23,
+     9,
+     2.56,
+     2.65,
+     4
+    ],
+    [
+     10,
+     568,
+     61,
+     23,
+     9,
+     2.56,
+     2.65,
+     4
+    ],
+    [
+     11,
+     804,
+     78,
+     23,
+     9,
+     2.56,
+     3.39,
+     5
+    ],
+    [
+     12,
+     1095,
+     153,
+     28,
+     11,
+     2.55,
+     5.46,
+     12
+    ],
+    [
+     13,
+     1451,
+     209,
+     29,
+     11,
+     2.64,
+     7.21,
+     15
+    ],
+    [
+     14,
+     1887,
+     209,
+     29,
+     11,
+     2.64,
+     7.21,
+     15
+    ],
+    [
+     15,
+     2443,
+     259,
+     29,
+     11,
+     2.64,
+     8.93,
+     20
+    ],
+    [
+     16,
+     2936,
+     382,
+     47,
+     17,
+     2.76,
+     8.13,
+     27
+    ],
+    [
+     17,
+     3244,
+     425,
+     47,
+     17,
+     2.76,
+     9.04,
+     27
+    ],
+    [
+     18,
+     3526,
+     425,
+     47,
+     17,
+     2.76,
+     9.04,
+     27
+    ],
+    [
+     19,
+     3794,
+     454,
+     47,
+     17,
+     2.76,
+     9.66,
+     32
+    ],
+    [
+     20,
+     3976,
+     502,
+     53,
+     19,
+     2.79,
+     9.47,
+     32
+    ],
+    [
+     21,
+     4036,
+     507,
+     53,
+     19,
+     2.79,
+     9.57,
+     32
+    ],
+    [
+     22,
+     4071,
+     507,
+     53,
+     19,
+     2.79,
+     9.57,
+     32
+    ],
+    [
+     23,
+     4091,
+     507,
+     53,
+     19,
+     2.79,
+     9.57,
+     32
+    ],
+    [
+     24,
+     4096,
+     512,
+     56,
+     21,
+     2.67,
+     9.14,
+     32
+    ]
+   ],
+   "seconds": 0.56
+  },
+  {
+   "name": "gs3",
+   "level": 2,
+   "alphabet": 3,
+   "group_order": 27,
+   "diameter_or_ball_radius": 4,
+   "ball_complete": true,
+   "derived_order": 3,
+   "derived_abelian": true,
+   "derived_classes": 3,
+   "derived_quotient_orbits": 3,
+   "max_derived_class_full": 1,
+   "log2_max_derived_class": 0.0,
+   "critical_radius": 9,
+   "critical_ball_size": 27,
+   "critical_log_ball_over_R": 0.3662040962227032,
+   "critical_row": {
+    "R": 4,
+    "ball_size": 27,
+    "layer_mass": 3,
+    "d_N": 3,
+    "c_N": 3,
+    "F_N": 1.0,
+    "avg_M": 1.0,
+    "max_M": 1
+   },
+   "critical_Mmax_over_R": 0.1111111111111111,
+   "critical_log_Mmax_over_R": 0.0,
+   "rows": [
+    {
+     "R": 0,
+     "ball_size": 1,
+     "layer_mass": 1,
+     "d_N": 1,
+     "c_N": 1,
+     "F_N": 1.0,
+     "avg_M": 1.0,
+     "max_M": 1
+    },
+    {
+     "R": 1,
+     "ball_size": 5,
+     "layer_mass": 1,
+     "d_N": 1,
+     "c_N": 1,
+     "F_N": 1.0,
+     "avg_M": 1.0,
+     "max_M": 1
+    },
+    {
+     "R": 2,
+     "ball_size": 13,
+     "layer_mass": 1,
+     "d_N": 1,
+     "c_N": 1,
+     "F_N": 1.0,
+     "avg_M": 1.0,
+     "max_M": 1
+    },
+    {
+     "R": 3,
+     "ball_size": 25,
+     "layer_mass": 1,
+     "d_N": 1,
+     "c_N": 1,
+     "F_N": 1.0,
+     "avg_M": 1.0,
+     "max_M": 1
+    },
+    {
+     "R": 4,
+     "ball_size": 27,
+     "layer_mass": 3,
+     "d_N": 3,
+     "c_N": 3,
+     "F_N": 1.0,
+     "avg_M": 1.0,
+     "max_M": 1
+    }
+   ],
+   "rows_compact": [
+    [
+     0,
+     1,
+     1,
+     1,
+     1,
+     1.0,
+     1.0,
+     1
+    ],
+    [
+     1,
+     5,
+     1,
+     1,
+     1,
+     1.0,
+     1.0,
+     1
+    ],
+    [
+     2,
+     13,
+     1,
+     1,
+     1,
+     1.0,
+     1.0,
+     1
+    ],
+    [
+     3,
+     25,
+     1,
+     1,
+     1,
+     1.0,
+     1.0,
+     1
+    ],
+    [
+     4,
+     27,
+     3,
+     3,
+     3,
+     1.0,
+     1.0,
+     1
+    ]
+   ],
+   "seconds": 0.0
+  },
+  {
+   "name": "gs3",
+   "level": 3,
+   "alphabet": 3,
+   "group_order": 2187,
+   "diameter_or_ball_radius": 12,
+   "ball_complete": true,
+   "derived_order": 243,
+   "derived_abelian": false,
+   "derived_classes": 99,
+   "derived_quotient_orbits": 23,
+   "max_derived_class_full": 3,
+   "log2_max_derived_class": 1.584962500721156,
+   "critical_radius": 27,
+   "critical_ball_size": 2187,
+   "critical_log_ball_over_R": 0.2848254081732136,
+   "critical_row": {
+    "R": 12,
+    "ball_size": 2187,
+    "layer_mass": 243,
+    "d_N": 99,
+    "c_N": 23,
+    "F_N": 4.304347826086956,
+    "avg_M": 2.4545454545454546,
+    "max_M": 3
+   },
+   "critical_Mmax_over_R": 0.1111111111111111,
+   "critical_log_Mmax_over_R": 0.040689344024744806,
+   "rows": [
+    {
+     "R": 0,
+     "ball_size": 1,
+     "layer_mass": 1,
+     "d_N": 1,
+     "c_N": 1,
+     "F_N": 1.0,
+     "avg_M": 1.0,
+     "max_M": 1
+    },
+    {
+     "R": 1,
+     "ball_size": 5,
+     "layer_mass": 1,
+     "d_N": 1,
+     "c_N": 1,
+     "F_N": 1.0,
+     "avg_M": 1.0,
+     "max_M": 1
+    },
+    {
+     "R": 2,
+     "ball_size": 13,
+     "layer_mass": 1,
+     "d_N": 1,
+     "c_N": 1,
+     "F_N": 1.0,
+     "avg_M": 1.0,
+     "max_M": 1
+    },
+    {
+     "R": 3,
+     "ball_size": 29,
+     "layer_mass": 1,
+     "d_N": 1,
+     "c_N": 1,
+     "F_N": 1.0,
+     "avg_M": 1.0,
+     "max_M": 1
+    },
+    {
+     "R": 4,
+     "ball_size": 61,
+     "layer_mass": 9,
+     "d_N": 9,
+     "c_N": 3,
+     "F_N": 3.0,
+     "avg_M": 1.0,
+     "max_M": 1
+    },
+    {
+     "R": 5,
+     "ball_size": 125,
+     "layer_mass": 17,
+     "d_N": 17,
+     "c_N": 3,
+     "F_N": 5.666666666666667,
+     "avg_M": 1.0,
+     "max_M": 1
+    },
+    {
+     "R": 6,
+     "ball_size": 245,
+     "layer_mass": 25,
+     "d_N": 25,
+     "c_N": 7,
+     "F_N": 3.5714285714285716,
+     "avg_M": 1.0,
+     "max_M": 1
+    },
+    {
+     "R": 7,
+     "ball_size": 445,
+     "layer_mass": 43,
+     "d_N": 31,
+     "c_N": 7,
+     "F_N": 4.428571428571429,
+     "avg_M": 1.3870967741935485,
+     "max_M": 3
+    },
+    {
+     "R": 8,
+     "ball_size": 793,
+     "layer_mass": 91,
+     "d_N": 67,
+     "c_N": 15,
+     "F_N": 4.466666666666667,
+     "avg_M": 1.3582089552238805,
+     "max_M": 3
+    },
+    {
+     "R": 9,
+     "ball_size": 1387,
+     "layer_mass": 167,
+     "d_N": 79,
+     "c_N": 15,
+     "F_N": 5.266666666666667,
+     "avg_M": 2.1139240506329116,
+     "max_M": 3
+    },
+    {
+     "R": 10,
+     "ball_size": 1991,
+     "layer_mass": 215,
+     "d_N": 79,
+     "c_N": 15,
+     "F_N": 5.266666666666667,
+     "avg_M": 2.721518987341772,
+     "max_M": 3
+    },
+    {
+     "R": 11,
+     "ball_size": 2159,
+     "layer_mass": 223,
+     "d_N": 79,
+     "c_N": 15,
+     "F_N": 5.266666666666667,
+     "avg_M": 2.8227848101265822,
+     "max_M": 3
+    },
+    {
+     "R": 12,
+     "ball_size": 2187,
+     "layer_mass": 243,
+     "d_N": 99,
+     "c_N": 23,
+     "F_N": 4.304347826086956,
+     "avg_M": 2.4545454545454546,
+     "max_M": 3
+    }
+   ],
+   "rows_compact": [
+    [
+     0,
+     1,
+     1,
+     1,
+     1,
+     1.0,
+     1.0,
+     1
+    ],
+    [
+     1,
+     5,
+     1,
+     1,
+     1,
+     1.0,
+     1.0,
+     1
+    ],
+    [
+     2,
+     13,
+     1,
+     1,
+     1,
+     1.0,
+     1.0,
+     1
+    ],
+    [
+     3,
+     29,
+     1,
+     1,
+     1,
+     1.0,
+     1.0,
+     1
+    ],
+    [
+     4,
+     61,
+     9,
+     9,
+     3,
+     3.0,
+     1.0,
+     1
+    ],
+    [
+     5,
+     125,
+     17,
+     17,
+     3,
+     5.67,
+     1.0,
+     1
+    ],
+    [
+     6,
+     245,
+     25,
+     25,
+     7,
+     3.57,
+     1.0,
+     1
+    ],
+    [
+     7,
+     445,
+     43,
+     31,
+     7,
+     4.43,
+     1.39,
+     3
+    ],
+    [
+     8,
+     793,
+     91,
+     67,
+     15,
+     4.47,
+     1.36,
+     3
+    ],
+    [
+     9,
+     1387,
+     167,
+     79,
+     15,
+     5.27,
+     2.11,
+     3
+    ],
+    [
+     10,
+     1991,
+     215,
+     79,
+     15,
+     5.27,
+     2.72,
+     3
+    ],
+    [
+     11,
+     2159,
+     223,
+     79,
+     15,
+     5.27,
+     2.82,
+     3
+    ],
+    [
+     12,
+     2187,
+     243,
+     99,
+     23,
+     4.3,
+     2.45,
+     3
+    ]
+   ],
+   "seconds": 0.1
+  }
+ ],
+ "critical_summary": [
+  {
+   "name": "basilica",
+   "level": 3,
+   "group_order": 64,
+   "derived_order": 8,
+   "derived_abelian": true,
+   "max_derived_class_full": 1,
+   "critical_radius": 8,
+   "critical_ball_size": 64,
+   "critical_log_ball_over_R": 0.5198603854199589,
+   "critical_max_M": 1,
+   "critical_F_N": 2.0,
+   "critical_avg_M": 1.0
+  },
+  {
+   "name": "basilica",
+   "level": 4,
+   "group_order": 4096,
+   "derived_order": 256,
+   "derived_abelian": false,
+   "max_derived_class_full": 16,
+   "critical_radius": 16,
+   "critical_ball_size": 4096,
+   "critical_log_ball_over_R": 0.5198603854199589,
+   "critical_max_M": 16,
+   "critical_F_N": 2.6666666666666665,
+   "critical_avg_M": 6.4
+  },
+  {
+   "name": "grig012",
+   "level": 3,
+   "group_order": 128,
+   "derived_order": 16,
+   "derived_abelian": false,
+   "max_derived_class_full": 2,
+   "critical_radius": 8,
+   "critical_ball_size": 128,
+   "critical_log_ball_over_R": 0.6065037829899521,
+   "critical_max_M": 2,
+   "critical_F_N": 1.6666666666666667,
+   "critical_avg_M": 1.6
+  },
+  {
+   "name": "grig012",
+   "level": 4,
+   "group_order": 4096,
+   "derived_order": 512,
+   "derived_abelian": false,
+   "max_derived_class_full": 32,
+   "critical_radius": 16,
+   "critical_ball_size": 2936,
+   "critical_log_ball_over_R": 0.49905021185840037,
+   "critical_max_M": 27,
+   "critical_F_N": 2.764705882352941,
+   "critical_avg_M": 8.127659574468085
+  },
+  {
+   "name": "gs3",
+   "level": 2,
+   "group_order": 27,
+   "derived_order": 3,
+   "derived_abelian": true,
+   "max_derived_class_full": 1,
+   "critical_radius": 9,
+   "critical_ball_size": 27,
+   "critical_log_ball_over_R": 0.3662040962227032,
+   "critical_max_M": 1,
+   "critical_F_N": 1.0,
+   "critical_avg_M": 1.0
+  },
+  {
+   "name": "gs3",
+   "level": 3,
+   "group_order": 2187,
+   "derived_order": 243,
+   "derived_abelian": false,
+   "max_derived_class_full": 3,
+   "critical_radius": 27,
+   "critical_ball_size": 2187,
+   "critical_log_ball_over_R": 0.2848254081732136,
+   "critical_max_M": 3,
+   "critical_F_N": 4.304347826086956,
+   "critical_avg_M": 2.4545454545454546
+  }
+ ]
+}

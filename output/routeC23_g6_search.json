@@ -1,0 +1,37 @@
+{
+ "generated": "2026-12-17T19:42:28Z",
+ "source": "routeC23_g6_search",
+ "w_ab16_code": 16764924,
+ "w_in_A5": true,
+ "w_rho4": 0,
+ "w_u4_idx": 4092,
+ "w_v4_idx": 4092,
+ "d5_w_ab16": 32,
+ "target_state": [
+  0,
+  16764924,
+  0
+ ],
+ "section_sum_lb": 32,
+ "lower_bound_search_cap14": {
+  "distance": null,
+  "popped": 1056920,
+  "visited": 1052443,
+  "exhausted": true,
+  "capped": false,
+  "search_limit_length": 46,
+  "section_sum_lb": 32,
+  "mul_cache_size": 87892
+ },
+ "greedy_upper_search": {
+  "length": 48,
+  "word": "abAAbaabAAbaabAAbaabAAbaabAAbaabAAbaabAAbaabAAba",
+  "popped": 49,
+  "visited": 149
+ },
+ "certified_lower_distance": 47,
+ "certified_exact_distance": 48,
+ "certified_excess": 16,
+ "parity_argument": "target abelianization coordinates are even, so any word length is even",
+ "seconds": 19.27
+}

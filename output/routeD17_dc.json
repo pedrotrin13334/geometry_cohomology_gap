@@ -1,0 +1,56 @@
+{
+ "basilica_Bprime_localization": {
+  "label": "PROVED OBSTRUCTION; exponential family remains GOAL",
+  "obstruction": "B/B' ~= Z^2 is infinite (C12-4/D6-3/A10-RA34).  Every level stabilizer has finite index in B, so no level stabilizer lies in B' (or any subgroup of B').  Hence the D3-5 finite-index depth-1 localization hypothesis for K=B' fails; B' cannot be localized by containing a stabilizer.",
+  "weak_branch_gives": "G' x G' <= psi(G' cap St(1)) (C12-4), so infinite rigid stabilizers (D16-10)"
+ },
+ "basilica_C12_identities": {
+  "all_ok": true,
+  "checks": {
+   "a2_eq_(b,b)": {
+    "ok": true
+   },
+   "a^-1_c_a_eq_(a^-1,a)": {
+    "ok": true
+   },
+   "a^-1_d_a_eq_(c^-1,1)": {
+    "ok": true
+   },
+   "b_eq_(1,a)": {
+    "ok": true
+   },
+   "c_sections_eq_(bab^-1,a^-1)": {
+    "ok": true
+   },
+   "d_sections_eq_(1,c^-1)": {
+    "ok": true
+   }
+  },
+  "label": "PROVED formal-section certificate (re-verifies C12-4 input)"
+ },
+ "multiset_wall": {
+  "label": "PROVED OBSTRUCTION (to independent-decoration route)",
+  "reference": "D3-6 / D6-2 / D15-2",
+  "statement": "For independent rigid decorations on disjoint branches, the cycle type is the disjoint union (multiset) of local cycle types.  If local types of word length r are <= exp(o(r)), the number of multisets with total cost <=R is exp(o(R)), not exponential.  Free ordered assignments are not realizable.",
+  "toy_counts": {
+   "16": {
+    "ordered_free_assignments": 4294967296,
+    "realized_multiset_types": 969
+   },
+   "32": {
+    "ordered_free_assignments": 18446744073709551616,
+    "realized_multiset_types": 6545
+   },
+   "8": {
+    "ordered_free_assignments": 65536,
+    "realized_multiset_types": 165
+   }
+  }
+ },
+ "source": "routeD17_dc",
+ "status": {
+  "D_C": "GOAL / OPEN",
+  "realizable_exponential_family": "GOAL / OPEN",
+  "rigorous_type_poor_obstruction": "Only the multiset wall for independent rigid decorations is proved; no general type-poorness obstruction obtained."
+ }
+}

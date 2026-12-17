@@ -1,0 +1,426 @@
+{
+ "source": "routeD6_audit",
+ "new_sphere_types": {
+  "gs3_L4": {
+   "level": 4,
+   "degree": 81,
+   "rows": [
+    {
+     "R": 1,
+     "sphere_elements": 4,
+     "sphere_types": 2,
+     "new_sphere_types": 2,
+     "cumulative_types": 2,
+     "log_new_over_R": 0.6931
+    },
+    {
+     "R": 2,
+     "sphere_elements": 8,
+     "sphere_types": 1,
+     "new_sphere_types": 1,
+     "cumulative_types": 3,
+     "log_new_over_R": 0.0
+    },
+    {
+     "R": 3,
+     "sphere_elements": 16,
+     "sphere_types": 3,
+     "new_sphere_types": 0,
+     "cumulative_types": 3,
+     "log_new_over_R": 0.0
+    },
+    {
+     "R": 4,
+     "sphere_elements": 32,
+     "sphere_types": 4,
+     "new_sphere_types": 3,
+     "cumulative_types": 6,
+     "log_new_over_R": 0.2747
+    },
+    {
+     "R": 5,
+     "sphere_elements": 64,
+     "sphere_types": 6,
+     "new_sphere_types": 0,
+     "cumulative_types": 6,
+     "log_new_over_R": 0.0
+    },
+    {
+     "R": 6,
+     "sphere_elements": 128,
+     "sphere_types": 5,
+     "new_sphere_types": 3,
+     "cumulative_types": 9,
+     "log_new_over_R": 0.1831
+    },
+    {
+     "R": 7,
+     "sphere_elements": 256,
+     "sphere_types": 9,
+     "new_sphere_types": 0,
+     "cumulative_types": 9,
+     "log_new_over_R": 0.0
+    },
+    {
+     "R": 8,
+     "sphere_elements": 512,
+     "sphere_types": 11,
+     "new_sphere_types": 5,
+     "cumulative_types": 14,
+     "log_new_over_R": 0.2012
+    },
+    {
+     "R": 9,
+     "sphere_elements": 1020,
+     "sphere_types": 14,
+     "new_sphere_types": 0,
+     "cumulative_types": 14,
+     "log_new_over_R": 0.0
+    },
+    {
+     "R": 10,
+     "sphere_elements": 2020,
+     "sphere_types": 10,
+     "new_sphere_types": 3,
+     "cumulative_types": 17,
+     "log_new_over_R": 0.1099
+    }
+   ],
+   "total_ball_elements": 4061,
+   "capped": false
+  },
+  "hanoi3_L4": {
+   "level": 4,
+   "degree": 81,
+   "rows": [
+    {
+     "R": 1,
+     "sphere_elements": 3,
+     "sphere_types": 1,
+     "new_sphere_types": 1,
+     "cumulative_types": 1,
+     "log_new_over_R": 0.0
+    },
+    {
+     "R": 2,
+     "sphere_elements": 6,
+     "sphere_types": 1,
+     "new_sphere_types": 1,
+     "cumulative_types": 2,
+     "log_new_over_R": 0.0
+    },
+    {
+     "R": 3,
+     "sphere_elements": 12,
+     "sphere_types": 2,
+     "new_sphere_types": 1,
+     "cumulative_types": 3,
+     "log_new_over_R": 0.0
+    },
+    {
+     "R": 4,
+     "sphere_elements": 24,
+     "sphere_types": 2,
+     "new_sphere_types": 1,
+     "cumulative_types": 4,
+     "log_new_over_R": 0.0
+    },
+    {
+     "R": 5,
+     "sphere_elements": 48,
+     "sphere_types": 3,
+     "new_sphere_types": 1,
+     "cumulative_types": 5,
+     "log_new_over_R": 0.0
+    },
+    {
+     "R": 6,
+     "sphere_elements": 96,
+     "sphere_types": 5,
+     "new_sphere_types": 3,
+     "cumulative_types": 8,
+     "log_new_over_R": 0.1831
+    },
+    {
+     "R": 7,
+     "sphere_elements": 192,
+     "sphere_types": 5,
+     "new_sphere_types": 2,
+     "cumulative_types": 10,
+     "log_new_over_R": 0.099
+    },
+    {
+     "R": 8,
+     "sphere_elements": 384,
+     "sphere_types": 7,
+     "new_sphere_types": 2,
+     "cumulative_types": 12,
+     "log_new_over_R": 0.0866
+    },
+    {
+     "R": 9,
+     "sphere_elements": 768,
+     "sphere_types": 8,
+     "new_sphere_types": 3,
+     "cumulative_types": 15,
+     "log_new_over_R": 0.1221
+    },
+    {
+     "R": 10,
+     "sphere_elements": 1480,
+     "sphere_types": 16,
+     "new_sphere_types": 9,
+     "cumulative_types": 24,
+     "log_new_over_R": 0.2197
+    }
+   ],
+   "total_ball_elements": 3014,
+   "capped": false
+  }
+ },
+ "orbit_profiles_local_criterion": {
+  "a2t_0a03c6c6c6": {
+   "orbit_profile": [
+    {
+     "level": 1,
+     "degree": 3,
+     "orbit_count": 1,
+     "orbit_sizes": [
+      3
+     ]
+    },
+    {
+     "level": 2,
+     "degree": 9,
+     "orbit_count": 2,
+     "orbit_sizes": [
+      3,
+      6
+     ]
+    },
+    {
+     "level": 3,
+     "degree": 27,
+     "orbit_count": 4,
+     "orbit_sizes": [
+      3,
+      6,
+      6,
+      12
+     ]
+    },
+    {
+     "level": 4,
+     "degree": 81,
+     "orbit_count": 8,
+     "orbit_sizes": [
+      3,
+      6,
+      6,
+      6,
+      12,
+      12,
+      12,
+      24
+     ]
+    }
+   ],
+   "stab0_section_quotient": {
+    "stab0_order_at_level3": 32,
+    "Q_order": 4,
+    "child_action_gens": [
+     [
+      0,
+      1,
+      2
+     ],
+     [
+      0,
+      2,
+      1
+     ]
+    ],
+    "child_action_orbits": [
+     1,
+     2
+    ]
+   }
+  },
+  "a2t_a15d2e5ada": {
+   "orbit_profile": [
+    {
+     "level": 1,
+     "degree": 3,
+     "orbit_count": 1,
+     "orbit_sizes": [
+      3
+     ]
+    },
+    {
+     "level": 2,
+     "degree": 9,
+     "orbit_count": 2,
+     "orbit_sizes": [
+      3,
+      6
+     ]
+    },
+    {
+     "level": 3,
+     "degree": 27,
+     "orbit_count": 4,
+     "orbit_sizes": [
+      3,
+      6,
+      6,
+      12
+     ]
+    },
+    {
+     "level": 4,
+     "degree": 81,
+     "orbit_count": 9,
+     "orbit_sizes": [
+      3,
+      6,
+      6,
+      6,
+      6,
+      6,
+      12,
+      12,
+      24
+     ]
+    }
+   ],
+   "stab0_section_quotient": {
+    "stab0_order_at_level3": 64,
+    "Q_order": 16,
+    "child_action_gens": [
+     [
+      0,
+      1,
+      2
+     ],
+     [
+      0,
+      2,
+      1
+     ]
+    ],
+    "child_action_orbits": [
+     1,
+     2
+    ]
+   }
+  },
+  "a2t_78170470ab": {
+   "orbit_profile": [
+    {
+     "level": 1,
+     "degree": 3,
+     "orbit_count": 1,
+     "orbit_sizes": [
+      3
+     ]
+    },
+    {
+     "level": 2,
+     "degree": 9,
+     "orbit_count": 1,
+     "orbit_sizes": [
+      9
+     ]
+    },
+    {
+     "level": 3,
+     "degree": 27,
+     "orbit_count": 1,
+     "orbit_sizes": [
+      27
+     ]
+    },
+    {
+     "level": 4,
+     "degree": 81,
+     "orbit_count": 1,
+     "orbit_sizes": [
+      81
+     ]
+    }
+   ]
+  }
+ },
+ "assignment_multiplicity_table": [
+  {
+   "d": 2,
+   "h": 2,
+   "smooth_length_count": 3,
+   "binom_q_plus_5_5": 56,
+   "log_over_R": 0.805
+  },
+  {
+   "d": 2,
+   "h": 4,
+   "smooth_length_count": 5,
+   "binom_q_plus_5_5": 252,
+   "log_over_R": 1.106
+  },
+  {
+   "d": 2,
+   "h": 6,
+   "smooth_length_count": 7,
+   "binom_q_plus_5_5": 792,
+   "log_over_R": 1.335
+  },
+  {
+   "d": 2,
+   "h": 8,
+   "smooth_length_count": 9,
+   "binom_q_plus_5_5": 2002,
+   "log_over_R": 1.52
+  },
+  {
+   "d": 2,
+   "h": 10,
+   "smooth_length_count": 11,
+   "binom_q_plus_5_5": 4368,
+   "log_over_R": 1.676
+  },
+  {
+   "d": 3,
+   "h": 2,
+   "smooth_length_count": 7,
+   "binom_q_plus_5_5": 792,
+   "log_over_R": 1.335
+  },
+  {
+   "d": 3,
+   "h": 4,
+   "smooth_length_count": 19,
+   "binom_q_plus_5_5": 42504,
+   "log_over_R": 2.131
+  },
+  {
+   "d": 3,
+   "h": 6,
+   "smooth_length_count": 37,
+   "binom_q_plus_5_5": 850668,
+   "log_over_R": 2.731
+  },
+  {
+   "d": 3,
+   "h": 8,
+   "smooth_length_count": 62,
+   "binom_q_plus_5_5": 9657648,
+   "log_over_R": 3.217
+  },
+  {
+   "d": 3,
+   "h": 10,
+   "smooth_length_count": 93,
+   "binom_q_plus_5_5": 67910864,
+   "log_over_R": 3.607
+  }
+ ]
+}

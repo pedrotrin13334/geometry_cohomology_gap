@@ -1,0 +1,703 @@
+{
+ "source": "routeD9_audit",
+ "level6_new_type_witnesses": {
+  "gs3": [
+   {
+    "R": 1,
+    "word_indices": [
+     0
+    ],
+    "word": "0",
+    "cycle_type_counts": {
+     "3": 243
+    }
+   },
+   {
+    "R": 1,
+    "word_indices": [
+     2
+    ],
+    "word": "2",
+    "cycle_type_counts": {
+     "1": 3,
+     "3": 242
+    }
+   },
+   {
+    "R": 2,
+    "word_indices": [
+     0,
+     2
+    ],
+    "word": "02",
+    "cycle_type_counts": {
+     "3": 3,
+     "9": 80
+    }
+   },
+   {
+    "R": 4,
+    "word_indices": [
+     0,
+     2,
+     0,
+     3
+    ],
+    "word": "0203",
+    "cycle_type_counts": {
+     "9": 33,
+     "27": 16
+    }
+   },
+   {
+    "R": 4,
+    "word_indices": [
+     0,
+     2,
+     1,
+     2
+    ],
+    "word": "0212",
+    "cycle_type_counts": {
+     "1": 243,
+     "3": 6,
+     "9": 52
+    }
+   },
+   {
+    "R": 4,
+    "word_indices": [
+     0,
+     2,
+     1,
+     3
+    ],
+    "word": "0213",
+    "cycle_type_counts": {
+     "3": 87,
+     "9": 52
+    }
+   },
+   {
+    "R": 6,
+    "word_indices": [
+     0,
+     2,
+     0,
+     2,
+     0,
+     2
+    ],
+    "word": "020202",
+    "cycle_type_counts": {
+     "1": 9,
+     "3": 240
+    }
+   },
+   {
+    "R": 6,
+    "word_indices": [
+     0,
+     2,
+     0,
+     2,
+     0,
+     3
+    ],
+    "word": "020203",
+    "cycle_type_counts": {
+     "1": 3,
+     "3": 86,
+     "9": 52
+    }
+   },
+   {
+    "R": 6,
+    "word_indices": [
+     0,
+     2,
+     0,
+     2,
+     1,
+     3
+    ],
+    "word": "020213",
+    "cycle_type_counts": {
+     "3": 3,
+     "9": 32,
+     "27": 16
+    }
+   },
+   {
+    "R": 6,
+    "word_indices": [
+     0,
+     2,
+     0,
+     3,
+     1,
+     3
+    ],
+    "word": "020313",
+    "cycle_type_counts": {
+     "3": 81,
+     "9": 6,
+     "27": 16
+    }
+   },
+   {
+    "R": 8,
+    "word_indices": [
+     0,
+     2,
+     0,
+     2,
+     1,
+     2,
+     0,
+     3
+    ],
+    "word": "02021203",
+    "cycle_type_counts": {
+     "9": 21,
+     "27": 20
+    }
+   },
+   {
+    "R": 8,
+    "word_indices": [
+     0,
+     2,
+     0,
+     2,
+     1,
+     2,
+     1,
+     2
+    ],
+    "word": "02021212",
+    "cycle_type_counts": {
+     "1": 81,
+     "3": 12,
+     "9": 68
+    }
+   },
+   {
+    "R": 8,
+    "word_indices": [
+     0,
+     2,
+     0,
+     2,
+     1,
+     3,
+     1,
+     2
+    ],
+    "word": "02021312",
+    "cycle_type_counts": {
+     "3": 39,
+     "9": 68
+    }
+   },
+   {
+    "R": 8,
+    "word_indices": [
+     0,
+     2,
+     0,
+     2,
+     1,
+     3,
+     1,
+     3
+    ],
+    "word": "02021313",
+    "cycle_type_counts": {
+     "3": 6,
+     "9": 67,
+     "27": 4
+    }
+   },
+   {
+    "R": 8,
+    "word_indices": [
+     0,
+     2,
+     0,
+     3,
+     0,
+     2,
+     1,
+     3
+    ],
+    "word": "02030213",
+    "cycle_type_counts": {
+     "3": 81,
+     "9": 30,
+     "27": 8
+    }
+   },
+   {
+    "R": 8,
+    "word_indices": [
+     0,
+     2,
+     0,
+     3,
+     1,
+     2,
+     1,
+     3
+    ],
+    "word": "02031213",
+    "cycle_type_counts": {
+     "1": 87,
+     "3": 166,
+     "9": 16
+    }
+   },
+   {
+    "R": 8,
+    "word_indices": [
+     0,
+     2,
+     1,
+     2,
+     0,
+     2,
+     1,
+     3
+    ],
+    "word": "02120213",
+    "cycle_type_counts": {
+     "1": 81,
+     "3": 87,
+     "9": 31,
+     "27": 4
+    }
+   },
+   {
+    "R": 8,
+    "word_indices": [
+     0,
+     2,
+     1,
+     2,
+     0,
+     3,
+     1,
+     3
+    ],
+    "word": "02120313",
+    "cycle_type_counts": {
+     "1": 243,
+     "3": 66,
+     "9": 32
+    }
+   }
+  ],
+  "hanoi3": [
+   {
+    "R": 1,
+    "word_indices": [
+     0
+    ],
+    "word": "0",
+    "cycle_type_counts": {
+     "1": 1,
+     "2": 364
+    }
+   },
+   {
+    "R": 2,
+    "word_indices": [
+     0,
+     1
+    ],
+    "word": "01",
+    "cycle_type_counts": {
+     "729": 1
+    }
+   },
+   {
+    "R": 3,
+    "word_indices": [
+     0,
+     1,
+     2
+    ],
+    "word": "012",
+    "cycle_type_counts": {
+     "1": 243,
+     "2": 81,
+     "4": 27,
+     "8": 9,
+     "16": 3,
+     "32": 1,
+     "64": 1
+    }
+   },
+   {
+    "R": 4,
+    "word_indices": [
+     0,
+     1,
+     0,
+     2
+    ],
+    "word": "0102",
+    "cycle_type_counts": {
+     "1": 2,
+     "2": 242,
+     "243": 1
+    }
+   },
+   {
+    "R": 5,
+    "word_indices": [
+     0,
+     1,
+     0,
+     1,
+     2
+    ],
+    "word": "01012",
+    "cycle_type_counts": {
+     "2": 81,
+     "4": 27,
+     "8": 9,
+     "16": 3,
+     "32": 1,
+     "64": 1,
+     "243": 1
+    }
+   },
+   {
+    "R": 6,
+    "word_indices": [
+     0,
+     1,
+     0,
+     1,
+     0,
+     1
+    ],
+    "word": "010101",
+    "cycle_type_counts": {
+     "243": 3
+    }
+   },
+   {
+    "R": 6,
+    "word_indices": [
+     0,
+     1,
+     0,
+     1,
+     0,
+     2
+    ],
+    "word": "010102",
+    "cycle_type_counts": {
+     "3": 2,
+     "6": 80,
+     "243": 1
+    }
+   },
+   {
+    "R": 6,
+    "word_indices": [
+     0,
+     1,
+     2,
+     0,
+     1,
+     2
+    ],
+    "word": "012012",
+    "cycle_type_counts": {
+     "1": 405,
+     "2": 54,
+     "4": 18,
+     "8": 6,
+     "16": 2,
+     "32": 2
+    }
+   },
+   {
+    "R": 7,
+    "word_indices": [
+     0,
+     1,
+     0,
+     1,
+     0,
+     1,
+     2
+    ],
+    "word": "0101012",
+    "cycle_type_counts": {
+     "1": 81,
+     "2": 27,
+     "4": 9,
+     "8": 3,
+     "16": 1,
+     "32": 1,
+     "486": 1
+    }
+   },
+   {
+    "R": 7,
+    "word_indices": [
+     0,
+     1,
+     0,
+     2,
+     0,
+     1,
+     2
+    ],
+    "word": "0102012",
+    "cycle_type_counts": {
+     "1": 1,
+     "2": 121,
+     "486": 1
+    }
+   },
+   {
+    "R": 8,
+    "word_indices": [
+     0,
+     1,
+     0,
+     2,
+     0,
+     1,
+     0,
+     2
+    ],
+    "word": "01020102",
+    "cycle_type_counts": {
+     "1": 486,
+     "243": 1
+    }
+   },
+   {
+    "R": 8,
+    "word_indices": [
+     0,
+     1,
+     0,
+     2,
+     1,
+     0,
+     1,
+     2
+    ],
+    "word": "01021012",
+    "cycle_type_counts": {
+     "1": 2,
+     "2": 80,
+     "81": 1,
+     "243": 2
+    }
+   }
+  ]
+ },
+ "a2t_a15_short_Qfixed_distribution": {
+  "counts_by_(y_parity,Q_fixed)": {
+   "(1, 0)": 63,
+   "(1, 1)": 64
+  },
+  "examples_Q_fixed_1": [
+   "y",
+   "yyy",
+   "xyyy",
+   "yxyy",
+   "yyxy",
+   "yyyx",
+   "xxxxy",
+   "xxxyx"
+  ],
+  "conclusion": "Q_fixed is balanced among short transposition-root words with y-parity 1; Q_fixed=0 is not a generic global property and needs return-word structure."
+ },
+ "a2t_a15_parity_rows_k0_7": [
+  {
+   "length": 1,
+   "root": [
+    0,
+    2,
+    1
+   ],
+   "fixed_letter": 0,
+   "y_parity": 1,
+   "C_mod2": [
+    0,
+    0,
+    1
+   ],
+   "Q_mod2": [
+    1,
+    1,
+    0
+   ],
+   "Q_fixed": 1,
+   "k": 0
+  },
+  {
+   "length": 2,
+   "root": [
+    2,
+    1,
+    0
+   ],
+   "fixed_letter": 1,
+   "y_parity": 1,
+   "C_mod2": [
+    0,
+    1,
+    1
+   ],
+   "Q_mod2": [
+    1,
+    0,
+    0
+   ],
+   "Q_fixed": 0,
+   "k": 1
+  },
+  {
+   "length": 4,
+   "root": [
+    0,
+    2,
+    1
+   ],
+   "fixed_letter": 0,
+   "y_parity": 1,
+   "C_mod2": [
+    1,
+    1,
+    0
+   ],
+   "Q_mod2": [
+    0,
+    0,
+    1
+   ],
+   "Q_fixed": 0,
+   "k": 2
+  },
+  {
+   "length": 8,
+   "root": [
+    2,
+    1,
+    0
+   ],
+   "fixed_letter": 1,
+   "y_parity": 1,
+   "C_mod2": [
+    0,
+    1,
+    1
+   ],
+   "Q_mod2": [
+    1,
+    0,
+    0
+   ],
+   "Q_fixed": 0,
+   "k": 3
+  },
+  {
+   "length": 16,
+   "root": [
+    0,
+    2,
+    1
+   ],
+   "fixed_letter": 0,
+   "y_parity": 1,
+   "C_mod2": [
+    1,
+    1,
+    0
+   ],
+   "Q_mod2": [
+    0,
+    0,
+    1
+   ],
+   "Q_fixed": 0,
+   "k": 4
+  },
+  {
+   "length": 32,
+   "root": [
+    2,
+    1,
+    0
+   ],
+   "fixed_letter": 1,
+   "y_parity": 1,
+   "C_mod2": [
+    0,
+    1,
+    1
+   ],
+   "Q_mod2": [
+    1,
+    0,
+    0
+   ],
+   "Q_fixed": 0,
+   "k": 5
+  },
+  {
+   "length": 64,
+   "root": [
+    0,
+    2,
+    1
+   ],
+   "fixed_letter": 0,
+   "y_parity": 1,
+   "C_mod2": [
+    1,
+    1,
+    0
+   ],
+   "Q_mod2": [
+    0,
+    0,
+    1
+   ],
+   "Q_fixed": 0,
+   "k": 6
+  },
+  {
+   "length": 128,
+   "root": [
+    2,
+    1,
+    0
+   ],
+   "fixed_letter": 1,
+   "y_parity": 1,
+   "C_mod2": [
+    0,
+    1,
+    1
+   ],
+   "Q_mod2": [
+    1,
+    0,
+    0
+   ],
+   "Q_fixed": 0,
+   "k": 7
+  }
+ ]
+}

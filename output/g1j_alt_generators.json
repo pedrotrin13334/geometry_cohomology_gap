@@ -1,0 +1,139 @@
+{
+ "two_reflection_D5_natural": [
+  {
+   "T": [
+    0
+   ],
+   "G3_order": 20,
+   "nc_total_G3": 8,
+   "B8": 17,
+   "ratio_8_7": 1.1333333333333333,
+   "beta": 0.354151668007027,
+   "saturation_B8_over_G3": 0.85,
+   "E_cl_B8": 7,
+   "E_cl_ge_17": false,
+   "ball_sizes": {
+    "0": 1,
+    "1": 3,
+    "2": 5,
+    "3": 7,
+    "4": 9,
+    "5": 11,
+    "6": 13,
+    "7": 15,
+    "8": 17
+   },
+   "pair_LB_from_probe": 7
+  },
+  {
+   "T": [
+    0,
+    1
+   ],
+   "G3_order": 5120,
+   "nc_total_G3": 104,
+   "B8": 555,
+   "ratio_8_7": 1.801948051948052,
+   "beta": 0.7898710142183043,
+   "saturation_B8_over_G3": 0.1083984375,
+   "E_cl_B8": 31,
+   "E_cl_ge_17": true,
+   "ball_sizes": {
+    "0": 1,
+    "1": 4,
+    "2": 10,
+    "3": 22,
+    "4": 45,
+    "5": 89,
+    "6": 168,
+    "7": 308,
+    "8": 555
+   },
+   "pair_LB_from_probe": 14
+  },
+  {
+   "T": [
+    0,
+    2
+   ],
+   "G3_order": 5120,
+   "nc_total_G3": 104,
+   "B8": 555,
+   "ratio_8_7": 1.801948051948052,
+   "beta": 0.7898710142183043,
+   "saturation_B8_over_G3": 0.1083984375,
+   "E_cl_B8": 31,
+   "E_cl_ge_17": true,
+   "ball_sizes": {
+    "0": 1,
+    "1": 4,
+    "2": 10,
+    "3": 22,
+    "4": 45,
+    "5": 89,
+    "6": 168,
+    "7": 308,
+    "8": 555
+   },
+   "pair_LB_from_probe": 14
+  },
+  {
+   "T": [
+    0,
+    1,
+    2
+   ],
+   "G3_order": 10240,
+   "nc_total_G3": 208,
+   "B8": 555,
+   "ratio_8_7": 1.801948051948052,
+   "beta": 0.7898710142183043,
+   "saturation_B8_over_G3": 0.05419921875,
+   "E_cl_B8": 35,
+   "E_cl_ge_17": true,
+   "ball_sizes": {
+    "0": 1,
+    "1": 4,
+    "2": 10,
+    "3": 22,
+    "4": 45,
+    "5": 89,
+    "6": 168,
+    "7": 308,
+    "8": 555
+   },
+   "pair_LB_from_probe": 20
+  },
+  {
+   "T": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "G3_order": 2560,
+   "nc_total_G3": 52,
+   "B8": 463,
+   "ratio_8_7": 1.6775362318840579,
+   "beta": 0.7672158817607793,
+   "saturation_B8_over_G3": 0.180859375,
+   "E_cl_B8": 23,
+   "E_cl_ge_17": true,
+   "ball_sizes": {
+    "0": 1,
+    "1": 4,
+    "2": 10,
+    "3": 22,
+    "4": 45,
+    "5": 87,
+    "6": 158,
+    "7": 276,
+    "8": 463
+   },
+   "pair_LB_from_probe": 13
+  }
+ ],
+ "stage_window_E_cl_ge_17_failures": [],
+ "note": "Low pair-LB (13/14) cases with beta/ratio/saturation in window have exact E_cl >= 23 >= 17. Only small T={0} has E_cl<17 and fails beta/ratio/window. Alternative generating pairs need exact conjugacy bounds; general proof remains GOAL.",
+ "seconds": 1.7609360218048096
+}

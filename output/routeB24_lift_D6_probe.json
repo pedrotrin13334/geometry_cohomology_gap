@@ -1,0 +1,19 @@
+{
+ "source": "routeB24_lift_D6_probe",
+ "tested": [
+  {
+   "exponent": 81,
+   "liftable": true,
+   "reason": "ok",
+   "elapsed": 0.25
+  },
+  {
+   "exponent": 162,
+   "liftable": true,
+   "reason": "ok",
+   "elapsed": 0.41
+  }
+ ],
+ "all_tested_lift": true,
+ "seconds": 0.41
+}

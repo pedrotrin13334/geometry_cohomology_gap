@@ -1,0 +1,60 @@
+{
+ "source": "routeB21_commutator_correction",
+ "correction": "B20 reported |im Phi|=m(m-1)(m-2)/3; correct is |A_m|^(N-c+1)/|C_A(a)|.",
+ "rows": [
+  {
+   "D": 2,
+   "m": 6,
+   "N_lower": 5,
+   "c_lower": 3,
+   "Am": 360,
+   "Ca": 9,
+   "K_fixed_size_digits": 7,
+   "commutator_image_size_digits": 7,
+   "commutator_image_size": 5184000,
+   "product_equals_K": true,
+   "predicted_C_digits": 7,
+   "predicted_C": 3499200,
+   "matches_D2_GAP": true,
+   "matches_D3_GAP": null,
+   "surjectivity_D4_from_lift_test": false
+  },
+  {
+   "D": 3,
+   "m": 7,
+   "N_lower": 30,
+   "c_lower": 16,
+   "Am": 2520,
+   "Ca": 36,
+   "K_fixed_size_digits": 53,
+   "commutator_image_size_digits": 50,
+   "commutator_image_size": null,
+   "product_equals_K": true,
+   "predicted_C_digits": 60,
+   "predicted_C": null,
+   "matches_D2_GAP": null,
+   "matches_D3_GAP": true,
+   "surjectivity_D4_from_lift_test": false
+  },
+  {
+   "D": 4,
+   "m": 8,
+   "N_lower": 210,
+   "c_lower": 110,
+   "Am": 20160,
+   "Ca": 180,
+   "K_fixed_size_digits": 472,
+   "commutator_image_size_digits": 433,
+   "commutator_image_size": null,
+   "product_equals_K": true,
+   "predicted_C_digits": 531,
+   "predicted_C": null,
+   "matches_D2_GAP": null,
+   "matches_D3_GAP": null,
+   "surjectivity_D4_from_lift_test": true
+  }
+ ],
+ "all_product_checks": true,
+ "D2_matches": true,
+ "D3_matches": true
+}

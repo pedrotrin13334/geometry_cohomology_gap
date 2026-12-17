@@ -1,0 +1,261 @@
+{
+ "g_definition": "w=(g,1), g=section0(w)",
+ "g_finite_order": {
+  "certificate": {
+   "all_sections_empty_at_depth": 9,
+   "deepest_nonidentity_root_swap_depth": 8,
+   "root_swap_witness": "CB-",
+   "set_size_by_depth": [
+    2,
+    4,
+    7,
+    13,
+    21,
+    13,
+    7,
+    3,
+    1
+   ]
+  },
+  "direct_level_9_order": 16,
+  "exact_order_from_support_bound": 16,
+  "label": "PROVED (finite section-truncation certificate)",
+  "statement": "g^16=1 exactly (support radius <=9, level-9 order 16)."
+ },
+ "g_word": "CBABBC-B-A-B-B-",
+ "q_n_family": {
+  "definition": "q_n = g (C^n g C^-n); lift (q_n,1)=w*(A^n w A^-n) in rist(0)",
+  "label": "COMPUTATIONAL through n=6; exact finite orders n=1..5",
+  "lift_checks": {
+   "1": {
+    "branch0_equals_q_n": true,
+    "branch0_word_len": 22,
+    "product_branch1_section_trivial": true
+   },
+   "2": {
+    "branch0_equals_q_n": true,
+    "branch0_word_len": 24,
+    "product_branch1_section_trivial": true
+   },
+   "3": {
+    "branch0_equals_q_n": true,
+    "branch0_word_len": 26,
+    "product_branch1_section_trivial": true
+   }
+  },
+  "values_n1_6": {
+   "1": {
+    "certificate": {
+     "all_sections_empty_at_depth": 11,
+     "deepest_nonidentity_root_swap_depth": 10,
+     "root_swap_witness": "CB-",
+     "set_size_by_depth": [
+      2,
+      4,
+      8,
+      16,
+      31,
+      38,
+      33,
+      17,
+      7,
+      3,
+      1
+     ]
+    },
+    "exact_order": 32,
+    "exact_support_depth": 11,
+    "is_distinct_from_q_prev": true,
+    "q_n_word_length": 22
+   },
+   "2": {
+    "certificate": {
+     "all_sections_empty_at_depth": 13,
+     "deepest_nonidentity_root_swap_depth": 12,
+     "root_swap_witness": "CB-",
+     "set_size_by_depth": [
+      2,
+      4,
+      8,
+      16,
+      30,
+      47,
+      56,
+      46,
+      31,
+      15,
+      7,
+      3,
+      1
+     ]
+    },
+    "exact_order": 64,
+    "exact_support_depth": 13,
+    "is_distinct_from_q_prev": true,
+    "q_n_word_length": 24
+   },
+   "3": {
+    "certificate": {
+     "all_sections_empty_at_depth": 15,
+     "deepest_nonidentity_root_swap_depth": 14,
+     "root_swap_witness": "CB-",
+     "set_size_by_depth": [
+      2,
+      4,
+      8,
+      16,
+      31,
+      50,
+      78,
+      86,
+      81,
+      57,
+      37,
+      15,
+      7,
+      3,
+      1
+     ]
+    },
+    "exact_order": 128,
+    "exact_support_depth": 15,
+    "is_distinct_from_q_prev": true,
+    "q_n_word_length": 26
+   },
+   "4": {
+    "certificate": {
+     "all_sections_empty_at_depth": 17,
+     "deepest_nonidentity_root_swap_depth": 16,
+     "root_swap_witness": "CB-",
+     "set_size_by_depth": [
+      2,
+      4,
+      8,
+      16,
+      32,
+      56,
+      92,
+      127,
+      147,
+      133,
+      109,
+      71,
+      39,
+      15,
+      7,
+      3,
+      1
+     ]
+    },
+    "exact_order": 128,
+    "exact_support_depth": 17,
+    "is_distinct_from_q_prev": true,
+    "q_n_word_length": 28
+   },
+   "5": {
+    "certificate": {
+     "all_sections_empty_at_depth": 19,
+     "deepest_nonidentity_root_swap_depth": 18,
+     "root_swap_witness": "CB-",
+     "set_size_by_depth": [
+      2,
+      4,
+      8,
+      16,
+      32,
+      60,
+      103,
+      155,
+      209,
+      240,
+      227,
+      175,
+      133,
+      79,
+      39,
+      15,
+      7,
+      3,
+      1
+     ]
+    },
+    "exact_order": 512,
+    "exact_support_depth": 19,
+    "is_distinct_from_q_prev": true,
+    "q_n_word_length": 30
+   },
+   "6": {
+    "certificate": {
+     "all_sections_empty_at_depth": 21,
+     "deepest_nonidentity_root_swap_depth": 20,
+     "root_swap_witness": "CB-",
+     "set_size_by_depth": [
+      2,
+      4,
+      8,
+      16,
+      32,
+      62,
+      112,
+      181,
+      264,
+      352,
+      404,
+      390,
+      309,
+      217,
+      153,
+      79,
+      39,
+      15,
+      7,
+      3,
+      1
+     ]
+    },
+    "exact_order": null,
+    "exact_support_depth": 21,
+    "is_distinct_from_q_prev": true,
+    "q_n_word_length": 32
+   }
+  }
+ },
+ "source": "routeD17_a3",
+ "status": {
+  "G_infinite": "OPEN (generator orders grow in finite quotients but no all-n lower bound proved)",
+  "g_order": "PROVED: 16 (D16 infinite-order suspicion refuted)",
+  "rist_0": "contains finite-order elements of order at least 512 (lifts of q_1..q_6); infinite vs finite OPEN",
+  "solvable_vs_non": "OPEN",
+  "u_order": "PROVED: 128 (D16 growth-through-16 was plateauing)",
+  "virtually_free": "OPEN; if q_n orders unbounded for all n then rist(0) infinite and G not VF"
+ },
+ "u_definition": "u=[g,C^3 g C^-3], supported commutator (u,1)",
+ "u_finite_order": {
+  "certificate": {
+   "all_sections_empty_at_depth": 15,
+   "deepest_nonidentity_root_swap_depth": 14,
+   "root_swap_witness": "CB-",
+   "set_size_by_depth": [
+    2,
+    4,
+    8,
+    16,
+    32,
+    64,
+    111,
+    150,
+    152,
+    123,
+    74,
+    27,
+    9,
+    3,
+    1
+   ]
+  },
+  "direct_level_15_order": 128,
+  "exact_order_from_support_bound": 128,
+  "label": "PROVED (finite section-truncation certificate)",
+  "statement": "u^128=1 exactly (support radius <=15, level-15 order 128)."
+ }
+}

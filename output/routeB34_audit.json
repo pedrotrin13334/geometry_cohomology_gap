@@ -1,0 +1,29 @@
+{
+ "source": "routeB34_audit",
+ "checks": {
+  "rb118_b33_cross_checks_all": true,
+  "rb118_geometry_formula_all": true,
+  "rb118_upper_dominates_lower": true,
+  "rb118_upper_over_R_decreasing": true,
+  "rb118_lower_over_R_decreasing": true,
+  "rb118_asymptotic_ratio_small": true,
+  "rb118_below_beta_half": true,
+  "rb118_far_below_rb114_packing": true,
+  "improved_stability_all_ok": true,
+  "improved_stability_pairs_positive": true,
+  "cross_parity_absent_le_7": true,
+  "cross_parity_first_at_8": true,
+  "exact_depth_old_bound_ok": true,
+  "exact_depth_values_unchanged": true,
+  "exact_depth_7_absent_le_30": true,
+  "h2_level5_length37": true,
+  "h2_no_level4_or6_le_48": true,
+  "h2_witness_checks": true,
+  "dp_total_formula_ok": true,
+  "dp_rb100_ratio_matches": true,
+  "small_x_log_over_R_decreasing": true,
+  "small_x_asymptotic_ratio_small": true,
+  "lamplighter_ratio_one": true
+ },
+ "all_checks_ok": true
+}

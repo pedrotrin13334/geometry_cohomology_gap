@@ -1,0 +1,1507 @@
+{
+ "symmetry_lemma_right_translation": "Right multiplication by q in regular D_m commutes with left roots; relabeling support T -> T q gives isomorphic depth-m automata, preserving exact and quotient class counts. PROVED; spot-verified below.",
+ "summary": {
+  "4": {
+   "exception_orbits_by_d": {
+    "1": {
+     "supports": 2,
+     "orbits": 1
+    },
+    "2": {
+     "supports": 60,
+     "orbits": 12
+    },
+    "4": {
+     "supports": 64,
+     "orbits": 12
+    }
+   },
+   "total_orbits": 25,
+   "n_rows_checked": 25,
+   "n_sampled_orbit_rows": 0,
+   "non_d1_min_classes": 17,
+   "non_d1_max_classes": 52,
+   "non_d1_all_ge17": true,
+   "d1_all_window_fail_or_ge17": true,
+   "fallback_count": 2,
+   "invariance_checks": [
+    {
+     "m": 4,
+     "d": 1,
+     "T": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "T_shifted": [
+      0,
+      2,
+      4,
+      6
+     ],
+     "E_cl_original": null,
+     "E_cl_shifted": null,
+     "invariant": true
+    },
+    {
+     "m": 4,
+     "d": 2,
+     "T": [
+      1,
+      3
+     ],
+     "T_shifted": [
+      0,
+      2
+     ],
+     "E_cl_original": 52,
+     "E_cl_shifted": 52,
+     "invariant": true
+    },
+    {
+     "m": 4,
+     "d": 4,
+     "T": [
+      0,
+      1
+     ],
+     "T_shifted": [
+      0,
+      1
+     ],
+     "E_cl_original": 37,
+     "E_cl_shifted": 37,
+     "invariant": true
+    }
+   ]
+  },
+  "5": {
+   "exception_orbits_by_d": {
+    "1": {
+     "supports": 2,
+     "orbits": 1
+    },
+    "5": {
+     "supports": 250,
+     "orbits": 25
+    }
+   },
+   "total_orbits": 26,
+   "n_rows_checked": 26,
+   "n_sampled_orbit_rows": 0,
+   "non_d1_min_classes": 42,
+   "non_d1_max_classes": 61,
+   "non_d1_all_ge17": true,
+   "d1_all_window_fail_or_ge17": true,
+   "fallback_count": 0,
+   "invariance_checks": [
+    {
+     "m": 5,
+     "d": 1,
+     "T": [
+      1,
+      3,
+      5,
+      7,
+      9
+     ],
+     "T_shifted": [
+      0,
+      2,
+      4,
+      6,
+      8
+     ],
+     "E_cl_original": null,
+     "E_cl_shifted": null,
+     "invariant": true
+    },
+    {
+     "m": 5,
+     "d": 5,
+     "T": [
+      0,
+      1,
+      3,
+      5,
+      7
+     ],
+     "T_shifted": [
+      0,
+      1,
+      2,
+      4,
+      6
+     ],
+     "E_cl_original": 44,
+     "E_cl_shifted": 44,
+     "invariant": true
+    }
+   ]
+  },
+  "6": {
+   "exception_orbits_by_d": {
+    "1": {
+     "supports": 2,
+     "orbits": 1
+    },
+    "2": {
+     "supports": 480,
+     "orbits": 52
+    },
+    "3": {
+     "supports": 450,
+     "orbits": 39
+    },
+    "6": {
+     "supports": 252,
+     "orbits": 21
+    }
+   },
+   "total_orbits": 113,
+   "n_rows_checked": 13,
+   "n_sampled_orbit_rows": 12,
+   "non_d1_min_classes": 24,
+   "non_d1_max_classes": 86,
+   "non_d1_all_ge17": true,
+   "d1_all_window_fail_or_ge17": true,
+   "fallback_count": 0,
+   "invariance_checks": [
+    {
+     "m": 6,
+     "d": 1,
+     "T": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      11
+     ],
+     "T_shifted": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10
+     ],
+     "E_cl_original": null,
+     "E_cl_shifted": null,
+     "invariant": true
+    },
+    {
+     "m": 6,
+     "d": 2,
+     "T": [
+      0,
+      1,
+      2,
+      5,
+      6,
+      7
+     ],
+     "T_shifted": [
+      0,
+      1,
+      3,
+      4,
+      6,
+      7
+     ],
+     "E_cl_original": 63,
+     "E_cl_shifted": 63,
+     "invariant": true
+    },
+    {
+     "m": 6,
+     "d": 3,
+     "T": [
+      0,
+      1,
+      4,
+      7,
+      9,
+      11
+     ],
+     "T_shifted": [
+      0,
+      1,
+      5,
+      6,
+      8,
+      10
+     ],
+     "E_cl_original": 43,
+     "E_cl_shifted": 43,
+     "invariant": true
+    },
+    {
+     "m": 6,
+     "d": 6,
+     "T": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      7,
+      8,
+      9,
+      11
+     ],
+     "T_shifted": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10
+     ],
+     "E_cl_original": 56,
+     "E_cl_shifted": 56,
+     "invariant": true
+    }
+   ]
+  }
+ },
+ "rows_by_m": {
+  "4": {
+   "rows": [
+    {
+     "d": 1,
+     "T": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "method": "exact_Ecl_regular",
+     "B8": 32,
+     "ratio_8_7": 1.0,
+     "beta": 0.4332169878499658,
+     "E_cl_exact": 14,
+     "omega": 4,
+     "ge17": false,
+     "window_fail": true,
+     "m": 4,
+     "sampled_orbit": false
+    },
+    {
+     "d": 2,
+     "T": [
+      1,
+      3
+     ],
+     "method": "mod_M_quotient",
+     "M_used": 4,
+     "fallback_used": false,
+     "B8_mod_M": 503,
+     "K_M_columns": 6,
+     "E_cl_mod_M": 52,
+     "ge17": true,
+     "m": 4,
+     "sampled_orbit": false
+    },
+    {
+     "d": 2,
+     "T": [
+      1,
+      5
+     ],
+     "method": "mod_M_quotient",
+     "M_used": 4,
+     "fallback_used": false,
+     "B8_mod_M": 221,
+     "K_M_columns": 4,
+     "E_cl_mod_M": 44,
+     "ge17": true,
+     "m": 4,
+     "sampled_orbit": false
+    },
+    {
+     "d": 2,
+     "T": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "method": "mod_M_quotient",
+     "M_used": 4,
+     "fallback_used": false,
+     "B8_mod_M": 32,
+     "K_M_columns": 2,
+     "E_cl_mod_M": 20,
+     "ge17": true,
+     "m": 4,
+     "sampled_orbit": false
+    },
+    {
+     "d": 2,
+     "T": [
+      0,
+      1,
+      2,
+      5
+     ],
+     "method": "mod_M_quotient",
+     "M_used": 4,
+     "fallback_used": false,
+     "B8_mod_M": 322,
+     "K_M_columns": 5,
+     "E_cl_mod_M": 30,
+     "ge17": true,
+     "m": 4,
+     "sampled_orbit": false
+    },
+    {
+     "d": 2,
+     "T": [
+      0,
+      1,
+      2,
+      7
+     ],
+     "method": "mod_M_quotient",
+     "M_used": 4,
+     "fallback_used": false,
+     "B8_mod_M": 126,
+     "K_M_columns": 5,
+     "E_cl_mod_M": 17,
+     "ge17": true,
+     "m": 4,
+     "sampled_orbit": false
+    },
+    {
+     "d": 2,
+     "T": [
+      0,
+      2,
+      3,
+      5
+     ],
+     "method": "mod_M_quotient",
+     "M_used": 4,
+     "fallback_used": false,
+     "B8_mod_M": 126,
+     "K_M_columns": 5,
+     "E_cl_mod_M": 17,
+     "ge17": true,
+     "m": 4,
+     "sampled_orbit": false
+    },
+    {
+     "d": 2,
+     "T": [
+      0,
+      2,
+      3,
+      7
+     ],
+     "method": "mod_M_quotient",
+     "M_used": 4,
+     "fallback_used": false,
+     "B8_mod_M": 322,
+     "K_M_columns": 5,
+     "E_cl_mod_M": 30,
+     "ge17": true,
+     "m": 4,
+     "sampled_orbit": false
+    },
+    {
+     "d": 2,
+     "T": [
+      0,
+      2,
+      5,
+      7
+     ],
+     "method": "mod_M_quotient",
+     "M_used": 8,
+     "fallback_used": true,
+     "B8_mod_M": 287,
+     "K_M_columns": 5,
+     "E_cl_mod_M": 37,
+     "ge17": true,
+     "m": 4,
+     "sampled_orbit": false
+    },
+    {
+     "d": 2,
+     "T": [
+      0,
+      1,
+      4,
+      5
+     ],
+     "method": "mod_M_quotient",
+     "M_used": 4,
+     "fallback_used": false,
+     "B8_mod_M": 32,
+     "K_M_columns": 2,
+     "E_cl_mod_M": 20,
+     "ge17": true,
+     "m": 4,
+     "sampled_orbit": false
+    },
+    {
+     "d": 2,
+     "T": [
+      0,
+      3,
+      4,
+      7
+     ],
+     "method": "mod_M_quotient",
+     "M_used": 8,
+     "fallback_used": true,
+     "B8_mod_M": 106,
+     "K_M_columns": 3,
+     "E_cl_mod_M": 41,
+     "ge17": true,
+     "m": 4,
+     "sampled_orbit": false
+    },
+    {
+     "d": 2,
+     "T": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      7
+     ],
+     "method": "mod_M_quotient",
+     "M_used": 4,
+     "fallback_used": false,
+     "B8_mod_M": 503,
+     "K_M_columns": 6,
+     "E_cl_mod_M": 52,
+     "ge17": true,
+     "m": 4,
+     "sampled_orbit": false
+    },
+    {
+     "d": 2,
+     "T": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      7
+     ],
+     "method": "mod_M_quotient",
+     "M_used": 4,
+     "fallback_used": false,
+     "B8_mod_M": 221,
+     "K_M_columns": 4,
+     "E_cl_mod_M": 44,
+     "ge17": true,
+     "m": 4,
+     "sampled_orbit": false
+    },
+    {
+     "d": 4,
+     "T": [
+      0,
+      1
+     ],
+     "method": "mod_M_quotient",
+     "M_used": 4,
+     "fallback_used": false,
+     "B8_mod_M": 287,
+     "K_M_columns": 5,
+     "E_cl_mod_M": 37,
+     "ge17": true,
+     "m": 4,
+     "sampled_orbit": false
+    },
+    {
+     "d": 4,
+     "T": [
+      0,
+      3
+     ],
+     "method": "mod_M_quotient",
+     "M_used": 4,
+     "fallback_used": false,
+     "B8_mod_M": 106,
+     "K_M_columns": 3,
+     "E_cl_mod_M": 41,
+     "ge17": true,
+     "m": 4,
+     "sampled_orbit": false
+    },
+    {
+     "d": 4,
+     "T": [
+      0,
+      5
+     ],
+     "method": "mod_M_quotient",
+     "M_used": 4,
+     "fallback_used": false,
+     "B8_mod_M": 287,
+     "K_M_columns": 5,
+     "E_cl_mod_M": 37,
+     "ge17": true,
+     "m": 4,
+     "sampled_orbit": false
+    },
+    {
+     "d": 4,
+     "T": [
+      0,
+      7
+     ],
+     "method": "mod_M_quotient",
+     "M_used": 4,
+     "fallback_used": false,
+     "B8_mod_M": 235,
+     "K_M_columns": 5,
+     "E_cl_mod_M": 30,
+     "ge17": true,
+     "m": 4,
+     "sampled_orbit": false
+    },
+    {
+     "d": 4,
+     "T": [
+      0,
+      1,
+      3,
+      5
+     ],
+     "method": "mod_M_quotient",
+     "M_used": 4,
+     "fallback_used": false,
+     "B8_mod_M": 64,
+     "K_M_columns": 3,
+     "E_cl_mod_M": 22,
+     "ge17": true,
+     "m": 4,
+     "sampled_orbit": false
+    },
+    {
+     "d": 4,
+     "T": [
+      0,
+      1,
+      3,
+      7
+     ],
+     "method": "mod_M_quotient",
+     "M_used": 4,
+     "fallback_used": false,
+     "B8_mod_M": 395,
+     "K_M_columns": 6,
+     "E_cl_mod_M": 33,
+     "ge17": true,
+     "m": 4,
+     "sampled_orbit": false
+    },
+    {
+     "d": 4,
+     "T": [
+      0,
+      1,
+      5,
+      7
+     ],
+     "method": "mod_M_quotient",
+     "M_used": 4,
+     "fallback_used": false,
+     "B8_mod_M": 245,
+     "K_M_columns": 6,
+     "E_cl_mod_M": 24,
+     "ge17": true,
+     "m": 4,
+     "sampled_orbit": false
+    },
+    {
+     "d": 4,
+     "T": [
+      0,
+      3,
+      5,
+      7
+     ],
+     "method": "mod_M_quotient",
+     "M_used": 4,
+     "fallback_used": false,
+     "B8_mod_M": 395,
+     "K_M_columns": 6,
+     "E_cl_mod_M": 33,
+     "ge17": true,
+     "m": 4,
+     "sampled_orbit": false
+    },
+    {
+     "d": 4,
+     "T": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "method": "mod_M_quotient",
+     "M_used": 4,
+     "fallback_used": false,
+     "B8_mod_M": 287,
+     "K_M_columns": 5,
+     "E_cl_mod_M": 37,
+     "ge17": true,
+     "m": 4,
+     "sampled_orbit": false
+    },
+    {
+     "d": 4,
+     "T": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      7
+     ],
+     "method": "mod_M_quotient",
+     "M_used": 4,
+     "fallback_used": false,
+     "B8_mod_M": 106,
+     "K_M_columns": 3,
+     "E_cl_mod_M": 41,
+     "ge17": true,
+     "m": 4,
+     "sampled_orbit": false
+    },
+    {
+     "d": 4,
+     "T": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      7
+     ],
+     "method": "mod_M_quotient",
+     "M_used": 4,
+     "fallback_used": false,
+     "B8_mod_M": 287,
+     "K_M_columns": 5,
+     "E_cl_mod_M": 37,
+     "ge17": true,
+     "m": 4,
+     "sampled_orbit": false
+    },
+    {
+     "d": 4,
+     "T": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      7
+     ],
+     "method": "mod_M_quotient",
+     "M_used": 4,
+     "fallback_used": false,
+     "B8_mod_M": 235,
+     "K_M_columns": 5,
+     "E_cl_mod_M": 30,
+     "ge17": true,
+     "m": 4,
+     "sampled_orbit": false
+    }
+   ]
+  },
+  "5": {
+   "rows": [
+    {
+     "d": 1,
+     "T": [
+      1,
+      3,
+      5,
+      7,
+      9
+     ],
+     "method": "exact_Ecl_regular",
+     "B8": 50,
+     "ratio_8_7": 1.0,
+     "beta": 0.48900287567851825,
+     "E_cl_exact": 20,
+     "omega": 5,
+     "ge17": true,
+     "window_fail": true,
+     "m": 5,
+     "sampled_orbit": false
+    },
+    {
+     "d": 5,
+     "T": [
+      0,
+      1,
+      3,
+      5,
+      7
+     ],
+     "method": "mod_M_quotient",
+     "M_used": 5,
+     "fallback_used": false,
+     "B8_mod_M": 144,
+     "K_M_columns": 3,
+     "E_cl_mod_M": 44,
+     "ge17": true,
+     "m": 5,
+     "sampled_orbit": false
+    },
+    {
+     "d": 5,
+     "T": [
+      0,
+      1,
+      3,
+      5,
+      9
+     ],
+     "method": "mod_M_quotient",
+     "M_used": 5,
+     "fallback_used": false,
+     "B8_mod_M": 629,
+     "K_M_columns": 7,
+     "E_cl_mod_M": 42,
+     "ge17": true,
+     "m": 5,
+     "sampled_orbit": false
+    },
+    {
+     "d": 5,
+     "T": [
+      0,
+      1,
+      3,
+      7,
+      9
+     ],
+     "method": "mod_M_quotient",
+     "M_used": 5,
+     "fallback_used": false,
+     "B8_mod_M": 629,
+     "K_M_columns": 7,
+     "E_cl_mod_M": 42,
+     "ge17": true,
+     "m": 5,
+     "sampled_orbit": false
+    },
+    {
+     "d": 5,
+     "T": [
+      0,
+      1,
+      5,
+      7,
+      9
+     ],
+     "method": "mod_M_quotient",
+     "M_used": 5,
+     "fallback_used": false,
+     "B8_mod_M": 629,
+     "K_M_columns": 7,
+     "E_cl_mod_M": 42,
+     "ge17": true,
+     "m": 5,
+     "sampled_orbit": false
+    },
+    {
+     "d": 5,
+     "T": [
+      0,
+      3,
+      5,
+      7,
+      9
+     ],
+     "method": "mod_M_quotient",
+     "M_used": 5,
+     "fallback_used": false,
+     "B8_mod_M": 629,
+     "K_M_columns": 7,
+     "E_cl_mod_M": 42,
+     "ge17": true,
+     "m": 5,
+     "sampled_orbit": false
+    },
+    {
+     "d": 5,
+     "T": [
+      0,
+      1,
+      2,
+      3,
+      5
+     ],
+     "method": "mod_M_quotient",
+     "M_used": 5,
+     "fallback_used": false,
+     "B8_mod_M": 144,
+     "K_M_columns": 3,
+     "E_cl_mod_M": 44,
+     "ge17": true,
+     "m": 5,
+     "sampled_orbit": false
+    },
+    {
+     "d": 5,
+     "T": [
+      0,
+      1,
+      2,
+      3,
+      7
+     ],
+     "method": "mod_M_quotient",
+     "M_used": 5,
+     "fallback_used": false,
+     "B8_mod_M": 629,
+     "K_M_columns": 7,
+     "E_cl_mod_M": 42,
+     "ge17": true,
+     "m": 5,
+     "sampled_orbit": false
+    },
+    {
+     "d": 5,
+     "T": [
+      0,
+      1,
+      2,
+      3,
+      9
+     ],
+     "method": "mod_M_quotient",
+     "M_used": 5,
+     "fallback_used": false,
+     "B8_mod_M": 629,
+     "K_M_columns": 7,
+     "E_cl_mod_M": 42,
+     "ge17": true,
+     "m": 5,
+     "sampled_orbit": false
+    },
+    {
+     "d": 5,
+     "T": [
+      0,
+      1,
+      2,
+      5,
+      7
+     ],
+     "method": "mod_M_quotient",
+     "M_used": 5,
+     "fallback_used": false,
+     "B8_mod_M": 629,
+     "K_M_columns": 7,
+     "E_cl_mod_M": 42,
+     "ge17": true,
+     "m": 5,
+     "sampled_orbit": false
+    },
+    {
+     "d": 5,
+     "T": [
+      0,
+      1,
+      2,
+      5,
+      9
+     ],
+     "method": "mod_M_quotient",
+     "M_used": 5,
+     "fallback_used": false,
+     "B8_mod_M": 629,
+     "K_M_columns": 7,
+     "E_cl_mod_M": 42,
+     "ge17": true,
+     "m": 5,
+     "sampled_orbit": false
+    },
+    {
+     "d": 5,
+     "T": [
+      0,
+      1,
+      2,
+      7,
+      9
+     ],
+     "method": "mod_M_quotient",
+     "M_used": 5,
+     "fallback_used": false,
+     "B8_mod_M": 629,
+     "K_M_columns": 7,
+     "E_cl_mod_M": 42,
+     "ge17": true,
+     "m": 5,
+     "sampled_orbit": false
+    },
+    {
+     "d": 5,
+     "T": [
+      0,
+      2,
+      3,
+      5,
+      7
+     ],
+     "method": "mod_M_quotient",
+     "M_used": 5,
+     "fallback_used": false,
+     "B8_mod_M": 629,
+     "K_M_columns": 7,
+     "E_cl_mod_M": 42,
+     "ge17": true,
+     "m": 5,
+     "sampled_orbit": false
+    },
+    {
+     "d": 5,
+     "T": [
+      0,
+      2,
+      3,
+      5,
+      9
+     ],
+     "method": "mod_M_quotient",
+     "M_used": 5,
+     "fallback_used": false,
+     "B8_mod_M": 629,
+     "K_M_columns": 7,
+     "E_cl_mod_M": 42,
+     "ge17": true,
+     "m": 5,
+     "sampled_orbit": false
+    },
+    {
+     "d": 5,
+     "T": [
+      0,
+      2,
+      3,
+      7,
+      9
+     ],
+     "method": "mod_M_quotient",
+     "M_used": 5,
+     "fallback_used": false,
+     "B8_mod_M": 629,
+     "K_M_columns": 7,
+     "E_cl_mod_M": 61,
+     "ge17": true,
+     "m": 5,
+     "sampled_orbit": false
+    },
+    {
+     "d": 5,
+     "T": [
+      0,
+      2,
+      5,
+      7,
+      9
+     ],
+     "method": "mod_M_quotient",
+     "M_used": 5,
+     "fallback_used": false,
+     "B8_mod_M": 629,
+     "K_M_columns": 7,
+     "E_cl_mod_M": 42,
+     "ge17": true,
+     "m": 5,
+     "sampled_orbit": false
+    },
+    {
+     "d": 5,
+     "T": [
+      0,
+      1,
+      3,
+      4,
+      5
+     ],
+     "method": "mod_M_quotient",
+     "M_used": 5,
+     "fallback_used": false,
+     "B8_mod_M": 629,
+     "K_M_columns": 7,
+     "E_cl_mod_M": 42,
+     "ge17": true,
+     "m": 5,
+     "sampled_orbit": false
+    },
+    {
+     "d": 5,
+     "T": [
+      0,
+      1,
+      3,
+      4,
+      7
+     ],
+     "method": "mod_M_quotient",
+     "M_used": 5,
+     "fallback_used": false,
+     "B8_mod_M": 144,
+     "K_M_columns": 3,
+     "E_cl_mod_M": 44,
+     "ge17": true,
+     "m": 5,
+     "sampled_orbit": false
+    },
+    {
+     "d": 5,
+     "T": [
+      0,
+      1,
+      3,
+      4,
+      9
+     ],
+     "method": "mod_M_quotient",
+     "M_used": 5,
+     "fallback_used": false,
+     "B8_mod_M": 629,
+     "K_M_columns": 7,
+     "E_cl_mod_M": 42,
+     "ge17": true,
+     "m": 5,
+     "sampled_orbit": false
+    },
+    {
+     "d": 5,
+     "T": [
+      0,
+      1,
+      4,
+      5,
+      7
+     ],
+     "method": "mod_M_quotient",
+     "M_used": 5,
+     "fallback_used": false,
+     "B8_mod_M": 629,
+     "K_M_columns": 7,
+     "E_cl_mod_M": 42,
+     "ge17": true,
+     "m": 5,
+     "sampled_orbit": false
+    },
+    {
+     "d": 5,
+     "T": [
+      0,
+      1,
+      4,
+      5,
+      9
+     ],
+     "method": "mod_M_quotient",
+     "M_used": 5,
+     "fallback_used": false,
+     "B8_mod_M": 629,
+     "K_M_columns": 7,
+     "E_cl_mod_M": 42,
+     "ge17": true,
+     "m": 5,
+     "sampled_orbit": false
+    },
+    {
+     "d": 5,
+     "T": [
+      0,
+      1,
+      4,
+      7,
+      9
+     ],
+     "method": "mod_M_quotient",
+     "M_used": 5,
+     "fallback_used": false,
+     "B8_mod_M": 629,
+     "K_M_columns": 7,
+     "E_cl_mod_M": 42,
+     "ge17": true,
+     "m": 5,
+     "sampled_orbit": false
+    },
+    {
+     "d": 5,
+     "T": [
+      0,
+      3,
+      4,
+      5,
+      7
+     ],
+     "method": "mod_M_quotient",
+     "M_used": 5,
+     "fallback_used": false,
+     "B8_mod_M": 629,
+     "K_M_columns": 7,
+     "E_cl_mod_M": 42,
+     "ge17": true,
+     "m": 5,
+     "sampled_orbit": false
+    },
+    {
+     "d": 5,
+     "T": [
+      0,
+      3,
+      4,
+      5,
+      9
+     ],
+     "method": "mod_M_quotient",
+     "M_used": 5,
+     "fallback_used": false,
+     "B8_mod_M": 629,
+     "K_M_columns": 7,
+     "E_cl_mod_M": 42,
+     "ge17": true,
+     "m": 5,
+     "sampled_orbit": false
+    },
+    {
+     "d": 5,
+     "T": [
+      0,
+      3,
+      4,
+      7,
+      9
+     ],
+     "method": "mod_M_quotient",
+     "M_used": 5,
+     "fallback_used": false,
+     "B8_mod_M": 629,
+     "K_M_columns": 7,
+     "E_cl_mod_M": 42,
+     "ge17": true,
+     "m": 5,
+     "sampled_orbit": false
+    },
+    {
+     "d": 5,
+     "T": [
+      0,
+      4,
+      5,
+      7,
+      9
+     ],
+     "method": "mod_M_quotient",
+     "M_used": 5,
+     "fallback_used": false,
+     "B8_mod_M": 629,
+     "K_M_columns": 7,
+     "E_cl_mod_M": 61,
+     "ge17": true,
+     "m": 5,
+     "sampled_orbit": false
+    }
+   ]
+  },
+  "6": {
+   "rows": [
+    {
+     "d": 1,
+     "T": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      11
+     ],
+     "method": "exact_Ecl_regular",
+     "B8": 72,
+     "ratio_8_7": 1.0140845070422535,
+     "beta": 0.5345832648770069,
+     "E_cl_exact": 27,
+     "omega": 6,
+     "ge17": true,
+     "window_fail": true,
+     "m": 6,
+     "sampled_orbit": false
+    },
+    {
+     "d": 2,
+     "T": [
+      0,
+      1,
+      2,
+      5,
+      6,
+      7
+     ],
+     "method": "mod_M_quotient",
+     "M_used": 4,
+     "fallback_used": false,
+     "B8_mod_M": 694,
+     "K_M_columns": 7,
+     "E_cl_mod_M": 63,
+     "ge17": true,
+     "m": 6,
+     "sampled_orbit": true
+    },
+    {
+     "d": 2,
+     "T": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      7
+     ],
+     "method": "mod_M_quotient",
+     "M_used": 4,
+     "fallback_used": false,
+     "B8_mod_M": 654,
+     "K_M_columns": 7,
+     "E_cl_mod_M": 64,
+     "ge17": true,
+     "m": 6,
+     "sampled_orbit": true
+    },
+    {
+     "d": 2,
+     "T": [
+      1,
+      3,
+      7
+     ],
+     "method": "mod_M_quotient",
+     "M_used": 4,
+     "fallback_used": false,
+     "B8_mod_M": 729,
+     "K_M_columns": 8,
+     "E_cl_mod_M": 86,
+     "ge17": true,
+     "m": 6,
+     "sampled_orbit": true
+    },
+    {
+     "d": 2,
+     "T": [
+      0,
+      1,
+      2,
+      5,
+      7,
+      8
+     ],
+     "method": "mod_M_quotient",
+     "M_used": 4,
+     "fallback_used": false,
+     "B8_mod_M": 48,
+     "K_M_columns": 2,
+     "E_cl_mod_M": 24,
+     "ge17": true,
+     "m": 6,
+     "sampled_orbit": true
+    },
+    {
+     "d": 3,
+     "T": [
+      0,
+      1,
+      4,
+      7,
+      9,
+      11
+     ],
+     "method": "mod_M_quotient",
+     "M_used": 3,
+     "fallback_used": false,
+     "B8_mod_M": 664,
+     "K_M_columns": 8,
+     "E_cl_mod_M": 43,
+     "ge17": true,
+     "m": 6,
+     "sampled_orbit": true
+    },
+    {
+     "d": 3,
+     "T": [
+      0,
+      1,
+      3,
+      4,
+      9,
+      11
+     ],
+     "method": "mod_M_quotient",
+     "M_used": 3,
+     "fallback_used": false,
+     "B8_mod_M": 664,
+     "K_M_columns": 8,
+     "E_cl_mod_M": 56,
+     "ge17": true,
+     "m": 6,
+     "sampled_orbit": true
+    },
+    {
+     "d": 3,
+     "T": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      11
+     ],
+     "method": "mod_M_quotient",
+     "M_used": 3,
+     "fallback_used": false,
+     "B8_mod_M": 664,
+     "K_M_columns": 8,
+     "E_cl_mod_M": 43,
+     "ge17": true,
+     "m": 6,
+     "sampled_orbit": true
+    },
+    {
+     "d": 3,
+     "T": [
+      0,
+      2,
+      3,
+      5,
+      7,
+      11
+     ],
+     "method": "mod_M_quotient",
+     "M_used": 3,
+     "fallback_used": false,
+     "B8_mod_M": 664,
+     "K_M_columns": 8,
+     "E_cl_mod_M": 43,
+     "ge17": true,
+     "m": 6,
+     "sampled_orbit": true
+    },
+    {
+     "d": 6,
+     "T": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      7,
+      8,
+      9,
+      11
+     ],
+     "method": "mod_M_quotient",
+     "M_used": 6,
+     "fallback_used": false,
+     "B8_mod_M": 661,
+     "K_M_columns": 8,
+     "E_cl_mod_M": 56,
+     "ge17": true,
+     "m": 6,
+     "sampled_orbit": true
+    },
+    {
+     "d": 6,
+     "T": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      7,
+      8,
+      9,
+      11
+     ],
+     "method": "mod_M_quotient",
+     "M_used": 6,
+     "fallback_used": false,
+     "B8_mod_M": 731,
+     "K_M_columns": 8,
+     "E_cl_mod_M": 86,
+     "ge17": true,
+     "m": 6,
+     "sampled_orbit": true
+    },
+    {
+     "d": 6,
+     "T": [
+      0,
+      1,
+      3,
+      5,
+      7,
+      9
+     ],
+     "method": "mod_M_quotient",
+     "M_used": 6,
+     "fallback_used": false,
+     "B8_mod_M": 172,
+     "K_M_columns": 3,
+     "E_cl_mod_M": 58,
+     "ge17": true,
+     "m": 6,
+     "sampled_orbit": true
+    },
+    {
+     "d": 6,
+     "T": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      11
+     ],
+     "method": "mod_M_quotient",
+     "M_used": 6,
+     "fallback_used": false,
+     "B8_mod_M": 731,
+     "K_M_columns": 8,
+     "E_cl_mod_M": 86,
+     "ge17": true,
+     "m": 6,
+     "sampled_orbit": true
+    }
+   ]
+  }
+ },
+ "conclusion": {
+  "m4_all_exception_supports_covered_by_orbits": true,
+  "m5_all_exception_supports_covered_by_orbits": true,
+  "m6_sample_orbits_checked": true,
+  "all_checked_non_d1_ge17": true,
+  "uniform_all_m_proof": "GOAL"
+ },
+ "seconds": 11.690666913986206
+}
