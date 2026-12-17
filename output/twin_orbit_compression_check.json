@@ -1,0 +1,50 @@
+[
+ {
+  "case": "C2 three pairs, pairs 1==2 twin, delete pair2",
+  "A_before": 6,
+  "A_after": 4,
+  "pair_cols": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "order_before": {
+   "2": 8,
+   "3": 32
+  },
+  "order_after": {
+   "2": 8,
+   "3": 32
+  },
+  "match_level2": true,
+  "match_level3": true
+ },
+ {
+  "case": "fixed letter 2 duplicated as letter3, delete letter3",
+  "A_before": 4,
+  "A_after": 3,
+  "order_base_A3": {
+   "2": 4,
+   "3": 16
+  },
+  "order_before": {
+   "2": 4,
+   "3": 16
+  },
+  "order_after": {
+   "2": 4,
+   "3": 16
+  },
+  "match_level2": true,
+  "match_level3": true
+ }
+]

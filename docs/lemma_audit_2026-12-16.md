@@ -245,3 +245,66 @@ One qualification: "all relators of the section-state subgroup have
 length <=8" is a statement about a chosen generating set `T` (word
 metric in the state generators); it is not invariant under changing
 generators, but the worklog uses only the automaton's own state set.
+**Audit follow-up (2026-12-17):** the correct hypothesis for Corollary
+25.2's second clause is that the kernel of `F(T)->P` is *normally
+generated* by words of length `<=8`; mere existence of short defining
+relators is insufficient. Also, the earlier claim that Corollary 25.3
+closes the two-reflection D13 hit is false: direct computation gives
+`order(Y_2)=4`, `Y_2^2 != 1` for that table (`A=13`, `Y` self on
+`{0,1,2,8,11,12}`), so `L_2 cap J_2 != 1` and the sufficient criterion
+does not apply; `Y^2` costs one class above `E_P=10`, allowed within
+`E_cl=13`. The wording in `analytic_proof_worklog.md` has been corrected.
+
+## Audit of Lemmas 26-32 (2026-12-17)
+
+- **Lemma 26 (zero-budget word lifting/reductions): VALID with
+  corrections.** (a) Restrict to even `R` (in particular `R=8`) when
+  splitting a length-`<=R` word into two `R/2` words; the `B_4`
+  bijection and short-relator lifting are valid. (b) Injectivity of the
+  root map on `S_eff` is valid; the general-budget consequence is only
+  that the short kernel elements occupy at most `16-E_P` distinct
+  conjugacy classes, not that each word is a separate class. (c) The
+  inert-letter deletion isomorphism is valid; a proof by restriction to
+  the invariant subset `(A\{a})^n` and induction is included in the
+  worklog. (d) The final "extra states/letters can only shrink relation
+  lengths" paragraph is heuristic, not a proof; it is now explicitly
+  labeled so and not used as a lemma.
+- **Lemma 27 (tight-budget fiber conjugacy): VALID.** Corollary 27.1
+  follows from Lemmas 19 and 27.
+- **Lemma 28 (composition-factor alphabet barrier): VALID.** Uses
+  induction on the wreath recursion and Goursat's lemma; `A_k` factor
+  gives `k<=m` by order comparison; `m<=4` solvable.
+- **Lemma 29 (bounded-exponent Burnside exclusion): VALID** given the
+  restricted Burnside theorem (Zelmanov); the inverse-limit stabilization
+  and faithful embed argument are correct.
+- **Lemma 30 (abelian quotient image witness): VALID** (Lemma 1 plus
+  singleton classes in an abelian quotient).
+- **Lemma 31 (twin-orbit compression): VALID for (i),(ii); (iii) is a
+  heuristic/conjecture, not a consequence.** Proof of (i) corrected to
+  restrict to the invariant subset `(A\O')^n` (not coordinate deletion)
+  and use the equivariant conjugacy of the `O'`-action with the
+  `O`-action for injectivity. The finite alphabet bound in (ii) is
+  valid but depends on `(g,|P|)`. The class-splitting claim in (iii) is
+  unproved and explicitly labeled as the remaining open step.
+- **Lemma 32 (large-state rigidity/abelian collapse): VALID** under the
+  tight zero-excess condition `E_cl(B_8)=E_P=16`; relies on Lemma 27
+  and the fact that state roots are elements of `B_1(P) subset B_8(P)`.
+- Computational check: `scripts/twin_orbit_compression_check.py` ->
+  `output/twin_orbit_compression_check.json` verifies level-2 and
+  level-3 group orders are unchanged after twin-orbit deletion on two
+  explicit examples (`C_2` three-pair and fixed-letter twin).
+
+## Standing audit and labelling convention (2026-12-17)
+
+Every newly added lemma/proof step must be audited immediately and labelled
+with its epistemic status in the worklog/status docs:
+- **PROVED** — complete proof, no hidden hypotheses;
+- **PROVED UNDER HYPOTHESES** — proof valid with explicitly stated hypotheses
+  (list them in the statement);
+- **COMPUTATIONAL / EMPIRICAL** — verified on a finite corpus or sample, not
+  a general proof;
+- **CONJECTURE / GOAL / HEURISTIC** — speculative direction, not available as
+  a lemma.
+Heuristics must never be used as premises in a proof chain. After each new
+lemma, record an audit entry here (or correct the text if an overclaim or
+counterexample is found).

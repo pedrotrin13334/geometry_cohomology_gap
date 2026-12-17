@@ -2207,15 +2207,18 @@ single state `T` whose root permutation `tau` has order 2 (thus
   element of `ker(G_2 -> P) cap B_2`, so Lemma 19 at level `G_2` gives
   `E_cl^{G_2}(B_8) >= E_P(B_8) + 1` (and the same via level 3). In
   particular if `E_P(B_8) = 16`, then `E_cl >= 17`.
-Thus every pure-V transition family (all transition entries in
-`{I, M}` with `sigma_M` an involution) is analytically excluded as a
-non-finite `E_cl <= 16` candidate: either it is level-2 stabilizing
-or it pays a length-2 kernel class. This closes the entire pure-V
-two-state q=11 natural-module realization family (and the same
-`{I,M}` families over q=9, q=5 or any involution-root action) without
-case enumeration. The explicit q11 pure-V table (`A_H`, `A_M` from the
-previous section) satisfies `M^2 = 1` at depth 2 and hence stabilizes at
-`G_3 = G_2`, matching the GAP computation.
+Thus in the tight case `E_P=16`, every pure-V transition family (all
+transition entries in `{I, M}` with `sigma_M` an involution) is
+analytically excluded as a non-finite `E_cl <= 16` candidate: either it
+is level-2 stabilizing or it pays a length-2 kernel class, forcing
+`E_cl >= E_P+1 = 17`. If `E_P < 16`, the second alternative only gives
+the tariff `E_cl >= E_P+1`, not an automatic exclusion; the family is
+closed only when combined with the remaining budget/quotient bounds.
+For the explicit q11 pure-V table (`A_H`, `A_M` from the previous
+section), the verified fact `B_8 cap ker={1}` forces `M^2 = 1` at depth
+2 (otherwise the length-2 word `M^2` would be a nontrivial kernel
+element in `B_2`), and Lemma 25 then gives level-2 stabilization,
+matching `G_3=G_2`.
 
 ### Corollary 25.2 (section-state relator delay)
 Assume `E_cl^{G_3}(B_8) <= E_P(B_8) + b` with `b = 16 - E_P` (in
@@ -2227,9 +2230,13 @@ particular the tight budget `b = 0` when `E_P = 16`). If a nonidentity
 class-tight candidate (`E_cl^{G_3}(B_8) = E_P = 16`) must have
 `L_2 cap J_2 = {1}` on all section-state words of length `<= 8`; any
 nontrivial element of `L_2 cap J_2` must require a section-state word of
-length `>= 9`. If moreover all relators of the section-state subgroup
-have length `<= 8`, then `L_2 cap J_2 = {1}` and the levels stabilize by
-Lemma 25. This extends Corollary 19.1 from root relators in the state
+length `>= 9`. If moreover the kernel of `F(T) -> P` (the relators of
+the section-state generating set `T`) is **normally generated** by words
+of length `<= 8`, then all their images in `L_2` built from short
+relators vanish in the class-tight case, so `L_2 cap J_2 = {1}` and the
+levels stabilize by Lemma 25. (Merely having a presentation with short
+defining relators is not enough without the normal-generation
+statement.) This extends Corollary 19.1 from root relators in the state
 generators to relators among the section states: a non-finite
 class-tight candidate must delay a **section-state** kernel relation
 past radius 8. In the q11 relator-delayed `T={0}` candidate,
@@ -2240,15 +2247,18 @@ abelianization splitting is then handled by Lemma 21.
 ## Lemma 26 (zero-budget word lifting, effective state and alphabet reductions, 2026-12-17)
 Keep the notation of Lemma 19/25. Let `pi : G_m -> P` be the root map
 and suppose `E_cl^{G_m}(B_R) = E_P(B_R)` (no class excess over the
-root; in particular the tight budget `R=8`, `E_P=16`). Then:
-(a) The root map is injective on `B_{floor(R/2)}(G_m)`: if two words
-`u,v` of length `<= floor(R/2)` have the same image in `P`, then
-`u v^{-1}` is a root relator of length `<= R`, and if it were
-nonidentity in `G_m` it would be a nonidentity element of
-`ker(pi) cap B_R`, contradicting Lemma 19. Hence `u=v` in `G_m` and
-`pi : B_{floor(R/2)}(G_m) -> B_{floor(R/2)}(P)` is a bijection. For
-`R=8`, `|B_4(G_m)| = |B_4(P)|` and every root relation of length `<= 8`
-lifts to the identity in `G_m`.
+root; in particular the tight budget `R=8`, `E_P=16`). Assume `R` is
+even (all applications use `R=8`). Then:
+(a) The root map is injective on `B_{R/2}(G_m)`: if two elements
+`x,y in B_{R/2}(G_m)` have the same image in `P`, choose words
+`u,v` of length `<= R/2` representing them; then `u v^{-1}` is a root
+relator of length `<= R`, and if it were nonidentity in `G_m` it would
+be a nonidentity element of `ker(pi) cap B_R`, contradicting Lemma 19.
+Hence `u=v` in `G_m`, so `x=y` and
+`pi : B_{R/2}(G_m) -> B_{R/2}(P)` is a bijection. For `R=8`,
+`|B_4(G_m)| = |B_4(P)|` and every root relation of length `<= 8` lifts
+to the identity in `G_m` (split an even-length word as `u v^{-1}` with
+`|u|,|v|<=R/2`).
 (b) **State reduction.** Let `S_eff` be the reduced set of distinct
 nonidentity state permutations at depth `m`. Then `pi|_{S_eff}` is
 injective and avoids the identity: if `pi(s)=1` for `s in S_eff`, the
@@ -2257,38 +2267,44 @@ if `pi(s)=pi(t)` for distinct `s,t in S_eff`, the word `st^{-1}`
 (length 2) is a nonidentity kernel element in `B_R`. Thus under the
 tight budget `g_m = |S_eff|` equals the number of distinct nontrivial
 root outputs and `S_eff` embeds into `P\\{1}`. With general budget
-`b = 16-E_P`, each such short kernel word consumes one of the at most
-`b` kernel classes in `B_8`.
+`b = 16-E_P`, the set of short kernel elements produced by duplicate-root
+or root-identity states in `B_8` can occupy at most `b` distinct
+`G_m`-conjugacy classes (an individual word consumes a class only if the
+class it represents is new; this is a class count, not a word count).
 (c) **Alphabet reduction.** Call a letter `a in A` inert if it is fixed
 by every state root permutation `sigma_s` and every transition section
 at `a` is the identity. Deleting all inert letters gives a Mealy
-automaton with the same level groups `G_n` up to isomorphism (the inert
-letters contribute only trivial fixed subtrees). Thus a minimal
-counterexample has no inert letters. Non-inert letters can still be
-many when the root action is a sparse large-orbit family (e.g. dihedral
-`D_m`), so alphabet minimality alone does not bound `A`; it only removes
-padding.
-(d) Combining with Lemma 25: for a non-finite class-tight automaton,
-`L_2 cap J_2` must be nontrivial and every nonidentity element of it
-must require a section-state word of length `>= 9`. In particular the
-effective section-state subgroup `L_2` and its root presentation must
-have girth/relation length `> 8` on the kernel side; adding more
-effective states or more preimage letters can only shrink these
-relation lengths (more words of bounded length with the same root
-image), so high state/alphabet counts are obstructed unless the root
-action itself is sparse/conjugate-collapsed and the extra section
-directions stay in `J_2` only via long relations.
-This packages the rigorous part of the "higher states / more alphabets"
-obstruction. What is still not proved is a universal numerical bound on
-`g_3` or on effective `A`: high state count in a small saturated root
-group such as `S_4` does not violate the root class budget by itself,
-and large dihedral root actions keep root `E_P` bounded while raising
-`A`. The remaining screen must pair (b)-(d) with the sparse large-orbit
-cycle-type/abelianization splitting (Section "Alphabet-bound
-refutation..." and dihedral/D11 audits) and with the class tariff for
-short section-state relations; data support `g_3<=4` but a proof needs
-either a bounded-presentation theorem for the section-state subgroup
-or a general class-splitting bound for sparse large-orbit root families.
+automaton with the same level groups `G_n` up to isomorphism.
+Proof: let `A'=A\\{a}`; every state root permutation preserves `A'`
+because it fixes `a`. Restriction of permutations of `A^n` to the
+invariant subset `(A')^n` defines a surjective homomorphism
+`G_n -> G_n'` (the restricted states generate `G_n'`). If a word `w` in
+the state generators acts trivially on `(A')^n`, then its root
+permutation is trivial on `A'` and fixes `a`, hence is trivial on `A`;
+by induction on `n`, its sections at letters in `A'` act trivially on
+`(A')^{n-1}`, hence are trivial on `A^{n-1}` by the induction
+hypothesis, while the section at `a` is a product of identity sections
+and is trivial; so `w` acts trivially on `A^n`. The kernel is trivial,
+giving `G_n ≅ G_n'`. Thus a minimal counterexample has no inert
+letters. Non-inert letters can still be many when the root action is a
+sparse large-orbit family (e.g. dihedral `D_m`), so alphabet minimality
+alone does not bound `A`; it only removes padding.
+(d) **Proved part and heuristic part.** Combining with Lemma 25 gives
+the rigorous statement that for a non-finite class-tight automaton,
+`L_2 cap J_2` is nontrivial and every nonidentity element of it
+requires a section-state word of length `>= 9`. The further sentence
+that "adding more effective states or more preimage letters can only
+shrink these relation lengths, so high state/alphabet counts are
+obstructed unless..." is a **heuristic motivation, not a proved
+lemma**: no counting argument is given that extra generators/letters
+cannot be absorbed by relations or padding. What is proved is only the
+short-relation tariff and the compression statements (b), (c), Lemma
+31; a universal numerical bound on `g_3` or effective `A` remains
+open. High state count in a saturated small root group such as `S_4`
+does not by itself violate the root class budget, and large dihedral
+root actions keep root `E_P` bounded while raising `A`. A proof needs
+either a bounded-presentation/section-subgroup theorem or a general
+class-splitting bound for sparse large-orbit root families.
 
 ### Atlas / census check of the section-subgroup criterion (2026-12-17)
 Using the 70 stage1-unsaturated exact cores audited in
@@ -2320,11 +2336,15 @@ pays the Lemma 19 tariff.
   (equivalently isomorphically onto its root image) in `P`. This is a
   finite level-2 check for any candidate automaton: all hypotheses and
   the intersection can be computed inside the finite group `G_2`.
-  It also analytically closes the two-reflection D13 finite hit
-  (`X` root-only, `Y` self-sections; `T={Y}`, `root(Y)` an involution):
-  `Y_2^2=1` at level 2 gives `L_2={1,Y_2}` injective into the root
-  reflection subgroup, hence level-2 stabilization, matching the exact
-  computation `E_cl(B_8)=13` and `G3=G2=G4=...`.
+  **Audit correction:** the earlier claim that this closes the
+  two-reflection D13 finite hit is false. Direct computation of that
+  table (`A=13`, `X` root-only, `Y` self-sections on
+  `{0,1,2,8,11,12}`) gives `order(Y_2)=4`, `Y_2^2 != 1`, so
+  `L_2={1,Y_2,Y_2^2,Y_2^3}` has nontrivial intersection with `J_2`;
+  the length-2 kernel word `Y^2` is allowed within the budget
+  `E_P(D13)=10<16` and only gives the tariff `E_cl>=11` (the exact
+  value is 13). The computed level stabilization `G_3=G_2` in this
+  example is not a consequence of Lemma 25's sufficient criterion.
 - **Twin fixed-letter alphabet compression.** Suppose two letters
   `a != b` are fixed by every state root permutation and have identical
   transition columns `(s|_a = s|_b for all states s)`. Then forgetting
@@ -2351,3 +2371,2343 @@ pays the Lemma 19 tariff.
   kills the candidate, so a surviving counterexample must have every
   quotient class-poor (`<=16`), including the center quotient and the
   maximal-normal-chain quotients used in the stage sieves.
+
+## Lemma 27 (tight-budget fiber conjugacy, 2026-12-17)
+Let `pi:G->P` be a surjective homomorphism, `B subset G` with `1 in B`,
+and suppose `E_cl^G(B) = E_cl^P(pi(B))` (equality in Lemma 1, i.e. zero
+class excess over the quotient). Then for every `P`-conjugacy class `C`
+meeting `pi(B)`, the set `B cap pi^{-1}(C)` is contained in a single
+`G`-conjugacy class. Equivalently, any `x,y in B` with `pi(x)`
+conjugate to `pi(y)` in `P` are conjugate in `G`.
+Proof. Lemma 1 gives a surjection from the set of `G`-classes meeting
+`B` (cardinality `E_cl^G(B)`) onto the set of `P`-classes meeting
+`pi(B)` (cardinality `E_cl^P(pi(B))`). Equality of cardinalities makes
+this map a bijection; hence each fiber `C` has exactly one `G`-class
+meeting `B`. QED.
+
+### Corollary 27.1 (short kernel-product rigidity)
+For a level quotient `G_m` and `P=G_1`, in the tight budget
+`E_cl^{G_m}(B_8)=E_P(B_8)` (in particular `E_P=16` with `E_cl<=16`):
+- Every `x,y in B_8(G_m)` with `pi(x)` conjugate to `pi(y)` in `P`
+  are `G_m`-conjugate, so they have the same order and the same
+  depth-`m` cycle type.
+- If `w=uv` is a kernel word with `u,v in B_8` (so `|w|<=16`) and `w`
+  is the shortest nontrivial kernel word (length `>=9` by Corollary
+  19.1), then `u` and `v^{-1}` both lie in `B_8` over the same
+  `P`-class, hence `u ~_{G_m} v^{-1}`; in particular `u` and `v`
+  have the same order and cycle type. Any decomposition `w=uv` with
+  `u,v in B_8` whose two factors have unequal order or cycle type
+  immediately contradicts the tight budget.
+This is the analytic form of the "ball fiber rigidity" intuition from
+the relator-delayed audits: in the zero-excess regime, collisions in
+the root ball must already be conjugacies in the full level group.
+
+## Atlas in-tree proof notes: the actual no-automata-survives claim (2026-12-17)
+The atlas contains its own proof-bearing notes, separate from the
+`docs/` worklog summaries; the main ones were read on 2026-12-17:
+`results/atlas/no_automaton_survives.md`, `fixed_alphabet_barrier.md`,
+`GENERAL_PATH.md`, `s_prime_proof_attempt.md`, `tower_fiber_lemma_T*.md`,
+`cloud_residual_loss_bridge.md`, `formal_conjugacy_growth_proof.md`,
+`infinite_side_theorem.md`, `free_subgroup_theorem.md`,
+`ATLAS_SYNTHESIS.md`, `conjugacy_growth_route.md`,
+`imprimitive_barrier.md`, `counterexample_candidates.md`.
+They record a related but logically distinct target from the
+finite-window `E_cl(B_8)>=17` programme in this worklog:
+
+- **Target claim.** No finite-state automaton group of exponential word
+  growth has subexponential conjugacy growth (equivalently, no
+  finite-state automaton is a counterexample to "exponential word
+  growth implies exponential conjugacy growth"). The sieve stages that
+  are logically necessary in the limit are stages 1 (exponential
+  growth), 2 (type-poor ball), and 4 (class-poor ball); stage 3
+  (level class budget) is a heuristic filter. The implemented
+  finite-window thresholds/caps are only evidence, not the asymptotic
+  statement (`no_automaton_survives.md`).
+- **Structural dichotomy.** Type-rich balls immediately give
+  exponential classes. For type-poor balls the evidence supports
+  **Lemma S'**: a type-poor finite-state automaton group of
+  exponential word growth is virtually free or solvable; both
+  alternatives are class-rich (free products / Breuillard--de
+  Cornulier). Bellaterra `C2*C2*C2` is the type-poor virtually-free
+  extremal case; the lamplighter is the solvable pole. Fabrykowski--
+  Gupta is intermediate word growth and is excluded by stage 1. The
+  open case is a type-poor group neither virtually free nor solvable.
+- **Derived-length bridge.** Type-poorness plus the finite-group cycle
+  type bounds suggests `ell_n=o(sqrt n)`; the needed **derived-length
+  dichotomy (D')** says a finite-state automaton group is either
+  solvable (`ell_n` bounded) or has `ell_n>=c sqrt n` infinitely often.
+  Lemma L1 (`types >= e^{c ell^2}` for arbitrary permutation groups)
+  is false because regular actions of Burnside groups of exponent p
+  have only two cycle types; the corrected automaton-specific L1'/L1''
+  isolates the regular-like level-action obstruction. The bounded-exponent
+  Burnside case is excluded for every finitely generated branch group
+  by residual finiteness + bounded rank + restricted Burnside (Zelmanov),
+  because level exponents must tend to infinity; the unbounded-exponent
+  p-group case (Gupta--Sidki model) remains open.
+- **Fixed-alphabet barrier.** Every composition factor of every level
+  group `G_n` of an m-ary self-similar group is a section of `S_m`
+  (wreath-product composition-factor induction). Hence the alternating
+  composition-factor degree `k` is `<= m`, independent of depth and
+  state count. No fixed-alphabet self-similar group can realize the
+  growing-rank wreath `A_k wr S_n` with `k>m`, closing the
+  growing-alternating-factor route to subexponential level classes;
+  escaping requires unbounded branching/growing alphabet (the
+  spherically homogeneous/growing-root family measured in
+  `fixed_alphabet_barrier.md`).
+- **Transfer principle.** For any quotient `pi:G->Q`, `pi(B_R(G))=B_R(Q)`
+  and `f_G(R)>=f_Q(R)` for the number of conjugacy classes met; thus
+  the asymptotic lower bound moves to finite wreath quotients `W_n`.
+  The remaining quantitative target is the radius-growth lemma
+  `f_{W_m}(2m+2) >= p f_{W_m}(2m)` (`p>1`), with measured multipliers
+  3.0, 4.86, 5.70; the naive splitting lemma is false asymptotically.
+  The addressing-cost invariant (cost per position of local class data)
+  is the bottleneck; sequential cost `A_n ~ d_n` gives vanishing rate.
+- **Barrier theorem / cloud residual loss.** `k(W_n)` can be huge at
+  the depth reached by a radius-R ball (`~ e^{tower(log R)}`), so the
+  level-class injection `#classes(ball) <= k(W_n)` is not a
+  subexponential bound. The cloud construction supplies the exact
+  residual-loss fiber index `r_{m,n}` and centralizer kernel, but is
+  blind to word length (the "length gap"); the needed statement is a
+  length-graded residual loss / typical fiber bound **T**: a density
+  `e^{-delta R}` (`delta<beta`) of the ball has exact-invariant fibers
+  `poly(R)`. Fink's `e^{n^sigma}` bound and the alternating-tower
+  diagonal exact rates (`0.693,0.860,0.879`, stabilising near 0.88)
+  are the current evidence.
+- **Relationship to this worklog's finite-window programme.** The
+  `E_cl(B_8)>=17` lemmas (Lemmas 1-27, Theorem A/B/C/D) address the
+  finite-level radius-8 class-poorness gate/quotient-witness corner:
+  they are exactly the finite-window, fixed-radius shadow of the
+  stage-4 condition. They do not by themselves establish the
+  asymptotic no-automata-survives claim; connecting them requires the
+  transfer principle plus a uniform diagonal/radius-growth or typical
+  fiber theorem, or the structural dichotomy S'/(D'), which is now the
+  explicit bridge tracked alongside Theorem D.
+
+## Lemma 28 (composition-factor alphabet barrier, 2026-12-17)
+Let `G <= Aut(T_m)` be a self-similar group acting on the `m`-ary rooted
+tree, with level quotients `G_n <= Aut(T_n)`. Then every composition
+factor of every subgroup of `G_n` is isomorphic to a composition factor
+of a subgroup of `S_m`. In particular:
+(i) if `A_k` is a composition factor of `G_n`, then `k <= m`;
+(ii) if `m <= 4`, every `G_n` is solvable;
+(iii) for fixed alphabet `m`, the set of possible nonabelian simple
+chief factors of all level quotients (and all their normal quotients) is
+contained in the finite set of simple sections of subgroups of `S_m`,
+independent of the depth `n` and the state count `|S|`.
+Proof. By induction on `n` prove the strengthened statement `P(n)`:
+every composition factor of every subgroup `H <= G_n` is a composition
+factor of a subgroup of `S_m`.
+Base `n=1`: `G_1 <= S_m`, so `H <= S_m` directly.
+Step: `Aut(T_n) = S_m wr Aut(T_{n-1})`; let `rho: H -> S_m` be the
+root action and `K = ker(rho)`. By self-similarity, `K <= G_{n-1}^m`
+(every section of `g in G_n` with trivial root action is a word in
+sections of the state generators, hence lies in `G_{n-1}`).
+The composition factors of `H` are those of `K` together with those of
+`rho(H) <= S_m`. By Goursat's lemma (induction on the number of
+factors), every composition factor of a subgroup of a direct product of
+`m` copies of `G_{n-1}` is a composition factor of a subgroup of one of
+the factors, hence of a subgroup of `G_{n-1}`; by `P(n-1)` it is a
+composition factor of a subgroup of `S_m`. The factors of `rho(H)` are
+already factors of a subgroup of `S_m`. This proves `P(n)`, and taking
+`H=G_n` gives the lemma.
+For (i), if `A_k` is a factor of a subgroup of `S_m`, then
+`|A_k| = k!/2` divides `|H|` for some `H <= S_m`, hence divides `m!`;
+but for `k >= m+1` one has `k!/2 > m!` (ratio `(m+1)/2 > 1` at `k=m+1`
+and increasing thereafter), contradiction. For (ii), `S_2,S_3,S_4` are
+solvable, so all their subgroups and level groups are solvable. For
+(iii), a normal quotient has composition factors among those of `G_n`;
+the subgroups of `S_m` form a finite set, so their simple sections are
+finite.
+Consequences for quotient-level counterexample families:
+- No fixed-alphabet self-similar group can realize level quotients with
+  unbounded alternating composition-factor degree, so the growing-rank
+  wreath mechanism `A_k wr S_n` with `k>m` is impossible at fixed
+  alphabet (the "fixed-alphabet barrier" of the atlas notes). Any
+  family escaping this by unbounded simple factors must have unbounded
+  branching/alphabet.
+- At `m <= 4` every finite level quotient and every quotient of it is
+  solvable; non-solvable quotient families require alphabet `m >= 5`.
+- The quotient-witness search at fixed alphabet `m` only has to consider
+  the finite pool of simple sections of subgroups of `S_m`; this pairs
+  with Lemma 16 (prime recursion) and Lemma 1 (quotient monotonicity).
+
+## Lemma 29 (bounded-exponent Burnside exclusion for branch groups, 2026-12-17)
+Let `G` be an infinite finitely generated branch group acting faithfully
+and level-transitively on a rooted tree, with level quotients
+`G_n = G/St_G(n)`. Then the exponents of the finite groups `G_n` tend to
+infinity. In particular, the regular-like bounded-exponent Burnside
+family (groups of exponent `p`, which have only two cycle types in their
+regular action despite unbounded derived length) cannot occur as level
+quotients of a finitely generated branch group.
+Proof. Suppose `exp(G_n) | m` for all `n` and `G` is generated by `r`
+elements. Every `G_n` is `r`-generated of exponent dividing `m`. By the
+restricted Burnside theorem (Zelmanov), there is a largest finite
+`r`-generated group `R(r,m)` of exponent dividing `m`, and every such
+group is a quotient of it; hence `|G_n| <= |R(r,m)| = B` for all `n`.
+The projections `G_{n+1} -> G_n` are surjective, so the orders
+`|G_n|` are nondecreasing and bounded; they eventually stabilize at some
+`N`. A surjective homomorphism between finite groups of equal order is
+an isomorphism, so `G_{n+1} ≅ G_n` for all `n >= N`, and the inverse
+limit is isomorphic to the finite group `G_N`. Since the action is
+faithful on the rooted tree, `intersection_n St_G(n) = 1`, so `G` embeds
+in the inverse limit `lim G_n ≅ G_N`, which is finite, contradicting
+that `G` is an infinite branch group. QED.
+Corollary (following the atlas `s_prime_proof_attempt.md`): the
+type-poor bounded-exponent Burnside obstruction to the finite-group
+Lemma L1 is excluded for every finitely generated branch group; the
+remaining finite-level case is unbounded-exponent `p`-groups such as
+Gupta--Sidki `G(3)`, where the measured type rate stays near `0.32`.
+
+## Lemma 30 (abelian quotient image witness, 2026-12-17)
+Let `G` be a finite group, `N normal in G`, `Q=G/N` abelian, and
+`pi:G->Q`. For any symmetric word ball `B` in generators of `G`,
+`pi(B)` is a word ball in the image generating set, and
+`E_cl^G(B) >= |pi(B)|`.
+Proof. Quotient classes in the abelian group `Q` are singletons, and
+Lemma 1 maps `G`-classes meeting `B` onto `Q`-classes meeting `pi(B)`.
+Hence `E_cl^G(B) >= E_cl^Q(pi(B)) = |pi(B)|`. (Lemma 3 is the case
+`N=1`.)
+Consequence: any family of automata whose level quotient has an abelian
+quotient `Q` with `|pi(B_8)| >= 17` is immediately cleared; equivalently
+a surviving counterexample must have `|pi(B_8)| <= 16` for every
+abelian quotient (in particular the abelianization `G_m^ab`), matching
+the abelianization audit and Lemma 21. This gives the quotient-level
+abelian family sieve alongside the composition-factor and Burnside
+exclusions of Lemmas 28-29.
+
+## Lemma 31 (alphabet twin-orbit compression, 2026-12-17)
+Let `S` be the state set, `P <= S_A` the root output group, and let the
+alphabet decompose into `P`-orbits. For a letter `a in A` write
+`c(a)=(s|_a)_{s in S} in (S union {1})^S` for its transition column.
+Two `P`-orbits `O,O'` are **twin** if there is a `P`-equivariant
+bijection `phi:O -> O'` (i.e. `phi(p.a)=p.phi(a)` for all `p in P`)
+with `c(phi(a))=c(a)` for all `a in O`.
+Then:
+(i) **Twin compression.** If `O,O'` are twin `P`-orbits, deleting the
+`O'`-letters from `A` (restricting every state root permutation to
+`A \ O'` and every transition column accordingly) yields a Mealy
+automaton with the same level groups `G_n` for all `n >= 1`.
+Proof. Root permutations preserve `P`-orbits, so `A'=A\\O'` is a union
+of `P`-orbits and is invariant under every state root permutation.
+Restricting permutations of `A^n` to the invariant subset `(A')^n`
+gives a surjective homomorphism `G_n -> G_n'`, where `G_n'` is the
+level-`n` group of the automaton obtained by restricting every root
+permutation and transition column to `A'` (the restricted states
+generate `G_n'`, and a state's action on `(A')^n` is exactly its
+restricted recursion because all root permutations preserve `A'` and
+the sections at letters of `A'` are unchanged). For injectivity: for
+each state generator `s`, root equivariance of `phi` together with
+`s|_{phi(a)}=s|_a` implies by induction on `n` that the permutation
+induced by any state word `w` on `O'^n` is conjugate via `phi^{⊗n}` to
+its permutation on `O^n`. If `w` acts trivially on `(A')^n`, it acts
+trivially on `O^n` (since `O⊂A'`), hence also on `O'^n`; as the
+`P`-orbits partition `A`, `w` acts trivially on all of `A^n`, i.e. is
+the identity in `G_n`. Thus the map is an isomorphism. QED.
+(ii) **Alphabet bound for a reduced minimal automaton.** In a minimal
+alphabet automaton no two `P`-orbits are twin. For fixed state count
+`g=|S|` and root group order `N=|P|`, every `P`-orbit has size
+`s <= N`. A decorated orbit is determined by a transitive `P`-action
+on at most `N` points (finitely many, since `P` is finite) together with
+the `s` transition columns, at most `((g+1)^g)^s` choices. Hence every
+reduced alphabet satisfies the explicit finite a priori bound
+`A <= sum_{s=1}^{N} (#transitive P-actions of degree s) * s * (g+1)^{g s}`,
+a function of `(g,N)` only. In particular, for a fixed finite root
+group `P` (e.g. `C_2`, `S_4`, small dihedral groups), a counterexample
+can have arbitrarily many letters only if its state count grows; more
+alphabet at fixed `(g,P)` is always redundant twin-orbit padding.
+(iii) **Heuristic reading, not proved.** The statement that "more
+alphabet forces more distinct decorated moving orbits or more columns,
+and distinct decorated orbits should split depth-3 cycle types/classes
+beyond 16" is a strategy/conjecture, not a consequence of (i)-(ii):
+(ii) only counts non-twin orbit patterns; it does not prove that
+distinct patterns yield distinct conjugacy classes or exceed the class
+budget. That class-splitting lemma for decorated moving orbits is the
+remaining open step of the large-alphabet attack.
+
+## Lemma 32 (large-state rigidity and abelian-quotient collapse, 2026-12-17)
+Let `G_m` be a level quotient, `P=G_1`, `S_eff` the reduced set of
+distinct nonidentity state permutations at depth `m`, and suppose the
+tight zero-excess condition `E_cl^{G_m}(B_8)=E_P(B_8)` holds, with
+`E_P=16` (equivalently `E_cl<=16`).
+(i) The root map `pi:S_eff -> P` is injective and avoids `1`
+(Lemma 26), and its image consists of distinct generating elements each
+lying in `B_1(P)`.
+(ii) The number of `P`-conjugacy classes of roots met by `S_eff` is at
+most `E_P=16`. If `|S_eff| >= 17`, by pigeonhole two effective states
+`s,t` have `P`-conjugate roots. Lemma 27 (tight-budget fiber conjugacy)
+then forces `phi_m(s)` and `phi_m(t)` to be `G_m`-conjugate, hence to
+have the same order and the same depth-`m` cycle type. More generally,
+for each of the at most 16 root `P`-classes, all effective states whose
+root lies in that class are pairwise `G_m`-conjugate and share one
+cycle type.
+(iii) **Abelian-quotient collapse.** For any homomorphism
+`chi:G_m -> Q` with `Q` abelian, `chi` is constant on conjugacy classes
+(Lemma 21), hence `chi(s)` depends only on the `P`-conjugacy class of
+`pi(s)`. Therefore the image of the entire generating set `S_eff` in
+every abelian quotient is supported on at most 16 values, one per root
+`P`-class; in particular `G_m^ab` is generated by at most 16 elements
+with the state images grouped by root class. Combining with Lemma 30,
+a surviving tight-budget candidate can have `|S_eff| > 16` only if
+these at most 16 grouped values generate an abelian quotient whose
+`B_8`-image still has size `<=16`.
+This is the analytic "more states = more trouble" statement: beyond 16
+effective states, extra generators are forced into root-conjugacy fibers,
+where they must be conjugate at level `m` and indistinguishable in every
+abelian quotient; any further distinction must come from nonabelian
+quotient/cycle-type data, which the quotient-witness and cycle-type
+splitting lemmas then attack.
+
+## Lemma 33 (central-series ball bound / nilpotent quotient family sieve, 2026-12-17)
+**Status: PROVED.** Let `G` be finite, `B subset G` a symmetric word ball
+with `1 in B`, and let
+`1 = Z_0 <= Z_1 <= ... <= Z_c = G`
+be a central series with `Z_i/Z_{i-1} <= Z(G/Z_{i-1})` (e.g. the upper
+central series of a nilpotent group of class `<= c`). Let `pi_i:G->G/Z_i`
+and `B_i = pi_i(B)`. Then
+\[
+E_{\mathrm{cl}}^G(B)\ \ge\ 1+\sum_{i=1}^{c}\Bigl(\bigl|B_{i-1}\cap (Z_i/Z_{i-1})\bigr|-1\Bigr).
+\]
+In particular for a nilpotent finite group `G` the sum runs over the
+upper central series to `Z_c=G`.
+Proof. Apply Lemma 2 (central additive lift) to the group `G/Z_{i-1}`
+with central kernel `H_i=Z_i/Z_{i-1}`, noting that `1 in B_i`:
+`E_cl^{G/Z_{i-1}}(B_{i-1}) >= E_cl^{G/Z_i}(B_i) + |B_{i-1} cap H_i| - 1`.
+Sum over `i=1,...,c`; `G/Z_c` is trivial so `E_cl=1`, giving the
+formula. QED.
+### Corollary 33.1 (class-2 / derived-subgroup version)
+If `N=G'` is central (nilpotency class `<=2`, in particular any class-2
+finite p-group), then
+`E_cl^G(B) >= |pi_{G/G'}(B)| + |B cap G'| - 1`.
+Proof. Apply Lemma 2 with the central subgroup `N=G'`; the quotient
+`G/G'` is abelian, so by Lemma 3 its `E_cl` on the ball image equals the
+number of distinct images `|pi_{G/G'}(B)|`. QED.
+### Family-sieve consequence (clean quotient-level clearance)
+Any quotient `Q=G_m/N` of a level quotient that is nilpotent (all finite
+p-group quotients, in particular the 3-group quotients of Gupta--Sidki
+type, are nilpotent) is cleared as soon as the central-series ball sum is
+`>=17`; in the class-2 case it is cleared when
+`|pi_{Q/Q'}(B_8)| + |B_8 cap Q'| - 1 >= 17`. Since `B_8` contains the
+identity and all commutator words `[s_i,s_j]` of length `4` (and
+conjugates/conjugate commutators of length `<=8`), many effective
+generators `s_i` with distinct commutators in `Q'` immediately meet the
+threshold; the bound also captures central ball elements via the upper
+central layers. This gives an analytic family sieve for nilpotent /
+p-group quotient families, complementing the abelian quotient witness
+(Lemma 30), the composition-factor barrier (Lemma 28) and the
+bounded-exponent Burnside exclusion (Lemma 29).
+**Audit:** proof is a direct telescoping of Lemma 2 plus Lemma 3; no
+heuristics used. The class-2 corollary assumes `G' <= Z(G)` (do not apply
+the `|B cap G'|` form to non-class-2 groups).
+
+## Lemma 34 (upper-central-series reduction for arbitrary finite quotients, 2026-12-17)
+**Status: PROVED.** Let `G` be any finite group, `B subset G` a symmetric
+ball with `1 in B`, and
+`1=Z_0 <= Z_1 <= ... <= Z_c = Z_infty(G)` its upper central series
+(`Z_{i+1}/Z_i = Z(G/Z_i)`; `Z_c = Z_infty(G)` is the terminal hypercenter,
+the largest hypercentral normal subgroup, and `G/Z_c` is centerless). With
+`pi_i:G->G/Z_i`, `B_i=pi_i(B)`,
+\[
+E_{\mathrm{cl}}^G(B)\ \ge\ E_{\mathrm{cl}}^{G/Z_c}(B_c)
+  + \sum_{i=1}^{c}\Bigl(\bigl|B_{i-1}\cap (Z_i/Z_{i-1})\bigr|-1\Bigr).
+\]
+In particular if `Z_c=G` (finite nilpotent) this reduces to Lemma 33;
+for arbitrary `G` it splits the bound into the centerless quotient
+`G/Z_infty(G)` plus the central layer contributions.
+Proof. Iterate Lemma 2 along the upper central series
+`G/Z_{i-1} -> G/Z_i` with central kernel `Z_i/Z_{i-1}`; the survival
+term `E_cl^{G/Z_c}(B_c)` remains at the top. QED.
+Family-sieve consequence: any quotient `Q=G_m/N` for which the centerless
+quotient `Q/Z_infty(Q)` already has `E_cl^{G/Z_c}(B_8)>=17`, OR whose
+central-layer ball sum alone reaches `17`, is cleared; the formula also
+handles mixed cases where the centerless part contributes some classes
+and the central layers contribute the rest. This widens the Lemma 33
+nilpotent sieve to all finite quotient families with non-trivial upper
+central series (e.g. direct products of a centerless group with a
+p-group, central extensions of arbitrary centerless quotients, and
+hypercentral nilpotent-by-center layers).
+**Audit:** direct iteration of Lemma 2; valid for all finite `G`, no
+nilpotence needed. The residual term `E_cl^{G/Z_c}(B_c)` is bounded
+below by any further quotient witness (Lemma 1), so the formula combines
+with Theorem A/quotient sieves.
+
+### Corollary 34.1 (Frattini / abelian quotient screen for p-group quotient families)
+Let `Q` be a finite p-group quotient of a level quotient, `Phi=Phi(Q)`
+its Frattini subgroup, and `pi:Q->Q/Phi`. Then `Q/Phi` is elementary
+abelian, and by Lemma 30
+`E_cl^Q(B) >= |pi(B)|`.
+Thus any p-group quotient family whose `B_8`-image in `Q/Phi(Q)` has
+size `>=17` is cleared directly. Combined with Lemma 33/34:
+- if `|pi_{Q/Phi(Q)}(B_8)| >= 17`, cleared by the Frattini quotient;
+- if the upper-central ball sum `>= 17`, cleared by Lemma 33/34;
+- if the class-2 derived intersection
+  `|pi_{Q/Q'}(B_8)| + |B_8 cap Q'| - 1 >= 17`, cleared by Corollary 33.1.
+These are three independent proved algebraic screens for p-group
+(Gupta--Sidki-type) quotient families.
+
+## Lemma 35 (normal-kernel additive lift, 2026-12-17)
+**Status: PROVED.** Let `G` be finite, `N normal in G`, `Q=G/N`, `pi:G->Q`,
+and `B subset G` with `1 in B`. Let
+`c_N(B) = # {G-conjugacy classes C contained in N with C cap B != empty}`
+(the count of `G`-classes inside the kernel that meet `B`; includes the
+identity class). Then
+\[
+E_{\mathrm{cl}}^G(B)\ \ge\ E_{\mathrm{cl}}^Q(\pi(B)) + c_N(B) - 1.
+\]
+Proof. The map from `G`-conjugacy classes meeting `B` to `Q`-conjugacy
+classes meeting `pi(B)` is surjective (Lemma 1). The fibre over the
+identity `Q`-class `{1_Q}` consists exactly of the `G`-classes contained
+in `N` that meet `B`, of cardinality `c_N(B)`; every nonidentity
+`Q`-class met by `pi(B)` has at least one preimage. Hence
+`E_cl^G(B) >= c_N(B) + (E_cl^Q(pi(B))-1)`. QED.
+This strictly generalizes Lemma 2 (for central `N`, `c_N(B)=|B cap N|`)
+and Lemma 19 / the kernel tariff (the case `c_N(B)>=2` adds at least one
+class over the quotient).
+
+### Corollary 35.1 (derived-subgroup screen for arbitrary finite quotients)
+For any finite group `H`, ball `B` and derived subgroup `H'=H^der`
+(normal, not necessarily central),
+\[
+E_{\mathrm{cl}}^H(B)\ \ge\
+|\pi_{H/H'}(B)| + c_{H'}(B) - 1,
+\]
+where `c_{H'}(B)` is the number of `H`-conjugacy classes contained in `H'`
+meeting `B`, and `pi_{H/H'}` is the abelianization map. Proof: apply
+Lemma 35 with `N=H'`; `H/H'` is abelian, so Lemma 3 gives
+`E_cl^{H/H'}(pi(B))=|pi(B)|`. QED.
+This generalizes Corollary 33.1 (where `H'<=Z(H)` made all derived
+classes singleton); for arbitrary non-class-2 quotients it still gives
+an additive screen from the abelianization ball image plus the number of
+derived-subgroup ball classes. In particular, a quotient family whose
+derived subgroup meets `B_8` in enough `H`-classes (or whose
+abelianization image is large) is cleared at `>=17`.
+
+### Corollary 35.2 (normal-series additive bound)
+Let `1=N_0 normal in N_1 normal in ... normal in N_r=G` be any normal
+series of a finite group `G`, `B_i` the image of `B` in `G/N_i`, and for
+`i=1,...,r` let
+`c_i = # {(G/N_{i-1})-conjugacy classes contained in N_i/N_{i-1} meeting B_{i-1} cap (N_i/N_{i-1})}`.
+Then
+\[
+E_{\mathrm{cl}}^G(B)\ \ge\ 1+\sum_{i=1}^{r}(c_i-1).
+\]
+Proof. Apply Lemma 35 to the group `G/N_{i-1}` with normal kernel
+`N_i/N_{i-1}` and quotient `G/N_i`, then telescope over `i=1,...,r`
+using `G/N_r` trivial. QED.
+Special cases:
+- upper central series gives Lemma 34/33 (`c_i = |B_{i-1} cap Z_i/Z_{i-1}|`);
+- derived series gives a derived-layer additive screen for solvable
+  quotients of arbitrary derived length;
+- any normal series adapted to a quotient family (Frattini, Fitting,
+  nilpotent-by-solvable, etc.) gives an explicit additive lower bound
+  computed layer by layer on the ball images.
+**Audit:** Lemma 35 is a direct fibre count; Corollary 35.1 and 35.2
+follow by specialising/iterating; no hidden hypotheses beyond `N normal`
+and `1 in B`. Labelled PROVED.
+
+## Lemma 36 (fixed-point-free affine quotient formula, 2026-12-17)
+**Status: PROVED** (formalizes the anti-abelian affine blueprint using
+Lemma 11). Let `Q = M ⋊ H` with `M` finite abelian normal, `H` finite
+acting on `M` by `phi:H->Aut(M)`, and suppose the action is
+**fixed-point-free**: for every `h != 1`, `phi(h)-1` is invertible on
+`M` (equivalently `T_h=im(phi(h^{-1})-1)=M`). Let `B subset Q` be a
+symmetric ball with `1 in B`, and write `p:Q->H` for the projection.
+Let:
+- `n_nonid(B)` = number of nonidentity `H`-conjugacy classes met by
+  `p(B)` (note: `p(B)` need not be symmetric? it is a word ball in the
+  images of the generating set under `p`, hence symmetric if the
+  generators are symmetric);
+- `o_0(B)` = number of `H`-orbits on `M` met by `B cap M` (the
+  identity-coset part; includes `0`).
+Then
+\[
+E_{\mathrm{cl}}^Q(B)\ =\ n_{\mathrm{nonid}}(B) + o_0(B).
+\]
+Proof. Over the identity `H`-class, `Q`-classes inside `M` are exactly
+`H`-orbits on `M`; their count met by `B` is `o_0(B)`. For each
+`h!=1`, `T_h=M`, so Lemma 11 says there is exactly one `Q`-class over
+the `H`-class of `h`; hence each nonidentity `H`-class met by `p(B)`
+contributes exactly one `Q`-class. These cover all classes over
+`p(B)`. QED.
+
+### Corollary 36.1 (fixed-free affine quotient family screen)
+Any quotient family of the form `M ⋊ H` with fixed-point-free action
+is cleared once
+`n_nonid(B_8) + o_0(B_8) >= 17`.
+In particular:
+- if `p(B_8)` meets at least 17 nonidentity `H`-conjugacy classes, the
+  quotient is immediately cleared regardless of the identity-coset
+  orbits;
+- in the cyclic case `H=C_q` acting fixed-point-freely, `n_nonid(B_8)`
+  is the number of nonidentity elements of `C_q` reached by the ball's
+  `H`-component. For `q>=17` a generator `h` of `C_q` gives
+  `h^{±1},...,h^{±8}` = 16 distinct nonidentity classes at radius 8,
+  and `o_0(B_8)>=1` (the identity coset `1 in B_8` supplies the zero
+  `M`-orbit), so `16+1=17`: any cyclic fixed-free quotient with
+  `q>=17` reached by the standard generator ball is cleared;
+- for the abstract `C11` seed (`F_2^10 ⋊ C11`), the formula gives
+  `10 + 6 = 16`, explaining exactly why it sits at the boundary and
+  why any additional quotient class or identity-orbit hit (e.g. a
+  perturbation or a larger quotient ball) pushes it to `>=17`.
+This lemma matches the "fixed-point-free `Q` gives one class per
+nonidentity quotient coset" intuition from the counterexample notes and
+converts it into an exact family-sieve identity.
+**Audit:** proof is Lemma 11 plus the definition of the identity
+coset; no empirical input. The fixed-point-free hypothesis `T_h=M` for
+all `h!=1` is essential (for unipotent/non-fixed-free actions fixed
+spaces split each quotient coset and the formula fails; those cases are
+covered by Lemmas 33-35 instead). Labelled PROVED UNDER HYPOTHESES
+(fixed-point-free affine action).
+
+## Lemma 37 (non-split fixed-point-free extension formula, 2026-12-17)
+**Status: PROVED UNDER HYPOTHESES.** Let
+`1 -> M -> E --pi--> H -> 1`
+be ANY finite extension (split or non-split, with a 2-cocycle allowed)
+with `M` abelian. Conjugation induces a homomorphism
+`phi:H->Aut(M)` independent of the choice of lift of `h` because `M` is
+abelian. Suppose the induced action is **fixed-point-free**: for every
+`h != 1` in `H`, `phi(h)-1` is invertible on `M`. Let `B subset E` be a
+symmetric ball with `1 in B`. Let `n_nonid(B)` be the number of
+nonidentity `H`-conjugacy classes met by `pi(B)`, and `o_0(B)` the
+number of `H`-orbits on `M` met by `B cap M`. Then
+\[
+E_{\mathrm{cl}}^E(B)\ =\ n_{\mathrm{nonid}}(B)+o_0(B).
+\]
+Proof. Fix `h in H` and `x in E` with `pi(x)=h`.
+(a) `M`-conjugation transitivity on the coset `pi^{-1}(h)`. Write
+`x m x^{-1}=phi(h)(m)`. For `n in M`,
+`n x n^{-1} = (n * x n^{-1} x^{-1}) x = (n - phi(h)(n)) x`
+(additively). Since `I-phi(h)` is invertible for `h != 1`, the
+`M`-conjugates of `x` cover the whole `M`-coset `pi^{-1}(h)`.
+(For `h=1`, this is not true; the identity coset is handled separately.)
+(b) Conjugation by any `g in E` maps `pi^{-1}(h)` to
+`pi^{-1}(g h g^{-1})`, so by (a) the whole `H`-conjugacy class `D` of
+`h != 1` has exactly one `E`-conjugacy class over it; hence each
+nonidentity `H`-conjugacy class met by `pi(B)` contributes exactly one
+`E`-class.
+(c) Over the identity coset `pi^{-1}(1)=M`: conjugation by `M` is
+trivial (M abelian), and conjugation by any lift of `h` acts on `M` as
+`phi(h)`; hence `E`-classes inside `M` are exactly the `H`-orbits on
+`M`, of which `B cap M` meets `o_0(B)`.
+These exhaust all `E`-classes meeting `B`, giving the stated exact
+equality. QED.
+
+### Corollary 37.1 (all affine quotient families, split or non-split)
+The screen `E_cl^Q(B_8) >= 17` is immediately certified whenever
+`n_nonid(B_8)+o_0(B_8) >= 17` for any quotient `Q=M. H` (split or
+non-split, arbitrary cocycle) with abelian kernel `M` and
+fixed-point-free induced `H`-action. This includes:
+- all split fixed-point-free affine quotients of Lemma 36;
+- **non-split/cocycle-twisted affine quotients** (the "cocycle
+  twisting" family from the engineering notes and the Expert B q=11
+  natural-module extension);
+- central extensions with `phi(h)-1` invertible? Note if `phi` is
+  trivial this never holds unless `M=1`, so central abelian layers are
+  instead handled by Lemmas 2/33-35.
+**Audit:** proof uses only the extension group law and invertibility of
+`I-phi(h)` for `h!=1`; no splitting or cocycle-triviality assumption
+appears. The case `h=1` is separated because `I-phi(1)=0` is not
+invertible. The formula is an exact equality (not just a lower bound)
+under fixed-point-freeness. Labelled PROVED UNDER HYPOTHESES.
+
+## Lemma 38 (general abelian-kernel extension ball bound, 2026-12-17)
+**Status: PROVED.** Let
+`1 -> M -> E --pi--> H -> 1`
+be a finite extension with `M` abelian (split or non-split), with
+induced conjugation action `phi:H->Aut(M)`. For `h in H` put
+`tau_h = |im(phi(h^{-1})-1)| = |T_h|`; `tau_h` depends only on the
+`H`-conjugacy class of `h`. Let `B subset E` be a symmetric ball with
+`1 in B`, `o_0(B)` be the number of `H`-orbits on `M` met by `B cap M`,
+and for each nonidentity `H`-conjugacy class `D` met by `pi(B)` put
+`b_D = |B cap pi^{-1}(D)|` (the number of ball elements lying over the
+conjugacy class `D`). Then
+\[
+E_{\mathrm{cl}}^E(B)\ \ge\ o_0(B)
+  + \sum_{\substack{D \ne \{1\}\\ D \text{ met by } \pi(B)}}
+      \left\lceil \frac{b_D}{|H|\,\tau_{h_D}} \right\rceil,
+\]
+where `h_D` is any element of `D`.
+Proof. Classes over the identity coset are handled as in Lemma 37:
+inside `M` conjugation by `M` is trivial and lifts of `H` act through
+`phi`, so the number of classes over `1` met by `B` is exactly
+`o_0(B)`. Now fix `h != 1` and a lift `x in E` with `pi(x)=h`.
+As in Lemma 37, conjugation by `n in M` sends `x` to
+`(n - phi(h)(n)) x = n' x` with `n' in T_h` (up to the harmless
+`phi`-twist), so the `M`-conjugation orbit of `x` has size `tau_h`.
+Conjugators `g in E` that send the coset `Mx` to itself have
+`pi(g) in C_H(h)`, and modulo the `M`-conjugation orbit there are at
+most `|C_H(h)|` such orbits; hence an `E`-conjugacy class over `D` can
+meet any single `M`-coset in at most `tau_h |C_H(h)|` elements.
+There are `|D| = |H:C_H(h)|` `M`-cosets over `D`, so any `E`-class over
+`D` has at most
+`|D| * tau_h |C_H(h)| = |H| tau_h`
+elements in `pi^{-1}(D)`. Therefore the `b_D` ball elements over `D`
+must occupy at least `ceil(b_D / (|H| tau_{h_D}))` distinct `E`-classes
+over `D`. Summing over the disjoint quotient classes `D` (plus the
+identity part) gives the bound. QED.
+
+### Corollary 38.1 (general affine/unipotent extension screen)
+Any quotient family `Q=M. H` with abelian normal kernel `M` (arbitrary
+action `phi`, including actions with fixed spaces/unipotent blocks and
+non-split cocycles) is cleared whenever
+\[
+o_0(B_8)\;+\;\sum_{D\ne\{1\}}
+ \left\lceil \frac{b_D}{|H|\,\tau_{h_D}} \right\rceil \ \ge\ 17.
+\]
+In the fixed-point-free case `tau_h=|M|` for all `h!=1`, this is a
+coarser version of the exact Lemma 37 formula; in the non-fixed-free /
+unipotent case it gives a quantitative class lower bound from the ball
+mass lying over nonidentity quotients, complementing the fixed-free
+formula (Lemma 37) and the central/nilpotent series bounds
+(Lemmas 33-35). If many ball elements lie in nonidentity cosets with
+small `tau_h` (small fixed-space image), the ceiling sum grows quickly;
+if a nonidentity coset has large fixed space `tau_h~|M|`, the bound is
+weak, and those families must be attacked via the normal-series or
+centralizer/coset bounds.
+**Audit:** proof uses only the extension coset structure and the
+orbit-size estimate; no heuristics. Note `tau_h` is the size of the
+image of `phi(h^{-1})-1`, not the kernel; for fixed-point-free
+`tau_h=|M|`. The count `b_D` is over the whole union of cosets over `D`,
+which is why the denominator is `|H| tau_h` (not `|C_H(h)| tau_h`).
+Labelled PROVED (a valid but possibly non-sharp lower bound).
+
+## Lemma 39 (joint quotient / direct-product class-pair bound, 2026-12-17)
+**Status: PROVED.** Let `G` be finite, `B subset G` with `1 in B`, and
+let `pi_i:G->Q_i` (`i=1,...,s`) be any finite family of homomorphisms
+to finite groups (take images surjective). For `b in B` define the tuple
+of quotient conjugacy classes
+\[
+\tau(b)=\bigl([\pi_1(b)]_{Q_1},\ldots,[\pi_s(b)]_{Q_s}\bigr).
+\]
+Then `tau` is constant on `G`-conjugacy classes, hence
+\[
+E_{\mathrm{cl}}^G(B)\ \ge\ |\tau(B)|.
+\]
+Proof. If `b'=g b g^{-1}`, then `pi_i(b')=pi_i(g) pi_i(b) pi_i(g)^{-1}`
+is `Q_i`-conjugate to `pi_i(b)` for each `i`; thus distinct tuples
+`tau(b)` force `b` in distinct `G`-conjugacy classes. QED.
+Special cases:
+- `s=1` is Lemma 1 (quotient monotonicity).
+- Taking `G=Q_1 x ... x Q_s` and projections gives: conjugacy classes
+  of a direct product are products of classes, so
+  `E_cl^{Q_1 x ... x Q_s}(B) >= # { ([b_1],...,[b_s]) : b in B }`.
+  In particular if `B` contains a product subset `B_1 x ... x B_s`,
+  then
+  `E_cl^{Q_1 x ... x Q_s}(B) >= prod_i E_cl^{Q_i}(B_i)`.
+- If `G -> G/N_1` and `G -> G/N_2` are quotient maps (in particular for
+  independent normal quotients or subdirect products), the joint class
+  tuple is a conjugacy invariant and can be strictly stronger than
+  either single quotient bound.
+
+### Corollary 39.1 (direct/subdirect product quotient family screen)
+For a quotient family `Q` that is a direct product `Q_1 x Q_2` (or a
+subdirect product inside `Q_1 x Q_2`) of level quotients, and a ball
+`B`:
+- the quotient is cleared if either coordinate quotient has
+  `E_cl^{Q_i}(pi_i B) >= 17` (Lemma 1); or
+- if `B` meets at least `17` distinct pairs
+  `([pi_1(b)],[pi_2(b)])` of conjugacy classes, cleared by Lemma 39;
+- if `B` contains a product of ball subsets `B_1 x B_2`, the product
+  class count `E_cl^{Q_1}(B_1) E_cl^{Q_2}(B_2)` must be `<=16` in any
+  surviving candidate (so e.g. `5*4=20` clears, matching the
+  tower/product classification data).
+More generally, for `Q<=Q_1 x ... x Q_s`, a surviving candidate must
+have at most 16 distinct tuples of coordinate classes on `B`.
+**Audit:** proof is immediate from conjugacy transport under
+homomorphisms and the direct-product class formula; no hidden hypotheses
+beyond finite quotients and `1 in B`. Labelled PROVED.
+
+## Lemma 40 (class-function tuple/character separation bound, 2026-12-17)
+**Status: PROVED.** Let `G` be finite, `B subset G` with `1 in B`, and
+`Q=G/N` a finite quotient with map `pi:G->Q`. Let
+`f_1,...,f_r：Q -> X_i` be any finite collection of **class functions**
+on `Q` (each `f_i` constant on `Q`-conjugacy classes; equivalently
+`f_i o pi` is constant on `G`-conjugacy classes). Then
+\[
+E_{\mathrm{cl}}^G(B)\ \ge\
+\#\bigl\{(f_1(\pi(b)),\ldots,f_r(\pi(b))): b in B\bigr\}.
+\]
+Proof. If `b'=g b g^{-1}` in `G`, then `pi(b')` is `Q`-conjugate to
+`pi(b)`, so `f_i(pi(b'))=f_i(pi(b))` for every class function `f_i`.
+Distinct tuples therefore force distinct `G`-conjugacy classes. QED.
+Important class functions include:
+- every irreducible character `chi` of `Q` over `C` (and any linear
+  combination of characters);
+- the element order `ord_Q(x)` and the centralizer size `|C_Q(x)|`;
+- the cycle type of `x` in any permutation representation `Q->S_d`;
+- any homomorphism to an abelian group (recovering Lemma 21/30 when
+  `r` characters from the abelianization are used).
+The bound is the formal general statement behind all "cycle-type",
+"abelianization", "character", and "order" class invariants used in
+the audits.
+
+### Corollary 40.1 (character/order quotient family screen)
+For any quotient family `Q=G_m/N`, form any tuple of class functions on
+`Q` (e.g. orders, centralizer sizes, irreducible character values, cycle
+types in a faithful or chosen permutation representation, abelianization
+values). If the tuple takes at least `17` distinct values on the ball
+image `pi(B_8)`, the quotient family is cleared. In particular:
+- if the quotient image has at least `17` distinct element orders met
+  by `B_8`, cleared (a very cheap screen requiring only orders);
+- if a single character or a pair of characters separates the ball
+  image into `>=17` values, cleared;
+- combined with Lemma 39, tuples over several quotients or over
+  characters of a subdirect product give the joint class-function
+  screen.
+**Audit:** proof is the elementary conjugacy-transport identity for
+class functions; no representation-theoretic assumptions beyond
+finiteness of `Q` and class-function property. Labelled PROVED.
+
+## Lemma 41 (kernel-orbit class-size bound, 2026-12-17)
+**Status: PROVED.** Let `G` be finite, `N normal in G`, `B subset G`
+with `1 in B`. Let `c_N(B)` be the number of `G`-conjugacy classes
+contained in `N` meeting `B` (as in Lemma 35). Then
+\[
+c_N(B)\ \ge\ \left\lceil \frac{|B\cap N|\cdot |Z(N)|}{|G|}\right\rceil,
+\]
+and therefore (by Lemma 35)
+\[
+E_{\mathrm{cl}}^G(B)\ \ge\ E_{\mathrm{cl}}^{G/N}(\pi B)
+  + \left\lceil \frac{|B\cap N|\cdot |Z(N)|}{|G|}\right\rceil -1.
+\]
+Proof. For `x in N`, the `N`-conjugacy class `x^N` has size
+`|N|/|C_N(x)| <= |N|/|Z(N)|` because `Z(N) <= C_N(x)`. The
+`G`-conjugacy class `x^G` is contained in `N` (since `N normal`) and is
+a union of at most `|G/N|` `N`-conjugacy classes (the quotient `G/N`
+acts by conjugation on the set of `N`-classes, with orbit size at most
+`|G/N|`). Hence
+`|x^G| <= |G/N| * |N|/|Z(N)| = |G|/|Z(N)|`.
+The `|B∩N|` elements of `B∩N` lie in `c_N(B)` `G`-classes, each of size
+at most `|G|/|Z(N)|`, so
+`|B∩N| <= c_N(B) * |G|/|Z(N)|`,
+giving the ceiling bound. Lemma 35 then gives the second inequality.
+QED.
+
+### Corollary 41.1 (nonabelian normal-kernel quota screen)
+A quotient family `Q=G/N` (in particular with nonabelian kernel `N`) is
+cleared when
+\[
+E_{\mathrm{cl}}^{G/N}(\pi B_8)
++\left\lceil \frac{|B_8\cap N|\cdot |Z(N)|}{|G|}\right\rceil -1
+\ \ge\ 17.
+\]
+This is useful when `N` is nonabelian but has large center (e.g. a
+p-group kernel, a class-2 kernel, or a direct product with a large
+central factor): many ball elements in `N` weighted by `|Z(N)|/|G|`
+force many `G`-classes inside the kernel. When `N` is abelian this
+reduces to an orbit-size lower bound on the `G/N`-orbits on `N`;
+when `N` has trivial center the bound is vacuous and the normal-series
+or abelian-kernel lemmas must be used instead.
+**Audit:** proof is elementary orbit-stabilizer plus `Z(N)<=C_N(x)`
+and `[G:N]` bound on the outer orbit of `N`-classes; note `c_N(B)`
+counts `G`-classes, and `|x^G|` is bounded using the full `|G|` in the
+denominator through `|G/N|*|N|=|G|`. No hidden hypotheses beyond
+`N normal`. Labelled PROVED.
+
+## Lemma 42 (sharpened kernel-orbit bound via centralizer, 2026-12-17)
+**Status: PROVED** (strictly sharpens Lemma 41). Let `G` be finite,
+`N normal in G`, `B subset G` with `1 in B`, and let
+`C_G(N)={g in G : g n g^{-1}=n for all n in N}` be the centralizer of
+`N` in `G`. Then
+\[
+c_N(B)\ \ge\ \left\lceil \frac{|B\cap N|\cdot |C_G(N)|}{|G|}\right\rceil,
+\]
+hence
+\[
+E_{\mathrm{cl}}^G(B)\ \ge\ E_{\mathrm{cl}}^{G/N}(\pi B)
+  + \left\lceil \frac{|B\cap N|\cdot |C_G(N)|}{|G|}\right\rceil -1.
+\]
+Proof. For every `x in N`, `C_G(N) <= C_G(x)` because every element of
+`C_G(N)` commutes with all of `N`, in particular with `x`. Therefore
+the `G`-conjugacy class of `x` has size
+`|x^G|=|G|/|C_G(x)| <= |G|/|C_G(N)|`.
+The `|B cap N|` elements of `B cap N` lie in `c_N(B)` `G`-classes,
+each of size at most `|G|/|C_G(N)|`; hence
+`|B cap N| <= c_N(B) * |G|/|C_G(N)|`, giving the ceiling bound. Lemma
+35 then yields the quotient inequality. QED.
+Since `Z(N) <= C_G(N)` (the center of `N` centralizes `N`), this
+bound is always at least as strong as Lemma 41 and can be much
+stronger when `C_G(N)` is large (e.g. `N=G`: `C_G(G)=Z(G)`, recovering
+the global class-size/center bound; `N` abelian: `C_G(N)` contains `N`
+plus the centralizer quotient, sharpening the orbit bound).
+
+### Corollary 42.1 (sharpened normal-series additive bound)
+In the notation of Corollary 35.2, for each layer
+`K_i=N_i/N_{i-1}` normal in `H_i=G/N_{i-1}` we have
+\[
+c_i\ \ge\
+\left\lceil\frac{|\,B_{i-1}\cap K_i\,|\cdot |C_{H_i}(K_i)|}{|H_i|}\right\rceil,
+\]
+where `B_{i-1}\cap K_i` denotes the ball elements lying in the kernel
+layer (image of `B cap N_i` in `G/N_{i-1}`). Consequently
+\[
+E_{\mathrm{cl}}^G(B)\ \ge\ 1+\sum_{i=1}^{r}
+\left(\left\lceil\frac{|B_{i-1}\cap K_i|\cdot |C_{H_i}(K_i)|}{|H_i|}\right\rceil-1\right).
+\]
+This gives a layer-by-layer centralizer-weighted normal-series screen
+for arbitrary finite quotients (central, nilpotent, derived, Frattini,
+Fitting series), strictly stronger than the unweighted Lemma 33/35
+statements whenever `|C_{H_i}(K_i)|>|Z(K_i)|`.
+**Audit:** direct orbit-stabilizer using `C_G(N)<=C_G(x)` for `x in N`;
+valid for all finite `G` and normal `N`, no extra hypotheses. Labelled
+PROVED; Lemma 41 is the special case `Z(N)` in place of `C_G(N)`.
+
+### Corollary 33.2 (lower-central-series bound for nilpotent quotients, 2026-12-17)
+**Status: PROVED.** Let `Q` be nilpotent of class `<= c` with lower
+central series `Q=gamma_1 >= gamma_2 >= ... >= gamma_{c+1}=1`,
+`gamma_{k+1}=[gamma_k,Q]`. Then the reversed series
+`1=gamma_{c+1} normal in gamma_c normal in ... normal in gamma_1=Q`
+is a central series (`gamma_k/gamma_{k+1}` is central in
+`Q/gamma_{k+1}` because `[gamma_k,Q] subset gamma_{k+1}`). Applying
+Lemma 33 to it gives
+\[
+E_{\mathrm{cl}}^Q(B)\ \ge\ 1+\sum_{k=1}^{c}
+\left(\left|\pi_{Q/\gamma_{k+1}}(B)\cap
+      \bigl(\gamma_k/\gamma_{k+1}\bigr)\right|-1\right).
+\]
+For class 2 this is `|pi_{Q/Q'}(B)| + |B cap Q'| -1`, recovering
+Corollary 33.1. For higher nilpotency class it uses the lower-central
+layer masses instead of the upper-central layer masses, giving a second
+independent central-series screen for the same nilpotent (p-group)
+quotient. In particular, for any nilpotent quotient one may take the
+maximum of the upper-central bound (Lemma 33), the lower-central bound
+(above), and the centralizer-weighted normal-series bound (Corollary
+42.1 over any convenient central/derived series), and clear the family
+as soon as any one reaches 17.
+**Audit:** reversed lower central series is a central series by
+`[gamma_k,Q] subset gamma_{k+1}`; direct application of Lemma 33 and
+Lemma 34; no hidden hypotheses. Labelled PROVED.
+
+### Remark (central-series family screen)
+More generally, Lemma 33/34 applies to ANY central series
+`1=N_0 normal in N_1 normal ... normal in N_c=G` with
+`[N_i,G] subset N_{i-1}`; different central series (upper, lower,
+mixed, characteristic subgroups such as `Omega_i`, `Z_i`, `gamma_i`)
+give different layer ball intersections and hence different valid
+lower bounds. This provides a family of proved screens for nilpotent
+and p-group quotients; the best bound is the maximum over the chosen
+central series. No heuristic is involved in comparing valid bounds.
+
+### Corollary 33.3 (lower exponent-`p` / Jennings central series bound for p-group quotients, 2026-12-17)
+**Status: PROVED.** Let `Q` be a finite `p`-group and let
+`P_1=Q`, `P_{i+1}=P_i^p [P_i,Q]` (the lower exponent-`p` central /
+Jennings series), terminating at `P_{s+1}=1`. Each quotient
+`P_i/P_{i+1}` is elementary abelian and is central in `Q/P_{i+1}`
+because `[P_i,Q] subset P_{i+1}` and `P_i^p subset P_{i+1}`. Reversing
+the series gives a central series, so Lemma 33 yields
+\[
+E_{\mathrm{cl}}^Q(B)\ \ge\ 1+\sum_{i=1}^{s}
+\left(
+\left|\pi_{Q/P_{i+1}}(B)\cap \bigl(P_i/P_{i+1}\bigr)\right|-1
+\right).
+\]
+This is a third independent proved p-group quotient screen alongside the
+upper-central (Lemma 33), lower-central (Corollary 33.2), and
+centralizer-weighted normal-series (Corollary 42.1) bounds. It captures
+ball elements in the power layers `P_i^p` that the ordinary lower
+central series may place in different layers; for the Gupta--Sidki
+3-group quotients (where `P_i/P_{i+1}` are elementary abelian
+exponent-3 layers) this is a natural bookkeeping for the `B_8` image.
+**Audit:** direct application of Lemma 33 to the reversed lower
+exponent-`p` central series; the centrality and elementary-abelian
+factor properties are standard and verified from the definition.
+Labelled PROVED.
+
+## Lemma 43 (residual-loss / class-fiber identity, 2026-12-17)
+**Status: PROVED** (imports the exact fiber calculus from the atlas cloud
+notes). Let `G` be finite, `K normal in G`, `Q=G/K`, `pi:G->Q`, and fix
+`g in G`. Let
+`S_{G,K}(g)={x in G : x (gK) x^{-1} = gK}` be the stabilizer of the
+coset `gK` under conjugation. Then:
+1. `|[g]_G cap gK| = [S_{G,K}(g) : C_G(g)]`.
+2. For every `q in [pi(g)]_Q`, if `aK=pi^{-1}(q)` is the corresponding
+   `K`-coset, then `|[g]_G cap aK| = r_{G,K}(g)` is the same integer
+   `r_{G,K}(g):=[S_{G,K}(g):C_G(g)]`.
+3. Consequently
+   \[
+   |[g]_G| = r_{G,K}(g)\cdot |[\pi(g)]_Q|,
+   \qquad 1 \le r_{G,K}(g)\le |K|.
+   \]
+Proof. (1) The set `[g]_G cap gK` is exactly the `S_{G,K}(g)`-orbit of
+`g` under conjugation: `x in S` gives `x g x^{-1} in gK` and
+conversely if `y=z g z^{-1} in gK` then `z(gK)z^{-1}=gK` so `z in S`.
+The stabilizer of `g` inside `S` is `S cap C_G(g)=C_G(g)` (every
+`c in C_G(g)` stabilizes `gK`), so the orbit has size
+`[S:C_G(g)]`.
+(2) For any `q in [pi(g)]_Q`, choose `z in G` with `pi(z g z^{-1})=q`.
+Conjugation by `z` is a bijection from `[g]_G` to `[g]_G` (same class)
+and from `gK` to `z g z^{-1} K = pi^{-1}(q)`, so
+`|[g]_G cap pi^{-1}(q)| = |[g]_G cap gK| = r`.
+(3) Summing (2) over the `|[pi(g)]_Q|` elements `q` of the quotient
+class `[pi(g)]_Q` partitions `[g]_G` into fibers of equal size
+`r`; hence `|[g]_G|=r |[pi(g)]_Q|`. Finally `S_{G,K}(g)` is a subgroup
+of `G` containing `C_G(g)`, and `[g]_G cap gK` is a subset of `gK` of
+cardinality `r`; since conjugation orbit inside a coset of size `|K|`,
+`r<=|K|`. QED.
+Consequences:
+- When `r_{G,K}(g)=1`, the `G`-class of `g` meets every `K`-coset over
+  `[pi(g)]_Q` in exactly one point (the "conjugacy lifting" condition
+  in `results/atlas/conjugacy_growth_route.md`); then
+  `|[g]_G|=|[pi(g)]_Q|` and classes do not merge across the kernel.
+- The identity is the exact level-to-level fiber bookkeeping behind the
+  cloud residual-loss bridge and the class-count transfer; it gives an
+  upper bound `|[g]_G| <= |K| |[pi(g)]_Q|` and an exact tool for
+  comparing ball class counts with quotient class counts.
+**Audit:** proof uses only orbit-stabilizer and conjugation partitions;
+valid for all finite `G` and normal `K`. Labelled PROVED.
+
+### Corollary 38.2 (per-coset refinement via the class-fiber identity, 2026-12-17)
+**Status: PROVED.** In the notation of Lemma 38 (extension
+`1->M->E->H->1` with `M` abelian, cosets `C_h=pi^{-1}(h)` for `h in H`),
+let `b_h=|B cap C_h|` and for `h!=1` let
+`r_h = max_{g in C_h} r_{E,M}(g)`, where `r_{E,M}(g)` is the exact
+fiber size from Lemma 43 (`|[g]_E cap C_h|`). Then `r_h <= |M|`, and
+\[
+E_{\mathrm{cl}}^E(B)\ \ge\ o_0(B)
+  + \sum_{\substack{D\ne\{1\}\\ D \text{ met}}}
+      \max_{h\in D}\left\lceil \frac{b_h}{r_h}\right\rceil,
+\]
+where the outer sum runs over nonidentity `H`-conjugacy classes `D` and
+the inner max over `h in D` with `b_h>0` (or omit zero terms).
+Proof. By Lemma 43, an `E`-conjugacy class over `D` meets each coset
+`C_h` (`h in D`) in exactly `r_{E,M}(g)` elements for any `g` in that
+class, hence at most `r_h` elements of `C_h`. The `b_h` ball elements in
+`C_h` therefore lie in at least `ceil(b_h/r_h)` distinct `E`-classes
+over `D`. Taking the max over `h in D` gives a valid lower bound for
+classes over `D` meeting `B`; the identity term `o_0(B)` is handled as
+in Lemma 38. QED. (Also valid without the max: sum over all `h != 1`
+of `ceil(b_h/r_h)` is an upper? Careful: classes can meet several
+cosets `C_h` in `D`, so summing over `h` can double count; only the max
+over one coset is safe.)
+**Audit:** the max-over-cosets prevents double counting across
+different `h` in the same `H`-class `D`; using the exact fiber size
+`r_{E,M}(g)` from Lemma 43 and `r_h<=|M|`. Labelled PROVED (a valid
+refinement of Lemma 38 for ball mass concentrated on one coset of a
+quotient class).
+
+## Corollary 43.1 (general quotient coset-fiber screen, 2026-12-17)
+**Status: PROVED** (generalizes Corollary 38.2 to arbitrary normal
+kernels using Lemma 43). Let `G` be finite, `K normal in G`, `Q=G/K`,
+`pi:G->Q`, and `B subset G` with `1 in B`. For each `Q`-conjugacy class
+`D`, put
+\[
+r_D=\max\{r_{G,K}(g): \pi(g)\in D\}
+\quad\text{where }r_{G,K}(g)=[S_{G,K}(g):C_G(g)]\le |K|,
+\]
+and for `q in D` let `b_{D,q}=|B\cap\pi^{-1}(q)|` (the number of ball
+elements in the unique `K`-coset over `q`). Then
+\[
+E_{\mathrm{cl}}^G(B)\ \ge\
+\sum_{D \text{ met by } \pi(B)}\ \max_{q\in D,\ b_{D,q}>0}
+  \left\lceil \frac{b_{D,q}}{r_D}\right\rceil,
+\]
+where the sum runs over `Q`-conjugacy classes `D` with at least one
+`b_{D,q}>0` (the identity class term is included; its coset is `K`).
+Proof. Fix a `Q`-conjugacy class `D` met by `pi(B)` and `q in D`.
+Every `G`-conjugacy class `C` whose image is `D` meets the coset
+`pi^{-1}(q)` in exactly `r_{G,K}(g_C)` elements for any `g_C in C` by
+Lemma 43 (this is independent of `q in D`). Hence each such class meets
+`pi^{-1}(q)` in at most `r_D` elements. The `b_{D,q}` ball elements in
+`pi^{-1}(q)` therefore lie in at least `ceil(b_{D,q}/r_D)` distinct
+`G`-classes over `D`; taking the maximum over `q in D` gives a lower
+bound for classes over `D` meeting `B`. Classes over distinct
+`Q`-conjugacy classes `D` are disjoint, so summing over `D` gives the
+stated bound. QED.
+Special cases:
+- `K` abelian and extension `1->M->E->H->1`: recovers Corollary 38.2
+  with `r_h` replaced by the class-dependent `r_D` (the same proof
+  applies with `r_D<=|M|`).
+- `K=G`, `Q` trivial: single class `D={1}`, `r_D=max class size in G`,
+  giving `E_cl^G(B)>=ceil(|B|/maxclass)`, i.e. Lemma 5(a).
+- `K` central: `pi^{-1}(q)` is a coset; the screen captures central
+  ball mass via exact class-fiber sizes.
+- For any finite quotient family `Q=G/K`, the computation is finite:
+  group the ball by quotient elements, compute `r_D`, and sum the
+  ceilings; reaching `17` clears the family. This applies to arbitrary
+  normal kernels (abelian, nilpotent, nonabelian) and non-fixed-free
+  actions, unlike the exact fixed-free formula Lemma 37.
+**Audit:** proof uses Lemma 43's exact fiber identity (which holds for
+any normal kernel) and `max` over `q in D` to avoid double counting
+across cosets of the same quotient class; distinct `D` are disjoint.
+Labelled PROVED.
+
+### Corollary 43.2 (central-kernel fiber formula, 2026-12-17)
+**Status: PROVED.** Suppose `K <= Z(G)` is central. Then for every
+`g in G`:
+\[
+S_{G,K}(g)=\{x in G : [x,g]\in K\},\qquad
+r_{G,K}(g)=|\{[x,g]:x\in G\}\cap K|.
+\]
+Consequently the exact fiber size in Lemma 43 is the size of the image
+of the commutator map `x |-> [x,g]` intersected with `K`:
+\[
+|[g]_G|\ =\ |\{[x,g]:x\in G\}\cap K|\cdot |[\pi(g)]_Q|,
+\qquad Q=G/K,
+\]
+and `r_{G,K}(g) <= |K cap G'|`.
+Proof. Since `K` is central, `x(gK)x^{-1}=(xgx^{-1})K=gK` iff
+`x g x^{-1} g^{-1}=[x,g]\in K`, giving the description of `S`. On `S`,
+the map `x |-> [x,g]` is a homomorphism to the abelian group `K`:
+`[xy,g]=x[y,g]x^{-1}[x,g]=[y,g][x,g]` because `[y,g] in K` is central.
+Its kernel is `{x:[x,g]=1}=C_G(g)`. Hence
+`r_{G,K}(g)=|S/C_G(g)|=|\{[x,g]:x in S\}|=|\{[x,g]:x in G\}\cap K|`,
+and `x g x^{-1}g^{-1}\in G'` shows the image lies in `K cap G'`. Lemma 43
+then gives the class-size formula. QED.
+Consequences:
+- This makes the fiber factor `r_D` in Corollary 43.1 computable from
+  the commutator map when the kernel is central, and strengthens the
+  central additive lift Lemma 2: each element of `B cap K` contributes
+  a separate class, while commutator fibers over nonidentity quotient
+  classes are controlled by `|K cap G'|`.
+- For a central extension with `K cap G'=1` (e.g. a central direct
+  factor), every `r_{G,K}(g)=1`, so `|[g]_G|=|[\pi(g)]_Q|` — the
+  exact conjugacy-lifting condition of Lemma 43 holds globally.
+**Audit:** the homomorphism property uses centrality of `K`; the image
+is contained in `G'` because commutators lie in `G'`. No hidden
+hypotheses beyond `K<=Z(G)`. Labelled PROVED.
+
+## Lemma 44 (kernel class-fusion bound, 2026-12-17)
+**Status: PROVED.** Let `G` be finite, `N normal in G`, `B subset G`
+with `1 in B`. Let `d_N(B)` be the number of `N`-conjugacy classes
+contained in `N` that meet `B cap N` (conjugacy under `N` itself, not
+under `G`). Then every `G`-conjugacy class contained in `N` is a union
+of `N`-conjugacy classes, and conjugation by `G` permutes the set of
+`N`-conjugacy classes in orbits of size at most `|G/N|` (since `N`
+acts trivially on its own conjugacy classes). Therefore the number
+`c_N(B)` of `G`-classes in `N` meeting `B` satisfies
+\[
+c_N(B)\ \ge\ \left\lceil \frac{d_N(B)}{|G/N|}\right\rceil,
+\]
+and hence by Lemma 35
+\[
+E_{\mathrm{cl}}^G(B)\ \ge\ E_{\mathrm{cl}}^{G/N}(\pi B)
+  + \left\lceil \frac{d_N(B)}{|G/N|}\right\rceil -1.
+\]
+Proof. The set of `N`-conjugacy classes met by `B cap N` has size
+`d_N(B)`. The quotient `G/N` acts by conjugation on this set (inner
+conjugation by `N` is trivial on `N`-classes), so each orbit (which is
+one `G`-class inside `N`) has size at most `|G/N|`. Therefore at least
+`ceil(d_N(B)/|G/N|)` orbits, i.e. `G`-classes, are needed; then apply
+Lemma 35. QED.
+
+### Corollary 44.1 (nonabelian kernel class-count screen)
+A quotient family `Q=G/N` with nonabelian kernel `N` is cleared when
+\[
+E_{\mathrm{cl}}^{G/N}(\pi B_8)
++\left\lceil \frac{d_N(B_8)}{|G/N|}\right\rceil -1\ \ge\ 17,
+\]
+where `d_N(B_8)` is the number of `N`-conjugacy classes met by the ball
+elements lying in the kernel `N`. This is complementary to Lemma 42:
+- Lemma 42 bounds many classes via large centralizer/center (weighted
+  by class size inside `N` under `G`);
+- Lemma 44 bounds them via many internal `N`-classes (divided by the
+  outer fusion factor `|G/N|`).
+For example, if `N` is a direct product of many nonabelian simple
+factors or any kernel with a large number of `N`-classes hit by the
+ball, this screen can reach 17 even when `C_G(N)` is small. In a normal
+series, the same estimate can bound each nonabelian layer term `c_i` by
+`ceil(d_i/|G/N_{i-1}|)` where `d_i` counts internal classes of
+`N_i/N_{i-1}` met by the ball image. If `N` is abelian, `d_N(B)=|B cap N|`
+and this reduces to `ceil(|B cap N|/|G/N|)`, the orbit-size bound.
+**Audit:** proof is orbit-stabilizer for the action of `G/N` on the set
+of `N`-conjugacy classes plus Lemma 35; no hidden hypotheses beyond
+`N normal` and `1 in B`. Labelled PROVED.
+
+## Lemma 45 (sharpened class-fusion factor via `N C_G(N)`, 2026-12-17)
+**Status: PROVED** (sharpens Lemma 44 and interpolates with Lemma 42).
+Let `G` be finite, `N normal in G`, `B subset G` with `1 in B`, and let
+`d_N(B)` be the number of `N`-conjugacy classes contained in `N` that
+meet `B cap N` (as in Lemma 44). Put
+\[
+o_N=[G: N C_G(N)],
+\]
+the index of the subgroup generated by `N` and the centralizer
+`C_G(N)` (this is at most `|G/N|`). Then
+\[
+c_N(B)\ \ge\ \left\lceil\frac{d_N(B)}{o_N}\right\rceil,
+\]
+and therefore
+\[
+E_{\mathrm{cl}}^G(B)\ \ge\ E_{\mathrm{cl}}^{G/N}(\pi B)
+  + \left\lceil\frac{d_N(B)}{o_N}\right\rceil -1.
+\]
+Proof. Conjugation by `G` permutes the set of `N`-conjugacy classes
+contained in `N`. Every `n in N` acts trivially on this set because
+inner automorphisms preserve `N`-conjugacy classes; every
+`c in C_G(N)` fixes every element of `N`, hence every `N`-class. Thus
+the action factors through `G/(N C_G(N))`, whose order is `o_N`, so
+each `G`-orbit of `N`-classes has size at most `o_N`. The `d_N(B)`
+classes met by `B` therefore occupy at least `ceil(d_N(B)/o_N)`
+`G`-orbits, i.e. `G`-conjugacy classes inside `N`; Lemma 35 converts
+this into the quotient bound. QED.
+Remarks:
+- Since `o_N=[G:N C_G(N)] <= |G/N|`, this is always at least as strong
+  as Lemma 44 (replace `|G/N|` by the smaller `o_N`).
+- For abelian `N`, `N<=C_G(N)`, so `N C_G(N)=C_G(N)` and
+  `o_N=[G:C_G(N)]`; then `d_N(B)=|B cap N|` and the bound becomes
+  `ceil(|B cap N| |C_G(N)|/|G|)`, exactly the orbit-size form of
+  Lemma 42. Thus Lemma 45 unifies the internal-class and centralizer
+  screens.
+- For `N=G`, `N C_G(N)=G`, `o_N=1`, and `d_G(B)=c_G(B)=E_cl^G(B)`,
+  so the bound is the tautological identity (as expected).
+**Audit:** proof is orbit-stabilizer for the `G`-action on `N`-classes;
+the kernel contains the subgroup generated by `N` and `C_G(N)`, so
+orbit size is bounded by `o_N`. Valid for all finite `G` and normal `N`.
+Labelled PROVED.
+
+### Corollary 45.1 (unified kernel screen)
+In any situation where both data are available, one has
+\[
+c_N(B)\ \ge\ \max\left\{
+\left\lceil\frac{|B\cap N|\cdot |C_G(N)|}{|G|}\right\rceil,\
+\left\lceil\frac{d_N(B)}{o_N}\right\rceil
+\right\},
+\]
+and the quotient `Q=G/N` is cleared as soon as
+`E_cl^{G/N}(pi B_8) + c_N(B)_lower - 1 >= 17` using either (or the max)
+of the two proved lower bounds. The same replacement of `|H_i|` by
+`[H_i : K_i C_{H_i}(K_i)]` sharpens the nonabelian layer terms in
+Corollary 44.1 and the normal-series bound Corollary 42.1.
+
+## Lemma 46 (normal-series layer class-function bound, 2026-12-17)
+**Status: PROVED.** In the normal-series notation of Corollary 35.2,
+`1=N_0 normal in N_1 normal in ... normal in N_r=G`,
+`H_i=G/N_{i-1}`, `K_i=N_i/N_{i-1}` normal in `H_i`, let
+`L_i = B_{i-1} cap K_i` be the ball elements lying in the kernel layer
+(image in `H_i` of `B cap N_i`). For each `i` choose any family of class
+functions `f_{i,1},...,f_{i,s_i}` on `H_i`, and let `t_i` be the number
+of distinct tuples
+`(f_{i,1}(x),...,f_{i,s_i}(x))` as `x` runs over `L_i`. Then
+\[
+t_i\ \le\ c_i,
+\]
+where `c_i` is the number of `H_i`-conjugacy classes contained in `K_i`
+meeting `L_i`, and consequently
+\[
+E_{\mathrm{cl}}^G(B)\ \ge\ 1+\sum_{i=1}^{r}(t_i-1),
+\]
+and also
+\[
+E_{\mathrm{cl}}^G(B)\ \ge\ 1+\sum_{i=1}^{r}
+\left(\max\{\,
+t_i,\ 
+\lceil |L_i|\,|C_{H_i}(K_i)|/|H_i|\rceil,\
+\lceil d_{K_i}(L_i)/o_{K_i}^{H_i}\rceil
+\,\}-1\right),
+\]
+where `d_{K_i}(L_i)` is the number of internal `K_i`-conjugacy classes
+met by `L_i` and `o_{K_i}^{H_i}=[H_i:K_i C_{H_i}(K_i)]`.
+Proof. If `x,y in L_i subset K_i` lie in the same `H_i`-conjugacy
+class, then every class function on `H_i` takes the same value on
+`x` and `y`; hence distinct tuples can only come from distinct
+`H_i`-conjugacy classes inside `K_i` meeting `L_i`. Thus `t_i<=c_i`.
+Applying Corollary 35.2 (telescoped Lemma 35) gives the first
+inequality; the max version combines `c_i>=t_i` with the proved lower
+bounds `c_i>=ceil(|L_i||C_{H_i}(K_i)|/|H_i|)` (Corollary 42.1) and
+`c_i>=ceil(d_{K_i}(L_i)/o_{K_i}^{H_i})` (Lemma 45). QED.
+This unifies Lemma 40 (class-function tuples) with the normal-series
+layer calculus: on each kernel layer one may use orders, characters,
+centralizer sizes, cycle types, or any other class functions on the
+quotient group `H_i`, and combine with the centralizer/fusion mass
+bounds. It clears a quotient family as soon as the summed layer
+`(term_i - 1)` reaches 16 (so the right side reaches 17).
+**Audit:** `t_i<=c_i` is immediate from class-function transport within
+`K_i`; the max formula combines only proved lower bounds termwise
+(each term bounds the same `c_i`, so taking max per layer is valid and
+does not overcount across layers because the telescoping Lemma 35
+applies to the actual `c_i`). Labelled PROVED.
+
+## Lemma 47 (quotient class-size screen and class-2 p-group corollary, 2026-12-17)
+**Status: PROVED.** Let `Q` be finite, `B subset Q` with `1 in B`, and
+suppose every element of `B` has `Q`-conjugacy class of size at most
+`M` (equivalently `|C_Q(x)| >= |Q|/M` for all `x in B`). Then
+\[
+E_{\mathrm{cl}}^Q(B)\ \ge\ \left\lceil \frac{|B|}{M}\right\rceil.
+\]
+Proof. The `|B|` elements lie in conjugacy classes each of size at most
+`M`; distinct classes are disjoint, so at least `ceil(|B|/M)` of them
+are met. QED. For a quotient `Q=G_m/N` with ball image `B_Q=pi(B_8)`,
+if `M_Q=max_{x in B_Q}|[x]_Q|`, then
+`E_cl^{G_m}(B_8)>=E_cl^Q(B_Q)>=ceil(|B_Q|/M_Q)` by Lemma 1.
+
+### Corollary 47.1 (class-2 p-group class-size screen)
+If `Q` is a nilpotency-class-2 finite `p`-group (so `Q'<=Z(Q)`), then
+for every `x in Q` the map `q |-> [q,x]` has kernel `C_Q(x)` and image
+`[Q,x] subset Q'`, so
+`|[x]_Q|=[Q:C_Q(x)] <= |Q'|`.
+Hence for any ball image `B_Q=pi(B_8)`,
+\[
+E_{\mathrm{cl}}^Q(B_Q)\ \ge\ \left\lceil \frac{|B_Q|}{|Q'|}\right\rceil.
+\]
+In particular, a class-2 `p`-group quotient family is cleared when
+`|pi(B_8)| > 16 |Q'|` (i.e. `ceil(|B_Q|/|Q'|)>=17`), complementing the
+derived/quota screens. For general (higher-class) `p`-groups, the
+bound uses `M_Q=max class size` directly; when `M_Q` is small relative
+to `|B_Q|` it clears the quotient.
+**Audit:** proof is a one-line class partition; Corollary 47.1 uses the
+standard commutator-map kernel/image bound valid exactly in class 2.
+Labelled PROVED.
+
+## Lemma 48 (split cyclic-by-abelian exact class formula, 2026-12-17)
+**Status: PROVED.** Let `E = M semidirect_A C_r` be a split extension
+with `M` finite abelian, `C_r=<h>`, and conjugation action
+`A=phi(h) in Aut(M)`. For `j in Z/rZ` put
+`T_j = im(A^{-j}-1) <= M`, `tau_j=|T_j|` (`T_0=0`, `tau_0=1`).
+Let `B subset E` be a symmetric ball with `1 in B`. Write
+`B_j = B cap M h^j` and let `m_j` be the number of distinct `H`-orbits
+on `M/T_j` met by the image of `B_j` in `M/T_j` (for `j=0`, the
+`H`-orbits on `M` met by `B_0=B cap M`). Then
+\[
+E_{\mathrm{cl}}^E(B)\ =\ o_0(B)
+  + \sum_{\substack{j=1,\ldots,r-1\\ B_j\ne\emptyset}} o_j(B),
+\]
+where `o_0(B)=m_0` and for `j!=0`, `o_j(B)=m_j` (the number of
+`C_r`-orbits on `M/T_j` hit by `B_j`). Moreover each class over `h^j`
+(`j!=0`) meets the coset `Mh^j` in at most `tau_j * r` elements, so
+\[
+o_j(B)\ \ge\ \left\lceil \frac{|B_j|}{\tau_j\,r}\right\rceil,
+\qquad
+o_0(B)\ \ge\ \left\lceil \frac{|B_0|}{r}\right\rceil,
+\]
+and
+\[
+E_{\mathrm{cl}}^E(B)\ \ge\
+\left\lceil\frac{|B_0|}{r}\right\rceil
++\sum_{\substack{j=1,\ldots,r-1\\ B_j\ne\emptyset}}
+\left\lceil\frac{|B_j|}{\tau_j\,r}\right\rceil.
+\]
+Proof. By Lemma 11 (split affine orbit formula), for the quotient
+`H=C_r` (abelian, classes singletons), the `E`-classes over `h^j` are
+in bijection with `C_H(h^j)=H`-orbits on `M/T_{h^j}=M/T_j`; over
+`h^0=1` they are `H`-orbits on `M`. Counting how many of these orbits
+are met by the corresponding ball slice `B_j` gives the exact first
+formula. For a class over `h^j` (`j!=0`), the intersection with the
+coset `Mh^j` has size `tau_j * |H-orbit on M/T_j| <= tau_j r`; hence
+`|B_j|` elements hit at least `ceil(|B_j|/(tau_j r))` distinct orbits.
+For `j=0`, an `H`-orbit on `M` has size at most `r`, giving
+`ceil(|B_0|/r)`. Summing the disjoint `j`-slices gives the lower
+bound. QED.
+This gives an exact and a lower-bound screen for the whole family of
+split cyclic-by-abelian quotients `M semidirect C_r`, including cyclic
+affine and unipotent-block groups; it is the cyclic specialization of
+Lemma 38/Corollary 38.2 with the exact `T_j`-sizes. The screen clears
+the quotient when the sum of ceilings is `>=17`.
+**Audit:** exact formula is Lemma 11 applied to `H=C_r`; the class-intersection
+size uses `|H-orbit|<=r` and the factor `tau_j`. No hidden hypotheses beyond
+the split cyclic structure, `M` abelian, and `1 in B`. Labelled PROVED.
+
+## Lemma 49 (power-map / conjugation-equivariant class-function screen, 2026-12-17)
+**Status: PROVED.** Let `Q` be finite, `B subset Q` with `1 in B`, and let
+`w_1,...,w_s:Q->Q` be maps that are equivariant under conjugation:
+`w_i(gxg^{-1}) = g w_i(x) g^{-1}` for all `g,x in Q` (for example
+`w_i(x)=x^m` for any integer `m`, or any word in `x` in a one-generator
+group; all one-variable group words reduce to powers). Let
+`f_{i,j}` be class functions on `Q`. Then every tuple
+`(f_{i,j}(w_i(x)))_{i,j}` is constant on `Q`-conjugacy classes, and
+\[
+E_{\mathrm{cl}}^Q(B)\ \ge\
+\#\bigl\{(f_{i,j}(w_i(b)))_{i,j}: b in B\bigr\}.
+\]
+Proof. If `y=g b g^{-1}`, then by equivariance
+`w_i(y)=g w_i(b) g^{-1}`, and since `f_{i,j}` are class functions,
+`f_{i,j}(w_i(y))=f_{i,j}(w_i(b))` for all `i,j`. Distinct tuples force
+distinct conjugacy classes. QED.
+Examples of valid tuples on a quotient ball image:
+- the **power-order profile**
+  `(ord(b), ord(b^2), ..., ord(b^r))`;
+- the **power-centralizer profile**
+  `( |C_Q(b)|, |C_Q(b^2)|, ... )`;
+- cycle types of powers `b^m` in any permutation representation;
+- any character values `chi(b^m)` on powers (combining Lemma 40 with
+  power maps).
+This is a formal extension of Lemma 40 (which is the case `w_i=id`);
+it gives finer quotient family screens for groups where elements have
+the same order/character values but their power structure separates
+conjugacy classes (e.g. nilpotent quotients with distinct power layers).
+**Audit:** conjugation equivariance of powers/one-variable words is
+elementary; class-function transport gives the bound. Valid for all
+finite `Q`, no hidden hypotheses. Labelled PROVED.
+
+## Lemma 50 (kernel-plus-quotient class-function lift, 2026-12-17)
+**Status: PROVED.** Let `G` be finite, `N normal in G`, `Q=G/N`,
+`pi:G->Q`, and `B subset G` with `1 in B`. Let `F={f_1,...,f_r}` be any
+family of class functions on `Q`, and let `t_F(B)` be the number of
+distinct tuples
+`(f_1(pi(b)),...,f_r(pi(b)))` as `b` runs over `B`. Let `c_N(B)` be the
+number of `G`-conjugacy classes contained in `N` meeting `B` (as in
+Lemma 35). Then
+\[
+E_{\mathrm{cl}}^G(B)\ \ge\ c_N(B)\ +\ t_F(B)\ -\ 1.
+\]
+Proof. The `Q`-conjugacy classes met by `pi(B)` number at least
+`t_F(B)` (distinct class-function tuples force distinct `Q`-classes).
+Over the identity `Q`-class there are exactly `c_N(B)` `G`-classes
+meeting `B`; each other `Q`-class met by `pi(B)` has at least one
+preimage `G`-class meeting `B` (Lemma 1). Hence
+`E_cl^G(B) >= c_N(B) + (number of nonidentity Q-classes met) >=
+c_N(B) + t_F(B) - 1` (the identity `Q`-class is one of the
+`t_F(B)` distinguished tuples, or at least among the met classes).
+QED.
+Combining with the proved kernel lower bounds gives the unified
+screen
+\[
+E_{\mathrm{cl}}^G(B)\ \ge\ t_F(B)-1\ +\
+\max\left\{
+\left\lceil\frac{|B\cap N||C_G(N)|}{|G|}\right\rceil,\
+\left\lceil\frac{d_N(B)}{o_N}\right\rceil
+\right\}.
+\]
+The choice `F` can be any class functions on `Q`: element orders,
+centralizer sizes, characters, cycle types, power-map tuples
+(Lemma 49), etc. Taking the full character table `F` recovers
+`t_F(B)=E_cl^Q(pi(B))` and Lemma 35. Thus this is a flexible
+quotient-family screen: one need not know the full quotient class
+count, only a separating tuple on the ball image, plus a kernel lower
+bound.
+**Audit:** direct fibre count over quotient classes; uses only
+Lemma 1 (surjectivity onto quotient classes) and the definition of
+`t_F` as a class-function tuple. Labelled PROVED.
+
+## Lemma 51 (internal class-function fusion screen, 2026-12-17)
+**Status: PROVED.** Let `G` be finite, `N normal in G`, `Q=G/N`,
+`B subset G` with `1 in B`, and
+`o_N=[G:N C_G(N)] <= |G/N|` as in Lemma 45. Let `F` be any family of
+class functions on `N` (e.g. orders, characters of `N`, centralizer
+sizes in `N`, power-map tuples inside `N`), and let `t_F^N(B)` be the
+number of distinct tuples
+`(f(e))_{f in F}` as `e` runs over the elements of `B cap N` for which
+`e` is viewed as an element of `N` (equivalently `f(e)` for
+`f in F`). Then
+\[
+d_N(B)\ \ge\ t_F^N(B),
+\qquad
+c_N(B)\ \ge\ \left\lceil \frac{t_F^N(B)}{o_N}\right\rceil,
+\]
+and, combining with Lemma 50 and Lemma 45,
+\[
+E_{\mathrm{cl}}^G(B)\ \ge\
+t_Q(B)-1+\left\lceil\frac{t_F^N(B)}{o_N}\right\rceil,
+\]
+where `t_Q(B)` is the number of distinct tuples of any chosen class
+functions on `Q=G/N` evaluated on `pi(B)`.
+Proof. Every `f in F` is constant on `N`-conjugacy classes of `N`, so
+two elements of `B cap N` in the same `N`-conjugacy class have the same
+`F`-tuple; hence `t_F^N(B) <= d_N(B)` (the number of `N`-classes met
+by `B cap N`). Lemma 45 gives `c_N(B) >= ceil(d_N(B)/o_N) >=
+ceil(t_F^N(B)/o_N)`. Finally Lemma 50 with quotient class functions
+gives `E_cl^G(B) >= c_N(B)+t_Q(B)-1`, yielding the displayed combined
+bound. QED.
+This is useful for nonabelian kernels `N` where the full internal class
+count `d_N(B)` is hard, but a class-function tuple (e.g. element orders
+or character values in `N`) separates many `N`-classes inside the
+kernel ball slice; dividing by the outer fusion index `o_N` gives a
+proved quota. Taking all irreducible characters of `N` makes
+`t_F^N(B)=d_N(B)`. Labelled PROVED.
+**Audit:** direct from Lemma 45 and Lemma 50; `f in F` class functions
+on `N` (not on `G`) are constant on `N`-conjugacy classes, so
+`t_F^N<=d_N`; no extra hypotheses.
+
+## Lemma 52 (class-function-stratified class-size bound, 2026-12-17)
+**Status: PROVED.** Let `Q` be finite, `B subset Q` with `1 in B`, and
+let `F` be a family of class functions on `Q`. Partition `B` by the
+distinct `F`-tuples:
+`B = disjoint_union_{u in U} B_u`, where
+`B_u={b in B : (f(b))_{f in F}=u}`. For each `u` let `M_u` be an
+upper bound on `|[x]_Q cap B_u|` (or simply on the class size `|[x]_Q|`)
+for `x in B_u`. Then
+\[
+E_{\mathrm{cl}}^Q(B)\ \ge\
+\sum_{u\in U}\left\lceil \frac{|B_u|}{M_u}\right\rceil.
+\]
+Proof. Every `Q`-conjugacy class has a well-defined `F`-tuple because
+the `f in F` are class functions; hence a class met by `B` lies wholly
+in one stratum `B_u`. The `|B_u|` elements of `B_u` are covered by the
+classes meeting `B_u`, each of which intersects `B_u` in at most `M_u`
+elements; hence at least `ceil(|B_u|/M_u)` distinct classes meet `B_u`.
+Summing over the disjoint strata `u` (classes from different strata are
+distinct) gives the bound. QED.
+Special cases:
+- `F` empty (single stratum): `E_cl^Q(B) >= ceil(|B|/M)`, Lemma 47.
+- If `F` separates all conjugacy classes on `B`, each `B_u` is a single
+  class intersection and `sum_u ceil(|B_u|/M_u)` recovers
+  `E_cl^Q(B)` when `M_u>=|B_u|`.
+- For quotient `Q=G_m/N`, applying Lemma 52 to `B_Q=pi(B_8)` gives a
+  stratified class-size screen: different character/order/power-profile
+  strata are counted separately, which is sharper than the global
+  class-size bound when one stratum has small classes and another large
+  classes. One may use `M_u=|Q|/|C_Q(x_u)|` for a representative
+  `x_u in B_u`, or the max class size in `Q`.
+**Audit:** proof uses only that class functions are constant on classes
+and the partition identity for distinct tuples. Labelled PROVED.
+
+### Corollary 52.1 (stratified kernel-plus-quotient lift, 2026-12-17)
+**Status: PROVED.** In the setting of Lemma 52 on a quotient
+`Q=G/N` with `pi:G->Q` and ball `B subset G`, suppose `F` is a family
+of class functions on `Q`, and for each `F`-tuple value `u` let
+`B^Q_u = pi(B) cap {F-tuple=u}` and let `M_u` bound the intersection of
+any `Q`-conjugacy class with `B^Q_u` (or bound the class size). Then
+\[
+E_{\mathrm{cl}}^G(B)\ \ge\ c_N(B)-1
+  +\sum_{u\in U}\left\lceil\frac{|B^Q_u|}{M_u}\right\rceil.
+\]
+Equivalently, replacing the quotient term by the stratified Lemma 52
+bound and the kernel term by any of the proved lower bounds on
+`c_N(B)` (Lemma 42, Lemma 45, or Lemma 51 internal class-function
+tuples) gives a single stratified quotient-family screen:
+\[
+E_{\mathrm{cl}}^G(B)\ \ge\
+\max\bigl\{\text{kernel lower bounds for }c_N(B)\bigr\}-1
++\sum_{u\in U}\left\lceil\frac{|B^Q_u|}{M_u}\right\rceil.
+\]
+Proof. Lemma 35 gives
+`E_cl^G(B) >= E_cl^Q(pi(B)) + c_N(B)-1`; Lemma 52 applied to the ball
+image `pi(B)` with class functions `F` gives
+`E_cl^Q(pi(B)) >= sum_u ceil(|B^Q_u|/M_u)`. Combine. QED.
+**Audit:** direct combination of Lemma 35 and Lemma 52; each term is a
+proved lower bound for the corresponding quantity, so taking the max
+over kernel lower bounds is valid. Labelled PROVED.
+
+## Lemma 53 (abelian-by-abelian extension exact affine-orbit formula, 2026-12-17)
+**Status: PROVED** (generalizes Lemma 48 to non-split extensions and
+Lemma 37 in the fixed-free case). Let
+`1 -> M -> E --pi--> H -> 1`
+be any finite extension (split or non-split) with BOTH `M` and `H`
+abelian. Let `phi:H -> Aut(M)` be the induced conjugation action and
+for `h in H` put `T_h=im(phi(h^{-1})-1) <= M`, `tau_h=|T_h|`, and
+`tau_1=1`. Since `M` is abelian, conjugation by `M` on the coset
+`C_h=pi^{-1}(h)` has orbits of size `tau_h` (the translates of a fixed
+point by `T_h`), so it acts trivially on `M/T_h` after identifying
+`C_h` with `M` via a chosen base point (up to the `T_h` quotient).
+Conjugation by a lift `x in E` of `c in H` maps `C_h` to
+`C_{c h c^{-1}}=C_h` (since `H` is abelian), and changing the lift by
+an element of `M` changes the induced map on `M/T_h` by a
+`M`-conjugation, which is trivial on `M/T_h`; hence `H` acts by affine
+maps on `M/T_h`. Then the `E`-conjugacy classes lying over `h` are in
+bijection with the `H`-orbits of this affine action on `M/T_h`.
+Consequently, for any ball `B subset E` with `1 in B`,
+\[
+E_{\mathrm{cl}}^E(B)\ =\ \sum_{h\in H} o_h(B),
+\]
+where for each `h in H`, `o_h(B)` is the number of the above
+`H`-orbits on `M/T_h` whose `M`-conjugacy lifts inside `C_h` meet `B`
+(i.e. the orbits hit by the image of `B cap C_h` in the quotient
+`M/T_h`). In particular, if `n_h=|B cap C_h|` and `n_h>0`,
+\[
+o_h(B)\ \ge\ \left\lceil\frac{n_h}{\tau_h\,|H|}\right\rceil,
+\]
+because each `E`-class over `h` meets the coset `C_h` in
+`tau_h * (size of H-orbit on M/T_h) <= tau_h |H|` elements. Hence
+\[
+E_{\mathrm{cl}}^E(B)\ \ge\ \sum_{h\in H}\left\lceil
+\frac{|B\cap C_h|}{\tau_h\,|H|}\right\rceil,
+\]
+where the sum may omit terms with `B cap C_h=empty`.
+Proof. The first paragraph establishes the orbit bijection: any
+`E`-conjugator preserving the coset `C_h` has image `c in H` (all `c`
+preserve `C_h` as `H` abelian), and modulo `M`-conjugation its action on
+`C_h` is the affine action on `M/T_h` just defined. Distinct `M`-orbits
+meet `H`-orbits according to this action; `M`-orbits have size `tau_h`.
+Counting the orbits hit by `B` gives the exact formula. For the bound,
+an `E`-class over `h` is a union of at most `|H|` `M`-orbits (an
+`H`-orbit in `M/T_h`), each of size `tau_h`, so its intersection with
+`C_h` has at most `tau_h |H|` elements; covering `n_h` ball elements
+gives the ceiling. QED.
+Remarks:
+- If `H` is cyclic and `E` splits, this reduces to Lemma 48 (with
+  `o_h` the `C_r`-orbits; here `H`-orbits coincide with `C_H(h)`-orbits
+  because `H` is abelian); if the action is fixed-point-free
+  (`T_h=M` for `h!=1`), `M/T_h` is a point for `h!=1` so `o_h=1` for
+  each such met `h`, recovering the exact formula of Lemma 37 for
+  abelian `H`.
+- For `h=1`, `T_1=0`, `M/T_1=M`, and `o_1(B)` is the number of
+  `H`-orbits on `M` met by `B cap M` (the identity-coset term).
+**Audit:** proof uses only the extension group law, `M,H abelian`, and
+the well-definedness of the affine `H`-action on `M/T_h`; no splitting
+assumption. The orbit bijection and class-size bound are exact. Labelled
+PROVED.
+
+## Lemma 54 (Sylow-product class-tuple screen for nilpotent quotients, 2026-12-17)
+**Status: PROVED.** Let `Q` be finite nilpotent, so
+`Q = product_{p in S} Q_p` is the direct product of its Sylow
+`p`-subgroups (each `Q_p` characteristic). Let `B subset Q` with
+`1 in B`, write `b=(b_p)_p` and `pi_p:Q->Q_p`. Then the tuple of Sylow
+conjugacy classes
+\[
+\tau(b)=([b_p]_{Q_p})_{p\in S}
+\]
+is constant on `Q`-conjugacy classes, hence
+\[
+E_{\mathrm{cl}}^Q(B)\ \ge\
+\#\{\,([b_p]_{Q_p})_{p\in S}:b\in B\,\}.
+\]
+In particular, if `B` contains a product subset `product_p B_p` with
+`B_p subset Q_p`, then
+\[
+E_{\mathrm{cl}}^Q(B)\ \ge\ \prod_{p\in S}E_{\mathrm{cl}}^{Q_p}(B_p).
+\]
+Proof. In a direct product, `Q`-conjugacy classes are products of
+`Q_p`-conjugacy classes (conjugation is coordinatewise). Hence the
+tuple `tau(b)` is a conjugacy invariant and two elements with distinct
+tuples cannot be conjugate; the product ball bound follows by taking
+`B=product B_p`, for which the number of distinct tuples equals the
+product of the coordinate class counts. QED.
+This strengthens the class-function/ joint quotient screen for
+nilpotent quotient families (including finite `p`-groups as the
+one-factor case) by separating the Sylow factors: if any Sylow factor
+ball has many classes, or the tuple count on the ball reaches 17, the
+quotient family is cleared. It combines with the central-series
+(Lemmas 33-34), class-size (Lemma 47) and Frattini (Corollary 34.1)
+screens.
+**Audit:** proof is the direct-product class formula and conjugacy
+transport; no hidden hypotheses beyond finite nilpotent `Q` (so Sylow
+subgroups commute and form a direct product) and `1 in B`. Labelled
+PROVED.
+
+## Lemma 55 (abelian-root commutator screen, 2026-12-17)
+**Status: PROVED.** Let `G_m` be a level quotient generated by the
+reduced state actions `s_1,...,s_g`, with root output group
+`P=G_1` abelian. Let `B=B_8(G_m)` and let `q_comm` be the number of
+distinct `G_m`-conjugacy classes of nonidentity elements of
+`ker(pi:G_m->P)` that are represented by a commutator word
+`[s_i^{\epsilon},s_j^{\delta}]` of length `4` (or any shorter/thinner
+commutator word in the state generators) and hence lie in
+`B_4 subset B_8`. Then
+\[
+E_{\mathrm{cl}}^{G_m}(B)\ \ge\ E_{\mathrm{cl}}^P(B_8(P)) + q_{\mathrm{comm}}.
+\]
+In particular:
+- If `E_cl^P(B_8(P))=16` and `G_m` is nonabelian, `q_comm>=1` makes
+  `E_cl^{G_m}(B)>=17`: no counterexample with abelian root group and
+  tight root budget exists.
+- If all reduced state actions commute pairwise in `G_m`, then `G_m`
+  is abelian and `E_cl^{G_m}(B)=|B|>=122>16` whenever `beta(8)>0.6`
+  (Lemma 3), so the candidate is already cleared.
+- More generally every distinct `G_m`-conjugacy class of commutator
+  words in `ker(pi) cap B_8` contributes one unit to the budget
+  `16-E_P`: `q_comm <= 16-E_P`.
+Proof. Since `P` is abelian, every commutator `[x,y]` in `G_m` maps
+trivially to `P`, hence lies in `ker(pi)`. Any nonidentity commutator
+`[s_i,s_j]` of state generators is a word of length `4` in the
+symmetric generating set, hence lies in `B_4 subset B_8 cap ker(pi)`.
+Let `c_{ker}(B)` be the number of `G_m`-classes inside `ker(pi)`
+meeting `B`; it includes the identity class plus at least `q_comm`
+nonidentity classes, so `c_{ker}(B)>=1+q_comm`. Lemma 35 with `N=ker(pi)`
+gives
+`E_cl^{G_m}(B) >= E_cl^P(pi B) + c_{ker}(B)-1 >= E_cl^P(B_8(P))+q_comm`.
+If all state actions commute pairwise, the generated group `G_m` is
+abelian, so Lemma 3 gives `E_cl=|B|`; with `beta>0.6` at `R=8`,
+`|B_8|>=122>16`. QED.
+This is the quotient-level commutator screen for abelian-root automata
+(cyclic-root seeds, abelian root actions); it uses the commutator
+classes in the kernel as explicit budget consumers. The same argument
+applies to any family of short kernel words `w` in the state generators
+with `pi(w)=1`: each distinct `G_m`-class of such words in `B_8` is a
+budget unit.
+**Audit:** proof uses only `P` abelian => commutators in kernel,
+Lemma 35 kernel lift, and Lemma 3; no hidden hypotheses. Labelled
+PROVED.
+
+## Lemma 56 (lifted root-normal-subgroup screen, 2026-12-17)
+**Status: PROVED.** Let `pi:G_m->P` be the root quotient, `R normal in P`,
+and `N=pi^{-1}(R) normal in G_m` (so `G_m/N ≅ P/R` by the isomorphism
+theorem). Let `B subset G_m` be a ball with `1 in B`. Then under `pi`
+and the quotient `G_m->G_m/N ≅ P/R`,
+\[
+E_{\mathrm{cl}}^{G_m}(B)\ \ge\
+E_{\mathrm{cl}}^{P/R}\bigl(\pi_{P/R}(\pi(B))\bigr)
+  + c_N(B)-1,
+\]
+where `c_N(B)` is the number of `G_m`-conjugacy classes contained in `N`
+meeting `B`. Replacing `c_N(B)` by any of the proved bounds yields
+explicit screens:
+\[
+c_N(B)\ \ge\
+\max\left\{
+\left\lceil\frac{|B\cap N|\,|C_{G_m}(N)|}{|G_m|}\right\rceil,\
+\left\lceil\frac{d_N(B)}{o_N}\right\rceil,\
+t_F^{N}(B)/o_N
+\right\},
+\]
+with `o_N=[G_m:N C_{G_m}(N)]`, `d_N(B)` internal `N`-class count, and
+`t_F^N(B)` internal class-function tuples (Lemmas 42, 45, 51).
+Proof. Apply Lemma 35 to the normal subgroup `N` of `G_m` and quotient
+`G_m/N ≅ P/R`, noting `pi_{P/R} o pi` is the quotient map
+`G_m -> G_m/N` and its image of `B` is `pi_{P/R}(pi(B))`. The lower
+bounds for `c_N(B)` are Lemmas 42, 45, 51. QED.
+Special cases:
+- `R=1`: `N=ker(pi)`, recovers the kernel lift Lemma 35 and the
+  root-image reduction.
+- `R=P`: quotient trivial, recovers the tautological class count.
+- `R=P'` (when `P` nonabelian): `P/P'` is abelian, so
+  `E_cl^{P/P'}(pi_{P^{ab}}(pi(B)))=|pi_{P^{ab}}(pi(B))|`, giving the
+  **root-derived preimage screen**:
+  \[
+  E_{\mathrm{cl}}^{G_m}(B)\ \ge\
+  |\pi_{P^{ab}}(\pi(B))|+c_{N}(B)-1,\qquad N=\pi^{-1}(P').
+  \]
+  Thus any ball elements whose roots lie in the derived subgroup `P'`
+  produce kernel-preimage classes bounded by the centralizer/fusion
+  estimates, adding to the abelian root-quotient classes.
+- Any characteristic subgroup of `P` (center, derived series, Frattini,
+  nilpotent layers) can be used as `R`, giving a normal-series screen
+  adapted to the root permutation group `P`.
+**Audit:** direct application of Lemma 35 to the normal preimage
+`N=pi^{-1}(R)` and the standard isomorphism `G_m/N ≅ P/R`; the lower
+bounds for `c_N(B)` are already proved lemmas. No hidden hypotheses.
+Labelled PROVED.
+
+### Corollary 47.2 (extraspecial / small-derived class-2 p-group screen, 2026-12-17)
+**Status: PROVED.** Let `Q` be a finite class-2 `p`-group (`Q'<=Z(Q)`)
+with ball image `B_Q=pi(B_8)`, `a=|pi_{Q/Q'}(B_Q)|`, and
+`b=|B_Q cap Q'|`. Then the two independent proved lower bounds
+\[
+E_{\mathrm{cl}}^Q(B_Q)\ \ge\ \left\lceil\frac{|B_Q|}{|Q'|}\right\rceil
+\quad\text{(Corollary 47.1)},\qquad
+E_{\mathrm{cl}}^Q(B_Q)\ \ge\ a+b-1
+\quad\text{(Corollary 33.1)}
+\]
+both hold; clearing as soon as either reaches `17`. In particular:
+- for an **extraspecial** `p`-group `Q` (|Q'|=|Z(Q)|=p, class 2),
+  `|Q'|=p`, so the first screen is
+  `ceil(|B_Q|/p)>=17` (i.e. `|B_Q|>16p`), and the second uses the
+  `p`-element derived intersection `b`;
+- for any class-2 `p`-group with small commutator subgroup `|Q'|=m`,
+  a ball image with more than `16m` elements is cleared by the
+  class-size screen, independently of the derived-intersection screen;
+- both bounds are valid simultaneously, so the maximum is the proved
+  lower bound, and no relation between `a,b` and `|B_Q|` is assumed
+  beyond `1 in B_Q`.
+**Audit:** direct specialization of Corollary 47.1 and Corollary 33.1
+to class-2 `p`-groups; both hypotheses (`Q'<=Z(Q)`) hold in class 2.
+Labelled PROVED.
+
+## Lemma 57 (direct-power / wreath-base internal class screen, 2026-12-17)
+**Status: PROVED.** Let `Q` be a finite group with a normal subgroup
+`N ≅ A^r` (direct product of `r` copies of a finite group `A`), quotient
+`H=Q/N`, and let `o_N=[Q:N C_Q(N)]` as in Lemma 45. For a ball
+`B subset Q` with `1 in B`, the `N`-conjugacy classes of `N=A^r` are
+exactly the `r`-tuples of `A`-conjugacy classes of the coordinates:
+\[
+N\text{-class of }(a_1,\ldots,a_r)
+\ \leftrightarrow\ ([a_1]_A,\ldots,[a_r]_A).
+\]
+Let `d_N(B)` be the number of `N`-conjugacy classes met by `B cap N`
+(equivalently the number of distinct coordinate `A`-class tuples of the
+elements of `B cap N`). Then
+\[
+c_N(B)\ \ge\ \left\lceil\frac{d_N(B)}{o_N}\right\rceil,
+\qquad
+E_{\mathrm{cl}}^Q(B)\ \ge\ E_{\mathrm{cl}}^H(\pi B)
+  + \left\lceil\frac{d_N(B)}{o_N}\right\rceil -1.
+\]
+In particular, if `B cap N` contains a product subset
+`B_1 x ... x B_r` with `B_i subset A`, then
+\[
+d_N(B)\ \ge\ \prod_{i=1}^{r} E_{\mathrm{cl}}^A(B_i),
+\]
+so the quotient is cleared whenever
+\[
+E_{\mathrm{cl}}^H(\pi B)+\left\lceil
+\frac{\prod_i E_{\mathrm{cl}}^A(B_i)}{o_N}\right\rceil-1\ \ge\ 17.
+\]
+Proof. Conjugation in a direct product is coordinatewise, so the
+`N`-conjugacy class of `(a_1,\ldots,a_r)` is the product of the
+`A`-classes `[a_i]_A`; hence `d_N(B)` counts distinct coordinate class
+tuples. Lemma 45 gives the bound on `c_N(B)`, Lemma 35 gives the
+quotient lift, and a product subset gives at least the product number
+of distinct coordinate class tuples by choosing an element in each
+class-tuple. QED.
+This is the proved screen for wreath-base quotient families
+`Q=(A^r) semidirect H` and direct-power normal layers in towers: the
+internal class count `d_N(B)` reduces to coordinate `A`-class tuples
+instead of `A^r`-classes, and only the outer fusion factor `o_N`
+divides it. For `r=1` it recovers the Lemma 44/45 kernel-fusion screen
+for a normal copy of `A`.
+**Audit:** proof uses the direct-product conjugacy formula,
+Lemma 45 and Lemma 35; no hidden hypotheses beyond `N≅A^r` normal and
+`1 in B`. Labelled PROVED.
+
+## Theorem 58 (quotient-family master screen, 2026-12-17)
+**Status: PROVED** (finite synthesis of the proved quotient-level
+lemmas). Let `Q` be any finite quotient of a level quotient `G_m`
+(via `pi:G_m->Q`) and let `B_Q=pi(B_8) subset Q`. Then
+`E_cl^{G_m}(B_8) >= E_cl^Q(B_Q)`, and the quotient family is cleared
+(`E_cl>=17`) as soon as ANY of the following proved lower bounds
+reaches 17:
+1. **Quotient class-function tuples** (Lemmas 40, 49):
+   `#` distinct tuples of orders, centralizer sizes, characters, cycle
+   types, power-map profiles on `B_Q`.
+2. **Abelian quotient / Frattini image** (Lemmas 30, 34.1, 56):
+   `|pi_A(B_Q)|` for any abelian quotient `A=Q/N`, in particular
+   `|pi_{Q/Q'}(B_Q)|` and `|pi_{Q/Phi(Q)}(B_Q)|` for p-groups.
+3. **Normal-series layer sum** (Corollaries 35.2, 42.1, 46, Lemma 57):
+   `1 + sum_i (max{ceil(|L_i||C_{H_i}(K_i)|/|H_i|),
+   ceil(d_{K_i}(L_i)/o_{K_i}), t_{F_i}^{layer}(L_i)} - 1)`
+   over any normal series (upper/lower/exponent-p central, derived,
+   Fitting, root-subgroup preimage).
+4. **Fixed-point-free affine exact formulas** (Lemmas 37, 48, 53):
+   `n_nonid(B_Q) + o_0(B_Q)` for split/non-split abelian-kernel
+   extensions with fixed-point-free action; cyclic/abelian quotient
+   affine orbit counts.
+5. **General abelian-kernel / coset-fiber bounds** (Lemma 38,
+   Corollaries 38.2, 43.1): `o_0(B_Q)+sum_D max_q ceil(b_{D,q}/r_D)`
+   for arbitrary actions and normal kernels.
+6. **Class-size / stratified screens** (Lemmas 47, 52,
+   Corollaries 47.1, 47.2, 52.1):
+   `sum_u ceil(|B_u|/M_u)` per class-function stratum; for class-2
+   p-groups `max(ceil(|B_Q|/|Q'|), |pi_ab(B_Q)|+|B_Q cap Q'|-1)`.
+7. **Joint quotient / product screens** (Lemmas 39, 54):
+   `#` distinct tuples of classes in a direct/Sylow/subdirect product;
+   product of coordinate class counts on product balls.
+8. **Kernel-orbit / fusion screens** (Lemmas 41, 42, 44, 45, 51, 57):
+   `E_cl^{Q/N}(B)+ceil(...)-1` with kernel classes bounded by
+   centralizer weights, internal class counts, internal class-function
+   tuples, or direct-power coordinate tuples.
+9. **Source-level root screens** (Lemmas 55, 56): abelian-root
+   commutator classes in `ker(pi)` and lifted root-normal-subgroup
+   preimages.
+10. **Class-function stratified kernel-plus-quotient lift**
+    (Lemmas 50, 51, Corollary 52.1):
+    `t_Q(B)-1 + ceil(t_F^N(B)/o_N)` and its stratum-wise version.
+All ten are proved bounds for the SAME quantity `E_cl^{G_m}(B_8)` (or
+for its quotient image `E_cl^Q(B_Q)`), so the maximum of all applicable
+bounds is a valid proved lower bound; no mutual compatibility is needed.
+**Corollary 58.1 (quotient counterexample normal form).** Any surviving
+quotient-level counterexample family (`E_cl(B_8)<=16`) must
+simultaneously have all ten screen values `<=16` for every quotient
+`Q` of every level `G_m`: its ball images must have at most 16 distinct
+class-function tuples, abelian/Frattini images, normal-series layer
+sums, fixed-free affine class sums, coset-fiber ceilings, stratified
+class-size sums, direct/Sylow class tuples, kernel-fusion quotas, and
+root-preimage terms. This is the explicit finite list of algebraic
+conditions a quotient must satisfy to remain a candidate.
+**Audit:** every numbered ingredient is a proved lemma/corollary with
+its own audit entry; this theorem only takes their maximum. Labelled
+PROVED (synthesis, no new analytic claim beyond the listed lemmas).
+
+### Corollary 53.1 (exact class-2 affine-translation formula, 2026-12-17)
+**Status: PROVED.** Let `Q` be a finite nilpotency-class-2 group: then
+`M=Q'` is abelian and central (`M<=Z(Q)`), `H=Q/M` is abelian, so
+Lemma 53 applies with trivial linear action `phi=1`. For `h in H`
+choose a lift `x_h in Q`; define
+\[
+B_h=\{[x,x_h]:x\in Q\}\ \le\ M.
+\]
+This is well-defined and a subgroup: changing `x_h` by `M` does not
+change commutators (as `M` is central), and `[x_1x_2,x_h]=
+[x_1,x_h][x_2,x_h]` because commutators lie in the abelian `M`. The
+action of `H` on `M/T_h=M` in Lemma 53 is translation by `B_h`, so the
+`Q`-conjugacy classes over `h` correspond bijectively to the cosets of
+`B_h` in `M`; equivalently, a class over `h` has intersection with the
+coset `C_h=pi^{-1}(h)` of size `|B_h|` (and `B_1={0}` gives singleton
+central classes). Therefore, for any ball `B subset Q` with `1 in B`,
+\[
+E_{\mathrm{cl}}^Q(B)\ =\ \sum_{h\in H} o_h(B),
+\]
+where `o_h(B)` is the number of `B_h`-cosets in `M` whose corresponding
+class slice meets `B cap C_h`. In particular, if `n_h=|B cap C_h|`,
+\[
+E_{\mathrm{cl}}^Q(B)\ \ge\
+|B\cap M|+\sum_{\substack{h\ne1\\ n_h>0}}
+\left\lceil\frac{n_h}{|B_h|}\right\rceil,
+\]
+and the quotient is cleared when this sum is `>=17`. (For `h=1`,
+`|B_1|=1` and the term is `|B cap M|` exactly.)
+Proof. Apply Lemma 53 with `M=Q'` and `H=Q/Q'`; `T_h=im(phi(h^{-1})-1)=0`
+so `tau_h=1`; the affine translation is the commutator map above, whose
+image is `B_h`. Counting cosets gives the exact formula; each coset
+class meets `C_h` in `|B_h|` elements, giving the ceiling lower bound.
+QED.
+This is a sharper exact class-2 formula than the cruder screens
+Corollary 33.1/47.1: it separates the nontrivial commutator cosets
+`B_h` by their actual sizes and counts the central-ball elements in
+`B cap M` individually. It applies to all class-2 `p`-groups and
+class-2 quotients of level groups (Heisenberg/extraspecial type).
+**Audit:** direct specialization of Lemma 53 plus the verification that
+`B_h` is a subgroup of central `M` (bilinearity of commutators in class
+2); no hidden hypotheses. Labelled PROVED.
+
+### Corollary 53.2 (stratified class-2 coset screen, 2026-12-17)
+**Status: PROVED.** In the class-2 setting of Corollary 53.1, for
+`h in H=Q/Q'`, `h!=1`, the coset `C_h=pi^{-1}(h)=M x_h` is identified
+with the abelian group `M/B_h` by sending `m x_h |-> m+B_h`. For any
+family `F_h` of class functions on the abelian group `M/B_h` (e.g.
+element orders, characters of `M/B_h`, power-map profiles), let
+`t_h(B)` be the number of distinct `F_h`-tuples on the images of
+`B cap C_h` in `M/B_h`. Then
+\[
+o_h(B)\ \ge\ \max\left\{
+\left\lceil\frac{|B\cap C_h|}{|B_h|}\right\rceil,\ t_h(B)
+\right\},
+\]
+and hence
+\[
+E_{\mathrm{cl}}^Q(B)\ \ge\ |B\cap M|
+  + \sum_{\substack{h\ne1\\ B\cap C_h\ne\emptyset}}
+    \max\left\{
+      \left\lceil\frac{|B\cap C_h|}{|B_h|}\right\rceil,\ t_h(B)
+    \right\}.
+\]
+Proof. By Corollary 53.1, `o_h(B)` is the number of `B_h`-cosets in
+`M` (i.e. elements of `M/B_h`) met by the coordinate image of
+`B cap C_h`, and each class slice has at most `|B_h|` elements (giving
+the ceiling). Distinct `F_h`-tuples on `M/B_h` require distinct
+elements of `M/B_h` (class functions on an abelian group are point
+functions), hence `t_h(B)<=o_h(B)`. Taking the max per coset and
+summing gives the bound. QED.
+This gives a further stratified exact-class-2 screen; in particular
+choosing `F_h` as the full character table/order profile of the
+abelian group `M/B_h` can separate many of the `B_h`-cosets even when
+the ceiling by `|B_h|` is weak.
+**Audit:** follows from Corollary 53.1 and the fact that on an abelian
+group all elements are singleton classes; `t_h<=o_h` is immediate.
+Labelled PROVED.
+
+## Lemma 59 (level-tower class-fiber factorization, 2026-12-17)
+**Status: PROVED.** Let `G_1,G_2,...,G_m` be the finite level quotients
+of a Mealy automaton with projections
+`pi_i:G_i->G_{i-1}` (`i>=2`), kernels `K_i=ker(pi_i)`. For `g in G_m`
+set `g_i=pi_{m->i}(g) in G_i` (the projection to level `i`), and let
+\[
+r_i(g_i)=[S_{G_i,K_i}(g_i):C_{G_i}(g_i)]
+\]
+be the exact class-fiber index of Lemma 43 for the normal kernel `K_i`
+in `G_i`. Then
+\[
+|[g]_{G_m}|\ =\ |[g_1]_{G_1}|\cdot\prod_{i=2}^{m} r_i(g_i),
+\]
+and each `1 <= r_i(g_i) <= |K_i|`, so
+\[
+|[g]_{G_m}|\ \le\ |[g_1]_{G_1}|\prod_{i=2}^{m}|K_i|
+\ =\ |[g_1]_{G_1}|\cdot\frac{|G_m|}{|G_1|}.
+\]
+Proof. Apply Lemma 43 to the normal kernel `K_i` of `G_i` with quotient
+`G_{i-1}`: the projection maps the class `[g_i]_{G_i}` onto
+`[g_{i-1}]_{G_{i-1}}` and each fibre has size `r_i(g_i)`, so
+`|[g_i]_{G_i}|=r_i(g_i)|[g_{i-1}]_{G_{i-1}}|`. Multiply over
+`i=2,...,m`. The bound `r_i<=|K_i|` is Lemma 43, and
+`|G_m|/|G_1|=prod_{i=2}^m |K_i|`. QED.
+Consequences:
+- **Exact conjugacy-lifting chain:** `r_i(g_i)=1` for all `i=2,...,m`
+  iff the class of `g` in `G_m` meets each coset of `K_m` over its
+  quotient class once and recursively has no fiber inflation; in this
+  case `|[g]_{G_m}|=|[g_1]_{G_1}|`.
+- **Fiber budget:** the total class fusing from root to level `m` is
+  the product of the exact indices `r_i(g_i)`, each bounded by `|K_i|`.
+  This is the exact level-tower factorization behind the cloud
+  residual-loss bridge and the class-lifting condition in
+  `results/atlas/conjugacy_growth_route.md`.
+- For class counts met by a ball `B`, summing `|[g]|` over `g in B` is
+  not a class count (intersections with B may be small), but the
+  formula gives exact fiber sizes for each `g` and feeds the ball-fiber
+  stratified screens (Lemmas 43, 52).
+**Audit:** direct iteration of Lemma 43 along the level projections;
+projections are surjective by definition of level quotients and
+`K_i` are normal. No hidden hypotheses. Labelled PROVED.
+
+## Lemma 60 (stratified Cauchy-Schwarz / collision screen, 2026-12-17)
+**Status: PROVED.** Let `Q` be finite, `B subset Q` with `1 in B`, and
+let `F` be class functions on `Q` partitioning `B` into strata
+`B_u` by `F`-tuple (as in Lemma 52). For each stratum `u`, put
+\[
+\Sigma_u=\sum_{C\in\mathcal C_u}|C\cap B_u|^2,
+\]
+where the sum runs over the `Q`-conjugacy classes `C` meeting `B_u`
+(all of `C` have the same `F`-tuple). Then
+\[
+E_{\mathrm{cl}}^Q(B_u)\ \ge\ \frac{|B_u|^2}{\Sigma_u},
+\qquad
+E_{\mathrm{cl}}^Q(B)\ \ge\
+\sum_{u\in U}\frac{|B_u|^2}{\Sigma_u}
+\ =\ \sum_{u\in U}\frac{1}{P_{2,u}},
+\]
+where `P_{2,u}=\Sigma_u/|B_u|^2` is the collision probability for a
+uniform pair in `B_u` (same `Q`-class). Equivalently `E_cl^Q(B_u) >=
+1/P_{2,u}`.
+Proof. Apply Lemma 5(b) (Cauchy-Schwarz on class intersections)
+separately to the subset `B_u`: `(|B_u|)^2 <= E_cl^Q(B_u) Σ_u`; hence
+`E_cl^Q(B_u) >= |B_u|^2/Σ_u`. Classes meeting different strata have
+different `F`-tuples, hence are distinct `Q`-classes, so the counts add
+over strata. QED.
+- If one only knows `|C cap B_u| <= M_u` for all `C` meeting `B_u`,
+  then `Σ_u <= M_u |B_u|` and the bound reduces to the Lemma 52 ceiling
+  bound `>= |B_u|/M_u` (which is slightly stronger than the
+  non-ceil Cauchy version in that regime).
+- When the collision distribution within a stratum is more uniform
+  than a single max class cap suggests, the Cauchy-Schwarz form is
+  strictly sharper (`Σ_u` smaller than `M_u |B_u|`).
+- On a quotient `Q=G_m/N` this is a quotient-family screen using
+  empirical or structural collision sums; the existing collision
+  audits (Lemma 5(b) and the atlas collision data) can be stratified by
+  class-function tuples for finer bounds.
+**Audit:** direct application of Lemma 5(b) on each stratum; disjoint
+class sets across strata. Labelled PROVED.
+
+### Corollary 60.1 (stratified collision kernel-plus-quotient screen, 2026-12-17)
+**Status: PROVED.** In the quotient setting `Q=G/N`, `pi:G->Q`, ball
+`B subset G`, class functions `F` on `Q` with strata `B^Q_u` of
+`B_Q=pi(B)` and collision sums
+`Sigma_u=sum_{C in Q-classes meeting B^Q_u}|C cap B^Q_u|^2`, we have
+\[
+E_{\mathrm{cl}}^G(B)\ \ge\ c_N(B)-1
+  +\sum_{u\in U}\frac{|B^Q_u|^2}{\Sigma_u}.
+\]
+Combining with the proved kernel lower bounds (Lemmas 42, 45, 51, 57)
+gives the full stratified collision kernel-plus-quotient screen.
+Proof. Lemma 35 gives
+`E_cl^G(B) >= E_cl^Q(pi(B)) + c_N(B)-1`; Lemma 60 applied to
+`pi(B)` gives `E_cl^Q(pi(B)) >= sum_u |B^Q_u|^2/Sigma_u`. Combine. QED.
+**Audit:** direct combination of Lemma 35 and Lemma 60; no hidden
+hypotheses. Labelled PROVED.
+
+## Lemma 61 (internal collision-fusion screen, 2026-12-17)
+**Status: PROVED.** Let `G` be finite, `N normal in G`, `Q=G/N`,
+`B subset G` with `1 in B`, and `o_N=[G:N C_G(N)]` as in Lemma 45.
+Let `F` be a family of class functions on `N` (class functions in the
+group `N`), and partition `B cap N` by the `F`-tuples:
+`B cap N = disjoint_union_{u in U} (B cap N)_u`. For each stratum `u`
+let
+\[
+\Sigma_u^N=\sum_{C\in\mathcal C_u^N}|C\cap (B\cap N)_u|^2,
+\]
+where `C` ranges over `N`-conjugacy classes meeting that stratum. Then
+\[
+d_N(B)\ \ge\ \sum_{u\in U}
+\frac{|(B\cap N)_u|^2}{\Sigma_u^N},
+\]
+\[
+c_N(B)\ \ge\ \left\lceil\frac{1}{o_N}
+\sum_{u\in U}\frac{|(B\cap N)_u|^2}{\Sigma_u^N}\right\rceil,
+\]
+and hence
+\[
+E_{\mathrm{cl}}^G(B)\ \ge\ E_{\mathrm{cl}}^{G/N}(\pi B)-1
+  +\left\lceil\frac{1}{o_N}
+  \sum_{u\in U}\frac{|(B\cap N)_u|^2}{\Sigma_u^N}\right\rceil.
+\]
+More generally one may also replace `E_cl^{G/N}(pi B)` by any quotient
+class-function/collision screen (Lemma 40, 49, 52, 60).
+Proof. Apply Lemma 60 to the finite group `N` and the subset
+`B cap N`: its number of `N`-conjugacy classes met by `B cap N` is
+exactly `d_N(B)`, and Lemma 60 gives
+`d_N(B) >= sum_u |(B cap N)_u|^2/Sigma_u^N`. Lemma 45 then gives
+`c_N(B) >= ceil(d_N(B)/o_N)`. Finally Lemma 35 gives
+`E_cl^G(B) >= E_cl^{G/N}(pi B)+c_N(B)-1`. QED.
+This is the internal-kernel counterpart of Corollary 60.1: instead of
+collisions of the quotient ball image, it uses collisions of the ball
+elements inside the kernel `N` under `N`-conjugation, divided by the
+outer fusion index `o_N`. It is often sharper than Lemma 51 when the
+full collision distribution inside the kernel is available (or when a
+max-class-intersection cap inside `N` is used to get the Lemma 52
+ceiling form).
+**Audit:** direct composition of Lemma 60 (applied to the group `N`),
+Lemma 45 and Lemma 35; stratum classes inside `N` are disjoint. No
+hidden hypotheses beyond `N normal`, `1 in B`. Labelled PROVED.
+
+## Theorem 62 (normal-series collision-layer bound, 2026-12-17)
+**Status: PROVED.** Let
+`1=N_0 normal in N_1 normal in ... normal in N_r=G` be any normal
+series of a finite group `G`, with `H_i=G/N_{i-1}`,
+`K_i=N_i/N_{i-1}` normal in `H_i`, and `L_i=B_{i-1} cap K_i` the ball
+image elements lying in the `i`-th kernel layer. For each `i`, choose
+a family `F_i` of class functions on the group `K_i`, partition `L_i`
+into `F_i`-tuple strata `(L_i)_u`, and let
+\[
+\Sigma_{i,u}=\sum_{C\in\mathcal C_{i,u}}|C\cap (L_i)_u|^2,
+\]
+where `C` runs over `K_i`-conjugacy classes meeting that stratum. Put
+\[
+o_i=[H_i:K_i C_{H_i}(K_i)]\qquad(\text{the outer fusion index of }K_i\text{ in }H_i).
+\]
+Then
+\[
+d_{K_i}(L_i)\ \ge\ \sum_{u\in U_i}
+\frac{|(L_i)_u|^2}{\Sigma_{i,u}},
+\]
+\[
+c_i\ \ge\
+\left\lceil\frac{1}{o_i}\sum_{u\in U_i}
+\frac{|(L_i)_u|^2}{\Sigma_{i,u}}\right\rceil,
+\]
+and consequently
+\[
+E_{\mathrm{cl}}^G(B)\ \ge\
+1+\sum_{i=1}^{r}\left(
+\left\lceil\frac{1}{o_i}\sum_{u\in U_i}
+\frac{|(L_i)_u|^2}{\Sigma_{i,u}}\right\rceil -1\right).
+\]
+Proof. For each `i`, apply Lemma 60 to the finite group `K_i` and the
+subset `L_i`: the number of `K_i`-conjugacy classes met by `L_i`, which
+is `d_{K_i}(L_i)`, satisfies the displayed collision lower bound.
+Apply Lemma 45 to the normal subgroup `K_i` of `H_i` to get
+`c_i >= ceil(d_{K_i}(L_i)/o_i)` (the `H_i`-class count inside `K_i`).
+Then Corollary 35.2 (telescoped Lemma 35 over the normal series) gives
+the final inequality. QED.
+This is the universal collision-weighted normal-series screen; it
+subsumes Lemma 46 (class-function tuples), Lemma 61 (single kernel), and
+the central/upper/lower/exponent-`p`/derived/hypercentral series
+bounds whenever their layer data are replaced by collision sums. It
+also allows different class functions `F_i` on each layer and different
+outer fusion indices `o_i`.
+**Audit:** elementary composition of Lemma 60 (applied layerwise to
+each `K_i`), Lemma 45 and Corollary 35.2; all sums are over disjoint
+`K_i`-classes in disjoint layers. No hidden hypotheses beyond a normal
+series of a finite group and `1 in B`. Labelled PROVED.
+
+## Lemma 63 (short kernel-word class tariff screen, 2026-12-17)
+**Status: PROVED.** Let `G_m` be a level quotient generated by state
+actions `S`, `N normal in G_m`, `Q=G_m/N`, `pi:G_m->Q`, and `B=B_8(G_m)`
+with `1 in B`. Let `W` be any collection of words of length `<=8` in
+the state generators and their inverses such that
+`pi(w)=1` for all `w in W` (so each word evaluates to an element of
+`N cap B`). Let `q_W` be the number of distinct `G_m`-conjugacy classes
+of nonidentity elements of `N` represented by words in `W`. Then
+\[
+E_{\mathrm{cl}}^{G_m}(B)\ \ge\ E_{\mathrm{cl}}^Q(\pi B) + q_W.
+\]
+In particular:
+- taking `Q=P=G_1` (root quotient) gives the root-word tariff
+  `E_cl^{G_m}(B_8) >= E_P + q_W` for any short root relator words `W`
+  (`pi` the root map). When `P` is abelian and `W={[s_i,s_j]}` recovers
+  Lemma 55; when `W` consists of power words `s^m` whose root image has
+  order dividing `m`, it gives the delayed-power tariff.
+- any family of distinct short kernel words in `B_8` occupying distinct
+  conjugacy classes consumes one unit each of the budget `16-E_P`.
+Proof. By Lemma 35 applied to the normal subgroup `N`,
+`E_cl^{G_m}(B) >= E_cl^Q(pi B)+c_N(B)-1`. The kernel classes met by
+`B cap N` include the identity class plus the `q_W` nonidentity classes
+represented by `W`; hence `c_N(B) >= q_W+1`, and the inequality
+follows. QED.
+Examples of `W`:
+- commutators `[s_i^{±},s_j^{±}]` when the quotient `Q` is abelian
+  (length 4);
+- relation words of length `<=8` lifted from a quotient presentation
+  (squares `s_i^2`, power relations `s_i^q`, commutator relations);
+- conjugates/products of such words that happen to lie in `B_8`;
+- for `N=G'` (if `G/G'` abelian), any short word with trivial image in
+  `G^{ab}`.
+**Audit:** direct consequence of Lemma 35 and the definition of
+`q_W`; only requires `pi(w)=1` and word length `<=8`. Labelled PROVED.
+
+### Corollary 53.3 (metabelian quotient exact formula and screen, 2026-12-17)
+**Status: PROVED.** Let `Q` be ANY finite metabelian group (derived
+series `Q'` abelian; equivalently `Q` is an extension of an abelian
+group by an abelian group). Then `M=Q'` is abelian normal and
+`H=Q/M=Q/Q'` is abelian, so Lemma 53 applies. Thus, for any ball
+`B subset Q` with `1 in B`:
+\[
+E_{\mathrm{cl}}^Q(B)\ =\ \sum_{h\in Q/Q'} o_h(B),
+\]
+where, with `phi:Q/Q'->Aut(Q')` the conjugation action,
+`T_h=im(phi(h^{-1})-1)`, `tau_h=|T_h|`, `C_h=pi^{-1}(h)` (the `Q'`-coset
+over `h`), `o_h(B)` is the number of orbits of the induced affine
+`(Q/Q')`-action on `M/T_h=Q'/T_h` hit by the image of `B cap C_h`, and
+\[
+o_h(B)\ \ge\ \left\lceil\frac{|B\cap C_h|}{\tau_h\,|Q/Q'|}\right\rceil.
+\]
+Consequently any finite metabelian quotient family is cleared as soon
+as
+\[
+\sum_{h\in Q/Q'}
+\left\lceil\frac{|B\cap C_h|}{\tau_h\,|Q/Q'|}\right\rceil\ \ge\ 17.
+\]
+This covers the entire metabelian stratum of quotients (not just split
+or fixed-point-free or class-2): every metabelian quotient `Q=G_m/N`
+has an exact ball class formula via its derived-subgroup extension, and
+the only surviving metabelian candidates must satisfy the displayed
+ceiling sum `<=16` (together with the other screens of Theorem 58).
+In particular, if `Q/Q'` is generated by the images of the ball so that
+many quotient classes/cosets are met with large `|B cap C_h|`, the
+quotient is cleared. For fixed-point-free `phi` (`T_h=M` for `h!=1`),
+`o_h=1` for met `h!=1` and the formula reduces to Lemma 37's exact
+count for abelian `H`.
+Proof. `Q'` is abelian by metabelianity and normal; `Q/Q'` is abelian;
+apply Lemma 53 with `M=Q'`, `H=Q/Q'` and use the orbit-size bound
+`tau_h |H|` for each class over `h`. QED.
+**Audit:** Lemma 53 requires only `M,H` abelian and an extension; both
+hold for every finite metabelian `Q`. Labelled PROVED.
+
+## Theorem 64 (recursive derived-series screen for solvable quotients, 2026-12-17)
+**Status: PROVED** (induction using the exact metabelian base and the
+normal-kernel lift). Let `Q` be a finite solvable group of derived
+length `<= d`, with derived series
+`Q=Q^{(0)} >= Q^{(1)} >= ... >= Q^{(d)}=1`, and let `B subset Q` be a
+ball with `1 in B`. Then `E_cl^Q(B)` admits the following proved
+recursive lower bound `L(Q,B)`:
+- **Base `d=1` (abelian):** `L(Q,B)=|B|` (Lemma 3).
+- **Base `d=2` (metabelian):** `L(Q,B)` is the exact affine-orbit
+  formula of Corollary 53.3 (in particular the ceiling screen
+  `sum_{h in Q/Q'} ceil(|B cap C_h|/(tau_h |Q/Q'|))`).
+- **Step `d>=3`:** put `N=Q^{(d-1)}` (abelian normal) and
+  `H=Q/N` (solvable derived length `<=d-1`, quotient map `pi`). Then
+  \[
+  E_{\mathrm{cl}}^Q(B)\ \ge\
+  E_{\mathrm{cl}}^H(\pi B)+c_N(B)-1,
+  \]
+  where `c_N(B)` (`Q`-classes inside the abelian kernel `N` meeting
+  `B`) is bounded below by any of the proved bounds:
+  \[
+  c_N(B)\ \ge\ \max\left\{
+    \left\lceil\frac{|B\cap N|\,|C_Q(N)|}{|Q|}\right\rceil,\
+    \left\lceil\frac{|B\cap N|}{o_N}\right\rceil,\
+    \left\lceil\frac{t_F^N(B)}{o_N}\right\rceil,\
+    \left\lceil\frac{1}{o_N}\sum_u
+      \frac{|(B\cap N)_u|^2}{\Sigma_u^N}\right\rceil
+  \right\},
+  \]
+  with `o_N=[Q:N C_Q(N)]=[Q:C_Q(N)]` (since `N` is abelian),
+  `t_F^N(B)` internal class-function tuples, and `Sigma_u^N` internal
+  collision sums (Lemmas 42, 45, 51, 61). By induction
+  `E_cl^H(pi B) >= L(H, pi B)`, giving
+  `E_cl^Q(B) >= L(H, pi B)+c_N^{lower}(B)-1`.
+Proof. Proceed by induction on `d`. Bases are Lemma 3 and Corollary
+53.3. For `d>=3`, `N=Q^{(d-1)}` is abelian and normal (its derived
+subgroup is `Q^{(d)}=1`), `Q/N` has derived series of length `<=d-1`,
+and Lemma 35 gives the kernel lift; the displayed lower bounds for
+`c_N(B)` are Lemmas 42, 45, 51, 61 (for abelian `N`, `d_N(B)=|B cap N|`).
+The induction hypothesis bounds `E_cl^H(pi B)`. QED.
+Consequences:
+- Every solvable quotient family of bounded derived length `d` has an
+  explicit finite recursive screen; clearing at any step when the
+  accumulated lower bound reaches 17 kills the quotient.
+- The only way a solvable quotient can remain class-poor on `B_8` is
+  if **every** derived layer `Q^{(k)}/Q^{(k+1)}` has small ball mass
+  after outer fusion, and the metabelian top/base contribution is
+  `<=16`; this is a concrete layer-by-layer normal form for solvable
+  counterexample quotient families (including the Gupta--Sidki 3-group
+  quotients at their computed levels, whose derived series layers are
+  abelian? Note: finite `p`-groups are nilpotent hence solvable, so the
+  theorem applies to every finite p-group quotient, with the derived
+  length bounded by the class/order at the computed level).
+**Audit:** induction uses only Lemma 3, Corollary 53.3, Lemma 35 and
+the already-proved lower bounds for `c_N(B)`; no new analytic claim.
+Labelled PROVED.
+
+## Lemma 65 (quotient center-saturation and prime-index lift screens, 2026-12-17)
+**Status: PROVED.** Let `Q` be a finite quotient of a level quotient
+with ball image `B_Q=pi(B_8) subset Q`.
+(a) **Quotient saturation-center bound.** Applying Lemma 4 to `Q` and
+`B_Q`:
+\[
+E_{\mathrm{cl}}^Q(B_Q)\ \ge\
+\left\lceil \frac{|B_Q|\,|Z(Q)|}{|Q|}\right\rceil .
+\]
+Thus a quotient family is cleared if
+`|B_Q| |Z(Q)| / |Q| >= 17` (i.e. the ball image occupies a large
+fraction of `Q` relative to its center).
+(b) **Prime-index normal-subgroup lift.** If `N normal in Q` has prime
+index `p`, then `Q/N` is cyclic of order `p` (abelian), so
+`E_cl^{Q/N}((Q->Q/N)(B_Q))=|pi_{Q/N}(B_Q)|` by Lemma 3, and Lemma 35
+gives
+\[
+E_{\mathrm{cl}}^Q(B_Q)\ \ge\ |\pi_{Q/N}(B_Q)| + c_N(B_Q) - 1,
+\]
+where `c_N(B_Q)` is the number of `Q`-classes inside `N` meeting
+`B_Q cap N`, bounded below by the kernel lemmas (Lemma 42, 45, 51, 61).
+In particular for index 2: `|pi_{Q/N}(B_Q)|` is `1` if `B_Q subset N`
+and `2` otherwise, so if the ball meets the nontrivial coset then
+`E_cl^Q(B_Q) >= c_N(B_Q)+1`.
+By induction along a chain of prime-index (or any small-index) normal
+subgroups one obtains the layer sum of Corollary 35.2.
+Proof. (a) is Lemma 4 applied to `Q`; for (b), `Q/N` cyclic of prime
+order is abelian, so Lemma 3 counts its ball image as distinct
+singletons, and Lemma 35 lifts. QED.
+**Audit:** direct applications of Lemma 4, Lemma 3, and Lemma 35; no
+hidden hypotheses. Labelled PROVED.
+
+### Corollary 28.5 (radical and simple-section normal form, 2026-12-17)
+**Status: PROVED.** Let `Q` be any finite normal quotient of a level
+quotient `G_n` of an `m`-ary self-similar automaton, and let
+`R=rad(Q)` be its solvable radical (largest solvable normal subgroup).
+Then:
+1. Every composition factor of every normal quotient of `Q` is a
+   composition factor of a subgroup of `S_m` (Lemma 28 applied to
+   `G_n`, since composition factors of a quotient are composition
+   factors of `G_n`). In particular every solvable composition factor
+   is `C_p` with `p<=m`, and the set of possible nonabelian simple
+   composition factors is a finite set depending only on `m`.
+2. `Q/R` has trivial solvable radical and all its nonabelian simple
+   composition factors belong to that finite pool; for `m<=4`, `Q` is
+   solvable (`R=Q`).
+Thus any non-solvable quotient family at fixed alphabet `m` can only
+involve simple sections from the fixed finite pool of subgroups of
+`S_m`; multiplicity/extensions are the only unbounded parameters.
+Proof. Jordan-Hölder for quotients gives the composition-factor
+inheritance from `G_n`; Lemma 28 gives the factor-of-subgroup-of-`S_m`
+property; composition factors of a solvable group are cyclic of prime
+order, and primes dividing `|S_m|` are `<=m`. For `m<=4`, `S_m` is
+solvable, hence every section and quotient is solvable. QED.
+
+## Theorem 66 (radical-semismple decomposition screen, 2026-12-17)
+**Status: PROVED** (composition of Theorem 62, Lemma 45, Lemma 35 and
+the quotient screens). Let `Q` be finite, `R=rad(Q)` its solvable
+radical, `pi:Q->Q/R`, and `B subset Q` with `1 in B`.
+1. Since `R` is solvable, choose any normal series of `R` with abelian
+   layers (e.g. its derived series) and apply Theorem 62 to the group
+   `R` with subset `B cap R`: this gives a proved lower bound
+   \[
+   d_R(B)\ \ge\ R_{\mathrm{layers}}(B\cap R)
+   \]
+   for `d_R(B)`, the number of `R`-conjugacy classes met by `B cap R`.
+2. With `o_R=[Q:R C_Q(R)]`, Lemma 45 gives
+   \[
+   c_R(B)\ \ge\ \left\lceil
+     \frac{R_{\mathrm{layers}}(B\cap R)}{o_R}\right\rceil
+   \]
+   for the number of `Q`-classes inside `R` meeting `B`.
+3. Lemma 35 gives
+   \[
+   E_{\mathrm{cl}}^Q(B)\ \ge\ E_{\mathrm{cl}}^{Q/R}(\pi B)
+     + \left\lceil\frac{R_{\mathrm{layers}}(B\cap R)}{o_R}\right\rceil -1.
+   \]
+4. The quotient `Q/R` is solvable-radical-free; `E_cl^{Q/R}(\pi B)` is
+   bounded below by any of the quotient screens of Theorem 58
+   (class-function tuples, direct/Sylow products, fusion/divisibility,
+   etc.). For `m<=4`, `Q/R=1` (`Q` solvable) and the whole bound is
+   Theorem 64; for general `m`, the non-solvable part is confined to
+   the fixed simple-section pool of Corollary 28.5.
+Proof. Apply Theorem 62 to the finite group `R` and subset `B cap R`
+(Theorem 62 only needs a normal series of the group in question and a
+subset containing `1`), then Lemma 45 to `R normal in Q`, then Lemma 35
+to `R normal in Q` with quotient `Q/R`. The quotient screen is
+Theorem 58. QED.
+This is the proved reduction of arbitrary finite quotient families to
+(a) a solvable-radical kernel contribution computed by the solvable
+collision-layer machinery, and (b) a radical-free semisimple (in the
+finite-group sense) quotient from the finite simple-section pool.
+**Audit:** each step invokes an already-proved lemma (Theorem 62,
+Lemma 45, Lemma 35, Theorem 58); the derived normal series of the
+characteristic radical is normal in `Q` (characteristic in `R` and `R`
+normal). Labelled PROVED.
+
+## Theorem 67 (chief-series recursive screen, 2026-12-17)
+**Status: PROVED** (synthesis of Lemma 35, Lemma 45/42/51, Lemma 57
+and the chief-factor structure theorem). Let `Q` be any finite group and
+\[
+Q=Q_0 \triangleright Q_1 \triangleright \cdots \triangleright Q_s=1
+\]
+a chief series (each `Q_i normal in Q`? more generally `Q_i normal in
+Q_{i-1}` and each chief factor `K_i=Q_{i-1}/Q_i` is a minimal normal
+subgroup of `H_i=Q/Q_i`). By the standard finite-group chief-factor
+classification, each `K_i` is either elementary abelian (`C_p^r`) or a
+direct power `S^k` of a nonabelian finite simple group `S`. Put
+`B_i=pi_{Q/Q_i}(B)` and `L_i=B_i cap K_i` (the ball elements lying in
+the `i`-th chief layer), `o_i=[H_i:K_i C_{H_i}(K_i)]`. Then
+\[
+E_{\mathrm{cl}}^Q(B)\ \ge\
+1+\sum_{i=1}^{s}(c_i-1),
+\]
+where each `c_i` (the number of `H_i`-classes inside `K_i` meeting
+`L_i`) is bounded below by all of:
+\[
+c_i\ \ge\ \left\lceil\frac{d_{K_i}(L_i)}{o_i}\right\rceil
+   \quad\text{(Lemma 45)},
+\qquad
+c_i\ \ge\ \left\lceil\frac{|L_i|\,|C_{H_i}(K_i)|}{|H_i|}\right\rceil
+   \quad\text{(Lemma 42)},
+\]
+plus class-function tuples and collision sums inside `K_i`
+(Lemma 51/61, Theorem 62). Moreover:
+- if `K_i` is abelian (elementary abelian p-layer), internal classes
+  are singletons so `d_{K_i}(L_i)=|L_i|`, giving the central/abelian
+  layer screens;
+- if `K_i ≅ S^k` is a simple direct power, internal `K_i`-classes are
+  coordinate `S`-class `k`-tuples, so `d_{K_i}(L_i)` is the number of
+  distinct coordinate `S`-class tuples of `L_i` (Lemma 57), and a
+  product subset gives `d>=prod E_cl^S`.
+Proof. Apply Lemma 35 successively to the extensions
+`Q/Q_{i} -> Q/Q_{i-1}` (equivalently telescope Corollary 35.2 for the
+chief series): `E_cl^{Q/Q_{i-1}}(B_{i-1}) >=
+E_cl^{Q/Q_i}(B_i)+c_i-1`; summing from `i=1` to `s` with
+`Q/Q_s` trivial gives `E_cl^Q(B)>=1+sum_i(c_i-1)`. The stated bounds
+for `c_i` are Lemmas 42, 45, 51, 61 and Theorem 62; the description of
+`K_i` as elementary abelian or `S^k` is the chief-factor theorem.
+QED.
+This is the fully general chief-series normal form for quotient-level
+screens: every finite quotient family is reduced, layer by layer, to
+either an elementary-abelian layer (where `d=|L_i|` is just ball mass)
+or a simple-power layer `S^k` (where internal classes are coordinate
+`S`-tuples), each divided by the outer fusion index `o_i` and augmented
+by centralizer/collision/class-function bounds. For fixed alphabet `m`,
+the simple factors `S` lie in the finite pool of Corollary 28.5.
+**Audit:** telescoping Lemma 35 along a chief series and substituting
+the proved lower bounds; no hidden hypotheses beyond `1 in B`. The
+chief-factor classification is standard. Labelled PROVED.
+
+### Corollary 16.1 (root-prime-support quotient family reduction, 2026-12-17)
+**Status: PROVED.** Let `P=G_1` be the root output group of a
+finite-state Mealy automaton, and let `pi(P)` be the set of primes
+dividing `|P|`. By Lemma 16, every prime divisor of every level
+quotient `G_m` belongs to `pi(P)`. Consequently every normal quotient
+`Q=G_m/N` also has all prime divisors in `pi(P)`. In particular:
+- if `P` is a `p`-group, every level quotient `G_m` and every quotient
+  `Q` is a finite `p`-group, so all `p`-group screens apply directly to
+  `G_m`: Frattini (Corollary 34.1), upper/lower/exponent-`p` central
+  series (Lemmas 33/34, Corollary 33.2/33.3), class-2 exact
+  formulas (Corollaries 53.1/53.2, 47.2), class-size (Corollary 47.1),
+  Sylow factor (Lemma 54), chief-series (Theorem 67), and the
+  solvable recursive screen (Theorem 64);
+- more generally every prime divisor of `|G_m|` and of every composition
+  factor of `G_m`/its quotients lies in `pi(P)`; this fixes the prime
+  universe for solvable layers and restricts the simple factors by
+  Corollary 28.5;
+- for a Gupta--Sidki-type 3-group automaton the root output group is
+  generated by a 3-cycle (a 3-group), so `pi(P)={3}` and every level
+  quotient is a 3-group; hence all the p-group screens are directly
+  available on the level quotients (and on all their quotients).
+Proof. Lemma 16 gives `pi(G_m) subset pi(P)`; quotient orders divide
+`|G_m|`, hence their prime sets are also contained in `pi(P)`. The
+special cases follow. QED.
+**Audit:** immediate from Lemma 16 (proved by induction on the wreath
+recursion) and Lagrange's theorem for quotients. Labelled PROVED.
+
+### Corollary 35.4 (abelian-quotient lift formula and family screen, 2026-12-17)
+**Status: PROVED.** Let `G` be finite, `N normal in G` with `G/N`
+abelian, `B subset G` with `1 in B`. Then
+\[
+E_{\mathrm{cl}}^G(B)\ \ge\ |\pi_{G/N}(B)| + c_N(B) - 1,
+\]
+where `c_N(B)` is the number of `G`-conjugacy classes contained in `N`
+meeting `B`. In particular:
+- `N=G'`: `E_cl^G(B) >= |pi_{G^{ab}}(B)| + c_{G'}(B)-1` (Corollary
+  35.1);
+- `N=Phi(G)` for a p-group: `Q/Phi(Q)` elementary abelian gives the
+  Frattini screen `E_cl^G(B)>=|pi_{G/Phi(G)}(B)|+c_{Phi(G)}(B)-1`
+  (sharper than Corollary 34.1, which dropped the `c_{Phi}` term);
+- any `N` with cyclic quotient `G/N=C_m`:
+  `E_cl^G(B)>=|pi(B)|+c_N(B)-1`;
+- combining `c_N(B)` with the centralizer, fusion, internal
+  class-function or collision bounds (Lemmas 42, 45, 51, 61) gives an
+  explicit family screen: clear as soon as the chosen lower bound on
+  `c_N(B)` plus `|pi_{G/N}(B)| - 1` reaches 17.
+Proof. `G/N` abelian has singleton conjugacy classes, so Lemma 3 gives
+`E_cl^{G/N}(pi(B))=|pi(B)|`; Lemma 35 with the normal subgroup `N`
+gives the lift. Specializations are immediate (for `N=Phi(G)`, add the
+kernel classes inside `Phi(G)`). QED.
+**Audit:** direct combination of Lemmas 3 and 35; no hidden hypotheses.
+Labelled PROVED.
+
+## Lemma 68 (abelian-root ball-image screen, 2026-12-17)
+**Status: PROVED.** Let `G_m` be a level quotient with root output group
+`P=G_1` abelian, and let `pi:G_m->P` be the root map. Then
+`pi(B_8(G_m))=B_8(P)` (Lemma 18) and `E_cl^P(B_8(P))=|B_8(P)|`
+(Lemma 3), so
+\[
+E_{\mathrm{cl}}^{G_m}(B_8)\ \ge\ E_{\mathrm{cl}}^P(B_8(P))\ =\ |B_8(P)|.
+\]
+Consequently:
+- if `|B_8(P)| >= 17`, the level quotient is immediately cleared;
+- a surviving candidate with abelian root must satisfy `|B_8(P)|<=16`;
+  in particular every state-root element has order `<=16` (Lemma 7) and
+  every root-generator combination reaching `B_8(P)` has at most 16
+  distinct values;
+- in that surviving case the commutator tariff of Lemma 55 gives
+  `q_comm <= 16 - |B_8(P)|`, i.e. every distinct short commutator
+  class in `ker(pi)` consumes the remaining budget.
+Proof. The root image identity is Lemma 18; abelian classes are
+singletons (Lemma 3) giving `E_cl^P(B_8(P))=|B_8(P)|`; quotient
+monotonicity (Lemma 1/Lemma 18) gives the inequality. The order bound
+follows from Lemma 7 (or directly: if an element `h in B_1(P)` had
+order `>=17`, the powers `h^k`, `|k|<=8`, give 17 distinct elements in
+`B_8(P)`). Lemma 55 gives the commutator budget. QED.
+**Audit:** direct consequence of Lemmas 1, 3, 7 and 18; no hidden
+hypotheses. Labelled PROVED.

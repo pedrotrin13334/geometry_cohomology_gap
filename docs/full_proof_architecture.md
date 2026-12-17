@@ -105,10 +105,11 @@ C. **A finite realizable counterexample** from the exceptional seed would
 - Lemma 25 (section-subgroup stabilization, 2026-12-17): with
   `T={s|_a}` the section states, `L_2=<phi_2(t):t in T>` and
   `J_2=ker(G_2->P)`, if `L_2 cap J_2={1}` then `G_n ≅ G_2` for all
-  `n>=2`. Corollary 25.1 closes all pure-V `{I,M}` families with
-  involution root: either level-2 stabilization or a length-2 kernel
-  word in `B_2` (Lemma 19 tariff, `E_cl>=17` when `E_P=16`).
-  Corollary 25.2 gives the section-state relator-delay condition.
+  `n>=2`. Corollary 25.1 gives a dichotomy for pure-V `{I,M}` families
+  with involution root: either level-2 stabilization or a length-2
+  kernel word in `B_2` (Lemma 19 tariff, `E_cl>=17` when `E_P=16`; for
+  `E_P<16` only the tariff `E_P+1`). Corollary 25.2 gives the
+  section-state relator-delay condition (short normal generators).
   Lemma 26 packages zero-budget word lifting (`B_4` bijection,
   effective-state root injection, inert-letter alphabet reduction).
   Atlas/census check: in the 70 stage1 exact cores of

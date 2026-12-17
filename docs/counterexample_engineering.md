@@ -539,16 +539,18 @@ Lemma 25 (section-subgroup criterion) records the analytic obstruction
 behind the pure-V finite-stabilization observations: let `T` be the set
 of state names appearing as first-level sections, `L_2=<phi_2(t):t in T>`,
 and `J_2=ker(G_2->P)`. If `L_2 cap J_2={1}` then `G_n ≅ G_2` for all
-`n>=2` (levels stabilize at level 2). Corollary 25.1 closes the whole
-pure-V `{I,M}` family with `root(M)` an involution: either `M^2=1` at
-depth 2 and `L_2` injects into the root group (finite stabilization), or
+`n>=2` (levels stabilize at level 2). Corollary 25.1 treats the pure-V
+`{I,M}` family with `root(M)` an involution: either `M^2=1` at depth 2
+and `L_2` injects into the root group (finite stabilization), or
 `M^2!=1` gives a length-2 kernel word in `B_2`, forcing
-`E_cl >= E_P+1` (and `>=17` when `E_P=16`). In particular the q11
-natural-module pure-V realizations, all q9/q5 `{I,M}` templates, and any
-number of states with sections in `{1,M}` are analytically excluded as
-non-finite `E_cl<=16` candidates. The remaining escapes must put a
-section-state relator of length >=9 into `L_2 cap J_2` (Corollary 25.2),
-e.g. the H-section/`H^q` component families already under audit.
+`E_cl >= E_P+1` (and `>=17` when `E_P=16`). Thus under the tight
+budget `E_P=16`, the q11 natural-module pure-V realizations, the
+q9/q5 `{I,M}` templates (whenever `E_P=16`), and families with sections
+in `{1,M}` are excluded as non-finite `E_cl<=16` candidates; for
+`E_P<16` the second branch only gives the kernel tariff `E_P+1`. The
+remaining escapes must put a section-state relator of length >=9 into
+`L_2 cap J_2` (Corollary 25.2), e.g. the H-section/`H^q` component
+families already under audit.
 Atlas/census check on the 70 stage1 exact cores
 (`output/section_recursion_audit.json`): `L_2=G_2` in 66/70 and index
 27/36 in the other four, so genuine growth always has nontrivial
