@@ -1474,3 +1474,137 @@ hypotheses).
 - **C23-1 (COMPT CERT):** checked JSON: d5(w5)=32, certified lower47, exact48, excess16; A* heuristics admissible (downward inequality relative/root-swap w² bound); exhaustion not capped; parity via abelianization exact. Refutation E_k≤9 valid. E6 only lower bound; weighted threshold not refuted correctly.
 - **C23-2 (CONDITIONAL):** A5-leaf threshold S5≤0.5 and rate arithmetic checked; Markov average criterion valid; all-n hypotheses open.
 - **C23-3:** beta diagnostics labeled non-proof; C21 pair_ops parity bug genuine, corrected BFS reproduces3,12,14; values survive. No errors.
+
+
+## Audit addendum 2026-12-17: Route C24
+- Report is GOAL-only, no new theorem; elementary lift identities checked by free cancellation, budgets arithmetic from C22/C23, conditional Markov implication valid. Correctly makes no average bound/obstruction claim and audits overclaim risk. No errors.
+
+
+## Audit addendum 2026-12-17: Route C25
+- **C25-1 (PROVED/COMPT):** centralizer recurrence parity checked at n5/n6: odd n allows (0,0),(γ,γ) in D (factor2), even n γ has nonzero b so only trivial class pair; |C_n|=2|C_n^N|; E recurrence solution E_{2r}=(20/3)4^{r-2}-2/3 and limit5/12 valid. Base certificate exact. Margin calculation 5/12-7/24=1/8 valid; caveat C^N/A extra1/24 correct.
+- Peeling telescope valid; transfer/equidistribution failures correctly labeled GOAL; λ monotonicity valid. No errors.
+
+
+## Audit addendum 2026-12-17: Route C26
+- **C26-1 (PROVED/COMPT):** two-coset recursion parity checked n4/5; μ base values computational, lower bound valid with nonnegative excess; ρ_m class/distance proof valid; τ_m section identity/class0/length bounds valid; F_n recurrence and limit1/24 valid. Local cost sum explicitly heuristic; λ_n and ball access correctly GOAL. No errors.
+
+
+## Audit addendum 2026-12-17: Route D27
+- **D27-1..3 (PROVED):** A=N⋊S3 index6, N=C2*C2*C2 via Kurosh/Euler char valid; ker⊂N valid; section table/transducer parity/block swaps and Γ-orbit-in-S_m kernel equivalence valid all-n. Computational m≤10 data labeled finite; Conjecture D27-4 GOAL. No errors.
+
+
+## Audit addendum 2026-12-17: Route D28
+- **D28-1 (PROVED ALL-m MAJOR):** prefix equivariance and toggle lemma valid; toggle families verified: CC alt(1,0;m-1)2 T0 fixed parity1; C01/C02 0alt(...)0 T1 fixed #0=2 parity0; base cases valid; conjugacy induction valid. Outside-S_m witnesses counts correct for m≡0,2 mod4; S_m empty odd. No errors.
+- **D28-2 (PROVED):** D27-3 yields injectivity A→G; G≅S3 *_<z> V4 virtually free non-elementary/non-solvable; a2t_a15 resolves D-A′ positively. General D-A′ still open; no overclaim.
+
+
+## Audit addendum 2026-12-17: Route C29
+- Sharpened μ5 formula valid using C23 e5^00 and nonneg e5^11; subset entropy loss formula and table checked (S=39 loss0.086329, mean9.487, budget0.40705); register lemma valid. Conditional closure correctly labeled; no all-n lift bound. No errors.
+
+
+## Audit addendum 2026-12-17: Route A31
+- **Theorem A31 (PROVED ALL-n MAJOR):** K_m, L_m normal/inside St1; P_n=K_{n-1} exact via S3+N² correction; commutator formula matches C22 convention; N_{m-1}⊆π0(K_m') and a² class give L_{m-1} inclusion; image H normal and [a_m²,n] section [b,a] gives normal closure N_{m-1}; derived chains and bases n1/n4 checked; no circularity. WB-R and projection bound valid. No overclaim equality.
+
+
+## Audit addendum 2026-12-17: Route A32
+- **A32-1:** finite quotient nonmembership argument one-way sound; section data computational; ell induction valid. **A32-2:** branching obstruction naturality valid; H,K normal closure logic and finite-image inequality valid; H branch contradiction valid. All labels correct. No errors.
+
+
+## Audit addendum 2026-12-18: Route C30
+- A4 b-weight/subset arithmetic exact computational; Cauchy tail constant checked; conditional criterion valid under SCHED and variance hypothesis; both explicitly GOAL; no obstruction/closure. No errors.
+
+
+## Audit addendum 2026-12-18: Route C31
+- **C31-1..6:** monotonicity valid; C31-2 conclusion valid but proof sentence patched via actual order recursion ord_n(a)=2ord_{n-1}(b), ord_n(b)=ord_{n-1}(a); abelianization lower bounds valid; C31-4 excess classification plausible/valid; β recurrence valid; λ11≥18>16 and depth10 separation/exact7545 valid. Logged C31-2 patch and C13-3 exact status update. No errors in main closure.
+
+
+## Audit addendum 2026-12-18: Route A33
+- A33-1 containment valid: normal closure sections and quotient substitutions; ell bounds valid; A32 weakening one-sided correctly; finite n7/fibers computational only. No errors.
+
+
+## Audit addendum 2026-12-18: Route C32
+- Signed b-exponent invariant/free BFS/c0 witness checked; conditional ideal variance algebra valid but explicitly diagnostic; no overclaim. No errors.
+
+
+## Audit addendum 2026-12-18: Route D29
+- D29-1 section algebra P=CA^{-1}=(T,1) checked; power collapse/multiset count valid; q_n orders finite; GS3/Basilica reductions accurate; no overclaim. No errors.
+
+
+## Audit addendum 2026-12-18: Route B36
+- RB127 support/orbit equations and fixed-point count valid; nonzero-E lcm condition and h4 contribution valid; mod5 census reproduces B35 counts; RB128 threshold via RB121 valid; m(d) bound unchanged. B35 full report still pending ledger audit, but B36 independent checks accepted. No errors.
+
+
+## Audit addendum 2026-12-18: Agent G1r
+- A7 counterexample finite computations and analytic ord(a_m)=2^m valid; refutes only level-local m=1 reading; H8 equivalence/bounds and root screens valid; extended global-H8 short-presentation criterion valid; R2 safe repair conditional. Scope logged. No errors.
+
+
+## Audit addendum 2026-12-18: Route B37
+- RB129 witness reduction and bounds valid; under SCP/superlinear girth criterion valid. RB130 arithmetic valid using B35 reported data (B35 full audit pending). Finite shell data computational only; adding machine warning valid. No errors.
+
+
+## Audit addendum 2026-12-18: Route B38
+- RB138 dichotomy/induction valid; D_delta implication valid; BFS diagnostic finite only; h-decomposition caveats correct. No errors.
+
+
+## Audit addendum 2026-12-18: Route A34
+- All-n S_n containment derived via section homomorphism and A33; ell bounds valid; n8 data computational; no overclaim. No errors.
+
+
+## Audit addendum 2026-12-18: Route C33
+- C33-1 wreath lower-central series valid with stabilized non-p caveat; C33-2 sizes/derived/inner class/o=8 computations consistent with order512 cert; finite-state depth2 only; no overclaim. No errors.
+
+
+## Audit addendum 2026-12-18: Route B39
+- RB139 adjacent-pair persistence/lcm argument valid; finite censuses labeled computational; nonzero-E fixed-h and parity-law separation valid; conditional m(d) bound caveated nonuniform. No errors.
+
+
+## Audit addendum 2026-12-18: Route D30
+- D30-1 Euler characteristic argument valid under binary/section-surjective/finite-rigid hypotheses; conclusion only VF⇒VS; scan finite/raw; gaps M1/M2/L1/L2 correctly open. No errors.
+
+
+## Audit addendum 2026-12-18: Route C34
+- C34 leaf expansion/order/center counts valid; centralizer recurrence parity checked at n5/6; level5 witness valid; inequality (7) valid; no overclaim. No errors.
+
+
+## Audit addendum 2026-12-18: Route D31
+- Finite-level a3 computations labeled computational; ordered-scrambler and moved-support commutator reductions valid; local H5 gap correct. No errors.
+
+
+## Audit addendum 2026-12-18: Route A35
+- A35.1-E(b) inversion and A35.2 thresholds valid; GAP small certificates correct; A35.3-beta(d) reduction valid; A35.4/A35.5/A35.6 valid; caveats honest. No errors.
+
+
+## Audit addendum 2026-12-18: Route B40
+- **B40.1 REFUTED in audit:** orbit count/c recurrence wrong (15,101,803... vs correct RB91/RB98 16,110,878,7900,78998); kernel-order formula using wrong c withdrawn. B40.2 filtration and B40.3 high-height collapse valid independent. Logged correction. No other errors.
+
+
+## Audit addendum 2026-12-18: Route C35
+- C35-1 equality/parity proof valid; C35-2 minimal-counterexample recursion valid under H_lift; MITM table scope finite-quotient, beta parity step valid; C35-3 induction valid; C35-4 recursion consistent with C22; C35-5 fiber bounds (9)/(10) and factor4 equivalence valid; naive lift inequality correctly refuted. No errors; C-MH1' open.
+
+
+## Audit addendum 2026-12-18: Route D32
+- D32-1 Goursat/Euler χ(K_i)=2rχ(G) and index m=2r valid; Bellaterra K_i=H index2 checked from Schreier sections. D32-2 L² Betti scaling/injective index2 endomorphism valid; F2×Z abstract warning correct. D32-4 unbounded trivial-level argument valid; Bellaterra finite-level formula/checks small and labeled. No closure overclaim; D-A' open.
+
+
+## Audit addendum 2026-12-18: Route B41
+- Suffix lemma single-letter cases checked (v≠1/v≠0 and 3-cycle inverse maps valid); induction m(d)≥d-2 well-founded; J/g_j/D_δ conversions use RB128/RB61 correctly; SCP update conditional. Y^{d+3} sharpness and BFS labeled. No errors; B-G2 open.
+
+
+## Audit addendum 2026-12-18: Route A36
+- A36-L normal-closure algebra verified in quotient/abelianization for both candidates; section identities and commutator existence rely on A34 exact words (cross-checked by agent); normality of S_n, root-swap branch transfer, K≤St and π0(K)≥Q_{n-2} steps valid; recurrence base ell(Q4)=ell(Q5)=2 certified. no exact-equality overclaim. Binary non-solvability valid; A-O3 general part open.
+
+
+## Audit addendum 2026-12-18: Route G1s
+- Cycle-sum invariant proof correct (telescoping conjugacy formula). Explicit lifts: global H8 checks finite/exhaustive and section telescoping valid; non-finiteness orders 9^m/11^m valid; E_cl lower bounds rest on validated signature counts (613→582 corrected); both labels honest, not F8-H8 counterexamples. Root screen finite. F8-H8 repair open.
+
+
+## Audit addendum 2026-12-18: Route B42
+- RB62 correction checked: r0 split A8/B10 and C10=B10^-1 cyclic lengths 8/10; wA8,wC10 reduced/cyclically reduced, disjoint class sets, pair collapse gives max(|S_A|,|S_C|) deficit ≥3^{R-12}/R; upper free count gives constant fraction. Split-pair bound 4M+4R+6 correct. Correction logged; B-G1 open.
+
+
+## Audit addendum 2026-12-18: Route C36
+- C33 |G3'| correction 3^4→3^8 checked via GAP value and nonabelian G3''; C36-1 scope/order logic valid. C36-2 orbit recursion valid BUT claimed exact limit equality wrong (early positive terms accumulate); lower-bound positivity survives and C36-3 proof only needs >0. C36-4/5 LCS and stratified sum plausible with GAP certs. Corrections logged; C-MH2b open.
+
+
+## Audit addendum 2026-12-19: Route D33
+- D33-1/2 coset tree and regular cycle-type arguments valid; D33-3 conditional and D33-4 Restricted Burnside stand. D33-5 normalization identities checked (a swaps d/e, b conjugates d by c), proving B'=<c,d,e>; D33-6 bilipschitz via word lengths 4,6,6 valid and D29-6 correction correctly logged. D33-7 non-VS finite-index core argument valid. D33-8 signed-permutation formulas plausible/convention-fixed. D-C open.

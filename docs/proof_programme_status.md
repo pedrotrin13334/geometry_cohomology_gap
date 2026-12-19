@@ -1781,3 +1781,168 @@ MAJOR: PROVED both binary candidates a3_cc and a3_b have infinite-order elements
 ## Route C23 report (2026-12-17)
 See `docs/agent_routeC23_report.md`, `scripts/routeC23_*.py`, `output/routeC23_*.json`.
 COMPT CERT: exact E4*=4,E5*=8; level6 A* certificate d6((0,w5,1))=48 ⇒ E6*≥16 refutes C22 uniform E_k≤9 at k6. Weighted S≥0.5 not yet refuted. New A5-leaf criterion Σ_{k≥6}E_k/2^k≤0.5 and average-excess Markov criterion <0.2793 ⇒ positive/constant ball fraction (conditional). Strict ball threshold/all E_k/H2/λ/deep/C12-3 open.
+
+
+## Route C24 single-target note (2026-12-17)
+See `docs/agent_routeC24_report.md`.
+GOAL: average-excess Markov gate not closed; elementary lifts overhead2/0, general β-aligned lift/geodesic control missing; no obstruction. Two additional analytical angles blocked by same word-metric/equidistribution gap. Gate remains open.
+
+
+## Route C25 hourly single-gate report (2026-12-17)
+See `docs/agent_routeC25_report.md`, `scripts/routeC25_n4_abelian.py`.
+PROVED all-n centralizer size |C_{N_n}(A_n)|=2^{E_n}, E_n/2^n→5/12, margin1/8 bits under centralizer-coset ball fraction ε<1/8; average criterion telescopes to limsup m_n/2^n<1; peeling/equidistribution still missing. C-MH2a sharply reduced, not closed.
+
+
+## Route C26 hourly single-gate report (2026-12-17)
+See `docs/agent_routeC26_report.md`.
+PROVED two-coset recursion, explicit minimal γ_m reps ρ_m, odd flips τ_m, quotient C^N_n/A_n bits rate1/24, μ lower bound0.7236; no uniform excess (e6^00≥16); local cost heuristic1/6; ball access and λ_n remain GOAL. C-MH2a not closed.
+
+
+## Route D27 hourly D-A′ report (2026-12-17)
+See `docs/agent_routeD27_report.md`.
+PROVED A=N⋊S3, N=C2*C2*C2, ker(A→G)⊂N; exact Γ=<T0,T1,T2> transducer equivalence: kernel words are reduced N-words whose entire Γ-orbit lies in S_m; computational 3 prefix orbits m≤10 none in S_m. Conjecture Γ-transitivity all m ⇒ A→G injective ⇒ a2t_a15 VF/non-solvable D-A′; all-n transitivity open.
+
+
+## Route D28 hourly D-A′ report (2026-12-17) — MAJOR
+See `docs/agent_routeD28_report.md`.
+PROVED Γ=<T0,T1,T2> transitive on all three prefix classes for all m via prefix equivariance + local-toggle lemma + explicit infinite toggle families/induction. Every class has word outside S_m. Hence A→G injective all-n, G≅S3 *_<z> V4 virtually free non-elementary/non-solvable; a2t_a15 RESOLVED positively for D-A′ (general D-A′ theorem remains open).
+
+
+## Route C29 hourly single-gate report (2026-12-17)
+See `docs/agent_routeC29_report.md`.
+PROVED register scheduling, sharpened μ5^0/32≥0.763954, and low-distance S39 subset conditional closure criterion (density loss0.0863<1/8, excess budget0.407R). No all-n lift bound; C-MH2a remains GOAL.
+
+
+## Route A31 hourly A-O3 report (2026-12-17) — MAJOR
+See `docs/agent_routeA31_report.md`.
+PROVED all-n Basilica WB-R ell(G_{n+3})≥ell(G_n)+2, projection bound ell(P_n)≥ceil((2n-3)/3), and ell(G_n)≥ceil(2n/3). A-O3 WB-R sub-target CLOSED; remaining binary solvability/all-n ell and general D′-NF open.
+
+
+## Route A32 hourly A-O3 binary report (2026-12-17)
+See `docs/agent_routeA32_report.md`, `scripts/routeA32_checks.g`.
+A32-1: supported elements not in G'; D_n section structure finite n5,6; implication ell(R_n)≥ell(G_{n-1}) all n ⇒ non-solvability/all-n lower (only finite R4,R5). A32-2: G' and H=<<h>> not regular branch over themselves; K≠H. Solvability/all-n ell/other branching OPEN.
+
+
+## Route C30 hourly C-MH2a report (2026-12-18)
+See `docs/agent_routeC30_report.md`.
+Conditional b-weight scheduling+variance criterion (Cauchy tail0.106694√(2C)+c0/16; S26/S27 margins~0.109 at c0=2 leaf variance); subset optimization S26 min admissible eps.1229 budget.4808; A5/quotient no better; no variance/lift obstruction. C-MH2a remains GOAL.
+
+
+## Route C31 hourly C-MH1' report (2026-12-18) — MAJOR
+See `docs/agent_routeC31_report.md`, `scripts/routeC31_lambda_check.py`.
+PROVED finite λ_n monotonicity, explicit kernel words, abelianization/excess bounds, β11≥18, λ11≥18>16 ⇒ depth10 separates B8 and certifies exact |B8(B)|=7545. Exact λ_n n2-8,10; COMPT λ9=16; all-n n≥11/H2 remain GOAL.
+
+
+## Route A33 hourly A-O3 report (2026-12-18)
+See `docs/agent_routeA33_report.md`.
+PROVED all-n D_{n-1}=G_{n-1}'≤Q_n=π0(D_n)≤G_{n-1} via commutator section words; A32 hypothesis automatic on growth steps, only plateau ell_n=ell_{n-1} open; n7 finite data. All-n ell/solvability/plateau OPEN.
+
+
+## Route C32 hourly C-MH2a report (2026-12-18)
+See `docs/agent_routeC32_report.md`.
+PROVED signed b-exponent invariant and c0≥2 witness; free BFS/G4 diagnostics; ideal variance recursion diagnostic only (S26/S27 stable, S39 conditional growth). All-m SCHED/variance bound/obstruction remain GOAL.
+
+
+## Route D29 hourly D-C report (2026-12-18)
+See `docs/agent_routeD29_report.md`.
+PROVED simplified rigid involution P=(T,1); pro-2 power collapse q_n powers≤2n+10 types; quantitative multiset lemma polynomial local vocab⇒exp(O(R^{(d+1)/(d+2)})); GS3 local H5 reduction; Basilica localization blocked; D-C missing local variety. No exponential family/type-poor counterexample; D-C OPEN.
+
+
+## Route B36 hourly B-G4 report (2026-12-18)
+See `docs/agent_routeB36_report.md`.
+PROVED RB127 orbit-support necessary conditions (E0 support orbits≤h; h≤5 fixed points only; nonzero E h≤4 contribution o(T); h4 E0 excludes66/190 mod5 patterns), RB128 refinement J>L+3. h4 remaining124/h≥6/arbitrary product bound open; B-G4 OPEN. B35 audit pending.
+
+
+## Agent G1r hourly F8-H8 report (2026-12-18)
+See `docs/agent_g1r_report.md`.
+REFUTED literal level-local m=1 F8-H8 via A7 3-state automaton (B8=554,ratio1.8,sat.22,E_cl9, non-finite; fails H8 m2/global). PROVED H8 bounds/corrections, global-H8 short-presentation criterion, safe R2 repair E_P≥17⇒E_cl≥17. m≥2/global delayed/tight branches OPEN.
+
+
+## Route B37 hourly B-G1 report (2026-12-18)
+See `docs/agent_routeB37_report.md`, `scripts/routeB37_shell_check.py`.
+RB129 class-split witness; SCP(C)+superlinear girth ⇒D_f=o(R); SCP(C)⇒D_f≤floor(8(1+C)R+4); RB130 C≥5/16 using B35 data; Basilica finite shell ratios>1 depths3,4; adding machine warning. B-G1 OPEN.
+
+
+## Route B38 hourly B-G2 report (2026-12-18)
+See `docs/agent_routeB38_report.md`.
+PROVED exact-depth dichotomy/RB138 (still linear), D_delta implication from superlinear/exponential girth; tuple BFS diagnostic; h4/h≥6 obstructions; no superlinear girth/D_delta=o(R)/small girth tightening. B-G2 OPEN.
+
+
+## Route A34 hourly A-O3 report (2026-12-18)
+See `docs/agent_routeA34_report.md`, `scripts/routeA34_checks.g`.
+PROVED all-n S_n=π0(Q_n')≥D_{n-2}' ⇒ell(Q_n)≥ell_{n-2}-1; A32 hypothesis verified n4-7 via n8 data; S_n/M_n logs finite. Final plateau +1/all-n ell/solvability OPEN.
+
+
+## Route C33 hourly C-MH2b report (2026-12-18)
+See `docs/agent_routeC33_report.md`.
+PROVED C33-1 uniserial lower-central factors of wreath, C33-2 Q_s=D_{2^s} wr C2 with o_{Q'}=8 exponential inner defect |N'|=|Q|/64; depth2 finite-state p3m3 C12-3 instance; all-e/tower/deep strata OPEN.
+
+
+## Route B39 hourly B-G4 report (2026-12-18)
+See `docs/agent_routeB39_report.md`.
+RB139: h4 E0 kills112+8 patterns leaving28 mod35; h6 kills3600/4420 plus276 leaves544; nonzero-E fixed-h O_h(log²T); parity-law separation + conditional m(d) product bound. B-G4 OPEN.
+
+
+## Route D30 hourly general D-A′ report (2026-12-18)
+See `docs/agent_routeD30_report.md`, `scripts/routeD30_scan.py`.
+PROVED D30-1 binary section-surjective finite-rigid VF⇒VS via Euler characteristic; small 2/3-state raw scan; missing M1/M2/L1/L2; general D-A′ OPEN.
+
+
+## Route C34 hourly C-MH2a report (2026-12-18)
+See `docs/agent_routeC34_report.md`.
+PROVED mixed nonabelian family A_n^mix center rate3/8 index64; centralizer F_n rate5/12 ratio1/8; level5 witness d_N5≥16; subexp-index center domination by abelian center. All-n ball access/exponential index/H2 OPEN.
+
+
+## Route D31 hourly D-C report (2026-12-18)
+See `docs/agent_routeD31_report.md`.
+COMPT a3_094 commutator/support/Pm data; PROVED ordered-orbit scrambler local-H5 reduction and moved-support commutator multiset collapse; only same-vertex local H5 remains; D-C OPEN.
+
+
+## Route A35 hourly A-O5/A-G5 report (2026-12-18)
+See `docs/agent_routeA35_report.md`.
+PROVED small p-group threshold improvements, beta(d) multi-prime watershed, bounded-ell solvability, finite-abelianization obstruction, Cover/order dichotomy; no asymptotic rate/closure; branch/no-Cover gap genuine.
+
+
+## Route B40 hourly B-G3 report (2026-12-18)
+See `docs/agent_routeB40_report.md`.
+PROVED B40.2 centralizer-ball filtration and B40.3 high-height collapse |C_D(R)|=|C_{8R+12}(R)|; B40.1 cycle recurrence wrong (corrected to RB91 16,110,...); B-G3 reduces to kernel product-sum/low-window synthesis; OPEN.
+
+
+## Route C35 hourly C-MH1' report (2026-12-18)
+See `docs/agent_routeC35_report.md`.
+PROVED C35-1 nonzero-section branch bound, C35-4 exact K_n recursion, C35-5 kernel-ball entropy criterion (H2-o up to factor4 radius); CONDITIONAL C35-2 H_lift⇒λ_n=L_n all n; beta_n≥2n+4, λ11∈[26,32]. H_lift/kernel saturation OPEN; C-MH1' remains GOAL.
+
+
+## Route D32 hourly D-A' report (2026-12-18)
+See `docs/agent_routeD32_report.md`.
+PROVED D32-1 binary Goursat/Euler m=2|rist| and Bellaterra proper-K VF model; D32-2 K=G/trivial-rigid gives G≅index2 S and χ=L²-Betti=0; D32-4 unbounded R_n=1⇒\hat R=1, Bellaterra R_n≠1≤10. M1/M2/L1 OPEN; D-A' remains GOAL.
+
+
+## Route B41 hourly B-G2 report (2026-12-18)
+See `docs/agent_routeB41_report.md`.
+PROVED suffix-cost lemma and m(d)≥d-2, doubling slope: J≤2L+3, g_j≥ceil((j-3)/2), D_δ≤4R+3, under SCP D_f≤4(1+C)R+3. Local stability sharp up to O(1); exact g4/g5 not feasible. B-G2 remains GOAL.
+
+
+## Route A36 hourly A-O3 report (2026-12-18)
+See `docs/agent_routeA36_report.md`.
+PROVED all-n A36-L normal-closure equality and A36-1 ell(S_n)≥ell(Q_{n-2}) ⇒ ell(Q_n)≥1+ell(Q_{n-2}) ⇒ ell(G_n)≥1+floor(n/2). Both binary candidates non-solvable (binary solvability CLOSED positively), δ(k)≤2k. Exact equality/upper bound and general D'-NF remain OPEN.
+
+
+## Route G1s hourly F8-H8 repair report (2026-12-18)
+See `docs/agent_g1s_report.md`.
+PROVED cyclic-section cycle-sum invariant; constructed explicit global-H8 non-finite m=2 window lifts with delayed kernels 9/11 (A9 E_P16 E_cl≥582; PSL2(11) E_P8 E_cl≥74), showing branch (i) nonempty/non-tight; root-screen pairs have infinite F/N8. Tight branch remains GOAL; F8-H8 OPEN.
+
+
+## Route B42 hourly B-G1 report (2026-12-18)
+See `docs/agent_routeB42_report.md`.
+PROVED RB62 correction: universal law r0 gives constant-fraction deficit c_R(F2)-L(R)≥εc_R(F2); free saturation and RB34 transfer to stable L(R) invalid. Split-pair M(R) bound D_f≤4M(R)+4R+6; no exponential-shell counterexample. B-G1 remains GOAL.
+
+
+## Route C36 hourly C-MH2b report (2026-12-18)
+See `docs/agent_routeC36_report.md`.
+C36-1 ternary Basilica depth3 derived order corrected (3^8); cannot realize C12-3 e=2. C36-2/3 tree-wreath orbit lower bound (audit: exact-limit equality corrected; positivity survives) gives classes under tree-aligned chief layer + product cube. C36-4/5 Q_s M_lc=8 constant, C12-1 stratified bound O(R). C-MH2b remains GOAL.
+
+
+## Route D33 hourly D-C report (2026-12-19)
+See `docs/agent_routeD33_report.md`.
+PROVED regular binary coset action for f.g. residually2 groups, conditional type-poor boundary, bounded-exponent exclusion; Basilica B'=<c,d,e> 3-generated and B'→B bilipschitz (CORRECTS D29 localization-blocking claim), reducing Basilica D-C to local H5 for B'; a3_094 support-filtration theorem. D-C remains GOAL.

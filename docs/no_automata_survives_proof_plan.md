@@ -763,3 +763,102 @@ Theorem D (PROVED normal form)  --- requires ---> G1, G2, G3 (GOALS)
 
 
 - **Route C23 report (2026-12-17):** COMPT CERT exact E4=4,E5=8,E6≥16 refutes uniform E_k≤9 at k6; new conditional A5-leaf Σ_{k≥6}E_k/2^k≤0.5 and average-excess Markov <0.2793 criteria; strict ball threshold/H2/λ/deep/C12-3 open.
+
+
+- **Route C24 single-target note (2026-12-17):** GOAL; average lift-excess Markov gate not closed, no obstruction; elementary lift overheads2/0 only; word-metric/β-aligned representative input missing.
+
+
+- **Route C25 hourly report (2026-12-17):** PROVED all-n |C_{N_n}(A_n)|=2^{E_n}, E_n/2^n→5/12, margin1/8 if centralizer-coset ball fraction ε<1/8; average criterion=limsup m_n/2^n<1; peeling/equidistribution open; C-MH2a sharply reduced not closed.
+
+
+- **Route C26 hourly report (2026-12-17):** PROVED two-coset recursion, explicit γ_m powers ρ_m and flips τ_m, quotient bits rate1/24, μ lower bound; local cost heuristic only; C-MH2a ball access/open.
+
+
+- **Route D27 hourly report (2026-12-17):** PROVED A=N⋊S3 (N=C2*C2*C2), ker⊂N, Γ-transducer orbit-in-S_m kernel equivalence; Conjecture Γ-transitivity all m would prove A→G injective and resolve a2t_a15 D-A′; open.
+
+
+- **Route D28 hourly report (2026-12-17) — MAJOR:** PROVED Γ-transitivity all m via local-toggle families; no orbit in S_m; A→G injective; G≅S3 *_<z> V4 virtually free non-solvable; a2t_a15 resolves D-A′ positively (general D-A′ theorem open).
+
+
+- **Route C29 hourly report (2026-12-17):** PROVED register budget, sharpened μ5 lower0.763954, low-distance S39 conditional criterion (loss0.0863<1/8, excess budget0.407R); C-MH2a open.
+
+
+- **Route A31 hourly report (2026-12-17) — MAJOR:** PROVED all-n Basilica WB-R ell(G_{n+3})≥ell(G_n)+2, projection bound ell(P_n)≥ceil((2n-3)/3), ell(G_n)≥ceil(2n/3); A-O3 WB-R sub-target closed; binary/D′-NF open.
+
+
+- **Route A32 hourly report (2026-12-17):** binary a3 supported elements not in G'; G',H not regular branch over selves; K≠H; conditional ell(R_n)⇒non-solvability; all-n classification open.
+
+
+- **Route C30 hourly report (2026-12-18):** conditional b-weight scheduling+variance criterion; subset S26 minimax budgets; no all-n variance/lift bound or obstruction; C-MH2a open.
+
+
+- **Route C31 hourly report (2026-12-18) — MAJOR:** PROVED λ monotonicity, explicit kernel words, β11≥18, λ11≥18>16 ⇒ depth10 separates B8 and certifies exact |B8(B)|=7545; all-n λ/H2 open.
+
+
+- **Route A33 hourly report (2026-12-18):** PROVED all-n G_{n-1}'≤Q_n≤G_{n-1} for binary candidates; A32 hypothesis reduces to plateau levels; n7 data; all-n ell/solvability open.
+
+
+- **Route C32 hourly report (2026-12-18):** signed b-invariant/c0≥2; ideal variance diagnostic; all-m SCHED/variance/C-MH2a open.
+
+
+- **Route D29 hourly report (2026-12-18):** pro-2 power collapse, quantitative multiset lemma, simplified rigid involution P; GS3 local H5/Basilica/B'/missing local variety; D-C open.
+
+
+- **Route B36 hourly report (2026-12-18):** RB127 orbit-support conditions/nonzero-E h4 o(T)/h4 E0 excludes66 patterns; RB128 refinement; B-G4 open; B35 audit pending.
+
+
+- **Agent G1r hourly report (2026-12-18):** refutes literal level-local m=1 F8-H8 via A7 automaton; requires m≥2/global H8; H8 bounds/short-presentation criterion; safe R2 E_P≥17; delayed/tight branches open.
+
+
+- **Route B37 hourly report (2026-12-18):** RB129 SCP+superlinear girth⇒D_f=o(R); SCP(C) bound +4; RB130 C≥5/16; Basilica finite shell ratios>1; B-G1 open.
+
+
+- **Route B38 hourly report (2026-12-18):** RB138 exact-depth dichotomy (linear unchanged), girth⇒D_delta implication, BFS diagnostic; B-G2 open.
+
+
+- **Route A34 hourly report (2026-12-18):** PROVED all-n S_n≥D_{n-2}' ⇒ell(Q_n)≥ell_{n-2}-1; A32 hypothesis verified n4-7; final plateau/solvability open.
+
+
+- **Route C33 hourly report (2026-12-18):** C33-1 wreath lower-central uniserial; C33-2 o=8 exponential inner defect D_{2^s} wr C2; depth2 C12-3 instance; all-e/tower/deep strata open.
+
+
+- **Route B39 hourly report (2026-12-18):** RB139 h4/h6 sector kills, nonzero-E fixed-h O(log²T), parity-law separation/conditional m(d); B-G4 open.
+
+
+- **Route D30 hourly report (2026-12-18):** D30-1 binary section-surjective finite-rigid VF⇒VS; small scan; M1/M2/L1/L2 gaps; general D-A′ open.
+
+
+- **Route C34 hourly report (2026-12-18):** mixed nonabelian A_n^mix center3/8 index64, centralizer rate5/12 ratio1/8; level5 witness; subexp [A:Z] center domination; C-MH2a open.
+
+
+- **Route D31 hourly report (2026-12-18):** a3 finite-level commutator data; ordered-scrambler and moved-support commutator reductions; local H5 gap; D-C open.
+
+
+- **Route A35 hourly report (2026-12-18):** p-group threshold/Burnside small data, beta(d) watershed, bounded-ell solvability, finite-abelianization obstruction, Cover/order dichotomy; A-O5/A-G5 open.
+
+
+- **Route B40 hourly report (2026-12-18):** B40.2 centralizer filtration/B40.3 high-height collapse; B40.1 corrected/withdrawn; B-G3 reduces to kernel product-sum/low-window synthesis; open.
+
+
+- **Route C35 hourly report (2026-12-18):** C35-1/C35-4/C35-5 and conditional C35-2; λ11∈[26,32], β_n≥2n+4; H2-o reduces to kernel-ball saturation; C-MH1' open.
+
+
+- **Route D32 hourly report (2026-12-18):** D32-1/D32-2/D32-4 binary Goursat/Euler constraints, Bellaterra proper-K model, G≅index2 S/L² vanishing, profinite rigid lifting criterion; M1/M2/L1 open.
+
+
+- **Route B41 hourly report (2026-12-18):** suffix lemma m(d)≥d-2, J≤2L+3, g_j≥(j-3)/2, D_δ≤4R+3; local stability sharp; B-G2 open.
+
+
+- **Route A36 hourly report (2026-12-18):** all-n ell(G_n)≥1+floor(n/2) for both binary candidates; non-solvable and δ(k)≤2k; binary solvability closed; upper/exact and general D'-NF open.
+
+
+- **Route G1s hourly report (2026-12-18):** cyclic-section invariant; explicit H8 non-finite delayed-kernel lifts (A9 E_cl≥582, PSL2(11) E_cl≥74); branch (i) nonempty/non-tight; F8-H8 open.
+
+
+- **Route B42 hourly report (2026-12-18):** RB62 corrected: universal law r0 gives constant-fraction deficit c_R(F2)-L(R)≥εc_R(F2); L(R) shell needed; B-G1 open.
+
+
+- **Route C36 hourly report (2026-12-18):** C33 |G3'| corrected; ternary Basilica cannot realize C12-3 e=2; tree-wreath orbit bound under tree alignment + product cube (exact-limit formula corrected); Q_s M_lc=8/C12-1 O(R); C-MH2b open.
+
+
+- **Route D33 hourly report (2026-12-19):** Basilica B' 3-generated and bilipschitz to B (D29 localization-blocking corrected); regular coset action boundary; a3_094 support filtration; D-C open.
