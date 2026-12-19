@@ -7719,3 +7719,70 @@ File: `docs/agent_routeD33_report.md`.
 - **D33-5/6 (PROVED + correction):** Basilica B'=<c,d,e> is 3-generated; generators have B-length 4,6,6 ⇒ B'→B bilipschitz. Corrects D29-6 claim that infinite index B/B'≅Z² blocks word-metric transfer; only level-stabilizer statement remains. Correction logged.
 - **D33-7/8 (PROVED):** B' non-VS and Basilica D-C reduces exactly to local H5 for f.g. B'; signed-permutation support-filtration commutator/cycle-parity theorem for a3_094. D-C OPEN.
 - **Audit:** identities/normalization algebra checked; D29 correction valid; no closure overclaim.
+
+
+## 2026-12-19 Route C37 hourly C-MH2a integration (audited)
+File: `docs/agent_routeC37_report.md`.
+- **C37-1 (PROVED):** all-n C_n=C_{G_n}(A_n) abelian (base C4+C25 section recursion) ⇒ C^N_n=C_{N_n}(A_n) abelian self-centralizing/maximal abelian. A=C^N_n in C19-1 ⇒ d_N≥|L_R∩C^N_n|/[N_n:C^N_n], margin 1/8→1/6 bits/R; level5 d_N5(L32)≥128 (C22 BFS).
+- **C37-2 (COND/GOAL):** S⊂A4 with |S|≥17 (relaxed from 26) and all-n mean lift length ≤(1-η)2^n closes C-MH2a via Markov; budgets recomputed.
+- **COMPT CERT:** 4503-subgroup N4 lattice max ratio16 unique A4=C^N4; K4∩A4 order16. No all-n lift bound; C-MH2a OPEN.
+- **Audit:** C37-1 abelianity/self-centralization and rate bookkeeping valid; level5 and lattice finite; no overclaim.
+
+
+## 2026-12-19 Route D34 literature-first D-C integration (audited)
+File: `docs/agent_routeD34_report.md`. Literature: Fink arXiv:1409.8222v3 Thm4.3/4.5/5.9.
+- **Applicability:** Grigorchuk, GS3 (G' index9), Hanoi3 (H' index8) regular branch; Basilica/B' weakly branch/non-branch (Fink not applicable); a3_094 unproved.
+- **D34-1/2:** regular branch finite-index decomposition cannot amplify subexponential cycle-type supply to exponential (multiset wall); Fink recursion exponent σ=log d/log(dM)<1 if M>1; matched-cost branching needed.
+- **D34-3 (CORRECTION):** Grigorchuk intermediate growth ⇒ type-poor, yet infinite rigid/non-VS/BCW; literal D-C and local H5 without exponential-growth hypothesis are FALSE. Restated with exponential word growth hypothesis; remains OPEN.
+- **Audit:** Fink statements verified; correction valid; no gate closed.
+
+
+## 2026-12-19 Route D35 D-C push integration (audited)
+File: `docs/agent_routeD35_report.md`.
+- **D35-1/2 (PROVED):** GS3 branch commutator length14 sections (z,1,1), z normal-generates G'; section budget and root-cycle recursion show branch copies yield only localized/multiset types.
+- **D35-4 (PROVED):** Basilica unique-ray section budget sum sectors ≤R and exact cycle-type recursion.
+- **D35-5 (COMPT):** Basilica nonidentity cycle types L1..14 = 2,5,7,11,17,24,40,58,86,118,177,254,393,541, increments partition-like p(L) ⇒ suggests exp Θ(√L), not proved; GS3 also partition-like; B' intrinsic counts. Stabilization caveats noted.
+- **D35-7/8 (COND/GOAL):** if T_B(R)=exp(o(R)) then corrected D-C is REFUTED by Basilica (exp word growth, infinite rigid, non-VS); strand-forest reduction but Catalan shapes need collapse/partition proof or explicit exponential family. GS3 growth literature conflict flagged for verification. D-C remains OPEN; decisive Basilica test is next.
+
+
+## 2026-12-19 Route D36 Basilica decisive test integration (audited)
+File: `docs/agent_routeD36_report.md`.
+- **D36-1/2 (PROVED):** even-length P(w)=1 words are full 2^n-cycles; terminal descriptor decomposition E/F/G_A/G_B with formulas, leaf budget, o≤e+1.
+- **D36-3 (PROVED positive subfamily):** positive words {a,b}*: section split (A,B)→(a0,A/2),(B−a0,A/2); Ψ=log(A+1)+log(B+1) drops ≥log(3/2) per split except pure-b two-step ⇒ split depth O(log R) ⇒ T^+_B(R)=exp(O(log³R))=exp(o(R)).
+- **D36-4 (OPEN D36-H):** general cyclic words height lemma μ=m+max(U,V) halves every ≤3 splits (finite/random evidence only). Proving gives T_B=exp(o(R)) ⇒ refutes corrected D-C via Basilica. D35 even-level parity caveat logged. D-C OPEN.
+
+
+## 2026-12-19 Route D37 integration (audited MAJOR REFUTATION)
+File: `docs/agent_routeD37_report.md`.
+- **D36-H PROVED** via Φ=log2((U+1)(V+1)): encoding/multiplicativity, Lemma C V(c)≤U(parent)/2 for cyclic children (2-U chunk + separator lemma), Φ decreases ≥log2(3/2) per nonpure split; pure/unary controlled ⇒ split depth O(log R), descriptor leaves R^{O(1)}, O(log²R) types ⇒ T_B(R)≤exp(O(log³R))=exp(o(R)).
+- **Consequences:** Basilica B is type-poor; hence corrected D-C REFUTED by Basilica (exp growth, infinite rigid, not VS), and A-O4 S′-NF REFUTED (Basilica type-poor non-VF non-solvable exp-growth). Route D S''/T-D and Route A recipe need replacement.
+- **Audit:** μ-halving candidate refuted explicitly; Φ proof checked; descriptor/cycle-type pipeline relies on D36-1/2 and D35-6 literature, labelled PROVED UNDER LITERATURE for refutation. No exponential family possible.
+
+
+## 2026-12-19 Route C38 literature/contraction C-MH1' integration (audited)
+File: `docs/agent_routeC38_report.md`. Literature: p-Basilica arXiv:2105.12443 Thm3.8 contraction λ=2/3,C=1; Thm4.4/4.7/4.8; no diameter bound.
+- **C38-1 (PROVED):** contraction recursions λ_n≥max(λ_{n-1},ceil(3(λ_{n-2}-1)/2)), β_n four-branch recurrence. β10≥26, β11≥32 ⇒ λ11=32, λ12=32 (exact λ_n=L_n n≤12); λ13∈[47,64],λ14∈[56,64],λ15∈[69,128],λ16∈[83,128]; all-n exponential lower.
+- **C38-2 (PROVED):** explicit W_k=[b,a^{2^k}] sections (1,[a,b^{2^{k-1}}]), displayed length C_{2k+1} ⇒ β_{2k+1}≤C_{2k+1}; H_lift threshold attained numerically, still open.
+- **Audit:** contraction/level-indexing recurrences checked; convention swap handled; kernel entropy unchanged. C-MH1' OPEN.
+
+
+## 2026-12-19 Route D38 literature D-A' integration (audited)
+File: `docs/agent_routeD38_report.md`. Literature: Grigorchuk-Savchuk arXiv:1212.0605 Prop3.7, Thm1.1.
+- **D38-1 (PROVED UNDER LIT HYP):** essential freeness ⇔ Rist_G(1)=1 for binary finite-automaton groups; all 3-state binary trivial-Rist(1) automata give 16 types, each VF or VS: 6 both, 8 VS not VF, 2 VF not VS (F3, Bellaterra); none neither. Thus D-A′ holds for ≤3-state binary trivial-rigid stratum.
+- **Caveats:** only trivial (not finite nontrivial) rigid, binary, ≤3 states; Prop3.12/3.13 give no VF/VS or L1. General D-A′ M1/M2/L1 OPEN.
+- **Audit:** theorem list/classification checked; no overclaim.
+
+
+## 2026-12-19 Route B43 literature B-G2 integration (audited)
+File: `docs/agent_routeB43_report.md`. Literature Mishra arXiv:2610.10925v1.
+- **Non-translation (PROVED):** infinite-girth sup_S/marked finite quotient criterion cannot bound fixed-generator layer girth g_j/D_δ; r(W_j)≤18 makes RB64 g_D≥r(W_{D-1}) vacuous.
+- **B43-1 (PROVED):** post-drop suffix bound |R|≥min(j−4,1+m(j−4),1+m(j−3)) via RB121 stability/injectivity; strict-top-drop exact-depth words L≥2d−8 (j=d) or 2d−6 (j=d+1); below that constant top-chain, local Y^{d+3} sharp.
+- **Qualification:** superlinear m(d) alone gives J≤L+3 branch and only linear g_j≥j−3 unless near-linear branch excluded; correction logged.
+- No sub-superlinear family; small girths unchanged. B-G2 OPEN.
+
+
+## 2026-12-19 Route A37 A-O3 integration (audited MAJOR exact theorem)
+File: `docs/agent_routeA37_report.md`.
+- **A37-1 (PROVED all n):** parity lemma φ([x,y])=α(x)β(y)+β(x)α(y) mod2 ⇒ π0(K_m')=L_{m-1}; derived-length equalities ⇒ ell(G_n)=ell(G_{n-3})+2; bases (1,2,2) ⇒ **ell(B_n)=ceil(2n/3)**, δ_B(k)=floor(3k/2)+1 all n.
+- **Route A consequence:** Basilica satisfies all S'-NF hypotheses (type-poor D37, exp growth, non-VF, non-solvable) and optimal linear D'-NF; Recipe T-A dead as stated; no polynomial D'-NF strengthening repairs S'-NF; A-O1/A-O2 fail by contradiction. Classical towers linear D'-NF (Grigorchuk ≤5t+1, GS3/FG ≤3t+1). General D'-NF and binary upper remain OPEN.
+- **Audit:** parity table/section identities/derived length equalities valid; bases checked; literature primary fetches failed and unused.

@@ -1946,3 +1946,48 @@ C36-1 ternary Basilica depth3 derived order corrected (3^8); cannot realize C12-
 ## Route D33 hourly D-C report (2026-12-19)
 See `docs/agent_routeD33_report.md`.
 PROVED regular binary coset action for f.g. residually2 groups, conditional type-poor boundary, bounded-exponent exclusion; Basilica B'=<c,d,e> 3-generated and B'→B bilipschitz (CORRECTS D29 localization-blocking claim), reducing Basilica D-C to local H5 for B'; a3_094 support-filtration theorem. D-C remains GOAL.
+
+
+## Route C37 hourly C-MH2a report (2026-12-19)
+See `docs/agent_routeC37_report.md`.
+PROVED all-n C_n abelian and C^N_n self-centralizing ⇒ C19-1 margin improves 1/8→1/6 bits/R; d_N5(L32)≥128. C37-2 relaxes sufficient leaf subset to |S|≥17 with all-n mean lift bound; N4 subgroup lattice unique optimum A4. C-MH2a remains GOAL.
+
+
+## Route D34 literature-first D-C report (2026-12-19)
+See `docs/agent_routeD34_report.md`.
+Fink arXiv:1409.8222v3 verified; applies to Grigorchuk/GS3/Hanoi3 (subexp e^{n^σ} conjugacy growth), not Basilica/a3_094. Multiset wall blocks expansion to exponential types; matched-cost branching needed. CORRECTION: literal D-C/local H5 without exponential word growth refuted by Grigorchuk; restated D-C remains GOAL.
+
+
+## Route D35 D-C push report (2026-12-19)
+See `docs/agent_routeD35_report.md`.
+PROVED Basilica unique-ray section budget/cycle recursion and GS3 branch commutator localized/multiset structure. COMPT Basilica cycle-type counts up to L14 are partition-like (suggest exp Θ(√L), not proved). CONDITIONAL: type-poor Basilica would REFUTE corrected D-C; decisive test is prove T_B=exp(o(R)) or construct exp(cR) types. D-C OPEN.
+
+
+## Route D36 Basilica decisive test report (2026-12-19)
+See `docs/agent_routeD36_report.md`.
+PROVED even-length P=1 full-cycle law, descriptor decomposition, and positive-word subfamily T^+_B(R)≤exp(O(log³R))=exp(o(R)). General cyclic-word height lemma D36-H (μ halves every ≤3 splits) open; proving it would refute corrected D-C via Basilica. Parity caveat corrected. D-C OPEN.
+
+
+## Route D37 major integration (2026-12-19)
+See `docs/agent_routeD37_report.md`.
+PROVED D36-H via Φ drop (Lemma C V(c)≤U/2); T_B(R)≤exp(O(log³R))=exp(o(R)) for Basilica. REFUTED corrected D-C and A-O4 S′-NF via Basilica B. μ-halving candidate refuted. Route D S''/Route A recipe need replacement; T still open.
+
+
+## Route C38 C-MH1' literature/contraction report (2026-12-19)
+See `docs/agent_routeC38_report.md`.
+PROVED contraction recursions from p-Basilica λ=2/3,C=1: λ11=λ12=32 exact (λ_n=L_n n≤12), β10≥26,β11≥32, improved λ13-16 intervals, all-n exponential lower; explicit lifts W_k length C_{2k+1}. H_lift and kernel entropy OPEN.
+
+
+## Route D38 literature D-A' report (2026-12-19)
+See `docs/agent_routeD38_report.md`.
+PROVED UNDER LITERATURE HYPOTHESES (arXiv:1212.0605): D-A′ holds for all ≤3-state binary automata with trivial Rist(1) (16 types, all VF or VS). General D-A′ (≥4 states, d≥3, finite nontrivial rigid, M1/M2/L1) OPEN.
+
+
+## Route B43 literature B-G2 report (2026-12-19)
+See `docs/agent_routeB43_report.md`.
+Literature Mishra infinite-girth criterion proven non-translatable to fixed layer girth g_j/D_δ. PROVED post-drop suffix bound giving strict-top-drop L≥2d−8/2d−6 and constant-chain reduction; qualified superlinear-m implication. B-G2 remains OPEN.
+
+
+## Route A37 A-O3 report (2026-12-19)
+See `docs/agent_routeA37_report.md`.
+PROVED exact Basilica derived lengths ell(B_n)=ceil(2n/3), δ_B(k)=floor(3k/2)+1 all n via parity lemma and derived-length equalities. Basilica shows Recipe T-A dead as stated and D'-NF cannot repair S'-NF. General D'-NF/binary upper remain OPEN.

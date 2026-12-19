@@ -862,3 +862,30 @@ Theorem D (PROVED normal form)  --- requires ---> G1, G2, G3 (GOALS)
 
 
 - **Route D33 hourly report (2026-12-19):** Basilica B' 3-generated and bilipschitz to B (D29 localization-blocking corrected); regular coset action boundary; a3_094 support filtration; D-C open.
+
+
+- **Route C37 hourly report (2026-12-19):** C^N_n abelian self-centralizing all n, C-MH2a margin 1/8→1/6, d_N5≥128, leaf subset threshold |S|≥17 under mean-lift hypothesis; C-MH2a open.
+
+
+- **Route D34 literature D-C report (2026-12-19):** Fink branch-group bounds apply to Grigorchuk/GS3/Hanoi3 only subexp; multiset wall; literal D-C/local H5 needs exponential-growth hypothesis (Grigorchuk correction logged); D-C open.
+
+
+- **Route D35 D-C push report (2026-12-19):** Basilica unique-ray section budget, type counts partition-like L≤14; if asymptotically exp(o(R)), corrected D-C refuted by Basilica; decisive test next.
+
+
+- **Route D36 Basilica test report (2026-12-19):** positive-word Basilica subfamily subexp exp(O(log³R)); general cyclic word height lemma D36-H open; proving it refutes D-C via Basilica.
+
+
+- **Route D37 report (2026-12-19):** D36-H proved via Φ; Basilica type-poor T_B≤exp(O(log³R)); REFUTES corrected D-C and A-O4/S′-NF. Route D S'' and Route A recipes need replacement.
+
+
+- **Route C38 report (2026-12-19):** p-Basilica contraction gives λ11=λ12=32 exact, improved λ13-16 bounds, all-n exponential lower, explicit lifts W_k; C-MH1' open.
+
+
+- **Route D38 literature report (2026-12-19):** D-A′ proved under literature hypotheses for ≤3-state binary trivial-Rist(1) stratum (16 types all VF/VS); general D-A′ open.
+
+
+- **Route B43 literature report (2026-12-19):** Mishra infinite-girth non-translation; post-drop suffix bound L≥2d−8/2d−6; B38 qualification; B-G2 open.
+
+
+- **Route A37 report (2026-12-19):** exact Basilica ell(B_n)=ceil(2n/3), δ_B=floor(3k/2)+1; Recipe T-A dead as stated; general D'-NF open.

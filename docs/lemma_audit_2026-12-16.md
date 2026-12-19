@@ -1608,3 +1608,39 @@ hypotheses).
 
 ## Audit addendum 2026-12-19: Route D33
 - D33-1/2 coset tree and regular cycle-type arguments valid; D33-3 conditional and D33-4 Restricted Burnside stand. D33-5 normalization identities checked (a swaps d/e, b conjugates d by c), proving B'=<c,d,e>; D33-6 bilipschitz via word lengths 4,6,6 valid and D29-6 correction correctly logged. D33-7 non-VS finite-index core argument valid. D33-8 signed-permutation formulas plausible/convention-fixed. D-C open.
+
+
+## Audit addendum 2026-12-19: Route C37
+- C37-1 induction C_n↪C_{n-1}² via C25 section criterion and G4 base abelian valid; A_n⊆C^N_n gives self-centralization; rate 5/12−1/4=1/6 correct; level5 denominator 2^5 and A5⊂L32 certified. C37-2 fraction exponent eps_S=5/12−log2|S|/16 and Markov step valid. Finite N4 subgroup/intersection checks labeled. No errors; C-MH2a open.
+
+
+## Audit addendum 2026-12-19: Route D34
+- Fink citations/definitions checked; regular-branch applicability to Grigorchuk/GS3/Hanoi3 valid, Basilica excluded. Multiset obstruction argument valid; D34-2 exponent algebra valid as obstruction to that recursion. D34-3 Grigorchuk type-poor correction valid; logged. No gate closure overclaim.
+
+
+## Audit addendum 2026-12-19: Route D35
+- Section identities/section budget recurrence valid for Basilica/GS3; cycle-type recursion checked on samples. Counts labeled COMPUTATIONAL with finite stabilization ranges; partition heuristic explicitly not a proof. Conditional refutation logic valid. GS3 growth literature claim conflicts with D5 ledger; flagged for verification, not adopted as proved. No D-C closure.
+
+
+## Audit addendum 2026-12-19: Route D36
+- Even-length full-cycle and descriptor checks valid; positive-word Ψ-drop bound valid, giving positive subfamily subexp. D36-H explicitly unproved; finite/random evidence not proof. D35 parity caveat logged. No D-C closure.
+
+
+## Audit addendum 2026-12-19: Route D37
+- Encoding/multiplicativity and Lemma C proof checked (2-U chunks table, Lemma D separator/exponent bound); Φ drop valid; pure/unary cases bounded. Descriptor multiset bound gives T_B(R)≤exp(O(log³R)). Basilica literature inputs verified earlier; hence D-C and A-O4 refuted as stated. Explicit μ counterexample valid. Logged corrections; T remains open.
+
+
+## Audit addendum 2026-12-19: Route C38
+- p-Basilica contraction/order theorems verified; generator swap handled. Contraction recursion level indexing and beta four-branch recurrence valid; base arithmetic gives β10≥26,β11≥32, λ11=λ12=32; λ13-16 intervals and exponential bound checked. Explicit W_k sections/length valid as upper bounds; no H_lift closure. Kernel entropy untouched.
+
+
+## Audit addendum 2026-12-19: Route D38
+- arXiv:1212.0605 Prop3.7/Thm1.1 checked via ar5iv; 16-type classification and VF/VS table correct (solvable BS/wreath/lamplighter; VF F3/Bellaterra). Scope caveats (trivial rigid, binary, ≤3 states) honest; no M1/M2/L1 progress. D-A′ general open.
+
+
+## Audit addendum 2026-12-19: Route B43
+- Mishra definitions/thm checked; non-translation to fixed g_j/D_δ valid. Post-drop suffix stability/injectivity proof valid; constants/top-drop scope noted. B38 qualification valid. Finite diagnostics labeled. B-G2 open.
+
+
+## Audit addendum 2026-12-19: Route A37
+- Parity lemma table and corollary K' sections∈L valid; projection equality via normality/symmetry valid; derived length equalities 1-3 and bases (1,2,2) checked; ell(B_n)=ceil(2n/3), δ formula and Route A consequence valid. Literature unverified items not used. No errors.

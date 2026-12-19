@@ -1,0 +1,340 @@
+# Route B43 report: infinite girth literature, a stronger post-drop suffix bound, and non-translation obstructions
+
+Date: 2026-12-19. Scope: single focused B-G2 task (fixed-level kernel girth
+`g_j` / exact-depth `D_delta`). No shared docs were edited. New file: only this
+report. All computations were light single-threaded exact checks (no heavy BFS
+or GAP; one earlier over-broad trial run was terminated).
+Labels: **PROVED**, **PROVED UNDER HYPOTHESES**, **COMPUTATIONAL**, **GOAL**,
+**REFUTED (claim qualification)**.
+
+## Executive summary
+
+1. **Literature non-translation (PROVED negative).** Pratyush Mishra,
+   *Infinite Girth and Profinite Properties of Residually Finite Groups*,
+   arXiv:2610.10925v1, defines `girth(G) = sup_S girth(Cay(G,S))` over all
+   finite generating sets and proves the marked finite quotient criterion
+   (Thm 4.1 / 4.4): for f.g. residually finite `G`, `girth(G)=infinity` iff
+   for every `N` there exist a finite generating set `S_N` and a finite
+   quotient `Q_N` with `girth(Q_N, pi_N(S_N)) > N`. This cannot bound our
+   fixed-generator adjacent-kernel girth `g_j = min{|w|: w in Rel(W_{j-1}) \
+   Rel(W_j)}` or `D_delta(R)`. Reasons: (i) `sup_S` vs fixed `{X,Y}`; (ii)
+   quotient relator girth `r(W_j)` vs kernel-layer girth `g_j`; (iii)
+   arbitrary `Q_N` vs specific cover `W_j -> W_{j-1}`; (iv) no distortion
+   control for `S_N` or relation to `D_delta`'s fixed word metric. In our
+   tower the universal law `r_0` of length 18 (RB113) lies in every `Rel(W_j)`,
+   so `r(W_j) <= 18` and `g_D >= r(W_{D-1})` (RB64) is asymptotically vacuous
+   (`g_4 > 20 > 18`). The intro mentions Grigorchuk, certain iterated wreath
+   products, and Thompson `F` as infinite-girth examples, with no quantitative
+   level/girth rate.
+
+2. **New PROVED post-drop suffix bound (Route 1 improvement).** For an
+   exact-depth word of length `L` with strict base-mask drop at level
+   `j in {4,...,D+1}`, the suffix `R` after a dropped `X`-letter satisfies
+   \[
+   |R|\ \ge\ \min\bigl(j-4,\ 1+m(j-4),\ 1+m(j-3)\bigr)
+   \ \ge\ \max(2,\ j-5)
+   \tag{B43.1}
+   \]
+   using only RB121 stability and the RB117/B41 bound `m(d) >= d-2`. This
+   improves B41's suffix lemma `|R|>=2` to linear in `j`. Consequently every
+   strict-top-drop exact-depth word has
+   \[
+   L \ge m(j-2)+1+|R| \ge 2j-8\ \ (j=d),\qquad 2j-6\ \ (j=d+1),
+   \tag{B43.2}
+   \]
+   so any exact-depth word with `L < 2d-8` must be in the **constant
+   top-chain** case `S_{d-1}=S_d=S_{d+1}`. Local `A_m` sharpness (`Y^{d+3}`)
+   still blocks improving the constant-chain local bound, so superlinear
+   `m(d)` now reduces exactly to the constant-chain/lower-mask problem.
+
+3. **Route 2 no-go for girth/relator-criterion adaptation (PROVED).** Any
+   quotient-level girth criterion, fixed or varying generators, sees
+   `r(W_j) <= 18`, not the layer difference `g_j`. The relative kernel girth
+   has only the elementary equivalent form RB61: `g_j > N` iff `W_j -> W_{j-1}`
+   is injective on balls of radius `floor(N/2)` (equivalently no word length
+   `<=N` lies in `Rel(W_{j-1}) \ Rel(W_j)`). Nothing in Mishra's criterion
+   gives fixed-level or layer control.
+
+4. **Route 3 obstruction/status.** No sub-superlinear (e.g. polynomial)
+   kernel family was constructed; all explicit families remain exponential
+   (`3^{j-1}`, `L_j ~ e^{j+o(j)}`). Exact girth intervals `g_4 in [21,27]`,
+   `g_5 in [21,35]`, `g_6 in [21,243]` are unchanged; light checks are
+   inconclusive. Also audited: B38's internal statement "superlinear `m(d)`
+   implies superlinear `g_j`" is not valid by itself, because the `J<=L+3`
+   branch permits kernel words of length `>=J-3` only linearly; one needs
+   additionally to rule out that branch or prove superlinear lower bounds
+   there. **B-G2 remains OPEN.**
+
+---
+
+## Part I — Mishra's infinite girth and marked finite quotients: rigorous non-translation
+
+Source fetched and checked: `https://arxiv.org/html/2610.10925v1`,
+Pratyush Mishra, *Infinite Girth and Profinite Properties of Residually Finite
+Groups* (arXiv:2610.10925v1).
+
+### Definitions and theorem (as stated in the source)
+
+- For a f.g. group `G`, `girth(G) = sup` over finite generating sets `S` of
+  `girth(Cay(G,S))`, the Cayley-graph girth, i.e. shortest length of a
+  non-empty reduced relation in `S`.
+- Condition `(*)`: for every `N>=1` there exist a finite generating set
+  `S_N` of `G`, a finite group `Q_N`, and a surjection `pi_N: G -> Q_N` with
+  `girth(Q_N, pi_N(S_N)) > N`.
+- **Theorem 4.1:** condition `(*)` implies `girth(G)=infinity`.
+- **Theorem 4.4 (marked finite quotient criterion):** for f.g. residually
+  finite `G`, `girth(G)=infinity` iff `(*)` holds.
+- The introduction lists the first Grigorchuk group, certain iterated wreath
+  products, and Thompson `F` as known infinite-girth examples; no quantitative
+  rate in the number of levels or in finite quotients is stated.
+
+### Why there is no transfer to our `g_j` or `D_delta`
+
+Let `F_2 = F(X,Y)`, let `W_j` be generated by the fixed images `X_j,Y_j`, and
+set `K_j = Rel(W_j) = ker(F_2 -> W_j)`. Then `K_1 supseteq K_2 supseteq ...`,
+`g_j = min{|w|: w in K_{j-1} \ K_j}` (fixed basis word length), and
+`r(W_j) = min{|w|: w in K_j \ {1}}` is fixed-generator relator girth.
+`D_delta(R)` is the last depth with `g_D <= 2R` (RB61/RB107).
+
+1. **`sup_S` versus fixed generating set.** Mishra's invariant is a supremum
+   over all finite generating sets. Any fixed-generator girth is unaffected:
+   for our tower, RB113 gives a universal reduced relator `r_0` of length 18
+   with `r_0 in K_j` for every `j>=3`. Hence `girth(W_j,{X_j,Y_j}) <= 18` and
+   `r(W_j) <= 18` for all large `j`. Condition `(*)` cannot hold using the
+   fixed generating sets `{X_j,Y_j}` or `{X,Y}`; it only asserts existence of
+   some other `S_N` (with unbounded distortion, possibly) at each `N`.
+2. **Quotient relator girth versus adjacent-kernel girth.** `r(W_j)` measures
+   the shortest relation in `K_j`; `g_j` measures the shortest word in the
+   disjoint layer `K_{j-1} \ K_j`. The only general inequality is RB64:
+   `g_D >= r(W_{D-1})`. Since `r(W_{D-1}) <= 18`, this is vacuous
+   asymptotically (indeed `g_4 > 20` by RB61/B14). Infinite-girth information
+   about `r(W_j)` could never yield `g_j -> infinity`.
+3. **Arbitrary finite quotient versus specific cover.** Condition `(*)`
+   permits arbitrary finite quotients `Q_N` of the inverse-limit `Gamma`;
+   no congruence realization or cofinality of the level quotients `W_j` is
+   known for this tower. Even if `Q_N = W_j`, the quantity measured is
+   `r(W_j)`, not `ker(W_j -> W_{j-1})`. The theorem gives no relation between
+   consecutive levels.
+4. **Varying `S_N` and `D_delta`.** If `S_N` consists of words of length `C_N`
+   in `{X,Y}`, a bound `girth(Q_N,pi(S_N))>N` gives at best fixed-generator
+   information `~N/C_N` and only if `Q_N` is the specific `W_j` (and even then
+   it measures `r`, not `g`). No bound on `C_N` is supplied. Moreover
+   `D_delta(R)` is defined via balls in the fixed `{X,Y}` metric; changing
+   generators changes both `R` and the depth-radius relation nonlinearly.
+5. **Known examples.** "Iterated wreath products" in the introduction are not
+   identified with our alternating tower `W_j`, and no quantitative girth
+   estimate in terms of level is given. Even if one proved `girth(Gamma)=
+   infinity` for our inverse limit (not known from this source), items 1–4
+   show it would not supply a lower bound on `g_j` or an upper bound on
+   `D_delta`.
+
+**Outcome:** PROVED non-translation. The only formal statement inherited is
+the already-known vacuous `g_D >= r(W_{D-1})` with `r(W_{D-1}) <= 18`.
+
+---
+
+## Attempt 1 — cross-level mask nesting and a new linear suffix cost
+
+### Setup (RB117/B41 notation)
+
+For reduced `q` of length `L` with exact last target depth `D` for
+`(eps,eta) in {0,1}^2`, let `S_1 supseteq ... supseteq S_{D+1}` be its nested
+base-hit sets of `X`-type positions. `m(d)` is the minimum length of a reduced
+word of exact last depth `d` over all pairs `(eps,eta)`. Known:
+`m(d) >= d-2` (B41), `m(1..6,8)=1,2,4,7,14,12,-,26` (finite BFS).
+
+### Post-drop suffix lemma (PROVED)
+
+Let `S_{j-1} supsetneq S_j` for some `j` with `4 <= j <= D+1`, choose
+`t in S_{j-1}\S_j`, and write `q = P t R`; put `r=j-2` and `s=|R|`.
+Then (B43.1) holds:
+\[
+s \ge \min\bigl(j-4,\ 1+m(j-4),\ 1+m(j-3)\bigr).
+\]
+
+**Proof.** By B41, after `P t` the first `r=j-2` coordinates are all `c`
+(`c=1` if `t=X`, `c=0` if `t=X^{-1}`), and coordinate `r+1` (level `j-1`) is
+`v != c`. Both levels `r-1` and `r+1` lie in `1..D` and must end equal to
+`eta`.
+
+Assume `s < j-4 = r-2`. Then the moduli
+`m_{r-1}=r+3=j+1` and `m_{r+1}=r+5=j+3` both exceed `s+5`. Let `S'_i` be the
+nested hit sets of the suffix `R` (starting from the post-`P t` point). If
+`S'_{r-1}=S'_{r+1}`, the local mask word `L_{S}(R)` of length `<=s` maps
+`c -> eta` in `A_{m_{r-1}}` and maps `v -> eta` in `A_{m_{r+1}}`. By RB121
+same-parity stability (applied to `c in {0,1}` and target `eta in {0,1}`),
+it also maps `c -> eta` in `A_{m_{r+1}}`. Since `v != c` and a permutation is
+injective, this is impossible. Therefore `S'_{r-1} != S'_{r+1}`, and because
+the sets are nested there is a strict drop at some `k in {r,r+1}`. Choose a
+dropped letter in `R`; its prefix `P'` (length `<=s-1`) has exact last depth
+`k-2` for base `c` and target `eps_t' in {0,1}`, because the first `k-2 <= r-1`
+coordinates start constant `c`. Hence `s-1 >= |P'| >= m(k-2) >=
+min(m(j-4),m(j-3))`. This contradicts `s<j-4` unless the displayed lower
+bound holds; combining both cases gives (B43.1). QED.
+
+Using B41 `m(d) >= d-2`:
+- `1+m(j-4) >= j-5`, `1+m(j-3) >= j-4`, so
+  \[
+  s \ge \max(2,\ j-5)\qquad (j\ge 5).
+  \tag{B43.3}
+  \]
+This strictly improves B41's suffix lemma for all `j >= 8` (and the proof
+separately retains `|R|>=2` for small `j`).
+
+### Consequence for strict-top-drop words (PROVED)
+
+Suppose `q` has exact last depth `D=d` and its top masks are not constant, so
+there is a strict drop at `j=d` or `j=d+1`. By B41 the prefix `P` has exact
+last depth `j-2`, so `|P| >= m(j-2) >= j-4`. Combining with B43.3:
+\[
+L=|P|+1+|R| \ge
+\begin{cases}
+(d-4)+1+(d-5)=2d-8, & j=d,\ d\ge 7,\\
+(d-3)+1+(d-4)=2d-6, & j=d+1,\ d\ge 6.
+\end{cases}
+\tag{B43.4}
+\]
+Thus every exact-depth word with `L < 2d-8` has constant top chain
+`S_{d-1}=S_d=S_{d+1}`. In that branch B41 gives only
+`L >= |v| >= d-2` from local `A_m` stability, and local sharpness
+`Y^{d+3}` (B41) shows no purely local stability argument can improve it.
+
+### Why this route stops before superlinear `m(d)` (sharp obstruction)
+
+1. The strict-drop branch of the mask-nesting recursion is now slope at
+   least `2` (linear), but the constant-top-chain branch still has the
+   `d-2` local lower bound. To prove superlinear `m(d)` one must show that any
+   near-`d` constant-chain word (local word of length near `d-2`) cannot lift
+   lower coordinates to target; that is a global lower-mask accumulation
+   problem not controlled by RB117/RB121/RB128.
+2. Prefixes of positions in a single word are linearly ordered, so the
+   strict-drop recursion follows one nested prefix chain, not a branching
+   tree; repeated use of B43.1 only adds linearly unless the constant-chain
+   branch itself is shown to accumulate superlinear lower-coordinate cost.
+3. **Audit note (qualifies B38 report text).** The statement in B38 Attempt 2
+   that superlinear `m(d)` alone yields superlinear `g_j` needs a
+   qualification. B41 gives: for a non-law word of length `L` and first
+   failure `J`, either `J <= L+3`, or `J > L+3` and a prefix-difference word
+   of length `<= 2L-2` has exact last depth `J-3` or `J-2`. If
+   `m(d) >= phi(d)` with `phi(d)/d -> infinity`, the second branch forces
+   `J = o(L)`, contradicting `J > L+3` for large `L`; hence large non-law
+   words satisfy `J <= L+3`. For a kernel word in `K_j` (`J=j`) this gives
+   only `L >= j-3` linear. To obtain superlinear `g_j` from `m` one must also
+   rule out or strengthen the `J <= L+3` branch. (The one-way implication
+   RB138/RB129 `superlinear g_j => D_delta=o(R)` is unaffected.)
+
+---
+
+## Attempt 2 — relator-girth / marked-girth criterion adaptation
+
+### No-go lemma (PROVED)
+
+For every `j>=3`, the fixed-generator quotient relator girth satisfies
+`r(W_j) <= 18` because `r_0 in Rel(W_j)` is a non-empty reduced word of
+length 18 (RB113). Hence:
+
+1. No theorem phrased in terms of `r(W_j)` (with fixed generators), including
+   any specialization of Mishra's condition `(*)` or of RB64
+   `g_D >= r(W_{D-1})`, can prove `g_j -> infinity` or `D_delta=o(R)`.
+   In fact RB64's lower end is bounded by `18` while `g_4 > 20`.
+2. Allowing varying generating sets cannot help `D_delta`, because
+   `D_delta(R)` is defined by the fixed `{X,Y}` balls via
+   `g_D <= 2R <=> |B_R(W_D)| > |B_R(W_{D-1})|` (RB61.2). A marked quotient
+   girth `>N` in another generating set `S_N` says nothing about the fixed
+   balls of `W_D` unless a distortion bound between `S_N` and `{X,Y}` and
+   congruence realization of the specific level are proved; neither is known
+   or supplied by Mishra.
+3. The relative kernel girth is the layer quantity
+   \[
+   g_j = \min\{|w|: w \in K_{j-1}\setminus K_j\}.
+   \]
+   The only unconditional criterion is the algorithmic ball-injectivity
+   equivalence RB61; no abstract infinite-girth theorem addresses an
+   inclusion of relation subgroups.
+
+**Outcome:** PROVED obstruction/no-go; no adaptation follows. This confirms
+at the level of definitions why the Mishra criterion cannot close B-G2, not
+merely why its hypotheses are unverified.
+
+---
+
+## Attempt 3 — sub-superlinear kernel families and light exact diagnostics
+
+1. **Known kernel families are exponential.** The explicit families
+   `X_j^{3^{j-1}}` (length `3^{j-1}`, RB107), `Y_j^{L_j}` at prime-power
+   levels (`L_j ~ e^{j+o(j)}`, RB109), and RB108/RB110 single-block words
+   (`<= 2L_{j-1}+2`) all have length exponential in `j`. No polynomial or
+   otherwise sub-superlinear family was constructed.
+2. **Exhaustive short-word first-failure scan (COMPUTATIONAL, finite).** All
+   reduced words of length `L<=10` were scanned with the exact first-failure
+   test: maximum first failure is `J=3` at `L=7,9,10` (e.g. `X Y^5 X^{-1}`,
+   `X^9`, `Y^10`), and no word of length `<=10` has `J>=4`. This is only
+   finite data (it shows no short linear-length kernel family at tiny
+   length); it is not an asymptotic upper or lower bound.
+3. **Exact-depth diagnostics.** A radius-30 BFS on `Omega_11` (248,507 and
+   255,983 states from `0^11` and `1^11`) reproduces
+   `m(1..6,8)=1,2,4,7,14,12,-,26`; depths `7,9,10` are not attained at
+   radius 30. The non-monotonicity is consistent with prime/modulus arithmetic
+   effects and gives no asymptotic proof. Earlier reverse-reachability checks
+   found no post-top-drop state reachable to a constant vector in `<=5`
+   letters for `j=6..10` (finite diagnostic consistent with B43.3).
+4. **Small exact girths unchanged.** No light rigorous certificate was found
+   to narrow `g_4 in [21,27]`, `g_5 in [21,35]`, `g_6 in [21,243]`.
+   B35/B39 already route any potential witness `<=26` (`K_4`) and `<=34`
+   (`K_5`) to `h>=6` bulk patterns, and `h=2` is excluded through length 48
+   (RB121). Meet-in-the-middle over reduced words length 21..34 remains
+   infeasible under the light-computation constraint.
+
+**Outcome:** no closure; COMPUTATIONAL diagnostics only, no sub-superlinear
+family found, no exact girth improvement.
+
+---
+
+## Adversarial audit and status
+
+1. **B43.1 proof check.** The stability argument covers both `t=X` and
+   `t=X^{-1}` (block `1` or `0`), both `eta in {0,1}`, and all `v != c`
+   (including `v>=2`): injectivity of the permutation `L_S(R)` in
+   `A_{m_{r+1}}` prevents two distinct inputs `c` and `v` from having the same
+   image `eta`. The threshold `s<j-4` is exactly needed for
+   `m_{r-1}=j+1 > s+5`, `m_{r+1}=j+3 > s+5` in RB121. When `s>=j-4` the
+   bound holds trivially. The prefix `P'` inside `R` has exact last depth
+   `k-2` because the first `r` coordinates before `R` are constant `c` and
+   `k-2<=r-1`; no circular use of B43.1 occurs (only RB117/B41 `m(d)>=d-2`
+   is invoked).
+2. **B43.4 scope.** The bound applies only to words with a strict top drop
+   `S_{d-1} supsetneq S_d` or `S_d supsetneq S_{d+1}`; it is not a global
+   lower bound on `m(d)` because the constant top-chain branch remains.
+3. **Literature audit.** The fetched source confirms definitions, Theorem
+   4.1, Theorem 4.4 and the intro examples; no quantitative level estimate is
+   present. The non-translation argument uses only exact quantifier and
+   object differences and RB113/RB64/RB61; it does not assume Mishra's
+   theorem applies or fails for our `Gamma`.
+4. **B38 qualification.** As noted above, superlinear `m(d)` alone gives only
+   `J<=L+3` for large non-law words and hence linear `g_j >= j-3` unless the
+   near-linear branch is separately excluded. This does not affect RB129's
+   conditional `superlinear g_j => D_f=o(R)` or RB138's one-way statements.
+5. **Computation scope.** All BFS/scan/reverse checks are finite diagnostics;
+   none is used as a premise of a PROVED asymptotic statement. No heavy BFS
+   or GAP was run.
+
+## Exact open remainder for B-G2
+
+- **Constant top-chain `m(d)`:** prove a superlinear/exponential lower bound
+  (or construct an `O(d)` family) for exact-depth words with
+  `S_{d-1}=S_d=S_{d+1}`, including the lower-mask accumulation needed to fix
+  coordinates below the local `Y^{d+3}` sharpness model. The strict-drop
+  branch is now at least slope `2` linear.
+- **`g_j` lower bound / construction:** prove `g_j/j -> infinity` or
+  exponential, or construct an explicit sub-superlinear kernel word family.
+  Requires handling the `J<=L+3` near-linear branch independently of `m(d)`.
+- **`D_delta`:** prove `D_delta(R)=o(R)` or `O(log R)` directly, or via
+  superlinear/exponential `g_j`; current unconditional bounds are
+  `(1-o(1)) ln(2R) <= D_delta(R) <= 4R+3`.
+- **Small girths:** resolve `g_4 in [21,27]`, `g_5 in [21,35]`,
+  `g_6 in [21,243]` by a certificate not requiring heavy enumeration.
+- **Literature:** any usable theorem would need fixed-generator marked
+  quotients or control of consecutive kernels; Mishra's infinite-girth
+  criterion does not provide it.
+
+**B-G2 remains OPEN.**
